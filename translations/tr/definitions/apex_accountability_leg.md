@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_accountability_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_accountability_leg.md)
 
 <a id="accountability"></a>
 <a id="chapter-five-definitions-accountability-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus konumu (işlemsel değil): dosya yapısı ve okuma kuralları</span></strong></summary>
 
-> Bu dosya, [İngilizce Beşinci Bölüm, Hesap Verebilirlik Dörtlü bacağı](../../../definitions/apex_accountability_leg.md)nın bir **okur-dili pilotudur**. Algılayanlar Anayasasının bağlayıcı bir parçası **değildir**. İkinci bir anayasa **değildir**. Bir gönderim baskısı **değildir**. `SC-Corpus-2026.08.09`a **sabitlenmiştir**. Bu çeviri ile İngilizce asıl görünür biçimde ayrışırsa, numaralı [`core_05_apex_accountability_leg.md`](../../../definitions/apex_accountability_leg.md) kazanır. Okuma sırası ve baskı üstverisi [README.md](../../../README.md)de tutulur. Yöntem ve sözlük: [translations/tr/README.md](../README.md).
+> Bu dosya, [İngilizce Beşinci Bölüm, Hesap Verebilirlik Dörtlü bacağı](../../../z_subcore_definitions/apex_accountability_leg.md)nın bir **okur-dili pilotudur**. Algılayanlar Anayasasının bağlayıcı bir parçası **değildir**. İkinci bir anayasa **değildir**. Bir gönderim baskısı **değildir**. `SC-Corpus-2026.08.09`a **sabitlenmiştir**. Bu çeviri ile İngilizce asıl görünür biçimde ayrışırsa, numaralı [`core_05_apex_accountability_leg.md`](../../../z_subcore_definitions/apex_accountability_leg.md) kazanır. Okuma sırası ve baskı üstverisi [README.md](../../../README.md)de tutulur. Yöntem ve sözlük: [translations/tr/README.md](../README.md).
 >
 > **Önceki (bu dil):** [core_05__definitions_home.md](../core_05__definitions_home.md)
 >
@@ -25,7 +25,7 @@
 - Yukarı: [Beşinci Bölüm pusulası](../core_05__definitions_home.md#beşinci-bölüm-pusulası-ve-tanım-haritası); [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad) (hesap verebilirlik bacağı; [maddi pay](../core_00_preamble.md#material-stake) ölçeklemesi); [İki Anayasal Amaç](../core_00_preamble.md#two-constitutional-aims); birincil amaç [Gelişim](../core_00_preamble.md#flourishing).
 - Aşağı: İlkeler: [§10 Sorumlu yönetim disiplini altında yönetişim](../core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Birinci Bölüm §11.6 Halef sorumluluğu ve biçimsel-yapı kaçışı yasağı](../core_01_c_stewardship_capacity_principles.md); [Dörtlü bacağı ayrıştırması](apex_accountability_leg.md#accountability-tetrad-leg-decomposition); Hesap verebilirlik bantındaki yaprak tanımlar [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band)de.
 - Kardeş Dörtlü bacağı: [Zamanındalık](apex_timeliness_leg.md#timeliness-constitutional).
-- Birlikte oku: [Hesap verebilirlik, İtiraz edilebilirlik, Hükme bağlama ve uyuşmazlık çözümü, Kolektif hesap verebilirlik başarısızlığı ve Mücbir sebep kümesi](../core_05__definitions_home.md#integrative-band), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Denetlenebilirlik](../../../definitions/transparency_and_audit.md#auditability), [Atfedilebilir eylem](../../../definitions/accountability_and_redress.md#attributable-action), [Atıf bütünlüğü](../../../definitions/accountability_and_redress.md#attribution-integrity), [Birinci Bölüm §11.6](../core_01_c_stewardship_capacity_principles.md), [Üçüncü Bölüm §2.1.1 Biçimsel etiket ve temsil oyunu](../core_03_definition_integrity.md#211-biçimsel-etiket-ve-temsil-oyunu), ve [Dokuzuncu Bölüm §9.1](../../../core_11.000_standing_integration.md#91-remediation-capacity-and-funding) / [§9.4](../../../core_11.000_standing_integration.md#94-anti-evasion-and-look-through-authority).
+- Birlikte oku: [Hesap verebilirlik, İtiraz edilebilirlik, Hükme bağlama ve uyuşmazlık çözümü, Kolektif hesap verebilirlik başarısızlığı ve Mücbir sebep kümesi](../core_05__definitions_home.md#integrative-band), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Denetlenebilirlik](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [Atfedilebilir eylem](../../../z_subcore_definitions/accountability_and_redress.md#attributable-action), [Atıf bütünlüğü](../../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity), [Birinci Bölüm §11.6](../core_01_c_stewardship_capacity_principles.md), [Üçüncü Bölüm §2.1.1 Biçimsel etiket ve temsil oyunu](../core_03_definition_integrity.md#211-biçimsel-etiket-ve-temsil-oyunu), ve [Dokuzuncu Bölüm §9.1](../../../core_11.000_standing_integration.md#91-remediation-capacity-and-funding) / [§9.4](../../../core_11.000_standing_integration.md#94-anti-evasion-and-look-through-authority).
 
 </details>
 
@@ -36,8 +36,8 @@
 *Yalın dille: aktörleri hesap verebilir kılın — atıf, kayıtlar ve gerçek başvuru işlemeli, yalnızca kâğıt üzerindeki törenler değil.*
 
 - O: Aktörleri hesap verebilir kılmak — bu girdinin adlandırdığı Dörtlü bacağı.
-  - **Kapsamda:** Maddi kararlar, başarısızlıklar ve davranışlar belirlenebilir aktörlere, rollere ya da sistem bileşenlerine atfedilebilir; onlardan inceleme, [onarım](../../../definitions/accountability_and_redress.md#redress-and-remediation) ya da etkiye orantılı düzeltme yoluyla yanıt istenebilir.
-  - **Bağlıdır:** [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Denetlenebilirlik](../../../definitions/transparency_and_audit.md#auditability), [Atfedilebilir eylem](../../../definitions/accountability_and_redress.md#attributable-action), [Atıf bütünlüğü](../../../definitions/accountability_and_redress.md#attribution-integrity) ve [Onarım ve giderme](../../../definitions/accountability_and_redress.md#redress-and-remediation) — bu bacağın işlemesi için gereken koşullar ve kanallar. Her terimin ayrıntılı kapsamı ve nasıl-ölçüleceği kuralları kendi tanımında yaşar; [Dörtlü bacağı ayrıştırması](apex_accountability_leg.md#accountability-tetrad-leg-decomposition)ndan başlayın.
+  - **Kapsamda:** Maddi kararlar, başarısızlıklar ve davranışlar belirlenebilir aktörlere, rollere ya da sistem bileşenlerine atfedilebilir; onlardan inceleme, [onarım](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation) ya da etkiye orantılı düzeltme yoluyla yanıt istenebilir.
+  - **Bağlıdır:** [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Denetlenebilirlik](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [Atfedilebilir eylem](../../../z_subcore_definitions/accountability_and_redress.md#attributable-action), [Atıf bütünlüğü](../../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity) ve [Onarım ve giderme](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation) — bu bacağın işlemesi için gereken koşullar ve kanallar. Her terimin ayrıntılı kapsamı ve nasıl-ölçüleceği kuralları kendi tanımında yaşar; [Dörtlü bacağı ayrıştırması](apex_accountability_leg.md#accountability-tetrad-leg-decomposition)ndan başlayın.
   - Kapsam dışında: yaprak-tanım ayrıntıları, ölçüm kademeleri ve yaprak girdiler ile CJS'nin sahip olduğu uygulama mekaniği.
 <a id="accountability-m"></a>
 - M: Yanıt verebilirliğin pratikte gerçek olup olmadığını nasıl anlarsınız. Bu satır yalnızca ölçülere işaret eder; nasıl-ölçüleceği kuralları her bağlı tanımda oturur. Konu haritası: [Dörtlü bacağı ayrıştırması](apex_accountability_leg.md#accountability-tetrad-leg-decomposition).
@@ -48,7 +48,7 @@
   - maddi zarar atfedilemez;
   - hesap verebilirliğin maddi olarak gerektiği yerde hesap verebilirlik yolları işlevsiz ya da yanıltıcıdır;
   - yönetilen davranışı fiilen değiştirmeyen etiketler ya da törenler;
-  - atıf biçimde varken etkilenen taraflar inceleme, onarım ya da düzeltme çağırmak için işlevsel [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability)ten yoksundur;
+  - atıf biçimde varken etkilenen taraflar inceleme, onarım ya da düzeltme çağırmak için işlevsel [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability)ten yoksundur;
   - doğrulanmış ödevler kayyımlık, yeniden yapılandırma, varlık transferi, fesih ya da karşılaştırılabilir biçimsel-yapı değişikliği tek başına ile söndürülür; ya da
   - halef ya da tereke düzenlemeleri, orantılı devrin ya da karşılamanın uygulanabilir olduğu yerde maddi yükümlülükleri atanmamış ya da pratikte yaptırılamaz bırakır.
 
@@ -73,7 +73,7 @@ Bu bacak altındaki yaprak tanımlar, açıkça daraltmadıkça ya da genişletm
 
 **Kardeş Dörtlü bacağı:** [Zamanındalık](apex_timeliness_leg.md#timeliness-constitutional).
 
-**Bağımsız ve yarı-bağımsız terimler** [Hesap verebilirlik: bağımsız terimler](../../../definitions/truth_and_publication.md#accountability-independent-terms) ve [Hesap verebilirlik: yarı-bağımsız terimler](../../../definitions/markets_incentives_innovation.md#accountability-semi-independent-terms) altında yaşar.
+**Bağımsız ve yarı-bağımsız terimler** [Hesap verebilirlik: bağımsız terimler](../../../z_subcore_definitions/truth_and_publication.md#accountability-independent-terms) ve [Hesap verebilirlik: yarı-bağımsız terimler](../../../z_subcore_definitions/markets_incentives_innovation.md#accountability-semi-independent-terms) altında yaşar.
 
 ---
 
@@ -95,23 +95,23 @@ Bu bacak altındaki yaprak tanımlar, açıkça daraltmadıkça ya da genişletm
 
 *Hesap verebilirlik ölçüm ailesi için Beşinci Bölüm evi. Önsöz §2 yalın-dil kategori sorusunu genel bakış tablosunda tutar; aile tablosu, anayasal kullanım ve tanım yönlendirme burada yaşar.*
 
-*Maddilik* ([Maddilik belirlemesi](../../../definitions/materiality_and_scrutiny.md#materiality)) Bütünleştiricidir — ayrı bir ölçüm kategorisi değildir; bu ailenin [maddi pay](../core_00_preamble.md#material-stake) altında ne kadar güçlü uygulandığını ölçekler.
+*Maddilik* ([Maddilik belirlemesi](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) Bütünleştiricidir — ayrı bir ölçüm kategorisi değildir; bu ailenin [maddi pay](../core_00_preamble.md#material-stake) altında ne kadar güçlü uygulandığını ölçekler.
 
 | Ölçüm ailesi | Yalın soru | Başlıca anayasal kullanım |
 |---|---|---|
-| Teşvik hizalaması ve vekil bütünlüğü | Ödüller ve metrikler gerçek anayasal sonuçları izliyor mu? | Sapkın teşvikleri, ele geçirmeyi ve [Vekil sapması](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)nı saptar |
+| Teşvik hizalaması ve vekil bütünlüğü | Ödüller ve metrikler gerçek anayasal sonuçları izliyor mu? | Sapkın teşvikleri, ele geçirmeyi ve [Vekil sapması](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)nı saptar |
 | Piyasa yapısı ve itiraz edilebilirlik | Giriş, çıkış, pazarlık ve alternatifler gerçek kalabilir mi? | Kapasite iddialarının açık piyasalara bel bağladığı yerde yoğunlaşma karşıtı ve tahakküm karşıtı disiplin uygular |
 
 Bu ölçüler, ödül yapılarının, piyasa gücünün ve yanıt verebilirliğin [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad)nün **hesap verebilirlik** bacağını pratikte gerçek tutup tutmadığını sorar — yalnızca kâğıtta mevcut olup olmadığını değil.
 
 İşlemsel ölçüm kademeleri Beşinci Bölüm tanım evlerinde yaşar:
 
-- [Teşvik hizalaması](../../../definitions/markets_incentives_innovation.md#incentive-alignment)
-- [Vekil sapması](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)
-- [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability)
+- [Teşvik hizalaması](../../../z_subcore_definitions/markets_incentives_innovation.md#incentive-alignment)
+- [Vekil sapması](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)
+- [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability)
 - [Piyasa yapısı](../../../core_05.035_band_accountability.md#market-structure)
 - [Piyasa yoğunlaşma eşiği](../../../core_05.035_band_accountability.md#market-concentration-threshold)
-- [Korumalı bildirim (İhbar)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)
+- [Korumalı bildirim (İhbar)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)
 - [Hesap verebilirlik](apex_accountability_leg.md#accountability) (yalnızca-bağlantı bacak-başı özeti)
 
 
@@ -121,4 +121,4 @@ Bu ölçüler, ödül yapılarının, piyasa gücünün ve yanıt verebilirliği
 
 **Sonraki dosya (bu dilde):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 
-**Bağlayıcı asıl:** [core_05_apex_accountability_leg.md](../../../definitions/apex_accountability_leg.md)
+**Bağlayıcı asıl:** [core_05_apex_accountability_leg.md](../../../z_subcore_definitions/apex_accountability_leg.md)

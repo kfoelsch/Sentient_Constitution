@@ -204,7 +204,7 @@
 **指名された経路の区別 — governance-voting 対 stakeholder-participation：**
 
 - **governance-voting** は、[第十二章 §4.1](../../core_14_governance.md#41-entitlement-and-eligibility) のもとでの統治投票への参加、および比較可能な正当性の仕組みによる拘束力ある集合的選択を覆う。**Foundational Constitutional Choice** を含む。すでに授権されたシステム、制度、または有界な決定領域の内部での利害加重の声は**含まない**。
-- **stakeholder-participation** は、[影響を受ける側の重み](../../definitions/collective_choice_and_association.md#stakeholder-weight) および [拘束力ある影響を受ける側の選択](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) のもとでの、利害加重の影響、拘束力ある影響を受ける側の選択、および比較可能な影響を受ける側のシステム参加の指名された経路を覆う。[影響を受ける側](../../definitions/collective_choice_and_association.md#stakeholder) の地位そのものを**消さず**、**governance-voting** ロックの**代わりにもならない**。
+- **stakeholder-participation** は、[影響を受ける側の重み](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) および [拘束力ある影響を受ける側の選択](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) のもとでの、利害加重の影響、拘束力ある影響を受ける側の選択、および比較可能な影響を受ける側のシステム参加の指名された経路を覆う。[影響を受ける側](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) の地位そのものを**消さず**、**governance-voting** ロックの**代わりにもならない**。
 
 検証済みの影響を受ける側の経路の腐敗、捕捉、偽の利害の濫用、または強制的な参加重みの弄りが引き金であるところでは、[§5.5](#55-special-locks) のもとで [影響を受ける側の参加軌跡ロック](#55-special-locks) を適用せよ。
 
@@ -467,9 +467,9 @@
   - 利害加重の影響；
   - 拘束力ある影響を受ける側の選択への参加；
   - 影響を受ける側の代表権限；および
-  - [影響を受ける側の重み](../../definitions/collective_choice_and_association.md#stakeholder-weight) および [拘束力ある影響を受ける側の選択](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) のもとでの、影響を受けるシステム、制度、または有界な決定領域の内部での比較可能な影響を受ける側のシステム参加の指名された経路。
+  - [影響を受ける側の重み](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) および [拘束力ある影響を受ける側の選択](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) のもとでの、影響を受けるシステム、制度、または有界な決定領域の内部での比較可能な影響を受ける側のシステム参加の指名された経路。
 - **それ自体では制限しないもの：**
-  - [影響を受ける側](../../definitions/collective_choice_and_association.md#stakeholder) の地位、または感知者が実質的に影響を受けることの承認；
+  - [影響を受ける側](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) の地位、または感知者が実質的に影響を受けることの承認；
   - **governance-voting** の経路、**Foundational Constitutional Choice**、または [第十二章 §4.1](../../core_14_governance.md#41-entitlement-and-eligibility) のもとでの比較可能な正当性の仕組みによる拘束力ある集合的選択；
   - 権利の床の最小、生存に不可欠な通路、または憲法上求められる監査、異議、および救済の指名された経路。
 - **リスク：** 影響を受ける側の声の継続する捕捉または歪み、偽の利害の支配、強制された参加重み、および同一または関連する領域における影響を受ける側の経路の濫用の再発。
@@ -734,7 +734,7 @@
 - 箱 **4**、**5**、または **6** の認定は、[§6.1](#61-recency-and-currentness) の貢献の半減期を超えてはならない公表された期間のあとアーカイブされる；
 - 箱 **7**、**8**、または **9** の認定は、[§5.5](#55-special-locks) の復元規則と第十章に服しつつ、無期限に活動中のままである。
 
-アーカイブは削除ではない。[証拠保全](definitions/transparency_and_audit.md#evidence-preservation) は続く；アーカイブされた記録は、生きた事案における再発リスクに関わるという文書化された示しがあればフォーラムに到達可能であり；アーカイブは [第八章 §3.4](core_08_standing_assessment.md#34-versioning) のもとでの版履歴に記録される。アーカイブされた記録は指名された経路の効果を産出せず、指名された経路の門番に開示されず、能力の閾への入力ではない。ただし、特定の高敏感性の指名された経路についての公表された閾がより長い回顧を述べ、その声明自体が [必要性](../../definitions/harm_and_proportionality.md#necessity) および [比例性](../../definitions/harm_and_proportionality.md#proportionality) を満たすところを除く。
+アーカイブは削除ではない。[証拠保全](definitions/transparency_and_audit.md#evidence-preservation) は続く；アーカイブされた記録は、生きた事案における再発リスクに関わるという文書化された示しがあればフォーラムに到達可能であり；アーカイブは [第八章 §3.4](core_08_standing_assessment.md#34-versioning) のもとでの版履歴に記録される。アーカイブされた記録は指名された経路の効果を産出せず、指名された経路の門番に開示されず、能力の閾への入力ではない。ただし、特定の高敏感性の指名された経路についての公表された閾がより長い回顧を述べ、その声明自体が [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) および [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) を満たすところを除く。
 
 <a id="9-enforcement-realism"></a>
 <a id="9-enforcement-realism-and-remedy-systems"></a>
@@ -742,7 +742,7 @@
 
 *平たい言葉で言えば：軌跡の帰結と是正は、本物の制度がそれらを届けられるときにのみ数える。本節はその仕組みについての憲法の床である。日常の人員、資金、滞留、および承継の規則は制度層に住む。*
 
-第九章は、問い 3 の帰結および関連する是正が制度として本物でなければならないという憲法の床を所管する。[救済システム](../../definitions/accountability_and_redress.md#remedy-system-constitutional) は、異議、受付、保全、審査、修復、監視、保障の執行、およびロックの審査を届ける耐久する能力である — 紙の経路ではない。実施の詳細は [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md)（《救済システムと制度的是正能力》）が所管する。フォーラム監督については **Article XIII-B**（《異議、審査、是正への権利》）および [第十一章](core_11_forum.md#chapter-eleven-forums-and-jurisdiction) とあわせて読め。
+第九章は、問い 3 の帰結および関連する是正が制度として本物でなければならないという憲法の床を所管する。[救済システム](../../z_subcore_definitions/accountability_and_redress.md#remedy-system-constitutional) は、異議、受付、保全、審査、修復、監視、保障の執行、およびロックの審査を届ける耐久する能力である — 紙の経路ではない。実施の詳細は [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md)（《救済システムと制度的是正能力》）が所管する。フォーラム監督については **Article XIII-B**（《異議、審査、是正への権利》）および [第十一章](core_11_forum.md#chapter-eleven-forums-and-jurisdiction) とあわせて読め。
 
 軌跡の統合は、帰結が紙の上にしか存在しないなら失敗する。採択者は、是正を実施し、救済に資金を付け、制限を審査し、記録を保全し、保障を執行し、費用、遅れ、国境、再編、または形式的同一性の変更を通じた逃避を防ぐ、実務的で適時な能力を維持しなければならない。
 
@@ -968,7 +968,7 @@
   - [§4](#4-violation-correction-and-prevention)（*救済、是正、および予防*）；
   - [§4.2](#42-general-standing-locks)（*指名された経路の区別 — governance-voting 対 stakeholder-participation*）；および
   - [§5.5](#55-special-locks)（*影響を受ける側の参加軌跡ロック*）。
-- **交渉不能：** 影響を受ける側の参加軌跡ロックは、その検証済み引き金が満たされたときに添付する。影響を受ける領域における利害加重の影響と拘束力ある影響を受ける側の選択を限る。それ自体では **governance-voting**、**Foundational Constitutional Choice**、または [影響を受ける側](../../definitions/collective_choice_and_association.md#stakeholder) の地位を剥ぎ取らない。**governance-voting** ロックは本ロックの代わりではない。
+- **交渉不能：** 影響を受ける側の参加軌跡ロックは、その検証済み引き金が満たされたときに添付する。影響を受ける領域における利害加重の影響と拘束力ある影響を受ける側の選択を限る。それ自体では **governance-voting**、**Foundational Constitutional Choice**、または [影響を受ける側](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) の地位を剥ぎ取らない。**governance-voting** ロックは本ロックの代わりではない。
 
 <a id="1013-obstruction-of-accountability"></a>
 #### 10.13 説明責任の妨害
@@ -980,7 +980,7 @@
   - [§5.4](#54-special-violation-rules)（*隠蔽、回避、欺瞞、および義務に関連する形づくり*）；
   - [§5.5](#55-special-locks)（*フォーラム奉仕軌跡ロックは、[§10.3](#103-forum-integrity-deception-or-recusal-failure) のもとでフォーラム誠実性／求められた忌避の引き金が満たされたときにのみ*）；および
   - [§10.8](#108-anti-constitutional-misconduct-allegation)（*`s` = 7–9 であり反憲法的不正行為が実質的に申し立てられるときの第十章の入口*）。
-- **交渉不能：** この手がかりは妨害ロックまたは他の [§5.5](#55-special-locks) 型を作らない。妨害の性格は違反軸の箱を決して動かさない。通常の指名された経路のロックは、どの箱でも固定された記録から進む。指定側の基準経路づけは [第十章 §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction) に残る；最終指定だけが [§10.8](#108-anti-constitutional-misconduct-allegation) のもとでの反憲法的信頼ロックを引き起こす。検証済み妨害*行為*を、構造条件としての [解決経路の捕捉](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) から区別せよ。
+- **交渉不能：** この手がかりは妨害ロックまたは他の [§5.5](#55-special-locks) 型を作らない。妨害の性格は違反軸の箱を決して動かさない。通常の指名された経路のロックは、どの箱でも固定された記録から進む。指定側の基準経路づけは [第十章 §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction) に残る；最終指定だけが [§10.8](#108-anti-constitutional-misconduct-allegation) のもとでの反憲法的信頼ロックを引き起こす。検証済み妨害*行為*を、構造条件としての [解決経路の捕捉](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) から区別せよ。
 
 <a id="1014-verified-cruelty-character"></a>
 #### 10.14 検証済み残虐の性格

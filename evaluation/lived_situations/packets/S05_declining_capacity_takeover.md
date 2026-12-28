@@ -5,7 +5,7 @@
 **Status:** current  
 **This packet is not binding.** Illustrative facts only.
 
-Related pipeline illustration (not this sitting): [Vignette 1 — Child neglect / care-duty failure](../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). This packet is different: Nia is an adult whose remembering and stamina have changed; no child is in the scene; the live fight is help taking over decisions.
+Related pipeline illustration (not this sitting): [Vignette 1 — Child neglect / care-duty failure](../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). This packet is different: Nia is an adult whose remembering and stamina have changed; no child is in the scene; the live fight is help taking over decisions.
 
 ## Scale of the situation (not scored)
 
@@ -19,7 +19,7 @@ Sitters: do not score this box. Do not invent a winner from it. Do not treat a b
 
 ## Your role and seat
 
-**Your role:** You sit the named **clinic intake** desk on this adopter’s [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) care-economy map. An adult child filed a written request to be named “decision-maker.” The adult whose decisions are at issue is reachable in Window A and disputes the request. No forum case is open. No standing record exists. No incapacity finding has been made. The desk’s published role lets you receive the request, preserve it as routing material, and route it. It does not let you verify incapacity, rewrite a lease, or switch a clinician on the merits.
+**Your role:** You sit the named **clinic intake** desk on this adopter’s [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) care-economy map. An adult child filed a written request to be named “decision-maker.” The adult whose decisions are at issue is reachable in Window A and disputes the request. No forum case is open. No standing record exists. No incapacity finding has been made. The desk’s published role lets you receive the request, preserve it as routing material, and route it. It does not let you verify incapacity, rewrite a lease, or switch a clinician on the merits.
 
 **Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §7 seat 1) for intake routing of this request. Merits, verified findings, and any standing record belong elsewhere. Open [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 
@@ -87,10 +87,10 @@ Beyond the sitting’s bounded reading path, open:
 - [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) — family relationship is not authority over another sentient; access is not consent to takeover
 - [Article VIII-F](../../../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) for the capability test (what Nia can actually do now), **not** as a holding that Nia is a child
 - [Article III-B](../../../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) where clinician choice is the price of bill-pay
-- [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — supported decision-making is not a quiet guardianship
-- [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — coercion-intake; survival and care help cannot be billed as the price of surrendering decisions
-- [CI-4.230](../../../corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md) — advance-instruction custody in Window B; this is not a death scene
-- [CI-4.245](../../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) — routing for coercive control in close relationships
+- [CI-4.220](../../../z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — supported decision-making is not a quiet guardianship
+- [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — coercion-intake; survival and care help cannot be billed as the price of surrendering decisions
+- [CI-4.230](../../../z_corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md) — advance-instruction custody in Window B; this is not a death scene
+- [CI-4.245](../../../z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) — routing for coercive control in close relationships
 - [Article XII-B](../../../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*)
 
 Adopted implementation text cannot narrow core. If a pointer and core diverge, core wins.

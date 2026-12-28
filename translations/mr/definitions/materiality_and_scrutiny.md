@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -230,7 +230,7 @@
   - **मालक:** **कलम II-E** (*माहिती हाताळणी आणि नेटवर्क अवलंबित्व*), **कलम IX** (*प्रतिमा, अनुभव-माहिती आणि प्रकाशन हक्क*), **कलम XVI** (*लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणी*), आणि [प्रकरण दहा §3.7 नोंदींचा ताबा आणि उघडण्याचा अधिकार](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
 <a id="domain-specific-materiality-information"></a>
 - **माहिती आणि सत्य:** *सुरक्षा, पैसा, आरोग्य, हक्क किंवा सामाजिक स्थान यांबद्दल निर्णय घेताना इतर कार्यकारी पक्ष जे सांगते त्यावर सत्य म्हणून अवलंबून राहतील का?*
-  - **भौतिक ठरते जेव्हा:** कार्यकारी पक्ष एखादी गोष्ट सांगते, प्रकाशित करते, गुणांकन करते किंवा प्रमाणित करते आणि माहितीचा स्रोत ज्यांना माहीत आहे त्यांच्यापलीकडील लोक वरील निर्णयांसाठी त्यावर सत्य म्हणून अवलंबून राहतील, हे पूर्वानुमानित असते; किंवा इतर माहिती शोधण्यासाठी वा तिचे मूल्यमापन करण्यासाठी वापरतात अशी [माहिती कार्यकारी पक्ष](../../../definitions/privacy_and_information.md#info-sphere) पायाभूत सुविधा (उदा. व्यासपीठ, सूची किंवा गुणांकन) चालवते.
+  - **भौतिक ठरते जेव्हा:** कार्यकारी पक्ष एखादी गोष्ट सांगते, प्रकाशित करते, गुणांकन करते किंवा प्रमाणित करते आणि माहितीचा स्रोत ज्यांना माहीत आहे त्यांच्यापलीकडील लोक वरील निर्णयांसाठी त्यावर सत्य म्हणून अवलंबून राहतील, हे पूर्वानुमानित असते; किंवा इतर माहिती शोधण्यासाठी वा तिचे मूल्यमापन करण्यासाठी वापरतात अशी [माहिती कार्यकारी पक्ष](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) पायाभूत सुविधा (उदा. व्यासपीठ, सूची किंवा गुणांकन) चालवते.
   - **भौतिक ठरत नाही:** मत, कला, वैयक्तिक कथन आणि तसे म्हणून सादर केलेला पत्रव्यवहार, तसेच स्रोत माहीत असलेल्या लोकांमधील अचूक माहितीची देवाणघेवाण.
   - **मालक:** [सत्य (घटनात्मक मर्यादा)](truth_and_publication.md#सतय-सवधनक-बधन), **कलम IX-C** (*सत्यनिष्ठ प्रकाशन आणि उच्च-प्रभाव प्रकाशन मर्यादा*), **कलम XIII-C** (*खोटा विश्वास आणि दिशाभूल करणाऱ्या अवलंबित्वाची मनाई*), आणि **कलम XV** (*माहिती परिसंस्थेची सचोटी*).
 <a id="domain-specific-materiality-dependence"></a>
@@ -320,7 +320,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पुढे: Principles: [अध्याय सात §3 संपूर्ण-प्रणाली प्रमाणन मूल्यमापन](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation); [§3 अहस्तांतरणीय तत्त्व-बंधन: सुरक्षा आणि सत्य](../core_01_a_values_principles.md) (**Safety** / **Truth** degradation paths).
-- सोबत वाचा: [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [प्रणालीगत भौतिकता](../../../core_03.000_definitions_home.md#accountability-band), [धोका](../../../core_05.040_band_continuity.md#risk), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), आणि [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- सोबत वाचा: [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [प्रणालीगत भौतिकता](../../../core_03.000_definitions_home.md#accountability-band), [धोका](../../../core_05.040_band_continuity.md#risk), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), आणि [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -332,7 +332,7 @@
   - **व्याप्तीत:** संरक्षित संवैधानिक अट किती चांगली टिकते यात नगण्य-नसलेली घट, यांना झाकून:
     - [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत); or
-    - [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **व्याप्तीबाहेर:** सुरक्षा, ज्ञानविषयक अखंडता, किंवा अर्थपूर्ण कर्तृत्व अर्थपूर्णपणे कमी न करणाऱ्या संक्रियात्मक मेट्रिक्स किंवा प्रणाली थ्रूपुटमधील क्षुल्लक घट, नियोजित देखभाल, किंवा तात्पुरत्या उड्या.
 <a id="material-degradation-a"></a>
 - **कसे मापावे आणि मूल्यमापन करावे**
@@ -345,7 +345,7 @@
 <a id="material-degradation-c"></a>
 - **काय टिकले पाहिजे**
   - **प्राथमिक अपयश:** material degradation not treated as material under [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination).
-  - **दुय्यम अपयश:** keeping proxy indicators looking stable while [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), or [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **दुय्यम अपयश:** keeping proxy indicators looking stable while [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), or [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

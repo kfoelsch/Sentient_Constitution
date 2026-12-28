@@ -116,9 +116,9 @@
 
 - ต้นทาง: [บทที่หนึ่ง §16 — การดูแลรับผิดชอบอย่างลึกซึ้ง](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth); [บทที่สองถึงสี่](core_02_definition_structure.md); [บทที่ห้า](core_05__definitions_home.md#chapter-five-foundational-definitions)
 - ปลายทาง: [§2](#2-question-1--what-happened) (*คำถาม 1*); [§4](#4-standing-record-operational-requirements) (*ข้อกำหนดการตรวจสอบและบันทึก*); [§5](#5-record-custody-and-opening-authority) (*การเก็บรักษาบันทึกและอำนาจเปิดบันทึก*); [§6](#6-handling-a-standing-record) (*การจัดการบันทึกร่องรอย*); [บทที่สิบสอง §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*การวัดตามคำถาม 2*); [บทที่สิบสอง §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions) (*มิติข้อมูลนำเข้าสำหรับการวัด*); [บทที่สิบสอง §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles) (*บัญชีตัวบ่งชี้เส้นทาง*); [บทที่สิบสอง §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling) (*ไวยากรณ์ช่องและการปรับมาตราส่วนร่วมกัน*); [บทที่สิบสอง §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*ข้อมูลตามรัฐธรรมนูญสำหรับกำหนดแกน*); [บทที่สิบสอง §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*มาตราส่วน LEQU ตามสัดส่วนแบบรวมสำหรับทั้งสองแกน*); [บทที่สิบสาม](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*คำถาม 3*)
-- [สาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [สาระสำคัญ](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [ความเสียหาย](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -449,7 +449,7 @@ flowchart TB
   - [§5](#5-record-custody-and-opening-authority) (*การเก็บรักษาบันทึกและอำนาจเปิดบันทึก*);
   - [§6](#6-handling-a-standing-record) (*การจัดการบันทึกร่องรอย*);
   - [บทที่สิบสอง §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*คำถาม 2*)
-- อ่านร่วมกับ: [CF-15.415 §8 อำนาจเกี่ยวกับข้อมูลจำกัดการเปิดเผย](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*จุดเริ่มต้นสำหรับข้อพิพาทเรื่องข้อจำกัดการเปิดเผยที่ระบุไว้ตาม [§4.1](#41-minimum-record-contents)*)
+- อ่านร่วมกับ: [CF-15.415 §8 อำนาจเกี่ยวกับข้อมูลจำกัดการเปิดเผย](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*จุดเริ่มต้นสำหรับข้อพิพาทเรื่องข้อจำกัดการเปิดเผยที่ระบุไว้ตาม [§4.1](#41-minimum-record-contents)*)
 
 </details>
 
@@ -941,8 +941,8 @@ flowchart TB
 - ขาของจตุรภาค: **ความรับผิดชอบ** (ผู้กระทำที่ระบุชื่อรับผิดชอบต่อทุกรายการ); **การกำกับดูแล** (ไม่มีฝ่ายใดตรวจสอบคำกล่าวอ้างของตนเอง) เป้าประสงค์หลัก: **ความเจริญงอกงาม** และ **ความต่อเนื่อง**.
 - อ่านร่วมกับ:
   - [บทที่สี่ §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*มาตรฐานหลักฐานที่ที่นั่งตรวจสอบใช้กับคำกล่าวของผู้บันทึกและฝ่ายต่าง ๆ*);
-  - [สุจริตใจ](../../definitions/truth_and_publication.md#good-faith) (*ข้อสันนิษฐานเรื่องความตรงไปตรงมา ไม่ใช่ความถูกต้อง*);
-  - [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability) และ
+  - [สุจริตใจ](../../z_subcore_definitions/truth_and_publication.md#good-faith) (*ข้อสันนิษฐานเรื่องความตรงไปตรงมา ไม่ใช่ความถูกต้อง*);
+  - [ความสามารถในการโต้แย้ง](../../z_subcore_definitions/accountability_and_redress.md#contestability) และ
   - [มาตรา XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*ข้อโต้แย้งที่ยื่นในบันทึกร่องรอยต้องถูกบันทึกและส่งต่อก่อนยื่นคำร้องใด ๆ*);
   - [บทที่สิบห้า §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*การโต้แย้งบันทึกร่องรอยเมื่อไปถึงเวที*);
   - [บทที่สิบห้า §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*ช่วงเวลาตามระดับที่การดูแลรักษาขยายไม่ได้*) และ
@@ -965,7 +965,7 @@ flowchart TB
 - **สนับสนุน โต้แย้ง เห็นพ้อง:** การสนับสนุนของผู้บันทึกก่อนหน้าไม่ตรวจสอบการมีส่วนร่วมได้ด้วยตัวเอง; การโต้แย้งของบุคคลนั้นก็ไม่หักล้างการมีส่วนร่วมได้ด้วยตัวเอง; การเห็นพ้องกับผู้เป็นประเด็นหรือผู้โต้แย้งก็ไม่ทำให้เรื่องใดเป็นที่ยุติด้วยตัวเอง
 - **การติดต่อได้:** การที่ติดต่อผู้บันทึกก่อนหน้าได้หรือไม่ได้ ไม่ทำให้บันทึกร่องรอยหยุดชะงักหรือเสร็จสมบูรณ์ หากติดต่อผู้บันทึกก่อนหน้าไม่ได้ ให้ระบุเรื่องนี้ในบันทึกร่องรอยและดำเนินการต่อโดยใช้เอกสารที่ตรวจสอบแล้วซึ่งยังมีอยู่
 - **ใครกำหนดน้ำหนัก:** การกำหนดว่าจะให้น้ำหนักคำกล่าวของผู้บันทึกเพียงใดเป็นคำถามตามบทที่สองถึงสี่สำหรับที่นั่งตรวจสอบ ไม่ใช่คำถามเรื่องการดูแลรักษา
-- **สุจริตใจและความถูกต้อง:** หากไม่มีข้อบ่งชี้เป็นอย่างอื่น ผู้มีอำนาจตรวจสอบอ่านคำกล่าวของผู้บันทึกตามที่เสนอโดยถือว่าเป็นไปตาม [สุจริตใจ](../../definitions/truth_and_publication.md#good-faith) แต่สุจริตใจเกี่ยวกับความตรงไปตรงมา ไม่ใช่ความถูกต้อง; ความถูกต้องพิสูจน์ด้วยหลักฐานสนับสนุนตาม [บทที่สี่ §5 มาตรฐานหลักฐานการปฏิบัติตามข้อกำหนด](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)
+- **สุจริตใจและความถูกต้อง:** หากไม่มีข้อบ่งชี้เป็นอย่างอื่น ผู้มีอำนาจตรวจสอบอ่านคำกล่าวของผู้บันทึกตามที่เสนอโดยถือว่าเป็นไปตาม [สุจริตใจ](../../z_subcore_definitions/truth_and_publication.md#good-faith) แต่สุจริตใจเกี่ยวกับความตรงไปตรงมา ไม่ใช่ความถูกต้อง; ความถูกต้องพิสูจน์ด้วยหลักฐานสนับสนุนตาม [บทที่สี่ §5 มาตรฐานหลักฐานการปฏิบัติตามข้อกำหนด](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)
 - **คำกล่าวที่มีหลักฐานสนับสนุน:** คำกล่าวที่สอดคล้องกับบันทึกร่วมสมัย ฉบับก่อนหน้า การตรวจสอบ หรือการยืนยันอิสระ ย่อมมีน้ำหนักเท่ากับเอกสารเหล่านั้น
 - **คำกล่าวที่อยู่ลำพัง:** คำกล่าวที่ไม่มีสิ่งอื่นสนับสนุนเป็นคำรับรอง และไม่ทำให้ภาระพิสูจน์ครบถ้วนได้ด้วยตัวเอง คำกล่าวจากผู้เรียกร้อง ผู้เป็นประเด็น ผู้โต้แย้ง หรือหน่วยงานในสายควบคุมของบุคคลเหล่านั้น ถือเป็นการรับรองตนเองเพื่อวัตถุประสงค์นี้
 - **คำกล่าวที่อธิบายการละเว้น:** หากคำกล่าวอธิบายว่า *เหตุใด* จึงคงบันทึกร่องรอยไว้ตามเดิม — เช่น ผู้บันทึกก่อนหน้าระบุว่าละเว้นรายการหนึ่งเพราะยังไม่ได้ตรวจสอบ — คำกล่าวนั้นเป็นหลักฐานแสดงสภาพของบันทึกร่องรอยในขณะนั้นและสิ่งที่ยังไม่ได้ตรวจสอบ แต่ไม่ได้ตัดสินว่าข้อเท็จจริงที่ละเว้นได้รับการตรวจสอบภายหลังแล้วหรือไม่ ที่นั่งตรวจสอบเป็นผู้ตอบคำถามนั้นโดยใช้เอกสารที่มีอยู่ในปัจจุบัน
@@ -992,8 +992,8 @@ flowchart TB
 
 ตั้งแต่วินาทีที่ได้รับข้อโต้แย้ง ให้จัดการตามเงื่อนไขต่อไปนี้:
 
-- **สถานะ ไม่ใช่การพักใช้:** [*อยู่ระหว่างการโต้แย้ง*](../../definitions/accountability_and_redress.md#under-challenge) เป็นสถานะ ไม่ใช่การพักใช้: บันทึกร่องรอยยังตรวจดูได้ ฉบับก่อนหน้ายังคงอยู่ และการอาศัยฉบับที่ถูกโต้แย้งเพื่อให้เกิดผลตามบทที่สิบสามจะหยุดชั่วคราวเฉพาะเมื่อที่นั่งพิจารณาข้อโต้แย้งหรือเวทีมีคำสั่งเช่นนั้น
-- **บันทึก กำหนดสถานะ แจ้ง และส่งต่อ:** [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability) ไม่ได้เริ่มต้นที่เวที เมื่อฝ่ายที่ได้รับผลกระทบโต้แย้งบันทึกร่องรอย ฉบับหนึ่ง หรือผลที่อ้างว่าเกิดจากบันทึกนั้น — ต่อผู้ดูแล ผู้มีอำนาจเปิดบันทึก หรือหน่วยงานใด ๆ ของสถาบัน — เมื่อได้รับแล้ว ผู้ดูแลต้อง:
+- **สถานะ ไม่ใช่การพักใช้:** [*อยู่ระหว่างการโต้แย้ง*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge) เป็นสถานะ ไม่ใช่การพักใช้: บันทึกร่องรอยยังตรวจดูได้ ฉบับก่อนหน้ายังคงอยู่ และการอาศัยฉบับที่ถูกโต้แย้งเพื่อให้เกิดผลตามบทที่สิบสามจะหยุดชั่วคราวเฉพาะเมื่อที่นั่งพิจารณาข้อโต้แย้งหรือเวทีมีคำสั่งเช่นนั้น
+- **บันทึก กำหนดสถานะ แจ้ง และส่งต่อ:** [ความสามารถในการโต้แย้ง](../../z_subcore_definitions/accountability_and_redress.md#contestability) ไม่ได้เริ่มต้นที่เวที เมื่อฝ่ายที่ได้รับผลกระทบโต้แย้งบันทึกร่องรอย ฉบับหนึ่ง หรือผลที่อ้างว่าเกิดจากบันทึกนั้น — ต่อผู้ดูแล ผู้มีอำนาจเปิดบันทึก หรือหน่วยงานใด ๆ ของสถาบัน — เมื่อได้รับแล้ว ผู้ดูแลต้อง:
   - **บันทึก:** ลงข้อโต้แย้งในบันทึกร่องรอยตามข้อ *รายการที่ระบุผู้กระทำ* ข้างต้น;
   - **กำหนดสถานะ:** กำหนดสถานะการทบทวนตาม **§4.1** เป็น *อยู่ระหว่างการโต้แย้ง*;
   - **แจ้ง:** แจ้งผู้เป็นประเด็นและผู้เรียกร้องทุกคน; และ

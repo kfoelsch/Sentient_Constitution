@@ -11,23 +11,23 @@
 
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
-- मूल न्यूनतम मान: [अनुच्छेद VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (वयस्कों की सहमति वाली व्यावसायिक यौन सेवाएँ और यौन शोषण); [CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (संवेदनशील व्यक्तिगत सेवा बाजार, सामान्य विनियमन और अनुच्छेद VII-E से संबंध) उद्धृत होने पर बचाव-रोधी मार्ग बताता है।
+- मूल न्यूनतम मान: [अनुच्छेद VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (वयस्कों की सहमति वाली व्यावसायिक यौन सेवाएँ और यौन शोषण); [CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (संवेदनशील व्यक्तिगत सेवा बाजार, सामान्य विनियमन और अनुच्छेद VII-E से संबंध) उद्धृत होने पर बचाव-रोधी मार्ग बताता है।
 - ऊपरी सिद्धांत: [अध्याय दो §3.1 निष्पक्षता](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), विशेषकर [अध्याय दो §3.1.3 निष्पक्ष व्यवहार](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3)।
 - आगे के स्रोत:
   - सिद्धांत:
     - [अनुच्छेद VI-C: भेदभाव निषेध](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - जब अंतरंग अनुमान शारीरिक अखंडता से जुड़ा हो, [अनुच्छेद VII-A: शरीर पर स्वयं का स्वामित्व](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - अंतरंग संकेत प्रक्रियाओं के साक्ष्य और अवलोकन मार्गों के लिए [अनुच्छेद XVIII-A: लेखा-परीक्षण क्षमता और अवलोकनीय साक्ष्य](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)।
-- समूह घटक: [भेदभाव निषेध, संरक्षित विशेषताएँ, गरिमा, अंतरंग संकेत नियंत्रण और अनुच्छेद VII-E की स्थिति का आश्रित समूह](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)।
+- समूह घटक: [भेदभाव निषेध, संरक्षित विशेषताएँ, गरिमा, अंतरंग संकेत नियंत्रण और अनुच्छेद VII-E की स्थिति का आश्रित समूह](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)।
 - साथ पढ़ें:
-  - [संरक्षित विशेषताएँ](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [संरक्षित विशेषताओं का प्रतिनिधि संकेत के रूप में उपयोग और असमान प्रभाव](../../../../definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [सहमति](../../../../definitions/agency_consent_expression.md#defp-s12-consent),
-  - [यौन सहमति](../../../../definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [बलप्रयोग और हेरफेर](../../../../definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [गरिमा और समान नैतिक स्थिति](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [सारभूत निष्पक्षता](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness), और
-  - [संरक्षित आंतरिक अवस्था की सीमा और प्रकार N को दरकिनार करने पर रोक](../../../../definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)।
+  - [संरक्षित विशेषताएँ](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
+  - [संरक्षित विशेषताओं का प्रतिनिधि संकेत के रूप में उपयोग और असमान प्रभाव](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [सहमति](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
+  - [यौन सहमति](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
+  - [बलप्रयोग और हेरफेर](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [गरिमा और समान नैतिक स्थिति](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [सारभूत निष्पक्षता](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), और
+  - [संरक्षित आंतरिक अवस्था की सीमा और प्रकार N को दरकिनार करने पर रोक](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)।
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **कैसे मापें और आकलन करें**
-  - **मुख्य माप:** [भागीदारी मापन परिवार](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — क्या प्रभावित संवेदनशील जीव आवाज, प्रवेश, ईमानदार विचार-विमर्श, सीखने और निजता के साथ निष्पक्ष भाग ले सकते हैं? पूछें कि आवश्यक सीमित औचित्य या पूर्वशर्तों के बिना निम्न हो रहा है या नहीं:
+  - **मुख्य माप:** [भागीदारी मापन परिवार](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — क्या प्रभावित संवेदनशील जीव आवाज, प्रवेश, ईमानदार विचार-विमर्श, सीखने और निजता के साथ निष्पक्ष भाग ले सकते हैं? पूछें कि आवश्यक सीमित औचित्य या पूर्वशर्तों के बिना निम्न हो रहा है या नहीं:
     - अंतरंग मीडिया, यौन इतिहास संकेत, समान अनुमान या व्यावसायिक यौन सेवाओं की वास्तविक या अनुमानित स्थिति से प्रवेश नियंत्रित करना:
       - रोजगार;
       - आवास;
@@ -71,13 +71,13 @@
       - समान प्रवेश; या
     - “तटस्थ” नियम जो मुख्यतः अनुच्छेद VII-E द्वारा संरक्षित आचरण पर बोझ डालते हैं।
 
-    **मुख्य आकलन:** अंतरंग मीडिया या यौन इतिहास संकेतों को खंगालने, अनुक्रमित करने, अनुमान लगाने या अंक देने वाली प्रक्रियाओं को, रोजगार, स्थिति, प्रतिष्ठा या समान नियंत्रण में उपयोग सहित, भेदभाव और सूचना के दुरुपयोग से हानि के उच्च जोखिम वाले उपयोग मानें। [आवश्यकता](../../../../definitions/harm_and_proportionality.md#defa-i6-necessity) और [आनुपातिकता](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) के अनुसार सीमित औचित्य जरूरी है। प्रक्रियाएँ इनके अनुरूप रहें:
+    **मुख्य आकलन:** अंतरंग मीडिया या यौन इतिहास संकेतों को खंगालने, अनुक्रमित करने, अनुमान लगाने या अंक देने वाली प्रक्रियाओं को, रोजगार, स्थिति, प्रतिष्ठा या समान नियंत्रण में उपयोग सहित, भेदभाव और सूचना के दुरुपयोग से हानि के उच्च जोखिम वाले उपयोग मानें। [आवश्यकता](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) और [आनुपातिकता](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) के अनुसार सीमित औचित्य जरूरी है। प्रक्रियाएँ इनके अनुरूप रहें:
     - अनुच्छेद VII-A (शरीर पर स्वयं का स्वामित्व);
     - अनुच्छेद XVIII-A (लेखा-परीक्षण क्षमता और अवलोकनीय साक्ष्य);
-    - [उपखंड 4-A — डेटा प्रकार](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) और [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (सूचना प्रकार और व्यवहार);
-    - [गरिमा और समान नैतिक स्थिति](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [आपत्ति की संभावना](../../../../definitions/accountability_and_redress.md#defa-s17-contestability);
-    - [पारदर्शिता](../../../../definitions/transparency_and_audit.md#defo17-transparency); और
+    - [उपखंड 4-A — डेटा प्रकार](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) और [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (सूचना प्रकार और व्यवहार);
+    - [गरिमा और समान नैतिक स्थिति](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+    - [आपत्ति की संभावना](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability);
+    - [पारदर्शिता](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency); और
     - अनुच्छेद VI-C (भेदभाव निषेध)।
 
     अनुच्छेद VII-E के दायरे में व्यावसायिक यौन सेवा कार्य की वास्तविक या अनुमानित स्थिति जब निम्न तक प्रवेश निर्धारित करे, विशेष सावधानी रखें:
@@ -95,7 +95,7 @@
     - दलाली; या
     - स्वतंत्र हानि।
 
-    इन जोखिमों को अनुच्छेद के बचाव-रोधी नियमों और [CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (संवेदनशील व्यक्तिगत सेवा बाजार, सामान्य विनियमन और अनुच्छेद VII-E से संबंध) के अंतर्गत पढ़ें।
+    इन जोखिमों को अनुच्छेद के बचाव-रोधी नियमों और [CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (संवेदनशील व्यक्तिगत सेवा बाजार, सामान्य विनियमन और अनुच्छेद VII-E से संबंध) के अंतर्गत पढ़ें।
 
     विशेष रूप से देखें:
     - लाइसेंस;

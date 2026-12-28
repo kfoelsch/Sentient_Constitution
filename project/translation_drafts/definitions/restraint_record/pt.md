@@ -1,6 +1,6 @@
 # Def.C-I45 Registro de deveres de contenção
 
-AI-assisted, unreviewed translation draft. Source: [adoption_and_transition](../../../../definitions/adoption_and_transition.md). Signed baseline: 0d0246bffe.
+AI-assisted, unreviewed translation draft. Source: [adoption_and_transition](../../../../z_subcore_definitions/adoption_and_transition.md). Signed baseline: 0d0246bffe.
 
 ### Def.C-I45 Registro de deveres de contenção
 
@@ -11,10 +11,10 @@ AI-assisted, unreviewed translation draft. Source: [adoption_and_transition](../
 - Antecedentes: [Artigo XXXIII-B](../../../../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness).
 - Componente do grupo: nenhum.
 - Ler com:
-  - [Registro de transição de adoção](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [Relato protegido (denúncia)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-  - [Registro de caso do Fórum](../../../../definitions/forums_and_routing.md#defa25-forum-case-record).
-- Distinção: Um Registro de deveres de contenção não é um [Registro de situação](../../../../definitions/standing.md#defa312-standing-record), aberto apenas com fatos verificados. Também não registra a detenção ou o confinamento de um ser senciente, regidos por [Artigo XXIX-C](../../../../core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment).
+  - [Registro de transição de adoção](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [Relato protegido (denúncia)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
+  - [Registro de caso do Fórum](../../../../z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record).
+- Distinção: Um Registro de deveres de contenção não é um [Registro de situação](../../../../z_subcore_definitions/standing.md#defa312-standing-record), aberto apenas com fatos verificados. Também não registra a detenção ou o confinamento de um ser senciente, regidos por [Artigo XXIX-C](../../../../core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment).
 
 </details>
 
@@ -24,18 +24,18 @@ AI-assisted, unreviewed translation draft. Source: [adoption_and_transition](../
 
 - **O que é**
   - **Dentro do escopo:**
-    - **Abrange:** Registro oficial de uma queixa feita durante uma [Transição de adoção](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition), antes de estar pronto o Fórum do âmbito de exigibilidade, alegando violação de um dever de contenção do [Subnúcleo 4-G §12.2 Aplicação provisória dos deveres de contenção](../../../../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness). Guarda data e assunto, dever e âmbito de exigibilidade, medidas tomadas no intervalo e resultado.
+    - **Abrange:** Registro oficial de uma queixa feita durante uma [Transição de adoção](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition), antes de estar pronto o Fórum do âmbito de exigibilidade, alegando violação de um dever de contenção do [Subnúcleo 4-G §12.2 Aplicação provisória dos deveres de contenção](../../../../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness). Guarda data e assunto, dever e âmbito de exigibilidade, medidas tomadas no intervalo e resultado.
     - **Regra:** Manter um registro por queixa, desde o recebimento até a decisão.
     - **Não é defesa:** A falta de Fórum pronto não justifica recusar, encerrar ou omitir uma queixa.
   - **Fora do escopo:**
-    - Um [Registro de situação](../../../../definitions/standing.md#defa312-standing-record) ou constatação verificada de violação, pois este registro sozinho não prova violação.
-    - Um [Registro de caso do Fórum](../../../../definitions/forums_and_routing.md#defa25-forum-case-record), aberto pelo Fórum quando assume o caso.
+    - Um [Registro de situação](../../../../z_subcore_definitions/standing.md#defa312-standing-record) ou constatação verificada de violação, pois este registro sozinho não prova violação.
+    - Um [Registro de caso do Fórum](../../../../z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record), aberto pelo Fórum quando assume o caso.
     - Uma insuficiência de dever de prestação ainda não exigível, acompanhada como lacuna no livro de realizações do piso de direitos.
-  - **Depende de:** [Transição de adoção](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+  - **Depende de:** [Transição de adoção](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition).
   - As regras de abertura, retenção e encaminhamento constam de [Subnúcleo 4-G §12.2 Aplicação provisória dos deveres de contenção](../../../../subcore_04.070_adoption_transition_architecture.md#122-interim-enforcement-of-restraint-duties); esta entrada apenas define o termo.
 
 - **Como medir e avaliar**
-  - **Medida principal:** [família de medição de Continuidade](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — seres sencientes e sistemas podem durar ecologicamente, com confiabilidade e através de falhas?
+  - **Medida principal:** [família de medição de Continuidade](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — seres sencientes e sistemas podem durar ecologicamente, com confiabilidade e através de falhas?
 
     **Avaliar se**
     1. cada queixa recebida tem registro e a contagem coincide;

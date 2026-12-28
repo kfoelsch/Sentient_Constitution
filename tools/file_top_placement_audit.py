@@ -6,6 +6,8 @@ Rule: NAV-PLACEMENT-01 in tools/architecture/rule_registry.json.
 
 from __future__ import annotations
 
+from corpus_paths import ADOPTED_IMPLEMENTATION_SUBDIRS, DEFINITIONS_DIR, numbered_subcore_paths
+
 import argparse
 import re
 import sys
@@ -25,20 +27,10 @@ QUICK_ORIENTATION_VISIBLE = re.compile(r"^\*\*Quick orientation\*\*")
 APPLICATION_BASELINE = re.compile(r"^\*\*Application baseline\.\*\*")
 
 CORE_GLOB = "core_*.md"
-REGISTRY_GLOBS = (
-    "corpus_joint_structure/*_00_registry_and_reading_rules.md",
-    "corpus_systems/*_00_registry_and_reading_rules.md",
-    "corpus_institutions/*_00_registry_and_reading_rules.md",
-    "corpus_forum/*_00_registry_and_reading_rules.md",
-)
+REGISTRY_GLOBS = tuple(f"{folder}/*_00_registry_and_reading_rules.md" for folder in ADOPTED_IMPLEMENTATION_SUBDIRS)
 # There are no live redirect stubs in the normalized CJS family.
 PLACEMENT_EXEMPT: set[str] = set()
-ADOPTED_IMPLEMENTATION_GLOBS = (
-    "corpus_joint_structure/*.md",
-    "corpus_systems/*.md",
-    "corpus_institutions/*.md",
-    "corpus_forum/*.md",
-)
+ADOPTED_IMPLEMENTATION_GLOBS = tuple(f"{folder}/*.md" for folder in ADOPTED_IMPLEMENTATION_SUBDIRS)
 
 
 def parse_args() -> argparse.Namespace:
@@ -212,7 +204,7 @@ def main() -> int:
     root = args.root.resolve()
     all_findings: list[str] = []
 
-    for path in sorted(p for pat in (CORE_GLOB, "subcore_*.md", "definitions/*.md") for p in root.glob(pat)):
+    for path in sorted([*root.glob(CORE_GLOB), *numbered_subcore_paths(root), *(root / DEFINITIONS_DIR).glob("*.md")]):
         if path.is_file():
             all_findings.extend(audit_core(path, root))
 

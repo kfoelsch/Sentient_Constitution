@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-G**. It was added on 2026-12-12.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-G**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover); [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
-> **Read with:** [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*).
+> **Read with:** [Subcore 7-M Public Backup Office](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*).
 > **Downstream:** adopted implementation text that sets the handover line forms, the standing agreement templates, the handover package checklist, and the cost schedules.
 
 </details>
@@ -35,7 +35,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 
 - [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) says what follows a missed window, including that the work moves to another body at the late body's cost. This file says how that work moves, automatically and without an order.
 - [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This file governs the case files, costs, and return around that succession.
-- The Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) keeps general reserve capacity and is a step in every handover line.
+- The Public Backup Office ([Subcore 7-M](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) keeps general reserve capacity and is a step in every handover line.
 
 **Subcore scope:** This file covers:
 
@@ -58,7 +58,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 - whether a body is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
 - the powers of an emergency panel, which [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) sets.
 
-**Funding cycle:** every clock in this file counted in funding cycles uses the one-year [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) of [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
+**Funding cycle:** every clock in this file counted in funding cycles uses the one-year [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) of [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 <a id="2-why-public-function-handover-exists"></a>
 ### 2. Why Public Function Handover Exists
@@ -80,9 +80,9 @@ This Constitution gives many institutions windows to act and says that a missed 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
 - Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
@@ -112,7 +112,7 @@ Each public institution publishes a **handover line** for each function it holds
 Each handover line lists, in order, who receives the work:
 
 1. **Its own reserve:** its substitutes and its emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and for a forum, the emergency succession of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession);
-2. **The Public Backup Office:** the office of [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), lending cross-trained staff or taking on the work within its limits;
+2. **The Public Backup Office:** the office of [Subcore 7-M Public Backup Office](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), lending cross-trained staff or taking on the work within its limits;
 3. **A body of the same kind at the same adopter:** where one exists and is outside the chain in question; and
 4. **A body of the same kind at another adopter:** under a standing handover agreement.
 
@@ -131,7 +131,7 @@ An agreement between institutions, including institutions of different adopters,
 
 Handover lines must be tested regularly, kept current, and adapted for small adopters:
 
-- **Tested:** each institution tests its handover line with the receivers named in it at least once in each funding cycle, with the help of the Public Backup Office, and publishes the results. A forum tests it in the exercises of [CF-15.450 §10 Exercises and Testing](corpus_forum/cf_15.450_forum_continuity.md#cf-15450-10-exercises-and-testing).
+- **Tested:** each institution tests its handover line with the receivers named in it at least once in each funding cycle, with the help of the Public Backup Office, and publishes the results. A forum tests it in the exercises of [CF-15.450 §10 Exercises and Testing](z_corpus_forum/cf_15.450_forum_continuity.md#cf-15450-10-exercises-and-testing).
 - **Kept current:** a line that names a body that no longer exists, has no capacity, or has not been tested is a breakdown to be repaired within the institution's class repair window.
 - **Small adopters:** an adopter too small to have a second body of the same kind leaves out step 3, and its line runs from step 2 to step 4.
 
@@ -159,14 +159,14 @@ Every public institution this subcore covers publishes its capacity figures, cap
 A handover starts automatically, by rule, where the institution:
 
 - **Misses a window:** a window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) passes without the work done;
-- **Is over capacity:** it passes its published [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and neither its own reserve nor staff lent under [§4.2 Backup Office Help First](#42-backup-office-help-first) can restore its capacity in time;
+- **Is over capacity:** it passes its published [capacity threshold](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and neither its own reserve nor staff lent under [§4.2 Backup Office Help First](#42-backup-office-help-first) can restore its capacity in time;
 - **Cannot act fairly:** recusal, conflict, or credibly alleged capture leaves no one in the institution who may act on the matter; or
 - **Stops:** it is dissolved, suspended, or loses its adopter, through withdrawal or exit from a federation, before its work is done.
 
 <a id="42-backup-office-help-first"></a>
 #### 4.2 Backup Office Help First
 
-Before any trigger is met, the Public Backup Office acts on its standing view of every public institution's staffing under [Subcore 7-M §6.2 Watching Staffing](subcore_07.130_public_backup_office.md#62-watching-staffing). When an institution's figures cross a published alert threshold, the office lends it members of its reserve corps at once, without waiting to be asked, so that the work stays where it is.
+Before any trigger is met, the Public Backup Office acts on its standing view of every public institution's staffing under [Subcore 7-M §6.2 Watching Staffing](z_subcore_offices/subcore_07.130_public_backup_office.md#62-watching-staffing). When an institution's figures cross a published alert threshold, the office lends it members of its reserve corps at once, without waiting to be asked, so that the work stays where it is.
 
 Lent members work inside the institution under its rules, take no direction from the office, and fill a decision seat only by that institution's own draw. A handover starts only where this help cannot keep the institution within its capacity, or where the trigger is one that lent staff cannot remove, such as a conflict or the institution stopping.
 
@@ -188,7 +188,7 @@ Automatic transfer follows these rules:
 The capacity rules that [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) sets for forums apply to every handover line:
 
 - **Measured capacity:** a receiver has capacity only if it would stay below its published backlog threshold after taking the matter and the rest of the overflow headed to it. Receivers that share a staff pool, reserve, or funding source are counted as one, so that overload does not cascade.
-- **Verified figures:** figures that skip a receiver, or that start or end a capacity emergency, count once the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) has verified them.
+- **Verified figures:** figures that skip a receiver, or that start or end a capacity emergency, count once the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) has verified them.
 - **Declared before it spreads:** where the overflow would push two or more receivers over their thresholds, the capacity emergency under [§4.5 When No Receiver Has Capacity](#45-when-no-receiver-has-capacity) starts at once.
 - **Not an excuse:** overload does not excuse a missed window unless the institution reported it, and asked for help, before the window ended.
 
@@ -288,7 +288,7 @@ The institution whose function it is bears the cost of the handover, as [Chapter
 Payment amounts and timing follow three rules:
 
 - **A published rate:** the cost schedule in the standing handover agreement, or, where none applies, the receiving body's documented cost.
-- **Verified:** a disputed cost is verified by the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
+- **Verified:** a disputed cost is verified by the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 - **On time:** payment is due within the handover payment window (by default, thirty days) after each invoice.
 
 <a id="72-protecting-the-receiving-body"></a>
@@ -366,7 +366,7 @@ The receiving body hands back a return package with the same contents as §5 (*T
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2); [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
-- Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
+- Read with: [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
 
@@ -392,7 +392,7 @@ The Public Backup Office publishes key performance indicators for the handovers 
 - **How it is read:**
   - **Method:** the Public Backup Office publishes the statistical method, including the control limits it uses, the signals it treats as special causes, and the confidence a finding needs. Every finding under this section states that confidence.
   - **Thin data:** until an institution has enough data of its own for a finding at that confidence, its figures are read against comparable institutions at the same adopter or under standing agreements. Where neither gives enough data, the count rule in §10.3 (*When Handovers Are Chronic*) applies.
-  - **Verified:** the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the method and the figures, and no institution adjusts its own figures.
+  - **Verified:** the Public Audit Office ([Subcore 7-G](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies the method and the figures, and no institution adjusts its own figures.
 
 <a id="102-reading-the-measures"></a>
 #### 10.2 Reading the Measures
@@ -435,7 +435,7 @@ Handovers of a function are **chronic** when any of these holds:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover) (19.000 §8).
-- Read with: [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office).
+- Read with: [Subcore 7-M Public Backup Office](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office).
 
 </details>
 

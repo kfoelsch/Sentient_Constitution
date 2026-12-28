@@ -21,7 +21,7 @@
 - 上流：[憲法上の四原則](core_00_preamble.md#constitutional-tetrad)、特に**監督**と**説明責任**；[重要な利害](core_00_preamble.md#material-stake)；[第一章 §17.1 共有スチュワードシップ基準](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard)；[第一章 §18 スチュワードシップ規律下の統治](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)；[第XVI条](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)（*監査、透明性、独立検証*）。
 - 小節：[§1](#1-purpose-scope-and-owner-boundary)；[§2](#2-four-seat-constitutional-requirement)；[§3](#3-independence-conflict-and-control-lines)；[§4](#4-wrong-seat-routing)；[§5](#5-published-placement-vacancy-and-substitution)；[§6](#6-proportional-scaling-and-merged-hosting)；[§7](#7-emergency-and-urgent-action)；[§8](#8-act-records-and-attributable-handoffs)；[§9](#9-relationship-to-later-processes)。
 - 下流：[第八章](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification)；[第九章](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)；[第十二章](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction)；[第十三章](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)；上記の指定実施文書。
-- 併読：[第一章 §19.3 不整合の検出](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection)（*複数主体による検出と審査*）；[帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action)；[帰属の完全性](../../definitions/accountability_and_redress.md#attribution-integrity)；[監査可能性](definitions/transparency_and_audit.md#auditability)；[異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)；[比例性](../../definitions/harm_and_proportionality.md#proportionality)。
+- 併読：[第一章 §19.3 不整合の検出](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection)（*複数主体による検出と審査*）；[帰属可能な行為](../../z_subcore_definitions/accountability_and_redress.md#attributable-action)；[帰属の完全性](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity)；[監査可能性](definitions/transparency_and_audit.md#auditability)；[異議申立て可能性](../../z_subcore_definitions/accountability_and_redress.md#contestability)；[比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)。
 
 </details>
 
@@ -43,7 +43,7 @@
 
 <br>
 
-*平易に言えば：憲法上のプロセス、または既に認可されたシステム、制度、限定された意思決定領域内のステークホルダー水準の決定を信頼するには、その内部の職務を分離しなければならない。この最低基準は[憲法契約層](definitions/corpus_and_authority.md#constitutional-contract-layer)と[ステークホルダーのシステム参加](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)の双方に適用される。結果を求める感知者、役職、AIシステム、ステークホルダー組織または代理人は、独立しているとされる確認を自ら行い、その公式記録を管理し、またはその確認への異議を決定してはならない。*
+*平易に言えば：憲法上のプロセス、または既に認可されたシステム、制度、限定された意思決定領域内のステークホルダー水準の決定を信頼するには、その内部の職務を分離しなければならない。この最低基準は[憲法契約層](definitions/corpus_and_authority.md#constitutional-contract-layer)と[ステークホルダーのシステム参加](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight)の双方に適用される。結果を求める感知者、役職、AIシステム、ステークホルダー組織または代理人は、独立しているとされる確認を自ら行い、その公式記録を管理し、またはその確認への異議を決定してはならない。*
 
 本章は、第五章が定義する[重大な拘束力を持つ行為](../../core_05.035_band_accountability.md#materially-binding-act)のすべてに適用される。これには次が含まれる：
 
@@ -165,7 +165,7 @@ flowchart TB
 
 - 上流：[§2](#2-four-seat-constitutional-requirement)；[権限に応じた説明責任](core_01_c_stewardship_capacity_principles.md#181-governance-as-authorized-structure)；[第XXIV条](core_06_rights_part_d.md)（*憲法解釈、審査および乗っ取り防止の保護策*）。
 - 後続規定：[§4](#4-wrong-seat-routing)；[§5](#5-published-placement-vacancy-and-substitution)；[§8](#8-act-records-and-attributable-handoffs)；第九章の認証構成要素の役割；第十一章の記録保管；第十五章フォーラムにおける自己判断防止。
-- 併せて読む：[実質的支配線](../../core_05.035_band_accountability.md#material-control-line)；運用上の利益相反と自己判断防止の保護については[CI-8.210](../../corpus_institutions/ci_08.210_conflict_integrity_anti_capture_anti_corruption.md#ci-8210-conflict-integrity-anti-capture-and-anti-corruption)（*利益相反の完全性、取り込み防止、腐敗防止*）および[CF-15.425](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)（*完全性保護、取り込み防止運用、自己判断防止支援*）。
+- 併せて読む：[実質的支配線](../../core_05.035_band_accountability.md#material-control-line)；運用上の利益相反と自己判断防止の保護については[CI-8.210](../../corpus_institutions/ci_08.210_conflict_integrity_anti_capture_anti_corruption.md#ci-8210-conflict-integrity-anti-capture-and-anti-corruption)（*利益相反の完全性、取り込み防止、腐敗防止*）および[CF-15.425](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)（*完全性保護、取り込み防止運用、自己判断防止支援*）。
 
 </details>
 
@@ -244,7 +244,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
-- 上流：[§2](#2-four-seat-constitutional-requirement)；[重要な利害](core_00_preamble.md#material-stake)；[必要性](../../definitions/harm_and_proportionality.md#necessity)；[比例性](../../definitions/harm_and_proportionality.md#proportionality)。
+- 上流：[§2](#2-four-seat-constitutional-requirement)；[重要な利害](core_00_preamble.md#material-stake)；[必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity)；[比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)。
 - 後続規定：[第十一章 §5.9](../../core_11.000_standing_assessment.md#59-informal-and-small-scope-records)（11.000 §5.9）；[CJS-20.110 §4](../../corpus_joint_structure/cjs_20.110_specific_joint_interlocks.md#cjs-20110-4-class-scaled-lane-staffing-and-competency-redundancy)（*クラスに応じたレーン配置と能力の冗長性*）；[CI-8.205 §2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes)（*機能分離レーン*）。
 - 併読：[回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden)および第一章[§3.3 尊厳を損なわないプロセス](core_01_a_values_principles.md#33-anti-degrading-process)。
 
@@ -314,7 +314,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">トレース</span></strong></summary>
 
-- 上流：[§2](#2-four-seat-constitutional-requirement)から[§7](#7-emergency-and-urgent-action)まで；[重大な拘束力を持つ行為の記録](../../core_05.035_band_accountability.md#materially-binding-act-record)；[帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action)；[帰属の完全性](../../definitions/accountability_and_redress.md#attribution-integrity)。
+- 上流：[§2](#2-four-seat-constitutional-requirement)から[§7](#7-emergency-and-urgent-action)まで；[重大な拘束力を持つ行為の記録](../../core_05.035_band_accountability.md#materially-binding-act-record)；[帰属可能な行為](../../z_subcore_definitions/accountability_and_redress.md#attributable-action)；[帰属の完全性](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity)。
 - 後続規定：[CS-16.305 §10 検査可能で帰属可能な行為](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action)；[CI-16.205 §6 共有席ルール](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules)；§8が規律するすべてのプロセス記録；[`materially_binding_act_record.schema.json`](../../implementation/schemas/materially_binding_act_record.schema.json)（*機械検査可能な基本様式。プロセス支援であり第二の定義ではない*）。
 - 併読：[§4 誤った席への回付](#4-wrong-seat-routing)および[第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)。
 

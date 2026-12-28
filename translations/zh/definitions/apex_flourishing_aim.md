@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">在文本库中的位置（非操作性）：文件结构与阅读规则</span></strong></summary>
 
-> 本文件是[英语第五章繁盛宪法宗旨](../../../definitions/apex_flourishing_aim.md)的**读者语言试点**。**不是**感知者宪法的约束性部分。**不是**第二部宪法。**不是**发送版。**钉住** `SC-Corpus-2026.08.09`。若本译文与英语原文看似不一致，以编号文件 [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md) 为准。阅读顺序与版本元数据保存在 [README.md](../../../README.md)。方法与用语表：[translations/zh/README.md](../README.md)。
+> 本文件是[英语第五章繁盛宪法宗旨](../../../z_subcore_definitions/apex_flourishing_aim.md)的**读者语言试点**。**不是**感知者宪法的约束性部分。**不是**第二部宪法。**不是**发送版。**钉住** `SC-Corpus-2026.08.09`。若本译文与英语原文看似不一致，以编号文件 [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md) 为准。阅读顺序与版本元数据保存在 [README.md](../../../README.md)。方法与用语表：[translations/zh/README.md](../README.md)。
 >
 > **上一篇（本语种）：** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - 上游：[第五章指南针](../core_05__definitions_home.md#第五章指南针与定义地图)；[两项宪法宗旨](../core_00_preamble.md#two-constitutional-aims)；原则层释义在[序言 §1](../core_00_preamble.md#flourishing)。
 - 下游：原则：[§2 基础目标：福祉](../core_01_a_values_principles.md)；[§3 不可妥协的原则约束：安全与真理](../core_01_a_values_principles.md)；[§4 系统稳定使能者：信任（协调完整性）](../core_01_a_values_principles.md)；[§11.1.5 宪法结果主张纪律](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline)；[宪法宗旨分解](apex_flourishing_aim.md#flourishing-aim-decomposition)；按[第五章指南针](../core_05__definitions_home.md#第五章指南针与定义地图)以**繁盛**为首要宗旨的四元带文件。
-- 一并阅读：[福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真理（宪法约束）](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)、[可信](../../../core_05.040_band_continuity.md#trustworthiness)、[有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency)、[替代指标偏离](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)、[系统俘获](../../../core_05.040_band_continuity.md#system-capture)、[延续（宪法宗旨）](apex_continuity_aim.md#continuity-aim-constitutional)（成对宗旨 — 任何一项都不得以牺牲另一项为代价来追求）、按[实质利害](../core_00_preamble.md#material-stake)缩放的[宪法四元](../core_00_preamble.md#constitutional-tetrad)（本宗旨的正当性框架 — 不是第五个构成项），以及繁盛测量族。
+- 一并阅读：[福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真理（宪法约束）](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)、[可信](../../../core_05.040_band_continuity.md#trustworthiness)、[有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)、[替代指标偏离](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)、[系统俘获](../../../core_05.040_band_continuity.md#system-capture)、[延续（宪法宗旨）](apex_continuity_aim.md#continuity-aim-constitutional)（成对宗旨 — 任何一项都不得以牺牲另一项为代价来追求）、按[实质利害](../core_00_preamble.md#material-stake)缩放的[宪法四元](../core_00_preamble.md#constitutional-tetrad)（本宗旨的正当性框架 — 不是第五个构成项），以及繁盛测量族。
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: 保护并改善感知者福祉 — 本条目所点名的宪法宗旨。
   - **范围内：** 用[宪法宗旨分解](apex_flourishing_aim.md#flourishing-aim-decomposition)所列繁盛构件与测量族来对照本宗旨判断系统。
   - **依赖于：** [序言 §1](../core_00_preamble.md#flourishing)中点名的构件。每一用语的详细范围与如何测量规则住在其自身定义上；从[宪法宗旨分解](apex_flourishing_aim.md#flourishing-aim-decomposition)开始：
-    - [真理（宪法约束）](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)；
+    - [真理（宪法约束）](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)；
     - [安全（约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)；
     - [可信](../../../core_05.040_band_continuity.md#trustworthiness)；与
-    - [有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency)。
+    - [有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)。
   - 范围外：由带文件与 CJS 主责的叶定义细节、测量层级与实施机制。
 <a id="flourishing-constitutional-m"></a>
 - M: 如何判断感知者福祉是否真正得到保护与改善。本行只指向那些测量；如何测量的规则坐落在每一项被链接的定义上。
@@ -71,10 +71,10 @@
 
 **构成项**（在[序言 §1](../core_00_preamble.md#flourishing)中点名）— 定义家园与联合调用簇：
 
-- **真理** — [真理（宪法约束）](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)；[Def.O2 *真理与认识完整性*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **真理** — [真理（宪法约束）](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)；[Def.O2 *真理与认识完整性*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **安全** — [安全（约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)；[*韧性、安全、可逆性、自愈、级联失败、生存风险、环境先决条件与福祉*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **可信** — [可信](../../../core_05.040_band_continuity.md#trustworthiness)；[Def.C4 *信任与可信*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **有意义的能动性** — [有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency)；[Def.P3 *自决、有意义的能动性、表达、教育能动性与意志完整性*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **有意义的能动性** — [有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)；[Def.P3 *自决、有意义的能动性、表达、教育能动性与意志完整性*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **其他以繁盛为主责的簇**（在其准入范围适用时使用；未在上文列为构成项家园）：
 
@@ -82,10 +82,10 @@
 - [Def.P2 *约束性受影响方选择*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *集体伤害边界、伤害，以及骚扰与欺凌*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *评议所族系与争议路由*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *透明、可审计性与核验*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *透明、可审计性与核验*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *轨迹状态、贡献与违规*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *隐私（信息）*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *文本库与权威栈*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *文本库与权威栈*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@
 
 *用直白的话说：这些问题问感知者是否真正在福祉、安全与能动性上得到支撑 — 不是替代指标上的参与或吞吐。这是繁盛测量族的第五章家园；序言 §2 保留直白的类别问题，族表与定义路由住在此处。*
 
-*实质性*（[实质性认定](../../../definitions/materiality_and_scrutiny.md#materiality)）是整合性的 — 不是单独的测量类别；它缩放本族在[实质利害](../core_00_preamble.md#material-stake)下适用的强度。
+*实质性*（[实质性认定](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)）是整合性的 — 不是单独的测量类别；它缩放本族在[实质利害](../core_00_preamble.md#material-stake)下适用的强度。
 
 | 子族 | 直白问题 | 主要宪法用途 |
 |---|---|---|
@@ -122,4 +122,4 @@
 
 **下一文件（本语言）：** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**有约束力的原文：** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**有约束力的原文：** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

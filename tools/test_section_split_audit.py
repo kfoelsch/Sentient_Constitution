@@ -100,6 +100,15 @@ class BaselineTests(unittest.TestCase):
             (root / "subcore_07.030_public_stewardship_office 2.md").write_text(section("**A:**\n\n**B:**\n"), encoding="utf-8")
             self.assertEqual(ssa.audit(root), [])
 
+    def test_binding_implementation_and_definitions_are_checked(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for rel in ("z_subcore_definitions/example.md", "z_corpus_forum/example.md"):
+                path = root / rel
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(section("**A:**\n\n- x\n\n**B:**\n\n- y\n"), encoding="utf-8")
+            self.assertEqual(len(ssa.audit(root)), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

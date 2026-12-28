@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_accountability_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_accountability_leg.md)
 
 <a id="accountability"></a>
 <a id="chapter-five-definitions-accountability-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रहस्थान (असंक्रियात्मक): फाइल रचना आणि वाचन नियम</span></strong></summary>
 
-> ही फाइल [इंग्रजी अध्याय पाच, उत्तरदायित्व चतुष्क पाया](../../../definitions/apex_accountability_leg.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_accountability_leg.md`](../../../definitions/apex_accountability_leg.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
+> ही फाइल [इंग्रजी अध्याय पाच, उत्तरदायित्व चतुष्क पाया](../../../z_subcore_definitions/apex_accountability_leg.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_accountability_leg.md`](../../../z_subcore_definitions/apex_accountability_leg.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
 >
 > **मागील (या भाषेत):** [core_05__definitions_home.md](../core_05__definitions_home.md)
 >
@@ -25,7 +25,7 @@
 - वरून: [अध्याय पाच दिशा-सूचक](../core_05__definitions_home.md#अधयय-पच-दश-सचक-आण-वयखय-नकश); [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) (उत्तरदायित्व पाया; [भौतिक दाव](../core_00_preamble.md#material-stake) प्रमाणन); [दोन संवैधानिक उद्दिष्टे](../core_00_preamble.md#two-constitutional-aims); प्राथमिक उद्दिष्ट [समुन्नती](../core_00_preamble.md#flourishing).
 - पुढे: तत्त्वे: [§10 उत्तरदायी-व्यवस्थापन शिस्तीखालील शासन](../core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [अध्याय एक §11.6 उत्तराधिकारी जबाबदारी आणि औपचारिक-संरचना पलायन-निरोध](../core_01_c_stewardship_capacity_principles.md); [चतुष्क पाया विघटन](apex_accountability_leg.md#accountability-tetrad-leg-decomposition); उत्तरदायित्व पट्ट्यातील पान-व्याख्या [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band) मध्ये.
 - भगिनी चतुष्क पाया: [समयबद्धता](apex_timeliness_leg.md#timeliness-constitutional).
-- सोबत वाचा: [उत्तरदायित्व, आव्हानयोग्यता, न्यायनिर्णय आणि विवाद निराकरण, सामूहिक उत्तरदायित्व अपयश आणि फोर्स मॅज्यर समूह](../core_05__definitions_home.md#integrative-band), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [लेखापरीक्षण-योग्यता](../../../definitions/transparency_and_audit.md#auditability), [आरोपयोग्य कृती](../../../definitions/accountability_and_redress.md#attributable-action), [आरोपण सचोटी](../../../definitions/accountability_and_redress.md#attribution-integrity), [अध्याय एक §11.6](../core_01_c_stewardship_capacity_principles.md), [अध्याय तीन §2.1.1 औपचारिक लेबल आणि प्रतिनिधित्व खेळ](../core_03_definition_integrity.md#211-औपचरक-लबल-आण-परतनधतव-खळ), आणि [अध्याय नऊ §9.1](../../../core_11.000_standing_integration.md#91-remediation-capacity-and-funding) / [§9.4](../../../core_11.000_standing_integration.md#94-anti-evasion-and-look-through-authority).
+- सोबत वाचा: [उत्तरदायित्व, आव्हानयोग्यता, न्यायनिर्णय आणि विवाद निराकरण, सामूहिक उत्तरदायित्व अपयश आणि फोर्स मॅज्यर समूह](../core_05__definitions_home.md#integrative-band), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [लेखापरीक्षण-योग्यता](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [आरोपयोग्य कृती](../../../z_subcore_definitions/accountability_and_redress.md#attributable-action), [आरोपण सचोटी](../../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity), [अध्याय एक §11.6](../core_01_c_stewardship_capacity_principles.md), [अध्याय तीन §2.1.1 औपचारिक लेबल आणि प्रतिनिधित्व खेळ](../core_03_definition_integrity.md#211-औपचरक-लबल-आण-परतनधतव-खळ), आणि [अध्याय नऊ §9.1](../../../core_11.000_standing_integration.md#91-remediation-capacity-and-funding) / [§9.4](../../../core_11.000_standing_integration.md#94-anti-evasion-and-look-through-authority).
 
 </details>
 
@@ -36,8 +36,8 @@
 *सोप्या भाषेत: कर्त्यांना उत्तरदायी ठेवा — आरोपण, अभिलेख आणि खरा उपाय कामाला हवा, फक्त कागदावरील विधी नाही.*
 
 - O: कर्त्यांना उत्तरदायी ठेवणे — या नोंदीने नाव दिलेला चतुष्क पाया.
-  - **व्याप्तीत:** भौतिक निर्णय, अपयशे आणि वर्तन ओळखता येणाऱ्या कर्त्यांना, भूमिकांना, किंवा प्रणाली घटकांना आरोपित करता येतात, ज्यांच्याकडून समीक्षा, [उपचार](../../../definitions/accountability_and_redress.md#redress-and-remediation), किंवा प्रभावाशी प्रमाणबद्ध सुधार यांद्वारे उत्तर मागता येते.
-  - **अवलंबून:** [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [लेखापरीक्षण-योग्यता](../../../definitions/transparency_and_audit.md#auditability), [आरोपयोग्य कृती](../../../definitions/accountability_and_redress.md#attributable-action), [आरोपण सचोटी](../../../definitions/accountability_and_redress.md#attribution-integrity) आणि [उपचार आणि दुरुस्ती](../../../definitions/accountability_and_redress.md#redress-and-remediation) — हा पाया काम करण्यासाठी हव्या त्या अटी आणि मार्ग. प्रत्येक पदाची तपशीलवार व्याप्ती आणि कसे-मापावे नियम त्याच्या स्वतःच्या व्याख्येवर राहतात; [चतुष्क पाया विघटन](apex_accountability_leg.md#accountability-tetrad-leg-decomposition) पासून सुरू करा.
+  - **व्याप्तीत:** भौतिक निर्णय, अपयशे आणि वर्तन ओळखता येणाऱ्या कर्त्यांना, भूमिकांना, किंवा प्रणाली घटकांना आरोपित करता येतात, ज्यांच्याकडून समीक्षा, [उपचार](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation), किंवा प्रभावाशी प्रमाणबद्ध सुधार यांद्वारे उत्तर मागता येते.
+  - **अवलंबून:** [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [लेखापरीक्षण-योग्यता](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [आरोपयोग्य कृती](../../../z_subcore_definitions/accountability_and_redress.md#attributable-action), [आरोपण सचोटी](../../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity) आणि [उपचार आणि दुरुस्ती](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation) — हा पाया काम करण्यासाठी हव्या त्या अटी आणि मार्ग. प्रत्येक पदाची तपशीलवार व्याप्ती आणि कसे-मापावे नियम त्याच्या स्वतःच्या व्याख्येवर राहतात; [चतुष्क पाया विघटन](apex_accountability_leg.md#accountability-tetrad-leg-decomposition) पासून सुरू करा.
   - व्याप्तीबाहेर: पान-व्याख्या तपशील, मापन स्तर, आणि पान नोंदी व CJS मालकीच्या अंमल यांत्रिकी.
 <a id="accountability-m"></a>
 - M: उत्तरदेयता व्यवहारात खरी आहे का ते कसे ओळखावे. ही ओळ फक्त मापांकडे निर्देश करते; कसे-मापावे नियम प्रत्येक जोडलेल्या व्याख्येवर बसतात. विषय नकाशा: [चतुष्क पाया विघटन](apex_accountability_leg.md#accountability-tetrad-leg-decomposition).
@@ -48,7 +48,7 @@
   - भौतिक हानी आरोपणयोग्य नाही;
   - उत्तरदायित्व भौतिक रीतीने हवे तिथे उत्तरदायित्व मार्ग अकार्यक्षम किंवा दिखाऊ आहेत;
   - शासित वर्तन खरे बदलत नसलेली लेबले किंवा विधी;
-  - आरोपण रूपाने अस्तित्वात असताना प्रभावित पक्षांकडे समीक्षा, उपचार, किंवा सुधार हाक मारण्यासाठी कार्यात्मक [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) नाही;
+  - आरोपण रूपाने अस्तित्वात असताना प्रभावित पक्षांकडे समीक्षा, उपचार, किंवा सुधार हाक मारण्यासाठी कार्यात्मक [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) नाही;
   - सत्यापित कर्तव्ये प्रापकत्व, पुनर्रचना, मालमत्ता हस्तांतरण, विघटन, किंवा तुलनायोग्य औपचारिक-संरचना बदल एकट्याने नष्ट होतात; किंवा
   - उत्तराधिकारी किंवा संपदा व्यवस्था, जिथे प्रमाणबद्ध हस्तांतरण किंवा पूर्ती व्यवहार्य होती तिथे भौतिक कर्तव्ये नेमलेली नसलेली किंवा व्यवहारात अंमलबजावणीअयोग्य ठेवतात.
 
@@ -73,7 +73,7 @@
 
 **भगिनी चतुष्क पाया:** [समयबद्धता](apex_timeliness_leg.md#timeliness-constitutional).
 
-**स्वतंत्र आणि अर्ध-स्वतंत्र पदे** [उत्तरदायित्व: स्वतंत्र पदे](../../../definitions/truth_and_publication.md#accountability-independent-terms) आणि [उत्तरदायित्व: अर्ध-स्वतंत्र पदे](../../../definitions/markets_incentives_innovation.md#accountability-semi-independent-terms) खाली राहतात.
+**स्वतंत्र आणि अर्ध-स्वतंत्र पदे** [उत्तरदायित्व: स्वतंत्र पदे](../../../z_subcore_definitions/truth_and_publication.md#accountability-independent-terms) आणि [उत्तरदायित्व: अर्ध-स्वतंत्र पदे](../../../z_subcore_definitions/markets_incentives_innovation.md#accountability-semi-independent-terms) खाली राहतात.
 
 ---
 
@@ -95,23 +95,23 @@
 
 *उत्तरदायित्व मापन कुटुंबासाठी अध्याय पाच घर. प्रस्तावना §2 आढावा तक्त्यात सोप्या-भाषेतील वर्ग-प्रश्न ठेवते; कुटुंब तक्ता, संवैधानिक वापर आणि व्याख्या मार्गनिर्देशन येथे राहतात.*
 
-*भौतिकता* ([भौतिकता निर्धारण](../../../definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
+*भौतिकता* ([भौतिकता निर्धारण](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
 
 | मापन कुटुंब | सोपा प्रश्न | मुख्य संवैधानिक वापर |
 |---|---|---|
-| प्रोत्साहन संरेखन आणि प्रतिनिधी सचोटी | बक्षीस आणि मापे खरे संवैधानिक निकाल मागतात का? | विकृत प्रोत्साहने, ताबा आणि [प्रतिनिधी-सूचक विचलन](../../../definitions/materiality_and_scrutiny.md#proxy-divergence) शोधते |
+| प्रोत्साहन संरेखन आणि प्रतिनिधी सचोटी | बक्षीस आणि मापे खरे संवैधानिक निकाल मागतात का? | विकृत प्रोत्साहने, ताबा आणि [प्रतिनिधी-सूचक विचलन](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence) शोधते |
 | बाजार रचना आणि आव्हानयोग्यता | प्रवेश, निर्गमन, सौदा आणि पर्याय खरे राहू शकतात का? | क्षमता दावे खुले बाजारावर अवलंबून असतील तिथे संकेंद्रण-निरोध आणि वर्चस्व-निरोध शिस्त लागू करते |
 
 ही मापे विचारतात की बक्षीस रचना, बाजार शक्ती आणि उत्तरदेयता [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) चा **उत्तरदायित्व** पाया व्यवहारात खरा ठेवतात का — फक्त कागदावर उपस्थित आहे का नाही.
 
 संक्रियात्मक मापन स्तर अध्याय पाच व्याख्या घरांवर राहतात:
 
-- [प्रोत्साहन संरेखन](../../../definitions/markets_incentives_innovation.md#incentive-alignment)
-- [प्रतिनिधी-सूचक विचलन](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)
-- [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability)
+- [प्रोत्साहन संरेखन](../../../z_subcore_definitions/markets_incentives_innovation.md#incentive-alignment)
+- [प्रतिनिधी-सूचक विचलन](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)
+- [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability)
 - [बाजार रचना](../../../core_05.035_band_accountability.md#market-structure)
 - [बाजार संकेंद्रण उंबरठा](../../../core_05.035_band_accountability.md#market-concentration-threshold)
-- [संरक्षित अहवाल (सूचना)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)
+- [संरक्षित अहवाल (सूचना)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)
 - [उत्तरदायित्व](apex_accountability_leg.md#accountability) (फक्त-दुवा पाया-शीर्ष रोलअप)
 
 
@@ -121,4 +121,4 @@
 
 **पुढील फाइल (या भाषेत):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 
-**बंधनकारक मूळ:** [core_05_apex_accountability_leg.md](../../../definitions/apex_accountability_leg.md)
+**बंधनकारक मूळ:** [core_05_apex_accountability_leg.md](../../../z_subcore_definitions/apex_accountability_leg.md)

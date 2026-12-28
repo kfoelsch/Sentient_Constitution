@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -13,7 +13,7 @@
 
 - మూలం: [అధ్యాయం రెండు §1 — ఉద్దేశం మరియు పాత్ర](../core_02_definition_structure.md#1-ఉదదశ-మరయ-పతర); [అధ్యాయం రెండు §2 నిర్వచన సమగ్రత అవసరం](../core_02_definition_structure.md#2-నరవచన-సమగరత-అవసర); [అధ్యాయం మూడు §2 — పరిశీలించదగిన వ్యవస్థ ప్రవర్తన నుండి అనుసరణ-కాదు](../core_03_definition_integrity.md#2-పరశలచదగన-వయవసథ-పరవరతన-నడ-అనసరణ-కద).
 - గమ్యం: [అధ్యాయం నాలుగు §§1 మరియు 4 — ప్రత్యేక అమలు మరియు భారం కేటాయింపు; అనుసరణ సాక్ష్యం ప్రమాణం](../core_04_burden_traceability_verification.md#1-పరతయక-అమల-మరయ-భర-కటయప); [అధ్యాయం ఎనిమిది — సహకారం, ఉల్లంఘన, ప్రస్థితి నమూనా](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [అనుసరణ-కాదు కనుగొనడం ప్రొఫైల్](../../../core_05.035_band_accountability.md#non-compliance-finding-profile).
-- దీనితో చదవండి: [అధ్యాయం ఒకటి §11.3 అసమతుల్యత గుర్తింపు](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) మరియు [§11.4 అసమతుల్యత సరిదిద్దు మరియు స్వాధీన స్పందన](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **రాజ్యాంగ అసమతుల్యత** బాధ్యతాయుత నిర్వహణ మరియు ప్రోత్సాహక విచలనం; అది **అనుసరణ-కాదు**కు ప్రత్యామ్నాయ లేబుల్ కాదు; [అవశిష్ట ప్రమాదం / అననుగుణత](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — తగ్గింపు తర్వాత పరిమిత అవశిష్ట ప్రమాదం; [వ్యవస్థ అనుగుణత ధృవీకరణ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — అధ్యాయం ఏడులో ధృవీకరణ వంతెన, సాధారణ అనుసరణ-కాదు తీర్పు కాదు.
+- దీనితో చదవండి: [అధ్యాయం ఒకటి §11.3 అసమతుల్యత గుర్తింపు](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) మరియు [§11.4 అసమతుల్యత సరిదిద్దు మరియు స్వాధీన స్పందన](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **రాజ్యాంగ అసమతుల్యత** బాధ్యతాయుత నిర్వహణ మరియు ప్రోత్సాహక విచలనం; అది **అనుసరణ-కాదు**కు ప్రత్యామ్నాయ లేబుల్ కాదు; [అవశిష్ట ప్రమాదం / అననుగుణత](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — తగ్గింపు తర్వాత పరిమిత అవశిష్ట ప్రమాదం; [వ్యవస్థ అనుగుణత ధృవీకరణ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — అధ్యాయం ఏడులో ధృవీకరణ వంతెన, సాధారణ అనుసరణ-కాదు తీర్పు కాదు.
 
 </details>
 
@@ -30,7 +30,7 @@
     ఒక నిర్వచనం పూర్తి అర్థం, అంచనా, లేదా వాస్తవ-ప్రపంచ అవసరాలను సంకుచితం చేసే తప్పించుకునే ప్రవర్తన [అధ్యాయం మూడు](../core_03_definition_integrity.md#అధయయ-మడ-నరవచన-సమగరత-తపపచకవడ-మరయ-అనసరణ-కద) కింద అనుసరణ-కాదుగా లెక్క. అదే క్రమశిక్షణ ఒక్క ఆకు నిర్వచనం బయట రాజ్యాంగ కర్తవ్యాలకు వర్తిస్తుంది, అధ్యాయాలు రెండు నుండి నాలుగు వ్యాఖ్యానం, సాక్ష్యం, జాడను పాలించే చోట.
   - **పరిధి బయట:**
     - బాధ్యతాయుత నిర్వహణ మరియు ప్రోత్సాహక పొరలో **రాజ్యాంగ అసమతుల్యత** (అధ్యాయం ఒకటి §11);
-    - తగ్గింపు తర్వాత పరిమిత ప్రమాద స్థితిగా [అవశిష్ట ప్రమాదం / అననుగుణత](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
+    - తగ్గింపు తర్వాత పరిమిత ప్రమాద స్థితిగా [అవశిష్ట ప్రమాదం / అననుగుణత](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
     - అధ్యాయం ఏడు కింద వ్యవస్థ అనుగుణత ధృవీకరణ స్థితి; మరియు
     - అధ్యాయం ఎనిమిది ఉల్లంఘన-అక్షం స్లాట్ లేబుల్లు (అవి ధృవీకరించిన కనుగొనడాలను వర్గీకరిస్తాయి; నిర్వచనం తీరిందో లేదో తిరిగి నిర్వచించవు).
 <a id="non-compliance-a"></a>

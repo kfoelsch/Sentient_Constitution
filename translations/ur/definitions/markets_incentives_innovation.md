@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - ساتھ پڑھیں: [پیداواری صلاحیت](../../../core_05.040_band_continuity.md#productive-capacity-constitutional)، [آئینی کارآمدگی](../../../core_05.040_band_continuity.md#constitutional-efficiency) اور [قابلِ اجتناب بوجھ](../../../core_05.040_band_continuity.md#avoidable-burden) — [باب یکم §11.1.3 ذمہ دارانہ انتظام اور آپریٹر اطلاق](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application) کے تحت جائز انعام سراغ کے لیے آئینی وارنٹ؛ جہاں کوئی مدعی صلاحیت یا کارآمدگی کے فائدے سے اختصاص جواز دے، وہ دعوے [§11.1.5 آئینی نتیجہ دعووں کا ضبط](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline) کے تحت نتائج تک سراغ رکھنے کے قابل رہنے چاہییں۔
-- براہ راست آئینی اثر والی اختراع پر، عوامی فائدہ [عمر برابر اکائی (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) سے باب ہشتم کے تحت شراکت کی وسعت کے پیمانے کے طور پر جانچا جا سکتا ہے۔
+- براہ راست آئینی اثر والی اختراع پر، عوامی فائدہ [عمر برابر اکائی (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) سے باب ہشتم کے تحت شراکت کی وسعت کے پیمانے کے طور پر جانچا جا سکتا ہے۔
 
 </details>
 
@@ -30,8 +30,8 @@
       - نظرثانی پذیر؛ اور
       - جائز ہو۔
     - انتساب اخراج نہیں؛ کوئی بھی اخراج ختم ہونے کے بعد کریڈٹ اور ماخذ کی تاریخ رہ سکتی ہے۔
-    - لاگو جہاں انعام کے ڈھانچے [بہبود](../../../core_05.040_band_continuity.md#wellbeing)، [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint)، [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی) یا [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency) کو متاثر کر سکتے ہوں۔
-  - **منحصر ہے:** [ضرورت](../../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../../definitions/harm_and_proportionality.md#proportionality) اور [نظامی تالا بندی](../../../core_05.040_band_continuity.md#systemic-lock-in) — تشکیلی حدیں۔ کوئی بھی اخراج ضرورت اور تناسب سے جائز ہونا چاہیے، اور استعمال پر قابو اس میں سخت نہیں ہونا چاہیے:
+    - لاگو جہاں انعام کے ڈھانچے [بہبود](../../../core_05.040_band_continuity.md#wellbeing)، [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint)، [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی) یا [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) کو متاثر کر سکتے ہوں۔
+  - **منحصر ہے:** [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)، [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) اور [نظامی تالا بندی](../../../core_05.040_band_continuity.md#systemic-lock-in) — تشکیلی حدیں۔ کوئی بھی اخراج ضرورت اور تناسب سے جائز ہونا چاہیے، اور استعمال پر قابو اس میں سخت نہیں ہونا چاہیے:
     - مستقل قلت؛
     - نظامی تالا بندی؛ یا
     - مرمت، باہم عمل، سیکھنے، حفاظتی کام، سچی افشا، یا نیچے کی طرف تجربے کا دباؤ۔
@@ -49,7 +49,7 @@
     **بنیادی جائزہ:** اختراع انعام کے دعوے اس ترتیب میں جانچیں:
     1. **حقیقی شراکت پہچانیں:** ترقی کا بوجھ، افشا کی کفایت، اور عوامی فائدہ جانچیں۔ انعام حقیقی شراکت اور آزاد سمجھ، آڈٹ، اور بعد کے نفاذ کے لیے کافی افشا مانگتا ہے — صرف جائز عارضی حدوں کے تابع۔
     2. **انتساب کو اخراج سے الگ کریں:** کوئی مدعی کسی اخراج کی مدت ختم ہونے کے بعد کریڈٹ، ماخذ، اور پہچان رکھ سکتا ہے۔ یہ مفادات خود مرمت، دوبارہ استعمال، مطابقت، تحقیق، تعلیم، منتقلی، یا عوامی مفاد نفاذ پر قابو جائز نہیں کرتے۔
-    3. **ضرورت اور تناسب ٹیسٹ کریں:** پوچھیں کہ اختصاص بالکل ضروری ہے یا نہیں۔ پوچھیں کہ وہی یا بڑا عوامی فائدہ کم پابندی والے انعام کے اوزار سے آ سکتا ہے۔ کوئی بھی اخراج [ضرورت](../../../definitions/harm_and_proportionality.md#necessity) اور [تناسب](../../../definitions/harm_and_proportionality.md#proportionality) کے تحت تنگ، وقت محدود، اور نظرثانی پذیر ہونا چاہیے۔
+    3. **ضرورت اور تناسب ٹیسٹ کریں:** پوچھیں کہ اختصاص بالکل ضروری ہے یا نہیں۔ پوچھیں کہ وہی یا بڑا عوامی فائدہ کم پابندی والے انعام کے اوزار سے آ سکتا ہے۔ کوئی بھی اخراج [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) اور [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) کے تحت تنگ، وقت محدود، اور نظرثانی پذیر ہونا چاہیے۔
     4. **سیاق سے پیمانہ کریں:** تجزیہ ڈھالیں:
        - نظام طبقہ؛
        - [انحصار](../../../core_05.040_band_continuity.md#dependency)؛
@@ -128,7 +128,7 @@
 - عدمِ ہم آہنگی کی دریافت: [باب یکم §11.3 عدمِ ہم آہنگی کی دریافت](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection)۔
 - فعال اصلاح اور قبضے کی بلندی: [باب یکم §11.4 عدمِ ہم آہنگی کی اصلاح اور قبضے کا جواب](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response)۔
 - جھرمٹ جزو: [محرکات کی ہم آہنگی، متبادل اشارے کی دیانت، اور مشروط تصفیہ](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- ساتھ پڑھیں: [*حکمرانی کی تعمیر، نگرانی، انحصار، عدمِ مرکزیت، ارتکاز، بازار کا ڈھانچہ، اور خروج راستے کی دیانت*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) جہاں انحصار، ارتکاز، حکمرانی شکل محرکات، یا خروج معیار تجزیہ مادی طور پر شامل ہو؛ [باب پنجم *مشروط دعویٰ، واقعہ معاہدہ بازار، اتفاق کا کھیل، اور اندرونی فائدہ*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) جہاں مشروط ڈھانچے مادی طور پر شامل ہوں؛ نظام پر قبضہ، متبادل اشاروں کا انحراف، سچائی (آئینی پابندی)، حقائق کی دیانت، اور بامعنی فاعلیت۔
+- ساتھ پڑھیں: [*حکمرانی کی تعمیر، نگرانی، انحصار، عدمِ مرکزیت، ارتکاز، بازار کا ڈھانچہ، اور خروج راستے کی دیانت*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) جہاں انحصار، ارتکاز، حکمرانی شکل محرکات، یا خروج معیار تجزیہ مادی طور پر شامل ہو؛ [باب پنجم *مشروط دعویٰ، واقعہ معاہدہ بازار، اتفاق کا کھیل، اور اندرونی فائدہ*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) جہاں مشروط ڈھانچے مادی طور پر شامل ہوں؛ نظام پر قبضہ، متبادل اشاروں کا انحراف، سچائی (آئینی پابندی)، حقائق کی دیانت، اور بامعنی فاعلیت۔
 
 </details>
 
@@ -156,10 +156,10 @@
     - [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint)؛
     - [خطرہ](../../../core_05.040_band_continuity.md#risk)؛
     - [نقصان](../../../core_05.035_band_accountability.md#harm)؛ اور
-    - [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency)۔
+    - [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)۔
 
     جب اس گروہ کے تحت کوئی زیادہ مخصوص بچہ موضوع مادی طور پر کھیل میں ہو، اس بچے کے جائزے کا راستہ اختیار کریں۔
-  - **ثانوی پیمائش:** [بہبود](../../../core_05.040_band_continuity.md#wellbeing)، [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint)، [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت) اور [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency) — شریک پیمائشیں جو برائے نام اہداف پورے دکھنے پر بھی ہم آہنگی ہرا سکتی ہیں۔
+  - **ثانوی پیمائش:** [بہبود](../../../core_05.040_band_continuity.md#wellbeing)، [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint)، [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت) اور [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — شریک پیمائشیں جو برائے نام اہداف پورے دکھنے پر بھی ہم آہنگی ہرا سکتی ہیں۔
 
     **ثانوی جائزہ:** بنیادی پیمائش جانچتے ہوئے پوچھیں کہ یہ شریک پیمائشیں اب بھی عدمِ ہم آہنگی دکھاتی ہیں حتیٰ کہ سرکاری اسکور اچھے دکھیں۔ [نظام پر قبضہ](../../../core_05.040_band_continuity.md#system-capture) شامل کریں (مرکز یا چھپے قابو ڈھانچے جو چیلنج یا نگرانی ہرائیں جہاں مادی طور پر شامل ہو)۔
   - **ثالثی پیمائش:** [متبادل اشاروں کا انحراف](materiality_and_scrutiny.md#متبادل-اشاروں-کا-انحراف) — جہاں انعام کے راستے، میٹرکس، یا حکمرانی کے اشارے حقیقی آئینی نتائج کی جگہ لے لیں۔
@@ -206,7 +206,7 @@
 
 - **یہ کیا ہے**
   - **دائرے میں:** ایجنٹوں، آپریٹروں، یا اجزا پر کام کرنے والے محرکات کے ڈھانچے — انعام کے راستے، اہداف، حکمرانی کے اشارے، اور ملتے جلتے ڈھانچے جو تاخیری اور مجموعی اثرات کے پار پیش بینی کے قابل طور پر رویہ گڑھتے ہیں۔
-  - **منحصر ہے:** [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint)، [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی)، [اعتماد](../../../core_05.040_band_continuity.md#trust) اور [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency) — تشکیلی ہم آہنگی اہداف۔ محرکات کے ڈھانچے کو ان حدوں اور جائز [اعتماد](../../../core_05.040_band_continuity.md#trust) کے موافق نظامی استحکام سے ہم آہنگ ہونا چاہیے۔
+  - **منحصر ہے:** [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint)، [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی)، [اعتماد](../../../core_05.040_band_continuity.md#trust) اور [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — تشکیلی ہم آہنگی اہداف۔ محرکات کے ڈھانچے کو ان حدوں اور جائز [اعتماد](../../../core_05.040_band_continuity.md#trust) کے موافق نظامی استحکام سے ہم آہنگ ہونا چاہیے۔
   - **دائرے سے باہر:** قلیل افق مقامی انعام کی ٹیوننگ جو حفاظت، سچائی، اعتماد، یا بامعنی فاعلیت کی حدوں کے خلاف تاخیری یا مجموعی رویہ نہ گڑھے۔
   - **ساتھ پڑھیں:** [متبادل اشاروں کا انحراف](materiality_and_scrutiny.md#متبادل-اشاروں-کا-انحراف) جہاں اسکور یا میٹرکس ان حدوں کے خلاف حقیقی نتائج چھپا سکتے ہوں — [محرکات کی ہم آہنگی](markets_incentives_innovation.md#محرکات-کی-ہم-آہنگی) کے ثالثی درجے پر مالک۔
 - **کیسے ناپیں اور جانچیں**
@@ -231,7 +231,7 @@
 
 - زیریں: اصول: [باب یکم §11.5 مشروط دعوے، اتفاق کے کھیل، اور واقعہ معاہدہ بازار](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)۔
 - جھرمٹ جزو: [محرکات کی ہم آہنگی، متبادل اشارے کی دیانت، اور مشروط تصفیہ](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- ساتھ پڑھیں: [محرکات کی ہم آہنگی](markets_incentives_innovation.md#محرکات-کی-ہم-آہنگی)؛ [مشروط دعویٰ، واقعہ معاہدہ بازار، اتفاق کا کھیل، اور اندرونی فائدہ](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)۔
+- ساتھ پڑھیں: [محرکات کی ہم آہنگی](markets_incentives_innovation.md#محرکات-کی-ہم-آہنگی)؛ [مشروط دعویٰ، واقعہ معاہدہ بازار، اتفاق کا کھیل، اور اندرونی فائدہ](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)۔
 
 </details>
 
@@ -240,7 +240,7 @@
 *سادہ الفاظ میں: شرط، پیش گوئی بازار، اور اتفاق پر مبنی ادائیگیاں ناجائز نقصان، اندرونی طاقت، یا عوامی یا امانتی فیصلوں کی مروڑ کو انعام نہیں دے سکتیں۔*
 
 - **یہ کیا ہے**
-  - **دائرے میں:** [مشروط دعویٰ](../../../definitions/markets_incentives_innovation.md#contingent-claim) ڈھانچے، بشمول [اتفاق کا کھیل](../../../definitions/markets_incentives_innovation.md#game-of-chance) اور [واقعہ معاہدہ بازار](../../../definitions/markets_incentives_innovation.md#event-contract-market) کی شکلیں، جہاں مادی طور پر متعلق ہوں۔
+  - **دائرے میں:** [مشروط دعویٰ](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) ڈھانچے، بشمول [اتفاق کا کھیل](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) اور [واقعہ معاہدہ بازار](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) کی شکلیں، جہاں مادی طور پر متعلق ہوں۔
   - **دائرے سے باہر:**
     - عام مقرر فرض معاہدے یا تبادلے جو مشروط دعویٰ، اتفاق کے کھیل، یا واقعہ معاہدہ شکلیں نہ ہوں؛ یا
     - صرف بازاری اشاروں کے طور پر تصفیہ قیمتیں یا اوڈز —
@@ -250,20 +250,20 @@
   - **بنیادی پیمائش:** [جوابدہی پیمائش خاندان](apex_accountability_leg.md#accountability-measurement-family) — *کیا انعام کے ڈھانچے، بازاری طاقت اور جواب دینے کی پابندی فرائض کو حقیقی رکھتے ہیں؟* یہاں پوچھنے کے لیے استعمال کریں کہ شرط، پیش گوئی بازار، اور اتفاق پر مبنی ادائیگیاں ناجائز نقصان، اندرونی طاقت، یا عوامی یا امانتی فیصلوں کی مروڑ کو انعام دینے سے بچتی ہیں یا نہیں۔
 
     **بنیادی جائزہ:** ایسے نظاموں کو [باب یکم §11.5](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets) پورا کرنا چاہیے، بشمول:
-    - ان بنیادی واقعات پر [ضرورت](../../../definitions/harm_and_proportionality.md#necessity) اور [تناسب](../../../definitions/harm_and_proportionality.md#proportionality) لاگو کرنا جن پر شعوری وجود شرط لگا یا تصفیہ کر سکتے ہیں؛
+    - ان بنیادی واقعات پر [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) اور [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) لاگو کرنا جن پر شعوری وجود شرط لگا یا تصفیہ کر سکتے ہیں؛
     - نتائج کا حل منصفانہ اور آزاد رکھنا — جہاں ممکن ہو ایک سے زیادہ ماخذ استعمال کریں، اور تنازعے کے راستے چیلنج کے لیے کھلے رکھیں؛
     - کسی فاعل کی ارتکاز، لیوریج، اور نمائش کی حد، شعوری وجودوں اور وسیع تر نظام کی کمزوری کے پیمانے پر؛
     - ہم آہنگی اور اونچے پیمانے کی شرائط کے تحت غلط استعمال جانچنا؛ اور
     - قیمتوں اور اوڈز کو صرف بازاری اشارے سمجھنا — خود سچائی یا اطاعت کا ثبوت نہیں؛ دیگر اونچے اثر والے فیصلوں جیسے ہی ثبوت معیار استعمال کریں۔
-  - **ثانوی پیمائش:** [خطرہ](../../../core_05.040_band_continuity.md#risk)، [حل کے راستوں کا قبضہ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) اور [اندرونی فائدہ](../../../definitions/markets_incentives_innovation.md#insider-advantage) — دیانت کی تہیں جو §11.5 ڈیزائن کنٹرول پورے دکھنے پر بھی مشروط تصفیہ ہم آہنگی ہرا سکتی ہیں۔
+  - **ثانوی پیمائش:** [خطرہ](../../../core_05.040_band_continuity.md#risk)، [حل کے راستوں کا قبضہ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) اور [اندرونی فائدہ](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — دیانت کی تہیں جو §11.5 ڈیزائن کنٹرول پورے دکھنے پر بھی مشروط تصفیہ ہم آہنگی ہرا سکتی ہیں۔
 
     **ثانوی جائزہ:** بنیادی پیمائش جانچتے ہوئے پوچھیں کہ یہ تہیں اب بھی عدمِ ہم آہنگی دکھاتی ہیں:
     - نتائج میں ہیر پھیر کا [خطرہ](../../../core_05.040_band_continuity.md#risk)؛
-    - [حل کے راستوں کا قبضہ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ یا
-    - [اندرونی فائدہ](../../../definitions/markets_incentives_innovation.md#insider-advantage) یا دیگر مراعات یافتہ معلومات کے راستے۔
+    - [حل کے راستوں کا قبضہ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ یا
+    - [اندرونی فائدہ](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) یا دیگر مراعات یافتہ معلومات کے راستے۔
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **کیا قائم رہنا چاہیے**
-  - **بنیادی ناکامی:** [مشروط دعویٰ](../../../definitions/markets_incentives_innovation.md#contingent-claim)، [اتفاق کا کھیل](../../../definitions/markets_incentives_innovation.md#game-of-chance)، یا [واقعہ معاہدہ بازار](../../../definitions/markets_incentives_innovation.md#event-contract-market) کے اندر تصفیہ ڈھانچے جو پیش بینی کے قابل طور پر انعام دیں:
+  - **بنیادی ناکامی:** [مشروط دعویٰ](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim)، [اتفاق کا کھیل](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance)، یا [واقعہ معاہدہ بازار](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) کے اندر تصفیہ ڈھانچے جو پیش بینی کے قابل طور پر انعام دیں:
     - ناجائز نقصان؛
     - غیر عوامی طاقت سے بگڑا فائدہ؛ یا
     - امانتی یا عوامی فیصلوں کی مادی بگاڑ

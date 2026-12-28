@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">コーパス上の位置（非操作性）：ファイル構造と読み方</span></strong></summary>
 
-> 本ファイルは[英語第五章、繁栄の憲法上の目的](../../../definitions/apex_flourishing_aim.md)の**読者言語パイロット**である。**感知者憲法の拘束力ある部分ではない**。**第二の憲法ではない**。**配布版ではない**。`SC-Corpus-2026.08.09` に**固定**されている。本訳文と英語原文が食い違って見える場合、番号付きファイル [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md) が勝つ。読み順と版のメタデータは [README.md](../../../README.md) に保たれる。方法と用語表：[translations/ja/README.md](../README.md)。
+> 本ファイルは[英語第五章、繁栄の憲法上の目的](../../../z_subcore_definitions/apex_flourishing_aim.md)の**読者言語パイロット**である。**感知者憲法の拘束力ある部分ではない**。**第二の憲法ではない**。**配布版ではない**。`SC-Corpus-2026.08.09` に**固定**されている。本訳文と英語原文が食い違って見える場合、番号付きファイル [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md) が勝つ。読み順と版のメタデータは [README.md](../../../README.md) に保たれる。方法と用語表：[translations/ja/README.md](../README.md)。
 >
 > **前（本言語）：** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - 上流：[第五章の羅針](../core_05__definitions_home.md#第五章の羅針と定義地図)；[二つの憲法上の目的](../core_00_preamble.md#two-constitutional-aims)；原則層の語釈は [前文 §1](../core_00_preamble.md#flourishing)。
 - 下流：原則：[§2 基礎目標：福祉](../core_01_a_values_principles.md)；[§3 交渉不能の原則制約：安全と真理](../core_01_a_values_principles.md)；[§4 信頼](../core_01_a_values_principles.md)；[§11.1.5 憲法上の成果主張の規律](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline)；[憲法上の目的の分解](apex_flourishing_aim.md#flourishing-aim-decomposition)；[第五章の羅針](../core_05__definitions_home.md#第五章の羅針と定義地図)に従い**繁栄**が第一次の目的である四元の帯ファイル。
-- あわせて読む：[福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（制約）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真理（憲法上の制約）](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)、[信頼可能性](../../../core_05.040_band_continuity.md#trustworthiness)、[意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency)、[代替指標の乖離](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)、[システム捕捉](../../../core_05.040_band_continuity.md#system-capture)、[継続（憲法上の目的）](apex_continuity_aim.md#continuity-aim-constitutional)（対になる目的 — どちらも他方の犠牲で追ってはならない）、[憲法四元](../core_00_preamble.md#constitutional-tetrad)を [実質的利害](../core_00_preamble.md#material-stake)に応じて尺度を合わせたもの（この目的の正当性の枠 — 第五の構成要素ではない）、および繁栄の測定ファミリー。
+- あわせて読む：[福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（制約）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真理（憲法上の制約）](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)、[信頼可能性](../../../core_05.040_band_continuity.md#trustworthiness)、[意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)、[代替指標の乖離](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)、[システム捕捉](../../../core_05.040_band_continuity.md#system-capture)、[継続（憲法上の目的）](apex_continuity_aim.md#continuity-aim-constitutional)（対になる目的 — どちらも他方の犠牲で追ってはならない）、[憲法四元](../core_00_preamble.md#constitutional-tetrad)を [実質的利害](../core_00_preamble.md#material-stake)に応じて尺度を合わせたもの（この目的の正当性の枠 — 第五の構成要素ではない）、および繁栄の測定ファミリー。
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: 感知者の福祉を守り、改善する — この項目が名指す憲法上の目的。
   - **範囲内：** この目的に照らしてシステムを判定すること。[憲法上の目的の分解](apex_flourishing_aim.md#flourishing-aim-decomposition)に列挙された繁栄の構築ブロックと測定ファミリーを用いる。
   - **依存するもの：** [前文 §1](../core_00_preamble.md#flourishing) で名指された構築ブロック。各用語の詳細な範囲と測定の仕方の規則は、その用語自身の定義に住む；[憲法上の目的の分解](apex_flourishing_aim.md#flourishing-aim-decomposition)から始めよ：
-    - [真理（憲法上の制約）](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)；
+    - [真理（憲法上の制約）](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)；
     - [安全（制約）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)；
     - [信頼可能性](../../../core_05.040_band_continuity.md#trustworthiness)；および
-    - [意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency)。
+    - [意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)。
   - 範囲外：葉定義の詳細、測定段階、および帯ファイルと CJS が所管する実施の仕組み。
 <a id="flourishing-constitutional-m"></a>
 - M: 感知者の福祉が実際に守られ、改善されているかをどう見分けるか。この行は測定を指し示すだけである；測定の仕方の規則は、リンクされた各定義に座る。
@@ -71,10 +71,10 @@
 
 **構成要素**（[前文 §1](../core_00_preamble.md#flourishing) で名指されたもの）— 定義の本拠と共同呼び出しクラスター：
 
-- **真理** — [真理（憲法上の制約）](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)；[Def.O2 *真理と認識的誠実性*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **真理** — [真理（憲法上の制約）](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)；[Def.O2 *真理と認識的誠実性*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **安全** — [安全（制約）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)；[*回復力、安全、可逆性、自己治癒、連鎖的失敗、実存的リスク、環境的前提条件、および福祉*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **信頼可能性** — [信頼可能性](../../../core_05.040_band_continuity.md#trustworthiness)；[Def.C4 *信頼と信頼可能性*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **意味ある行為主体性** — [意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency)；[Def.P3 *自己決定、意味ある行為主体性、表現、教育的行為主体性、意思の誠実性*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **意味ある行為主体性** — [意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)；[Def.P3 *自己決定、意味ある行為主体性、表現、教育的行為主体性、意思の誠実性*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **繁栄を第一次とする他のクラスター**（入場範囲が適用されるときに用いる；上記の構成要素の本拠としては列挙されていない）：
 
@@ -82,10 +82,10 @@
 - [Def.P2 *拘束力ある影響を受ける側の選択*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *集合的危害の境界、危害、およびハラスメントといじめ*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *フォーラム群と紛争の経路づけ*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *透明性、監査可能性、検証*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *透明性、監査可能性、検証*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *軌跡の状態、貢献、違反*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *プライバシー（情報的）*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *コーパスと権限スタック*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *コーパスと権限スタック*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@
 
 *平たい言葉で言えば：これらの問いは、感知者が実際に福祉、安全、行為主体性において支えられているか — 代替指標の関与や処理量ではないか — を問う。これは繁栄の測定ファミリーについての第五章の本拠である；前文 §2 は平たい言葉のカテゴリの問いを保ち、ファミリー表と定義の経路づけはここに住む。*
 
-*実質性*（[実質性の判定](../../../definitions/materiality_and_scrutiny.md#materiality)）は統合的である — 別個の測定カテゴリではない；[実質的利害](../core_00_preamble.md#material-stake)のもとでこのファミリーがどれだけ強く適用されるかの尺度を合わせる。
+*実質性*（[実質性の判定](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)）は統合的である — 別個の測定カテゴリではない；[実質的利害](../core_00_preamble.md#material-stake)のもとでこのファミリーがどれだけ強く適用されるかの尺度を合わせる。
 
 | 下位ファミリー | 平たい問い | 主な憲法上の用法 |
 |---|---|---|
@@ -122,4 +122,4 @@
 
 **次のファイル（この言語）：** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**拘束力ある原文：** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**拘束力ある原文：** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

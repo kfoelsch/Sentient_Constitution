@@ -29,7 +29,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 > - **संविधानिक मालक (भाग B आणि C यांच्यासह संयुक्त):** मंचाच्या देखरेखीखालील **प्रणाली-संरेखन प्रमाणन आणि संबंधित प्रणाली प्रमाणन नोंदी** — मूल्यमापन क्षेत्रे (भाग A); मंच प्रक्रिया, देखरेखीचा क्रम आणि कार्यान्वयन-द्वारासह प्रमाणन परिणाम (भाग B); प्रणाली प्रमाणन नोंदीची कर्तव्ये, आव्हानाचा मार्ग, पुनर्प्रमाणन आणि पुनःउघडणे, तसेच अकराव्या अध्यायाकडे जाणारा सत्यापित-इनपुट दुवा (हे सर्व भाग C मध्ये). टेट्राडच्या **देखरेख** घटकात SAC ही इतरांमधील विशेषतः मोठी व उच्च-जोखमीची लेखापरीक्षण प्रक्रिया आहे; लेखापरीक्षणाचे आधार **अनुच्छेद XVI** (*लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र सत्यापन*) आणि पाचव्या अध्यायातील [लेखापरीक्षणक्षमता](definitions/transparency_and_audit.md#auditability) येथे राहतात.
 > - **पडताळणी-आधारस्तराचे स्वामित्व:** [अध्याय चार — पुराव्याचा भार, मागोवा घेण्यायोग्यता आणि पडताळणी](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (अध्याय दोन ते चार यांच्या अंतर्गत) पुराव्याचा भार वाटप, अनुपालन पुरावे, व्याख्येपासून निकालापर्यंतचा मागोवा, निरीक्षणक्षमता आणि सुरक्षिततेच्या मर्यादांसह पडताळणी यांचे स्वामित्व राखतो. अध्याय नऊ ही शिस्त प्रणाली प्रमाणन नोंदींना **लागू करतो**; तो अध्याय चारमधील **1** ते **5** विभाग पुन्हा मांडत **नाही**.
 > - **लेखापरीक्षणाचे मुख्य स्थान (येथे स्थलांतरित नाही):** **अनुच्छेद XVI** (*लेखापरीक्षण, पारदर्शकता आणि स्वतंत्र पडताळणी*), **Def.O1** (*पारदर्शकता, लेखापरीक्षणयोग्यता आणि पडताळणी*) आणि **CJS-5.110 §3 आणि CJS-5.115 §3** (*लेखापरीक्षण प्रक्रिया मुख्य स्थान*)–**CJS-5.110 §5** लेखापरीक्षणाची किमान मानके आणि कार्यकारी अटी यांचे स्वामित्व राखतात. त्या मानकांचे पालन करणारी एक विशेषतः मोठी SAC लेखापरीक्षण प्रक्रिया अध्याय नऊ चालवतो; सर्व लेखापरीक्षणाचे स्वामित्व तो घेत नाही.
-> - **अंमलबजावणीचे स्वामित्व:** प्रणाली-वर्ग हाताळणी, CS-6.345 (*प्रणाली जीवनचक्र*) आणि नियुक्त अंमलबजावणी फाइल्समधील मंच-प्रक्रियेचे तपशील अध्याय नऊशी सुसंगत राहतील; संग्रहात [सर्वाधिक संरक्षक परिणाम](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) नियम आधीच दिला असेल तर ते अधिक कठोर असू शकतात.
+> - **अंमलबजावणीचे स्वामित्व:** प्रणाली-वर्ग हाताळणी, CS-6.345 (*प्रणाली जीवनचक्र*) आणि नियुक्त अंमलबजावणी फाइल्समधील मंच-प्रक्रियेचे तपशील अध्याय नऊशी सुसंगत राहतील; संग्रहात [सर्वाधिक संरक्षक परिणाम](../../z_subcore_definitions/interpretation_and_compliance.md#fullest-protective-effect) नियम आधीच दिला असेल तर ते अधिक कठोर असू शकतात.
 > - **स्थलांतर-विरोधी नियम:** भाग A पाचव्या अध्यायातील प्रमाणित व्याख्या, तिसऱ्या अध्यायातील चुकवेगिरी-विरोधी शिस्त ([भाग C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion) पहा), बाराव्या अध्यायातील योगदान किंवा स्थिती-मापन, अथवा तेराव्या अध्यायातील स्थिती-परिणाम पुन्हा मांडत नाही. **[भाग C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** स्थिती-दुवा स्पष्ट करतो.
 >
 > **वरच्या स्तरावरील संदर्भ:** अध्याय पाचमधील व्याख्या; नोंद, पडताळणी, पुराव्याचा भार आणि व्याख्येचा निकालापर्यंत मागोवा यांसाठी अध्याय दोन ते चार; तसेच [अध्याय आठ](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), ज्यातील कर्तव्य-विभाजनाची अट प्रत्येक महत्त्वपूर्णरीत्या बंधनकारक प्रमाणन कृतीवर लागू होते.
@@ -58,8 +58,8 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - [संवैधानिक चतुष्क](core_00_preamble.md#constitutional-tetrad);
   - [दोन संवैधानिक उद्दिष्टे](core_00_preamble.md#two-constitutional-aims);
   - [भौतिक दाव](core_00_preamble.md#material-stake);
-  - [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) आणि
-  - [वास्तविक न्याय्यता](../../definitions/community_and_fairness.md#substantive-fairness) (अध्याय पाच); सहभाग मापन कुटुंब (*आवाज, प्रवेश आणि आव्हान मार्ग*);
+  - [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) आणि
+  - [वास्तविक न्याय्यता](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) (अध्याय पाच); सहभाग मापन कुटुंब (*आवाज, प्रवेश आणि आव्हान मार्ग*);
   - [अध्याय एक §16 कारभारीपणाचा सखोल विचार](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16);
   - [अध्याय एक §12 प्रणालीगत मूल्यांकनाची अट](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*तत्त्व-स्तरावरील संपूर्ण-प्रणाली मूल्यांकनाचा दृष्टिकोन — फक्त एका कोपऱ्याचा नाही*); अध्याय दोन ते चार;
   - [अध्याय पाच](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*प्रमाणित व्याख्या*);
@@ -134,7 +134,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - **CJS-5.110 §5** (*पर्यवेक्षण: स्वतंत्र पडताळणी आणि दाव्याच्या अखंडतेच्या अटी*) अंतर्गत दावा पडताळणी
 - प्रमाणन प्रक्रियेतून न जाता यापैकी कोणतेही मूल्यांकन स्वतंत्रपणे करता येते. प्रमाणन त्यांची जागा घेत नाही.
 
-प्रमाणनाची खोली, नोंदीचा भार, प्रमाणन कालावधी, हितधारक पुनरावलोकन आणि आव्हान मार्ग [भौतिक दाव](core_00_preamble.md#material-stake) नुसार [प्रमाणबद्धतेने](../../definitions/harm_and_proportionality.md#proportionality) ठरले पाहिजेत:
+प्रमाणनाची खोली, नोंदीचा भार, प्रमाणन कालावधी, हितधारक पुनरावलोकन आणि आव्हान मार्ग [भौतिक दाव](core_00_preamble.md#material-stake) नुसार [प्रमाणबद्धतेने](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) ठरले पाहिजेत:
 
 - अधिक प्रभाव, अधिक अवलंबित्व आणि अधिक जोखीम असलेल्या प्रणालींसाठी अधिक मजबूत पुरावे, अधिक स्पष्ट नोंदी आणि अधिक व्यवहार्य सहभाग आवश्यक — यात प्रणालीवर अवलंबून असलेल्यांनुसार प्रमाणबद्ध केलेली वास्तविक सुलभता, हितधारकांचे इनपुट आणि आव्हान मार्ग समाविष्ट आहेत.
 - कमी प्रणाली-वर्ग आणि मर्यादित व्याप्ती यांसाठीही प्रामाणिक वर्गीकरण आणि प्रमाणबद्ध आश्वासन आवश्यक आहे; बाह्य परिणाम असतील तेव्हा भौतिक कर्तव्यांपासून त्यांना सूट मिळत नाही.
@@ -261,7 +261,7 @@ flowchart TB
 
 - वरच्या स्तरावरील संदर्भ:
   - [§1](#1-purpose-and-role) (*उद्देश आणि भूमिका*); एकात्मिक भौतिकता (
-  - [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality)) (*भौतिकता*);
+  - [भौतिकता](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) (*भौतिकता*);
   - [संवैधानिक चतुष्क](core_00_preamble.md#constitutional-tetrad);
   - [दोन संवैधानिक उद्दिष्टे](core_00_preamble.md#two-constitutional-aims);
   - [भौतिक प्रभाव](definitions/materiality_and_scrutiny.md#material-impact),
@@ -401,7 +401,7 @@ flowchart TB
 
 #### 2.3 प्रायोगिक प्रमाणन
 
-**[प्रायोगिक प्रणाली](../../definitions/system_certification.md#pilot)** म्हणजे [कार्यारंभ](../../definitions/system_certification.md#go-live); म्हणून [भाग ब §7.1 कार्यारंभ-द्वार](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) मधील कार्यारंभ नियमांनुसार सुरुवात करण्यापूर्वी तिला स्वतंत्र प्रमाणन आवश्यक आहे.
+**[प्रायोगिक प्रणाली](../../z_subcore_definitions/system_certification.md#pilot)** म्हणजे [कार्यारंभ](../../z_subcore_definitions/system_certification.md#go-live); म्हणून [भाग ब §7.1 कार्यारंभ-द्वार](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) मधील कार्यारंभ नियमांनुसार सुरुवात करण्यापूर्वी तिला स्वतंत्र प्रमाणन आवश्यक आहे.
 
 - कोणत्याही प्रणाली-वर्गातील प्रणालीने पूर्ण उपयोजनापूर्वी प्रायोगिक चाचणी करणे अपेक्षित आहे; ती न करणाऱ्या प्रणालीने कारण नोंदवावे.
 - प्रायोगिक प्रणालीचेही प्रामाणिक वर्गीकरण आणि लागू होणाऱ्या प्रत्येक मूल्यांकनाची पूर्तता आवश्यक आहे; तिची व्याप्ती, लोकसंख्या आणि कालावधी नोंदीत नमूद केले जातात.
@@ -676,7 +676,7 @@ flowchart TB
 
 डेटा हाताळणीने पुढील गोपनीयता शिस्त पाळली पाहिजे:
 
-- *प्रकार H, I, N, S आणि Y.* **प्रकार H**, **प्रकार I**, **प्रकार N**, **प्रकार S** आणि **प्रकार Y** डेटासाठी, **CS-6.305 (*माहितीचे प्रकार आणि हाताळणी*) आणि CS-6.310** (*डेटा वर्गीकरण*) मध्ये प्रत्येक प्रकाराने नमूद केलेल्या [गोपनीयता मुख्य स्थानांचे](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) पालन हाताळणीत होते का हे प्रमाणनाने पडताळले पाहिजे; यात [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity), [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality), किमान डेटा वापर आणि संमती किंवा इतर पर्याप्त प्राधिकरण समाविष्ट आहे.
+- *प्रकार H, I, N, S आणि Y.* **प्रकार H**, **प्रकार I**, **प्रकार N**, **प्रकार S** आणि **प्रकार Y** डेटासाठी, **CS-6.305 (*माहितीचे प्रकार आणि हाताळणी*) आणि CS-6.310** (*डेटा वर्गीकरण*) मध्ये प्रत्येक प्रकाराने नमूद केलेल्या [गोपनीयता मुख्य स्थानांचे](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) पालन हाताळणीत होते का हे प्रमाणनाने पडताळले पाहिजे; यात [आवश्यकता](../../z_subcore_definitions/harm_and_proportionality.md#necessity), [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality), किमान डेटा वापर आणि संमती किंवा इतर पर्याप्त प्राधिकरण समाविष्ट आहे.
 - *संयुक्त प्रवर्तन.* एकापेक्षा अधिक गोपनीयता केंद्रबिंदू प्रभावित असेल, तर [§4.1 गोपनीयता (माहितीविषयक) संयुक्त प्रवर्तन](#41-privacy-informational-joint-invocation) देखील लागू होते.
 - *फक्त लेबल पुरेसे नाही.* योग्य प्रकाराचे लेबल असल्याने गोपनीयता अनुपालन सिद्ध होत नाही.
 - *प्रकार W, U आणि T.* **प्रकार W**, **प्रकार U** आणि **प्रकार T** कलाकृतींसाठी निर्मात्याचे नियंत्रण मान्य केले जाते का हे प्रमाणनाने पडताळले पाहिजे; यात पुढील बाबी समाविष्ट आहेत:
@@ -990,13 +990,13 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
   - [भाग क §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*नोंदीतील सामग्री*);
   - [§2](#2-system-class-evaluation) (*प्रणाली-वर्ग मूल्यांकन*); सहभाग मापन कुटुंब (*संवैधानिक मापन म्हणून शैक्षणिक अभिकर्तृत्व*); **अनुच्छेद IV** (*संज्ञ-केंद्रित शिक्षणाचा अधिकार*);
   - [शैक्षणिक अभिकर्तृत्व](../../core_05.055_band_participation.md#educational-agency),
-  - [अर्थपूर्ण अभिकर्तृत्व](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [अर्थपूर्ण अभिकर्तृत्व](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency),
   - [प्रणालीगत अडकण](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [आव्हानक्षमता](../../definitions/accountability_and_redress.md#contestability),
+  - [आव्हानक्षमता](../../z_subcore_definitions/accountability_and_redress.md#contestability),
   - [पारदर्शकता](definitions/transparency_and_audit.md#transparency),
   - [लेखापरीक्षणयोग्यता](definitions/transparency_and_audit.md#auditability),
-  - [बळजबरी आणि हाताळणी](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
-  - [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality), आणि
+  - [बळजबरी आणि हाताळणी](../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [भौतिकता](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality), आणि
   - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) (अध्याय पाच).
 - वरच्या स्तरावरील संदर्भ: तत्त्वे: अध्याय एक
   - [§3.1 न्याय्यता](core_01_a_values_principles.md#31-fairness) (विशेषतः [§3.1.1 प्रवेश आणि संधी](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1041,7 +1041,7 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 
 संज्ञ प्राणी प्रत्यक्ष अवलंबून असलेल्या शिक्षण आणि प्रमाणपत्र मार्गांमुळे त्यांना कौशल्ये विकसित करण्याचा वास्तविक मार्ग मिळतो का — केवळ कागदावर चांगले दिसणारे प्रमाणपत्र नव्हे — तसेच त्यांना आवश्यक कौशल्ये लक्षणीयरीत्या बदलल्यास पुन्हा प्रशिक्षण, सतत शिकणे आणि संक्रमण पार करण्याचे व्यवहार्य मार्ग उपलब्ध राहतात का, हे प्रमाणनाने तपासले पाहिजे.
 
-**अनुच्छेद IV-C** (*आजीवन व अनुकूली शिक्षण आणि आव्हानक्षमता*) नुसार प्रणालीचे क्रमवारी, गुणांकन, शिफारस आणि नियुक्तीचे निर्णय पाहता, लेखापरीक्षण करता आणि आव्हान देता येतात का हेही पुनरावलोकनकर्त्यांनी तपासले पाहिजे. या तपासणीची कठोरता काय पणाला लागले आहे ([भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality)) आणि संज्ञ प्राणी प्रणालीवर किती अवलंबून आहेत ([अवलंबित्व](../../core_05.040_band_continuity.md#dependency)) यांवर ठरते.
+**अनुच्छेद IV-C** (*आजीवन व अनुकूली शिक्षण आणि आव्हानक्षमता*) नुसार प्रणालीचे क्रमवारी, गुणांकन, शिफारस आणि नियुक्तीचे निर्णय पाहता, लेखापरीक्षण करता आणि आव्हान देता येतात का हेही पुनरावलोकनकर्त्यांनी तपासले पाहिजे. या तपासणीची कठोरता काय पणाला लागले आहे ([भौतिकता](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) आणि संज्ञ प्राणी प्रणालीवर किती अवलंबून आहेत ([अवलंबित्व](../../core_05.040_band_continuity.md#dependency)) यांवर ठरते.
 
 पुनरावलोकनकर्त्यांनी पुढील बाबींकडे लक्ष दिले पाहिजे:
 
@@ -1086,8 +1086,8 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
   - [आंतर-प्रणाली उपशोषण](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [प्रमाणबद्ध आंतर-प्रणाली सहाय्य](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency),
-  - [वास्तविक न्याय्यता](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality),
+  - [वास्तविक न्याय्यता](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality),
   - [पर्यावरणीय ठसा](../../core_05.040_band_continuity.md#ecological-footprint), आणि
   - [शाश्वतता](../../core_05.040_band_continuity.md#sustainability) (अध्याय पाच).
 - वरच्या स्तरावरील संदर्भ: तत्त्वे: अध्याय एक
@@ -1162,8 +1162,8 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
     - परिसंस्थेत पुनर्गुंतवणूक; आणि
     - पर्यावरणीय भाराची भरपाई किंवा पुनर्स्थापना.
   - **पर्याप्ततेची चाचणी:** [प्रमाणबद्ध आंतर-प्रणाली सहाय्य](../../core_05.040_band_continuity.md#proportionate-cross-system-support) लेबल किंवा एकदाच केलेले हस्तांतरण नव्हे, तर वास्तविक पर्याप्तता मागते. तिचे मूल्यांकन पुढील अंतर्गत होते:
-    - [वास्तविक न्याय्यता](../../definitions/community_and_fairness.md#substantive-fairness) आणि
-    - [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality),
+    - [वास्तविक न्याय्यता](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) आणि
+    - [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality),
     आणि पुढील बाबींनुसार प्रमाणबद्ध असते:
     - [पर्यावरणीय ठसा](../../core_05.040_band_continuity.md#ecological-footprint) आणि
     - [शाश्वतता](../../core_05.040_band_continuity.md#sustainability).
@@ -1187,7 +1187,7 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 - **प्रणाली काय घेते?** अवलंबून असलेल्या प्रणालींचे दस्तऐवजीकृत नकाशे आणि **अनुच्छेद V-A** (*अवलंबित्व नकाशांकन आणि संसाधन-प्रवाह पारदर्शकता*) आवश्यक करत असलेल्या लेखापरीक्षणयोग्य संसाधन-प्रवाह नोंदींवरून प्रणाली अवलंबून असलेल्या सामायिक पायाभूत सुविधा किंवा पायांमधून कोणती संसाधने, वस्तू, सेवा, श्रम, माहिती किंवा पैसा घेते हे दिसते का?
 - **प्रणाली काय परत देते?** संसाधने, वस्तू, सेवा, श्रम, माहिती किंवा पैशांचे परतीचे प्रवाह [प्रमाणबद्ध आंतर-प्रणाली सहाय्य](../../core_05.040_band_continuity.md#proportionate-cross-system-support) अंतर्गत पर्याप्त सहाय्य होईल इतके प्रत्यक्ष एकत्र येतात का?
 
-[वास्तविक न्याय्यता](../../definitions/community_and_fairness.md#substantive-fairness) आणि [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) नुसार प्रमाणनाने दोन्हींचा न्याय्यता आणि प्रमाणबद्धतेसाठी निर्णय घेताना पुढील बाबी विचारात घेतल्या पाहिजेत:
+[वास्तविक न्याय्यता](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) आणि [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) नुसार प्रमाणनाने दोन्हींचा न्याय्यता आणि प्रमाणबद्धतेसाठी निर्णय घेताना पुढील बाबी विचारात घेतल्या पाहिजेत:
 
 - सामायिक पायाभूत सुविधा किती महत्त्वाची आहे (वर्ग नेमलेला असल्यास [§2 प्रणाली-वर्ग मूल्यांकन](#2-system-class-evaluation) अंतर्गत तिचा प्रणाली-वर्ग);
 - अवलंबित्व किती एकतर्फी आहे;
@@ -1257,12 +1257,12 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 - वरच्या स्तरावरील संदर्भ:
   - [भाग क §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*नोंदीतील सामग्री*);
   - [§2](#2-system-class-evaluation) (*प्रणाली-वर्ग मूल्यांकन*); सहभाग मापन कुटुंब (*वास्तविक न्याय्यता आणि संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण व विषम परिणाम यांचे संवैधानिक मापन*); **अनुच्छेद VI-C** (*भेदभावविरोध*);
-  - [वास्तविक न्याय्यता](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [संरक्षित वैशिष्ट्ये](../../definitions/community_and_fairness.md#protected-characteristics),
-  - [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [वास्तविक न्याय्यता](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [संरक्षित वैशिष्ट्ये](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics),
+  - [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [भाषा, संस्कृती आणि वारसा](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity), आणि
-  - [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) (अध्याय पाच).
+  - [आवश्यकता](../../z_subcore_definitions/harm_and_proportionality.md#necessity), आणि
+  - [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) (अध्याय पाच).
 - वरच्या स्तरावरील संदर्भ: तत्त्वे: अध्याय एक
   - [§3.1 न्याय्यता](core_01_a_values_principles.md#31-fairness) (विशेषतः [§3.1.2 लाभ आणि भार](core_01_a_values_principles.md#312-benefits-and-burdens)) आणि
   - [§11.4 संसाधन आणि अवलंबित्व एकाग्रता](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*प्रवेश-अडवणूक; §5.4.2 मधील वाढीची पातळी*).
@@ -1271,7 +1271,7 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
   - [भाग क §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*नोंदीची अखंडता*);
   - [भाग क §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*सत्यापित-इनपुट द्वार*);
   - [भाग ब §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*भेदभाव-प्रकारचे विसंरेखन आणि प्रतिनिधीमार्फत टाळाटाळ*).
-- प्रमाणनामुळे मंच, प्रशासकीय किंवा अंमलबजावणी प्रवेशावर अट येते तेथे **अनुच्छेद VI-C** (*भेदभावविरोध*) मधील निर्णयप्रक्रिया आणि कार्यवाही कर्तव्यांसह वाचा; [*भेदभावविरोध, संरक्षित वैशिष्ट्ये, प्रतिष्ठा, अंतरंग-संकेत प्रवेश-अट आणि **अनुच्छेद VII-E** (*प्रौढ संमतीवर आधारित व्यावसायिक लैंगिक सेवा आणि लैंगिक शोषण*) स्थिती*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
+- प्रमाणनामुळे मंच, प्रशासकीय किंवा अंमलबजावणी प्रवेशावर अट येते तेथे **अनुच्छेद VI-C** (*भेदभावविरोध*) मधील निर्णयप्रक्रिया आणि कार्यवाही कर्तव्यांसह वाचा; [*भेदभावविरोध, संरक्षित वैशिष्ट्ये, प्रतिष्ठा, अंतरंग-संकेत प्रवेश-अट आणि **अनुच्छेद VII-E** (*प्रौढ संमतीवर आधारित व्यावसायिक लैंगिक सेवा आणि लैंगिक शोषण*) स्थिती*](../../z_subcore_definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - उपविभाग:
   - [§5.4.1](#541-evaluation-requirement) (*मूल्यांकनाची अट*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*प्रणाली-वर्ग प्रमाणबद्धीकरण आणि वाढ*);
@@ -1286,7 +1286,7 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 
 भौतिक प्रभाव असलेली प्रणाली संज्ञ प्राण्यांचे भौतिकदृष्ट्या महत्त्वाचे वर्गीकरण, क्रमवारी, किंमत, प्रवेश-अट, वगळणे किंवा लाभ व भारांचे वाटप करत असेल — पात्रता नियम, मॉडेल वैशिष्ट्ये, क्रमवारी तर्क, मंच धोरण किंवा तुलनीय निर्णय-मार्गांद्वारेही — तेव्हा हा विभाग लागू होतो.
 
-भौतिकता-अट लागू असेल तेथे प्रणाली संरेखन प्रमाणनाने **अनुच्छेद VI-C** (*भेदभावविरोध*), [वास्तविक न्याय्यता](../../definitions/community_and_fairness.md#substantive-fairness) आणि [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) अंतर्गत **भेदभावविरोधाचे** मूल्यांकन केले पाहिजे.
+भौतिकता-अट लागू असेल तेथे प्रणाली संरेखन प्रमाणनाने **अनुच्छेद VI-C** (*भेदभावविरोध*), [वास्तविक न्याय्यता](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) आणि [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) अंतर्गत **भेदभावविरोधाचे** मूल्यांकन केले पाहिजे.
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 मूल्यांकनाची अट
@@ -1295,16 +1295,16 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 
 प्रणालीवर भौतिकदृष्ट्या अवलंबून असलेल्या निर्णय-मार्गांमुळे पुढीलपैकी कोणत्याही आधारावर संज्ञ प्राण्यांवर भौतिक भार, वगळणे किंवा हानी लादली जाते का हे प्रमाणन प्रक्रियेत ठरवले पाहिजे:
 
-- [संरक्षित वैशिष्ट्ये](../../definitions/community_and_fairness.md#protected-characteristics);
+- [संरक्षित वैशिष्ट्ये](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics);
 - त्यांचे प्रतिनिधी घटक; किंवा
 - [भाषा, संस्कृती आणि वारसा](../../core_05.040_band_continuity.md#language-culture-and-heritage) अंतर्गत विशेषीकरणांसह, कार्यात्मक पर्याय म्हणून वापरले जाणारे मनमानी गट.
 
 [भौतिक दाव](core_00_preamble.md#material-stake) नुसार प्रमाणबद्ध केलेले मूल्यांकन पुढील बाबी करेल:
 
-- [वास्तविक न्याय्यता](../../definitions/community_and_fairness.md#substantive-fairness) अंतर्गत भार व लाभांचे प्रकार तपासणे; आणि
-- [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) अंतर्गत प्रतिनिधी-घटक किंवा विषम-परिणाम जोखीम तपासणे.
+- [वास्तविक न्याय्यता](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) अंतर्गत भार व लाभांचे प्रकार तपासणे; आणि
+- [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) अंतर्गत प्रतिनिधी-घटक किंवा विषम-परिणाम जोखीम तपासणे.
 
-भिन्न वागणूक फक्त दस्तऐवजीकृत [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity), [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) आणि वास्तविक न्याय्यता तिला समर्थन देतात तेव्हाच स्वीकारार्ह आहे. मूल्यांकनाने केवळ नाममात्र तटस्थता, घोषित हेतू किंवा लेबल नव्हे, तर कार्यात्मक परिणाम प्रतिबिंबित केला पाहिजे.
+भिन्न वागणूक फक्त दस्तऐवजीकृत [आवश्यकता](../../z_subcore_definitions/harm_and_proportionality.md#necessity), [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) आणि वास्तविक न्याय्यता तिला समर्थन देतात तेव्हाच स्वीकारार्ह आहे. मूल्यांकनाने केवळ नाममात्र तटस्थता, घोषित हेतू किंवा लेबल नव्हे, तर कार्यात्मक परिणाम प्रतिबिंबित केला पाहिजे.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 प्रणाली-वर्ग प्रमाणबद्धीकरण आणि वाढ
@@ -1345,15 +1345,15 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 - वरच्या स्तरावरील संदर्भ:
   - [भाग क §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*नोंदीतील सामग्री*);
   - [§2](#2-system-class-evaluation) (*प्रणाली-वर्ग मूल्यांकन*); सहभाग मापन कुटुंब (*संवैधानिक मापन म्हणून सुलभता*); **अनुच्छेद VI-D** (*सुलभता*);
-  - [सुलभता](../../definitions/community_and_fairness.md#accessibility),
-  - [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [सुलभता](../../z_subcore_definitions/community_and_fairness.md#accessibility),
+  - [भौतिकता](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency),
-  - [अर्थपूर्ण अभिकर्तृत्व](../../definitions/agency_consent_expression.md#meaningful-agency),
-  - [संरक्षित वैशिष्ट्ये](../../definitions/community_and_fairness.md#protected-characteristics),
-  - [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
-  - [वास्तविक न्याय्यता](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity), आणि
-  - [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) (अध्याय पाच).
+  - [अर्थपूर्ण अभिकर्तृत्व](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency),
+  - [संरक्षित वैशिष्ट्ये](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics),
+  - [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [वास्तविक न्याय्यता](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [आवश्यकता](../../z_subcore_definitions/harm_and_proportionality.md#necessity), आणि
+  - [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) (अध्याय पाच).
 - वरच्या स्तरावरील संदर्भ: तत्त्वे: अध्याय एक
   - [§3.1.5 वर्तमान क्षमता आणि सक्रिय मदत](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*§5.5.2 मधील बदलत्या गरजा; §5.5.3 मधील प्रतिसाद-नसल्यास सुरक्षा उपाय*),
   - [§7.1 मर्यादा शिस्त](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1396,7 +1396,7 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 
 शिक्षणातील सुलभता **अनुच्छेद IV-A** (*समान शैक्षणिक प्रवेश*) अंतर्गतच राहते; येथील कोणतीही बाब ती मर्यादित करत नाही.
 
-ही अट लागू असेल, तर प्रमाणनाने **अनुच्छेद VI-D** (*सुलभता*) आणि [सुलभता](../../definitions/community_and_fairness.md#accessibility) अंतर्गत **सुलभतेचे** मूल्यांकन केले पाहिजे. हा विभाग पुढील बाबी ठरवत नाही:
+ही अट लागू असेल, तर प्रमाणनाने **अनुच्छेद VI-D** (*सुलभता*) आणि [सुलभता](../../z_subcore_definitions/community_and_fairness.md#accessibility) अंतर्गत **सुलभतेचे** मूल्यांकन केले पाहिजे. हा विभाग पुढील बाबी ठरवत नाही:
 
 - सोयींच्या याद्या;
 - इंटरफेस मानके;
@@ -1408,7 +1408,7 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 मूल्यांकनाची अट
 
-प्रणाली नियंत्रित करत असलेल्या क्षेत्रांत संज्ञ प्राणी प्रत्यक्ष सहभागी होऊ शकतात का हे प्रमाणनाने तपासले पाहिजे; केवळ औपचारिक सुविधा, मूलभूत इंटरफेस किंवा कागदोपत्री सोयी अस्तित्वात आहेत का हे नव्हे. [सुलभता](../../definitions/community_and_fairness.md#accessibility) अंतर्गत सहभागावर होणाऱ्या वास्तविक परिणामाची चाचणी [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality) आणि [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) यांनुसार प्रमाणबद्ध केली पाहिजे.
+प्रणाली नियंत्रित करत असलेल्या क्षेत्रांत संज्ञ प्राणी प्रत्यक्ष सहभागी होऊ शकतात का हे प्रमाणनाने तपासले पाहिजे; केवळ औपचारिक सुविधा, मूलभूत इंटरफेस किंवा कागदोपत्री सोयी अस्तित्वात आहेत का हे नव्हे. [सुलभता](../../z_subcore_definitions/community_and_fairness.md#accessibility) अंतर्गत सहभागावर होणाऱ्या वास्तविक परिणामाची चाचणी [भौतिकता](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) आणि [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) यांनुसार प्रमाणबद्ध केली पाहिजे.
 
 पुनरावलोकनकर्त्यांनी पुढील बाबींकडे लक्ष दिले पाहिजे:
 
@@ -1418,12 +1418,12 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 - [संज्ञत्व-वगळणाविरोध](../../core_05.055_band_participation.md#sentience-non-exclusion) शी विसंगत असलेले वगळणे; आणि
 - वेळापत्रक, स्थळनिवड, प्रमाणपत्र, संगणकीय प्रवेश किंवा तत्सम यंत्रणांद्वारे संज्ञ प्राण्यांना अप्रत्यक्षरीत्या बाहेर ठेवणारी रचना (प्रतिनिधीमार्फत नकार).
 
-सोयी कशा रचल्या आहेत यावरही प्रमाणनाने [संरक्षित वैशिष्ट्ये](../../definitions/community_and_fairness.md#protected-characteristics) आणि [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) लागू केले पाहिजे. सोयीवरील कोणतीही मर्यादा दस्तऐवजीकृत करून [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity), [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) आणि [वास्तविक न्याय्यता](../../definitions/community_and_fairness.md#substantive-fairness) यांच्या अटी पूर्ण केल्या पाहिजेत.
+सोयी कशा रचल्या आहेत यावरही प्रमाणनाने [संरक्षित वैशिष्ट्ये](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics) आणि [संरक्षित वैशिष्ट्यांचे प्रतिनिधीकरण आणि विषम परिणाम](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) लागू केले पाहिजे. सोयीवरील कोणतीही मर्यादा दस्तऐवजीकृत करून [आवश्यकता](../../z_subcore_definitions/harm_and_proportionality.md#necessity), [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) आणि [वास्तविक न्याय्यता](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) यांच्या अटी पूर्ण केल्या पाहिजेत.
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 व्याप्तीतील प्रोफाइल
 
-[सुलभता](../../definitions/community_and_fairness.md#accessibility) अंतर्गत व्याप्तीत येणाऱ्या प्रत्येक संज्ञ प्राणी-रूप आणि क्षमता-प्रोफाइलसाठी कागदी अनुपालन नव्हे, तर वास्तविक सहभागाची चाचणी झाली पाहिजे:
+[सुलभता](../../z_subcore_definitions/community_and_fairness.md#accessibility) अंतर्गत व्याप्तीत येणाऱ्या प्रत्येक संज्ञ प्राणी-रूप आणि क्षमता-प्रोफाइलसाठी कागदी अनुपालन नव्हे, तर वास्तविक सहभागाची चाचणी झाली पाहिजे:
 
 - **गणले जाणारे प्रोफाइल:** संवेदन, आकलन, हालचाल आणि संवाद प्रोफाइल; संज्ञ प्राणी आपल्या शरीररचनेतून (**शरीररचना-इंटरफेस**) किंवा संगणकीय माध्यमातून (**संगणकीय-इंटरफेस**) कसा जोडतो यासंबंधी प्रोफाइल; आणि तुलनीय प्रोफाइल.
 - **काळानुसार गरजा कशा बदलतात:** प्रोफाइल **स्थिर** (तसेच राहणारे), **प्रासंगिक** (येत-जात राहणारे) किंवा **विकसनशील** (संज्ञ प्राणी विकसित होताना बदलणारे) असू शकतात. तिन्ही प्रकारांना समानरीत्या संरक्षण आहे; [अध्याय एक §3.1.5 वर्तमान क्षमता आणि सक्रिय मदत](core_01_a_values_principles.md#315-present-capability-and-proactive-help) नुसार प्रत्येकाचा निर्णय संज्ञ प्राणी पूर्वी काय करू शकत होता किंवा त्याच्या लेबलावरून नव्हे, तर आत्ता काय करू शकतो यावर होतो.
@@ -1470,11 +1470,11 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
   - [विश्वासार्हता](../../core_05.040_band_continuity.md#trustworthiness),
   - [विश्वास](../../core_05.040_band_continuity.md#trust),
   - [विश्वासाची घसरण आणि दिशाभूल करणारे अवलंबित्व](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [आव्हानक्षमता](../../definitions/accountability_and_redress.md#contestability),
-  - [निवारण आणि सुधारणा](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [आव्हानक्षमता](../../z_subcore_definitions/accountability_and_redress.md#contestability),
+  - [निवारण आणि सुधारणा](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation),
   - [प्रोत्साहन-सुसंरेखन](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [प्रतिवर्तनीयता](../../core_05.040_band_continuity.md#reversibility),
-  - [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [भौतिकता](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [अवलंबित्व](../../core_05.040_band_continuity.md#dependency), आणि
   - [जोखीम](../../core_05.040_band_continuity.md#risk) (अध्याय पाच).
 - पूर्वस्रोत: तत्त्वे: अध्याय एक
@@ -1532,7 +1532,7 @@ CS-6.305 (*माहितीचे प्रकार आणि हाताळ
 - प्रणालीतील बक्षिसे फसवणूक किंवा नियमांना बगल देण्यास प्रोत्साहन देतात का (**अनुच्छेद XIII-D** (*प्रोत्साहन-सुसंरेखन बंधन*)); आणि
 - जिथे महत्त्वाचे आहे तिथे अपयश लपवले किंवा कोणाचेही अधिकार शांतपणे काढून न घेता प्रणाली प्रामाणिकपणे अपयशातून सावरू शकते का (**अनुच्छेद XIII-F** (*लवचिकता आणि स्वयं-उपचार आधाररेषा*)).
 
-चाचणी [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality), [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) आणि [जोखीम](../../core_05.040_band_continuity.md#risk) यांनुसार प्रमाणबद्ध असते.
+चाचणी [भौतिकता](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality), [अवलंबित्व](../../core_05.040_band_continuity.md#dependency) आणि [जोखीम](../../core_05.040_band_continuity.md#risk) यांनुसार प्रमाणबद्ध असते.
 
 मूल्यांकनात कालांतराने, प्रमाणानुसार आणि अवलंबित्वानुसार होणारा कार्यात्मक परिणाम दिसला पाहिजे; पुढील बाबींवर ते आधारित नसावे:
 

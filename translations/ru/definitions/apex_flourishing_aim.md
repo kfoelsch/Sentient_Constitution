@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Место в корпусе (неоперативное): структура файла и правила чтения</span></strong></summary>
 
-> Этот файл — **пилот читательского языка** [английской Главы пятой, конституционной цели Расцвета](../../../definitions/apex_flourishing_aim.md). **Не** является связывающей частью Конституции сентентов. **Не** является второй конституцией. **Не** является изданием к отправке. **Закреплён** за `SC-Corpus-2026.08.09`. Если этот перевод и английский оригинал кажутся расходящимися, побеждает нумерованный файл [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md). Порядок чтения и метаданные издания ведутся в [README.md](../../../README.md). Метод и глоссарий: [translations/ru/README.md](../README.md).
+> Этот файл — **пилот читательского языка** [английской Главы пятой, конституционной цели Расцвета](../../../z_subcore_definitions/apex_flourishing_aim.md). **Не** является связывающей частью Конституции сентентов. **Не** является второй конституцией. **Не** является изданием к отправке. **Закреплён** за `SC-Corpus-2026.08.09`. Если этот перевод и английский оригинал кажутся расходящимися, побеждает нумерованный файл [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md). Порядок чтения и метаданные издания ведутся в [README.md](../../../README.md). Метод и глоссарий: [translations/ru/README.md](../README.md).
 >
 > **Предыдущий (этот язык):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - Исход: [Компас Главы пятой](../core_05__definitions_home.md#компас-и-карта-определений-главы-пятой); [Две конституционные цели](../core_00_preamble.md#two-constitutional-aims); глосса слоя принципов в [Преамбуле §1](../core_00_preamble.md#flourishing).
 - Назначение: Принципы: [§2 Основополагающая цель: благополучие](../core_01_a_values_principles.md); [§3 Не подлежащие переговору ограничения принципа: Безопасность и Истина](../core_01_a_values_principles.md); [§4 Доверие](../core_01_a_values_principles.md); [§11.1.5 Дисциплина заявлений о конституционных исходах](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Декомпозиция конституционной цели](apex_flourishing_aim.md#flourishing-aim-decomposition); файлы полос Тетрады, где **Расцвет** — первичная цель по [Компасу Главы пятой](../core_05__definitions_home.md#компас-и-карта-определений-главы-пятой).
-- Читать вместе с: [Благополучие](../../../core_05.040_band_continuity.md#wellbeing), [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Истина (конституционное ограничение)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [Надёжность](../../../core_05.040_band_continuity.md#trustworthiness), [Значимая агентность](../../../definitions/agency_consent_expression.md#meaningful-agency), [Расхождение заместительных показателей](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Захват системы](../../../core_05.040_band_continuity.md#system-capture), [Преемственность (Конституционная цель)](apex_continuity_aim.md#continuity-aim-constitutional) (парная цель — ни одну нельзя преследовать за счёт другой), [Конституционная тетрада](../core_00_preamble.md#constitutional-tetrad), масштабированная к [материальной ставке](../core_00_preamble.md#material-stake) (рамка легитимности этой цели — не пятая составляющая), и семья измерений Расцвета.
+- Читать вместе с: [Благополучие](../../../core_05.040_band_continuity.md#wellbeing), [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Истина (конституционное ограничение)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [Надёжность](../../../core_05.040_band_continuity.md#trustworthiness), [Значимая агентность](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), [Расхождение заместительных показателей](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Захват системы](../../../core_05.040_band_continuity.md#system-capture), [Преемственность (Конституционная цель)](apex_continuity_aim.md#continuity-aim-constitutional) (парная цель — ни одну нельзя преследовать за счёт другой), [Конституционная тетрада](../core_00_preamble.md#constitutional-tetrad), масштабированная к [материальной ставке](../core_00_preamble.md#material-stake) (рамка легитимности этой цели — не пятая составляющая), и семья измерений Расцвета.
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: Защищать и улучшать благополучие сентентов — конституционную цель, которую эта запись называет.
   - **В охвате:** оценивать системы против этой цели, используя строительные блоки Расцвета и семьи измерений, перечисленные в [Декомпозиции конституционной цели](apex_flourishing_aim.md#flourishing-aim-decomposition).
   - **Зависит от:** строительных блоков, названных в [Преамбуле §1](../core_00_preamble.md#flourishing). Подробный охват каждого термина и правила как измерять живут на его собственном определении; начните с [Декомпозиции конституционной цели](apex_flourishing_aim.md#flourishing-aim-decomposition):
-    - [Истина (конституционное ограничение)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint);
+    - [Истина (конституционное ограничение)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint);
     - [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint);
     - [Надёжность](../../../core_05.040_band_continuity.md#trustworthiness); и
-    - [Значимая агентность](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Значимая агентность](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - Вне охвата: детали листового определения, ярусы измерения и механика реализации, которыми владеют файлы полос и CJS.
 <a id="flourishing-constitutional-m"></a>
 - M: Как узнать, действительно ли благополучие сентентов защищено и улучшено. Эта строка только указывает на меры; правила как измерять сидят на каждом связанном определении.
@@ -71,10 +71,10 @@
 
 **Составляющие** (названные в [Преамбуле §1](../core_00_preamble.md#flourishing)) — дом определения и кластер совместного вызова:
 
-- **Истина** — [Истина (конституционное ограничение)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *Истина и эпистемическая целостность*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **Истина** — [Истина (конституционное ограничение)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *Истина и эпистемическая целостность*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **Безопасность** — [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint); [*Устойчивость к сбоям, Безопасность, Обратимость, Самовосстановление, Каскадный сбой, Экзистенциальный риск, Средовые предпосылки и Благополучие*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **Надёжность** — [Надёжность](../../../core_05.040_band_continuity.md#trustworthiness); [Def.C4 *Доверие и надёжность*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **Значимая агентность** — [Значимая агентность](../../../definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *Самоопределение, значимая агентность, выражение, образовательная агентность и волевая целостность*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **Значимая агентность** — [Значимая агентность](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *Самоопределение, значимая агентность, выражение, образовательная агентность и волевая целостность*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **Другие первичные кластеры Расцвета** (вызывайте по охвату допуска; не перечислены как дома составляющих выше):
 
@@ -82,10 +82,10 @@
 - [Def.P2 *Связывающий выбор затрагиваемых сторон*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *Граница коллективного вреда, вред, и притеснение и травля*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *Семейства форумов и маршрутизация споров*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *Прозрачность, аудитируемость и верификация*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *Прозрачность, аудитируемость и верификация*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *Состояние траектории, вклад и нарушение*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *Приватность (информационная)*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *Корпус и стек власти*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *Корпус и стек власти*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@
 
 *Простыми словами: эти вопросы спрашивают, действительно ли сентенты поддерживаются в благополучии, безопасности и агентности — не вовлечённость по заместительным показателям и не пропускная способность. Это дом Главы пятой для семьи измерений Расцвета; Преамбула §2 сохраняет вопрос категории простым языком, а таблица семьи и маршрутизация определений живут здесь.*
 
-*Материальность* ([Определение материальности](../../../definitions/materiality_and_scrutiny.md#materiality)) интегративная — не отдельная категория измерения; она масштабирует, насколько сильно эта семья применяется под [материальной ставкой](../core_00_preamble.md#material-stake).
+*Материальность* ([Определение материальности](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) интегративная — не отдельная категория измерения; она масштабирует, насколько сильно эта семья применяется под [материальной ставкой](../core_00_preamble.md#material-stake).
 
 | Подсемья | Простой вопрос | Главное конституционное использование |
 |---|---|---|
@@ -122,4 +122,4 @@
 
 **Следующий файл (на этом языке):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**Связывающий оригинал:** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**Связывающий оригинал:** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

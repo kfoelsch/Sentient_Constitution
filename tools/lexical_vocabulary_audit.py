@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, FORUM_DIR
+
 import argparse
 import datetime as dt
 import os
@@ -348,9 +350,9 @@ _CONSTITUTIONAL_GOVERNANCE_SAFEGUARDS = re.compile(
     re.IGNORECASE,
 )
 _IMPLEMENTATION_CORPUS_PREFIXES = (
-    "corpus_institutions/",
-    "corpus_joint_structure/",
-    "corpus_forum/",
+    f"{INSTITUTIONS_DIR}/",
+    f"{JOINT_STRUCTURE_DIR}/",
+    f"{FORUM_DIR}/",
 )
 
 _MALFORMED_CONSTITUTIONAL: list[tuple[str, re.Pattern[str]]] = [
@@ -2387,7 +2389,7 @@ def report_markdown(run_date: str, scope: list[str], findings: list[Finding]) ->
         "- **`prefer-sentients-not-person-people-phrasing`:** reject standalone **person** / **persons** (including possessives), **people**, and **people and agents** → use **sentient** / **sentients** (or another defined corpus term). Exceptions are preserved by boundary rules for compounds and lemmas such as **in-person**, **personal**, **personnel**, **persona**, **personalized**, and **non-personal data**.",
         "- **`avoid-accession-jargon`:** reject **accede**, **acceding**, and **accession** → prefer **join** / **joining** / **additional parties** adoption wording.",
         "- **`avoid-undefined-breach-family`:** reject standalone **breach** / **breaches** / **breached** / **breaching**, **duty breach**, and **duty-breaching** → prefer **violation**, **non-compliance**, **unmet duties**, or defined Chapter Ten typing (see `.cursor/rules/clarity.mdc`). *Enforced on every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01).*",
-        "- **`avoid-seriously`:** reject **seriously** → use **materially** / **material** (the defined [Subcore 3-N — Materiality](definitions/materiality_and_scrutiny.md#materiality-determination) threshold), not an intensity adverb.",
+        "- **`avoid-seriously`:** reject **seriously** → use **materially** / **material** (the defined [Subcore 3-N — Materiality](z_subcore_definitions/materiality_and_scrutiny.md#materiality-determination) threshold), not an intensity adverb.",
         "- **`avoid-reasonably-well-or-effective`:** reject **reasonably well** / **reasonably effective** / **reasonably effectively** (undefined threshold) → name the purpose the alternative must serve, e.g. **would still prevent the material harm or systemic risk**.",
         "- **`avoid-reasonably-observable`:** reject **reasonably observable** (undefined threshold) → use the defined **material** standard, e.g. **when material Proxy Divergence is observable**. *Enforced on every scanned file except `doc_architecture.md` (AUDIT-SCOPE-01).*",
         "- **`avoid-instrument`:** reject **instrument** / **instruments** → name the thing (**System Charter**, **Institutional Charter**, **rule set**, **record**, **act**), or use **document** / **text**. *Currently enforced on the numbered `core_*` and `corpus_*` files, `implementation/`, the front doors, guides, docs, `evaluation/` and `project/` (`_INSTRUMENT_SCOPE` and `_INSTRUMENT_SCOPE_PREFIXES`), except dated records and translation drafts, inside `tools/lexical_vocabulary_audit.py`.*",

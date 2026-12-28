@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-D**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.4–12.9. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-D**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.4–12.9. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
 > **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
-> **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
+> **Downstream:** [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
 
@@ -26,7 +26,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*); [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*); [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
-- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Read with: [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -36,7 +36,7 @@
 
 **Purpose:** **Subcore 4-D** defines the six types that are restricted or non-accessible by default and sets their access and handling duties.
 
-**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) places these types in the *restricted by default* and *non-accessible by default* bands and sets the shared band rules; this Subcore states each type's content, its privacy homes, and its duties. It is the systems-layer rulebook for the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster for these types.
+**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) places these types in the *restricted by default* and *non-accessible by default* bands and sets the shared band rules; this Subcore states each type's content, its privacy homes, and its duties. It is the systems-layer rulebook for the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster for these types.
 
 **Subcore scope:** Every system and institution that holds **Type F**, **Type H**, **Type I**, **Type K**, **Type N**, or **Type S** data, including such content found inside open or audit-accessible material.
 
@@ -45,7 +45,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
-- Read with: [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Read with: [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -59,9 +59,9 @@ Exposure of restricted data is often irreversible. A leaked key lets someone act
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](definitions/apex_participation_leg.md#participation): sentients decide who reaches data about them;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): sentients decide who reaches data about them;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients are protected from exposure and manipulation;
     - [Continuity](core_00.000_preamble.md#continuity): security-sensitive material does not expose systems to attack;
@@ -112,7 +112,7 @@ Exposure of restricted data is often irreversible. A leaked key lets someone act
 **Accessibility posture:** Restricted by default ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Privacy homes:**
-- [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary) — logging and monitoring, so that non-personal system records do not become a means of tracking sentients
+- [Surveillance Boundary](z_subcore_definitions/privacy_and_information.md#defc24-surveillance-boundary) — logging and monitoring, so that non-personal system records do not become a means of tracking sentients
 
 Type H is non-personal, so the personal-data privacy homes do not attach to it as such. They attach as soon as information, alone or combined with other reasonably available information, concerns an identifiable sentient, because that information is then **Type I** ([§5 Type I](#5-type-i-personal-data)).
 
@@ -126,7 +126,7 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 
 **Disclosure posture:** **Restricted by default** under the **restricted by default** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)).
 - Access is allowed to the extent necessary for **system operation**, **accountability**, **dispute resolution**, and **audit**. A sentient’s access to information about its own activity is a **Type I** right under [§5 Type I](#5-type-i-personal-data).
-- **Public transparency** is allowed for aggregated or de-identified data only where re-identification or reconstruction is not reasonably possible. That test is set by [Derived Information](definitions/privacy_and_information.md#defi-i5-derived-information) and the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle). The party relying on the aggregate or de-identified label carries that showing. Release scope scales with [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+- **Public transparency** is allowed for aggregated or de-identified data only where re-identification or reconstruction is not reasonably possible. That test is set by [Derived Information](z_subcore_definitions/privacy_and_information.md#defi-i5-derived-information) and the [Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle). The party relying on the aggregate or de-identified label carries that showing. Release scope scales with [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 #### 4.1 Type H Access and Handling Duties
 
@@ -185,12 +185,12 @@ Where aggregation, analysis, or linkage of **Type H** would make a sentient reas
 **Accessibility posture:** Restricted by default ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Privacy homes:**
-- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) — personal and likeness information
-- [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection) — identity-linked inference
-- [Likeness and Documentary Depiction Interface](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) and [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) — likeness and voice
+- [Privacy (Informational)](z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational) — personal and likeness information
+- [Identity Data Protection](z_subcore_definitions/privacy_and_information.md#defc21-identity-data-protection) — identity-linked inference
+- [Likeness and Documentary Depiction Interface](z_subcore_definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) and [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) — likeness and voice
 - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) — health, biometric, and substrate-linked records
 - [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*) — a sentient's own interaction-derived data
-- [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary) — logging, monitoring, and activity tracking of sentients
+- [Surveillance Boundary](z_subcore_definitions/privacy_and_information.md#defc24-surveillance-boundary) — logging, monitoring, and activity tracking of sentients
 
 **Definition:** Information about an identified or reasonably identifiable sentient, including a deceased sentient, and information that can reasonably be linked back to that sentient alone or with other reasonably available information. It includes personal, relational, behavioral, health, financial, identity, attribution, and participation information, and inferences about a sentient. A pseudonym, removed name, prior publication, or change of holder does not end Type I treatment while re-identification remains reasonably possible. Identity and verification material in the examples below, such as credentials, keys, signatures, and identifiers, is **also Type K** where it performs an identification or authentication function ([§6 Type K](#6-type-k-key--identity-and-verification-data)). Examples include:
 - **Credentials and identifiers:**
@@ -270,7 +270,7 @@ Where aggregation, analysis, or linkage of **Type H** would make a sentient reas
 
 **Accessibility posture:** By subtype: **Public K** is open / accessible by default for its authorized purpose; **Private K** is restricted by default ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)).
 
-**Privacy homes:** [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) and [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection) apply where Type K information concerns a sentient.
+**Privacy homes:** [Privacy (Informational)](z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational) and [Identity Data Protection](z_subcore_definitions/privacy_and_information.md#defc21-identity-data-protection) apply where Type K information concerns a sentient.
 
 **Definition:** Information used to establish, verify, or link an identity, or to authenticate an action or authority, for a sentient, system, or institution — together with cryptographic keys and secret cryptographic material used to encrypt, sign, or protect data or systems. It includes identifiers, identity bindings, verification material, credentials, authentication and signing keys, and data-encryption keys.
 
@@ -318,8 +318,8 @@ Being discoverable, leaked, copied, or previously exposed does not by itself aut
 **Accessibility posture:** Non-accessible by default ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Privacy homes:**
-- [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary)
-- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) — internal-state-adjacent information
+- [Protected Internal-State Boundary](z_subcore_definitions/privacy_and_information.md#defc23-protected-internal-state-boundary)
+- [Privacy (Informational)](z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational) — internal-state-adjacent information
 - [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)
 - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*)
 
@@ -392,8 +392,8 @@ Shared consent-integrity and security-/intelligence-use record duties are in [Su
 
 **Privacy homes:**
 - [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
-- [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary) — security monitoring and investigation that reaches sentients
-- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) — protected-party, witness, and at-risk data held under this type
+- [Surveillance Boundary](z_subcore_definitions/privacy_and_information.md#defc24-surveillance-boundary) — security monitoring and investigation that reaches sentients
+- [Privacy (Informational)](z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational) — protected-party, witness, and at-risk data held under this type
 
 **Definition:** Data whose disclosure would create material risk of enabling targeted or disproportionate harm, exploitation, evasion of safeguards, or compromise of critical systems or investigations. This category supports harm prevention, integrity, and response to adversarial or emergent threats. Examples include:
 
@@ -421,7 +421,7 @@ Shared consent-integrity and security-/intelligence-use record duties are in [Su
 - **restricted evidence** from justified investigative processes
 
 **Disclosure posture:** **Restricted while justified**; **deferred disclosure** when justification ends, under the **restricted by default** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)).
-- Where restriction and disclosure are both possible, systems must **demonstrate** that restriction **reduces net harm** relative to disclosure under [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+- Where restriction and disclosure are both possible, systems must **demonstrate** that restriction **reduces net harm** relative to disclosure under [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality).
 - Existence of restricted data must be disclosed wherever feasible if disclosure does **not** itself create material risk, including:
   - the **general nature** of the risk or investigation
   - the **reason** for restriction

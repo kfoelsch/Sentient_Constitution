@@ -12,6 +12,8 @@ interpretive trigger on the same line.
 
 from __future__ import annotations
 
+from corpus_paths import SYSTEMS_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, FORUM_DIR
+
 import argparse
 import json
 import pathlib
@@ -34,10 +36,10 @@ HEADING = re.compile(r"^(#{1,6})\s+(.+)$")
 FOOTER_LINE = re.compile(r"^\*\*(?:Next|Previous) file:\*\*")
 
 ADOPTED_IMPLEMENTATION_PREFIXES = (
-    "corpus_joint_structure/",
-    "corpus_institutions/",
-    "corpus_systems/",
-    "corpus_forum/",
+    f"{JOINT_STRUCTURE_DIR}/",
+    f"{INSTITUTIONS_DIR}/",
+    f"{SYSTEMS_DIR}/",
+    f"{FORUM_DIR}/",
 )
 
 TRIGGER_PHRASES = (

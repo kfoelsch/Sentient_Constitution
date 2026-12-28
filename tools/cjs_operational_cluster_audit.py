@@ -14,6 +14,8 @@ Fails when:
 
 from __future__ import annotations
 
+from corpus_paths import JOINT_STRUCTURE_DIR
+
 import argparse
 import json
 import re
@@ -25,20 +27,20 @@ from cjs_odef_format import LEGACY_OP_RE, titled_guidepost_entries
 from definition_separator_format import audit_separator_lines
 
 CJS1_FILES = (
-    "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md",
-    "corpus_joint_structure/cjs_23.105_drafting_contracts.md",
-    "corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md",
-    "corpus_joint_structure/cjs_06.105_support_hosting_classification.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_00.110_scope_purpose_boundary_interface.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_23.105_drafting_contracts.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.140_odef_parse_mechanics.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_06.105_support_hosting_classification.md",
 )
 CJS1_FILE = CJS1_FILES[0]
-OPERATIONAL_CLUSTER_GLOB = "corpus_joint_structure/cjs_03*.md"
-OPERATIONAL_COMPASS_FILE = "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md"
+OPERATIONAL_CLUSTER_GLOB = f"{JOINT_STRUCTURE_DIR}/cjs_03*.md"
+OPERATIONAL_COMPASS_FILE = f"{JOINT_STRUCTURE_DIR}/cjs_03.105_cross_implementation_operational_terms.md"
 OPERATIONAL_BAND_FILES = [
-    "corpus_joint_structure/cjs_03.110_oversight_operations.md",
-    "corpus_joint_structure/cjs_03.120_participation_operations.md",
-    "corpus_joint_structure/cjs_03.125_accountability_operations.md",
-    "corpus_joint_structure/cjs_03.130_continuity_operations.md",
-    "corpus_joint_structure/cjs_03.135_integrative_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.110_oversight_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.120_participation_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.125_accountability_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.130_continuity_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.135_integrative_operations.md",
 ]
 EXPECTED_OPERATIONAL_CLUSTER_IDS = [str(n) for n in range(2, 24)]
 
@@ -135,7 +137,7 @@ def audit_cjs1_op_clusters(root: Path) -> list[str]:
 def audit_operational_legacy_op_lines(root: Path) -> list[str]:
     findings: list[str] = []
     for rel in OPERATIONAL_BAND_FILES + [
-        "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md"
+        f"{JOINT_STRUCTURE_DIR}/cjs_03.105_cross_implementation_operational_terms.md"
     ]:
         path = root / rel
         if not path.is_file():
@@ -244,7 +246,7 @@ def audit_letter_cluster_citations(root: Path) -> list[str]:
 
 def audit_operational_separators(root: Path) -> list[str]:
     findings: list[str] = []
-    for rel in [OPERATIONAL_COMPASS_FILE, *OPERATIONAL_BAND_FILES, "corpus_joint_structure/cjs_03.115_audit_process.md"]:
+    for rel in [OPERATIONAL_COMPASS_FILE, *OPERATIONAL_BAND_FILES, f"{JOINT_STRUCTURE_DIR}/cjs_03.115_audit_process.md"]:
         path = root / rel
         if not path.exists():
             continue

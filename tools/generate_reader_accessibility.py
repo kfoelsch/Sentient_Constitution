@@ -17,6 +17,8 @@ Usage (from the repo root)::
 
 from __future__ import annotations
 
+from corpus_paths import DEFINITIONS_DIR
+
 import argparse
 import json
 import re
@@ -56,17 +58,17 @@ REGISTRY_REL = "ai_corpus/indexes/definition_registry.json"
 FEATURED_QUERIES: tuple[tuple[str, str, str], ...] = (
     ("material stake", "core_00.000_preamble.md", "1-the-model"),
     ("Constitutional Tetrad", "core_00.000_preamble.md", "1-the-model"),
-    ("Flourishing", "definitions/apex_flourishing_aim.md", "flourishing-constitutional"),
-    ("Continuity", "definitions/apex_continuity_aim.md", "continuity-aim-constitutional"),
-    ("Participation", "definitions/apex_participation_leg.md", "participation-constitutional"),
-    ("Oversight", "definitions/apex_oversight_leg.md", "oversight-constitutional"),
-    ("Accountability", "definitions/apex_accountability_leg.md", "accountability"),
-    ("Timeliness", "definitions/apex_timeliness_leg.md", "timeliness-constitutional"),
-    ("standing", "definitions/standing.md", "defa312-standing-record"),
-    ("sentience", "definitions/sentience_and_personhood.md", "defp17-sentient"),
-    ("certification", "definitions/system_certification.md", "defc-s81-system-alignment-certification"),
-    ("Contestability", "definitions/accountability_and_redress.md", "defa-s17-contestability"),
-    ("Auditability", "definitions/transparency_and_audit.md", "defo11-auditability"),
+    ("Flourishing", f"{DEFINITIONS_DIR}/apex_flourishing_aim.md", "flourishing-constitutional"),
+    ("Continuity", f"{DEFINITIONS_DIR}/apex_continuity_aim.md", "continuity-aim-constitutional"),
+    ("Participation", f"{DEFINITIONS_DIR}/apex_participation_leg.md", "participation-constitutional"),
+    ("Oversight", f"{DEFINITIONS_DIR}/apex_oversight_leg.md", "oversight-constitutional"),
+    ("Accountability", f"{DEFINITIONS_DIR}/apex_accountability_leg.md", "accountability"),
+    ("Timeliness", f"{DEFINITIONS_DIR}/apex_timeliness_leg.md", "timeliness-constitutional"),
+    ("standing", f"{DEFINITIONS_DIR}/standing.md", "defa312-standing-record"),
+    ("sentience", f"{DEFINITIONS_DIR}/sentience_and_personhood.md", "defp17-sentient"),
+    ("certification", f"{DEFINITIONS_DIR}/system_certification.md", "defc-s81-system-alignment-certification"),
+    ("Contestability", f"{DEFINITIONS_DIR}/accountability_and_redress.md", "defa-s17-contestability"),
+    ("Auditability", f"{DEFINITIONS_DIR}/transparency_and_audit.md", "defo11-auditability"),
     ("independent review", "core_15.000_forum.md", "chapter-fifteen-standards-routing-and-forum-cases"),
 )
 

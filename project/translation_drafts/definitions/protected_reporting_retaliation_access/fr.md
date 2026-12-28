@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Sources en aval: [12. Processus de résolution des conflits constitutionnels](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process); [§17 Gouvernance sous discipline de gestion](../../../../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) — lorsque les représailles ou l’entrave déforment les voies de contestation et de responsabilité.
-- Composante du groupe: [Signalement protégé et prévention des représailles](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- Composante du groupe: [Signalement protégé et prévention des représailles](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - À lire avec:
-  - [Signalement protégé (lanceur d’alerte)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-  - [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Responsabilité](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Préservation des preuves](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Équité procédurale](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Réparation et recours](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [Capture du système](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture).
+  - [Signalement protégé (lanceur d’alerte)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
+  - [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Responsabilité](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Préservation des preuves](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [Équité procédurale](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+  - [Réparation et recours](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Capture du système](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
@@ -28,13 +28,13 @@
 
 - **Ce que c’est**
   - **Dans le champ:**
-    - **Couvre:** Toute représaille, menace, pénalité, exclusion, atteinte à la réputation, refus d’accès, manipulation de dossiers ou obstruction du processus matériellement liée au signalement protégé, à la préservation des preuves, à la participation à un audit, à la contestation, à l’examen ou au recours. [Préservation des preuves](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
+    - **Couvre:** Toute représaille, menace, pénalité, exclusion, atteinte à la réputation, refus d’accès, manipulation de dossiers ou obstruction du processus matériellement liée au signalement protégé, à la préservation des preuves, à la participation à un audit, à la contestation, à l’examen ou au recours. [Préservation des preuves](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
     - **Règle:** Prévenir les mesures défavorables ou obstacles matériellement liés au signalement protégé ou à la participation à un examen.
     - **Pas une défense:** Une étiquette antireprésailles ne prouve pas une protection effective.
   - **Hors champ:** Gestion ordinaire des performances, planification ou allocation de ressources sans lien matériel avec un signalement protégé ou un examen.
 <a id="protected-reporting-retaliation-and-access-interference-a"></a>
 - **Mesurer et évaluer**
-  - **Mesure principale:** [Famille de mesure de la responsabilité](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — Les structures de récompense, le pouvoir de marché et la responsabilité rendent-ils les devoirs effectifs ?
+  - **Mesure principale:** [Famille de mesure de la responsabilité](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — Les structures de récompense, le pouvoir de marché et la responsabilité rendent-ils les devoirs effectifs ?
 
     **Évaluation principale:** Inclure les représailles indirectes et différées. Exemples :
 
@@ -45,7 +45,7 @@
     - utiliser la dépendance comme pression
     - abuser de la confidentialité
     - retarder la procédure pour épuiser le signalant ou demandeur
-  - **Mesure secondaire:** [Signalement protégé (lanceur d’alerte)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [Équité procédurale](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), [Capture du système](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture) — Mesures associées qui peuvent faire échouer la prévention des représailles même si des politiques existent sur le papier.
+  - **Mesure secondaire:** [Signalement protégé (lanceur d’alerte)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Équité procédurale](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness), [Capture du système](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture) — Mesures associées qui peuvent faire échouer la prévention des représailles même si des politiques existent sur le papier.
 
     **Évaluation secondaire:** Traiter l’entrave à l’accès comme étroitement liée aux représailles lorsqu’elle empêche réellement le signalement, l’examen ou le recours.
 <a id="protected-reporting-retaliation-and-access-interference-c"></a>

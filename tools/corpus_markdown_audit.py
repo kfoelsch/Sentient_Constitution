@@ -25,6 +25,8 @@ must end with a colon too.
 
 from __future__ import annotations
 
+from corpus_paths import DEFINITIONS_DIR
+
 import argparse
 import pathlib
 import re
@@ -383,13 +385,13 @@ DEFAULT_THEMATIC_BREAK_TARGETS: tuple[str, ...] = (
     "subcore_03.020_definition_integrity.md",
     "subcore_03.030_burden_traceability_verification.md",
     "core_03.000_definitions_home.md",
-    "definitions/apex_accountability_leg.md",
-    "definitions/apex_continuity_aim.md",
-    "definitions/apex_flourishing_aim.md",
-    "definitions/apex_oversight_leg.md",
-    "definitions/apex_participation_leg.md",
-    "definitions/apex_timeliness_leg.md",
-    "definitions/apex_constitutional_performance.md",
+    f"{DEFINITIONS_DIR}/apex_accountability_leg.md",
+    f"{DEFINITIONS_DIR}/apex_continuity_aim.md",
+    f"{DEFINITIONS_DIR}/apex_flourishing_aim.md",
+    f"{DEFINITIONS_DIR}/apex_oversight_leg.md",
+    f"{DEFINITIONS_DIR}/apex_participation_leg.md",
+    f"{DEFINITIONS_DIR}/apex_timeliness_leg.md",
+    f"{DEFINITIONS_DIR}/apex_constitutional_performance.md",
     "core_06.000_functional_independence_separation_of_duties.md",
     "subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation",
     "subcore_10.020_standing_assessment.md",

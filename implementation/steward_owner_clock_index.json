@@ -15,7 +15,7 @@
     ],
     "logging_owner": {
       "label": "CS-19.305 §10 inspectable attributable action",
-      "href": "corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action"
+      "href": "z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action"
     }
   },
   "clock_families": {
@@ -92,7 +92,7 @@
         },
         {
           "label": "CS-19.305 §10",
-          "href": "corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action"
+          "href": "z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action"
         }
       ],
       "conflict_rule": "Privacy may shape access controls. It is not a standing-measurement veto.",
@@ -152,11 +152,11 @@
         },
         {
           "label": "Auditability",
-          "href": "definitions/transparency_and_audit.md#auditability"
+          "href": "z_subcore_definitions/transparency_and_audit.md#auditability"
         },
         {
           "label": "CJS-3.115",
-          "href": "corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3"
+          "href": "z_corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3"
         }
       ],
       "conflict_rule": "Oversight requires reconstructability. Deadline, secrecy, and convenience are lower-kind limits; they must not narrow Article XVIII.",
@@ -276,11 +276,11 @@
         },
         {
           "label": "Authority Stack",
-          "href": "definitions/corpus_and_authority.md#authority-stack"
+          "href": "z_subcore_definitions/corpus_and_authority.md#authority-stack"
         },
         {
           "label": "Constitutional Constraint",
-          "href": "definitions/corpus_and_authority.md#constitutional-constraint"
+          "href": "z_subcore_definitions/corpus_and_authority.md#constitutional-constraint"
         }
       ],
       "conflict_rule": "Companions, internal codes, and local policy must satisfy, not narrow, core meaning. Specificity does not beat the Rights Floor.",
@@ -314,7 +314,7 @@
         },
         {
           "label": "Incentive Alignment",
-          "href": "definitions/markets_incentives_innovation.md#incentive-alignment"
+          "href": "z_subcore_definitions/markets_incentives_innovation.md#incentive-alignment"
         }
       ],
       "conflict_rule": "Proxy reward that depends on concealment or on hollowing Safety, Truth, auditability, or contest pathways is a failed test for both kinds of steward.",
@@ -386,11 +386,11 @@
         },
         {
           "label": "Authority Stack",
-          "href": "definitions/corpus_and_authority.md#authority-stack"
+          "href": "z_subcore_definitions/corpus_and_authority.md#authority-stack"
         },
         {
           "label": "Constitutional Constraint",
-          "href": "definitions/corpus_and_authority.md#constitutional-constraint"
+          "href": "z_subcore_definitions/corpus_and_authority.md#constitutional-constraint"
         }
       ],
       "conflict_rule": "Companions may add logging, attribution, and capability limits. They may not swap in a softer internal code or create a substrate-specific duty stack.",
@@ -428,7 +428,7 @@
         },
         {
           "label": "CS-19.305 §10 inspectable attributable action",
-          "href": "corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action"
+          "href": "z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action"
         }
       ],
       "conflict_rule": "Duty to resist attaches to unlawful or unconstitutional instructions, not to a privacy restriction that keeps the reconstructable set inspectable to independent reviewers. Privacy is not a standing-measurement veto.",
@@ -562,11 +562,11 @@
         },
         {
           "label": "CJS-3.125 §11.1",
-          "href": "corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable"
+          "href": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md#cjs-3125-111-market-concentration-threshold-setting-discipline-adopter-tunable"
         },
         {
           "label": "Market Structure",
-          "href": "definitions/markets_incentives_innovation.md#market-structure-constitutional"
+          "href": "z_subcore_definitions/markets_incentives_innovation.md#market-structure-constitutional"
         }
       ],
       "conflict_rule": "Adopter-tunable does not mean adopter-optional. Thresholds that foreseeably never bind, unused enforcement, or no actual review nullify the requirements.",
@@ -594,15 +594,15 @@
         },
         {
           "label": "Proportionate Cross-System Support",
-          "href": "definitions/efficiency_capacity_dependency.md#proportionate-cross-system-support-constitutional"
+          "href": "z_subcore_definitions/efficiency_capacity_dependency.md#proportionate-cross-system-support-constitutional"
         },
         {
           "label": "CS-4.335 §4 dependent-systems map",
-          "href": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-4-dependent-systems-map"
+          "href": "z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-4-dependent-systems-map"
         },
         {
           "label": "CS-4.335 §7 required allocation categories",
-          "href": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-7-required-allocation-categories"
+          "href": "z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-7-required-allocation-categories"
         }
       ],
       "conflict_rule": "Proportionate Cross-System Support is mapped, auditable resource flows. A formula is not required. A press release is not enough.",
@@ -634,7 +634,7 @@
         },
         {
           "label": "Timely Resolution",
-          "href": "definitions/accountability_and_redress.md#timely-resolution-constitutional"
+          "href": "z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional"
         }
       ],
       "conflict_rule": "Published tier windows bind. Adding process that eats the window is delay-as-denial. Throughput is not timely when harm persists.",

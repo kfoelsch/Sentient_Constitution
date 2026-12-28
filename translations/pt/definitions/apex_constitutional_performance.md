@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_constitutional_performance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_constitutional_performance.md)
 
 <a id="constitutional-performance-definitions"></a>
 <a id="definições-constitucionais-de-desempenho"></a>
@@ -49,7 +49,7 @@ Este arquivo é o lar da família de medição **Desempenho constitucional** —
 
 *Lar do Capítulo Cinco para a família de medição Desempenho constitucional. O Preâmbulo §2 conserva a pergunta de categoria em linguagem simples na tabela de panorama; a tabela de família, o uso constitucional e o roteamento de definições vivem aqui.*
 
-A *Materialidade* ([Determinação de materialidade](../../../definitions/materiality_and_scrutiny.md#materiality-determination)) é Integrativa — não uma categoria de medição separada; escala com que força esta família se aplica sob [aposta material](../core_00_preamble.md#material-stake).
+A *Materialidade* ([Determinação de materialidade](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-determination)) é Integrativa — não uma categoria de medição separada; escala com que força esta família se aplica sob [aposta material](../core_00_preamble.md#material-stake).
 
 | Família de medição | Pergunta simples | Uso constitucional principal |
 |---|---|---|

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">在文本库中的位置（非操作性）：文件结构与阅读规则</span></strong></summary>
 
-> 本文件是[英语第五章延续宪法宗旨](../../../definitions/apex_continuity_aim.md)的**读者语言试点**。**不是**感知者宪法的约束性部分。**不是**第二部宪法。**不是**发送版。**钉住** `SC-Corpus-2026.08.09`。若本译文与英语原文看似不一致，以编号文件 [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) 为准。阅读顺序与版本元数据保存在 [README.md](../../../README.md)。方法与用语表：[translations/zh/README.md](../README.md)。
+> 本文件是[英语第五章延续宪法宗旨](../../../z_subcore_definitions/apex_continuity_aim.md)的**读者语言试点**。**不是**感知者宪法的约束性部分。**不是**第二部宪法。**不是**发送版。**钉住** `SC-Corpus-2026.08.09`。若本译文与英语原文看似不一致，以编号文件 [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) 为准。阅读顺序与版本元数据保存在 [README.md](../../../README.md)。方法与用语表：[translations/zh/README.md](../README.md)。
 >
 > **上一篇（本语种）：** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - 上游：[第五章指南针](../core_05__definitions_home.md#第五章指南针与定义地图)；[两项宪法宗旨](../core_00_preamble.md#two-constitutional-aims)；直白宗旨在[序言 §1](../core_00_preamble.md#continuity)。
 - 下游：原则：[第一章 §4.1 韧性与自愈设计](../core_01_a_values_principles.md#10-resilience-and-self-healing-design)；[§12 共享系统能力](../core_01_c_stewardship_capacity_principles.md)；[§11.1.5 宪法结果主张纪律](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline)；[宪法宗旨分解](apex_continuity_aim.md#continuity-aim-decomposition)；延续主题组在 [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band)。
-- 一并阅读：[尽责管理](../../../core_05.040_band_continuity.md#stewardship)、[尽责管理缺陷](../../../core_05.040_band_continuity.md#stewardship-defect)、[生态完整性](../../../core_05.040_band_continuity.md#ecological-integrity)、[依赖](../../../core_05.040_band_continuity.md#dependency)、[替代指标偏离](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)、[生存风险](../../../core_05.040_band_continuity.md#existential-risk)、[级联失败](../../../core_05.040_band_continuity.md#cascading-failure)、[繁盛](apex_flourishing_aim.md#flourishing-constitutional)（成对宗旨 — 任何一项都不得以牺牲另一项为代价来追求；追求掏空**参与**、**监督**、**问责**或**及时性**、使其低于[实质利害](../core_00_preamble.md#material-stake)所要求者的短期收益，即违背**延续**，即使近期产出上升）、按[实质利害](../core_00_preamble.md#material-stake)缩放的[宪法四元](../core_00_preamble.md#constitutional-tetrad)（延续如何保持正当 — 不是第五个构件）、延续测量族，以及[第五章字母目录](../core_05__definitions_home.md#chapter-five-alphabetical-directory)。
+- 一并阅读：[尽责管理](../../../core_05.040_band_continuity.md#stewardship)、[尽责管理缺陷](../../../core_05.040_band_continuity.md#stewardship-defect)、[生态完整性](../../../core_05.040_band_continuity.md#ecological-integrity)、[依赖](../../../core_05.040_band_continuity.md#dependency)、[替代指标偏离](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)、[生存风险](../../../core_05.040_band_continuity.md#existential-risk)、[级联失败](../../../core_05.040_band_continuity.md#cascading-failure)、[繁盛](apex_flourishing_aim.md#flourishing-constitutional)（成对宗旨 — 任何一项都不得以牺牲另一项为代价来追求；追求掏空**参与**、**监督**、**问责**或**及时性**、使其低于[实质利害](../core_00_preamble.md#material-stake)所要求者的短期收益，即违背**延续**，即使近期产出上升）、按[实质利害](../core_00_preamble.md#material-stake)缩放的[宪法四元](../core_00_preamble.md#constitutional-tetrad)（延续如何保持正当 — 不是第五个构件）、延续测量族，以及[第五章字母目录](../core_05__definitions_home.md#chapter-five-alphabetical-directory)。
 
 </details>
 
@@ -56,7 +56,7 @@
   - **主要失败：**
     - 用**延续**永远推迟修补；
     - 把「稳定」当作合规，当它建立在隐蔽风险倾倒、不可逆伤害或把生态负担转嫁给他人之上；
-    - 用普通的「让灯一直亮着」话术去阻断[可质疑性](../../../definitions/accountability_and_redress.md#contestability)或[及时解决](../../../definitions/accountability_and_redress.md#timely-resolution)；或
+    - 用普通的「让灯一直亮着」话术去阻断[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)或[及时解决](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)；或
     - 以实质击败[繁盛](apex_flourishing_aim.md#flourishing-constitutional)的方式追求**延续**，而没有[第一章 §6](../core_01_b_interaction_interpretation.md)下的明确许可。
 
 ---
@@ -118,7 +118,7 @@
 
 *用直白的话说：这些问题问感知者以及他们所依赖的生命系统能否持久 — 在生态上、可靠地、并穿越失败。这是延续测量族的第五章家园；序言 §2 保留直白的类别问题，族表与定义路由住在此处。*
 
-*实质性*（[实质性认定](../../../definitions/materiality_and_scrutiny.md#materiality)）是整合性的 — 不是单独的测量类别。它缩放本族在[实质利害](../core_00_preamble.md#material-stake)下适用的强度。
+*实质性*（[实质性认定](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)）是整合性的 — 不是单独的测量类别。它缩放本族在[实质利害](../core_00_preamble.md#material-stake)下适用的强度。
 
 | 子族 | 直白问题 | 主要宪法用途 |
 |---|---|---|
@@ -135,4 +135,4 @@
 
 **下一文件（本语言）：** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**有约束力的原文：** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**有约束力的原文：** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

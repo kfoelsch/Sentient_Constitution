@@ -442,7 +442,7 @@ LEQU_CALIBRATION_REFERENCE.md میں حوالہ طریقہ اور درجے کی 
 
 مثال 8 کنارے کی مشترکہ بحالی کی تصدیق شدہ شراکت کو سوال 1 کے حقائق سے سوال 2 کے نتائج تک ناپتی ہے۔ مثال 9 چھپائے گئے ٹیسٹ نتائج کے ساتھ آبگیر نگران کی غفلت کی تصدیق شدہ خلاف ورزی ناپتی ہے، متعلقہ شراکت اسے متوازن نہیں کرتی۔ CJS-14.105 کی مثالیں قاعدہ نہیں بڑھاتیں۔
 
-[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+[CJS-14.105 §8](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
 
 <!-- Existing draft excerpt: standing_other_locales/ur__section_11_guide_partial.md; unreviewed. -->
 

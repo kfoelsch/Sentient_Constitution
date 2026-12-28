@@ -11,12 +11,12 @@
 
 - Pemilik kanonis: [Pasal XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Tata Kelola, Kesinambungan, dan Penetapan Ulang Dasar Transisi Adopsi).
 - Komponen kelompok: tidak ada. Entri ini berdiri sendiri dalam jalur Kesinambungan.
-- Sumber hilir: [Pasal XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (Adopsi Bertahap dan Kesinambungan Batas Minimum Hak); [CS-4.350](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (Konstitusi dan Tata Kelola Migrasi Transisi Adopsi); [CI-4.275](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (Tata Kelola Transisi Adopsi dan Evolusi Kelembagaan).
+- Sumber hilir: [Pasal XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (Adopsi Bertahap dan Kesinambungan Batas Minimum Hak); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (Konstitusi dan Tata Kelola Migrasi Transisi Adopsi); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (Tata Kelola Transisi Adopsi dan Evolusi Kelembagaan).
 - Baca bersama:
-  - [Mulai Beroperasi](../../../../definitions/system_certification.md#defc-i18-go-live),
-  - [Gerbang Transisi Adopsi](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [Kriteria Gerbang Transisi Adopsi](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), dan
-  - [Reversibilitas](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Mulai Beroperasi](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
+  - [Gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [Kriteria Gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), dan
+  - [Reversibilitas](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@ Dalam bahasa sederhana, **Transisi Adopsi** adalah masa ketika komunitas beralih
       - **Kewenangan dan tindakan korektif:**
         - kewenangan sementara, batasnya, dan otorisasi ulangnya;
         - jalur keluar ketika gagal dan penetapan ulang dasar; dan
-        - [Pemulihan Aset](../../../../definitions/reopening_and_review.md#defc-i4-asset-remediation) yang terbatas pada Transisi Adopsi.
+        - [Pemulihan Aset](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation) yang terbatas pada Transisi Adopsi.
     - **Aturan:** lacak peralihan dari operasi lama ke operasi konstitusional sejak tanggal berlakunya dokumen adopsi menurut [Pasal XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Tata Kelola, Kesinambungan, dan Penetapan Ulang Dasar Transisi Adopsi).
     - **Bukan pembelaan:** perubahan operasional biasa tidak membentuk Transisi Adopsi.
   - **Di luar cakupan:**
     - kenaikan sistem ke kelas berdampak lebih tinggi, yang diatur Pasal XXIII-C (Kenaikan ke Rezim Kewajiban Lebih Tinggi);
-    - mulai beroperasinya sistem baru atau perluasan material, yang diatur [Mulai Beroperasi](../../../../definitions/system_certification.md#defc-i18-go-live);
+    - mulai beroperasinya sistem baru atau perluasan material, yang diatur [Mulai Beroperasi](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live);
     - perubahan mode atau keadaan dalam operasi kesinambungan, migrasi biasa antarpemasok atau format, dan perubahan kewenangan antaroperator; serta
     - pergeseran tenaga kerja dan perubahan karier individu —
     masing-masing diatur di tempatnya sendiri.
-  - **Bergantung pada:** [Kriteria Gerbang Transisi Adopsi](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **Bergantung pada:** [Kriteria Gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - Aturan operasional dinyatakan dalam [Pasal XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Tata Kelola, Kesinambungan, dan Penetapan Ulang Dasar Transisi Adopsi) dan subpasalnya. Entri ini hanya memberi makna Bab Tiga (Definisi Dasar). Kata “transisi” sendiri bermakna biasa dalam korpus, dan istilah yang didefinisikan selalu ditulis Transisi Adopsi.
 <a id="adoption-transition-a"></a>
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Keluarga pengukuran kesinambungan](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — Dapatkah makhluk berperasaan dan sistem bertahan secara ekologis, andal, dan melewati kegagalan?
+  - **Ukuran utama:** [Keluarga pengukuran kesinambungan](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — Dapatkah makhluk berperasaan dan sistem bertahan secara ekologis, andal, dan melewati kegagalan?
 
     **Penilaian utama:** nilai apakah:
     1. Transisi Adopsi berjalan menurut rencana bertahap yang diterbitkan, dengan gerbang terbuka saat kriteria terbit dipenuhi berdasarkan bukti terverifikasi, bukan karena waktu berlalu, kemudahan, atau tekanan;

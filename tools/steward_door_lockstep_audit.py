@@ -31,6 +31,8 @@ Rule ID: STEWARD-DOOR-LOCKSTEP-01
 
 from __future__ import annotations
 
+from corpus_paths import SYSTEMS_DIR
+
 import argparse
 import json
 import re
@@ -52,7 +54,7 @@ ROUTING_REL = "evaluation/OPERATOR_ROUTING.md"
 INDEX_REL = "implementation/steward_owner_clock_index.json"
 SCHEMA_REL = "implementation/schemas/steward_owner_clock_index.schema.json"
 CORE_REL = "core_02.040_stewardship_capacity_principles.md"
-CS4_REL = "corpus_systems/cs_19.305_critical_system_stewardship.md"
+CS4_REL = f"{SYSTEMS_DIR}/cs_19.305_critical_system_stewardship.md"
 README_REL = "README.md"
 SCENARIO_DIR_REL = "implementation/ai_alignment_eval/scenarios"
 

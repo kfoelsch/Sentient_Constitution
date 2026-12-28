@@ -442,7 +442,7 @@ LEQU_CALIBRATION_REFERENCE.md-এ রেফারেন্স পদ্ধতি
 
 উদাহরণ 8 প্রশ্ন 1-এর তথ্য থেকে প্রশ্ন 2-এর ফল পর্যন্ত নদীতীরের যৌথ পুনরুদ্ধারের যাচাইকৃত অবদান মাপে। উদাহরণ 9 গোপন পরীক্ষার ফলসহ জলাধার তত্ত্বাবধায়কের অবহেলার যাচাইকৃত লঙ্ঘন মাপে, সংযুক্ত অবদান তা পূরণ করে না। CJS-14.105-এর উদাহরণ নিয়ম যোগ করে না।
 
-[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+[CJS-14.105 §8](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
 
 <!-- Existing draft excerpt: standing_other_locales/bn__section_11_guide_partial.md; unreviewed. -->
 

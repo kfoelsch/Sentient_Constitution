@@ -4,7 +4,7 @@
 
 ## Request and evidence
 
-The reader found the purpose sentence hard to follow and asked for language an average reader could understand. The [starting text](https://github.com/kfoelsch/Sentient_Constitution/blob/b085f854ccf168ac98aa5d412cccb6eea1c84b70/subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) combined collection, protection, publication, and risk assessment in one sentence. The steward checked the office's role against [Chapter Seven](../../../core_07.000_independent_bodies.md) and the data protections in [Subcore 7-F](../../../subcore_07.060_public_safety_office.md#6-protecting-and-sharing-safety-data).
+The reader found the purpose sentence hard to follow and asked for language an average reader could understand. The [starting text](https://github.com/kfoelsch/Sentient_Constitution/blob/b085f854ccf168ac98aa5d412cccb6eea1c84b70/subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) combined collection, protection, publication, and risk assessment in one sentence. The steward checked the office's role against [Chapter Seven](../../../core_07.000_independent_bodies.md) and the data protections in [Subcore 7-F](../../../z_subcore_offices/subcore_07.060_public_safety_office.md#6-protecting-and-sharing-safety-data).
 
 [Move 1558](https://github.com/kfoelsch/Sentient_Constitution/commit/241460e491792b6a93f7e107a27e5d879b9ff462) separated private reports from public statistics. It also included list and citation cleanup, tracker updates, and the draft pilot distinction. The reader received this text in the local checkout:
 
@@ -14,6 +14,6 @@ The reader found the purpose sentence hard to follow and asked for language an a
 
 ## Burden and follow-up
 
-The steward handled source checking, corrections, regeneration, and delivery. The reader made one request and judged the result. No matched baseline, active labor, compute expense, or discretionary time was measured. Earlier estimates of minutes saved and possible future readership gains were illustrative. The [time-return test](../../../definitions/apex_constitutional_performance.md#measuring-constitutional-performance) was developed afterward and applied retrospectively.
+The steward handled source checking, corrections, regeneration, and delivery. The reader made one request and judged the result. No matched baseline, active labor, compute expense, or discretionary time was measured. Earlier estimates of minutes saved and possible future readership gains were illustrative. The [time-return test](../../../z_subcore_definitions/apex_constitutional_performance.md#measuring-constitutional-performance) was developed afterward and applied retrospectively.
 
 **Next test.** Ask an unfamiliar reader what is kept secure, what is published, and who judges risk. Compare answers on both versions without coaching.

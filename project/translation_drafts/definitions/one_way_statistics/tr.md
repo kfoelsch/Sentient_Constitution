@@ -7,9 +7,9 @@
 - Kanonik sahibi: [Bölüm Yedi §3 Bir Kurumu Bağımsız Yapan Nedir](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*Bilgi işleme ve mahremiyet*).
 - Küme bileşeni: yok.
 - Şunlarla birlikte okuyun:
-  - [Alt bölüm 7-D](../../../../subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Kamu Bilgilendirme Ofisi*),
-  - [Alt bölüm 7-E](../../../../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Kamu Risk Ofisi*) ve
-  - [Alt bölüm 7-F](../../../../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Kamu Güvenliği Ofisi*).
+  - [Alt bölüm 7-D](../../../../z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Kamu Bilgilendirme Ofisi*),
+  - [Alt bölüm 7-E](../../../../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Kamu Risk Ofisi*) ve
+  - [Alt bölüm 7-F](../../../../z_subcore_offices/subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Kamu Güvenliği Ofisi*).
 
 </details>
 
@@ -30,7 +30,7 @@
   - Kural, [Bölüm Yedi §3 Bir Kurumu Bağımsız Yapan Nedir](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Bilgi işleme ve mahremiyet*) içinde belirtilmiştir; bu kayıt yalnızca Bölüm Üç anlamını verir.
 <a id="one-way-statistics-rule-a"></a>
 - **Ölçüm ve değerlendirme**
-  - **Birincil ölçüm:** [Gözetim ölçüm ailesi](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Bilinçli varlıklar sistemlerin sunduklarını görebiliyor, doğrulayabiliyor ve bunlara güvenebiliyor mu?*
+  - **Birincil ölçüm:** [Gözetim ölçüm ailesi](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Bilinçli varlıklar sistemlerin sunduklarını görebiliyor, doğrulayabiliyor ve bunlara güvenebiliyor mu?*
 
     **Birincil değerlendirme:** İstatistik, araştırma veya ölçüm için tutulan verilerin, tanımladığı bilinçli varlıklar hakkındaki kararlardan ayrı tutulup tutulmadığını, her aktarımın kaydedilip kaydedilmediğini ve bir bilinçli varlık hakkındaki işlemlerin istatistik kopyalarına değil özgün kayıtlara dayanıp dayanmadığını değerlendirin.
 <a id="one-way-statistics-rule-c"></a>

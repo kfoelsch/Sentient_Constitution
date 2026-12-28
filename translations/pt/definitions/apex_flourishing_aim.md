@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Lugar no corpus (não operativo): estrutura do arquivo e regras de leitura</span></strong></summary>
 
-> Este arquivo é um **piloto de idioma de leitura** do [Capítulo Cinco, fim Florescimento em inglês](../../../definitions/apex_flourishing_aim.md). **Não** é parte vinculante da Constituição Senciente. **Não** é uma segunda constituição. **Não** é uma edição de envio. Está **fixado** a `SC-Corpus-2026.08.09`. Se esta tradução e o original em inglês parecerem discordar, ganha o arquivo numerado [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md). A ordem de leitura e os metadados de edição ficam em [README.md](../../../README.md). Método e glossário: [translations/pt/README.md](../README.md).
+> Este arquivo é um **piloto de idioma de leitura** do [Capítulo Cinco, fim Florescimento em inglês](../../../z_subcore_definitions/apex_flourishing_aim.md). **Não** é parte vinculante da Constituição Senciente. **Não** é uma segunda constituição. **Não** é uma edição de envio. Está **fixado** a `SC-Corpus-2026.08.09`. Se esta tradução e o original em inglês parecerem discordar, ganha o arquivo numerado [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md). A ordem de leitura e os metadados de edição ficam em [README.md](../../../README.md). Método e glossário: [translations/pt/README.md](../README.md).
 >
 > **Anterior (este idioma):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - Origem: [Bússola do Capítulo Cinco](../core_05__definitions_home.md#bússola-e-mapa-de-definições-do-capítulo-cinco); [Dois Fins Constitucionais](../core_00_preamble.md#two-constitutional-aims); glosa da camada de princípio no [Preâmbulo §1](../core_00_preamble.md#flourishing).
 - Destino: Princípios: [§2 Objetivo fundacional: Bem-estar](../core_01_a_values_principles.md); [§3 Restrições de princípio inegociáveis: Segurança e Verdade](../core_01_a_values_principles.md); [§4 Habilitador de estabilidade do sistema: Confiança (integridade da coordenação)](../core_01_a_values_principles.md); [§11.1.5 Disciplina de pretensões de resultado constitucional](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Decomposição do Fim constitucional](apex_flourishing_aim.md#flourishing-aim-decomposition); arquivos de faixa da Tétrade onde o **Florescimento** é fim primário segundo a [Bússola do Capítulo Cinco](../core_05__definitions_home.md#bússola-e-mapa-de-definições-do-capítulo-cinco).
-- Ler com: [Bem-estar](../../../core_05.040_band_continuity.md#wellbeing), [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Verdade (restrição constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [Confiabilidade](../../../core_05.040_band_continuity.md#trustworthiness), [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency), [Divergência de indicadores substitutos](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Captura do sistema](../../../core_05.040_band_continuity.md#system-capture), [Continuidade (Fim constitucional)](apex_continuity_aim.md#continuity-aim-constitutional) (o fim emparelhado — nenhum pode ser perseguido à custa do outro), [Tétrade Constitucional](../core_00_preamble.md#constitutional-tetrad) escalada à [aposta material](../core_00_preamble.md#material-stake) (marco de legitimidade deste fim — não um quinto constituinte), e família de medição de Florescimento.
+- Ler com: [Bem-estar](../../../core_05.040_band_continuity.md#wellbeing), [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Verdade (restrição constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [Confiabilidade](../../../core_05.040_band_continuity.md#trustworthiness), [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), [Divergência de indicadores substitutos](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Captura do sistema](../../../core_05.040_band_continuity.md#system-capture), [Continuidade (Fim constitucional)](apex_continuity_aim.md#continuity-aim-constitutional) (o fim emparelhado — nenhum pode ser perseguido à custa do outro), [Tétrade Constitucional](../core_00_preamble.md#constitutional-tetrad) escalada à [aposta material](../core_00_preamble.md#material-stake) (marco de legitimidade deste fim — não um quinto constituinte), e família de medição de Florescimento.
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: Proteger e melhorar o bem-estar senciente — o fim constitucional que esta entrada nomeia.
   - **No âmbito:** julgar sistemas contra este fim usando os blocos de construção de Florescimento e as famílias de medição enumerados na [Decomposição do Fim constitucional](apex_flourishing_aim.md#flourishing-aim-decomposition).
   - **Depende de:** os blocos de construção nomeados no [Preâmbulo §1](../core_00_preamble.md#flourishing). O âmbito detalhado de cada termo e as regras de como medir vivem na sua própria definição; comece pela [Decomposição do Fim constitucional](apex_flourishing_aim.md#flourishing-aim-decomposition):
-    - [Verdade (restrição constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint);
+    - [Verdade (restrição constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint);
     - [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint);
     - [Confiabilidade](../../../core_05.040_band_continuity.md#trustworthiness); e
-    - [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - Fora do âmbito: os detalhes de definição-folha, os níveis de medição e a mecânica de implementação de que são titulares os arquivos de faixa e o CJS.
 <a id="flourishing-constitutional-m"></a>
 - M: Como saber se o bem-estar senciente está de fato protegido e melhorado. Esta linha só aponta às medidas; as regras de como medir estão em cada definição ligada.
@@ -71,10 +71,10 @@ As definições-folha sob este fim herdam o seu âmbito a menos que o estreitem 
 
 **Constituintes** (nomeados no [Preâmbulo §1](../core_00_preamble.md#flourishing)) — lar de definição e aglomerado de invocação conjunta:
 
-- **Verdade** — [Verdade (restrição constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *Verdade e integridade epistêmica*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **Verdade** — [Verdade (restrição constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *Verdade e integridade epistêmica*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **Segurança** — [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint); [*Resiliência, Segurança, Reversibilidade, Autorreparo, Falha em cascata, Risco existencial, Precondições ambientais e Bem-estar*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **Confiabilidade** — [Confiabilidade](../../../core_05.040_band_continuity.md#trustworthiness); [Def.C4 *Confiança e confiabilidade*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **Agência significativa** — [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *Autodeterminação, agência significativa, expressão, agência educacional e integridade volitiva*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **Agência significativa** — [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *Autodeterminação, agência significativa, expressão, agência educacional e integridade volitiva*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **Outros aglomerados primários de Florescimento** (use-os quando o respectivo âmbito de admissão se aplicar; não listados acima como lares de constituinte):
 
@@ -82,10 +82,10 @@ As definições-folha sob este fim herdam o seu âmbito a menos que o estreitem 
 - [Def.P2 *Escolha vinculante das partes afetadas*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *Limite de dano coletivo, dano, e assédio e intimidação*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *Famílias de fóruns e roteamento de disputas*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *Transparência, auditabilidade e verificação*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *Transparência, auditabilidade e verificação*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *Estado de trajetória, contribuição e infração*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *Privacidade (informacional)*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *Corpus e pilha de autoridade*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *Corpus e pilha de autoridade*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@ As definições-folha sob este fim herdam o seu âmbito a menos que o estreitem 
 
 *Em termos simples: estas perguntas perguntam se os sencientes estão de fato sustentados em bem-estar, segurança e agência — não em engajamento por indicadores substitutos nem em vazão. Este é o lar do Capítulo Cinco para a família de medição Florescimento; o Preâmbulo §2 conserva a pergunta de categoria em linguagem simples, e a tabela de família e o roteamento de definições vivem aqui.*
 
-A *Materialidade* ([Determinação de materialidade](../../../definitions/materiality_and_scrutiny.md#materiality)) é Integrativa — não uma categoria de medição separada; escala com que força esta família se aplica sob [aposta material](../core_00_preamble.md#material-stake).
+A *Materialidade* ([Determinação de materialidade](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) é Integrativa — não uma categoria de medição separada; escala com que força esta família se aplica sob [aposta material](../core_00_preamble.md#material-stake).
 
 | Subfamília | Pergunta simples | Uso constitucional principal |
 |---|---|---|
@@ -122,4 +122,4 @@ Os níveis operativos de medição vivem nesses lares de definição.
 
 **Próximo arquivo (este idioma):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**Original vinculante:** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**Original vinculante:** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

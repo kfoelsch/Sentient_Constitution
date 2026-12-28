@@ -4,10 +4,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-B**. It was added on 2026-12-15. Until then its §3 and §4 were §5.1 and §5.3 of **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-B**. It was added on 2026-12-15. Until then its §3 and §4 were §5.1 and §5.3 of **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*).
 >
 > **Upstream:** [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Article XXX-C: Timely Resolution and Anti-Delay Floor](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor).
-> **Downstream:** [CF-15.445](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility) (*Forum performance, backlog requirements, publication timeliness, and accessibility*), for the urgency categories, metrics, thresholds, and remediation that track these clocks.
+> **Downstream:** [CF-15.445](z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility) (*Forum performance, backlog requirements, publication timeliness, and accessibility*), for the urgency categories, metrics, thresholds, and remediation that track these clocks.
 
 </details>
 
@@ -107,7 +107,7 @@ They must finish within **3 calendar days** of the start of the measure or of th
 | Safeguard or remedy commencement | 6 hours |
 | **Protective-step bound** (hard) | ≤ **3 calendar days** |
 
-The Emergency setting never combines with Setting 2 or 3, and the matter returns to its Tier A column when the emergency ends. A structural issue at **CU-1** under [Correction Urgency](definitions/timing_and_urgency.md#defc-i13-correction-urgency) takes this setting's timing where the setting's conditions are met. Interim holds issued in an Emergency-setting matter lapse at the Tier A outer bound, not at the 3-day protective bound.
+The Emergency setting never combines with Setting 2 or 3, and the matter returns to its Tier A column when the emergency ends. A structural issue at **CU-1** under [Correction Urgency](z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency) takes this setting's timing where the setting's conditions are met. Interim holds issued in an Emergency-setting matter lapse at the Tier A outer bound, not at the 3-day protective bound.
 
 The **restricted information authority** (**CF-15.415 §10** (*Restricted Information Authority*)) answers an access question in a Tier A Emergency-setting matter within the 6-hour intake target. Emergency-setting matters are reported separately under **CF-15.445 §5** (*Metric Registry and Reporting Taxonomy*): protective-step times, aging, and their share of all matters. A forum that cannot meet the protective-step bound uses the backup-forum and continuity routes in **CF-15.460** (*Emergency adjudication*), not a longer window.
 
@@ -115,7 +115,7 @@ The **restricted information authority** (**CF-15.415 §10** (*Restricted Inform
 
 It is a compliance line, not a stage target. At the Emergency setting it stays at the Tier A figure of 24 hours. A forum that cannot meet it uses the backup-forum and continuity routes in **CF-15.460** (*Emergency adjudication*), not a longer window.
 
-**Correction and notice urgency.** The correction urgency categories ([Correction Urgency](definitions/timing_and_urgency.md#defc-i13-correction-urgency)) and the notice urgency categories ([CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#incident-and-assurance-notification-urgency-nu) (*Oversight: Integrity Assurance and Resilience Operations*)) borrow this table's figures: **CU-1** to **CU-4** take the columns of Tiers A, B, C, and L, and **NU-1** to **NU-3** take Tiers A, B, and C. The intake target is the containment window (CU) or the notice window (NU), and the outer bound is the correction window (CU) or the declaration window (**NU-1**). A CU or NU category is not a tier classification, and it adds no figures of its own.
+**Correction and notice urgency.** The correction urgency categories ([Correction Urgency](z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency)) and the notice urgency categories ([CJS-3.110 §6](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#incident-and-assurance-notification-urgency-nu) (*Oversight: Integrity Assurance and Resilience Operations*)) borrow this table's figures: **CU-1** to **CU-4** take the columns of Tiers A, B, C, and L, and **NU-1** to **NU-3** take Tiers A, B, and C. The intake target is the containment window (CU) or the notice window (NU), and the outer bound is the correction window (CU) or the declaration window (**NU-1**). A CU or NU category is not a tier classification, and it adds no figures of its own.
 
 **Restore-challenge after emergency.** The same outer bounds are the default restore-challenge windows after [**Chapter sixteen §6 Emergency measures and continuation burden**](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) containment. The clock starts at containment or deferral, not at later filing. At the **Emergency setting** the default restore-challenge window is 3 calendar days. Stage windows above must not slow that restoration.
 
@@ -123,7 +123,7 @@ It is a compliance line, not a stage target. At the Emergency setting it stays a
 
 **Institution mirror.** Remedy systems under [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability), **CI-18.210** (*Remedy systems and institutional redress capacity*), and **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*) must publish compatible intake and acknowledgment windows; forum delay must not be used to defeat institution-side redress duties. The same systems must publish the lock-to-remedy figures **CF-15.445 §5** (*Metric Registry and Reporting Taxonomy*) requires so a tripped [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire is visible from outside the starved body.
 
-Domain-scale walkthroughs with milestone illustrations: [Chapters Ten – Fifteen application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
+Domain-scale walkthroughs with milestone illustrations: [Chapters Ten – Fifteen application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
 
 Legacy timing-floor requirements are consolidated here and should be read as references to this section.
 
@@ -194,7 +194,7 @@ External review and reporting follow these rules:
 Each forum family also watches these incidents, counting near misses beside incidents:
 
 - **Case records:** access to sealed or restricted case records outside an assigned task, and case records altered or lost, under §4 (*Restricted-Evidence Timing*);
-- **Draws:** panel draws that were altered, predicted in advance, or not published, under [CF-15.410](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*); and
+- **Draws:** panel draws that were altered, predicted in advance, or not published, under [CF-15.410](z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*); and
 - **Panels, parties, and witnesses:** threats to or improper contact with panel members, and exposure of the identity or location of a protected party or witness.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.

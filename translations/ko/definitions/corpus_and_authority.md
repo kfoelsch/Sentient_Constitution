@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - 다운스트림: 원칙: [서문 §3.3 거버넌스 계층 규율](../core_00_preamble.md#33-governance-layers); [제1장 §7 자유](../core_01_a_values_principles.md#7-freedom-bounded-agency)(1.000 §7).
 - 주관 바닥: [제12장: 헌법 계약, 정당성, 수권, 책임 있는 관리](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); [제 X-C조: 거버넌스 참여와 투표 자격](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - 무리 구성 요소: [*헌법 계약 층과 기초 헌법 선택*](corpus_and_authority.md#헌법-계약-층)
-- 함께 읽기: [기초 헌법 선택](corpus_and_authority.md#기초-헌법-선택), [구속력 있는 영향받는 쪽 선택](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [영향받는 쪽 지위와 무게](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [거버넌스](../../../core_05.035_band_accountability.md#governance).
+- 함께 읽기: [기초 헌법 선택](corpus_and_authority.md#기초-헌법-선택), [구속력 있는 영향받는 쪽 선택](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [영향받는 쪽 지위와 무게](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [거버넌스](../../../core_05.035_band_accountability.md#governance).
 - 층: **헌법 계약 층 (CCL)** — 누가 통치할 수 있는가, 어떤 정당성 메커니즘으로, 어떤 오래가는 조건 아래에서. **영향받는 쪽의 체계 참여 (SSP)** 와 구별된다.
 
 </details>
@@ -39,7 +39,7 @@
     - 운영 참여;
     - 그 자체로서의 체계 사용, 브랜드, 시장 존재;
     - 구조와 과정이 이미 수권된 뒤의 보통 영역 거버넌스; 그리고
-    - 보통의 [영향받는 쪽 무게](../../../definitions/collective_choice_and_association.md#stakeholder-weight) — 더 영향받는 이에게 더 많은 목소리를 주는 것 — 를 창설이나 재수권 투표를 정하는 데 쓰는 것 ([전문 §3.3 거버넌스 층 규율](../core_00_preamble.md#33-거버넌스-층)).
+    - 보통의 [영향받는 쪽 무게](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) — 더 영향받는 이에게 더 많은 목소리를 주는 것 — 를 창설이나 재수권 투표를 정하는 데 쓰는 것 ([전문 §3.3 거버넌스 층 규율](../core_00_preamble.md#33-거버넌스-층)).
   - **운영 거처:** [제12장](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)이 이 층의 구속력 있는 수권, 정당성, 책임 있는 관리 규칙을 말한다.
   - **권리 바닥:** [제 X-C조](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*거버넌스 참여와 투표 자격*)가 그 제12장 규칙이 좁혀서는 안 되는 평등 참여 자격을 말한다.
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **일차 실패:**
     - 영향받는 쪽 자문, 운영 참여, 체계 사용, 브랜드, 시장 존재, 또는 영향에 맞춰 무게를 둔 영향받는 쪽 과정을 문서화된 헌법 수권의 대체로 다루는 것;
     - [기초 헌법 선택](corpus_and_authority.md#기초-헌법-선택)이 정치 평등 바닥을 요구하는 곳에서, 영향에 맞춰 무게를 둔 영향받는 쪽 투표를 써서 통치 권한을 구성하거나 오래가게 재구조화하는 것; 또는
-    - 헌법 수권이 이미 수권된 체계나 한정된 결정 영역 안의 영향받는 쪽 참여, 대표, [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [적법절차](../../../definitions/accountability_and_redress.md#due-process-constitutional) 의무를 지운다고 다루는 것 ([전문 §3.3](../core_00_preamble.md#33-거버넌스-층)).
+    - 헌법 수권이 이미 수권된 체계나 한정된 결정 영역 안의 영향받는 쪽 참여, 대표, [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [적법절차](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) 의무를 지운다고 다루는 것 ([전문 §3.3](../core_00_preamble.md#33-거버넌스-층)).
 
 ---
 
@@ -72,7 +72,7 @@
 - 다운스트림: 원칙: [1장 §7 자유](../core_01_a_values_principles.md#7-freedom-bounded-agency) (1.000 §7); [13. 헌법상 충돌 해결 절차](../core_01_b_interaction_interpretation.md#13-constitutional-collision-resolution-process).
 - 권리 계층 포인터: [X-B조](../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)(*거버넌스 참여 및 투표 자격*).
 - 무리 구성 요소: [*헌법 계약 층과 기초 헌법 선택*](corpus_and_authority.md#헌법-계약-층)
-- 함께 읽기: [헌법 계약 층](corpus_and_authority.md#헌법-계약-층), [영향받는 쪽 대표와 무게 한도 (구속력 있는 영향받는 쪽 선택)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [구속력 있는 영향받는 쪽 선택](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [절차 공정](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional).
+- 함께 읽기: [헌법 계약 층](corpus_and_authority.md#헌법-계약-층), [영향받는 쪽 대표와 무게 한도 (구속력 있는 영향받는 쪽 선택)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [구속력 있는 영향받는 쪽 선택](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [절차 공정](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional).
 - 층: **헌법 계약 층 (CCL)**. 이미 수권된 체계 안의 **영향받는 쪽의 체계 참여 (SSP)** 와 구별된다.
 
 </details>
@@ -92,7 +92,7 @@
     - 권리 층 포인터: [제 X-C조](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*거버넌스 참여와 투표 자격*).
     - [감지 비배제](../../../core_05.055_band_participation.md#sentience-non-exclusion) 아래에서 적용된다.
   - **범위 밖:**
-    - 영역이 이미 수권된 통치 구조와 과정을 가진 뒤의 보통의 영향에 맞춰 무게를 둔 영향받는 쪽 결정 — 영향받는 감지자는 [영향받는 쪽](../../../definitions/collective_choice_and_association.md#stakeholder) 식별과 [영향받는 쪽 무게](../../../definitions/collective_choice_and_association.md#stakeholder-weight)를 통해, 얼마나 영향받는지에 맞춰 세기가 조절된 목소리를 얻는다 (**제 XI조** (*영향받는 쪽의 체계 참여, 대표, 적법절차*) 제약을 포함). 같은 무게의 창설 집계 규칙이 아니다; 그리고
+    - 영역이 이미 수권된 통치 구조와 과정을 가진 뒤의 보통의 영향에 맞춰 무게를 둔 영향받는 쪽 결정 — 영향받는 감지자는 [영향받는 쪽](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) 식별과 [영향받는 쪽 무게](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight)를 통해, 얼마나 영향받는지에 맞춰 세기가 조절된 목소리를 얻는다 (**제 XI조** (*영향받는 쪽의 체계 참여, 대표, 적법절차*) 제약을 포함). 같은 무게의 창설 집계 규칙이 아니다; 그리고
     - 그 권한을 수권하거나 오래가게 재구조화하지 않는 일상 운영이나 정책 선택.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -105,7 +105,7 @@
     - 기초 질문은 [영향받는 쪽 대표와 무게 한도 (구속력 있는 영향받는 쪽 선택)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) 아래 고영향 무게 선택으로 다시 라우팅할 수 없다.
     - [감지 비배제](../../../core_05.055_band_participation.md#sentience-non-exclusion)를 적용하라.
     - 기질 부류 (생물, 합성, 디지털 종류), 달력 나이, 또는 계보 (조상, 종, 파생)에 따라 창설 목소리를 더하거나 덜 주지 말라.
-    - 참여에 대해 불러낸 자격 박탈에는 [절차 공정](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional)을 적용하라.
+    - 참여에 대해 불러낸 자격 박탈에는 [절차 공정](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional)을 적용하라.
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **무엇이 버티어야 하는가**
@@ -130,7 +130,7 @@
 - 헌법 틀: **통합** 다리; **번영** 목적 (일차); [실질 이해관계](../core_00_preamble.md#material-stake)에 맞춰 [실질성 인정](materiality_and_scrutiny.md#실질성-인정)을 통해 세기 조절.
 - 교차 다리 주: **감독**, **책무**, **참여** — 권위 스택은 사원(四元) 다리 모두에 걸친다.
 - 제1장 근거: 제1장 §8.1, §4, 제1장 §6.2, §12.2, §10 ([제5장 나침반](../core_05__definitions_home.md#제5장-나침반과-정의-지도) 지도를 보라).
-- 함께 읽기: 실질로 연루되는 곳에서 [감사 가능성](transparency_and_audit.md#감사-가능성), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [실질성 인정](materiality_and_scrutiny.md#실질성-인정), 제13장 / 제15장 기계를 적용하라.
+- 함께 읽기: 실질로 연루되는 곳에서 [감사 가능성](transparency_and_audit.md#감사-가능성), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [실질성 인정](materiality_and_scrutiny.md#실질성-인정), 제13장 / 제15장 기계를 적용하라.
 
 </details>
 
@@ -153,7 +153,7 @@
 - **어떤 텍스트가 공식 헌법으로 세는가** — 채택되고 판본이 매겨진 코퍼스이지, 초고, 주석, 비공식 사본이 아니다;
 - **그 코퍼스 안에서 권한이 어떻게 순위 매겨지는가** — 주제가 겹칠 때 어느 장과 층이 통제하는지, [권위 스택과 내부 위계](corpus_and_authority.md#authority-stack) 아래 주관자 자리 옮김 금지와 최고효력 효과를 포함;
 - **유효한 채택 뒤 어느 원천이 이기는가** — 구속 의무는 실제로 채택된 범위 안에서 이긴다; 그리고
-- **주장된 의무가 실무에서 점검되고 집행될 수 있는가** — [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability)을 통해서이지, 종이 위의 주장만으로가 아니다.
+- **주장된 의무가 실무에서 점검되고 집행될 수 있는가** — [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability)을 통해서이지, 종이 위의 주장만으로가 아니다.
 
 그 질문 중 하나라도 걸려 있으면, 하나만을 충분하다고 다루지 말고 무리 구성원을 함께 읽으라.
 
@@ -162,7 +162,7 @@
 - [코퍼스](corpus_and_authority.md#코퍼스); 그리고
 - [권위 스택과 내부 위계](corpus_and_authority.md#authority-stack).
 
-[헌법 제약](corpus_and_authority.md#헌법-제약)은 이 절에 무리와 함께 읽는 지원 정의로 산다; 독립으로 요구되지 않는 한 추가 공동 호출 구성원이 아니다. 어느 장이 어느 실체 영역을 주관하는지의 양의 주관자 등록은 [전문 — 헌법 주관자 등록](../core_00_preamble.md#4-원칙-정의-권리) (4–7절)에 산다. 주관자 자리 옮김 금지와 최고효력 효과는 [권위 스택과 내부 위계](corpus_and_authority.md#authority-stack) 아래에 말해진다. 구속 주장의 실무 집행 가능성은 [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability) 아래로 라우팅된다. 거버넌스 층 대체 금지 (헌법 계약 대 영향받는 쪽의 체계 참여)는 [전문 §3.3](../core_00_preamble.md#33-거버넌스-층)과 [헌법 계약 층](corpus_and_authority.md#헌법-계약-층) 아래에 산다.
+[헌법 제약](corpus_and_authority.md#헌법-제약)은 이 절에 무리와 함께 읽는 지원 정의로 산다; 독립으로 요구되지 않는 한 추가 공동 호출 구성원이 아니다. 어느 장이 어느 실체 영역을 주관하는지의 양의 주관자 등록은 [전문 — 헌법 주관자 등록](../core_00_preamble.md#4-원칙-정의-권리) (4–7절)에 산다. 주관자 자리 옮김 금지와 최고효력 효과는 [권위 스택과 내부 위계](corpus_and_authority.md#authority-stack) 아래에 말해진다. 구속 주장의 실무 집행 가능성은 [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability) 아래로 라우팅된다. 거버넌스 층 대체 금지 (헌법 계약 대 영향받는 쪽의 체계 참여)는 [전문 §3.3](../core_00_preamble.md#33-거버넌스-층)과 [헌법 계약 층](corpus_and_authority.md#헌법-계약-층) 아래에 산다.
 
 **우회 금지.** 인정 범위 안의 일은 다음의 따로 떨어진 질문으로 조각내면 안 된다:
 
@@ -196,7 +196,7 @@
 - 하류: 원칙: [2. 헌법 해석](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation); [15. 통합 적용](../core_01_c_stewardship_capacity_principles.md#20-integrated-application) (권위 스택 대 내부 위계를 제1장과 함께 읽음).
 - 하류: [제1장 — §8 헌법 해석](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation) (통합 읽기와 최후 수단 위계); [제1장 §8.4 헌법 의미 충돌 해결](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution) (*편입 층을 포함한 단일 충돌 절차*); [제14장 — 채택하는 이를 위한 내부 위계](../../../core_18.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters); [제16장](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*편입 다리 — 보관, 판본, 채택; 두 번째 스택이나 충돌 순서 거처가 아님*).
 - 하류: [제6장 — 층 범위](../../../core_06.000_rights_part_a.md#12-layer-scope); [제13장 §4 층 범위](../core_13_non_regression.md#4-layer-scope)와 [제15장 §12 층 범위](../../../core_19.000_amendment_ratification.md#12-layer-scope) (*주관자 자리 옮김 금지를 국소에 적용*); 번호 `core_*` 문서 전체에 걸친 장 열림 주관 주장.
-- 함께 읽기: [코퍼스](corpus_and_authority.md#코퍼스); [전문 — 헌법 주관자 등록](../core_00_preamble.md#4-원칙-정의-권리) (*양의 영역→주관자 지도*, 4–7절); [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability) (*구속 주장의 실무 집행 가능성*); [전문 §3.3](../core_00_preamble.md#33-거버넌스-층)과 [헌법 계약 층](corpus_and_authority.md#헌법-계약-층) (*거버넌스 층 대체 금지*); [헌법 제약](corpus_and_authority.md#헌법-제약); **CJS-0.1** (*시행 주제 라우터*).
+- 함께 읽기: [코퍼스](corpus_and_authority.md#코퍼스); [전문 — 헌법 주관자 등록](../core_00_preamble.md#4-원칙-정의-권리) (*양의 영역→주관자 지도*, 4–7절); [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (*구속 주장의 실무 집행 가능성*); [전문 §3.3](../core_00_preamble.md#33-거버넌스-층)과 [헌법 계약 층](corpus_and_authority.md#헌법-계약-층) (*거버넌스 층 대체 금지*); [헌법 제약](corpus_and_authority.md#헌법-제약); **CJS-0.1** (*시행 주제 라우터*).
 
 </details>
 
@@ -243,7 +243,7 @@
     <a id="supremacy-and-enforceability-c"></a>
     - **최고효력:** 구속 코퍼스 의무는 그 유효한 원천, 채택, 거버넌스 층 범위 안에서 이긴다. 그 최고효력 효과는 이 항목을 운영 [코퍼스](corpus_and_authority.md#코퍼스)와 적용되는 채택 또는 편입 문서와 함께 적용한 결과다 — [제14장](../../../core_18.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms)의 다른 규범에 대한 최고효력과 [제14장 §5](../../../core_18.000_expansion_supremacy.md#5-relation-to-applicable-external-law)의 적용되는 외부법을 밀어내지 않음을 포함한다. 시행, 지원 텍스트, 사적 질서, 비상 틀, 또는 운영 관행은 그 구속 의무를 그 유효 범위 안에서 좁혀서는 안 된다.
 
-    구속 주장의 실무 집행 가능성 — 종이 약속이 아니라 관찰 가능하고 다툴 수 있는 준수 — 는 [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability) 아래에서 평가된다. 거버넌스 층 대체 금지 (헌법 계약 대 영향받는 쪽의 체계 참여)는 [전문 §3.3](../core_00_preamble.md#33-거버넌스-층)과 [헌법 계약 층](corpus_and_authority.md#헌법-계약-층) 아래에 산다.
+    구속 주장의 실무 집행 가능성 — 종이 약속이 아니라 관찰 가능하고 다툴 수 있는 준수 — 는 [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability) 아래에서 평가된다. 거버넌스 층 대체 금지 (헌법 계약 대 영향받는 쪽의 체계 참여)는 [전문 §3.3](../core_00_preamble.md#33-거버넌스-층)과 [헌법 계약 층](corpus_and_authority.md#헌법-계약-층) 아래에 산다.
 
     채택하는 이에게, **제14장**의 [채택하는 이를 위한 내부 위계](../../../core_18.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters)가 구속력 있는 헌법과 채택된 시행 텍스트 사이의 선에서 이 같은 짝 규칙을 적용한다:
     - 이 헌법과 그 통합 정의가 텍스트가 어떻게 읽히고 무엇이 준수로 세는지를 통제하고; 그리고
@@ -262,7 +262,7 @@
     - 다툼이 용어 의미이면, 제5장 정전 정의가 모든 층에서 다스린다.
     - CS, CI, CF, CJS에 걸쳐 라우팅된 시행 주제에 대해, 주관자 식별 뒤 **CJS-0.1** (주제 라우터)를 적용하라.
     - 구속 의무가 유효한 채택과 거버넌스 층 범위 안에서 이기는지, 시행, 지원, 사적, 또는 비상 틀이 그것들을 좁히지 않는지를 확인하라.
-    - 그 주장의 실무 집행 가능성에 대해 [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability)을 적용하라; 계약 대 영향받는 쪽 라우팅에 대해 [전문 §3.3](../core_00_preamble.md#33-거버넌스-층)을 적용하라.
+    - 그 주장의 실무 집행 가능성에 대해 [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability)을 적용하라; 계약 대 영향받는 쪽 라우팅에 대해 [전문 §3.3](../core_00_preamble.md#33-거버넌스-층)을 적용하라.
     - 다음 해석을 거절하라:
       - 원천 선행을 뒤집는 것;
       - 원천 지위를 가리는 것;
@@ -311,7 +311,7 @@
 
     1. **타협 불가 원칙 제약** — 제1장의 타협 불가 경계로서의 [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint)과 [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약).
     2. **권리 바닥 제약** — 시행, 과정, 거버넌스, 비상, 전환, 또는 사적 질서 틀이 보호 권리를 좁히지 못하게 하는 제6장 최소와 축소 금지 규칙.
-    3. **제한과 한정 제약** — 권리에 영향을 주는 제한을 다스리는 [필요성](../../../definitions/harm_and_proportionality.md#necessity), [비례](../../../definitions/harm_and_proportionality.md#proportionality), 가장 덜 제한적인 유효 선택, 시한, 검토 가능성, 부담 최소화 규율.
+    3. **제한과 한정 제약** — 권리에 영향을 주는 제한을 다스리는 [필요성](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), 가장 덜 제한적인 유효 선택, 시한, 검토 가능성, 부담 최소화 규율.
     4. **인식과 공개 제약** — [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [인식 완전성](truth_and_publication.md#인식-완전성), 공개 한도, 출판 한도, 보호 데이터와 내부상태 한도, 보안 민감 공개 균형.
     5. **평가 제약** — [평가 완전성 제약](transparency_and_audit.md#평가-완전성-제약), [실질성 완전성 제약](materiality_and_scrutiny.md#실질성-완전성-제약), 시간 일관성, 대리지표 이탈 무효화, 제4장 부담, 추적 가능성, 확인 요건.
     6. **운영과 시행 제약** — 능력, 실행 가능성, 보안, 비밀, 시기, 기술, 또는 자원 한도로서, 그 유효한 채택과 원천 층 범위 안에서만, 그리고 더 높은 종류를 좁히지 않는 곳에서만 인정된다.
@@ -324,7 +324,7 @@
       - 보관; 그리고
       - 원천 지위 규율.
     - 분류된 의무는 [전문 — 헌법 주관자 등록](../core_00_preamble.md#4-원칙-정의-권리) 아래 정전 주관 거처가 주관한다.
-    - 구속 제약 주장의 실무 집행 가능성은 [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability) 아래로 라우팅된다.
+    - 구속 제약 주장의 실무 집행 가능성은 [감사 가능성](transparency_and_audit.md#감사-가능성)과 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability) 아래로 라우팅된다.
   - **범위 밖:** 헌법 주장, 체계 행위, 또는 거버넌스 행위의 효력을 정하지 않는 선택 안내, 열망 규범, 또는 정책 선호.
 <a id="constitutional-constraint-a"></a>
 - **어떻게 측정하고 평가하는가**

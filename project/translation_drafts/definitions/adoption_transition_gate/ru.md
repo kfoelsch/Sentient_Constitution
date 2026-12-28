@@ -10,20 +10,20 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Предшествующие основания: [Статья XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- Канонический источник: Контрольный рубеж перехода к принятию. [Критерии рубежа перехода к принятию](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Канонический источник: Контрольный рубеж перехода к принятию. [Критерии рубежа перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - Читать вместе с:
-  - [Критерии рубежа перехода к принятию](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [Аудируемость](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Оспоримость](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Обратимость](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Критерии рубежа перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [Аудируемость](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Оспоримость](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Обратимость](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Реализация (неоперативная)</span></strong></summary>
 
-- [Конституция перехода к принятию и управление миграцией](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [Управление переходом к принятию и институциональная эволюция](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+- [Конституция перехода к принятию и управление миграцией](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Управление переходом к принятию и институциональная эволюция](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
 
 </details>
 <br>
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **Что это**
   - **В пределах:**
     - **Охватывает:** Охватывает точку между фазами плана по Статья XXXIII-A или перед расширением принятия. План может устанавливать отдельные рубежи для этапов работы одного учреждения.
-    - **Правило:** На каждом рубеже план продвигается только при выполнении [Критерии рубежа перехода к принятию](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) данного этапа. Иначе он приостанавливается.
+    - **Правило:** На каждом рубеже план продвигается только при выполнении [Критерии рубежа перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) данного этапа. Иначе он приостанавливается.
   - **За пределами:**
     - Обычные вехи без открытия или расширения конституционной работы
     - дискреционные одобрения без опубликованных критериев
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **Измерение и оценка**
-  - **Основная мера:** [семейство измерений надзора](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **Основная мера:** [семейство измерений надзора](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **Основная оценка:** Подтвердите по Реестру актов, что продвижение было невозможно без записанного решения по опубликованным критериям и что решение, доказательства и дата видимы затронутым лицам.
 
-  - **Вторичная мера:** [Критерии рубежа перехода к принятию](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Аудируемость](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Оспоримость](../../../../definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **Вторичная мера:** [Критерии рубежа перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Аудируемость](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Оспоримость](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
 
     **Вторичная оценка:** Вместе с основной оценкой проверьте, могли ли затронутые лица оспорить решение и не расширили ли принятие без прохождения рубежа.
 

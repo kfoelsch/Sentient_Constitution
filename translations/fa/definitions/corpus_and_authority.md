@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - پایین دست: اصول: [مقدمه §3.3 نظم و انضباط لایه حکومتی](../core_00_preamble.md#33-governance-layers); [فصل اول §7 آزادی] (../../core_01_a_values_principles.md#7-freedom-bounded-agency) (1.000 §7).
 - کف مالک: [فصل دوازدهم: قرارداد قانون اساسی، مشروعیت، مجوز و مدیریت مسئولانه](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)؛ [اصل X-C: مشارکت حکمرانی و استحقاق رأی](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - مؤلفهٔ خوشه: [*لایهٔ قرارداد قانون اساسی و انتخاب بنیادین قانون اساسی*](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی)
-- خوانده شود با: [انتخاب بنیادین قانون اساسی](corpus_and_authority.md#انتخاب-بنیادین-قانون-اساسی)، [انتخاب الزام‌آور طرف‌های اثرپذیر](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [وضعیت و وزن طرف‌های اثرپذیر](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)، [حکمرانی](../../../core_05.035_band_accountability.md#governance).
+- خوانده شود با: [انتخاب بنیادین قانون اساسی](corpus_and_authority.md#انتخاب-بنیادین-قانون-اساسی)، [انتخاب الزام‌آور طرف‌های اثرپذیر](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [وضعیت و وزن طرف‌های اثرپذیر](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)، [حکمرانی](../../../core_05.035_band_accountability.md#governance).
 - لایه: **لایهٔ قرارداد قانون اساسی (CCL)** — چه کسی می‌تواند حکمرانی کند، با چه سازوکار مشروعیت، زیر چه شروط ماندگار. متمایز از **مشارکت سیستمی طرف‌های اثرپذیر (SSP)**.
 
 </details>
@@ -39,7 +39,7 @@
     - مشارکت عملیاتی؛
     - استفاده از نظام، برندسازی، یا حضور بازار به‌خودی‌خود؛
     - حکمرانی عادی حوزه پس از آنکه ساختارها و فرایندها ازپیش مجاز شده‌اند؛ و
-    - [وزن طرف اثرپذیر](../../../definitions/collective_choice_and_association.md#stakeholder-weight) عادی — دادن صدای بیشتر به کسانی که بیشتر اثر می‌پذیرند — به‌کاررفته برای تثبیت رأی‌های بنیان‌گذاری یا بازمجوز ([دیباچه §3.3 انضباط لایه‌های حکمرانی](../core_00_preamble.md#33-لایههای-حکمرانی)).
+    - [وزن طرف اثرپذیر](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) عادی — دادن صدای بیشتر به کسانی که بیشتر اثر می‌پذیرند — به‌کاررفته برای تثبیت رأی‌های بنیان‌گذاری یا بازمجوز ([دیباچه §3.3 انضباط لایه‌های حکمرانی](../core_00_preamble.md#33-لایههای-حکمرانی)).
   - **خانهٔ عملیاتی:** [فصل دوازدهم](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) قواعد الزام‌آور مجوز، مشروعیت و مدیریت مسئولانهٔ این لایه را بیان می‌کند.
   - **کف حقوق:** [اصل X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*مشارکت حکمرانی و استحقاق رأی*) استحقاق مشارکت برابر را بیان می‌کند که آن قواعد فصل دوازدهم نباید تنگ کنند.
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **شکست اولیه:**
     - برخورد با مشورت طرف‌های اثرپذیر، مشارکت عملیاتی، استفاده از نظام، برندسازی، حضور بازار، یا فرایند طرف‌های اثرپذیر وزن‌یافته با اثر به‌عنوان جایگزین مجوز مستند قانون اساسی؛
     - به‌کارگیری رأی‌گیری طرف‌های اثرپذیر وزن‌یافته با اثر برای تشکیل یا بازساختار ماندگار اختیار حکمرانی جایی که [انتخاب بنیادین قانون اساسی](corpus_and_authority.md#انتخاب-بنیادین-قانون-اساسی) کف برابری سیاسی را می‌خواهد؛ یا
-    - برخورد با مجوز قانون اساسی چنان که مشارکت طرف‌های اثرپذیر، نمایندگی، [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability)، یا تکالیف [فرایند عادلانه](../../../definitions/accountability_and_redress.md#due-process-constitutional) را درون نظام‌های ازپیش‌مجاز یا حوزه‌های تصمیم محدود پاک کند ([دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی)).
+    - برخورد با مجوز قانون اساسی چنان که مشارکت طرف‌های اثرپذیر، نمایندگی، [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، یا تکالیف [فرایند عادلانه](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) را درون نظام‌های ازپیش‌مجاز یا حوزه‌های تصمیم محدود پاک کند ([دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی)).
 
 ---
 
@@ -72,7 +72,7 @@
 - پایین دست: اصول: [فصل اول §7 آزادی](../core_01_a_values_principles.md#7-freedom-bounded-agency) (1.000 §7); [13. فرآیند حل و فصل برخورد قانون اساسی](../core_01_b_interaction_interpretation.md#13-constitutional-collision-resolution-process).
 - نشانگر لایه حقوق: [مقاله X-B](../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*حق مشارکت در حکومت و حق رأی*).
 - مؤلفهٔ خوشه: [*لایهٔ قرارداد قانون اساسی و انتخاب بنیادین قانون اساسی*](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی)
-- خوانده شود با: [لایهٔ قرارداد قانون اساسی](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی)، [حدهای نمایندگی و وزن طرف‌های اثرپذیر (انتخاب الزام‌آور طرف‌های اثرپذیر)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)، [انتخاب الزام‌آور طرف‌های اثرپذیر](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [انصاف رویه‌ای](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional).
+- خوانده شود با: [لایهٔ قرارداد قانون اساسی](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی)، [حدهای نمایندگی و وزن طرف‌های اثرپذیر (انتخاب الزام‌آور طرف‌های اثرپذیر)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)، [انتخاب الزام‌آور طرف‌های اثرپذیر](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [انصاف رویه‌ای](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional).
 - لایه: **لایهٔ قرارداد قانون اساسی (CCL)**. متمایز از **مشارکت سیستمی طرف‌های اثرپذیر (SSP)** درون نظام‌های ازپیش‌مجاز.
 
 </details>
@@ -92,7 +92,7 @@
     - اشاره‌گر لایهٔ حقوق: [اصل X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*مشارکت حکمرانی و استحقاق رأی*).
     - اعمال می‌شود زیر [منع طرد حس‌مندی](../../../core_05.055_band_participation.md#sentience-non-exclusion).
   - **بیرون گستره:**
-    - تصمیم‌های عادی طرف‌های اثرپذیر وزن‌یافته با اثر وقتی حوزه‌ای ازپیش ساختارها و فرایندهای حکمرانی مجاز دارد — حس‌مندانی که اثر می‌پذیرند از راه شناسایی [طرف اثرپذیر](../../../definitions/collective_choice_and_association.md#stakeholder) و [وزن طرف اثرپذیر](../../../definitions/collective_choice_and_association.md#stakeholder-weight) صدایی مقیاس‌شده با میزان اثر می‌گیرند (از جمله قیدهای **اصل XII** (*مشارکت سیستمی طرف‌های اثرپذیر، نمایندگی، و فرایند عادلانه*))، نه از راه قواعد شمارش وزن‌برابر بنیادین؛ و
+    - تصمیم‌های عادی طرف‌های اثرپذیر وزن‌یافته با اثر وقتی حوزه‌ای ازپیش ساختارها و فرایندهای حکمرانی مجاز دارد — حس‌مندانی که اثر می‌پذیرند از راه شناسایی [طرف اثرپذیر](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) و [وزن طرف اثرپذیر](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) صدایی مقیاس‌شده با میزان اثر می‌گیرند (از جمله قیدهای **اصل XII** (*مشارکت سیستمی طرف‌های اثرپذیر، نمایندگی، و فرایند عادلانه*))، نه از راه قواعد شمارش وزن‌برابر بنیادین؛ و
     - گزینش‌های عادی عملیاتی یا سیاستی که آن اختیار را مجوز نمی‌دهند یا بازساختار ماندگار نمی‌کنند.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -105,7 +105,7 @@
     - پرسش‌های بنیادین را نمی‌توان دوباره به‌عنوان گزینش‌های وزن‌یافتهٔ پراثر زیر [حدهای نمایندگی و وزن طرف‌های اثرپذیر (انتخاب الزام‌آور طرف‌های اثرپذیر)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) مسیر داد.
     - [منع طرد حس‌مندی](../../../core_05.055_band_participation.md#sentience-non-exclusion) را اعمال کنید.
     - صدای بنیان‌گذاری بیشتر یا کمتر بر پایهٔ طبقهٔ بستر (گونهٔ زیستی، ساختگی، یا دیجیتال)، سن تقویمی، یا تبار (نسب، گونه، یا اشتقاق) ندهید.
-    - [انصاف رویه‌ای](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) را بر هر سلب صلاحیتی که علیه مشارکت فراخوانده شود اعمال کنید.
+    - [انصاف رویه‌ای](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) را بر هر سلب صلاحیتی که علیه مشارکت فراخوانده شود اعمال کنید.
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **چه باید برقرار بماند**
@@ -130,7 +130,7 @@
 - چارچوب قانون اساسی: پای **یکپارچه**؛ هدف **شکوفایی** (اولیه)؛ مقیاس‌شده با [منافع مادی](../core_00_preamble.md#material-stake) از راه [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination).
 - یادداشت میان‌پا: **نظارت**، **پاسخگویی** و **مشارکت** — پشتهٔ اختیار همهٔ پاهای چهارگانه را می‌پوشاند.
 - مبنای فصل یکم: فصل یکم §8.1، §4، فصل یکم §6.2، §12.2، §10 (ببینید نقشهٔ [قطب‌نمای فصل پنجم](../core_05__definitions_home.md#قطبنما-و-نقشه-تعریف-فصل-پنجم)).
-- خوانده شود با: [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی)، [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability)، [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی)، [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination)، و مکانیک فصل سیزدهم / فصل پانزدهم را اعمال کنید جایی که از نظر مادی در میان است.
+- خوانده شود با: [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی)، [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی)، [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination)، و مکانیک فصل سیزدهم / فصل پانزدهم را اعمال کنید جایی که از نظر مادی در میان است.
 
 </details>
 
@@ -153,7 +153,7 @@
 - **کدام متن‌ها قانون اساسی رسمی شمرده می‌شوند** — پیکرهٔ پذیرفته‌شده و نسخه‌بندی‌شده، نه پیش‌نویس‌ها، یادداشت‌ها، یا رونوشت‌های غیررسمی؛
 - **چگونه اختیار درون آن پیکره رتبه می‌گیرد** — کدام فصل‌ها و لایه‌ها وقتی موضوع‌ها همپوشانی کنند کنترل می‌کنند، از جمله عدم‌جابه‌جایی مالک و اثر برتری زیر [پشتهٔ اختیار و سلسله‌مراتب درونی](corpus_and_authority.md#authority-stack)؛
 - **کدام منبع پس از پذیرش معتبر برنده است** — تعهدهای الزام‌آور درون گستره‌ای که واقعاً پذیرفته شد چیره‌اند؛ و
-- **آیا تکالیف ادعا‌شده در عمل قابل‌آزمون و اجرایند** — از راه [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability)، نه فقط ادعا‌شده روی کاغذ.
+- **آیا تکالیف ادعا‌شده در عمل قابل‌آزمون و اجرایند** — از راه [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، نه فقط ادعا‌شده روی کاغذ.
 
 وقتی هر یک از آن پرسش‌ها در میان است، اعضای خوشه را با هم بخوانید به‌جای آنکه یکی را به‌تنهایی کافی بدانید.
 
@@ -162,7 +162,7 @@
 - [پیکره](corpus_and_authority.md#پیکره)؛ و
 - [پشتهٔ اختیار و سلسله‌مراتب درونی](corpus_and_authority.md#authority-stack).
 
-[قید قانون اساسی](corpus_and_authority.md#قید-قانون-اساسی) در این بخش به‌عنوان تعریف پشتیبان خوانده‌شده با خوشه زندگی می‌کند؛ عضو فراخوانی مشترک اضافی نیست مگر مستقلاً خواسته شود. فهرست مثبت مالکان که کدام فصل مالک کدام حوزهٔ ماهوی است در [دیباچه — فهرست مثبت مالکان](../core_00_preamble.md#4-اصول-تعریفها-و-حقوق) زندگی می‌کند (بخش‌های 4–7). عدم‌جابه‌جایی مالک و اثر برتری زیر [پشتهٔ اختیار و سلسله‌مراتب درونی](corpus_and_authority.md#authority-stack) بیان شده‌اند. قابلیت اجرای عملی ادعاهای الزام‌آور زیر [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) مسیر می‌گیرد. ضدجایگزینی لایهٔ حکمرانی (قرارداد قانون اساسی در برابر مشارکت سیستمی طرف‌های اثرپذیر) زیر [دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی) و [لایهٔ قرارداد قانون اساسی](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی) زندگی می‌کند.
+[قید قانون اساسی](corpus_and_authority.md#قید-قانون-اساسی) در این بخش به‌عنوان تعریف پشتیبان خوانده‌شده با خوشه زندگی می‌کند؛ عضو فراخوانی مشترک اضافی نیست مگر مستقلاً خواسته شود. فهرست مثبت مالکان که کدام فصل مالک کدام حوزهٔ ماهوی است در [دیباچه — فهرست مثبت مالکان](../core_00_preamble.md#4-اصول-تعریفها-و-حقوق) زندگی می‌کند (بخش‌های 4–7). عدم‌جابه‌جایی مالک و اثر برتری زیر [پشتهٔ اختیار و سلسله‌مراتب درونی](corpus_and_authority.md#authority-stack) بیان شده‌اند. قابلیت اجرای عملی ادعاهای الزام‌آور زیر [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) مسیر می‌گیرد. ضدجایگزینی لایهٔ حکمرانی (قرارداد قانون اساسی در برابر مشارکت سیستمی طرف‌های اثرپذیر) زیر [دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی) و [لایهٔ قرارداد قانون اساسی](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی) زندگی می‌کند.
 
 **ضدگریز.** موضوعی درون گسترهٔ پذیرش نباید به پرسش‌های جداگانهٔ:
 
@@ -196,7 +196,7 @@
 - پایین‌دست: اصول: [2. تفسیر قانون اساسی](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation)؛ [15. اعمال یکپارچه](../core_01_c_stewardship_capacity_principles.md#20-integrated-application) (پشتهٔ اختیار در برابر سلسله‌مراتب درونی خوانده‌شده با فصل یکم).
 - پایین‌دست: [فصل یکم — §8 تفسیر قانون اساسی](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation) (خواندن یکپارچه و سلسله‌مراتب آخرین پناه)؛ [فصل یکم §8.4 حل تعارض معنای قانون اساسی](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution) (*یک رویهٔ تعارض، از جمله لایهٔ ادغام*)؛ [فصل چهاردهم — سلسله‌مراتب درونی برای پذیرندگان](../../../core_18.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters)؛ [فصل شانزدهم](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*پل ادغام — نگهداری، ویرایش‌ها، پذیرش؛ پشتهٔ دوم یا خانهٔ ترتیب تعارض نیست*).
 - پایین‌دست: [فصل ششم — گسترهٔ لایه](../../../core_06.000_rights_part_a.md#12-layer-scope)؛ [فصل سیزدهم §4 گسترهٔ لایه](../core_13_non_regression.md#4-layer-scope) و [فصل پانزدهم §12 گسترهٔ لایه](../../../core_19.000_amendment_ratification.md#12-layer-scope) (*عدم‌جابه‌جایی مالک اعمال‌شده محلی*)؛ بیان‌های گشایش مالک در سراسر سند شماره‌دار `core_*`.
-- خوانده شود با: [پیکره](corpus_and_authority.md#پیکره)؛ [دیباچه — فهرست مثبت مالکان](../core_00_preamble.md#4-اصول-تعریفها-و-حقوق) (*نقشهٔ مثبت حوزه→مالک*، بخش‌های 4–7)؛ [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) (*قابلیت اجرای عملی ادعاهای الزام‌آور*)؛ [دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی) و [لایهٔ قرارداد قانون اساسی](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی) (*ضذجایگزینی لایهٔ حکمرانی*)؛ [قید قانون اساسی](corpus_and_authority.md#قید-قانون-اساسی)؛ **CJS-0.1** (*مسیرگذار موضوع پیاده‌سازی*).
+- خوانده شود با: [پیکره](corpus_and_authority.md#پیکره)؛ [دیباچه — فهرست مثبت مالکان](../core_00_preamble.md#4-اصول-تعریفها-و-حقوق) (*نقشهٔ مثبت حوزه→مالک*، بخش‌های 4–7)؛ [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (*قابلیت اجرای عملی ادعاهای الزام‌آور*)؛ [دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی) و [لایهٔ قرارداد قانون اساسی](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی) (*ضذجایگزینی لایهٔ حکمرانی*)؛ [قید قانون اساسی](corpus_and_authority.md#قید-قانون-اساسی)؛ **CJS-0.1** (*مسیرگذار موضوع پیاده‌سازی*).
 
 </details>
 
@@ -243,7 +243,7 @@
     <a id="supremacy-and-enforceability-c"></a>
     - **برتری:** تعهدهای الزام‌آور پیکره درون گسترهٔ معتبر منبع، پذیرش، و لایهٔ حکمرانی‌شان چیره‌اند. آن اثر برتری پیامد اعمال این مدخل است همراه با [پیکره](corpus_and_authority.md#پیکره) عملیاتی و سند پذیرش یا ادغام اعمال‌شدنی — از جمله برتری [فصل چهاردهم](../../../core_18.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms) نسبت به هنجارهای دیگر و عدم‌جابه‌جایی [فصل چهاردهم §5](../../../core_18.000_expansion_supremacy.md#5-relation-to-applicable-external-law) قانون بیرونی اعمال‌شدنی. پیاده‌سازی، متن پشتیبان، نظم خصوصی، قاب‌بندی اضطرار، یا رویهٔ عملیاتی نباید آن تعهدهای الزام‌آور را درون گسترهٔ معتبرشان تنگ کنند.
 
-    قابلیت اجرای عملی ادعاهای الزام‌آور — انطباق مشاهده‌پذیر و قابل‌اعتراض به‌جای وعده‌های کاغذی — زیر [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) ارزیابی می‌شود. ضدجایگزینی لایهٔ حکمرانی (قرارداد قانون اساسی در برابر مشارکت سیستمی طرف‌های اثرپذیر) زیر [دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی) و [لایهٔ قرارداد قانون اساسی](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی) زندگی می‌کند.
+    قابلیت اجرای عملی ادعاهای الزام‌آور — انطباق مشاهده‌پذیر و قابل‌اعتراض به‌جای وعده‌های کاغذی — زیر [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) ارزیابی می‌شود. ضدجایگزینی لایهٔ حکمرانی (قرارداد قانون اساسی در برابر مشارکت سیستمی طرف‌های اثرپذیر) زیر [دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی) و [لایهٔ قرارداد قانون اساسی](corpus_and_authority.md#لایه-قرارداد-قانون-اساسی) زندگی می‌کند.
 
     برای پذیرندگان، [سلسله‌مراتب درونی برای پذیرندگان](../../../core_18.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters) در **فصل چهاردهم** همین قاعدهٔ جفت را در خط میان قانون اساسی الزام‌آور و متن اجرای پذیرفته‌شده اعمال می‌کند:
     - این قانون اساسی و تعریف‌های یکپارچه‌اش کنترل می‌کنند متن چگونه خوانده شود و چه چیزی انطباق بشمرد؛ و
@@ -262,7 +262,7 @@
     - جایی که اختلاف معنای اصطلاح است، تعریف معیار فصل پنجم در هر لایه حاکم است.
     - برای موضوع‌های پیاده‌سازی مسیر داده‌شده در سراسر CS، CI، CF و CJS، **CJS-0.1** (مسیرگذار موضوع) را پس از شناسایی مالک اعمال کنید.
     - تأیید کنید تعهدهای الزام‌آور درون گسترهٔ معتبر پذیرش و لایهٔ حکمرانی چیره‌اند، و پیاده‌سازی، پشتیبان، نظم خصوصی، یا قاب‌بندی اضطرار آن‌ها را تنگ نمی‌کند.
-    - برای قابلیت اجرای عملی آن ادعاها، [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) را اعمال کنید؛ برای مسیرگذاری قرارداد در برابر طرف اثرپذیر، [دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی) را اعمال کنید.
+    - برای قابلیت اجرای عملی آن ادعاها، [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) را اعمال کنید؛ برای مسیرگذاری قرارداد در برابر طرف اثرپذیر، [دیباچه §3.3](../core_00_preamble.md#33-لایههای-حکمرانی) را اعمال کنید.
     - تفسیرهایی را رد کنید که:
       - تقدم منبع را وارونه کنند؛
       - وضعیت منبع را بپوشانند؛
@@ -311,7 +311,7 @@
 
     1. **قیدهای اصول غیرقابل‌مذاکره** — [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint) و [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی) به‌عنوان مرزهای غیرقابل‌مذاکرهٔ فصل یکم.
     2. **قیدهای کف حقوق** — کمینه‌ها و قواعد عدم‌انقباض فصل ششم که مانع می‌شوند قاب‌های پیاده‌سازی، فرایند، حکمرانی، اضطرار، گذار، یا نظم خصوصی حقوق حمایت‌شده را تنگ کنند.
-    3. **قیدهای محدودیت و تحدید** — [ضرورت](../../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../../definitions/harm_and_proportionality.md#proportionality)، گزینش مؤثر کم‌محدودکننده، زمان‌مندی، قابلیت بازبینی، و انضباط‌های کمینه‌سازی بار که بر محدودیت‌های اثرگذار بر حقوق حاکم‌اند.
+    3. **قیدهای محدودیت و تحدید** — [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)، [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)، گزینش مؤثر کم‌محدودکننده، زمان‌مندی، قابلیت بازبینی، و انضباط‌های کمینه‌سازی بار که بر محدودیت‌های اثرگذار بر حقوق حاکم‌اند.
     4. **قیدهای معرفتی و افشا** — [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی)، [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی)، حدهای افشا، حدهای انتشار، حدهای دادهٔ حمایت‌شده و حالت درونی، و توازن افشای حساس به امنیت.
     5. **قیدهای ارزیابی** — [قید کامل بودن ارزیابی](transparency_and_audit.md#قید-کامل-بودن-ارزیابی)، [قید یکپارچگی اهمیت مادی](materiality_and_scrutiny.md#مادیity-integrity-constraint)، سازگاری زمانی، ابطال واگرایی شاخص جانشین، و الزامات بار، ردگیری‌پذیری و راستی‌آزمایی فصل چهارم.
     6. **قیدهای عملیاتی و پیاده‌سازی** — حدهای ظرفیت، امکان‌پذیری، امنیت، محرمانگی، زمان‌بندی، فنی، یا منبع که فقط درون گسترهٔ معتبر پذیرش و لایهٔ منبع‌شان بازشناخته می‌شوند، و فقط جایی که گونه‌های بالاتر را تنگ نکنند.
@@ -324,7 +324,7 @@
       - نگهداری؛ و
       - انضباط وضعیت منبع.
     - تعهدهای طبقه‌بندی‌شده همچنان مالک خانه‌های معیارشان‌اند زیر [دیباچه — فهرست مثبت مالکان](../core_00_preamble.md#4-اصول-تعریفها-و-حقوق).
-    - قابلیت اجرای عملی ادعاهای قید الزام‌آور زیر [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) مسیر می‌گیرد.
+    - قابلیت اجرای عملی ادعاهای قید الزام‌آور زیر [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) و [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) مسیر می‌گیرد.
   - **بیرون گستره:** راهنمایی اختیاری، هنجارهای آرمانی، یا ترجیح‌های سیاستی که اعتبار ادعای قانون اساسی، کنش نظام، یا عمل حکمرانی را تعیین نمی‌کنند.
 <a id="constitutional-constraint-a"></a>
 - **چگونه اندازه بگیریم و ارزیابی کنیم**

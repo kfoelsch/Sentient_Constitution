@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - [Chapitre un §19.1.3 administration responsable et application opérateur](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application) (1.010 §19.1.3) ; lorsqu'un demandeur justifie l'exclusivité par des gains de capacité ou d'efficacité, ces revendications doivent rester traçables selon les termes
-- Pour les innovations à impact constitutionnel direct, le bénéfice public peut être évalué en utilisant l’[Unité équivalente de durée de vie (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) comme une mesure de magnitude de la contribution sous le Chapitre huit.
+- Pour les innovations à impact constitutionnel direct, le bénéfice public peut être évalué en utilisant l’[Unité équivalente de durée de vie (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) comme une mesure de magnitude de la contribution sous le Chapitre huit.
 
 </details>
 
@@ -30,8 +30,8 @@
       - révisable ; et
       - justifiée.
     - L’attribution n’est pas l’exclusion ; le crédit et l’histoire de source peuvent persister après que toute exclusion prend fin.
-    - S’applique là où les structures de récompense pourraient affecter le [Bien-être](../../../core_05.040_band_continuity.md#wellbeing), la [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), la [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle) ou l’[Agence significative](../../../definitions/agency_consent_expression.md#meaningful-agency).
-  - **Dépend de :** [Nécessité](../../../definitions/harm_and_proportionality.md#necessity), [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality) et [Verrouillage systémique](../../../core_05.040_band_continuity.md#systemic-lock-in) — bornes constitutives. Toute exclusion doit être justifiée par nécessité et proportionnalité, et le contrôle sur l’usage ne doit pas se durcir en :
+    - S’applique là où les structures de récompense pourraient affecter le [Bien-être](../../../core_05.040_band_continuity.md#wellbeing), la [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), la [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle) ou l’[Agence significative](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
+  - **Dépend de :** [Nécessité](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) et [Verrouillage systémique](../../../core_05.040_band_continuity.md#systemic-lock-in) — bornes constitutives. Toute exclusion doit être justifiée par nécessité et proportionnalité, et le contrôle sur l’usage ne doit pas se durcir en :
     - rareté permanente ;
     - Verrouillage systémique ; ou
     - suppression de la réparation, de l’interopérabilité, de l’apprentissage, du travail de sécurité, de la divulgation véridique ou de l’expérimentation en aval.
@@ -49,7 +49,7 @@
     **Évaluation primaire :** Évaluez les revendications de récompense d’innovation dans cette séquence :
     1. **Identifiez la contribution réelle :** Évaluez la charge de développement, la suffisance de divulgation et le bénéfice public. La récompense exige une contribution réelle et assez de divulgation pour la compréhension indépendante, l’audit et la mise en œuvre ultérieure — sujette seulement à des limites temporaires justifiées.
     2. **Séparez l’attribution de l’exclusion :** Un réclamant peut conserver le crédit, la provenance et la reconnaissance après que tout délai d’exclusion prend fin. Ces intérêts ne justifient pas par eux-mêmes le contrôle sur la réparation, la réutilisation, la compatibilité, la recherche, l’éducation, la migration ou la mise en œuvre d’intérêt public.
-    3. **Testez la nécessité et la proportionnalité :** Demandez si l’exclusivité est nécessaire du tout. Demandez si le même bénéfice public ou un plus grand pourrait venir par des outils de récompense moins restrictifs. Toute exclusion doit être étroite, bornée dans le temps et révisable sous [Nécessité](../../../definitions/harm_and_proportionality.md#necessity) et [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality).
+    3. **Testez la nécessité et la proportionnalité :** Demandez si l’exclusivité est nécessaire du tout. Demandez si le même bénéfice public ou un plus grand pourrait venir par des outils de récompense moins restrictifs. Toute exclusion doit être étroite, bornée dans le temps et révisable sous [Nécessité](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) et [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
     4. **Mettez à l’échelle du contexte :** Ajustez l’analyse selon :
        - la classe de système ;
        - la [Dépendance](../../../core_05.040_band_continuity.md#dependency) ;
@@ -128,7 +128,7 @@
 - [Chapitre un §19.1 Exigence d'alignement](../core_01_c_stewardship_capacity_principles.md#191-alignment-requirement) (1.010 §19.1) et
 - En aval : principes : [Chapitre un §19.4 Correction du désalignement et réponse de capture] (../../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) (1.010 §19.4).
 - Composante de groupe : [Alignement des incitations, intégrité des substituts et règlement conditionnel](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Lire avec : [*Architecture de gouvernance, supervision, dépendance, décentralisation, concentration, structure de marché et intégrité de la voie de sortie*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) là où la dépendance, la concentration, les incitations de forme de gouvernance ou l’analyse de qualité de sortie sont matériellement impliquées ; [Chapitre cinq *Créance conditionnelle, marché de contrats d’événement, jeu de hasard et avantage d’initié*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) là où les structures conditionnelles sont matériellement impliquées ; Capture du système, Divergence d’indicateurs substituts, Vérité (contrainte constitutionnelle), Intégrité épistémique et Agence significative.
+- Lire avec : [*Architecture de gouvernance, supervision, dépendance, décentralisation, concentration, structure de marché et intégrité de la voie de sortie*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) là où la dépendance, la concentration, les incitations de forme de gouvernance ou l’analyse de qualité de sortie sont matériellement impliquées ; [Chapitre cinq *Créance conditionnelle, marché de contrats d’événement, jeu de hasard et avantage d’initié*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) là où les structures conditionnelles sont matériellement impliquées ; Capture du système, Divergence d’indicateurs substituts, Vérité (contrainte constitutionnelle), Intégrité épistémique et Agence significative.
 
 </details>
 
@@ -156,10 +156,10 @@
     - [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint) ;
     - [Risque](../../../core_05.040_band_continuity.md#risk) ;
     - [Préjudice](../../../core_05.035_band_accountability.md#harm) ; et
-    - [Agence significative](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Agence significative](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     Lorsqu’un thème enfant plus spécifique sous ce groupe est matériellement en jeu, suivez la voie d’évaluation de cet enfant.
-  - **Mesure secondaire :** [Bien-être](../../../core_05.040_band_continuity.md#wellbeing), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique) et [Agence significative](../../../definitions/agency_consent_expression.md#meaningful-agency) — co-mesures qui peuvent vaincre l’alignement même lorsque les cibles nominales paraissent satisfaites.
+  - **Mesure secondaire :** [Bien-être](../../../core_05.040_band_continuity.md#wellbeing), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique) et [Agence significative](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — co-mesures qui peuvent vaincre l’alignement même lorsque les cibles nominales paraissent satisfaites.
 
     **Évaluation secondaire :** En vérifiant la mesure primaire, demandez si ces co-mesures montrent encore un désalignement même lorsque les scores officiels ont l’air bons. Incluez la [Capture du système](../../../core_05.040_band_continuity.md#system-capture) (structures de contrôle concentrées ou obscurcies qui vainquent la contestation ou la supervision là où c’est matériellement impliqué).
   - **Mesure tertiaire :** [Divergence d’indicateurs substituts](materiality_and_scrutiny.md#divergence-dindicateurs-substituts) — là où les voies de récompense, les métriques ou les signaux de gouvernance se substituent à de vrais résultats constitutionnels.
@@ -206,7 +206,7 @@
 
 - **Ce que c’est**
   - **Dans la portée :** Structures d’incitations agissant sur des agents, des opérateurs ou des composantes constitutives — voies de récompense, cibles, signaux de gouvernance et structures comparables qui façonnent de façon prévisible la conduite à travers des effets retardés et agrégés.
-  - **Dépend de :** [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), [Confiance](../../../core_05.040_band_continuity.md#trust) et [Agence significative](../../../definitions/agency_consent_expression.md#meaningful-agency) — cibles constitutives d’alignement. Les structures d’incitations doivent s’aligner avec ces bornes et avec la stabilité systémique propice à une [Confiance](../../../core_05.040_band_continuity.md#trust) justifiée.
+  - **Dépend de :** [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), [Confiance](../../../core_05.040_band_continuity.md#trust) et [Agence significative](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — cibles constitutives d’alignement. Les structures d’incitations doivent s’aligner avec ces bornes et avec la stabilité systémique propice à une [Confiance](../../../core_05.040_band_continuity.md#trust) justifiée.
   - **Hors portée :** L’ajustement local de récompense à horizon court qui ne façonne pas une conduite retardée ou agrégée contre les bornes de Sécurité, Vérité, Confiance ou Agence significative.
   - **Lire avec :** [Divergence d’indicateurs substituts](materiality_and_scrutiny.md#divergence-dindicateurs-substituts) là où les scores ou les métriques peuvent masquer de vrais résultats contre ces bornes — titularisé au palier tertiaire de [Alignement des incitations](markets_incentives_innovation.md#alignement-des-incitations).
 - **Comment mesurer et évaluer**
@@ -231,7 +231,7 @@
 
 - En aval : Principes : [Chapitre un §11.5 Créances conditionnelles, jeux de hasard et marchés de contrats d’événement](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - Composante de groupe : [Alignement des incitations, intégrité des substituts et règlement conditionnel](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Lire avec : [Alignement des incitations](markets_incentives_innovation.md#alignement-des-incitations) ; [Créance conditionnelle, marché de contrats d’événement, jeu de hasard et avantage d’initié](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- Lire avec : [Alignement des incitations](markets_incentives_innovation.md#alignement-des-incitations) ; [Créance conditionnelle, marché de contrats d’événement, jeu de hasard et avantage d’initié](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -240,7 +240,7 @@
 *En termes simples : les paris, les marchés de prédiction et les paiements fondés sur le hasard ne doivent pas récompenser le préjudice illicite, le pouvoir d’initié ni le torsionnement de décisions publiques ou fiduciaires.*
 
 - **Ce que c’est**
-  - **Dans la portée :** Structures de [Créance conditionnelle](../../../definitions/markets_incentives_innovation.md#contingent-claim), y compris les formes de [Jeu de hasard](../../../definitions/markets_incentives_innovation.md#game-of-chance) et de [Marché de contrats d’événement](../../../definitions/markets_incentives_innovation.md#event-contract-market), là où elles sont matériellement pertinentes.
+  - **Dans la portée :** Structures de [Créance conditionnelle](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), y compris les formes de [Jeu de hasard](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) et de [Marché de contrats d’événement](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market), là où elles sont matériellement pertinentes.
   - **Hors portée :**
     - les contrats ou échanges ordinaires d’obligation fixe qui ne sont pas des formes de créance conditionnelle, de jeu de hasard ou de contrat d’événement ; ou
     - les prix de règlement ou les cotes comme signaux de marché seuls —
@@ -250,20 +250,20 @@
   - **Mesure primaire :** [Famille de mesure Reddition de comptes](apex_accountability_leg.md#accountability-measurement-family) — *Les structures de récompense, le pouvoir de marché et le devoir de répondre maintiennent-ils les devoirs réels ?* Utilisez-la ici pour demander si les paris, les marchés de prédiction et les paiements fondés sur le hasard évitent de récompenser le préjudice illicite, le pouvoir d’initié ou le torsionnement de décisions publiques ou fiduciaires.
 
 **Évaluation principale :** De tels systèmes doivent satisfaire au [Chapitre un §19.5 Réclamations conditionnelles, jeux de hasard et marchés de contrats événementiels] (../../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets), notamment :
-    - appliquer [Nécessité](../../../definitions/harm_and_proportionality.md#necessity) et [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality) aux événements sous-jacents sur lesquels les êtres sentients peuvent parier ou régler ;
+    - appliquer [Nécessité](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) et [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) aux événements sous-jacents sur lesquels les êtres sentients peuvent parier ou régler ;
     - tenir la résolution des résultats juste et indépendante — utilisez plus d’une source là où c’est faisable, et tenez ouvertes les voies de différend à la contestation ;
     - limiter combien de concentration, d’effet de levier et d’exposition tout acteur peut prendre, mis à l’échelle de combien les êtres sentients et le système plus large sont vulnérables ;
     - vérifier l’usage abusif sous conditions de coordination et de haute échelle ; et
     - traiter les prix et les cotes seulement comme signaux de marché — pas, par eux-mêmes, comme preuve de vérité ou de conformité ; utilisez les mêmes standards de preuve que d’autres décisions à fort impact.
-  - **Mesure secondaire :** [Risque](../../../core_05.040_band_continuity.md#risk), [Capture des voies de résolution](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) et [Avantage d’initié](../../../definitions/markets_incentives_innovation.md#insider-advantage) — superpositions d’intégrité qui peuvent vaincre l’alignement de règlement conditionnel même lorsque les contrôles de conception du §11.5 paraissent satisfaits.
+  - **Mesure secondaire :** [Risque](../../../core_05.040_band_continuity.md#risk), [Capture des voies de résolution](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) et [Avantage d’initié](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — superpositions d’intégrité qui peuvent vaincre l’alignement de règlement conditionnel même lorsque les contrôles de conception du §11.5 paraissent satisfaits.
 
     **Évaluation secondaire :** En vérifiant la mesure primaire, demandez si ces superpositions montrent encore un désalignement :
     - [Risque](../../../core_05.040_band_continuity.md#risk) de manipulation des résultats ;
 - [Capture des voies de résolution](../../../core_05.040_band_continuity.md#capture-of-resolution-pathways) ; ou
-    - [Avantage d’initié](../../../definitions/markets_incentives_innovation.md#insider-advantage) ou d’autres voies d’information privilégiée.
+    - [Avantage d’initié](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) ou d’autres voies d’information privilégiée.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **Ce qui doit tenir**
-  - **Défaillance primaire :** Structures de règlement à l’intérieur de [Créance conditionnelle](../../../definitions/markets_incentives_innovation.md#contingent-claim), [Jeu de hasard](../../../definitions/markets_incentives_innovation.md#game-of-chance) ou [Marché de contrats d’événement](../../../definitions/markets_incentives_innovation.md#event-contract-market) qui récompensent de façon prévisible :
+  - **Défaillance primaire :** Structures de règlement à l’intérieur de [Créance conditionnelle](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [Jeu de hasard](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) ou [Marché de contrats d’événement](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) qui récompensent de façon prévisible :
     - le préjudice illicite ;
     - l’avantage corrompu à partir d’un pouvoir non public ; ou
     - la distorsion matérielle de décisions fiduciaires ou publiques

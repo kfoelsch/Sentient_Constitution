@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.180_public_contracting_office.md",
-  "source_file_sha256": "eced104412e9905f5714b0bb256274d337d2b930c7fbf355d3423868737a0891",
+  "source_file": "z_subcore_offices/subcore_07.180_public_contracting_office.md",
+  "source_file_sha256": "b414179df037d99f7699dd80fbdf9b7742aa3f0add207e9af0d2f53293cab104",
   "comparison_source": {
     "note": "Only unchanged heading-local text or citation/layout-only remaps from the custodian-signed revision at eceb55d8e3 (move 1792) are drafted. The current whole file has not been re-signed."
   },
@@ -31,7 +31,7 @@
     "2": {
       "source_title": "2. Why the Public Contracting Office Exists",
       "source_anchor": "2-why-the-public-contracting-office-exists",
-      "source_section_sha256": "3f65c48dd35727660e9e785b9a9a52e3dbc6e2388f6a5b09e6864005bf0194c0",
+      "source_section_sha256": "a3b999f369d4b24fbe123b6c81a62c8f3b987feea72b83c7ea75ccc021452b9d",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -134,7 +134,7 @@
     "6": {
       "source_title": "6. Performance Incentives and Change-Order Discipline",
       "source_anchor": "6-performance-incentives-and-change-order-discipline",
-      "source_section_sha256": "8b8992bdae308a2a1edc39022da0d08c2f614bc308394185f477abb5927fc45e",
+      "source_section_sha256": "91608ca2e9c35ebba9ce66f7e3c9dbd1dc0470ee8142450fe511c579fdeaa89f",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -237,7 +237,7 @@
     "5": {
       "source_title": "5. Past-Performance Ledger and New-Entrant Fairness",
       "source_anchor": "5-past-performance-ledger-and-new-entrant-fairness",
-      "source_section_sha256": "ad14f83b0cb5221f4ea116f99f1f993156c3cd71bce32d3b9089c7261bdb4ab3",
+      "source_section_sha256": "75c5eaeb2a40177781aeb379d13fbc585859af2dc89e69af9a0eb5526de0e1ce",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {

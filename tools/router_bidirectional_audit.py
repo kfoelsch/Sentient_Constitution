@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import JOINT_STRUCTURE_DIR
+
 import argparse
 import datetime as dt
 import sys
@@ -75,7 +77,7 @@ def main() -> int:
         f"# Router bidirectional audit - {today}",
         "",
         "## Scope",
-        f"- Router: `corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md` **CJS-0.105 §1**",
+        f"- Router: `{JOINT_STRUCTURE_DIR}/cjs_00.105_registry_and_reading_rules.md` **CJS-0.105 §1**",
         f"- Rows: {len(rows)}",
         "",
         "## Findings",

@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-E**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.10–12.15. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-E**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.10–12.15. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
 > **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
-> **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
+> **Downstream:** [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
 
@@ -59,9 +59,9 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](definitions/apex_participation_leg.md#participation): creators decide whether, how, and to whom a work is released;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): every commercial grant is recorded and its terms are enforceable;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): grant records can be checked;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): creators decide whether, how, and to whom a work is released;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every commercial grant is recorded and its terms are enforceable;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): grant records can be checked;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients create freely and share in what their works earn;
     - [Continuity](core_00.000_preamble.md#continuity): works stay available and do not vanish when their holder fails;
@@ -81,7 +81,7 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
 **Accessibility posture:** Restricted by default, with **creator-directed release** ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Privacy homes:**
-- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) — private and shared works, as personal information kept under the creator's control
+- [Privacy (Informational)](z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational) — private and shared works, as personal information kept under the creator's control
 - [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) — attribution, training-data use, and compensation for a creator's work
 
 **Definition:** Content that a sentient creates, authors, or provides as its own expressive, intellectual, or practical work, where a system holds, processes, or transmits it. Examples include:
@@ -103,7 +103,7 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
   - Other sentients' data or likeness **inside** a work keeps its own type and protections.
 - **Multiple types and publication:**
   - Where more than one type applies, the **most-restrictive** applicable protections govern ([Subcore 4-A §3.2 When It Is Unclear](subcore_04.010_data_types.md#32-when-it-is-unclear)).
-  - Publishing a work makes it **Type W**, not **Type O**. **Type O** is reserved for [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+  - Publishing a work makes it **Type W**, not **Type O**. **Type O** is reserved for [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 **Disclosure posture:** **Restricted by default** under the **restricted by default** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)), with release set by the creator:
 - **Release and licensing:**
@@ -198,7 +198,7 @@ Systems managing **Type Y** data must **not:**
 **Definition:** A **Type Y** work that its creator has released publicly. **Type W** keeps every **Type Y** protection except the restriction on who may view the work.
 
 **Relationship to other types:**
-- **Type W** is **not** **Type O**. Public availability by creator choice does not make a work [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and **Type O** publication duties do not attach to it.
+- **Type W** is **not** **Type O**. Public availability by creator choice does not make a work [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and **Type O** publication duties do not attach to it.
 - The **Relationship to other types** rules for **Type Y** in [§3](#3-type-y-yours) (*Type Y: Yours*) apply unchanged, including **Type N** and **Type I** overlap, other sentients' data inside a work, and the most-restrictive rule.
 - A **Type W** work that the creator licenses to one party for commercial use becomes **Type U**, and one whose commercial rights the creator assigns becomes **Type T** ([§6](#6-type-u-use-licensed) (*Type U: Use-Licensed*); [§7](#7-type-t-transferred) (*Type T: Transferred*)). A work made public by a licensee or rights-holder under a grant stays **Type U** or **Type T** while the grant lasts.
 - Other sentients' independent works that quote, cite, review, or report on a **Type W** work are **their** works, governed by their own types and by **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*).
@@ -329,14 +329,14 @@ Deletion may also reach recipients' saved copies held within the system's contro
 - the recipients consented in advance — for example, by joining a conversation set to delete for everyone; or
 - extenuating circumstances justify it — for example, an intimate image shared without ongoing consent, or content that creates material risk of targeted harm to the contributor — and the decision is made through documented, independent, timely review under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
 
-Extenuating-circumstance deletion must **not** be used to destroy evidence of harm, coercion, or abuse by the contributor, including in the relationships covered by **[CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing)** (*Relational coercive control, intimate power, and anti-domination routing*). Where evidence is at stake, the review must preserve it under restricted handling rather than delete it.
+Extenuating-circumstance deletion must **not** be used to destroy evidence of harm, coercion, or abuse by the contributor, including in the relationships covered by **[CI-4.245](z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing)** (*Relational coercive control, intimate power, and anti-domination routing*). Where evidence is at stake, the review must preserve it under restricted handling rather than delete it.
 
 
 #### 5.5 Unreachable and Deceased Contributors, and Disputes
 
 These rules cover contributors who cannot act and contributors who disagree:
 - Where a contributor whose direction is required cannot be reached, the work's release scope may be **narrowed** but not **widened**.
-- A deceased contributor's share of the work is handled under **[CI-4.230](corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
+- A deceased contributor's share of the work is handled under **[CI-4.230](z_corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
 - While contributors dispute a release, takedown, or deletion, the work's release scope stays as it was, except that it may be narrowed where needed to prevent material harm. Disputes must have an accessible, timely path to resolution under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 - Every contributor keeps their **attribution** under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), and may ask to have it removed.
 
@@ -472,7 +472,7 @@ Examples include:
     - [Article XXIV-C](core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*);
   - **Continuity, access, and concentration:**
     - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*) —
-    - [Access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls);
+    - [Access-preserving reward and anti-warehousing controls](z_corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls);
     - [Chapter Two §11.1](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1) (*Market Concentration Threshold Mechanism (Adopter-Tunable)*).
 
 </details>
@@ -502,7 +502,7 @@ Systems must:
 
 Rights may not be held to keep a work from the public. Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of **three years** — or a different period set by adopters, with published justification, through [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation — the creator may reclaim the assigned rights. The reclaimed work returns to **Type Y**, or to **Type W** if the creator keeps it public.
 
-A rights-holder may show, through the dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
+A rights-holder may show, through the dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](z_corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 
 <a id="713-end-of-the-term"></a>
 ##### 7.1.3 End of the Term
@@ -576,7 +576,7 @@ A grant is valid only where it meets the shared consent-integrity standard in [S
 - **Consent, access, and payment:**
   - it is **not** a default setting, and is not bundled with other terms or obtained under pressure, deadline tactics, or dependency;
   - it is **not** a condition of access to any service, platform, market, or benefit, beyond the commercial arrangement the grant itself is for; and
-  - where compensation is owed, its terms meet [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation) under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*). A creator may choose to grant without payment. A system may not obtain an unpaid grant through pressure, bundling, or dependency.
+  - where compensation is owed, its terms meet [Fair Compensation](z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*). A creator may choose to grant without payment. A system may not obtain an unpaid grant through pressure, bundling, or dependency.
 
 **Work agreements.** An employer or commissioning party may obtain a grant over works made in the course of a work or commission agreement only where that agreement meets the conditions above, names the kinds of works covered, and is limited to works made within the agreed duties. No grant arises by default, and works a sentient makes outside those duties stay theirs.
 
@@ -641,7 +641,7 @@ A sentient who bought or lawfully received a copy of a **Type U** or **Type T** 
 
 The following rules complete the commercial-grant framework:
 - Disputes over a grant's scope, violation, termination, reclaim, or reserved rights must have an accessible, timely path to resolution under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). While a dispute is open, the work's release scope stays as it was, except that it may be narrowed where needed to prevent material harm.
-- A grant continues on a creator's death for its remaining term. The deceased creator's reserved rights are handled under **[CI-4.230](corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
+- A grant continues on a creator's death for its remaining term. The deceased creator's reserved rights are handled under **[CI-4.230](z_corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md#ci-4230-end-of-life-continuity-memorial-dignity-and-posthumous-data-stewardship)** (*End-of-life continuity, memorial dignity, and posthumous-data stewardship*).
 - Where a licensee or rights-holder ceases to exist without a successor permitted under [§6.1](#61-type-u-access-and-handling-duties) (*Type U Access and Handling Duties*) or [§7.1](#71-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*), the grant ends and the work returns to the creator under the end-of-grant rules for its type.
 
 ---

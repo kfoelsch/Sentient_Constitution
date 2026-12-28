@@ -21,7 +21,7 @@ if str(_TOOLS) not in sys.path:
 
 import audit_baseline  # noqa: E402
 from chapter_s2_why_audit import subcore_continuation_files  # noqa: E402
-from corpus_paths import binding_corpus_scope  # noqa: E402
+from corpus_paths import binding_corpus_scope, is_numbered_subcore  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "CHAPTER-S1-PURPOSE-01"
@@ -44,13 +44,13 @@ class Finding:
 
 def in_scope(rel_path: str, continuations: set[str] | None = None) -> bool:
     name = Path(rel_path).name
-    if name != rel_path or name in EXEMPT or (continuations and name in continuations):
+    if name in EXEMPT or (continuations and (name in continuations or rel_path in continuations)):
         return False
-    return bool(LEAD_RE.match(name)) or (name.startswith("subcore_") and name.endswith(".md"))
+    return (name == rel_path and bool(LEAD_RE.match(name))) or is_numbered_subcore(rel_path)
 
 
 def scan_text(rel_path: str, text: str) -> list[Finding]:
-    scope_label = "Subcore scope" if rel_path.startswith("subcore_") else "Chapter scope"
+    scope_label = "Subcore scope" if is_numbered_subcore(rel_path) else "Chapter scope"
     labels = ("**Purpose:**", "**Role:**", f"**{scope_label}:**")
     lines = text.splitlines()
     start = None

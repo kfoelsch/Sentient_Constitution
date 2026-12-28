@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -29,7 +29,7 @@
   - **范围外：**普通善意使用、理想实验室测试或一次性的滥用轶事——这些情形不涉及压力、规模、跨实例协调或蓄意利用。
 <a id="adversarial-scaled-and-exploited-conditions-a"></a>
 - **衡量与评估方式**
-  - **主要衡量：**[监督衡量族](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核验并依赖系统所呈现的内容？* 在此据此判断：面对操纵、规模化、协调和蓄意滥用时，监督是否仍然有效，而不只是在普通或理想实验室条件下有效。
+  - **主要衡量：**[监督衡量族](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核验并依赖系统所呈现的内容？* 在此据此判断：面对操纵、规模化、协调和蓄意滥用时，监督是否仍然有效，而不只是在普通或理想实验室条件下有效。
 
     **主要评估：**结合[风险](../../../core_05.040_band_continuity.md#risk)和[依赖](../../../core_05.040_band_continuity.md#dependency)，纳入根据系统激励、访问权限和能力而合理可能出现的策略，涵盖：
     - 滥用；
@@ -66,7 +66,7 @@
   - **范围外：**并未被声称为实现特定结果所必需能力的可选功能、设想中的路线图事项或设计偏好。
 <a id="capability-requirement-a"></a>
 - **衡量与评估方式**
-  - **主要衡量：**[监督衡量族](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核验并依赖系统所呈现的内容？* 在此据此判断：所声称的能力是否在实践中得到证明，而不只是写在设计或文档中。
+  - **主要衡量：**[监督衡量族](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核验并依赖系统所呈现的内容？* 在此据此判断：所声称的能力是否在实践中得到证明，而不只是写在设计或文档中。
 
     **主要评估：**根据系统实际做了什么判断能力，而不是依据：
     - 设计文档；
@@ -91,7 +91,7 @@
 
 - 上游原则：[宪法四元](../../../core_00.000_preamble.md#constitutional-tetrad)——按[实质利害](../../../core_00.000_preamble.md#material-stake)分级。
 - 簇组成部分：[*实质影响、实质性、按分类分级的治理、监督与能力要求*](materiality_and_scrutiny.md#实质性影响风险与代理指标完整性)。
-- 一并阅读：[依赖](../../../core_05.040_band_continuity.md#dependency)、[实质影响](materiality_and_scrutiny.md#实质影响)、[风险](../../../core_05.040_band_continuity.md#risk)、[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)、[领域特定实质性](materiality_and_scrutiny.md#领域特定实质性)及[监督](../../../definitions/apex_oversight_leg.md#oversight-constitutional)。
+- 一并阅读：[依赖](../../../core_05.040_band_continuity.md#dependency)、[实质影响](materiality_and_scrutiny.md#实质影响)、[风险](../../../core_05.040_band_continuity.md#risk)、[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)、[领域特定实质性](materiality_and_scrutiny.md#领域特定实质性)及[监督](../../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional)。
 - 下游：[第九章 §3 整系统认证评价](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)至[§5 权利底线与领域评价](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)——按分类分级的整系统评价义务。
 
 </details>
@@ -101,7 +101,7 @@
 *简言之：利害越大，监督越严格——系统接受监督和核查的程度必须匹配其实际重要性，不能采用方便自己的低分类标签。*
 
 - **定义**
-  - **范围内：**[监督](../../../definitions/apex_oversight_leg.md#oversight-constitutional)、核验和程序纪律必须达到的严格程度，须按[实质利害](../../../core_00.000_preamble.md#material-stake)分级，涵盖：
+  - **范围内：**[监督](../../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional)、核验和程序纪律必须达到的严格程度，须按[实质利害](../../../core_00.000_preamble.md#material-stake)分级，涵盖：
     - [实质影响](materiality_and_scrutiny.md#实质影响)；
     - [依赖](../../../core_05.040_band_continuity.md#dependency)；以及
     - [风险](../../../core_05.040_band_continuity.md#risk)。
@@ -112,9 +112,9 @@
     这些内容分别归属其自身定义；本条负责按实质利害确定监督强度，不负责分类规则本身。
 <a id="classification-scaled-governance-a"></a>
 - **衡量与评估方式**
-  - **主要衡量：**[监督衡量族](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核验并依赖系统所呈现的内容？* 在此据此判断监督深度和核验负担是否匹配系统的真实利害、影响、依赖和风险，而非其自行指定的低分类。
+  - **主要衡量：**[监督衡量族](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核验并依赖系统所呈现的内容？* 在此据此判断监督深度和核验负担是否匹配系统的真实利害、影响、依赖和风险，而非其自行指定的低分类。
 
-    **主要评估：**依据实施规则确定真实分类，并结合[实质性](materiality_and_scrutiny.md#实质性)和[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)阅读。若系统整体影响要求更强的[监督](../../../definitions/apex_oversight_leg.md#oversight-constitutional)或治理，自行指定或非正式采用低分类并不足够。依[第九章 §3 整系统认证评价](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)、[§4 涉及事项的评价](../../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated)和[§5 权利底线与领域评价](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)进行的整系统审查按分类分级：
+    **主要评估：**依据实施规则确定真实分类，并结合[实质性](materiality_and_scrutiny.md#实质性)和[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)阅读。若系统整体影响要求更强的[监督](../../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional)或治理，自行指定或非正式采用低分类并不足够。依[第九章 §3 整系统认证评价](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)、[§4 涉及事项的评价](../../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated)和[§5 权利底线与领域评价](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)进行的整系统审查按分类分级：
     - **A 类、B 类和 C 类**——必须进行完整深度的评价；
     - **L 类**——必须评价，但其规模按影响确定；以及
     - **P 类**——系统有效维持 **P 类**期间，鼓励评价。
@@ -138,7 +138,7 @@
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
 - 上游：原则：[第一章 §13.1.3 比例性](../../../core_01.005_interaction_interpretation.md#1313-proportionality)（*提高的门槛*）。
-- 配合阅读：[必要性](../../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../../definitions/harm_and_proportionality.md#proportionality)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)和[不确定情形下的实质性](materiality_and_scrutiny.md#不确定情形下的实质性)。
+- 配合阅读：[必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)、[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)和[不确定情形下的实质性](materiality_and_scrutiny.md#不确定情形下的实质性)。
 - 下游：[第 I-D 条](../../../core_06.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity)（*生存风险与生态恢复能力*）；[第 XI-B 条](../../../core_06.005_rights_part_b.md#article-xi-b-expression)（*表达*）；[第 XIV-C 条](../../../core_06.010_rights_part_c.md#article-xiv-c-autonomous-lethal-systems-and-autonomous-coercion-tools)（*自主致命系统与自主胁迫工具*）；[第十二章 §3](../../../core_12.000_misconduct_designation.md#3-violation-axis-s-7-9-slot-assignment-incident-gravity)（*违规轴 s = 7–9：反宪法指定*）；[第十七章 §1](../../../core_17.000_amendment_ratification.md#1-heightened-review-for-rights-affecting-changes)（*影响权利的变更之加强审查*）。
 
 </details>
@@ -150,8 +150,8 @@
 - **定义**
   - **适用范围——加强审查：**凡本宪法条款要求加强审查、加强宪法审查或强化审查时，适用的更严格审查标准。依此标准：
     - 提出采取行动、继续行动或扩大行动的一方负有证明要求均已满足的举证责任；
-    - [必要性](../../../definitions/harm_and_proportionality.md#necessity)和[比例性](../../../definitions/harm_and_proportionality.md#proportionality)须按更严格标准适用——必须真正考虑能够实现活动正当目的且在实质上更安全的替代方案，任何限制都须针对所要处理的伤害作严格限缩；
-    - 审查须独立于行动方，决定及其理由须公开，并可依据[可质疑性](../../../definitions/accountability_and_redress.md#contestability)提出异议；以及
+    - [必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)和[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)须按更严格标准适用——必须真正考虑能够实现活动正当目的且在实质上更安全的替代方案，任何限制都须针对所要处理的伤害作严格限缩；
+    - 审查须独立于行动方，决定及其理由须公开，并可依据[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)提出异议；以及
     - 记录须公开说明不确定性、假设、证据局限和意见分歧。
     <a id="highest-scrutiny"></a>
   - **适用范围——最高级审查：**同一标准中最严格的层级，仅在条款明确规定时适用——包括依[第 I-D 条](../../../core_06.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity)（*生存风险与生态恢复能力*）涉及可信因果路径、可能导致生存风险或生态恢复能力不可逆丧失的情形；依[第 XI-B 条](../../../core_06.005_rights_part_b.md#article-xi-b-expression)（*表达*）对表达内容作限制的情形；以及依[第十二章 §3](../../../core_12.000_misconduct_designation.md#3-violation-axis-s-7-9-slot-assignment-incident-gravity)（*违规轴 s = 7–9：反宪法指定*）作出最终反宪法不当行为指定的情形。除加强审查的一切要求外，还须满足：
@@ -159,16 +159,16 @@
     - 未解决的疑问、缺失的证据或未经检验的假设均须对受审查行为不利；以及
     - 审查者在职能上必须独立于原决定及任何从该决定中获益者。
   - **不适用范围：**
-    - 一般的[必要性](../../../definitions/harm_and_proportionality.md#necessity)和[比例性](../../../definitions/harm_and_proportionality.md#proportionality)审查；没有加强审查触发条件时，这些标准仍普遍适用；
+    - 一般的[必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)和[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)审查；没有加强审查触发条件时，这些标准仍普遍适用；
     - 触发条件本身；该条件由援引此标准的条款规定；
-    - 依[第一章 §15.4.3 纳入层](../../../core_01.005_interaction_interpretation.md#1543-incorporation-layer)，在纳入文本之间作选择时适用的[最大保护效力](../../../definitions/interpretation_and_compliance.md#fullest-protective-effect)规则；以及
+    - 依[第一章 §15.4.3 纳入层](../../../core_01.005_interaction_interpretation.md#1543-incorporation-layer)，在纳入文本之间作选择时适用的[最大保护效力](../../../z_subcore_definitions/interpretation_and_compliance.md#fullest-protective-effect)规则；以及
     - “加强”一词的其他用法，即指更强的保障、权重、优先级或控制，而非审查标准（例如第十章的加强保障或栖息地的提高优先级）。
 <a id="heightened-scrutiny-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此用它检验更严格的审查是否真正进行且可供外部核查，而非仅仅宣布进行过。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此用它检验更严格的审查是否真正进行且可供外部核查，而非仅仅宣布进行过。
 
     **主要评估：**根据记录确认举证责任由行动方承担，替代方案分析确实进行，审查保持独立，理由、不确定性和意见分歧均以他人能够提出异议的形式公开。对于最高级审查，还须确认每项必要要素都有清楚且经核实的证据支持，并且未解决的疑问均对受审查行为不利。
-  - **次要衡量指标：**[必要性](../../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../../definitions/harm_and_proportionality.md#proportionality)和[可质疑性](../../../definitions/accountability_and_redress.md#contestability)。
+  - **次要衡量指标：**[必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)、[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)和[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)。
 
     **次要评估：**按本条要求的更严格标准阅读这些共同衡量指标。通过一般审查不代表通过加强或最高级审查。
 <a id="heightened-scrutiny-c"></a>
@@ -304,7 +304,7 @@
       - 不具实质性时：成员共同筹集并用于群体自身材料的资金，以及经成员知情、为发送群体通知而保留的联系人名单。
       - 规范主体：**第 II-E 条**（*数据处理与网络依赖*）、**第 IX 条**（*肖像、体验数据与发布权*）、**第 XVI 条**（*审计、透明度与独立核验*）以及[第十章 §3.7 记录保管与开启权限](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority)。
     - <a id="domain-specific-materiality-information"></a>**信息与真相。***他人是否会把实体所说的内容当成真相，并据此决定安全、金钱、健康、权利或地位事项？*
-      - 具有实质性时：实体陈述、发布、评级或认证某事项，而他人可预见地会将其视为真实内容，作为上述决定的依据，且传播范围超出了解消息来源的人；或实体运营[信息领域](../../../definitions/privacy_and_information.md#info-sphere)基础设施，例如平台、索引或评级系统，供他人查找或判断信息。
+      - 具有实质性时：实体陈述、发布、评级或认证某事项，而他人可预见地会将其视为真实内容，作为上述决定的依据，且传播范围超出了解消息来源的人；或实体运营[信息领域](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)基础设施，例如平台、索引或评级系统，供他人查找或判断信息。
       - 不具实质性时：明确作为意见、艺术、个人叙述或通信呈现的内容，以及在知晓消息来源者之间准确分享信息。
       - 规范主体：[真相（宪法约束）](truth_and_publication.md#真相宪法约束)、**第 IX-C 条**（*真实发布与高影响发布限制*）、**第 XIII-C 条**（*禁止虚假信任与误导性依赖*）和**第 XV 条**（*信息领域完整性*）。
     - <a id="domain-specific-materiality-dependence"></a>**依赖关系与退出。***若他人离开、替换该实体，或该实体失灵，他们会失去实际重要的东西吗？*
@@ -334,7 +334,7 @@
     - 任何批准或许可：领域特定实质性认定只为适用义务对实体分类，不授予任何权限。
 <a id="domain-specific-materiality-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此用它判断九个领域中的答案，是否依据实体实际开展、决定、保管和影响的事项，并以书面理由记录，供他人核查。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此用它判断九个领域中的答案，是否依据实体实际开展、决定、保管和影响的事项，并以书面理由记录，供他人核查。
 
     **主要评估：**逐一检视九项问题。每项都判断行为或活动是否符合“何时具有实质性”测试。根据实体实际开展、决定、保管和影响的事项判断，而非看标签、规模或法律形式。逐领域记录答案和理由。任何一项答是，该行为或活动即具有实质性。若问题是实体是否需要系统章程或机构章程，则将问题应用于实体以自身身份开展的一切活动；任何一项答是，该实体即纳入适用范围。若实体显然未跨越任何界线，则由实体自行撰写一份简短声明，说明所有领域均低于界线并陈述理由，即已足够。
 
@@ -354,7 +354,7 @@
     **次要评估：**判断将受共同控制实体的活动合并计算，并计入同一共享系统中的其他实体后，同一活动是否会跨越界线。
 <a id="domain-specific-materiality-c"></a>
 - **必须满足的条件**
-  - **无许可制度：**超过界线即开始承担相应义务，但绝不构成组建或运营实体的门槛；**第 XI-E 条**（*机构组建与企业创设*）规定的狭义限制除外。低于界线不免除实体任何[宪法约束](../../../definitions/corpus_and_authority.md#constitutional-constraint)。安全、真相和权利底线——包括**第 I-A 条**（*环境前提与生态完整性*）及**第 I-D 条**（*生存风险与生态恢复能力*）的环境保护——均完整约束该实体。
+  - **无许可制度：**超过界线即开始承担相应义务，但绝不构成组建或运营实体的门槛；**第 XI-E 条**（*机构组建与企业创设*）规定的狭义限制除外。低于界线不免除实体任何[宪法约束](../../../z_subcore_definitions/corpus_and_authority.md#constitutional-constraint)。安全、真相和权利底线——包括**第 I-A 条**（*环境前提与生态完整性*）及**第 I-D 条**（*生存风险与生态恢复能力*）的环境保护——均完整约束该实体。
   - **质疑途径：**依据此清单作出的认定，应通过原有途径提出质疑；本条不增设机关、论坛或费用。系统适用[§7.4 质疑系统分类记录](../../../corpus_systems/cs_09.305_system_classification_machinery.md#74-challenge-and-contestability)。机构适用[第九章 D 部分 §14.2 重新开启触发条件](../../../core_09.015_institutional_alignment_certification.md#142-reopening-triggers)和[§14.4 质疑途径](../../../core_09.015_institutional_alignment_certification.md#144-challenge-path)。质疑者须指出具体越界事项，实体须以书面说明和理由作答。任何一项答是即使实体至少属于 L 类，因此质疑途径保持简便，具体有六项安排：
     - **先由实体答复：**质疑首先提交实体已公布的质疑途径，答复须符合[第 XXVI-C 条](../../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)（*及时解决与反拖延底线*）规定的时限。答复未解决事项或未按时作出时，可诉诸论坛；若延误会危及权利、证据或独立性，则可直接诉诸论坛。
     - **未指出越界事项的质疑应退回补正，而非裁决：**实体要求质疑者指出一项具体越界。这是完整性检查，不是实体裁决。该步骤不耗用质疑者的任何时限，质疑者可再次提交。向论坛提交的此类文件归入[CF-5.1 已公布的受理类别](../../../corpus_forum/cf_13.415_routing_operations_transfer_certification_representative_treatment.md#cf-13415-1-published-intake-classes)中的常规类别，受理时不得拒绝。
@@ -370,7 +370,7 @@
     - 退回或忽略质疑，却不说明欠缺内容，或利用退回补正步骤耗尽质疑者的时限；
     - 采纳者设定的数值超过领域问题所隐含的程度，或在事实已表明实体超过界线时依靠数值声称其仍低于界线；
     - 因实体超过界线而阻止其组建或运营；或
-    - 因实体低于界线而允许其忽视[宪法约束](../../../definitions/corpus_and_authority.md#constitutional-constraint)。安全、真相和权利底线——包括**第 I-A 条**（*环境前提与生态完整性*）及**第 I-D 条**（*生存风险与生态恢复能力*）的环境保护——均完整约束该实体。
+    - 因实体低于界线而允许其忽视[宪法约束](../../../z_subcore_definitions/corpus_and_authority.md#constitutional-constraint)。安全、真相和权利底线——包括**第 I-A 条**（*环境前提与生态完整性*）及**第 I-D 条**（*生存风险与生态恢复能力*）的环境保护——均完整约束该实体。
   - **次要失效：**通过拆分、边界操纵或规避汇总使实体低于界线；或利用“一般社区活动”的标签掩盖实际越界。
 
 ---
@@ -421,7 +421,7 @@
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
 - 下游：原则：[第九章 §3 全系统认证评估](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)至[§5 权利底线与领域评估](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)；[2.1 不可协商的约束：安全与真相](../../../core_01.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth)（**安全**／**真相**的退化路径）。
-- 配合阅读：[实质性](materiality_and_scrutiny.md#实质性)、[系统性实质性](../../../core_05.040_band_continuity.md#systemic-materiality)、[风险](../../../core_05.040_band_continuity.md#risk)、[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[认识完整性](truth_and_publication.md#认识完整性)和[有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency)。
+- 配合阅读：[实质性](materiality_and_scrutiny.md#实质性)、[系统性实质性](../../../core_05.040_band_continuity.md#systemic-materiality)、[风险](../../../core_05.040_band_continuity.md#risk)、[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[认识完整性](truth_and_publication.md#认识完整性)和[有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)。
 
 </details>
 
@@ -433,7 +433,7 @@
   - **适用范围：**受保护的宪法条件维持程度出现不可忽略的下降，包括：
     - [安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)；
     - [认识完整性](truth_and_publication.md#认识完整性)；或
-    - [有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency)。
+    - [有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)。
   - **不适用范围：**运营指标或系统处理量的琐碎下降、计划内维护，或未实质降低安全、认识完整性或有意义的能动性的暂时波动。
 <a id="material-degradation-a"></a>
 - **衡量与评估方式**
@@ -446,7 +446,7 @@
 <a id="material-degradation-c"></a>
 - **必须满足的条件**
   - **主要失效：**未依据[实质性](materiality_and_scrutiny.md#实质性)将实质退化视为实质问题。
-  - **次要失效：**在[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[认识完整性](truth_and_publication.md#认识完整性)或[有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency)发生实质退化时，仍维持代理指标看似稳定。
+  - **次要失效：**在[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[认识完整性](truth_and_publication.md#认识完整性)或[有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)发生实质退化时，仍维持代理指标看似稳定。
 
 ---
 
@@ -461,7 +461,7 @@
 
 - 下游：整合性实质性（[实质性](materiality_and_scrutiny.md#实质性)）（*作为宪法衡量的实质性*）；原则：[实质利害](../../../core_00.000_preamble.md#material-stake)分级代理指标；[第九章 §3 全系统认证评估](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)至[§5 权利底线与领域评估](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)；[第一章 §16 深入探讨守护——§16.1 分布式理解](../../../core_01.010_stewardship_capacity_principles.md#161-distributed-understanding)（理解程度随**实质性**而分级）；[13.1.3 比例性](../../../core_01.005_interaction_interpretation.md#1313-proportionality)（权衡索引中的实质影响）。
 - 集群组成部分：[依赖集群：*实质影响、实质性、按分类分级的治理、监督与能力要求*](materiality_and_scrutiny.md#实质性影响风险与代理指标完整性)。
-- 配合阅读：[伤害](../../../core_05.035_band_accountability.md#harm)、[风险](../../../core_05.040_band_continuity.md#risk)、[系统性实质性](../../../core_05.040_band_continuity.md#systemic-materiality)、[依赖关系](../../../core_05.040_band_continuity.md#dependency)、[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)、[监督](../../../definitions/apex_oversight_leg.md#oversight-constitutional)和[透明度](transparency_and_audit.md#透明度)。
+- 配合阅读：[伤害](../../../core_05.035_band_accountability.md#harm)、[风险](../../../core_05.040_band_continuity.md#risk)、[系统性实质性](../../../core_05.040_band_continuity.md#systemic-materiality)、[依赖关系](../../../core_05.040_band_continuity.md#dependency)、[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)、[监督](../../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional)和[透明度](transparency_and_audit.md#透明度)。
 
 </details>
 
@@ -494,7 +494,7 @@
 - **必须满足的条件**
   - **主要失效：**
     - 以预期风险的讨论取代对实际波及范围、规模或严重程度的分析；或
-    - 实质影响未触发[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)、[监督](../../../definitions/apex_oversight_leg.md#oversight-constitutional)和[透明度](transparency_and_audit.md#透明度)规定的适当约束。
+    - 实质影响未触发[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)、[监督](../../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional)和[透明度](transparency_and_audit.md#透明度)规定的适当约束。
   - **次要失效：**影响被拆分或因依赖关系而隐藏，却被标为不具实质性，尽管合并分析会将其判定为实质性。
 
 ---
@@ -630,7 +630,7 @@
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
 - 下游：原则：[第九章 §3 全系统认证评估](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)至[§5 权利底线与领域评估](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)（评估中的汇总与边界完整性）；[第一章 §13.2.4 代理指标偏离失效规则](../../../core_01.005_interaction_interpretation.md#1324-proxy-divergence-invalidation)（可能操纵实质性的指标与现实差距）。
-- 配合阅读：[实质性](materiality_and_scrutiny.md#实质性)、[系统边界](../../../core_05.040_band_continuity.md#system-boundaries)、[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)、[系统性实质性](../../../core_05.040_band_continuity.md#systemic-materiality)、[可审计性](transparency_and_audit.md#可审计性)和[问责](../../../definitions/apex_accountability_leg.md#accountability)。
+- 配合阅读：[实质性](materiality_and_scrutiny.md#实质性)、[系统边界](../../../core_05.040_band_continuity.md#system-boundaries)、[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)、[系统性实质性](../../../core_05.040_band_continuity.md#systemic-materiality)、[可审计性](transparency_and_audit.md#可审计性)和[问责](../../../z_subcore_definitions/apex_accountability_leg.md#accountability)。
 
 </details>
 
@@ -711,7 +711,7 @@
 
 - 下游：监督衡量体系（*作为宪法衡量的真相与认识完整性*）；问责衡量体系（*作为宪法衡量的激励一致性与代理指标完整性*）；原则：[第一章 §13.2.4 代理指标偏离失效规则](../../../core_01.005_interaction_interpretation.md#1324-proxy-divergence-invalidation)、[第九章 §3 全系统认证评估](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)至[§5 权利底线与领域评估](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)，以及[第一章 §18 守护纪律下的治理](../../../core_01.010_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)。
 - 集群组成部分：[依赖集群：*实质影响、实质性、按分类分级的治理、监督与能力要求*](materiality_and_scrutiny.md#实质性影响风险与代理指标完整性)。
-- 配合阅读：[实质性](materiality_and_scrutiny.md#实质性)、[实质性完整性约束](materiality_and_scrutiny.md#实质性完整性约束)、[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)、[激励一致性](../../../definitions/markets_incentives_innovation.md#incentive-alignment)、[可审计性](transparency_and_audit.md#可审计性)和[真相（宪法约束）](truth_and_publication.md#真相宪法约束)。
+- 配合阅读：[实质性](materiality_and_scrutiny.md#实质性)、[实质性完整性约束](materiality_and_scrutiny.md#实质性完整性约束)、[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)、[激励一致性](../../../z_subcore_definitions/markets_incentives_innovation.md#incentive-alignment)、[可审计性](transparency_and_audit.md#可审计性)和[真相（宪法约束）](truth_and_publication.md#真相宪法约束)。
 
 </details>
 
@@ -733,7 +733,7 @@
   - **不适用范围：**一般测量噪声；未使代理指标脱离宪法相关现实的轻微且不具实质性的差距；或如实反映真实结果的指标改善。
 <a id="proxy-divergence-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)和[问责衡量体系](../../../definitions/apex_accountability_leg.md#measuring-accountability)——*有感知者能否看见、核实并信赖系统所呈现的内容？*／*奖励结构、市场力量和可问责性是否使义务真正落实？*在此用它们检验代理指标是否仍反映宪法上具有实质意义的现实，以及代理指标偏离后，奖励、报告或门槛决定是否仍依赖这些指标；包括分数遭操纵或被刻意维护的情形。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)和[问责衡量体系](../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability)——*有感知者能否看见、核实并信赖系统所呈现的内容？*／*奖励结构、市场力量和可问责性是否使义务真正落实？*在此用它们检验代理指标是否仍反映宪法上具有实质意义的现实，以及代理指标偏离后，奖励、报告或门槛决定是否仍依赖这些指标；包括分数遭操纵或被刻意维护的情形。
 
     **主要评估：**若证据表明代理指标不再反映宪法上具有实质意义的现实，检验优化、报告、门槛决定或审查是否仍依赖该指标。查找做高分数的手法，包括：
     - 优化仪表板；

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/adoption_and_transition.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/adoption_and_transition.md)
 
 # Adoption And Transition
 
@@ -12,7 +12,7 @@
 
 - 下游：权利底线：**[第 XXVIII-A 条](../../../core_06.020_rights_part_e.md#article-xxviii-a-phased-adoption-and-rights-floor-continuity)（*分阶段采纳与权利底线连续性*）**。
 - 规范归属：本定义说明闸门是什么。[闸门标准](adoption_and_transition.md#闸门标准)说明必须证明什么条件，闸门才会开启。实施细节见 **CS-10.3**（*闸门标准与推进规则*）和 **CI-14**（*过渡治理与制度演进*）。
-- 配合阅读：[闸门标准](adoption_and_transition.md#闸门标准)、[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)和[可逆性](../../../core_05.040_band_continuity.md#reversibility)。
+- 配合阅读：[闸门标准](adoption_and_transition.md#闸门标准)、[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)和[可逆性](../../../core_05.040_band_continuity.md#reversibility)。
 
 </details>
 
@@ -27,10 +27,10 @@
     - 仅凭自由裁量作出的批准步骤，且没有已公布的待满足标准。
 <a id="gate-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*
 
     **主要评估：**根据记录确认，计划只有在依照已公布标准作出并记录决定后才能推进；受影响者能够看到该决定、相关证据及其日期。
-  - **次要衡量指标：**[闸门标准](adoption_and_transition.md#闸门标准)、[可审计性](transparency_and_audit.md#可审计性)和[可质疑性](../../../definitions/accountability_and_redress.md#contestability)。
+  - **次要衡量指标：**[闸门标准](adoption_and_transition.md#闸门标准)、[可审计性](transparency_and_audit.md#可审计性)和[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)。
 
     **次要评估：**评估主要追溯记录时，检验受影响的利益相关方能否质疑闸门决定，以及采纳范围是否曾在未经过闸门的情况下扩大。
 <a id="gate-c"></a>
@@ -51,7 +51,7 @@
 
 - 下游：权利底线：**[第 XXVIII-A 条](../../../core_06.020_rights_part_e.md#article-xxviii-a-phased-adoption-and-rights-floor-continuity)（*分阶段采纳与权利底线连续性*）**；**[第 XXVIII-B 条](../../../core_06.020_rights_part_e.md#article-xxviii-b-transitional-authority-limits-and-reauthorization)（*过渡期权限限制与重新授权*）**。
 - 规范归属：本定义说明闸门标准是什么。具体计划的标准内容由该计划依 **CS-10.3**（*闸门标准与推进规则*）和 **CI-14**（*过渡治理与制度演进*）规定，不得缩窄本定义。
-- 配合阅读：[闸门](adoption_and_transition.md#闸门)、[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)和[可逆性](../../../core_05.040_band_continuity.md#reversibility)。
+- 配合阅读：[闸门](adoption_and_transition.md#闸门)、[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)和[可逆性](../../../core_05.040_band_continuity.md#reversibility)。
 
 </details>
 
@@ -76,14 +76,14 @@
     - 非过渡闸门决定所用的标准。
 <a id="gate-criteria-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*
 
     **主要评估：**根据记录确认：
     - 标准在阶段开始前已经公布；
     - 每项标准都说明衡量对象、门槛、负责人和独立核验者；
     - 证据由负责人以外的独立人员核实；以及
     - 受影响的利益相关方在标准采纳前能够提出意见，之后能够看到证据和决定。
-  - **次要衡量指标：**[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)和[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)。
+  - **次要衡量指标：**[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)和[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)。
 
     **次要评估：**评估主要追溯记录时，检验标准是否足以匹配转移事项的类别和利害程度，以及任何豁免是否经独立批准并配有有时限的补偿性控制。
 <a id="gate-criteria-c"></a>

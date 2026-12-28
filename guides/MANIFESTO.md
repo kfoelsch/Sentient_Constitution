@@ -55,7 +55,7 @@ We can do better. When we start measuring the indicators that actually reflect s
 
 Fully aligned does not mean perfect. It means a system that is honest about what is failing and quick to fix it, so that finding and repairing problems *is* the normal situation.
 
-Here is what a better gauge looks like. The Constitution's [recession test](../subcore_07.030_public_stewardship_office.md#63-recession-test) does not stop at output. It looks at work, real median income, hardship, and what incomes can actually buy after housing and debt, and it reads each one for the median sentient and those below first. Gains at the top can never hide a recession that most sentients are living through.
+Here is what a better gauge looks like. The Constitution's [recession test](../z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test) does not stop at output. It looks at work, real median income, hardship, and what incomes can actually buy after housing and debt, and it reads each one for the median sentient and those below first. Gains at the top can never hide a recession that most sentients are living through.
 
 ---
 
@@ -127,4 +127,4 @@ Too many of the systems we inhabit today fail both tests—and survive only beca
 - [Protection while sentience is in dispute](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)
 - [Understanding and challenging a decision](../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right)
 - [Access to review](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline), [reviewer independence](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines), and [temporary help and repair](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)
-- [How the recession test measures purchasing power](../subcore_07.030_public_stewardship_office.md#63-recession-test)
+- [How the recession test measures purchasing power](../z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test)

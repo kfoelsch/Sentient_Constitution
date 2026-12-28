@@ -44,11 +44,11 @@
 
 **पहिला प्रश्न:** खालीलपैकी काहीही उघडपणे किंवा गुपचूप बक्षीस न मिळाल्यास अथवा दंडित झाल्यास प्रणाली या प्रश्नात अपयशी ठरते:
 
-- सद्भावनेने समस्या नोंदवणे ([संरक्षित अहवाल देणे (व्हिसलब्लोइंग)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
+- सद्भावनेने समस्या नोंदवणे ([संरक्षित अहवाल देणे (व्हिसलब्लोइंग)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - निर्णयाला आव्हान देणे
 - चुकीच्या कृत्यात सहभागी होण्यास नकार देणे ([प्रकरण एक §17.5 प्रतिकाराचे कर्तव्य](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-दंडात बाजूला सारणे, प्रतिशोध ([संरक्षित अहवालावरील प्रतिशोध आणि प्रवेशात अडथळा](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) किंवा खच्चीकरण असू शकते.
+दंडात बाजूला सारणे, प्रतिशोध ([संरक्षित अहवालावरील प्रतिशोध आणि प्रवेशात अडथळा](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) किंवा खच्चीकरण असू शकते.
 
 **दुसरा प्रश्न:** खालीलपैकी काहीही उघडपणे किंवा गुपचूप फायदा देत असल्यास प्रणाली या प्रश्नात अपयशी ठरते:
 
@@ -106,10 +106,10 @@
 |---|---|---|
 | **[समुन्नती](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | संज्ञ प्राणी खरोखर जीवन, सुरक्षा आणि आवश्यक गोष्टींच्या पोहोचेत टिकले आहेत का? | [कल्याण](../../core_05.040_band_continuity.md#wellbeing) · [सुरक्षा, हानी आणि धोका](../../core_05.040_band_continuity.md#safety-constraint) · [जिवंत राहण्याच्या तळापर्यंत पोहोच](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[सातत्य](definitions/apex_continuity_aim.md#continuity-measurement-family)** | संज्ञ प्राणी आणि प्रणाली टिकू शकतात का — पारिस्थितिक रीतीने, विश्वासार्ह रीतीने, आणि अपयशापार? | [पारिस्थितिक पदचिन्ह आणि पर्यावरणीय पूर्वअटी](../../core_05.040_band_continuity.md#ecological-footprint) · [लवचिकता, उलथणीयता आणि प्रणालीगत धोका](../../core_05.040_band_continuity.md#reversibility-constitutional) · [अवलंबित्व आणि संसाधन प्रवाह](../../core_05.040_band_continuity.md#dependency) · [आंतर-प्रणाली आधार](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[सहभाग](definitions/apex_participation_leg.md#participation-measurement-family)** | प्रभावित संज्ञ प्राणी न्याय्य भाग घेऊ शकतात का — आवाज, पोहोच, शिकणे आणि गोपनीयता? | [न्याय्यपणा, पोहोच आणि कर्तृत्व](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [गोपनीयता आणि डेटाचे उत्तरदायी व्यवस्थापन](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[सहभाग](definitions/apex_participation_leg.md#participation-measurement-family)** | प्रभावित संज्ञ प्राणी न्याय्य भाग घेऊ शकतात का — आवाज, पोहोच, शिकणे आणि गोपनीयता? | [न्याय्यपणा, पोहोच आणि कर्तृत्व](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [गोपनीयता आणि डेटाचे उत्तरदायी व्यवस्थापन](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[देखरेख](definitions/apex_oversight_leg.md#oversight-measurement-family)** | संज्ञ प्राणी पाहू, सत्यापित करू आणि विश्वास ठेवू शकतात का की प्रणाली काय दाखवतात? | [सत्य आणि ज्ञानविषयक सचोटी](definitions/truth_and_publication.md#truth-constitutional-constraint) · [विश्वसनीयता](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability-measurement-family)** | बक्षीस रचना, बाजार शक्ती आणि उत्तरदेयता कर्तव्ये खरी ठेवतात का? | [प्रोत्साहन संरेखन आणि प्रतिनिधी सचोटी](definitions/markets_incentives_innovation.md#incentive-alignment) · [बाजार रचना आणि आव्हानयोग्यता](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[वेळेचे महत्त्व](definitions/apex_timeliness_leg.md#measuring-timeliness)** | उपाय अजूनही अर्थपूर्ण ठरू शकतो तोवर विवाद, दुरुस्त्या आणि पुनर्स्थापना निकाली काढल्या जातात का? | [वेळेत निराकरण](../../definitions/accountability_and_redress.md#timely-resolution) · [विलंबविरोधी आणि निराकरण-मार्ग शिस्त](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
+| **[वेळेचे महत्त्व](definitions/apex_timeliness_leg.md#measuring-timeliness)** | उपाय अजूनही अर्थपूर्ण ठरू शकतो तोवर विवाद, दुरुस्त्या आणि पुनर्स्थापना निकाली काढल्या जातात का? | [वेळेत निराकरण](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) · [विलंबविरोधी आणि निराकरण-मार्ग शिस्त](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
 | **[संवैधानिक कामगिरी](definitions/apex_constitutional_performance.md#performance-measurement-family)** | संवैधानिक परिणाम निरर्थक अपव्ययाशिवाय कार्यक्षमतेने दिले जातात का? | [संवैधानिक कार्यक्षमता](../../core_05.040_band_continuity.md#constitutional-efficiency) · [टाळता येणारा भार](../../core_05.040_band_continuity.md#avoidable-burden) · [उत्पादक क्षमता](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 हे मापन वर्ग दाखवतात की काय महत्त्वाचे आहे — पण ते स्वतः प्रत्येक संख्या, वित्त सूत्र, इंटरफेस नियम, अनुकूलन यादी, तांत्रिक माप किंवा मूल्यमापन रचना ठरवत नाहीत. ते बंधनकारक तेव्हाच होतात जेव्हा विशिष्ट अध्याय किंवा अंगीकृत साधन त्यांना स्पष्ट मागते.
@@ -141,7 +141,7 @@
 - **प्रस्थिति अभिलेख** ([अध्याय अकरा](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — वर्तन किंवा हानी घटनात्मकदृष्ट्या महत्त्वाची असते तेव्हा सत्यापित तथ्ये औपचारिक योगदान किंवा उल्लंघन प्रकरण-अभिलेखात नोंदवा; अफवा आणि प्रतिष्ठा पुरेशी नाही.
 - **दुरुस्ती आणि उपाय** ([अध्याय तेरा §5.1 (*उपाय आणि दुरुस्ती*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — मूळ अपयश दुरुस्त करा आणि बाधितांना प्रमाणबद्ध मान्यता, दुरुस्ती, पुनर्स्थापना किंवा भरपाई द्या.
 - **मंच पुनरावलोकन** ([अध्याय पंधरा](core_11_forum.md#1-purpose-and-role--participation-architecture))
-  - आधीच अधिकृत प्रणालींतील साधे वाद आधी [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) चा प्रकाशित आव्हान-मार्ग वापरतात
+  - आधीच अधिकृत प्रणालींतील साधे वाद आधी [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) चा प्रकाशित आव्हान-मार्ग वापरतात
   - जर तो मार्ग अजून वादग्रस्त असेल, गायब असेल, ताब्यात असेल, किंवा दिलासा देऊ शकत नसेल, प्राथमिक दावानुसार पर्यवेक्षित मंचांमधून मार्ग ठरवा
   - ते मंच **अनुच्छेद XXV-C** (*समयबद्ध निराकरण आणि विलंब-निरोध तळ*) खाली पुरावा, कायदेशीर हस्तांतरण आणि समयबद्ध मर्यादा आधार देतात<a id="33-governance-layers"></a>
 #### 3.3 शासन स्तर
@@ -151,13 +151,13 @@
 आपल्या संविधानाखाली [**संवैधानिक चतुष्क**](#constitutional-tetrad) पूर्ण करणाऱ्या शासनाचे दोन संबंधित पण वेगळे स्तर आहेत:
 
 - [**संवैधानिक करार स्तर**](definitions/corpus_and_authority.md#constitutional-contract-layer) स्वतः शासन-प्राधिकाराचे प्राधिकरण शासित करतो — कोण शासन करू शकतो, कोणत्या वैधता-यंत्रणेद्वारे, आणि कोणत्या व्याप्ती तसेच टिकाऊ अटींखाली.
-- [**प्रभावित पक्षांचा प्रणालीगत सहभाग**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) आधीच अधिकृत प्रणाली, संस्था आणि मर्यादित निर्णय-क्षेत्रांनी भौतिक रीतीने प्रभावित संज्ञ प्राण्यांना देय सहभाग, प्रतिनिधित्व, आव्हानयोग्यता आणि [योग्य प्रक्रिया](../../definitions/accountability_and_redress.md#due-process-constitutional) शासित करतो.
+- [**प्रभावित पक्षांचा प्रणालीगत सहभाग**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) आधीच अधिकृत प्रणाली, संस्था आणि मर्यादित निर्णय-क्षेत्रांनी भौतिक रीतीने प्रभावित संज्ञ प्राण्यांना देय सहभाग, प्रतिनिधित्व, आव्हानयोग्यता आणि [योग्य प्रक्रिया](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) शासित करतो.
 
 व्यवहारात हे स्तर ओव्हरलॅप होऊ शकतात. तो ओव्हरलॅप त्यांना एकात मिसळत नाही. आधीच अधिकृत प्रणालींतील प्रभावित-पक्ष स्तराचा सहभाग संवैधानिक प्राधिकाराची जागा घेत नाही. प्रकाशित आव्हान-मार्ग, सहभाग मत, किंवा विश्वास-गुण स्वतः ठरवत नाहीत की कोण शासन करू शकतो.
 
 सहभाग-स्तरातील आव्हानक्षमता, आधीच अधिकारप्राप्त प्रणालीतील वादांसाठी नेहमीची पहिली पायरी आहे: बाधित संज्ञेय व्यक्ती प्रथम प्रकाशित आव्हानमार्ग वापरतात. स्वतंत्र [मंच पुनरावलोकन](core_11_forum.md#1-purpose-and-role--participation-architecture) त्या मार्गाची जागा घेत नाही; तसेच तो मार्ग अजूनही वादग्रस्त, अनुपस्थित किंवा पकडलेला असेल, अथवा आवश्यक दिलासा देऊ शकत नसेल तर मंच पुनरावलोकनाची जागा घेत नाही. [वाद-क्रम](core_11_forum.md#dispute-sequencing) मंचाकडे मार्गनियोजन कधी हस्तांतरित होते हे अध्याय पंधरा ठरवतो.
 
-संवैधानिक प्राधिकार [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) स्तराखाली देय कर्तव्ये पुसतही नाही. त्या कर्तव्यांत अजून सहभाग, प्रतिनिधित्व, [आव्हानयोग्यता](../../definitions/accountability_and_redress.md#contestability) आणि [योग्य प्रक्रिया](../../definitions/accountability_and_redress.md#due-process-constitutional) आहेत, आधीच अधिकृत प्रणाली, संस्था आणि मर्यादित निर्णय-क्षेत्रांनी भौतिक रीतीने प्रभावित संज्ञ प्राण्यांसाठी.
+संवैधानिक प्राधिकार [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) स्तराखाली देय कर्तव्ये पुसतही नाही. त्या कर्तव्यांत अजून सहभाग, प्रतिनिधित्व, [आव्हानयोग्यता](../../z_subcore_definitions/accountability_and_redress.md#contestability) आणि [योग्य प्रक्रिया](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) आहेत, आधीच अधिकृत प्रणाली, संस्था आणि मर्यादित निर्णय-क्षेत्रांनी भौतिक रीतीने प्रभावित संज्ञ प्राण्यांसाठी.
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. तत्त्वे, व्याख्या आणि अधिकार
 
@@ -369,7 +369,7 @@ flowchart TB
 **अध्याय वीस — घटनात्मक करार, वैधता आणि कारभार** ([`core_16.000_governance.md`](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
 - **याचे क्षेत्र:** [**संवैधानिक करार स्तर**](definitions/corpus_and_authority.md#constitutional-contract-layer) चा मालक आहे — कोण शासन करू शकतो, कोणत्या वैधता-यंत्रणेद्वारे, कोणत्या व्याप्ती आणि टिकाऊ अटींखाली, आणि कोणते उत्तरदायी-व्यवस्थापन चरित्र टिकवायचे आहे.
-- **हे काय देते:** आधीच अधिकृत प्रणालींतील [**प्रभावित पक्षांचा प्रणालीगत सहभाग**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) पेक्षा वेगळ्या प्राधिकार आणि वैधता अपेक्षा — स्वतः शासन-प्राधिकाराचे नियम, फक्त त्याच्या आतील सहभाग नाही.
+- **हे काय देते:** आधीच अधिकृत प्रणालींतील [**प्रभावित पक्षांचा प्रणालीगत सहभाग**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) पेक्षा वेगळ्या प्राधिकार आणि वैधता अपेक्षा — स्वतः शासन-प्राधिकाराचे नियम, फक्त त्याच्या आतील सहभाग नाही.
 
 **अध्याय सतरा — गैर-प्रतिगमन** ([`core_17.000_non_regression.md`](../../core_17.000_non_regression.md#chapter-seventeen-non-regression-and-substantive-amendment-validity))
 
@@ -400,7 +400,7 @@ flowchart TB
 - **[corpus_institutions](../../corpus_institutions.md)** — संस्था निर्मिती, शासन, देखरेख, प्रमाणबद्धता, आणि विघटन शिस्त.
 - **[corpus_forum](../../corpus_forum.md)** — मंच संचालन: पॅनेल गठन, निवृत्ती, समीक्षा लेन, मार्ग तपशील, आणि फॉरेन्सिक आधार.
 
-दत्तककर्ता [अध्याय वीस](../../core_20.000_incorporation.md) अंतर्गत त्यांचा वैध समावेश करतो तेव्हा, दत्तक व्याप्तीत हे फाइल्स अंमलबजावणी मजकूर म्हणून बंधनकारक होतात. संज्ञेय संविधानाचा अर्थच नियंत्रणात राहतो — ते वरील अध्यायांची **अंमलबजावणी करतात, व्याप्ती अरुंद करत नाहीत**. आवृत्ती निश्चिती, अभिरक्षण-साखळ्या आणि गुप्त-विचलन निषेध नियम दत्तक मजकूर प्रत्यक्ष अनुमोदित स्रोतापर्यंत मागोवा घेण्याजोगा ठेवतात. अधिकृत यादी आणि सीमा-नियम [अध्याय पाच — संग्रह](../../definitions/corpus_and_authority.md#corpus) येथे आहेत.
+दत्तककर्ता [अध्याय वीस](../../core_20.000_incorporation.md) अंतर्गत त्यांचा वैध समावेश करतो तेव्हा, दत्तक व्याप्तीत हे फाइल्स अंमलबजावणी मजकूर म्हणून बंधनकारक होतात. संज्ञेय संविधानाचा अर्थच नियंत्रणात राहतो — ते वरील अध्यायांची **अंमलबजावणी करतात, व्याप्ती अरुंद करत नाहीत**. आवृत्ती निश्चिती, अभिरक्षण-साखळ्या आणि गुप्त-विचलन निषेध नियम दत्तक मजकूर प्रत्यक्ष अनुमोदित स्रोतापर्यंत मागोवा घेण्याजोगा ठेवतात. अधिकृत यादी आणि सीमा-नियम [अध्याय पाच — संग्रह](../../z_subcore_definitions/corpus_and_authority.md#corpus) येथे आहेत.
 
 तत्त्वे, व्याख्या, अधिकार, प्रक्रिया शृंखला, शासन, दुरुस्ती नियम आणि समाविष्ट अंमलबजावणी एकत्र वाचली पाहिजे जेणेकरून संविधानाचा संरक्षणात्मक उद्देश टिकेल.
 ---

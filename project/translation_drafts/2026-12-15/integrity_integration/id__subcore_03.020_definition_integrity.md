@@ -384,7 +384,7 @@ Terapkan kasus tersebut menurut Subcore 10-B dan 10-F. Profil temuan membantu pe
 
 Sistem juga dapat dinyatakan tidak patuh terhadap aturan operasional yang lebih terperinci dalam korpus implementasi bersama. Untuk temuan itu, korpus implementasi bersama menyarankan profil temuan bawaan (label jenis masalah, bagian 5.5) dan menjelaskan penerapannya. Lihat Perpustakaan Klaster Operasional (oDef) CJS-3.105.
 
-[CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
+[CJS-3.105](../../../../z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
 
 <a id="55-finding-profiles"></a>
 #### 5.5 Profil Temuan

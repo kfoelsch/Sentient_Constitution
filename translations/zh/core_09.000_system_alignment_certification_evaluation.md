@@ -58,8 +58,8 @@ AI-drafted; unreviewed; partial changed-passage refresh. English source controls
   - [宪法四元](core_00_preamble.md#constitutional-tetrad)；
   - [两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)；
   - [实质利害](core_00_preamble.md#material-stake)；
-  - [比例性](../../definitions/harm_and_proportionality.md#proportionality)以及
-  - [实质公平](../../definitions/community_and_fairness.md#substantive-fairness)（第五章）；参与测量族系（*表达、可及性与质疑路径*）；
+  - [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)以及
+  - [实质公平](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)（第五章）；参与测量族系（*表达、可及性与质疑路径*）；
   - [第一章 §16 尽责管理详论](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)（1.010 §16）；
   - [第一章 §12 系统性评估要求](core_01_a_values_principles.md#12-systemic-evaluation-requirement)（1.000 §12）（*原则层面的全系统评估视角——并非只看一个角落*）；第二至第四章；
   - [第五章](core_05__definitions_home.md#chapter-five-foundational-definitions)（5.000）（*规范性定义*）；
@@ -134,7 +134,7 @@ AI-drafted; unreviewed; partial changed-passage refresh. English source controls
   - 主张核验由 **CJS-5.110 §5**（*监督：独立核验与主张完整性术语*）负责。
 - 上述任何评估仍可单独进行，无须经过认证。认证不取代它们。
 
-认证深度、记录负担、认证周期、利益相关方审查和质疑途径，必须按照[实质利害](core_00_preamble.md#material-stake)，依据[比例性](../../definitions/harm_and_proportionality.md#proportionality)进行缩放：
+认证深度、记录负担、认证周期、利益相关方审查和质疑途径，必须按照[实质利害](core_00_preamble.md#material-stake)，依据[比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)进行缩放：
 
 - 影响、依赖和风险较高的系统要求更有力的证明、更清楚的记录和更切实可行的参与方式——包括实质无障碍、利益相关方意见，以及根据依赖该系统的人群设计的质疑途径。
 - 较低系统类别和边界明确的范围仍须诚实分类并获得合比例的保障；存在外部影响时，不会因此免除实质义务。
@@ -400,7 +400,7 @@ flowchart TB
 
 #### 2.3 试点认证
 
-**[试点](../../definitions/system_certification.md#pilot)**属于[上线](../../definitions/system_certification.md#go-live)，因此必须依照[Part B §7.1 Go-Live Gate](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)的上线规则，在启动前取得自己的认证。
+**[试点](../../z_subcore_definitions/system_certification.md#pilot)**属于[上线](../../z_subcore_definitions/system_certification.md#go-live)，因此必须依照[Part B §7.1 Go-Live Gate](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)的上线规则，在启动前取得自己的认证。
 
 - 任何系统类别的系统都应在全面部署前先运行试点；不这样做的系统须记录理由。
 - 试点仍须如实分类，执行每一项触发条件适用的评估，并在其记录中说明范围、涉及人群和持续时间。
@@ -675,7 +675,7 @@ flowchart TB
 
 认证必须依照以下隐私纪律审查数据处理：
 
-- *Types H、I、N、S和Y。* 对于**Type H**、**Type I**、**Type N**、**Type S**和**Type Y**数据，认证必须核验处理方式符合各类型在**CS-6.305（*信息类型与处理*）和CS-6.310**（*数据分类*）中指定的[隐私归属](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link)，包括[必要性](../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../definitions/harm_and_proportionality.md#proportionality)、最小化处理，以及同意或其他充分授权。
+- *Types H、I、N、S和Y。* 对于**Type H**、**Type I**、**Type N**、**Type S**和**Type Y**数据，认证必须核验处理方式符合各类型在**CS-6.305（*信息类型与处理*）和CS-6.310**（*数据分类*）中指定的[隐私归属](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link)，包括[必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity)、[比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)、最小化处理，以及同意或其他充分授权。
 - *共同触发。* 若涉及多个隐私领域，[§4.1 Privacy (Informational) Joint Invocation](#41-privacy-informational-joint-invocation)也适用。
 - *标签并不足够。* 类型标签正确，本身并不能证明符合隐私要求。
 - *Types W、U和T。* 对于**Type W**、**Type U**和**Type T**作品，认证必须核验创作者的控制权受到尊重，包括：
@@ -991,12 +991,12 @@ flowchart TB
   - [Part C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8)（*记录内容*）；
   - [§2](#2-system-class-evaluation)（*系统类别评估*）；参与测量族（*教育自主性作为宪法衡量*）；**Article IV**（*以感知者为中心的教育权*）；
   - [Educational Agency](../../core_05.055_band_participation.md#educational-agency)、
-  - [Meaningful Agency](../../definitions/agency_consent_expression.md#meaningful-agency)、
+  - [Meaningful Agency](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)、
   - [Systemic Lock-In](../../core_05.040_band_continuity.md#systemic-lock-in)、
-  - [Contestability](../../definitions/accountability_and_redress.md#contestability)、
+  - [Contestability](../../z_subcore_definitions/accountability_and_redress.md#contestability)、
   - [Transparency](definitions/transparency_and_audit.md#transparency)、
   - [Auditability](definitions/transparency_and_audit.md#auditability)、
-  - [Coercion and Manipulation](../../definitions/agency_consent_expression.md#coercion-and-manipulation)、
+  - [Coercion and Manipulation](../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation)、
   - [Materiality](definitions/materiality_and_scrutiny.md#materiality)，以及
   - [Dependency](../../core_05.040_band_continuity.md#dependency)（第五章）。
 - 上游：原则：第一章
@@ -1087,8 +1087,8 @@ flowchart TB
   - [Cross-System Extraction](../../core_05.040_band_continuity.md#cross-system-extraction)、
   - [Proportionate Cross-System Support](../../core_05.040_band_continuity.md#proportionate-cross-system-support)、
   - [Dependency](../../core_05.040_band_continuity.md#dependency)、
-  - [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness)、
-  - [Proportionality](../../definitions/harm_and_proportionality.md#proportionality)、
+  - [Substantive Fairness](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)、
+  - [Proportionality](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)、
   - [Ecological Footprint](../../core_05.040_band_continuity.md#ecological-footprint)，以及
   - [Sustainability](../../core_05.040_band_continuity.md#sustainability)（第五章）。
 - 上游：原则：第一章
@@ -1163,8 +1163,8 @@ flowchart TB
     - 对生态系统再投资；以及
     - 抵消或恢复生态负担。
   - **充分性标准：**[Proportionate Cross-System Support](../../core_05.040_band_continuity.md#proportionate-cross-system-support)要求实质充分，而非标签或一次性转移。须依据以下因素判断：
-    - [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness)和
-    - [Proportionality](../../definitions/harm_and_proportionality.md#proportionality)，
+    - [Substantive Fairness](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)和
+    - [Proportionality](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)，
     并按以下因素调整：
     - [Ecological Footprint](../../core_05.040_band_continuity.md#ecological-footprint)和
     - [Sustainability](../../core_05.040_band_continuity.md#sustainability)。
@@ -1188,7 +1188,7 @@ flowchart TB
 - **系统取得什么？** 依照**Article V-A**（*依赖映射与资源流透明度*），是否有记录的依赖系统映射和可审计的资源流记录，显示系统从其依赖的共享基础设施或基础资源中取得了哪些资源、商品、服务、劳动力、信息或资金？
 - **系统回馈什么？** 其资源、商品、服务、劳动力、信息或资金的回流，是否确实构成[Proportionate Cross-System Support](../../core_05.040_band_continuity.md#proportionate-cross-system-support)所要求的充分支持？
 
-认证必须依据[Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness)和[Proportionality](../../definitions/harm_and_proportionality.md#proportionality)，兼顾公平和比例，并考虑：
+认证必须依据[Substantive Fairness](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)和[Proportionality](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)，兼顾公平和比例，并考虑：
 
 - 共享基础设施有多关键（若已指定系统类别，依[§2 System Class Evaluation](#2-system-class-evaluation)确定）；
 - 依赖关系有多单向；
@@ -1258,12 +1258,12 @@ flowchart TB
 - 上游：
   - [Part C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8)（*记录内容*）；
   - [§2](#2-system-class-evaluation)（*系统类别评估*）；参与测量族（*实质公平、受保护特征代理指标及差别影响作为宪法衡量*）；**Article VI-C**（*不歧视*）；
-  - [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness)、
-  - [Protected Characteristics](../../definitions/community_and_fairness.md#protected-characteristics)、
-  - [Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)、
+  - [Substantive Fairness](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)、
+  - [Protected Characteristics](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics)、
+  - [Protected Characteristic Proxying and Disparate Impact](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)、
   - [Language, Culture, and Heritage](../../core_05.040_band_continuity.md#language-culture-and-heritage)、
-  - [Necessity](../../definitions/harm_and_proportionality.md#necessity)，以及
-  - [Proportionality](../../definitions/harm_and_proportionality.md#proportionality)（第五章）。
+  - [Necessity](../../z_subcore_definitions/harm_and_proportionality.md#necessity)，以及
+  - [Proportionality](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)（第五章）。
 - 上游：原则：第一章
   - [§3.1 Fairness](core_01_a_values_principles.md#31-fairness)（尤其是[§3.1.2 Benefits and Burdens](core_01_a_values_principles.md#312-benefits-and-burdens)），以及
   - [§11.4 Resource and Dependency Concentration](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable)（*把关；§5.4.2中的升级评估*）。
@@ -1272,7 +1272,7 @@ flowchart TB
   - [Part C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2)（*记录完整性*）；
   - [Part C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3)（*已核验输入门槛*）；
   - [Part B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7)（*歧视模式导致的不一致及代理规避*）。
-- 若认证限制了进入评议所、行政程序或执法程序的渠道，配合阅读**Article VI-C**（*不歧视*）中有关裁决和运营的义务；另见[*不歧视、受保护特征、尊严、亲密信号门槛及**Article VII-E**（*成年人自愿商业性服务与性剥削*）地位*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination)。
+- 若认证限制了进入评议所、行政程序或执法程序的渠道，配合阅读**Article VI-C**（*不歧视*）中有关裁决和运营的义务；另见[*不歧视、受保护特征、尊严、亲密信号门槛及**Article VII-E**（*成年人自愿商业性服务与性剥削*）地位*](../../z_subcore_definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination)。
 - 子节：
   - [§5.4.1](#541-evaluation-requirement)（*评估要求*）；
   - [§5.4.2](#542-system-class-scaling-and-escalation)（*系统类别分级与升级*）；
@@ -1287,7 +1287,7 @@ flowchart TB
 
 如果具有实质影响的系统以具有实质意义的方式对感知者分类、排名、定价、设限、排斥，或在感知者之间分配负担和利益，本节便适用；这包括通过资格规则、模型特征、排名逻辑、平台政策或类似决策路径实现的情形。
 
-在实质性触发条件适用时，系统对齐认证必须依据**Article VI-C**（*不歧视*）、[Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness)以及[Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)评估**不歧视**。
+在实质性触发条件适用时，系统对齐认证必须依据**Article VI-C**（*不歧视*）、[Substantive Fairness](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)以及[Protected Characteristic Proxying and Disparate Impact](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)评估**不歧视**。
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 评估要求
@@ -1296,16 +1296,16 @@ flowchart TB
 
 认证流程必须判定，系统中被实质依赖的决策路径，是否基于下列任一因素对感知者造成实质负担、排斥或伤害：
 
-- [受保护特征](../../definitions/community_and_fairness.md#protected-characteristics)；
+- [受保护特征](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics)；
 - 这些特征的代理指标；或
 - 被用作功能替代物的任意群体划分，包括依据[语言、文化与传承](../../core_05.040_band_continuity.md#language-culture-and-heritage)划分的专业领域。
 
 评估须根据[实质利害](core_00_preamble.md#material-stake)调整，并且：
 
-- 依据[Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness)检验负担与利益的分布模式；并且
-- 依据[Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)检验代理指标或差别影响风险。
+- 依据[Substantive Fairness](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)检验负担与利益的分布模式；并且
+- 依据[Protected Characteristic Proxying and Disparate Impact](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)检验代理指标或差别影响风险。
 
-只有在记录在案的[必要性](../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../definitions/harm_and_proportionality.md#proportionality)和实质公平均足以证明差别待遇正当时，才可以实施差别待遇。评估必须反映实际功能影响，而不能只依据表面中立、宣称意图或标签。
+只有在记录在案的[必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity)、[比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)和实质公平均足以证明差别待遇正当时，才可以实施差别待遇。评估必须反映实际功能影响，而不能只依据表面中立、宣称意图或标签。
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 系统类别分级与升级
@@ -1346,15 +1346,15 @@ flowchart TB
 - 上游：
   - [Part C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8)（*记录内容*）；
   - [§2](#2-system-class-evaluation)（*系统类别评估*）；参与测量族（*无障碍作为宪法衡量*）；**Article VI-D**（*无障碍*）；
-  - [Accessibility](../../definitions/community_and_fairness.md#accessibility)、
+  - [Accessibility](../../z_subcore_definitions/community_and_fairness.md#accessibility)、
   - [Materiality](definitions/materiality_and_scrutiny.md#materiality)、
   - [Dependency](../../core_05.040_band_continuity.md#dependency)、
-  - [Meaningful Agency](../../definitions/agency_consent_expression.md#meaningful-agency)、
-  - [Protected Characteristics](../../definitions/community_and_fairness.md#protected-characteristics)、
-  - [Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)、
-  - [Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness)、
-  - [Necessity](../../definitions/harm_and_proportionality.md#necessity)，以及
-  - [Proportionality](../../definitions/harm_and_proportionality.md#proportionality)（第五章）。
+  - [Meaningful Agency](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)、
+  - [Protected Characteristics](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics)、
+  - [Protected Characteristic Proxying and Disparate Impact](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)、
+  - [Substantive Fairness](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)、
+  - [Necessity](../../z_subcore_definitions/harm_and_proportionality.md#necessity)，以及
+  - [Proportionality](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)（第五章）。
 - 上游：原则：第一章
   - [§3.1.5 Present Capability and Proactive Help](core_01_a_values_principles.md#315-present-capability-and-proactive-help)（*§5.5.2中的需求变化；§5.5.3中的未回应保障措施*）、
   - [§7.1 Limitation Discipline](core_01_a_values_principles.md#71-limitation-discipline)、
@@ -1395,7 +1395,7 @@ flowchart TB
 
 教育领域的无障碍仍由**Article IV-A**（*平等教育机会*）管辖，本节没有任何内容会收窄这些要求。
 
-上述情形适用时，认证必须依据**Article VI-D**（*无障碍*）和[Accessibility](../../definitions/community_and_fairness.md#accessibility)评估**无障碍**。本节不规定：
+上述情形适用时，认证必须依据**Article VI-D**（*无障碍*）和[Accessibility](../../z_subcore_definitions/community_and_fairness.md#accessibility)评估**无障碍**。本节不规定：
 
 - 便利安排清单；
 - 界面标准；
@@ -1407,7 +1407,7 @@ flowchart TB
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 评估要求
 
-认证必须检查感知者是否真正能够参与系统所控制的领域，而不只是形式上的功能、默认界面或纸面便利安排是否存在。认证必须依据[Accessibility](../../definitions/community_and_fairness.md#accessibility)，并按[Materiality](definitions/materiality_and_scrutiny.md#materiality)和[Dependency](../../core_05.040_band_continuity.md#dependency)的程度，检验参与的实际效果。
+认证必须检查感知者是否真正能够参与系统所控制的领域，而不只是形式上的功能、默认界面或纸面便利安排是否存在。认证必须依据[Accessibility](../../z_subcore_definitions/community_and_fairness.md#accessibility)，并按[Materiality](definitions/materiality_and_scrutiny.md#materiality)和[Dependency](../../core_05.040_band_continuity.md#dependency)的程度，检验参与的实际效果。
 
 审查者必须留意：
 
@@ -1417,12 +1417,12 @@ flowchart TB
 - 与[Sentience Non-Exclusion](../../core_05.055_band_participation.md#sentience-non-exclusion)相冲突的排斥；以及
 - 通过排期、场所选择、资格认证、计算资源访问或类似机制间接将感知者拒之门外的设计（代理式拒绝）。
 
-认证还必须将[Protected Characteristics](../../definitions/community_and_fairness.md#protected-characteristics)和[Protected Characteristic Proxying and Disparate Impact](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)用于便利安排设计评估。对便利安排的任何限制都必须记录在案，并满足[Necessity](../../definitions/harm_and_proportionality.md#necessity)、[Proportionality](../../definitions/harm_and_proportionality.md#proportionality)和[Substantive Fairness](../../definitions/community_and_fairness.md#substantive-fairness)要求。
+认证还必须将[Protected Characteristics](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics)和[Protected Characteristic Proxying and Disparate Impact](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)用于便利安排设计评估。对便利安排的任何限制都必须记录在案，并满足[Necessity](../../z_subcore_definitions/harm_and_proportionality.md#necessity)、[Proportionality](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)和[Substantive Fairness](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)要求。
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 范围内的能力特征
 
-对于[Accessibility](../../definitions/community_and_fairness.md#accessibility)范围内的每种感知者形态和能力特征，评估都必须检验真实参与，而非纸面合规：
+对于[Accessibility](../../z_subcore_definitions/community_and_fairness.md#accessibility)范围内的每种感知者形态和能力特征，评估都必须检验真实参与，而非纸面合规：
 
 - **纳入的能力特征：**感官、认知、行动和沟通特征；感知者通过其基体连接（**基体接口**）或通过计算技术连接（**计算接口**）的特征；以及类似特征。
 - **需求如何随时间变化：**能力特征可以是**持续型**（保持不变）、**阶段型**（时有时无）或**发展型**（随感知者发展而改变）。三种情况一视同仁，均依据感知者当前能做什么判断，而非其过去能做什么或某个标签，依照[Chapter One §3.1.5 Present Capability and Proactive Help](core_01_a_values_principles.md#315-present-capability-and-proactive-help)处理。
@@ -1469,8 +1469,8 @@ flowchart TB
   - [Trustworthiness](../../core_05.040_band_continuity.md#trustworthiness)、
   - [Trust](../../core_05.040_band_continuity.md#trust)、
   - [Trust Degradation and Misleading Reliance](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance)、
-  - [Contestability](../../definitions/accountability_and_redress.md#contestability)、
-  - [Redress and Remediation](../../definitions/accountability_and_redress.md#redress-and-remediation)、
+  - [Contestability](../../z_subcore_definitions/accountability_and_redress.md#contestability)、
+  - [Redress and Remediation](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation)、
   - [Incentive Alignment](definitions/markets_incentives_innovation.md#incentive-alignment)、
   - [Reversibility](../../core_05.040_band_continuity.md#reversibility)、
   - [Materiality](definitions/materiality_and_scrutiny.md#materiality)、

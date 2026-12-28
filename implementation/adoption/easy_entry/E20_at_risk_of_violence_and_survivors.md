@@ -49,7 +49,7 @@ See: [Subcore 18-D §4](../../../subcore_18.040_violence_risk_and_survivor_safeg
 - **Today:** Abusers freeze shared accounts, wipe messages, or use custody and housing to punish someone who leaves.
 - **With this Constitution:** Survival essentials stay protected, you cannot be thrown out of essential housing without a real reason and a chance to object, your independent access to your own credentials and personal data is preserved, household needs are shielded during asset freezes, and evidence of abuse or threats must be preserved rather than deleted.
 
-See: [Subcore 18-C §4](../../../subcore_18.030_domestic_violence_and_coercive_control.md#4-emergency-protection-separation-locks-and-safe-exit), [Subcore 18-D §5](../../../subcore_18.040_violence_risk_and_survivor_safeguards.md#5-trauma-informed-participation-evidence-and-restorative-support), and [CI-4.245](../../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing).
+See: [Subcore 18-C §4](../../../subcore_18.030_domestic_violence_and_coercive_control.md#4-emergency-protection-separation-locks-and-safe-exit), [Subcore 18-D §5](../../../subcore_18.040_violence_risk_and_survivor_safeguards.md#5-trauma-informed-participation-evidence-and-restorative-support), and [CI-4.245](../../../z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing).
 
 ## What you might reasonably object to
 

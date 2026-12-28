@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_timeliness_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_timeliness_leg.md)
 
 <a id="timeliness-constitutional"></a>
 <a id="chapter-five-definitions-timeliness-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रहस्थान (असंक्रियात्मक): फाइल रचना आणि वाचन नियम</span></strong></summary>
 
-> ही फाइल [इंग्रजी अध्याय पाच, समयबद्धता चतुष्क पाया](../../../definitions/apex_timeliness_leg.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_timeliness_leg.md`](../../../definitions/apex_timeliness_leg.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
+> ही फाइल [इंग्रजी अध्याय पाच, समयबद्धता चतुष्क पाया](../../../z_subcore_definitions/apex_timeliness_leg.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_timeliness_leg.md`](../../../z_subcore_definitions/apex_timeliness_leg.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
 >
 > **मागील (या भाषेत):** [core_05_apex_participation_leg.md](apex_participation_leg.md)
 >
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - वरून: [अध्याय पाच दिशा-सूचक](../core_05__definitions_home.md#अधयय-पच-दश-सचक-आण-वयखय-नकश); [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) (समयबद्धता पाया; [भौतिक दाव](../core_00_preamble.md#material-stake) प्रमाणन); [दोन संवैधानिक उद्दिष्टे](../core_00_preamble.md#two-constitutional-aims); प्राथमिक उद्दिष्ट [समुन्नती](../core_00_preamble.md#flourishing).
-- पुढे: [समयबद्ध निराकरण](../../../definitions/accountability_and_redress.md#timely-resolution) (*निराकरण-मार्गांसाठी समयबद्धता पाया अंमलात आणतो*); **अनुच्छेद XXV-C** (*समयबद्ध निराकरण आणि विलंब-निरोध तळ*); [README — Standing pipeline and forums](../../../README.md#standing-pipeline-and-forums); [चतुष्क पाया विघटन](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition); समयबद्धता अंमलात आणणाऱ्या पान-व्याख्या [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band) मध्ये.
-- सोबत वाचा: [निराकरण-मार्गांचा ताबा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), [उत्तरदायित्व](apex_accountability_leg.md#accountability), [संवैधानिक कार्यक्षमता](../../../core_05.040_band_continuity.md#constitutional-efficiency), [टाळता येणारा भार](../../../core_05.040_band_continuity.md#avoidable-burden), [उत्तरदायी-व्यवस्थापन दोष](../../../core_05.040_band_continuity.md#stewardship-defect), [समीक्षा आणि सुधार कर्तव्य](../../../core_05.040_band_continuity.md#review-and-correction-duty) आणि [उत्तरदायी व्यवस्थापन](../../../core_05.040_band_continuity.md#stewardship).
+- पुढे: [समयबद्ध निराकरण](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) (*निराकरण-मार्गांसाठी समयबद्धता पाया अंमलात आणतो*); **अनुच्छेद XXV-C** (*समयबद्ध निराकरण आणि विलंब-निरोध तळ*); [README — Standing pipeline and forums](../../../README.md#standing-pipeline-and-forums); [चतुष्क पाया विघटन](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition); समयबद्धता अंमलात आणणाऱ्या पान-व्याख्या [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band) मध्ये.
+- सोबत वाचा: [निराकरण-मार्गांचा ताबा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), [उत्तरदायित्व](apex_accountability_leg.md#accountability), [संवैधानिक कार्यक्षमता](../../../core_05.040_band_continuity.md#constitutional-efficiency), [टाळता येणारा भार](../../../core_05.040_band_continuity.md#avoidable-burden), [उत्तरदायी-व्यवस्थापन दोष](../../../core_05.040_band_continuity.md#stewardship-defect), [समीक्षा आणि सुधार कर्तव्य](../../../core_05.040_band_continuity.md#review-and-correction-duty) आणि [उत्तरदायी व्यवस्थापन](../../../core_05.040_band_continuity.md#stewardship).
 
 </details>
 
@@ -43,11 +43,11 @@
     - उत्तरदायी-व्यवस्थापन सुधार
     संवैधानिक समन्वय जीवनचक्रात.
   - **अवलंबून:** हा पाया काम करण्यासाठी हव्या त्या अटी आणि मार्ग. प्रत्येक पदाची तपशीलवार व्याप्ती आणि कसे-मापावे नियम त्याच्या स्वतःच्या व्याख्येवर राहतात; [चतुष्क पाया विघटन](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition) पासून सुरू करा:
-    - [समयबद्ध निराकरण](../../../definitions/accountability_and_redress.md#timely-resolution);
-    - [निराकरण-मार्गांचा ताबा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+    - [समयबद्ध निराकरण](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution);
+    - [निराकरण-मार्गांचा ताबा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
     - [संवैधानिक कार्यक्षमता](../../../core_05.040_band_continuity.md#constitutional-efficiency); आणि
     - [टाळता येणारा भार](../../../core_05.040_band_continuity.md#avoidable-burden).
-  - **व्याप्तीबाहेर:** पान-व्याख्या तपशील, मापन स्तर, आणि [समयबद्ध निराकरण](../../../definitions/accountability_and_redress.md#timely-resolution), भगिनी पाने व CJS मालकीच्या अंमल यांत्रिकी.
+  - **व्याप्तीबाहेर:** पान-व्याख्या तपशील, मापन स्तर, आणि [समयबद्ध निराकरण](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution), भगिनी पाने व CJS मालकीच्या अंमल यांत्रिकी.
 <a id="timeliness-constitutional-m"></a>
 - M: समस्या खरे समयी हलतात का? ही ओळ फक्त कडे पाहावे ते नाव देते; कसे-मापावे नियम प्रत्येक जोडलेल्या व्याख्येवर बसतात. विषय नकाशा: [चतुष्क पाया विघटन](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition).
 <a id="timeliness-constitutional-a"></a>
@@ -55,8 +55,8 @@
   - [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) खाली, [भौतिक दाव](../core_00_preamble.md#material-stake) नुसार प्रमाणित करून ठरवा.
   - समयबद्धता खरी आहे का विचारा — अधिकार जपणारी गती, कच्चा प्रवाह नाही — फक्त विधी नाही.
   - सोबत वाचा:
-    - [समयबद्ध निराकरण](../../../definitions/accountability_and_redress.md#timely-resolution);
-    - [निराकरण-मार्गांचा ताबा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+    - [समयबद्ध निराकरण](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution);
+    - [निराकरण-मार्गांचा ताबा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
     - [संवैधानिक कार्यक्षमता](../../../core_05.040_band_continuity.md#constitutional-efficiency);
     - [टाळता येणारा भार](../../../core_05.040_band_continuity.md#avoidable-burden);
     - [उत्तरदायी-व्यवस्थापन दोष](../../../core_05.040_band_continuity.md#stewardship-defect); आणि
@@ -85,8 +85,8 @@
 
 **समयबद्धता मापन कुटुंबाची पाने** — संक्रियात्मक मापन स्तर:
 
-- [समयबद्ध निराकरण](../../../definitions/accountability_and_redress.md#timely-resolution)
-- [निराकरण-मार्गांचा ताबा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)
+- [समयबद्ध निराकरण](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)
+- [निराकरण-मार्गांचा ताबा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)
 
 **आडवे.** समयबद्धता सहभाग, देखरेख आणि उत्तरदायित्वातून जाते; ते पाया उपयुक्त राहण्यासाठी समयी घडायला हवेत.
 
@@ -102,7 +102,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पुढे: समयबद्धता मापन कुटुंब — फक्त-दुवा रोलअप; पदनिहाय स्तर पान-व्याख्यांवर राहतात — पहा [समयबद्ध निराकरण](../../../definitions/accountability_and_redress.md#timely-resolution), [निराकरण-मार्गांचा ताबा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) आणि [समयबद्धता](apex_timeliness_leg.md#timeliness-constitutional) (फक्त-दुवा पाया-शीर्ष रोलअप).
+- पुढे: समयबद्धता मापन कुटुंब — फक्त-दुवा रोलअप; पदनिहाय स्तर पान-व्याख्यांवर राहतात — पहा [समयबद्ध निराकरण](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution), [निराकरण-मार्गांचा ताबा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) आणि [समयबद्धता](apex_timeliness_leg.md#timeliness-constitutional) (फक्त-दुवा पाया-शीर्ष रोलअप).
 - सोबत वाचा: [सहभाग](apex_participation_leg.md#participation-constitutional), [देखरेख](apex_oversight_leg.md#oversight-constitutional) आणि [उत्तरदायित्व](apex_accountability_leg.md#accountability) — समयबद्धता इतर तीन चतुष्क पायांतूनही जाते; ते पाया उपयुक्त राहण्यासाठी समयी घडायला हवेत.
 - सोबत वाचा: [अध्याय अकरा §6](../../../core_13.000_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
@@ -112,12 +112,12 @@
 
 *सोप्या भाषेत: हे प्रश्न विचारतात की समस्या खरे समयी हलतात का — डॅशबोर्ड कच्चा प्रवाह दाखवतो का नाही. हे समयबद्धता मापन कुटुंबासाठी अध्याय पाच घर आहे; प्रस्तावना §2 सोप्या भाषेतील वर्ग प्रश्न ठेवते, आणि कुटुंब तक्ता व व्याख्या मार्गनिर्देशन येथे राहतात.*
 
-*भौतिकता* ([भौतिकता निर्धारण](../../../definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
+*भौतिकता* ([भौतिकता निर्धारण](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
 
 | मापन कुटुंब | सोपा प्रश्न | मुख्य संवैधानिक वापर |
 |---|---|---|
-| [समयबद्ध निराकरण](../../../definitions/accountability_and_redress.md#timely-resolution) | उपचार अजून महत्त्वाचे असताना वाद सोडवले जातात का? | विलंबाने अधिकार पोकळ होण्यापासून रोखते |
-| विलंब-निरोध आणि निराकरण-मार्ग शिस्त | प्रोत्साहने आणि संरचना आखणी केलेली थकबाकी, ताबा आणि पोकळ मुदती टाळतात का? | विलंब व्यवस्था आणि [निराकरण-मार्गांचा ताबा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) शोधते |
+| [समयबद्ध निराकरण](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) | उपचार अजून महत्त्वाचे असताना वाद सोडवले जातात का? | विलंबाने अधिकार पोकळ होण्यापासून रोखते |
+| विलंब-निरोध आणि निराकरण-मार्ग शिस्त | प्रोत्साहने आणि संरचना आखणी केलेली थकबाकी, ताबा आणि पोकळ मुदती टाळतात का? | विलंब व्यवस्था आणि [निराकरण-मार्गांचा ताबा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) शोधते |
 
 ही मापे विचारतात की प्रक्रिया-कालमर्यादा, निराकरण-मार्ग आणि दुरुस्ती गती [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) चा **समयबद्धता** पाया व्यवहारात खरा ठेवतात का — फक्त कागदावर उपस्थित आहे का नाही.
 
@@ -128,4 +128,4 @@
 
 **पुढील फाइल (अजून इंग्रजीत):** [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band)
 
-**बंधनकारक मूळ:** [core_05_apex_timeliness_leg.md](../../../definitions/apex_timeliness_leg.md)
+**बंधनकारक मूळ:** [core_05_apex_timeliness_leg.md](../../../z_subcore_definitions/apex_timeliness_leg.md)

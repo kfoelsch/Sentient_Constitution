@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - Hạ nguồn: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - Ghi chú cắt trụ: integrative with **Accountability** where contest and correction are implicated.
 - Cơ sở Chương Một: Chương Một §8.2, §3.3, §4, §12.1, §12.2 (see [la bàn](../core_05__definitions_home.md#la-bàn-và-bản-đồ-định-nghĩa-chương-năm) map).
-- Đọc cùng: Apply [Thiện chí](../../../definitions/truth_and_publication.md#good-faith), [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency), [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Rủi ro](../../../core_05.040_band_continuity.md#risk), và Chapters Two through Four mechanics where materially implicated.
+- Đọc cùng: Apply [Thiện chí](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency), [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Rủi ro](../../../core_05.040_band_continuity.md#risk), và Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -76,7 +76,7 @@ Khối con lồng này là nhà chung cho sàn hành vi công bố và giao di�
 <details>
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
-- Đọc cùng: Apply [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Ràng buộc đầy đủ đánh giá](transparency_and_audit.md#ràng-buộc-đầy-đủ-đánh-giá), [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality), [Ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundaries), và Chapters Two through Four mechanics where materially implicated.
+- Đọc cùng: Apply [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Ràng buộc đầy đủ đánh giá](transparency_and_audit.md#ràng-buộc-đầy-đủ-đánh-giá), [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [Ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundaries), và Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -138,9 +138,9 @@ Xem **Viện chung và thỏa**.
     - uy tín;
     - quy mô; hoặc
     - phức tạp.
-  - **Thước thứ cấp:** [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Minh bạch](transparency_and_audit.md#minh-bạch), và [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **Thước thứ cấp:** [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Minh bạch](transparency_and_audit.md#minh-bạch), và [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **Đánh giá thứ cấp:** Khi kiểm câu trả lời sơ cấp, also check [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), và [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Thận trọng khả năng thấy trước](truth_and_publication.md#thận-trọng-khả-năng-thấy-trước).
+    **Đánh giá thứ cấp:** Khi kiểm câu trả lời sơ cấp, also check [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), và [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Thận trọng khả năng thấy trước](truth_and_publication.md#thận-trọng-khả-năng-thấy-trước).
   - **Thước tam cấp:** [Lệch chỉ số thay thế](materiality_and_scrutiny.md#lệch-chỉ-số-thay-thế) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **Đánh giá tam cấp:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [Lệch chỉ số thay thế](materiality_and_scrutiny.md#lệch-chỉ-số-thay-thế) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Xem **Viện chung và thỏa**.
 
 - **Nó là gì**
   - **Trong phạm vi:** Một chuẩn phân tích hợp lý sized theo tác động, phủ:
-    - analysis depth that scales with [Tác động vật chất](materiality_and_scrutiny.md#có-trọng-impact), [Rủi ro](../../../core_05.040_band_continuity.md#risk), và [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency) under [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [Tác động vật chất](materiality_and_scrutiny.md#có-trọng-impact), [Rủi ro](../../../core_05.040_band_continuity.md#risk), và [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency) under [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - ranh đánh giá bắt buộc, gồm:
       - tương tác;
       - phụ thuộc;
@@ -233,7 +233,7 @@ Xem **Viện chung và thỏa**.
 *Nói thẳng: ngay công bố đúng cũng có thể bị ràng khi thấy trước được nó bật hại nhắm, cưỡng, phối hợp hại quy mô lớn, hoặc thất bại lan.*
 
 - **Nó là gì**
-  - **Trong phạm vi:** Publication that goes out through channels that can broadly affect the shared information environment ([Không gian thông tin](../../../definitions/privacy_and_information.md#info-sphere)), cause [Hại](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **Trong phạm vi:** Publication that goes out through channels that can broadly affect the shared information environment ([Không gian thông tin](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [Hại](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **Ngoài phạm vi:** Báo đúng thường không có đường hại hệ thống hoặc phối hợp hại thấy trước được, hoặc tranh trung thực thường dưới sàn liều lĩnh.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **Cách đo và đánh giá**
@@ -243,12 +243,12 @@ Xem **Viện chung và thỏa**.
     - phối hợp;
     - [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint);
     - khai thác lỗ hổng; và
-    - [Không gian thông tin](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [Không gian thông tin](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **Điều phải đứng**
   - Even factually accurate publication is constrained where its primary or [Thấy trước được một cách hợp lý](truth_and_publication.md#thấy-trước-được-một-cách-hợp-lý) effect is to enable:
     - targeted [Hại](../../../core_05.035_band_accountability.md#harm);
-    - [Cưỡng và thao túng](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [Cưỡng và thao túng](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - phối hợp hại quy mô lớn;
     - [Sự cố lan](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức).
@@ -266,7 +266,7 @@ Xem **Viện chung và thỏa**.
 *Nói thẳng: đừng công bố dữ liệu hạn hoặc lộ trạng thái nhận thức hoặc cảm xúc nội được bảo vệ của hữu tri khác.*
 
 - **Nó là gì**
-  - **Trong phạm vi:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Không gian thông tin](../../../definitions/privacy_and_information.md#info-sphere).
+  - **Trong phạm vi:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Không gian thông tin](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Ngoài phạm vi:** Sự kiện công thường, thông tin phát hành hợp pháp, hoặc công bố hạn vì lý do hại hệ thống chứ không vì lộ dữ liệu được bảo vệ hoặc trạng thái nội.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **Cách đo và đánh giá**
@@ -288,7 +288,7 @@ Xem **Viện chung và thỏa**.
 *Nói thẳng: nếu công bố cái gì như sự thật, đừng cố ý nói dối — và đừng coi thường liều lĩnh độ chính xác, bất định, ngữ cảnh, hoặc giới hạn diễn giải trọng.*
 
 - **Nó là gì**
-  - **Trong phạm vi:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Không gian thông tin](../../../definitions/privacy_and_information.md#info-sphere).
+  - **Trong phạm vi:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Không gian thông tin](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Ngoài phạm vi:**
     - ý kiến, bình, hoặc trào không trình như khẳng định sự kiện; và
     - lỗi thiện ý không phải giả dối cố ý cũng không coi thường liều lĩnh độ chính xác, bất định, ngữ cảnh, hoặc giới hạn diễn giải trọng.
@@ -301,10 +301,10 @@ Xem **Viện chung và thỏa**.
     - bất định;
     - ngữ cảnh; hoặc
     - giới hạn diễn giải trọng,
-    from good-faith observation and bounded interpretation, under [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) and [Thiện chí](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) and [Thiện chí](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **Điều phải đứng**
-  - Good-faith publication of observations, evidence, và bounded interpretations is governed by Chương Mười Một **Articles IX**, **XIII**, và **XIV** as applicable and must satisfy this cluster jointly under [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Thiện chí](../../../definitions/truth_and_publication.md#good-faith), và [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức).
+  - Good-faith publication of observations, evidence, và bounded interpretations is governed by Chương Mười Một **Articles IX**, **XIII**, và **XIV** as applicable and must satisfy this cluster jointly under [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Thiện chí](../../../z_subcore_definitions/truth_and_publication.md#good-faith), và [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức).
   - **Thất bại sơ cấp:** công bố giả dối cố ý, hoặc công bố với coi thường liều lĩnh đối với:
     - độ chính xác;
     - bất định;
@@ -407,5 +407,5 @@ Xem **Viện chung và thỏa**.
     - công bố chọn lọc; hoặc
     - trình bày gây lạc cấu trúc —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, và uncertain.
-  - **Thất bại thứ cấp:** jargon, stacked complexity, or procedural opacity used to defeat [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) or [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) where materially relevant.
+  - **Thất bại thứ cấp:** jargon, stacked complexity, or procedural opacity used to defeat [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) where materially relevant.
   - **Thất bại tam cấp:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where Chương Một forbids that substitution, or refusal of correction after [Lệch chỉ số thay thế](materiality_and_scrutiny.md#lệch-chỉ-số-thay-thế) is reasonably observable.

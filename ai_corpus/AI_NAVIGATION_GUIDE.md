@@ -132,11 +132,11 @@ python3 tools/corpus_lookup.py validity --file FILE --anchor '#fragment'
 
 ## Current corpus shape (do not use retired filenames)
 
-Chapter Three lives in **band and apex files** (`subcore_03.0*_band_*.md`, `subcore_03.0*_apex_*.md`), with the Chapter Three Part A compass in `core_03.000_definitions_home.md`. Adopted implementation text lives in **folders** (`corpus_systems/`, `corpus_institutions/`, `corpus_forum/`, `corpus_joint_structure/`) plus root wrappers. Rights Floor is **Chapter Four** (`core_04.0*_rights_part_*.md`). Standing measurement is **Subcore 10-D**; standing effects are **Subcore 10-F**.
+Chapter Three lives in **band and apex files** (`subcore_03.0*_band_*.md`, `subcore_03.0*_apex_*.md`), with the Chapter Three Part A compass in `core_03.000_definitions_home.md`. Adopted implementation text lives in **folders** (`z_corpus_systems/`, `z_corpus_institutions/`, `z_corpus_forum/`, `z_corpus_joint_structure/`) plus root wrappers. Rights Floor is **Chapter Four** (`core_04.0*_rights_part_*.md`). Standing measurement is **Subcore 10-D**; standing effects are **Subcore 10-F**.
 
 Inventory of current files: `ai_corpus/visualization/dependency_map.mmd` (generated file list, not a citation-weight graph). Citation edges: `crossref_matrix.json` and `section_crossref.json`.
 
-Retired pilots under `ai_corpus/definitions/` are not a lookup path.
+Retired pilots under `ai_corpus/z_subcore_definitions/` are not a lookup path.
 
 ---
 

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.150_public_consular_and_treaty_office.md",
-  "source_file_sha256": "cf161459d6270a7dc1767baa259cbf082b9c60bfa890d953112dcc798facd866",
+  "source_file": "z_subcore_offices/subcore_07.150_public_consular_and_treaty_office.md",
+  "source_file_sha256": "d1f145a8b61bc3e2f9a51ec54e9edec97f856a6c6f978e66a426a53a7dc72e4d",
   "comparison_source": {
     "note": "Only unchanged heading-local text or citation/layout-only remaps from the custodian-signed revision at 3e5ca2f195e03c22465e1062fd7a955b30e2dbe1 (move 1746) are drafted. The current whole file has not been re-signed."
   },
@@ -31,7 +31,7 @@
     "2": {
       "source_title": "2. Why the Public Consular and Treaty Office Exists",
       "source_anchor": "2-why-the-public-consular-and-treaty-office-exists",
-      "source_section_sha256": "53cbb19b5764cae37a0f1e8502e833cfd5ec8083c65e2ad38f372c45e21580ab",
+      "source_section_sha256": "6cc7dc28456bbca8b50b31c2d3bad93b31978704c0eda909f9966cacdafc60fc",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -134,7 +134,7 @@
     "5": {
       "source_title": "5. Public Treaty and External-Obligations Register",
       "source_anchor": "5-public-treaty-and-external-obligations-register",
-      "source_section_sha256": "7a77a6f03c4e6b95149b07e4e763595756b66c3fb4de78f8fa3b741b041a3989",
+      "source_section_sha256": "4b9eb4b9912ec2659cd90006727f5aecc31d9f7028d7095de4bc5112e68313a7",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -237,7 +237,7 @@
     "6": {
       "source_title": "6. Compliance Reporting and Cross-Adopter Liaison",
       "source_anchor": "6-compliance-reporting-and-cross-adopter-liaison",
-      "source_section_sha256": "38ed9246deb6ae48efa3d5e04f6d76ac838c90bcc84cc55c970019031cd0723f",
+      "source_section_sha256": "f1f115bb1bc5f24f62751e9ab6a148f5894f767ab3b0400faff12ab549601797",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -340,7 +340,7 @@
     "4": {
       "source_title": "4. Consular Protection and Travel Credentials",
       "source_anchor": "4-consular-protection-and-travel-credentials",
-      "source_section_sha256": "c2af88c785c9f13bee289b4079646979a4147df5c98137c3c37c447ff0c86bea",
+      "source_section_sha256": "6bb13bd940472a781aa15f3f77fdb7d245e111abb5e1996964a95c37f05a3fc0",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {

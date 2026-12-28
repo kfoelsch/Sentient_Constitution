@@ -5,15 +5,15 @@ Rascunho de tradução assistida por IA, ainda não revisado. Fonte em inglês: 
 <details>
 <summary>Rastreabilidade</summary>
 
-- Origem: [Subcore 7-I §7.1 Quem é um Grande Influenciador](../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), que estabelece os limites.
+- Origem: [Subcore 7-I §7.1 Quem é um Grande Influenciador](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), que estabelece os limites.
 - Destinos:
-  - [Subcore 7-I §7.2 O Registro do Grande Influenciador](../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); e
+  - [Subcore 7-I §7.2 O Registro do Grande Influenciador](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); e
   - [Subcore 15-D §4 Classes de Retenção e Cópia Física de Segurança](../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), que inclui o registro do grande influenciador entre os Registros Essenciais.
-- Componente do agrupamento: [Arquitetura de Governança, Descentralização e Concentração](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Componente do agrupamento: [Arquitetura de Governança, Descentralização e Concentração](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Ler com:
-  - [Parte Interessada](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Órgão Abrangido](../../../../definitions/governance_architecture.md#defa-s41-covered-body), e
-  - [Registro Essencial](../../../../definitions/forums_and_routing.md#defa24-essential-record).
+  - [Parte Interessada](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Órgão Abrangido](../../../../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body), e
+  - [Registro Essencial](../../../../z_subcore_definitions/forums_and_routing.md#defa24-essential-record).
 - Camada: aplica-se tanto à [Camada de Contrato Constitucional (CCL) quanto à Participação no Sistema de Partes Interessadas (SSP)](../../../../core_00.000_preamble.md#32-governance-layers), conforme o Preâmbulo §3.2.
 </details>
 
@@ -25,10 +25,10 @@ Rascunho de tradução assistida por IA, ainda não revisado. Fonte em inglês: 
     - **Regra:** Agregar, durante o período de agregação de doações, os gastos das partes que atuam em conjunto ou por intermediários e compará-los aos limites estabelecidos.
     - **Não é defesa:** A defesa não remunerada apenas do próprio interesse, por si só, não estabelece a condição de grande influenciador.
   - **Fora da abrangência:** Um sentiente que fala apenas em defesa do próprio interesse, sem remuneração e em nome de mais ninguém. Uma parte que fica abaixo de todos os limites durante um período completo de agregação de doações deixa de ser atual, embora seu registro de grande influenciador seja mantido.
-  - **Depende de:** [Parte Interessada](../../../../definitions/governance_architecture.md#defa-s46-interested-party); [Interesse material](../../../../core_00.000_preamble.md#material-stake), pelo qual quem adota pode estabelecer limites menores.
+  - **Depende de:** [Parte Interessada](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party); [Interesse material](../../../../core_00.000_preamble.md#material-stake), pelo qual quem adota pode estabelecer limites menores.
 <a id="major-influencer-a"></a>
 - **Como medir e avaliar**
-  - **Métrica principal:** [Família de medição de responsabilização](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — usada para verificar se toda parte acima de um limite foi identificada e documentada.
+  - **Métrica principal:** [Família de medição de responsabilização](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — usada para verificar se toda parte acima de um limite foi identificada e documentada.
     **Avaliação principal:** Avaliar se:
     1. os gastos e esforços foram contabilizados em todos os órgãos abrangidos, juntamente com as partes que atuam com ela ou por meio de intermediários; e
     2. o registro de cada grande influenciador foi mantido como Registro Essencial, com cópias físicas de segurança em regiões separadas sob a guarda de custodiante diferentes.

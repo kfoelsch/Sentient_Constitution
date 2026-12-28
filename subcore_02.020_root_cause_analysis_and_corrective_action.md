@@ -209,7 +209,7 @@ A conflicted sentient may still give evidence and help reconstruct events.
 <a id="73-when-a-class-p-or-l-lead-must-be-independent"></a>
 #### 7.3 When a Class P or L Lead Must Be Independent
 
-The lead must be outside the Operating Party's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) where any of these holds:
+The lead must be outside the Operating Party's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) where any of these holds:
 
 - **Harm, recurrence, and institutional involvement:**
   - **Serious harm:** the trigger under §4 (*Mandatory and Discretionary Triggers*) is a death, serious bodily injury, or severe psychological harm, or a near miss of one;
@@ -218,12 +218,12 @@ The lead must be outside the Operating Party's [Material Control Line](definitio
 - **Capacity, challenges, and sampling:**
   - **No one unconflicted inside:** no unconflicted lead is available within the Operating Party;
   - **Challenge upheld:** a forum upholds a challenge under §12 (*Oversight, Challenge, and Escalation*) that the analysis is conflicted; or
-  - **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws the analysis by lot in its published sample of at least one in ten of the other Class P and L analyses opened per year. So that every analysis can be drawn, the Operating Party notifies the office when it opens one, before it names a lead.
+  - **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws the analysis by lot in its published sample of at least one in ten of the other Class P and L analyses opened per year. So that every analysis can be drawn, the Operating Party notifies the office when it opens one, before it names a lead.
 
 <a id="74-how-an-independent-lead-is-chosen"></a>
 #### 7.4 How an Independent Lead Is Chosen
 
-Whatever the class, the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
+Whatever the class, the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](z_subcore_offices/subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
 
 - **Sees what it needs:** has the access to information, sites, and staff that an Independent Body has under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information);
 - **Is paid at arm's length:** is paid by the office at its published rate. The Operating Party repays the office's cost and may not withhold or vary it because of the findings; and
@@ -270,12 +270,12 @@ An independent auditor verifies a correction where any of these holds:
 - **Failure, order, and sampling triggers:**
   - **Replacement:** it replaces a correction that failed;
   - **Ordered or challenged:** a forum ordered it, or upheld a challenge to it; or
-  - **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws it by lot in its published sample of at least one in ten of the other Class P and L corrections closed per year.
+  - **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws it by lot in its published sample of at least one in ten of the other Class P and L corrections closed per year.
 
 <a id="83-who-audits"></a>
 #### 8.3 Who Audits
 
-The auditor is drawn by lot from the roster under [Subcore 7-T §4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). The auditor is never the lead who recommended the correction, and never a sentient conflicted under §7 (*Independence and Conflicts of Interest*). At Class A and B, the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) also verifies the figures the verdict rests on. The Operating Party repays the cost through the office, as it does for an independent lead.
+The auditor is drawn by lot from the roster under [Subcore 7-T §4 The Evaluator Roster](z_subcore_offices/subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). The auditor is never the lead who recommended the correction, and never a sentient conflicted under §7 (*Independence and Conflicts of Interest*). At Class A and B, the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) also verifies the figures the verdict rests on. The Operating Party repays the cost through the office, as it does for an independent lead.
 
 <a id="84-what-the-auditor-verifies"></a>
 #### 8.4 What the Auditor Verifies
@@ -296,7 +296,7 @@ Only the auditor may mark an audited correction verified. The verdict is one of 
 - **Not yet shown:** the correction stays open, with a new test date that the auditor sets; or
 - **Failed:** the analysis reopens under §10 (*Verification of Effectiveness*), and its next lead is independent under §7 (*Independence and Conflicts of Interest*).
 
-The verdict binds the Operating Party. It may challenge the verdict before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under §12 (*Oversight, Challenge, and Escalation*), and the verdict stands unless the forum sets it aside. Every verdict is published in the summary under §11 (*Publication, Institutional Learning, and Recurrence*) and in the lessons register under [Subcore 7-T §6 Lessons Across Bodies](subcore_07.200_public_root_cause_evaluation_office.md#6-lessons-across-bodies).
+The verdict binds the Operating Party. It may challenge the verdict before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under §12 (*Oversight, Challenge, and Escalation*), and the verdict stands unless the forum sets it aside. Every verdict is published in the summary under §11 (*Publication, Institutional Learning, and Recurrence*) and in the lessons register under [Subcore 7-T §6 Lessons Across Bodies](z_subcore_offices/subcore_07.200_public_root_cause_evaluation_office.md#6-lessons-across-bodies).
 
 <a id="9-training-and-competence-evaluation"></a>
 ### 9. Training and Competence Evaluation

@@ -24,7 +24,7 @@ short one stays whole. Split it into ``##### N.M.1 Title``, and so on.
 the baseline. The consistency check of a file starts there
 (CONSISTENCY-CHECK-01), because a baselined section passes silently.
 
-Scope: every ``core_*`` and ``subcore_*`` file. Findings that existed when the
+Scope: the full binding corpus. Findings that existed when the
 rule began are kept in the shrink-only baseline
 ``tools/architecture/baselines/section_split.json`` (AUDIT-SCOPE-01).
 """
@@ -37,6 +37,7 @@ import sys
 from pathlib import Path
 
 import audit_baseline
+from corpus_paths import source_markdown_files
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "SECTION-SPLIT-01"
@@ -58,10 +59,7 @@ EXEMPT_TITLE_RE = re.compile(r"^Purpose, Role, and Scope\b")
 
 
 def corpus_files(root: Path) -> list[Path]:
-    return sorted(
-        p for pat in ("core_*.md", "subcore_*.md") for p in root.glob(pat)
-        if p.is_file() and not re.search(r" \d+\.md$", p.name)
-    )
+    return sorted(p for p in source_markdown_files(root) if not re.search(r" \d+\.md$", p.name))
 
 
 def sections(text: str):

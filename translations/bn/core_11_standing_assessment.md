@@ -116,9 +116,9 @@
 
 - পূর্ববর্তী ভিত্তি: [অধ্যায় এক §16 — গভীরভাবে তত্ত্বাবধান](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth); [অধ্যায় দুই থেকে চার](core_02_definition_structure.md); [অধ্যায় পাঁচ](core_05__definitions_home.md#chapter-five-foundational-definitions)।
 - পরবর্তী ধাপ: [§2](#2-question-1--what-happened) (*প্রশ্ন 1*); [§4](#4-standing-record-operational-requirements) (*যাচাই ও রেকর্ডের শর্ত*); [§5](#5-record-custody-and-opening-authority) (*রেকর্ডের হেফাজত ও খোলার কর্তৃত্ব*); [§6](#6-handling-a-standing-record) (*অবস্থান-রেকর্ড পরিচালনা*); [অধ্যায় বারো §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*প্রশ্ন 2-এর পরিমাপ*); [অধ্যায় বারো §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions) (*পরিমাপের উপাদান*); [অধ্যায় বারো §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles) (*পথ-বর্ণনার তালিকা*); [অধ্যায় বারো §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling) (*স্লটের ব্যাকরণ ও যৌথ স্কেলিং*); [অধ্যায় বারো §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*অক্ষ নির্ধারণে সাংবিধানিক উপাদান*); [অধ্যায় বারো §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*উভয় অক্ষের জন্য একীভূত আনুপাতিক LEQU স্কেল*); [অধ্যায় তেরো](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*প্রশ্ন 3*)।
-- [বস্তুগততা](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [বস্তুগততা](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [ক্ষতি](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [আনুপাতিকতা](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [আনুপাতিকতা](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -449,7 +449,7 @@ flowchart TB
   - [§5](#5-record-custody-and-opening-authority) (*নথির হেফাজত ও খোলার কর্তৃত্ব*);
   - [§6](#6-handling-a-standing-record) (*প্রস্থিতি নথি পরিচালনা*);
   - [অধ্যায় বারো §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*প্রশ্ন 2*)।
-- একসঙ্গে পড়ুন: [CF-15.415 §8 সীমাবদ্ধ তথ্যের কর্তৃত্ব](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*[§4.1](#41-minimum-record-contents)-এ বলা প্রকাশ-সীমা নিয়ে বিরোধ হলে প্রথম গন্তব্য*)।
+- একসঙ্গে পড়ুন: [CF-15.415 §8 সীমাবদ্ধ তথ্যের কর্তৃত্ব](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*[§4.1](#41-minimum-record-contents)-এ বলা প্রকাশ-সীমা নিয়ে বিরোধ হলে প্রথম গন্তব্য*)।
 
 </details>
 
@@ -941,8 +941,8 @@ flowchart TB
 - চতুষ্কের অঙ্গ: **জবাবদিহি** (প্রতিটি নথিভুক্তির জন্য নামযুক্ত কর্তা জবাব দেন); **তত্ত্বাবধান** (কোনো পক্ষ নিজের দাবির যাচাইকারী নয়)। প্রধান উদ্দেশ্য: **সমুন্নতি** ও **সাতত্য**।
 - সঙ্গে পড়ুন:
   - [Chapter Four §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*যাচাই-আসন নথিকারী ও পক্ষের বক্তব্যে যে প্রমাণ-মান প্রয়োগ করে*);
-  - [সৎ বিশ্বাস](../../definitions/truth_and_publication.md#good-faith) (*খোলামনতার অনুমান, নির্ভুলতার নয়*);
-  - [চ্যালেঞ্জ-যোগ্যতা](../../definitions/accountability_and_redress.md#contestability) এবং
+  - [সৎ বিশ্বাস](../../z_subcore_definitions/truth_and_publication.md#good-faith) (*খোলামনতার অনুমান, নির্ভুলতার নয়*);
+  - [চ্যালেঞ্জ-যোগ্যতা](../../z_subcore_definitions/accountability_and_redress.md#contestability) এবং
   - [অনুচ্ছেদ XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*প্রস্থিতি নথিতে উত্থাপিত চ্যালেঞ্জ দাখিলের আগে নথিভুক্ত ও প্রেরিত হয়*);
   - [Chapter Fifteen §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*প্রস্থিতি নথি মঞ্চে পৌঁছলে তার প্রতিদ্বন্দ্বিতা*);
   - [Chapter Fifteen §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*নথির রক্ষণাবেক্ষণ যে স্তরভিত্তিক সময়সীমা বাড়াতে পারে না*) এবং
@@ -965,7 +965,7 @@ flowchart TB
 - **সমর্থন, খণ্ডন, সম্মতি:** আগের নথিকারীর সমর্থন নিজে থেকে অবদান যাচাই করে না; তাঁর খণ্ডন নিজে থেকে অবদান অপ্রমাণিত করে না; বিষয় বা চ্যালেঞ্জকারীর সঙ্গে তাঁর সম্মতি নিজে থেকে কোনো কিছু নিষ্পত্তি করে না।
 - **প্রাপ্যতা:** আগের নথিকারী প্রাপ্য থাকুন বা না থাকুন, প্রস্থিতি নথি স্থগিত বা সম্পন্ন হয় না। আগের নথিকারীকে পাওয়া না গেলে তা নথিতে বলা হয় এবং অবশিষ্ট যাচাইকৃত উপাদানের ভিত্তিতে কাজ চলে।
 - **ওজন কে স্থির করে:** নথিকারীর বক্তব্যের ওজন কত হবে, তা Chapter Two থেকে Four-এর প্রশ্ন এবং যাচাই-আসনের বিষয়; রক্ষণাবেক্ষণের প্রশ্ন নয়।
-- **সৎ বিশ্বাস ও নির্ভুলতা:** বিপরীত ইঙ্গিত না থাকলে যাচাইকারী কর্তৃপক্ষ [সৎ বিশ্বাস](../../definitions/truth_and_publication.md#good-faith)-এ প্রদত্ত বক্তব্য হিসেবে নথিকারীর বক্তব্য পড়ে; তবে সৎ বিশ্বাস খোলামনতার সঙ্গে সম্পর্কিত, নির্ভুলতার সঙ্গে নয়। [Chapter Four §5 সম্মতি-প্রমাণ মান](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)-এর অধীনে সমর্থনকারী প্রমাণ দিয়ে নির্ভুলতা প্রতিষ্ঠিত হয়।
+- **সৎ বিশ্বাস ও নির্ভুলতা:** বিপরীত ইঙ্গিত না থাকলে যাচাইকারী কর্তৃপক্ষ [সৎ বিশ্বাস](../../z_subcore_definitions/truth_and_publication.md#good-faith)-এ প্রদত্ত বক্তব্য হিসেবে নথিকারীর বক্তব্য পড়ে; তবে সৎ বিশ্বাস খোলামনতার সঙ্গে সম্পর্কিত, নির্ভুলতার সঙ্গে নয়। [Chapter Four §5 সম্মতি-প্রমাণ মান](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)-এর অধীনে সমর্থনকারী প্রমাণ দিয়ে নির্ভুলতা প্রতিষ্ঠিত হয়।
 - **সমর্থনকারী প্রমাণযুক্ত বক্তব্য:** সমসাময়িক লগ, আগের সংস্করণ, নিরীক্ষা বা স্বাধীন যাচাইয়ের সঙ্গে মেলে এমন বক্তব্য ওই উপাদানগুলোর সমান ওজন বহন করে।
 - **একমাত্র বক্তব্য হিসেবে থাকা বক্তব্য:** একা থাকা বক্তব্য হলো প্রত্যয়ন; তা নিজে থেকে প্রমাণের ভার বহন করে না। দাবিদার, বিষয়, চ্যালেঞ্জকারী বা তাদের নিয়ন্ত্রণ-শৃঙ্খলের দপ্তরের বক্তব্য এ উদ্দেশ্যে স্ব-প্রত্যয়ন।
 - **কোনো বিষয় বাদ পড়ার ব্যাখ্যা:** আগের নথিকারী কেন প্রস্থিতি নথি আগের মতো রেখেছিলেন—যেমন কোনো বিষয় যাচাইকৃত না হওয়ায় বাদ দিয়েছিলেন—তা ব্যাখ্যা করলে, সেই বক্তব্য তখনকার নথির অবস্থা এবং তখন কী যাচাইকৃত ছিল না তার প্রমাণ। বাদ পড়া তথ্য পরে যাচাইকৃত হয়েছে কি না সে সিদ্ধান্ত এটি দেয় না; বর্তমান উপাদানের ভিত্তিতে যাচাই-আসন তা নির্ধারণ করে।
@@ -992,8 +992,8 @@ flowchart TB
 
 চ্যালেঞ্জ পৌঁছানোর মুহূর্ত থেকে তা নিচের শর্তে পরিচালিত হয়:
 
-- **অবস্থা, স্থগিতাদেশ নয়:** [*চ্যালেঞ্জাধীন*](../../definitions/accountability_and_redress.md#under-challenge) একটি অবস্থা, স্থগিতাদেশ নয়: প্রস্থিতি নথি পরিদর্শনযোগ্য থাকে, আগের সংস্করণগুলো বহাল থাকে, এবং Chapter Thirteen-এর প্রভাবের জন্য চ্যালেঞ্জকৃত সংস্করণের ওপর নির্ভরতা কেবল প্রতিদ্বন্দ্বিতা-আসন বা কোনো মঞ্চ নির্দেশ দিলে স্থগিত হয়।
-- **নথিভুক্তি, অবস্থা নির্ধারণ, নোটিশ, প্রেরণ:** [চ্যালেঞ্জ-যোগ্যতা](../../definitions/accountability_and_redress.md#contestability) কোনো মঞ্চে পৌঁছানোর পর শুরু হয় না। প্রভাবিত কোনো পক্ষ প্রস্থিতি নথি, সংস্করণ বা তা থেকে দাবিকৃত প্রভাব নিয়ে রক্ষণাবেক্ষণকারী, নথি-খোলার কর্তৃপক্ষ বা প্রতিষ্ঠানের যেকোনো দপ্তরের কাছে আপত্তি জানালে, রক্ষণাবেক্ষণকারী প্রাপ্তির মুহূর্তে:
+- **অবস্থা, স্থগিতাদেশ নয়:** [*চ্যালেঞ্জাধীন*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge) একটি অবস্থা, স্থগিতাদেশ নয়: প্রস্থিতি নথি পরিদর্শনযোগ্য থাকে, আগের সংস্করণগুলো বহাল থাকে, এবং Chapter Thirteen-এর প্রভাবের জন্য চ্যালেঞ্জকৃত সংস্করণের ওপর নির্ভরতা কেবল প্রতিদ্বন্দ্বিতা-আসন বা কোনো মঞ্চ নির্দেশ দিলে স্থগিত হয়।
+- **নথিভুক্তি, অবস্থা নির্ধারণ, নোটিশ, প্রেরণ:** [চ্যালেঞ্জ-যোগ্যতা](../../z_subcore_definitions/accountability_and_redress.md#contestability) কোনো মঞ্চে পৌঁছানোর পর শুরু হয় না। প্রভাবিত কোনো পক্ষ প্রস্থিতি নথি, সংস্করণ বা তা থেকে দাবিকৃত প্রভাব নিয়ে রক্ষণাবেক্ষণকারী, নথি-খোলার কর্তৃপক্ষ বা প্রতিষ্ঠানের যেকোনো দপ্তরের কাছে আপত্তি জানালে, রক্ষণাবেক্ষণকারী প্রাপ্তির মুহূর্তে:
   - **নথিভুক্তি:** ওপরের *আরোপিত নথিভুক্তি* অনুযায়ী প্রস্থিতি নথিতে চ্যালেঞ্জ নথিভুক্ত করেন;
   - **অবস্থা নির্ধারণ:** **অংশ 4.1** অনুযায়ী পর্যালোচনার অবস্থা *চ্যালেঞ্জাধীন* করেন;
   - **নোটিশ:** বিষয় ও যেকোনো দাবিদারকে নোটিশ দেন; এবং

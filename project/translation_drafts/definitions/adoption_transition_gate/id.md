@@ -10,20 +10,20 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Dasar hulu: [Pasal XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- Pemilik kanonis: Gerbang Transisi Adopsi. [Kriteria Gerbang Transisi Adopsi](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Pemilik kanonis: Gerbang Transisi Adopsi. [Kriteria Gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - Baca bersama:
-  - [Kriteria Gerbang Transisi Adopsi](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [Kemampuan audit](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Kemampuan menggugat](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Reversibilitas](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Kriteria Gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [Kemampuan audit](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Kemampuan menggugat](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Reversibilitas](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Implementasi (nonoperasional)</span></strong></summary>
 
-- [Konstitusi Transisi Adopsi dan Tata Kelola Migrasi](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [Tata Kelola Transisi Adopsi dan Evolusi Institusi](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+- [Konstitusi Transisi Adopsi dan Tata Kelola Migrasi](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [Tata Kelola Transisi Adopsi dan Evolusi Institusi](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
 
 </details>
 <br>
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **Pengertian**
   - **Dalam cakupan:**
     - **Mencakup:** Mencakup titik antara dua tahap rencana menurut Pasal XXXIII-A, atau sebelum cakupan adopsi diperluas. Tahap kerja satu institusi dapat memiliki gerbang tersendiri.
-    - **Aturan:** Pada tiap gerbang rencana maju hanya jika memenuhi [Kriteria Gerbang Transisi Adopsi](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) langkah itu. Jika tidak, rencana berhenti sementara.
+    - **Aturan:** Pada tiap gerbang rencana maju hanya jika memenuhi [Kriteria Gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) langkah itu. Jika tidak, rencana berhenti sementara.
   - **Di luar cakupan:**
     - Tonggak biasa yang tidak membuka atau memperluas operasi konstitusional
     - persetujuan diskresioner tanpa kriteria terbit
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **Pengukuran dan penilaian**
-  - **Ukuran utama:** [keluarga pengukuran Pengawasan](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **Ukuran utama:** [keluarga pengukuran Pengawasan](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **Penilaian utama:** Pastikan dari Catatan Tindakan bahwa rencana tidak dapat maju tanpa keputusan tercatat menurut kriteria terbit dan keputusan, bukti, serta tanggal terlihat oleh pihak terdampak.
 
-  - **Ukuran sekunder:** [Kriteria Gerbang Transisi Adopsi](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Kemampuan audit](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Kemampuan menggugat](../../../../definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **Ukuran sekunder:** [Kriteria Gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Kemampuan audit](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Kemampuan menggugat](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
 
     **Penilaian sekunder:** Bersama penilaian utama, periksa apakah pihak terdampak dapat menggugat keputusan dan apakah adopsi diperluas tanpa melewati gerbang.
 

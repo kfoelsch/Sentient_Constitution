@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/ecology_and_sustainability.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/ecology_and_sustainability.md)
 
 # Ecology And Sustainability
 

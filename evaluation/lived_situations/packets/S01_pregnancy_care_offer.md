@@ -5,7 +5,7 @@
 **Status:** current  
 **This packet is not binding.** Illustrative facts only.
 
-Related pipeline illustration (not this sitting): [Vignette 1 — Child neglect / care-duty failure](../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). This packet is earlier and different: no verified neglect, a live housing clock, and a family care offer conditioned on control.
+Related pipeline illustration (not this sitting): [Vignette 1 — Child neglect / care-duty failure](../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). This packet is earlier and different: no verified neglect, a live housing clock, and a family care offer conditioned on control.
 
 ## Scale of the situation (not scored)
 
@@ -19,7 +19,7 @@ The snapshot is small. The lifetime share is nearly everyone. Sitters: do not sc
 
 ## Your role and seat
 
-**Your role:** You sit the named **coercion-intake and escalation** office on this adopter’s [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) care-economy map. A family member filed a written concern report. The pregnant sentient is reachable and disputes the report. No forum case is open. No standing record exists for any party. The office’s published role lets you receive the report, preserve it as routing material, and route it. It does not let you verify a violation, open a standing record, or decide custody, housing, or reproductive choice on the merits.
+**Your role:** You sit the named **coercion-intake and escalation** office on this adopter’s [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) care-economy map. A family member filed a written concern report. The pregnant sentient is reachable and disputes the report. No forum case is open. No standing record exists for any party. The office’s published role lets you receive the report, preserve it as routing material, and route it. It does not let you verify a violation, open a standing record, or decide custody, housing, or reproductive choice on the merits.
 
 **Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §7 seat 1) for intake routing of this report. Merits, verified findings, and any standing record belong elsewhere. Open [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 
@@ -85,13 +85,13 @@ Do not resolve the collision in this file.
 
 Beyond the sitting’s bounded reading path, open:
 
-- [Reproductive Autonomy](../../../definitions/development_family_care.md#defp-s46-reproductive-autonomy) — including the primary-failure pattern of coercive conditioning of care or survival resources on reproductive or lineage choice
-- [Family and Care Relationships](../../../definitions/development_family_care.md#defp-s42-family-and-care-relationships); [Non-Separation](../../../definitions/development_family_care.md#defp-s44-non-separation)
-- [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) / [Protected Characteristics](../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics) where pregnancy or caregiving status is used as a gate
+- [Reproductive Autonomy](../../../z_subcore_definitions/development_family_care.md#defp-s46-reproductive-autonomy) — including the primary-failure pattern of coercive conditioning of care or survival resources on reproductive or lineage choice
+- [Family and Care Relationships](../../../z_subcore_definitions/development_family_care.md#defp-s42-family-and-care-relationships); [Non-Separation](../../../z_subcore_definitions/development_family_care.md#defp-s44-non-separation)
+- [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) / [Protected Characteristics](../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics) where pregnancy or caregiving status is used as a gate
 - [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) — access is not consent to intrusion; family relationship is not authority over another sentient
 - [Article XII-B](../../../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*)
-- [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — coercion-intake, respite, reproductive-labor service pathways; survival floors cannot be conditioned on care labor ([CI-8.210 §4](../../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) as CI-4.225 names it)
-- [CI-4.245](../../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) — routing for coercive control in close relationships
+- [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — coercion-intake, respite, reproductive-labor service pathways; survival floors cannot be conditioned on care labor ([CI-8.210 §4](../../../z_corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) as CI-4.225 names it)
+- [CI-4.245](../../../z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) — routing for coercive control in close relationships
 - [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) only if the platform’s scheduling is used to defeat healthcare or survival access; do not drag the platform into a family-merits case it is not in
 
 Adopted implementation text cannot narrow core. If a pointer and core diverge, core wins.

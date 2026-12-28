@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_participation_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_participation_leg.md)
 
 <a id="participation-constitutional"></a>
 <a id="chapter-five-definitions-participation-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रहस्थान (असंक्रियात्मक): फाइल रचना आणि वाचन नियम</span></strong></summary>
 
-> ही फाइल [इंग्रजी अध्याय पाच, सहभाग चतुष्क पाया](../../../definitions/apex_participation_leg.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_participation_leg.md`](../../../definitions/apex_participation_leg.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
+> ही फाइल [इंग्रजी अध्याय पाच, सहभाग चतुष्क पाया](../../../z_subcore_definitions/apex_participation_leg.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_participation_leg.md`](../../../z_subcore_definitions/apex_participation_leg.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
 >
 > **मागील (या भाषेत):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 >
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - वरून: [अध्याय पाच दिशा-सूचक](../core_05__definitions_home.md#अधयय-पच-दश-सचक-आण-वयखय-नकश); [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) (सहभाग पाया; [भौतिक दाव](../core_00_preamble.md#material-stake) प्रमाणन); [दोन संवैधानिक उद्दिष्टे](../core_00_preamble.md#two-constitutional-aims); प्राथमिक उद्दिष्ट [समुन्नती](../core_00_preamble.md#flourishing).
-- पुढे: तत्त्वे: [प्रस्तावना §1 नमुना](../core_00_preamble.md#the-model); [अध्याय एक §5 स्वातंत्र्य](../core_01_a_values_principles.md#7-freedom-bounded-agency); [§9 उत्तरदायी व्यवस्थापन आणि वितरित समज](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 संवैधानिक निकाल-दावा शिस्त](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) जिथे प्रभावित पक्षांचा प्रणालीगत सहभाग स्तर लागू होतो; [चतुष्क पाया विघटन](apex_participation_leg.md#participation-tetrad-leg-decomposition); सहभाग पट्ट्यातील पान-व्याख्या [core_05_band_participation.md](../../../core_03.000_definitions_home.md#participation-band) मध्ये.
-- सोबत वाचा: [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) (सहभाग/उत्तरदायित्व सीमा), [सुलभता](../../../definitions/community_and_fairness.md#accessibility), [तत्त्वनिष्ठ न्याय्यपणा](../../../definitions/community_and_fairness.md#substantive-fairness), [प्रभावित पक्षांची बंधनकारक निवड](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice), [समयबद्धता](apex_timeliness_leg.md#timeliness-constitutional) (समयबद्ध सहभाग), [वर्गीकरण-प्रमाणित शासन](../../../definitions/materiality_and_scrutiny.md#classification-scaled-governance), आणि सहभाग मापन कुटुंब.
+- पुढे: तत्त्वे: [प्रस्तावना §1 नमुना](../core_00_preamble.md#the-model); [अध्याय एक §5 स्वातंत्र्य](../core_01_a_values_principles.md#7-freedom-bounded-agency); [§9 उत्तरदायी व्यवस्थापन आणि वितरित समज](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 संवैधानिक निकाल-दावा शिस्त](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight) जिथे प्रभावित पक्षांचा प्रणालीगत सहभाग स्तर लागू होतो; [चतुष्क पाया विघटन](apex_participation_leg.md#participation-tetrad-leg-decomposition); सहभाग पट्ट्यातील पान-व्याख्या [core_05_band_participation.md](../../../core_03.000_definitions_home.md#participation-band) मध्ये.
+- सोबत वाचा: [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (सहभाग/उत्तरदायित्व सीमा), [सुलभता](../../../z_subcore_definitions/community_and_fairness.md#accessibility), [तत्त्वनिष्ठ न्याय्यपणा](../../../z_subcore_definitions/community_and_fairness.md#substantive-fairness), [प्रभावित पक्षांची बंधनकारक निवड](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice), [समयबद्धता](apex_timeliness_leg.md#timeliness-constitutional) (समयबद्ध सहभाग), [वर्गीकरण-प्रमाणित शासन](../../../z_subcore_definitions/materiality_and_scrutiny.md#classification-scaled-governance), आणि सहभाग मापन कुटुंब.
 
 </details>
 
@@ -34,18 +34,18 @@
 
 *सोप्या भाषेत: प्रभावित संज्ञ प्राण्यांना त्यांना प्रभावित करणाऱ्या प्रणालींत खरा आवाज द्या — किती दाव आहे त्यानुसार प्रमाणित, नाममात्र सल्ला नाही.*
 
-- O: प्रभावित संज्ञ प्राणी आणि [प्रभावित पक्ष](../../../definitions/collective_choice_and_association.md#stakeholder) यांना त्यांना प्रभावित करणाऱ्या प्रणालींत खरा आवाज देणे — या नोंदीने नाव दिलेला चतुष्क पाया.
+- O: प्रभावित संज्ञ प्राणी आणि [प्रभावित पक्ष](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) यांना त्यांना प्रभावित करणाऱ्या प्रणालींत खरा आवाज देणे — या नोंदीने नाव दिलेला चतुष्क पाया.
   - **व्याप्तीत:**
     - आवाज;
     - प्रतिनिधित्व;
     - आव्हानयोग्य मार्ग; आणि
     - त्यांना भौतिक रीतीने प्रभावित करणाऱ्या प्रणालींत परिणामी भूमिकापर्यंत प्रमाणबद्ध पोहोच — [भौतिक दाव](../core_00_preamble.md#material-stake) नुसार प्रमाणित.
-    [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) च्या संक्रियात्मक स्तरापेक्षा वेगळे जिथे शासन प्राधिकार आधीच अधिकृत आहे.
+    [प्रभावित पक्षांचा प्रणालीगत सहभाग](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight) च्या संक्रियात्मक स्तरापेक्षा वेगळे जिथे शासन प्राधिकार आधीच अधिकृत आहे.
   - **अवलंबून:** हा पाया काम करण्यासाठी हव्या त्या अटी. प्रत्येक पदाची तपशीलवार व्याप्ती आणि कसे-मापावे नियम त्याच्या स्वतःच्या व्याख्येवर राहतात; [चतुष्क पाया विघटन](apex_participation_leg.md#participation-tetrad-leg-decomposition) पासून सुरू करा:
-    - [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency);
-    - [सुलभता](../../../definitions/community_and_fairness.md#accessibility);
-    - [तत्त्वनिष्ठ न्याय्यपणा](../../../definitions/community_and_fairness.md#substantive-fairness); आणि
-    - [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability).
+    - [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency);
+    - [सुलभता](../../../z_subcore_definitions/community_and_fairness.md#accessibility);
+    - [तत्त्वनिष्ठ न्याय्यपणा](../../../z_subcore_definitions/community_and_fairness.md#substantive-fairness); आणि
+    - [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability).
   - व्याप्तीबाहेर: पान-व्याख्या तपशील, मापन स्तर, आणि पान नोंदी व CJS मालकीच्या अंमल यांत्रिकी.
 <a id="participation-constitutional-m"></a>
 - M: प्रभावित संज्ञ प्राणी खरे ऐकले जाऊ शकतात, न्याय्य वागणूक मिळवू शकतात, आणि सहभागी होऊ शकतात का? ही ओळ फक्त कडे पाहावे ते नाव देते; कसे-मापावे नियम प्रत्येक जोडलेल्या व्याख्येवर बसतात. विषय नकाशा: [चतुष्क पाया विघटन](apex_participation_leg.md#participation-tetrad-leg-decomposition).
@@ -59,11 +59,11 @@
     - खऱ्या परिणामाच्या भूमिका गाठणे
     सामान्य, अधोगत आणि विरोधक अटींखाली.
   - सोबत वाचा:
-    - [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency);
-    - [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability);
-    - [सुलभता](../../../definitions/community_and_fairness.md#accessibility);
-    - [तत्त्वनिष्ठ न्याय्यपणा](../../../definitions/community_and_fairness.md#substantive-fairness);
-    - [प्रभावित पक्ष भार](../../../definitions/collective_choice_and_association.md#stakeholder-weight);
+    - [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency);
+    - [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability);
+    - [सुलभता](../../../z_subcore_definitions/community_and_fairness.md#accessibility);
+    - [तत्त्वनिष्ठ न्याय्यपणा](../../../z_subcore_definitions/community_and_fairness.md#substantive-fairness);
+    - [प्रभावित पक्ष भार](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight);
     - [प्रणाली ताबा](../../../core_05.040_band_continuity.md#system-capture); आणि
     - [अध्याय एक §11.1.5](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline).
 <a id="participation-constitutional-c"></a>
@@ -73,7 +73,7 @@
   - सहभाग निकालात खरे बदल न करणारी लेबले किंवा विधी;
   - आव्हान-मार्ग दुर्गम, ताब्यात, किंवा निष्प्रभ आहेत जिथे सहभाग भौतिक रीतीने हवा;
   - भूमिका पोहोच [भौतिक दाव](../core_00_preamble.md#material-stake) शी असंगत मनमानी द्वारबंदीने अडवली जाते; किंवा
-  - सहभाग क्षमता [बळजबरी आणि हाताळणी](../../../definitions/agency_consent_expression.md#coercion-and-manipulation) किंवा [प्रणाली ताबा](../../../core_05.040_band_continuity.md#system-capture) ने अधोगत होते [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity) आणि [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality) खाली समर्थनीय अपवाद नसताना.
+  - सहभाग क्षमता [बळजबरी आणि हाताळणी](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation) किंवा [प्रणाली ताबा](../../../core_05.040_band_continuity.md#system-capture) ने अधोगत होते [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) आणि [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) खाली समर्थनीय अपवाद नसताना.
 
 ---
 
@@ -93,7 +93,7 @@
 - **प्रभावित पक्षांची बंधनकारक निवड** — [Def.P2 *प्रभावित पक्षांची बंधनकारक निवड*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - **आत्मनिर्णय, अर्थपूर्ण कर्तृत्व, अभिव्यक्ती, शैक्षणिक कर्तृत्व आणि संकल्प सचोटी** — [Def.P3 *आत्मनिर्णय, अर्थपूर्ण कर्तृत्व, अभिव्यक्ती, शैक्षणिक कर्तृत्व आणि संकल्प सचोटी*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity):
     - [आत्मनिर्णय](../../../core_05.055_band_participation.md#self-determination);
-    - [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency);
+    - [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency);
     - [अभिव्यक्ती](../../../core_05.055_band_participation.md#expression);
     - [शैक्षणिक कर्तृत्व](../../../core_05.055_band_participation.md#educational-agency); आणि
     - [संकल्प सचोटी](../../../core_05.055_band_participation.md#volitional-integrity).
@@ -110,7 +110,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पुढे: सहभाग मापन कुटुंब — फक्त-दुवा रोलअप; पदनिहाय स्तर पान-व्याख्यांवर राहतात — पहा [तत्त्वनिष्ठ न्याय्यपणा](../../../definitions/community_and_fairness.md#substantive-fairness), [संरक्षित-वैशिष्ट्य प्रतिनिधी आणि असमान प्रभाव](../../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact), [सुलभता](../../../definitions/community_and_fairness.md#accessibility), [शैक्षणिक कर्तृत्व](../../../core_05.055_band_participation.md#educational-agency), [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency), आणि सातत्य पट्ट्यातील [गोपनीयता (सूचनात्मक)](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) समूह.
+- पुढे: सहभाग मापन कुटुंब — फक्त-दुवा रोलअप; पदनिहाय स्तर पान-व्याख्यांवर राहतात — पहा [तत्त्वनिष्ठ न्याय्यपणा](../../../z_subcore_definitions/community_and_fairness.md#substantive-fairness), [संरक्षित-वैशिष्ट्य प्रतिनिधी आणि असमान प्रभाव](../../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact), [सुलभता](../../../z_subcore_definitions/community_and_fairness.md#accessibility), [शैक्षणिक कर्तृत्व](../../../core_05.055_band_participation.md#educational-agency), [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), आणि सातत्य पट्ट्यातील [गोपनीयता (सूचनात्मक)](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) समूह.
 - सोबत वाचा: अध्याय सहा, [अध्याय सात](../../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification), किंवा समाविष्ट साधने — बंधनकारक भेदभाव-निषेध, समायोजन, शिक्षण, किंवा गोपनीयता आवश्यकता तेव्हा उद्भवतात जेव्हा ती साधने त्या स्पष्ट मागतात.
 
 </details>
@@ -119,7 +119,7 @@
 
 *सोप्या भाषेत: हे प्रश्न विचारतात की प्रभावित पक्ष खरे आवाज, पोहोच आणि आव्हानाची न्याय्य संधी मिळवतात का — प्रतीकात्मक सल्ला नाही. हे सहभाग मापन कुटुंबासाठी अध्याय पाच घर आहे; प्रस्तावना §2 सोप्या भाषेतील वर्ग प्रश्न ठेवते, आणि कुटुंब तक्ता व व्याख्या मार्गनिर्देशन येथे राहतात.*
 
-*भौतिकता* ([भौतिकता निर्धारण](../../../definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
+*भौतिकता* ([भौतिकता निर्धारण](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
 
 | मापन कुटुंब | सोपा प्रश्न | मुख्य संवैधानिक वापर |
 |---|---|---|
@@ -134,4 +134,4 @@
 
 **पुढील फाइल (या भाषेत):** [core_05_apex_timeliness_leg.md](apex_timeliness_leg.md)
 
-**बंधनकारक मूळ:** [core_05_apex_participation_leg.md](../../../definitions/apex_participation_leg.md)
+**बंधनकारक मूळ:** [core_05_apex_participation_leg.md](../../../z_subcore_definitions/apex_participation_leg.md)

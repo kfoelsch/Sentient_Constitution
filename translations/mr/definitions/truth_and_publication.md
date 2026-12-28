@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - पुढे: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - पाया-आड टीप: integrative with **Accountability** where contest and correction are implicated.
 - अध्याय एक आधार: अध्याय एक §8.2, §3.3, §4, §12.1, §12.2 (see [अध्याय पाच दिशा-सूचक](../core_05__definitions_home.md#अधयय-पच-दश-सचक-आण-वयखय-नकश) map).
-- सोबत वाचा: Apply [सद्भावना](../../../definitions/truth_and_publication.md#good-faith), [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [अवलंबित्व](../../../core_05.040_band_continuity.md#dependency), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [धोका](../../../core_05.040_band_continuity.md#risk), आणि Chapters Two through Four mechanics where materially implicated.
+- सोबत वाचा: Apply [सद्भावना](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [अवलंबित्व](../../../core_05.040_band_continuity.md#dependency), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [धोका](../../../core_05.040_band_continuity.md#risk), आणि Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -76,7 +76,7 @@ Where admission scope is met, this cluster is the home for honest representation
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- सोबत वाचा: Apply [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [मूल्यमापन पूर्णता बंधन](transparency_and_audit.md#मलयमपन-परणत-बधन), [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality), [प्रणाली सीमा](../../../core_05.040_band_continuity.md#system-boundaries), आणि Chapters Two through Four mechanics where materially implicated.
+- सोबत वाचा: Apply [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [मूल्यमापन पूर्णता बंधन](transparency_and_audit.md#मलयमपन-परणत-बधन), [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [प्रणाली सीमा](../../../core_05.040_band_continuity.md#system-boundaries), आणि Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -138,9 +138,9 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - प्रतिष्ठा;
     - प्रमाण; किंवा
     - जटिलता.
-  - **दुय्यम माप:** [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [पारदर्शकता](transparency_and_audit.md#परदरशकत), आणि [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **दुय्यम माप:** [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [पारदर्शकता](transparency_and_audit.md#परदरशकत), आणि [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **दुय्यम मूल्यमापन:** प्राथमिक उत्तर तपासताना, also check [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), आणि [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [पूर्वानुमेयता दक्षता](truth_and_publication.md#परवनमयत-दकषत).
+    **दुय्यम मूल्यमापन:** प्राथमिक उत्तर तपासताना, also check [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), आणि [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [पूर्वानुमेयता दक्षता](truth_and_publication.md#परवनमयत-दकषत).
   - **तृतीय माप:** [प्रतिनिधी-सूचक विचलन](materiality_and_scrutiny.md#परतनध-सचक-वचलन) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **तृतीय मूल्यमापन:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [प्रतिनिधी-सूचक विचलन](materiality_and_scrutiny.md#परतनध-सचक-वचलन) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 
 - **ते काय आहे**
   - **व्याप्तीत:** प्रभावाप्रमाणे आकारलेली यथोचित विश्लेषण मानके, यांना झाकून:
-    - analysis depth that scales with [भौतिक प्रभाव](materiality_and_scrutiny.md#भतक-impact), [धोका](../../../core_05.040_band_continuity.md#risk), आणि [अवलंबित्व](../../../core_05.040_band_continuity.md#dependency) under [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [भौतिक प्रभाव](materiality_and_scrutiny.md#भतक-impact), [धोका](../../../core_05.040_band_continuity.md#risk), आणि [अवलंबित्व](../../../core_05.040_band_continuity.md#dependency) under [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - आवश्यक मूल्यमापन सीमा, यासह:
       - संवाद;
       - अवलंबित्व;
@@ -233,7 +233,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *सोप्या भाषेत: लक्ष्यित हानी, जबरदस्ती, मोठ्या-प्रमाणात हानिकारक समन्वय, किंवा साखळी अपयश पूर्वानुमेयपणे सक्षम करत असेल तर खरे प्रकाशनही मर्यादित होऊ शकते.*
 
 - **ते काय आहे**
-  - **व्याप्तीत:** Publication that goes out through channels that can broadly affect the shared information environment ([सूचना-मंडळ](../../../definitions/privacy_and_information.md#info-sphere)), cause [हानी](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **व्याप्तीत:** Publication that goes out through channels that can broadly affect the shared information environment ([सूचना-मंडळ](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [हानी](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **व्याप्तीबाहेर:** पूर्वानुमेय प्रणालीगत-हानी किंवा हानिकारक-समन्वय मार्गाशिवाय सामान्य खरे वृत्तांकन, किंवा बेपर्वाई तळाखाली सामान्य सत्यता वाद.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **कसे मापावे आणि मूल्यमापन करावे**
@@ -243,12 +243,12 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - समन्वय;
     - [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint);
     - असुरक्षिततेचा शोष; आणि
-    - [सूचना-मंडळ](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [सूचना-मंडळ](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **काय टिकले पाहिजे**
   - Even factually accurate publication is constrained where its primary or [यथोचित पूर्वानुमेय](truth_and_publication.md#यथचत-परवनमय) effect is to enable:
     - targeted [हानी](../../../core_05.035_band_accountability.md#harm);
-    - [बळजबरी आणि हाताळणी](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [बळजबरी आणि हाताळणी](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - मोठ्या-प्रमाणात हानिकारक समन्वय;
     - [शृंखलाबद्ध विफलता](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत).
@@ -266,7 +266,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *सोप्या भाषेत: प्रतिबंधित डेटा प्रकाशित करू नका किंवा दुसऱ्या संज्ञाच्या संरक्षित अंतर्गत संज्ञानात्मक किंवा भावनिक अवस्था उघड करू नका.*
 
 - **ते काय आहे**
-  - **व्याप्तीत:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [सूचना-मंडळ](../../../definitions/privacy_and_information.md#info-sphere).
+  - **व्याप्तीत:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [सूचना-मंडळ](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **व्याप्तीबाहेर:** सामान्य सार्वजनिक तथ्य, कायदेशीर प्रसिद्ध माहिती, किंवा संरक्षित डेटा किंवा अंतर्गत-अवस्था उघडकीसाठी नव्हे तर प्रणालीगत-हानी कारणांनी मर्यादित प्रकाशन.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **कसे मापावे आणि मूल्यमापन करावे**
@@ -288,7 +288,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *सोप्या भाषेत: काही तथ्य म्हणून प्रकाशित केल्यास, जाणून खोटे बोलू नका — आणि अचूकता, अनिश्चितता, संदर्भ, किंवा भौतिक व्याख्या मर्यादा बेपर्वाईने दुर्लक्षित करू नका.*
 
 - **ते काय आहे**
-  - **व्याप्तीत:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [सूचना-मंडळ](../../../definitions/privacy_and_information.md#info-sphere).
+  - **व्याप्तीत:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [सूचना-मंडळ](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **व्याप्तीबाहेर:**
     - तथ्यात्मक दावा म्हणून न सादर केलेले मत, टीका, किंवा उपहास; आणि
     - जाणून चुकीचेपणा किंवा अचूकता, अनिश्चितता, संदर्भ, किंवा भौतिक व्याख्या मर्यादांकडे बेपर्वा दुर्लक्ष नसलेली सद्भावना चूक.
@@ -301,10 +301,10 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - अनिश्चितता;
     - संदर्भ; किंवा
     - भौतिक व्याख्या मर्यादा,
-    from good-faith observation and bounded interpretation, under [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन) and [सद्भावना](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन) and [सद्भावना](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **काय टिकले पाहिजे**
-  - Good-faith publication of observations, evidence, आणि bounded interpretations is governed by अध्याय अकरा **Articles IX**, **XIII**, आणि **XIV** as applicable and must satisfy this cluster jointly under [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [सद्भावना](../../../definitions/truth_and_publication.md#good-faith), आणि [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत).
+  - Good-faith publication of observations, evidence, आणि bounded interpretations is governed by अध्याय अकरा **Articles IX**, **XIII**, आणि **XIV** as applicable and must satisfy this cluster jointly under [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [सद्भावना](../../../z_subcore_definitions/truth_and_publication.md#good-faith), आणि [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत).
   - **प्राथमिक अपयश:** जाणून खोटे प्रकाशन, किंवा याकडे बेपर्वा दुर्लक्षाने केलेले प्रकाशन:
     - अचूकता;
     - अनिश्चितता;
@@ -407,5 +407,5 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - निवडक प्रकटीकरण; किंवा
     - संरचनात्मक दिशाभूल सादरीकरण —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, आणि uncertain.
-  - **दुय्यम अपयश:** jargon, stacked complexity, or procedural opacity used to defeat [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) or [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत) where materially relevant.
+  - **दुय्यम अपयश:** jargon, stacked complexity, or procedural opacity used to defeat [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत) where materially relevant.
   - **तृतीय अपयश:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where अध्याय एक forbids that substitution, or refusal of correction after [प्रतिनिधी-सूचक विचलन](materiality_and_scrutiny.md#परतनध-सचक-वचलन) is reasonably observable.

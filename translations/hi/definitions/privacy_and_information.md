@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/privacy_and_information.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/privacy_and_information.md)
 
 # Privacy And Information
 
@@ -13,7 +13,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुरेख</span></strong></summary>
 
-- समूह घटक: [*सूचना-मंडल, अभिव्यक्ति, प्रेस और पत्रकारीय गतिविधि, और सद्भाव (प्रकाशन-दायरा अखंडता)*](../../../definitions/privacy_and_information.md#info-sphere)
+- समूह घटक: [*सूचना-मंडल, अभिव्यक्ति, प्रेस और पत्रकारीय गतिविधि, और सद्भाव (प्रकाशन-दायरा अखंडता)*](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)
 
 </details>
 
@@ -27,7 +27,7 @@
     - स्रोत संरक्षण;
     - जाँच; और
     - प्रकाशन।
-    वह काम करने वाले संज्ञ प्राणी [अभिव्यक्ति](../../../core_05.055_band_participation.md#expression-constitutional) और [सभा](../../../definitions/collective_choice_and_association.md#assembly-constitutional) अधिकार-तल का प्रयोग करते हैं, [अनुच्छेद V-H](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity) (*अभिव्यक्ति, सभा, और प्रेस*) के अधीन ऊँची-जाँच संरक्षण के साथ राज्य और संचालक कार्रवाई के विरुद्ध जो उस गतिविधि को क्षीण करने के लिए की गई हो।
+    वह काम करने वाले संज्ञ प्राणी [अभिव्यक्ति](../../../core_05.055_band_participation.md#expression-constitutional) और [सभा](../../../z_subcore_definitions/collective_choice_and_association.md#assembly-constitutional) अधिकार-तल का प्रयोग करते हैं, [अनुच्छेद V-H](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity) (*अभिव्यक्ति, सभा, और प्रेस*) के अधीन ऊँची-जाँच संरक्षण के साथ राज्य और संचालक कार्रवाई के विरुद्ध जो उस गतिविधि को क्षीण करने के लिए की गई हो।
   - **दायरे से बाहर:** प्रेस प्रमाणपत्र, संस्थागत पदवियाँ, या साधारण वाणिज्यिक वाक् जो समाचार-संग्रह, जाँच, या पत्रकारिता के रूप में काम करने वाला प्रकाशन नहीं है।
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **कैसे मापें और आकलन करें**
@@ -38,9 +38,9 @@
     - स्रोत संरक्षण;
     - जाँच; या
     - प्रकाशन जो सूचना वातावरण की सेवा करे।
-    उन कार्रवाइयों को पहचानें जो वास्तविक प्रभाव से प्रेस क्षीण करें, और प्रेस-निर्देशित चरित्र को **अनुच्छेद XIV-A** (*सुरक्षा, आसूचना, और गुप्त-शक्ति सीमाएँ*) तथा **अनुच्छेद V-H** (*अभिव्यक्ति, सभा, और प्रेस*) के अधीन गंभीरता बढ़ाने वाला कारक मानें। ऊँची [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity) और [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality) जाँच लागू करें, और कोई भी सीमा संकीर्ण रूप से अनुकूलित रखें।
+    उन कार्रवाइयों को पहचानें जो वास्तविक प्रभाव से प्रेस क्षीण करें, और प्रेस-निर्देशित चरित्र को **अनुच्छेद XIV-A** (*सुरक्षा, आसूचना, और गुप्त-शक्ति सीमाएँ*) तथा **अनुच्छेद V-H** (*अभिव्यक्ति, सभा, और प्रेस*) के अधीन गंभीरता बढ़ाने वाला कारक मानें। ऊँची [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) और [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) जाँच लागू करें, और कोई भी सीमा संकीर्ण रूप से अनुकूलित रखें।
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **क्या टिकना चाहिए**
   - **प्राथमिक विफलता:** राज्य या संचालक कार्रवाई जो पत्रकारीय गतिविधि क्षीण करने के लिए की गई और ऊँची-जाँच सीमा विश्लेषण में विफल हो;
-  - **द्वितीयक विफलता:** [सद्भाव](../../../definitions/truth_and_publication.md#good-faith) या **अनुच्छेद IX-C** (*सत्यनिष्ठ प्रकाशन और उच्च-प्रभाव प्रकाशन सीमाएँ*) को खींचना ताकि वे मानक वैध आलोचनात्मक रिपोर्टिंग, जाँच प्रकाशन, या असहमति रोकें;
+  - **द्वितीयक विफलता:** [सद्भाव](../../../z_subcore_definitions/truth_and_publication.md#good-faith) या **अनुच्छेद IX-C** (*सत्यनिष्ठ प्रकाशन और उच्च-प्रभाव प्रकाशन सीमाएँ*) को खींचना ताकि वे मानक वैध आलोचनात्मक रिपोर्टिंग, जाँच प्रकाशन, या असहमति रोकें;
   - **तृतीयक विफलता:** प्रमाणपत्र, संस्थागत स्थिति, या साधारण वाणिज्यिक वाक् को पत्रकारिता परीक्षा मानना जबकि समाचार-संग्रह, जाँच, या पत्रकारिता के रूप में काम करने वाला प्रकाशन अनुपस्थित हो।

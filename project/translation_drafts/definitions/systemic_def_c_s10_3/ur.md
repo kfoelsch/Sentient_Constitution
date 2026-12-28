@@ -9,12 +9,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ رسانی</span></strong></summary>
 
-- گروہ کا جز: [نظامی اثرات اور قبضہ](../../../../definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
+- گروہ کا جز: [نظامی اثرات اور قبضہ](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
 - ساتھ پڑھیں:
-  - [نظامی اہمیت](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
-  - [انحصار](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-  - [خطرہ](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk),
-  - [مسلسل ناکامی](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure), [اہمیت](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - [نظامی اہمیت](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
+  - [انحصار](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
+  - [خطرہ](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk),
+  - [مسلسل ناکامی](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure), [اہمیت](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
 
 </details>
 
@@ -24,7 +24,7 @@
 
 - **یہ کیا ہے**
   - **دائرے میں:**
-    - **نظاموں کے تعامل اور انحصار کے رشتوں کے اثرات شامل ہیں، جن میں [انحصار](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency):**
+    - **نظاموں کے تعامل اور انحصار کے رشتوں کے اثرات شامل ہیں، جن میں [انحصار](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency):**
       - دو یا زیادہ اجزا کا تعامل;
       - انحصار سے جڑا نظاموں کے درمیان پھیلاؤ;
       - اجزا اور ان کے انحصار کے درمیان بازخور;
@@ -36,22 +36,22 @@
     - انحصار سے جڑے بین النظام پھیلاؤ کے بغیر اثرات.
 <a id="systemic-a"></a>
 - **پیمائش اور جانچ**
-  - **بنیادی پیمانہ:** [تسلسل کے پیمائشی خاندان](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *کیا ذی احساس ہستیاں اور نظام ماحولیاتی طور پر، قابل اعتماد انداز میں اور ناکامیوں کے دوران قائم رہ سکتے ہیں؟*
+  - **بنیادی پیمانہ:** [تسلسل کے پیمائشی خاندان](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *کیا ذی احساس ہستیاں اور نظام ماحولیاتی طور پر، قابل اعتماد انداز میں اور ناکامیوں کے دوران قائم رہ سکتے ہیں؟*
 
     **بنیادی جانچ: ان کے درمیان تعامل کے اثرات کا سراغ لگائیں**
     - اجزا;
-    - انحصار کے رشتے [انحصار](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - انحصار کے رشتے [انحصار](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
     - ان کے درمیان بازخور کے چکر.
 
     جہاں الگ تجزیہ درج ذیل کے اہم تعامل کے راستوں کو کم سمجھے وہاں سراغ لگائیں:
-    - [اہمیت](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-    - [خطرہ](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk);
-    - [نظامی اہمیت](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality).
+    - [اہمیت](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality);
+    - [خطرہ](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk);
+    - [نظامی اہمیت](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality).
   - ثانوی پیمانہ: ساتھ کے پیمانے جو ایک جز کے تجزیے میں چھوٹے تعاملات دکھائیں:
-    - [نظامی اہمیت](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
-    - [انحصار](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-    - [مسلسل ناکامی](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-    - [اہمیت](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+    - [نظامی اہمیت](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
+    - [انحصار](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - [مسلسل ناکامی](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+    - [اہمیت](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
 
     ثانوی جانچ: بنیادی نتائج کی پڑتال میں ہر متعلقہ پیمانہ استعمال کریں اور تعامل و پھیلاؤ کے نتائج کو اہمیت اور خطرے کے جائزے میں شامل کریں۔ ہر جز الگ ٹھیک نظر آنے پر نہ رکیں۔
 <a id="systemic-c"></a>
@@ -60,6 +60,6 @@
     - تعامل جانچے بغیر جز بہ جز جانچ;
     - انحصار سے جڑے پھیلاؤ کو نہ جانچنا;
     - جمع ہونا اہم ہو تو حد سے کم اثرات صرف الگ جانچنا.
-  - ثانوی ناکامی: جہاں [نظامی اہمیت](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality) یا مشترک گروہ کی پابندی تعامل اور پھیلاؤ کی جانچ مانگے وہاں ایک عنصر کے تجزیے پر جانچ ختم کرنا۔
+  - ثانوی ناکامی: جہاں [نظامی اہمیت](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality) یا مشترک گروہ کی پابندی تعامل اور پھیلاؤ کی جانچ مانگے وہاں ایک عنصر کے تجزیے پر جانچ ختم کرنا۔
 
 ---

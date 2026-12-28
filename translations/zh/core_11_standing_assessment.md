@@ -118,7 +118,7 @@
 - 下游：[§2](#2-question-1--what-happened)（*问题 1*）；[§4](#4-standing-record-operational-requirements)（*核实与记录要求*）；[§5](#5-record-custody-and-opening-authority)（*记录保管与开启权限*）；[§6](#6-handling-a-standing-record)（*轨迹记录的处理*）；[第十二章 §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it)（*问题 2 测量*）；[第十二章 §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions)（*测量输入维度*）；[第十二章 §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles)（*路径描述符目录*）；[第十二章 §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling)（*槽位语法与共同缩放*）；[第十二章 §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment)（*宪法来源的路径分配*）；[第十二章 §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes)（*适用于两个轴的统一比例 LEQU 标度*）；[第十三章](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration)（*问题 3*）。
 - [实质性](definitions/materiality_and_scrutiny.md#materiality) · [O](definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [伤害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -452,7 +452,7 @@ flowchart TB
   - [§5](#5-record-custody-and-opening-authority)（*记录保管与开启权限*）；
   - [§6](#6-handling-a-standing-record)（*轨迹记录的处理*）；
   - [第十二章 §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it)（*问题 2*）。
-- 一并阅读：[CF-15.415 §8 受限信息权限](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority)（*若对 [§4.1](#41-minimum-record-contents) 所述披露限制有争议，首先查阅此处*）。
+- 一并阅读：[CF-15.415 §8 受限信息权限](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority)（*若对 [§4.1](#41-minimum-record-contents) 所述披露限制有争议，首先查阅此处*）。
 
 </details>
 
@@ -948,8 +948,8 @@ flowchart TB
 - 四元支柱：**问责**（具名行为者对每项录入负责）；**监督**（任何一方不得核验自己的主张）。首要目标：**繁盛**与**延续**。
 - 配合阅读：
   - [第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5)（*核验席位对记录员与当事方陈述所用的证据标准*）；
-  - [善意](../../definitions/truth_and_publication.md#good-faith)（*推定坦诚，不推定准确*）；
-  - [可质疑性](../../definitions/accountability_and_redress.md#contestability)以及
+  - [善意](../../z_subcore_definitions/truth_and_publication.md#good-faith)（*推定坦诚，不推定准确*）；
+  - [可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability)以及
   - [Article XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline)（*对轨迹记录提出的质疑须在任何立案前记录并路由*）；
   - [第十五章 §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3)（*轨迹记录进入评议所后所受的质疑*）；
   - [第十五章 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6)（*保管不得延长的分级时限窗口*）以及
@@ -972,7 +972,7 @@ flowchart TB
 - **支持、反驳、同意：**先前记录员的支持本身不能核验贡献；其反驳本身不能推翻贡献；其同意主题方或质疑方的说法本身也不能解决任何问题。
 - **是否可联系：**先前记录员是否可联系，都不会冻结或完成轨迹记录。若无法联系，应在轨迹记录中如实说明，并根据现存的其他核验材料继续处理。
 - **谁决定证明力：**记录员陈述有多大证明力，属于核验席位依照第二章至第四章处理的问题，不是保管问题。
-- **善意与准确性：**除非有相反迹象，核验权限将记录员陈述视为依据[善意](../../definitions/truth_and_publication.md#good-faith)提出；善意关系到坦诚，而非准确性。准确性须依照[第四章 §5 合规证据标准](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)，通过佐证确立。
+- **善意与准确性：**除非有相反迹象，核验权限将记录员陈述视为依据[善意](../../z_subcore_definitions/truth_and_publication.md#good-faith)提出；善意关系到坦诚，而非准确性。准确性须依照[第四章 §5 合规证据标准](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)，通过佐证确立。
 - **有佐证的陈述：**与同期日志、先前版本、审计或独立验证相符的陈述，其证明力以这些材料为依据。
 - **孤立陈述：**孤立陈述属于证明性陈述，本身不能承担举证责任。申诉人、主题方、质疑方或其控制链内办公室所作的陈述，在此意义上属于自我证明。
 - **解释遗漏的陈述：**若陈述解释轨迹记录当时*为何*维持原状——例如先前记录员表示某项目因尚未核验而被省略——该陈述是有关当时轨迹记录状态及当时哪些内容尚未核验的证据；但它不能裁定被省略事实此后是否已获核验，这由核验席位根据当前材料作答。
@@ -999,8 +999,8 @@ flowchart TB
 
 质疑自收到之刻起按以下条件处理：
 
-- **状态，而非暂停：**[*受质疑中*](../../definitions/accountability_and_redress.md#under-challenge)是一种状态，并非暂停：轨迹记录仍可检查，先前版本继续保留。只有质疑席位或评议所下令时，才暂停依赖被质疑版本产生第十三章效果。
-- **记录、设置状态、通知、路由：**[可质疑性](../../definitions/accountability_and_redress.md#contestability)并非到评议所阶段才开始。受影响方就轨迹记录、某个版本或据此主张的效果提出异议——无论向保管人、记录开启权限还是机构的任何办公室提出——保管人收到后须立即：
+- **状态，而非暂停：**[*受质疑中*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge)是一种状态，并非暂停：轨迹记录仍可检查，先前版本继续保留。只有质疑席位或评议所下令时，才暂停依赖被质疑版本产生第十三章效果。
+- **记录、设置状态、通知、路由：**[可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability)并非到评议所阶段才开始。受影响方就轨迹记录、某个版本或据此主张的效果提出异议——无论向保管人、记录开启权限还是机构的任何办公室提出——保管人收到后须立即：
   - **记录：**按上文*归属化录入*在轨迹记录上记载质疑；
   - **设置状态：**依照**§4.1**将审查状态设为*受质疑中*；
   - **通知：**通知主题方和任何申诉人；以及

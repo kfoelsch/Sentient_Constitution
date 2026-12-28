@@ -11,23 +11,23 @@
 
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
-- 所管の最低基準：[第VII-E条](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation)（成人間の合意に基づく商業的性的サービスと性的搾取）。[CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface)（脆弱な個人サービス市場、一般規制と第VII-E条との関係）は、引用される場合に回避防止の経路を定める。
+- 所管の最低基準：[第VII-E条](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation)（成人間の合意に基づく商業的性的サービスと性的搾取）。[CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface)（脆弱な個人サービス市場、一般規制と第VII-E条との関係）は、引用される場合に回避防止の経路を定める。
 - 上流の原則：[第二章 §3.1 公正](../../../../core_02.000_values_principles.md#31-fairness)（2.000 §3.1）、特に[第二章 §3.1.3 公正な取扱い](../../../../core_02.000_values_principles.md#313-fair-treatment)（2.000 §3.1.3）。
 - 下流：
   - 原則：
     - [第VI-C条：差別禁止](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - 親密な推論が身体の完全性に関わる場合の[第VII-A条：身体の自己所有](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - 親密な信号の処理に関する証拠と観察可能性の経路についての[第XVIII-A条：監査可能性と観察可能な証拠](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)。
-- クラスター構成要素：[差別禁止、保護特性、尊厳、親密な信号による選別および第VII-E条の地位の従属クラスター](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)。
+- クラスター構成要素：[差別禁止、保護特性、尊厳、親密な信号による選別および第VII-E条の地位の従属クラスター](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)。
 - 併読：
-  - [保護特性](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics)、
-  - [保護特性の代理指標化と不均等な影響](../../../../definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)、
-  - [同意](../../../../definitions/agency_consent_expression.md#defp-s12-consent)、
-  - [性的同意](../../../../definitions/agency_consent_expression.md#defp-s13-consent-sexual)、
-  - [強制と操作](../../../../definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)、
-  - [尊厳と平等な道徳的地位](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)、
-  - [実質的公正](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)、および
-  - [保護される内部状態の境界とタイプNの迂回禁止](../../../../definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)。
+  - [保護特性](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics)、
+  - [保護特性の代理指標化と不均等な影響](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)、
+  - [同意](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent)、
+  - [性的同意](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual)、
+  - [強制と操作](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)、
+  - [尊厳と平等な道徳的地位](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)、
+  - [実質的公正](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)、および
+  - [保護される内部状態の境界とタイプNの迂回禁止](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)。
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **測定と評価の方法**
-  - 主要な測定：[参加の測定群](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — 影響を受ける感覚主体は、発言、アクセス、誠実な審議、学習、プライバシーを伴い、公平に参加できるか。必要な限定的正当化や前提なしに次が起きていないかを問う。
+  - 主要な測定：[参加の測定群](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — 影響を受ける感覚主体は、発言、アクセス、誠実な審議、学習、プライバシーを伴い、公平に参加できるか。必要な限定的正当化や前提なしに次が起きていないかを問う。
     - 親密なメディア、性的履歴の信号、同等の推論、商業的性的サービスの実際または推定上の地位による次の選別：
       - 雇用、
       - 住宅、
@@ -71,13 +71,13 @@
       - 同様のアクセス、または
     - 第VII-E条が保護する行為に主として負担を課す「中立的」規則。
 
-    主要評価：親密なメディアや性的履歴の信号を収集、索引化、推論、採点する処理は、雇用、地位、評判、同様の選別に用いる場合も含め、差別と情報の誤用による害のリスクが高い用途とする。[必要性](../../../../definitions/harm_and_proportionality.md#defa-i6-necessity)と[比例性](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality)に基づく限定的正当化が必要であり、次に適合しなければならない。
+    主要評価：親密なメディアや性的履歴の信号を収集、索引化、推論、採点する処理は、雇用、地位、評判、同様の選別に用いる場合も含め、差別と情報の誤用による害のリスクが高い用途とする。[必要性](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity)と[比例性](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality)に基づく限定的正当化が必要であり、次に適合しなければならない。
     - 第VII-A条（身体の自己所有）、
     - 第XVIII-A条（監査可能性と観察可能な証拠）、
-    - [分部4-A — データ型](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types)と[CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（情報の型と取扱い）、
-    - [尊厳と平等な道徳的地位](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)、
-    - [異議申立て可能性](../../../../definitions/accountability_and_redress.md#defa-s17-contestability)、
-    - [透明性](../../../../definitions/transparency_and_audit.md#defo17-transparency)、および
+    - [分部4-A — データ型](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types)と[CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（情報の型と取扱い）、
+    - [尊厳と平等な道徳的地位](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)、
+    - [異議申立て可能性](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)、
+    - [透明性](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency)、および
     - 第VI-C条（差別禁止）。
 
     第VII-E条の範囲内の商業的性的サービス労働の実際または推定上の地位が次へのアクセスを左右するときは、特に注意する。
@@ -95,7 +95,7 @@
     - 斡旋、または
     - 独立した害。
 
-    これらのリスクは同条の回避防止規則と[CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface)（脆弱な個人サービス市場、一般規制と第VII-E条との関係）に従って読む。
+    これらのリスクは同条の回避防止規則と[CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface)（脆弱な個人サービス市場、一般規制と第VII-E条との関係）に従って読む。
 
     特に注意するもの：
     - 免許、

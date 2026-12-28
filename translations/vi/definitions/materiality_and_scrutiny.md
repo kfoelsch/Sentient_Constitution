@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -234,7 +234,7 @@ Liên lụy có thể có mà không lệch hàng. Lệch hàng luôn hàm liên
   - **Không trọng yếu:** quỹ chung của thành viên dùng mua vật liệu của nhóm, và danh sách liên hệ được giữ với sự hiểu biết của thành viên để gửi thông báo riêng của nhóm.
   - **Điều khoản sở hữu:** **Điều II-E** (*Xử lý Dữ liệu và Phụ thuộc Mạng*), **Điều IX** (*Diện mạo, Dữ liệu Trải nghiệm và Quyền Xuất bản*), **Điều XVI** (*Kiểm toán, Minh bạch và Xác minh Độc lập*), và [Chương Mười §3.7 Lưu giữ Hồ sơ và Thẩm quyền Mở](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
 - <a id="domain-specific-materiality-information"></a>**Thông tin và sự thật.** *Người khác có dựa vào điều nhóm nói là đúng khi quyết định về an toàn, tiền bạc, sức khỏe, quyền hoặc tư cách không?*
-  - **Trọng yếu khi:** nhóm nêu, công bố, xếp hạng hoặc chứng nhận điều mà người khác có thể dự liệu sẽ dựa vào như sự thật cho các quyết định đó, với phạm vi vượt khỏi những người biết nguồn; hoặc vận hành hạ tầng [Info-Sphere](../../../definitions/privacy_and_information.md#info-sphere) như nền tảng, chỉ mục hay xếp hạng mà người khác dùng để tìm hoặc đánh giá thông tin.
+  - **Trọng yếu khi:** nhóm nêu, công bố, xếp hạng hoặc chứng nhận điều mà người khác có thể dự liệu sẽ dựa vào như sự thật cho các quyết định đó, với phạm vi vượt khỏi những người biết nguồn; hoặc vận hành hạ tầng [Info-Sphere](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) như nền tảng, chỉ mục hay xếp hạng mà người khác dùng để tìm hoặc đánh giá thông tin.
   - **Không trọng yếu:** ý kiến, nghệ thuật, lời kể cá nhân và thư từ được trình bày đúng tính chất đó; chia sẻ chính xác giữa những người biết nguồn.
   - **Điều khoản sở hữu:** [Sự thật (Ràng buộc Hiến định)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), **Điều IX-C** (*Xuất bản Trung thực và Giới hạn Xuất bản Tác động Cao*), **Điều XIII-C** (*Cấm Tạo Niềm tin Sai và Sự Dựa dẫm Gây hiểu lầm*), và **Điều XV** (*Tính toàn vẹn Info-Sphere*).
 <a id="domain-specific-materiality-dependence"></a>**Phụ thuộc và khả năng rời đi.** *Nếu người khác rời nhóm, thay thế nhóm hoặc nhóm thất bại, họ có mất điều gì thực sự không?*
@@ -316,7 +316,7 @@ Liên lụy có thể có mà không lệch hàng. Lệch hàng luôn hàm liên
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
 - Hạ nguồn: Principles: [Chương Bảy §3 Đánh giá chứng nhận toàn hệ thống](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation); [§3 Ràng buộc nguyên tắc không thương lượng: An toàn và Sự thật](../core_01_a_values_principles.md) (**Safety** / **Truth** degradation paths).
-- Đọc cùng: [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Tính trọng yếu hệ thống](../../../core_03.000_definitions_home.md#accountability-band), [Rủi ro](../../../core_05.040_band_continuity.md#risk), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), và [Quyền năng có ý nghĩa](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- Đọc cùng: [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Tính trọng yếu hệ thống](../../../core_03.000_definitions_home.md#accountability-band), [Rủi ro](../../../core_05.040_band_continuity.md#risk), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), và [Quyền năng có ý nghĩa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -328,7 +328,7 @@ Liên lụy có thể có mà không lệch hàng. Lệch hàng luôn hàm liên
   - **Trong phạm vi:** Một tụt không tầm thường trong mức điều kiện hiến pháp được bảo vệ đứng, phủ:
     - [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức); or
-    - [Quyền năng có ý nghĩa](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Quyền năng có ý nghĩa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **Ngoài phạm vi:** Tụt vặt thước vận hành hoặc thông lượng hệ, bảo trì lên lịch, hoặc nhịp tạm không giảm có nghĩa an toàn, toàn vẹn nhận thức, hoặc năng lực hành có nghĩa.
 <a id="material-degradation-a"></a>
 - **Cách đo và đánh giá**
@@ -341,7 +341,7 @@ Liên lụy có thể có mà không lệch hàng. Lệch hàng luôn hàm liên
 <a id="material-degradation-c"></a>
 - **Điều phải đứng**
   - **Thất bại sơ cấp:** material degradation not treated as material under [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination).
-  - **Thất bại thứ cấp:** keeping proxy indicators looking stable while [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), or [Quyền năng có ý nghĩa](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **Thất bại thứ cấp:** keeping proxy indicators looking stable while [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), or [Quyền năng có ý nghĩa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

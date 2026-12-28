@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -30,7 +30,7 @@
     정의의 온전한 의미, 평가, 또는 실세계 요건을 좁히는 회피 행위는 [제3장](../core_03_definition_integrity.md#제3장-정의-완전성-회피-비준수) 아래 비준수로 센다. 같은 규율이, 제2장부터 제4장이 해석, 증거, 추적 가능성을 다스리는 곳에서, 잎 정의 하나 밖의 헌법 의무에도 적용된다.
   - **범위 밖:**
     - 책임 있는 관리와 유인 층의 **헌법 어긋남** (제1장 §11);
-    - 완화 뒤의 한정된 위험 상태로서의 [잔여 위험 / 어긋남](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
+    - 완화 뒤의 한정된 위험 상태로서의 [잔여 위험 / 어긋남](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
     - 제7장 아래 체계 정합 인증 지위; 그리고
     - 제8장 위반축 슬롯 꼬리표 (그것들은 확인된 소견을 분류하며, 정의가 충족되었는지를 다시 정의하지 않는다).
 <a id="non-compliance-a"></a>

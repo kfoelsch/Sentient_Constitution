@@ -46,7 +46,7 @@
 - 上流：[第二章の冒頭](#第二章定義の構造と構成要素の要件) — O/M/A/C の分解と内部整合の要件。
 - 四元の脚：**監督**、**説明責任**（定義は、観察可能な振る舞いに対して評価可能かつ執行可能でなければならない）。第一次の目的：**繁栄**と**継続**。[実質的利害](core_00_preamble.md#material-stake)による尺度合わせは全章に適用される。
 - 下流：[§1.2 測定構成要素](#12-measurement-components)および [§1.3 評価構成要素](#13-assessment-components)（*評価義務と織り合わせられた測定（M）登録；本章における O/M/A/C の入口の形*）；[§2 定義の誠実性要件](#2-定義の誠実性要件)；[第三章、第 1 節 — 定義の誠実性と回避防止の制約](core_03_definition_integrity.md#1-定義の誠実性と回避防止の制約)；[第四章、第 1 節 — 排他的執行と負担の割当](../../core_04.000_burden_traceability_verification.md#1-exclusive-enforcement-and-burden-allocation)；[第五章の羅針と定義地図](core_05__definitions_home.md#第五章の羅針と定義地図)。
-- あわせて読む：[前文 — 積極的所管登録](core_00_preamble.md#4-原則定義権利)および [権限スタックと内部階層](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)；[憲法上の制約](../../definitions/corpus_and_authority.md#constitutional-constraint) — 後の執行、統治、実施、測定、監査、分類の仕組みは遵守しなければならない；[CJS-5.105 §1 憲法の羅針とクラスター地図](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — 運用定義は第五章の典範の本拠を適用し、再定義してはならない。
+- あわせて読む：[前文 — 積極的所管登録](core_00_preamble.md#4-原則定義権利)および [権限スタックと内部階層](../../z_subcore_definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)；[憲法上の制約](../../z_subcore_definitions/corpus_and_authority.md#constitutional-constraint) — 後の執行、統治、実施、測定、監査、分類の仕組みは遵守しなければならない；[CJS-5.105 §1 憲法の羅針とクラスター地図](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — 運用定義は第五章の典範の本拠を適用し、再定義してはならない。
 
 </details>
 
@@ -60,7 +60,7 @@
 - **評価（A）** — その用語がどう評価されなければならないか。第五章の葉定義では、**測定（M）**登録は**評価（A）**構成要素に織り込まれる。[§1.3 評価構成要素](#13-assessment-components)を見よ。
 - **遵守（C）** — 実務で何が真でなければならないか。
 
-それらの部分は、各定義の内側で一貫したままでいなければならない。執行、統治、実施、測定の運用、監査、定義的範囲を超える分類の仕組みは後の章に属する；それらは、ここで確立された[憲法上の制約](../../definitions/corpus_and_authority.md#constitutional-constraint)を遵守しなければならない。
+それらの部分は、各定義の内側で一貫したままでいなければならない。執行、統治、実施、測定の運用、監査、定義的範囲を超える分類の仕組みは後の章に属する；それらは、ここで確立された[憲法上の制約](../../z_subcore_definitions/corpus_and_authority.md#constitutional-constraint)を遵守しなければならない。
 
 各定義は、センティエント、機械、場所にまたがるシステムも含め、実際に稼働するシステム全体について満たされなければならない。O、M、A、Cの各部分は、同じ評価範囲および同じ試験条件で、すべて一体として合格しなければならない。システムの一部を切り離す、何を数えるかを狭める、または別の部分を弱めることで一部分だけに合格しても、合格とはならない。
 
@@ -190,7 +190,7 @@
 
 - 上流：[§1 目的と役割](#1-目的と役割) — O/M/A/C 構成要素構造とシステム全体の共同充足規則。
 - 下流：[§2.4 曖昧さのもとでの解釈規則](#24-曖昧さのもとでの解釈規則)；[§3 定義スタックを通じた一貫性](#3-定義スタックを通じた一貫性)；[第三章、第 1 節 — 定義の誠実性と回避防止の制約](core_03_definition_integrity.md#1-定義の誠実性と回避防止の制約)；[第四章、第 1 節 — 排他的執行と負担の割当](../../core_04.000_burden_traceability_verification.md#1-exclusive-enforcement-and-burden-allocation)；[第四章、第 5 節 — 遵守証拠の標準](../../core_04.000_burden_traceability_verification.md#5-compliance-evidence-standard)。
-- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 第二から第四章におけるすべての「合理的に予見可能な」の操作性の意味。
+- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../z_subcore_definitions/truth_and_publication.md#foreseeability) — 第二から第四章におけるすべての「合理的に予見可能な」の操作性の意味。
 
 </details>
 
@@ -219,7 +219,7 @@
 定義は、次のように書かれなければならない：
 - すべての部分（O、M、A、C）は、システムの実際の動作と実際に生み出すものを反映する条件の下でのみ、同時に満たされる。
 - いかなる部分も、一般化し、物事を分割し、範囲を狭め、または実際に大切なシステム要素、相互作用、効果を外す記述によって満たされてはならない
-- 測定指標は、それが捉えるべき結果の代わりにはならない。表すはずの現実の結果から乖離した測定指標（[代理指標の乖離](../../definitions/materiality_and_scrutiny.md#proxy-divergence)を参照）は定義を満たせず、測定指標の選択によって評価すべき内容や実務上満たすべき内容を狭めてはならない。
+- 測定指標は、それが捉えるべき結果の代わりにはならない。表すはずの現実の結果から乖離した測定指標（[代理指標の乖離](../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)を参照）は定義を満たせず、測定指標の選択によって評価すべき内容や実務上満たすべき内容を狭めてはならない。
 - 明示されていない前提、隠れた依存関係、または省略された条件によって、評価すべき内容や実務上満たすべき内容が変更されたり弱められたりしてはならない。
 
 <a id="24-interpretation-rule-under-ambiguity"></a>
@@ -239,11 +239,11 @@
 
 - 上流：原則：[§2 定義の誠実性要件](#2-定義の誠実性要件)；[§1 目的と役割](#1-目的と役割)。
 - 下流：[第三章、第 2 節 — 観察可能なシステム振る舞いからの不遵守](core_03_definition_integrity.md#2-観察可能なシステム振る舞いからの不遵守)；[第四章、第 2 節 — 定義の追跡可能性要件](../../core_04.000_burden_traceability_verification.md#2-definition-traceability-requirement)；第五章への行内ポインタなしに「合理的に予見可能な」が現れる第四章の節 **4.1**、**3**、**5**、**6**。
-- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../definitions/truth_and_publication.md#foreseeability) — 第二から第四章におけるすべての「合理的に予見可能な」を統治する規則；操作性の意味は [合理的に予見可能な](../../definitions/truth_and_publication.md#reasonably-foreseeable)（第五章、第 3 節 — 依存クラスター（真理と認識的誠実性クラスター；予見可能性の勤勉））。
+- あわせて読む：[第五章のクラスター定義（予見可能性の勤勉）](../../z_subcore_definitions/truth_and_publication.md#foreseeability) — 第二から第四章におけるすべての「合理的に予見可能な」を統治する規則；操作性の意味は [合理的に予見可能な](../../z_subcore_definitions/truth_and_publication.md#reasonably-foreseeable)（第五章、第 3 節 — 依存クラスター（真理と認識的誠実性クラスター；予見可能性の勤勉））。
 
 </details>
 
-<strong><span style="color: #2563eb;">定義：</span></strong> [予見可能性](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">定義：</span></strong> [予見可能性](../../z_subcore_definitions/truth_and_publication.md#foreseeability) · [O](../../z_subcore_definitions/truth_and_publication.md#foreseeability) · [M](../../z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *平たい言葉で言えば：定義は紙の上でまとまって成り立つだけでは足りない — 実世界の定義スタックを通じてまとまって成り立たなければならない。その部分は、通常、劣化した、敵対的な運用を通じて、時間を通じて、接続されたシステムを通じて、合理的に見通せたすべての状況で、その文言のすべての公正な読みのもとで、同じ仕方で並ばなければならない。*
 

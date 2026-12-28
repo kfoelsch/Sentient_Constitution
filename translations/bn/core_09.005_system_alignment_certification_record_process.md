@@ -33,7 +33,7 @@
   - [§10](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) (*অভিলেখ, পুনঃপ্রত্যয়ন ও অবস্থান-সেতু*);
   - [Chapter Eleven](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement) (10.000);
   - [Chapter Thirteen](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (13.000)।
-- এর সঙ্গে পড়ুন: **[CF-15.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*রাউটিং কার্যক্রম, স্থানান্তর, সিদ্ধান্তের জন্য প্রশ্ন এবং প্রতিনিধিত্বমূলক আচরণ*) এবং **[CF-15.425](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*সততা-সুরক্ষা, দখলবিরোধী কার্যক্রম এবং স্ব-বিচার প্রতিরোধে সহায়তা*)।
+- এর সঙ্গে পড়ুন: **[CF-15.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*রাউটিং কার্যক্রম, স্থানান্তর, সিদ্ধান্তের জন্য প্রশ্ন এবং প্রতিনিধিত্বমূলক আচরণ*) এবং **[CF-15.425](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*সততা-সুরক্ষা, দখলবিরোধী কার্যক্রম এবং স্ব-বিচার প্রতিরোধে সহায়তা*)।
 
 </details>
 
@@ -144,7 +144,7 @@ flowchart TB
   - [অধ্যায় পনেরো §4](core_11_forum.md#4-forum-family-definitions--accountability-through-adjudication) (15.000 §4) (*ফোরাম-পরিবার, Integrity-নেতৃত্বাধীন সামঞ্জস্য প্রত্যয়ন, উপাদান রেফারেল ও যাচাই*);
   - [অধ্যায় পনেরো §3](core_11_forum.md#3-transfer-consolidation-and-coordination--continuity-and-anti-capture) (15.000 §3) (*Integrity-নেতৃত্বাধীন সামঞ্জস্য সমন্বয় ও স্ব-বিচার প্রতিরোধ*); সময়ানুবর্তিতা পরিমাপ পরিবার (*সময়মতো নিষ্পত্তি ও বিলম্ববিরোধী শৃঙ্খলা*);
   - [সাংবিধানিক চতুষ্টয়](core_00_preamble.md#constitutional-tetrad): **অংশগ্রহণ**, **তদারকি**, **জবাবদিহি** এবং **সময়ানুবর্তিতা**;
-  - [আপত্তিযোগ্যতা](../../definitions/accountability_and_redress.md#contestability)।
+  - [আপত্তিযোগ্যতা](../../z_subcore_definitions/accountability_and_redress.md#contestability)।
 - পরবর্তী সংযোগ:
   - [§7](#7-certification-outcomes) (*ফলাফল ও চালু-করার দ্বার*);
   - [পার্ট C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (*রেকর্ডের বিষয়বস্তু ও অখণ্ডতা*);
@@ -207,7 +207,7 @@ flowchart TB
 
 *সহজ ভাষায়: কোনো ব্যবস্থা সাংবিধানিক alignment পূরণ করে—এটি সার্টিফাই করতে প্রমাণ ও অংশীজনদের উদ্বেগ স্বাধীনভাবে পরীক্ষা করা প্রয়োজন। বিভিন্ন ধরনের ফোরাম কাজটির নির্ধারিত অংশ সামলায়। ফল প্রকাশের আগে প্রভাবিত সংবেদনশীল সত্তারা প্রমাণ যোগ করতে এবং উপাদান ও অখণ্ডতা-আপত্তির পথ দিয়ে পর্যালোচনায় আপত্তি জানাতে পারে। কোনো একক বিশেষায়িত গোষ্ঠী পুরো প্রক্রিয়া চালাতে পারে না—প্রযুক্তিগত পর্যালোচনা বা Integrity সমন্বয়ও নয়।*
 
-এই অংশটি ব্যবস্থা alignment সার্টিফিকেশনে প্রতিটি ফোরাম পরিবারের **উপাদান-ভূমিকা** নির্দিষ্ট করে। এতে সার্টিফিকেশন, যাচাই বা পুনঃসার্টিফিকেশনের প্রতিটি পর্যায়—প্রত্যাহার বা সার্টিফিকেশন না-হওয়ায় শেষ হওয়া পর্যায়ও—এবং [পার্ট C §8 ব্যবস্থা সার্টিফিকেশন রেকর্ড](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)-এর অধীনে সংশ্লিষ্ট রেকর্ড অন্তর্ভুক্ত। এই ভূমিকা [§6.2 তদারকির ক্রম](#62-supervisory-sequence)-কে সহায়তা করে। ফোরামের পূর্ণ সংজ্ঞা ও রাউটিংয়ের বিশদ [অধ্যায় তেরো](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction), [CF-13.405](../../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*ফোরাম গঠন, ফোরাম কাঠামোর মানচিত্র ও চেম্বারের কাঠামো*) এবং [CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*কার্যক্রম রাউটিং, হস্তান্তর, সার্টিফিকেশন ও প্রতিনিধিত্বমূলক আচরণ*)-এ থাকে। প্রতিটি পরিবারের ভূমিকা সার্টিফিকেশন রেকর্ড তৈরি, তদারক বা আপত্তি জানানোর সীমায় বাঁধা; কোনো পরিবার অন্যের কাজ গ্রহণ করে না।
+এই অংশটি ব্যবস্থা alignment সার্টিফিকেশনে প্রতিটি ফোরাম পরিবারের **উপাদান-ভূমিকা** নির্দিষ্ট করে। এতে সার্টিফিকেশন, যাচাই বা পুনঃসার্টিফিকেশনের প্রতিটি পর্যায়—প্রত্যাহার বা সার্টিফিকেশন না-হওয়ায় শেষ হওয়া পর্যায়ও—এবং [পার্ট C §8 ব্যবস্থা সার্টিফিকেশন রেকর্ড](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)-এর অধীনে সংশ্লিষ্ট রেকর্ড অন্তর্ভুক্ত। এই ভূমিকা [§6.2 তদারকির ক্রম](#62-supervisory-sequence)-কে সহায়তা করে। ফোরামের পূর্ণ সংজ্ঞা ও রাউটিংয়ের বিশদ [অধ্যায় তেরো](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction), [CF-13.405](../../z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*ফোরাম গঠন, ফোরাম কাঠামোর মানচিত্র ও চেম্বারের কাঠামো*) এবং [CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*কার্যক্রম রাউটিং, হস্তান্তর, সার্টিফিকেশন ও প্রতিনিধিত্বমূলক আচরণ*)-এ থাকে। প্রতিটি পরিবারের ভূমিকা সার্টিফিকেশন রেকর্ড তৈরি, তদারক বা আপত্তি জানানোর সীমায় বাঁধা; কোনো পরিবার অন্যের কাজ গ্রহণ করে না।
 
 <a id="611-four-seats-in-a-certification"></a>
 
@@ -382,10 +382,10 @@ flowchart TB
 
 পর্যালোচনায় আসা প্রতিটি জমা একক **পর্যালোচনা-জমা লগে** যায়; রেকর্ড আসনধারী সেটি ব্যবস্থা সার্টিফিকেশন রেকর্ডের অংশ হিসেবে রাখে। লগটি এভাবে চলে:
 
-- **জমা কোথায় পাঠাবেন:** রেকর্ড আসনধারী বা নিযুক্ত যেকোনো ফোরামের কাছে। যে ফোরাম জমা পায়, সে ব্যবস্থা-শ্রেণির সঙ্গে মেলে এমন Tier-এর intake target-এর মধ্যে তা রেকর্ড আসনধারীর কাছে পাঠায় ([CF-13.445 §3.1](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*পর্যায়ের লক্ষ্য ও বাইরের সীমা*)).
+- **জমা কোথায় পাঠাবেন:** রেকর্ড আসনধারী বা নিযুক্ত যেকোনো ফোরামের কাছে। যে ফোরাম জমা পায়, সে ব্যবস্থা-শ্রেণির সঙ্গে মেলে এমন Tier-এর intake target-এর মধ্যে তা রেকর্ড আসনধারীর কাছে পাঠায় ([CF-13.445 §3.1](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*পর্যায়ের লক্ষ্য ও বাইরের সীমা*)).
 - **রেকর্ড আসনধারী কী করে:** জমার তারিখ, উৎস এবং এটি যে ফোরামকে প্রভাবিত করে তা লগ করে। জমাদানকারীকে প্রাপ্তি জানায়, ফোরামে পাঠায়, পরে ফোরাম কী করেছে তা নথিভুক্ত করে।
 - **বাছাই-নিয়ন্ত্রণ নয়:** রেকর্ড আসনধারী জমার প্রাসঙ্গিকতা বা গুরুত্ব বিচার করে না; প্রত্যাখ্যান, বাদ বা বিলম্ব করতে পারে না।
-- **নামহীন ও গোপনীয় জমা:** জমাদানকারী পরিচয় নামহীন বা গোপন রাখতে বলতে পারে। নেতৃত্বদানকারী ফোরামের সিদ্ধান্ত না হওয়া পর্যন্ত জমাদানকারীর পরিচয় এবং জমায় তা প্রকাশ করতে পারে এমন সবকিছু—সঞ্চালকসহ সবার কাছ থেকে—গোপন থাকে। গোপনীয়তা যথার্থ বলে নেতৃত্বদানকারী ফোরাম পেলে, [সুরক্ষিত প্রতিবেদন (হুইসেলব্লোয়িং)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)-এ প্রতিবেদনকারীকে যেভাবে সুরক্ষা দেওয়া হয়, পরিচয় গোপন রেখেই জমাটি লগ ও পাঠানো হয়। গোপনীয়তা যথার্থ নয় বললে কোনো কিছু প্রকাশের আগে জমাদানকারীকে জানাতে হবে; জমাদানকারী জমা প্রত্যাহার করতে পারে। জমাদানকারীর বিরুদ্ধে প্রতিশোধ বা জমা দেওয়ায় বাধা হলো [সুরক্ষিত প্রতিবেদনে প্রতিশোধ ও প্রবেশে বাধা](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)।
+- **নামহীন ও গোপনীয় জমা:** জমাদানকারী পরিচয় নামহীন বা গোপন রাখতে বলতে পারে। নেতৃত্বদানকারী ফোরামের সিদ্ধান্ত না হওয়া পর্যন্ত জমাদানকারীর পরিচয় এবং জমায় তা প্রকাশ করতে পারে এমন সবকিছু—সঞ্চালকসহ সবার কাছ থেকে—গোপন থাকে। গোপনীয়তা যথার্থ বলে নেতৃত্বদানকারী ফোরাম পেলে, [সুরক্ষিত প্রতিবেদন (হুইসেলব্লোয়িং)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)-এ প্রতিবেদনকারীকে যেভাবে সুরক্ষা দেওয়া হয়, পরিচয় গোপন রেখেই জমাটি লগ ও পাঠানো হয়। গোপনীয়তা যথার্থ নয় বললে কোনো কিছু প্রকাশের আগে জমাদানকারীকে জানাতে হবে; জমাদানকারী জমা প্রত্যাহার করতে পারে। জমাদানকারীর বিরুদ্ধে প্রতিশোধ বা জমা দেওয়ায় বাধা হলো [সুরক্ষিত প্রতিবেদনে প্রতিশোধ ও প্রবেশে বাধা](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)।
 - **লগ কে দেখতে পারে:** যে কেউ। লগটি সিস্টেম প্রত্যয়ন নথির সঙ্গে প্রকাশিত হয়, এবং [অংশ C §8.2 সিস্টেম প্রত্যয়ন নথির স্বচ্ছতা ও নিরীক্ষাযোগ্যতা](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record)-এর প্রকাশ-নিয়ম প্রযোজ্য; নিরাপত্তা বা সুরক্ষার ন্যায্য কারণ ছাড়া কোনো এন্ট্রি দেখার সুযোগ থেকে আটকানো যাবে না।
 
 <a id="63-contestability-chain"></a>
@@ -519,7 +519,7 @@ flowchart TB
 
 *সহজ ভাষায়: চালু হওয়া কাজের আলাদা কোনো পর্যায় নয়, এটি একটি অনুমতি। ব্যবস্থা সার্টিফাইড হলে, নোটিশের সময়সীমা পেরোলে এবং চালুর আগে প্রয়োজনীয় শর্তগুলো স্বাধীনভাবে যাচাই হলে অনুমতি মেলে। শর্তগুলো বলে পরিচালনার আগে কী করতে হবে, চলাকালে কী বজায় রাখতে হবে এবং সীমাবদ্ধ পরিসরে পরে কী সংশোধনী কাজ হতে পারে।*
 
-**সার্টিফিকেশনের আগে [চালু](../../definitions/system_certification.md#go-live) নয়।** কোনো ব্যবস্থা সংবেদনশীল সত্তাদের বস্তুগতভাবে প্রভাবিত করবে, অথবা তারা তার ওপর বস্তুগতভাবে নির্ভর করবে—এমন হলে নিচের সবগুলো সত্য না হওয়া পর্যন্ত চালু করা যাবে না:
+**সার্টিফিকেশনের আগে [চালু](../../z_subcore_definitions/system_certification.md#go-live) নয়।** কোনো ব্যবস্থা সংবেদনশীল সত্তাদের বস্তুগতভাবে প্রভাবিত করবে, অথবা তারা তার ওপর বস্তুগতভাবে নির্ভর করবে—এমন হলে নিচের সবগুলো সত্য না হওয়া পর্যন্ত চালু করা যাবে না:
 
 - **সার্টিফাইড:** তার ব্যবস্থা সার্টিফিকেশন রেকর্ডে শর্তসহ বা শর্ত ছাড়া সাময়িক বা পূর্ণ সার্টিফিকেশন রয়েছে;
 - **প্রকাশিত, আপত্তির পথ খোলা:** সম্পূর্ণ ফল প্রবেশগম্যভাবে প্রকাশিত হয়েছে এবং [পার্ট C §9.1 সার্টিফিকেশনে আপত্তি](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification)-এর অধীনে প্রকাশিত রেকর্ড-আপত্তির পথ খোলা। ফলাফলের পরে চালু হওয়ার অনুমতি আসে। তাই ফল প্রকাশের সময় পথটি খোলে, যাতে ব্যবস্থা চালু হওয়ার আগে আপত্তি দাখিল ও নির্ভরতা স্থগিত করা যায়;
@@ -573,7 +573,7 @@ flowchart TB
 
 ##### ৭.১.২ পাইলট
 
-সম্পূর্ণ স্থাপনার মতোই [পাইলটের](../../definitions/system_certification.md#pilot) ক্ষেত্রেও চালুর নিয়ম প্রযোজ্য। [অংশ A §2.3 পাইলট প্রত্যয়ন](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) অনুযায়ী পাইলটের নিজস্ব সিস্টেম প্রত্যয়ন নথিতে সেটিকে প্রত্যয়িত করা হয়। প্রত্যয়ন কেবল ওই নথিতে বলা অনুমোদিত পরিসর, জনগোষ্ঠী ও সময়কালের জন্য। সম্পূর্ণ স্থাপনার জন্য আলাদা প্রত্যয়ন লাগবে; সেটি পাইলটের নথির ওপর নির্ভর করতে পারে।
+সম্পূর্ণ স্থাপনার মতোই [পাইলটের](../../z_subcore_definitions/system_certification.md#pilot) ক্ষেত্রেও চালুর নিয়ম প্রযোজ্য। [অংশ A §2.3 পাইলট প্রত্যয়ন](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) অনুযায়ী পাইলটের নিজস্ব সিস্টেম প্রত্যয়ন নথিতে সেটিকে প্রত্যয়িত করা হয়। প্রত্যয়ন কেবল ওই নথিতে বলা অনুমোদিত পরিসর, জনগোষ্ঠী ও সময়কালের জন্য। সম্পূর্ণ স্থাপনার জন্য আলাদা প্রত্যয়ন লাগবে; সেটি পাইলটের নথির ওপর নির্ভর করতে পারে।
 
 <a id="72-certification-defects-and-correction"></a>
 
@@ -702,7 +702,7 @@ Part A-এর যেকোনো মূল্যায়নে পাওয়�
 
 ##### 7.4.1 প্রত্যাখ্যান ও প্রত্যাহার কী
 
-**প্রত্যাখ্যান** ([প্রত্যয়ন প্রত্যাখ্যান](../../definitions/system_certification.md#certification-denial)) হলো প্রত্যয়ন না হওয়ার ফল ([§7 প্রত্যয়নের ফল](#7-certification-outcomes)), যা প্রত্যয়ন দিতে অস্বীকৃতির মাধ্যমে ঘটে। **প্রত্যাহার** ([প্রত্যয়ন প্রত্যাহার](../../definitions/system_certification.md#certification-revocation)) হলো প্রত্যাহৃত হওয়ার ফল, যা আগে পাওয়া প্রত্যয়ন ফিরিয়ে নেওয়ার মাধ্যমে ঘটে। এগুলো [§7 প্রত্যয়নের ফল](#7-certification-outcomes)-এ আগে থেকেই তালিকাভুক্ত ফলের সরল নাম।
+**প্রত্যাখ্যান** ([প্রত্যয়ন প্রত্যাখ্যান](../../z_subcore_definitions/system_certification.md#certification-denial)) হলো প্রত্যয়ন না হওয়ার ফল ([§7 প্রত্যয়নের ফল](#7-certification-outcomes)), যা প্রত্যয়ন দিতে অস্বীকৃতির মাধ্যমে ঘটে। **প্রত্যাহার** ([প্রত্যয়ন প্রত্যাহার](../../z_subcore_definitions/system_certification.md#certification-revocation)) হলো প্রত্যাহৃত হওয়ার ফল, যা আগে পাওয়া প্রত্যয়ন ফিরিয়ে নেওয়ার মাধ্যমে ঘটে। এগুলো [§7 প্রত্যয়নের ফল](#7-certification-outcomes)-এ আগে থেকেই তালিকাভুক্ত ফলের সরল নাম।
 
 <a id="742-when-denial-or-revocation-is-required"></a>
 
@@ -780,5 +780,5 @@ Part A-এর যেকোনো মূল্যায়নে পাওয়�
 
 - **রেফারেল:** নেতৃত্বদানকারী ফোরাম বিষয়টি চিহ্নিত সনদায়ন-সমস্যার ধরন সম্পর্কে এখতিয়ারসম্পন্ন ফোরামে পাঠায়। এই অধ্যায় ওই ফোরামের সিদ্ধান্তগুলোর কোনোটি নির্ধারণ করে না।
   - **নামযুক্ত সংবেদী সত্তার ফোরামে:** যখন সনদায়নের সিদ্ধান্তটি কোনো সংবেদী সত্তার দ্বারা লঙ্ঘন সংঘটনের জন্য সিস্টেম ব্যবহারের ওপর নির্ভর করে, মুখ্য ফোরাম তথ্য এখতিয়ারসম্পন্ন ফোরামে পাঠায়।
-  - **লক বা অন্তর্বর্তী স্থগিতাদেশে:** লঙ্ঘন যাচাইকৃত হলে বিষয়টি অধ্যায় তেরোর §6-এ নির্ধারিত স্ট্যান্ডিং লকে যায়। শুধু [অন্তর্বর্তী স্থগিতাদেশ](../../definitions/accountability_and_redress.md#interim-hold)-এর ভিত্তি পূরণ হলে, অধ্যায় পনেরোর §5 অনুযায়ী তা অন্তর্বর্তী স্থগিতাদেশে যায়।
+  - **লক বা অন্তর্বর্তী স্থগিতাদেশে:** লঙ্ঘন যাচাইকৃত হলে বিষয়টি অধ্যায় তেরোর §6-এ নির্ধারিত স্ট্যান্ডিং লকে যায়। শুধু [অন্তর্বর্তী স্থগিতাদেশ](../../z_subcore_definitions/accountability_and_redress.md#interim-hold)-এর ভিত্তি পূরণ হলে, অধ্যায় পনেরোর §5 অনুযায়ী তা অন্তর্বর্তী স্থগিতাদেশে যায়।
 - **স্ট্যান্ডিং:** প্রত্যাখ্যান বা প্রত্যাহার নিজে কারও স্ট্যান্ডিং বদলায় না; তা কেবল অধ্যায় এগারো ও তেরো নির্ধারণ করে। এর অন্তর্নিহিত তথ্য লঙ্ঘন-স্ট্যান্ডিং রেকর্ডে যেতে পারে, তবে কেবল [Part C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) ও §11.3-এর যাচাইকৃত-ইনপুট শর্ত পূরণ করে।

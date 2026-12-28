@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [実質的利害](../core_00_preamble.md#material-stake) via [実質性の判定](materiality_and_scrutiny.md#実質性の判定).
 - 第一章 basis: 第一章 §8.2, §4, §12.1, §12.2 (see [羅針](../core_05__definitions_home.md#第五章の羅針と定義地図) map).
-- あわせて読む： Apply [説明責任](apex_accountability_leg.md#accountability), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), [手続的公正](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [保護された通報（内部告発）](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [リスク](../../../core_05.040_band_continuity.md#risk), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約), [認識的誠実性](truth_and_publication.md#認識的誠実性), and 第二から第四章 mechanics where 実質的に関わる.
+- あわせて読む： Apply [説明責任](apex_accountability_leg.md#accountability), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [手続的公正](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [保護された通報（内部告発）](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [リスク](../../../core_05.040_band_continuity.md#risk), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約), [認識的誠実性](truth_and_publication.md#認識的誠実性), and 第二から第四章 mechanics where 実質的に関わる.
 
 </details>
 
@@ -72,7 +72,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - クラスター構成要素： [Def.O1 透明性、監査可能性、検証](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- あわせて読む： [憲法四元](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [説明責任](apex_accountability_leg.md#accountability), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), [認識的誠実性](truth_and_publication.md#認識的誠実性), [透明性](transparency_and_audit.md#透明性), [検証可能性](transparency_and_audit.md#検証可能性), [証拠保全](transparency_and_audit.md#証拠保全), and [評価完全性の制約](transparency_and_audit.md#評価完全性の制約).
+- あわせて読む： [憲法四元](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [説明責任](apex_accountability_leg.md#accountability), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [認識的誠実性](truth_and_publication.md#認識的誠実性), [透明性](transparency_and_audit.md#透明性), [検証可能性](transparency_and_audit.md#検証可能性), [証拠保全](transparency_and_audit.md#証拠保全), and [評価完全性の制約](transparency_and_audit.md#評価完全性の制約).
 - あわせて読む： **Article XVI** (*Audit, Transparency, and Independent Verification*); [システム整合認証](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [core_02_definition_structure.md](../core_02_definition_structure.md) 第二から第四章.
 - Steward door (non-operative): This definition is the property layer of the audit stack. Binding next-step statement: [Operative steward statement (Article XVI)](../core_06_rights_part_c.md). Three-layer picture: [Article XVI](../../../core_06.010_rights_part_c.md#audit-three-layers).
 
@@ -96,7 +96,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **測定と評価の仕方**
   - **第一次の測定：** [監督の測定ファミリー](apex_oversight_leg.md#oversight-measurement-family) — *感知者は、システムが表すものを見、検証し、依拠できるか。* ここで問うのに用いよ： outsiders can reconstruct and check what the system did across the material times, states, and contexts — including whether claimed compliance rests on real capability, not paper alone.
 
-    **第一次の評価：** It must work across relevant conditions and [影響を受ける側](../../../definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) and [監督](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [リスク](../../../core_05.040_band_continuity.md#risk), and 憲法上の不整合 across:
+    **第一次の評価：** It must work across relevant conditions and [影響を受ける側](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) and [監督](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [リスク](../../../core_05.040_band_continuity.md#risk), and 憲法上の不整合 across:
     - [システムの境界](../../../core_05.040_band_continuity.md#system-boundaries);
     - operating 状態； and
     - [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件).
@@ -106,10 +106,10 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
       - paper controls;
       - emergency practice; or
       - unobservable claims.
-  - **第二次の測定：** [検証可能性](transparency_and_audit.md#検証可能性), [証拠保全](transparency_and_audit.md#証拠保全), and [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
+  - **第二次の測定：** [検証可能性](transparency_and_audit.md#検証可能性), [証拠保全](transparency_and_audit.md#証拠保全), and [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
 
     **第二次の評価：** When checking the primary answer:
-    - where stewardship relies on repeated comparable measures, audit paths should support reviewing variation over time and threshold-triggered follow-through when claimed ([§9.3 制度的発展](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [比例性](../../../definitions/harm_and_proportionality.md#proportionality)); and
+    - where stewardship relies on repeated comparable measures, audit paths should support reviewing variation over time and threshold-triggered follow-through when claimed ([§9.3 制度的発展](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); and
     - confirm audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, and effects that matter — and is available for independent [検証可能性](transparency_and_audit.md#検証可能性) and [監督](apex_oversight_leg.md#oversight-constitutional).
   - **第三次の測定：** [代替指標の乖離](materiality_and_scrutiny.md#代替指標の乖離) — where sampling, metrics, or ceremonial review stands in for practical reconstruction.
 
@@ -141,7 +141,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
       - 状態；
       - contexts; or
       - [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件);
-    - supremacy or compliance claims while suppressing [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
+    - supremacy or compliance claims while suppressing [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
   - **第三次の失敗：** audit sampling or "the metric looks fine" treated as decisive where [代替指標の乖離](materiality_and_scrutiny.md#代替指標の乖離) is reasonably observable.
 
 ---
@@ -157,7 +157,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - クラスター構成要素： [Def.O1 透明性、監査可能性、検証](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - 下流： Oversight measurement family (*evaluation coverage as constitutional measurement*); [§3](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*SAC whole-system evaluation*); [§6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record*); [CS-5 — Design, testing, verification, and deployment](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*testing, stress, and regression coverage*).
-- あわせて読む： [監査可能性](transparency_and_audit.md#監査可能性), [システム整合認証](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [チャーター](../../../core_03.000_definitions_home.md#continuity-band), [システムの境界](../../../core_05.040_band_continuity.md#system-boundaries), [システム境界の誠実性](../../../core_05.040_band_continuity.md#system-boundary-integrity), [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件), [システムの創出](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), and [事業の創出](../../../definitions/collective_choice_and_association.md#business-creation-constitutional).
+- あわせて読む： [監査可能性](transparency_and_audit.md#監査可能性), [システム整合認証](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [チャーター](../../../core_03.000_definitions_home.md#continuity-band), [システムの境界](../../../core_05.040_band_continuity.md#system-boundaries), [システム境界の誠実性](../../../core_05.040_band_continuity.md#system-boundary-integrity), [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件), [システムの創出](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), and [事業の創出](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional).
 
 </details>
 
@@ -215,7 +215,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - 下流： 原則： [第一章 §3 交渉不能の原則制約：安全と真理](../core_01_a_values_principles.md), [§6 過程衝突の解決](apex_oversight_leg.md), and [6.2.1 認識的誠実性の保全](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity), where materially relevant evidence must remain available for truth, safety, review, and correction.
 - クラスター構成要素： [Def.O1 透明性、監査可能性、検証](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- あわせて読む： [監査可能性](transparency_and_audit.md#監査可能性), [検証可能性](transparency_and_audit.md#検証可能性), [透明性](transparency_and_audit.md#透明性), [説明責任](apex_accountability_leg.md#accountability), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), [手続的公正](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [保護された通報（内部告発）](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), and [救済と是正](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
+- あわせて読む： [監査可能性](transparency_and_audit.md#監査可能性), [検証可能性](transparency_and_audit.md#検証可能性), [透明性](transparency_and_audit.md#透明性), [説明責任](apex_accountability_leg.md#accountability), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [手続的公正](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [保護された通報（内部告発）](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), and [救済と是正](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
 
 </details>
 
@@ -267,7 +267,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - クラスター構成要素： [Def.O1 透明性、監査可能性、検証](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - 下流： **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Type O baseline for Class A/B/C systems*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*typing and O/E/G relationship*); [§3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*Data Types and Handling Evaluation*); [§6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*Certification record*); [§6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*Transparency, auditability, and contestability*).
-- あわせて読む： [透明性](transparency_and_audit.md#透明性), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), [監査可能性](transparency_and_audit.md#監査可能性), [リスク開示](transparency_and_audit.md#リスク開示), [チャーター](../../../core_03.000_definitions_home.md#continuity-band), [システムの境界](../../../core_05.040_band_continuity.md#system-boundaries), [システム整合認証](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [システム認証記録](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [システム分類記録](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [システムデータ種類記録](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [分類に応じた統治](materiality_and_scrutiny.md#分類に応じた統治), and **[corpus_systems.md](../../../corpus_systems.md), CS-2 — 情報の型と取扱い** (**Type O**).
+- あわせて読む： [透明性](transparency_and_audit.md#透明性), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [監査可能性](transparency_and_audit.md#監査可能性), [リスク開示](transparency_and_audit.md#リスク開示), [チャーター](../../../core_03.000_definitions_home.md#continuity-band), [システムの境界](../../../core_05.040_band_continuity.md#system-boundaries), [システム整合認証](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [システム認証記録](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [システム分類記録](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [システムデータ種類記録](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [分類に応じた統治](materiality_and_scrutiny.md#分類に応じた統治), and **[corpus_systems.md](../../../corpus_systems.md), CS-2 — 情報の型と取扱い** (**Type O**).
 
 </details>
 
@@ -314,9 +314,9 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
     **第一次の評価：** Compare published disclosure to certified scope from [チャーター](../../../core_03.000_definitions_home.md#continuity-band), assigned class, and [システムの境界](../../../core_05.040_band_continuity.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)**, confirm:
     - a usable public view of the [チャーター](../../../core_03.000_definitions_home.md#continuity-band), [システム分類記録](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [システムデータ種類記録](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), and [システム認証記録](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (or required contents) at public-baseline fidelity;
     - that purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance are each covered at baseline depth;
-    - that lawful substitutes still support meaningful accountability and [争訟可能性](../../../definitions/accountability_and_redress.md#contestability); and
+    - that lawful substitutes still support meaningful accountability and [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability); and
     - that free online availability holds where lawful publication infrastructure exists.
-  - **第二次の測定：** [透明性](transparency_and_audit.md#透明性), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), [認識的誠実性](truth_and_publication.md#認識的誠実性), [監査可能性](transparency_and_audit.md#監査可能性), and [リスク開示](transparency_and_audit.md#リスク開示) — co-measures that can defeat the floor even when some public artifacts exist.
+  - **第二次の測定：** [透明性](transparency_and_audit.md#透明性), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [認識的誠実性](truth_and_publication.md#認識的誠実性), [監査可能性](transparency_and_audit.md#監査可能性), and [リスク開示](transparency_and_audit.md#リスク開示) — co-measures that can defeat the floor even when some public artifacts exist.
 
     **第二次の評価：** 第一次の測定を点検するとき、 look for:
     - thin summaries;
@@ -349,7 +349,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - クラスター構成要素： [Def.O1 透明性、監査可能性、検証](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - 下流： Oversight measurement family (*disclosure and assurance as constitutional measurement*); 原則： [憲法四元](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [Safety](../core_01_a_values_principles.md#4-safety-harm-constraint); [§3.1](../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) (*SAC evaluation-and-disclosure bridge*); [§6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record — not a separate named risk-disclosure record*).
-- あわせて読む： [リスク評価](../../../core_05.040_band_continuity.md#risk-evaluation), [リスク](../../../core_05.040_band_continuity.md#risk), [透明性](transparency_and_audit.md#透明性), [公的監督の基線開示](transparency_and_audit.md#公的監督の基線開示), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), [認識的誠実性](truth_and_publication.md#認識的誠実性), and [システム整合認証](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
+- あわせて読む： [リスク評価](../../../core_05.040_band_continuity.md#risk-evaluation), [リスク](../../../core_05.040_band_continuity.md#risk), [透明性](transparency_and_audit.md#透明性), [公的監督の基線開示](transparency_and_audit.md#公的監督の基線開示), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [認識的誠実性](truth_and_publication.md#認識的誠実性), and [システム整合認証](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 
 </details>
 
@@ -371,7 +371,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **第一次の測定：** [監督の測定ファミリー](apex_oversight_leg.md#oversight-measurement-family) — *感知者は、システムが表すものを見、検証し、依拠できるか。* ここで問うのに用いよ： evaluated systemic risk actually reaches the sentients who need it — not only whether an evaluation exists somewhere.
 
     **第一次の評価：** Ask whether disclosure is timely, decision-relevant, and sized to 実質的利害 under [透明性](transparency_and_audit.md#透明性). Read with [リスク評価](../../../core_05.040_band_continuity.md#risk-evaluation) — disclosure without evaluation, or evaluation without disclosure, both fail.
-  - **第二次の測定：** [リスク評価](../../../core_05.040_band_continuity.md#risk-evaluation), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), and [認識的誠実性](truth_and_publication.md#認識的誠実性) — other checks that can show disclosure failed even when some risk wording is on file.
+  - **第二次の測定：** [リスク評価](../../../core_05.040_band_continuity.md#risk-evaluation), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), and [認識的誠実性](truth_and_publication.md#認識的誠実性) — other checks that can show disclosure failed even when some risk wording is on file.
 
     **第二次の評価：** 第一次の測定を点検するとき、 look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from actually understanding it in time.
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - クラスター構成要素： [Def.O1 透明性、監査可能性、検証](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - ダウンストリーム: 原則: [憲法四元](../core_00_preamble.md#constitutional-tetrad) — **監督** レッグ; [第 1 章 §16 責務ある管理 の詳細](../core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16)、[13.2.1 認識整合性の保持](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity)。
-- あわせて読む： [認識的誠実性](truth_and_publication.md#認識的誠実性), [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), [監査可能性](transparency_and_audit.md#監査可能性), [公的監督の基線開示](transparency_and_audit.md#公的監督の基線開示), [リスク開示](transparency_and_audit.md#リスク開示), [検証可能性](transparency_and_audit.md#検証可能性), and **[corpus_systems.md](../../../corpus_systems.md), CS-2 — 情報の型と取扱い** (**Type O** — open public oversight baseline disclosure data).
+- あわせて読む： [認識的誠実性](truth_and_publication.md#認識的誠実性), [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [監査可能性](transparency_and_audit.md#監査可能性), [公的監督の基線開示](transparency_and_audit.md#公的監督の基線開示), [リスク開示](transparency_and_audit.md#リスク開示), [検証可能性](transparency_and_audit.md#検証可能性), and **[corpus_systems.md](../../../corpus_systems.md), CS-2 — 情報の型と取扱い** (**Type O** — open public oversight baseline disclosure data).
 
 </details>
 
@@ -405,7 +405,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **それが何か**
   - **範囲内：** Giving affected sentients enough information about how a system behaves outwardly — its limits, uncertainties, and what depends on it — that they can understand what it does and what risks it creates. Legitimate safety and security limits still apply, consistent with [認識的誠実性](truth_and_publication.md#認識的誠実性) and [6.2 認識的開示の制約](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints).
     - If a material system, institution, forum process, or similar governed domain can lawfully publish online, its baseline transparency disclosure must be free to the public at the access level its class requires — not behind a paywall or available only to insiders — wherever [公的監督の基線開示](transparency_and_audit.md#公的監督の基線開示) applies.
-    - If publishing the raw material would break lawful protections, the owner must still publish the strongest public substitute reasonably possible online, without gutting accountability or [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) — for example:
+    - If publishing the raw material would break lawful protections, the owner must still publish the strongest public substitute reasonably possible online, without gutting accountability or [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — for example:
       - aggregation;
       - de-identification;
       - summary disclosure;
@@ -440,7 +440,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **第一次の失敗：**
     - a data dump, mountain of documents, paywall, or insider-only access with no real decision-relevant clarity about function and risk for affected sentients; or
     - material omissions or disclosures that foreseeably block informed participation or [監督](apex_oversight_leg.md#oversight-constitutional) where required.
-  - **第二次の失敗：** safety- or security-framed limits that defeat materially required clarity without satisfying [必要性](../../../definitions/harm_and_proportionality.md#necessity) and [比例性](../../../definitions/harm_and_proportionality.md#proportionality).
+  - **第二次の失敗：** safety- or security-framed limits that defeat materially required clarity without satisfying [必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
   - **第三次の失敗：** disclosure volume or formatting treated as decisive where [代替指標の乖離](materiality_and_scrutiny.md#代替指標の乖離) is reasonably observable.
 
 ---
@@ -463,7 +463,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - クラスター構成要素： [Def.O1 透明性、監査可能性、検証](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - オーナーフロア: [条項 XVI-C](../core_06_rights_part_c.md#article-xvi-c-verification-accessibility) (*検証アクセシビリティ*) 実用的な検証アクセス用。
-- あわせて読む： [監査可能性](transparency_and_audit.md#監査可能性), [透明性](transparency_and_audit.md#透明性), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), [比例性](../../../definitions/harm_and_proportionality.md#proportionality), [実行可能性](../../../definitions/harm_and_proportionality.md#feasibility), [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約), and [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件).
+- あわせて読む： [監査可能性](transparency_and_audit.md#監査可能性), [透明性](transparency_and_audit.md#透明性), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [実行可能性](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約), and [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件).
 
 </details>
 
@@ -474,9 +474,9 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **それが何か**
   - **範囲内：** Whether system behavior, outputs, and effects can be externally detected, measured, and independently validated for [監査可能性](transparency_and_audit.md#監査可能性). Constitutive conditions:
     - external detectability before independent validation counts;
-    - practical access ([Article XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [実行可能性](../../../definitions/harm_and_proportionality.md#feasibility));
+    - practical access ([Article XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [実行可能性](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - independence from operator self-assertion;
-    - proportionate burden under [比例性](../../../definitions/harm_and_proportionality.md#proportionality) and [実質的影響](materiality_and_scrutiny.md#実質的影響); and
+    - proportionate burden under [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [実質的影響](materiality_and_scrutiny.md#実質的影響); and
     - reliability under ordinary stress, misuse, and [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件).
   - **範囲外：**
     - internal telemetry or operator-facing instrumentation alone; or
@@ -499,11 +499,11 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **第二次の測定：** [監督の測定ファミリー](apex_oversight_leg.md#oversight-measurement-family) — *感知者は、システムが表すものを見、検証し、依拠できるか。* ここで問うのに用いよ： observed behavior can be independently validated by reproducible methods in practice.
 
     **第二次の評価：** Confirm independent validation by methods that:
-    - affected and appropriately authorized parties can actually perform ([Article XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [実行可能性](../../../definitions/harm_and_proportionality.md#feasibility));
+    - affected and appropriately authorized parties can actually perform ([Article XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [実行可能性](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - rest on externally detectable evidence — not internal claims or inferred intent;
-    - are sized to system impact under [比例性](../../../definitions/harm_and_proportionality.md#proportionality) and [実質的影響](materiality_and_scrutiny.md#実質的影響); and
+    - are sized to system impact under [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [実質的影響](materiality_and_scrutiny.md#実質的影響); and
     - remain reliable under ordinary stress, misuse, and [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件).
-  - **第三次の測定：** [監査可能性](transparency_and_audit.md#監査可能性), [実質的影響](materiality_and_scrutiny.md#実質的影響), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), and [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約) — co-measures that can defeat verification even when methods are nominally documented.
+  - **第三次の測定：** [監査可能性](transparency_and_audit.md#監査可能性), [実質的影響](materiality_and_scrutiny.md#実質的影響), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), and [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約) — co-measures that can defeat verification even when methods are nominally documented.
 
     **第三次の評価：** When checking the primary and secondary answers, spot verification that fails any constitutive condition above even when a channel exists on paper.
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 <a id="verifiability-c"></a>
 - **成り立たねばならないこと**
   - **第一次の失敗：**
-    - insufficient external detectability that defeats [監査可能性](transparency_and_audit.md#監査可能性), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), or independent validation;
+    - insufficient external detectability that defeats [監査可能性](transparency_and_audit.md#監査可能性), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), or independent validation;
     - unverifiable claims under [監査可能性](transparency_and_audit.md#監査可能性), [透明性](transparency_and_audit.md#透明性), or [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約); or
     - operator self-assertion used as proof of externally detectable, independently validated behavior.
   - **第二次の失敗：**
@@ -525,4 +525,4 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
     - verification whose burden is excessive for low impact, or token for high impact;
     - verification that an independent qualified reviewer cannot reproduce with the required evidence and access; or
     - verification that becomes unreliable under [合理的に予見可能な](truth_and_publication.md#合理的に予見可能な) operating, degraded, scaled, or adversarial conditions.
-  - **第三次の失敗：** a verification channel that exists on paper while [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.
+  - **第三次の失敗：** a verification channel that exists on paper while [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.

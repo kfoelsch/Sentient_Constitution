@@ -12,15 +12,15 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 
 - แหล่งต้นทาง: [บทที่สอง §3.1 ความเป็นธรรม](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — [บทที่สอง §3.1.3 การปฏิบัติอย่างเป็นธรรม](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - ความเชื่อมโยงปลายทาง: [12. กระบวนการระงับความขัดแย้งตามรัฐธรรมนูญ](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) และ [บทที่สอง §12.1.5 การทดสอบการตัดสินความขัดแย้งสิทธิ](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) — กระบวนการ เหตุผล และการทบทวนรักษาความครบถ้วนของการตัดสินความขัดแย้งสิทธิ
-- องค์ประกอบกลุ่ม: [กลุ่มย่อยความเป็นธรรมเชิงเนื้อหาและกระบวนการ](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- องค์ประกอบกลุ่ม: [กลุ่มย่อยความเป็นธรรมเชิงเนื้อหาและกระบวนการ](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - อ่านร่วมกับ:
-  - [กระบวนการที่ชอบ](../../../../definitions/accountability_and_redress.md#defa-s18-due-process),
-  - [การโต้แย้งได้](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [ความรับผิดชอบ](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [การตรวจสอบได้](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [การวินิจฉัยและระงับข้อพิพาท](../../../../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [การเยียวยาและแก้ไข](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), และ
-  - [ความเป็นธรรมเชิงเนื้อหา](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+  - [กระบวนการที่ชอบ](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process),
+  - [การโต้แย้งได้](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [ความรับผิดชอบ](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [การตรวจสอบได้](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [การวินิจฉัยและระงับข้อพิพาท](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
+  - [การเยียวยาและแก้ไข](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), และ
+  - [ความเป็นธรรมเชิงเนื้อหา](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness).
 
 </details>
 
@@ -35,21 +35,21 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
     - **กฎ:** ใช้กระบวนการที่กำหนดกับคำตัดสินที่กระทบสิทธิอย่างมีนัยสำคัญในบริบทนั้น
     - **ไม่ใช่ข้อแก้ต่าง:** กระบวนการที่บันทึกอย่างเป็นทางการไม่พิสูจน์ความเป็นธรรมเมื่อหลักประกันที่จำเป็นล้มเหลว
   - **นอกขอบเขต:**
-    - [ความเป็นธรรมเชิงเนื้อหา](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness) ที่เปรียบเทียบเพียงผลลัพธ์ หรือ
+    - [ความเป็นธรรมเชิงเนื้อหา](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) ที่เปรียบเทียบเพียงผลลัพธ์ หรือ
     - การสื่อสารตามมารยาทปกตินอกคำตัดสินที่กระทบสิทธิอย่างมีนัยสำคัญ
 
 <a id="procedural-fairness-constitutional-a"></a>
 
 - **มาตรวัดหลัก**
-  - **กลุ่มการวัดการมีส่วนร่วม:** [กลุ่มการวัดการมีส่วนร่วม](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — สิ่งมีชีวิตที่มีความรู้สึกที่ได้รับผลกระทบมีส่วนร่วมอย่างเป็นธรรมผ่านเสียง การเข้าถึง การพิจารณาอย่างซื่อสัตย์ การเรียนรู้ และความเป็นส่วนตัวได้หรือไม่ ตรวจว่าพวกเขาเข้าใจ โต้แย้ง และรับการทบทวนได้จริงหรือไม่
+  - **กลุ่มการวัดการมีส่วนร่วม:** [กลุ่มการวัดการมีส่วนร่วม](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — สิ่งมีชีวิตที่มีความรู้สึกที่ได้รับผลกระทบมีส่วนร่วมอย่างเป็นธรรมผ่านเสียง การเข้าถึง การพิจารณาอย่างซื่อสัตย์ การเรียนรู้ และความเป็นส่วนตัวได้หรือไม่ ตรวจว่าพวกเขาเข้าใจ โต้แย้ง และรับการทบทวนได้จริงหรือไม่
 
     **การประเมินหลัก:** ประเมินว่าความสามารถเหล่านี้มีจริงสำหรับคำตัดสินนั้น
 
   - **มาตรวัดรอง:** ปัจจัยเหล่านี้ทำให้กระบวนการไม่เป็นธรรมได้แม้มีขั้นตอนทางการ
-    - [ความเป็นธรรมเชิงเนื้อหา](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)
-    - [การโต้แย้งได้](../../../../definitions/accountability_and_redress.md#defa-s17-contestability)
-    - [กระบวนการที่ชอบ](../../../../definitions/accountability_and_redress.md#defa-s18-due-process)
-    - [การตรวจสอบได้](../../../../definitions/transparency_and_audit.md#defo11-auditability)
+    - [ความเป็นธรรมเชิงเนื้อหา](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+    - [การโต้แย้งได้](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)
+    - [กระบวนการที่ชอบ](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process)
+    - [การตรวจสอบได้](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability)
 
     **การประเมินรอง:** ปรับกระบวนการตามผลกระทบที่มีนัยสำคัญ ความเร่งด่วน การพึ่งพา ความเสี่ยง และการย้อนกลับได้ ข้อจำกัดฉุกเฉินหรือความเป็นไปได้เปลี่ยนเวลาและรูปแบบได้เพียงเท่าที่มีเหตุผล เก็บการทบทวนภายหลัง เหตุผล และการคืนสภาพตามจำเป็น
 

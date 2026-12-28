@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_18.020_special_enforcement_procedure.md",
-  "source_file_sha256": "b843443c32290c441ec0791e9cf359a06a277a60b464e25bb7fe3d1f930cdfbf",
+  "source_file_sha256": "168f01c62a64667164b932bcd6e9f1a2cc980729bab9597776ceb44b81b5d1d6",
   "comparison_source": {
     "note": "Current source pins refreshed after citation-label and placement changes. Previously drafted wording remains aligned; drafts remain unreviewed."
   },
@@ -237,7 +237,7 @@
     "subcore": {
       "source_title": "SUBCORE 18-B: SPECIAL ENFORCEMENT PROCEDURE",
       "source_anchor": "subcore-18-b-special-enforcement-procedure",
-      "source_section_sha256": "c31fc75e558e162884a3b21bf1d7f987c7047b93a590230668f0e29f5b75405e",
+      "source_section_sha256": "234abc9876050622ea049cb2a0b7a0ad26b289c4951a5556992a201a095d5421",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -649,7 +649,7 @@
     "3": {
       "source_title": "3. Money, Assets, and Seizure",
       "source_anchor": "3-money-assets-and-seizure",
-      "source_section_sha256": "479a5f3516583021d350c67d9b987f95f637acc169c4855b4e9ee952572c69f1",
+      "source_section_sha256": "9ecf644f24a9ba3f7ac74bf0394648b0d98197eba783de820eb240a85794be29",
       "status": "drafted_partial_unreviewed",
       "locales": {
         "ar": {

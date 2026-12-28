@@ -28,7 +28,7 @@
   - [§9](#9-process-ownership-and-outputs);
   - [§10](#10-governance-change-and-incorporation);
   - [§11](#11-adopted-implementation-corpus).
-- Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*how the owner register is applied*); [README.md](README.md) (*reading order*).
+- Read with: [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*how the owner register is applied*); [README.md](README.md) (*reading order*).
 </details>
 
 <br>
@@ -42,7 +42,7 @@ Chapter One (*Constitutional Map*) is the constitutional owner of **the constitu
 
 **Purpose:** Chapter One (*Constitutional Map*) gives the overview and the ownership guide. It names the processes that test authorized governance, says which chapter owns which substantive domain, and describes the three tiers of constitutional text.
 
-**Role:** The chapter is orientation and ownership. It adds no duty of its own beyond the owner register, which other chapters and the [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) apply.
+**Role:** The chapter is orientation and ownership. It adds no duty of its own beyond the owner register, which other chapters and the [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) apply.
 
 **Chapter scope:** The chapter covers:
 
@@ -63,10 +63,10 @@ The Constitution spreads its work across many chapters, a subcore, and four adop
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Participation](definitions/apex_participation_leg.md#participation): a sentient can find the rule that answers their question;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): every topic has a named owner chapter that answers for it;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): a reader can see how the parts fit and spot a gap or overlap;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): a reader reaches the right rule without delay;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): a sentient can find the rule that answers their question;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every topic has a named owner chapter that answers for it;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): a reader can see how the parts fit and spot a gap or overlap;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): a reader reaches the right rule without delay;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): the Constitution serves sentients only if they can find their way through it;
     - [Continuity](core_00.000_preamble.md#continuity): a clear map keeps the text whole as it grows and changes;
@@ -86,7 +86,7 @@ The Constitution’s files fit together as follows:
 - **Subcore (`subcore_*`):** These files give the full rules and procedures behind the chapters. Each belongs to a chapter, has the same force as that chapter, and binds every adopter without separate incorporation. The subcore may not narrow its chapter.
 - **Implementation (`corpus_*`):** Four files provide operational detail for carrying out the Constitution. They bind within the scope of valid incorporation and implement the Constitution without narrowing it. [Section 11](#11-adopted-implementation-corpus) identifies the four files.
 
-The defined [Corpus](definitions/corpus_and_authority.md#defi13-corpus) is the wider, versioned set of binding constitutional sources: it includes the core, the subcore, adopted implementation text, and any valid compatibility wrappers during transition. Drafts, notes, and navigational guides do not become binding merely by being part of the project.
+The defined [Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) is the wider, versioned set of binding constitutional sources: it includes the core, the subcore, adopted implementation text, and any valid compatibility wrappers during transition. Drafts, notes, and navigational guides do not become binding merely by being part of the project.
 
 ### 4. Foundations for the Chapters That Follow
 
@@ -123,13 +123,13 @@ The following points introduce the paths:
   - After a verified violation, assess both what must be done to address its cause and stop it from continuing (**correction**) and what is owed to those harmed (**remedy**).
   - Remedy includes acknowledgment, repair, or restoration, and also compensation, substitute safeguards where literal repair is impossible, or comparable redress, as applicable. Fixing the cause does not replace remedy; remedy does not replace fixing the cause.
 - **Forum review** ([Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#1-purpose-role-and-scope))
-  - Ordinary disputes within already-authorized systems use the published [Stakeholder System Participation](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) challenge path first.
+  - Ordinary disputes within already-authorized systems use the published [Stakeholder System Participation](z_subcore_definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) challenge path first.
   - If that path remains contested, is missing or captured, or cannot grant relief, route the dispute by primary stake through supervised forums.
   - Those forums support evidence, lawful transfer, and timely windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
 
 ### 6. Principles, Definitions, and Rights
 
-Sections **6 through 11** make up the Constitution's **constitutional owner register**. This register says which chapter or adopted corpus is responsible for each subject and what it produces. Each numbered chapter and subcore file also opens with a binding sentence naming what it owns. Other parts of the Constitution may point readers to that owner, but they must not quietly rewrite what it owns or move its responsibility elsewhere. The rule is explained in [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+Sections **6 through 11** make up the Constitution's **constitutional owner register**. This register says which chapter or adopted corpus is responsible for each subject and what it produces. Each numbered chapter and subcore file also opens with a binding sentence naming what it owns. Other parts of the Constitution may point readers to that owner, but they must not quietly rewrite what it owns or move its responsibility elsewhere. The rule is explained in [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 
 Each summary below states what the chapter owns and what it produces.
 
@@ -151,8 +151,8 @@ Chapter Three (*Foundational Definitions*) owns and produces the following:
 
 - **What it owns:**
   - the canonical definition stack: Oversight, Participation, Accountability, Continuity, and Integrative bands;
-  - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
-  - [Corpus](definitions/corpus_and_authority.md#defi13-corpus); and
+  - [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
+  - [Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus); and
   - related boundary rules.
 - **What it produces:** Precise constitutional vocabulary for interpretation, audit, and adjudication. It is the **definition stack**, not the Rights Floor — binding Rights Floors live in Chapter Four (*Foundational Rights*). Chapter Three's subcore holds the rules behind the dictionary: Subcore 3-A, 3-B, and 3-C below.
 
@@ -209,15 +209,15 @@ This section summarizes the requirements for System Charters, Institutional Char
 **[Chapter Five — System and Institutional Charters](core_05.000_charters.md#chapter-five-system-and-institutional-charters)**
 
 - **What it owns:** The requirements for publishing a System Charter or Institutional Charter:
-  - which systems and institutions of Class L or higher must publish a [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (Class P may publish one voluntarily);
-  - the minimum a System Charter or Institutional Charter must state, including the [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) and [Charter Pointers](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to the published binding stakeholder-choice rules;
+  - which systems and institutions of Class L or higher must publish a [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (Class P may publish one voluntarily);
+  - the minimum a System Charter or Institutional Charter must state, including the [Charter Role Map](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) and [Charter Pointers](z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to the published binding stakeholder-choice rules;
   - how a System Charter or Institutional Charter is amended and reviewed so that its chartered scope does not change silently; and
   - what a System Charter or Institutional Charter cannot do: set class, define the boundary, replace certification, carry decision rules, or grant authority.
 - **What it produces:** A published, versioned statement of scope and seat placement that [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), certification, Standing Records, and forums can test behavior against.
 
 **[Chapter Six — Functional independence and separation of duties](core_06.000_functional_independence_separation_of_duties.md)**
 
-- **What it owns:** The cross-process requirement that every [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act) assign four functions separately:
+- **What it owns:** The cross-process requirement that every [Materially Binding Act](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) assign four functions separately:
   - initiation;
   - verification or authorization;
   - official record custody; and
@@ -225,8 +225,8 @@ This section summarizes the requirements for System Charters, Institutional Char
 
   It also governs:
 
-  - the universal minimum contents of each [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - independence from the actor's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line);
+  - the universal minimum contents of each [Materially Binding Act Record](z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
+  - independence from the actor's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line);
   - published placement and substitutes;
   - proportionate merged hosting and emergency bounds; and
   - attributable handoffs and wrong-seat routing.
@@ -244,7 +244,7 @@ Each **Materially Binding Act** must observe these same-act safeguards:
 - The initiating seat must not verify or authorize its own act.
 - The verify-or-authorize seat must not hold official record custody for the act.
 - The verify-or-authorize seat must not review a challenge to the act.
-- The verify-or-authorize and challenge-review seats must be outside the initiating seat's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
+- The verify-or-authorize and challenge-review seats must be outside the initiating seat's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): four-seat separation map</span></strong></summary>
@@ -394,7 +394,7 @@ Each step below states what the chapter owns and what it produces, filling in th
   - Before a system that materially affects sentients is certified or relied on at scale, evidence must be gathered and reviewed under forum supervision.
   - The review must cover:
     - whether the system respects survival essentials;
-    - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource allocation and dependency stewardship — including [Proportionate Cross-System Support](definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support) where shared-infrastructure reliance is materially at issue;
+    - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource allocation and dependency stewardship — including [Proportionate Cross-System Support](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support) where shared-infrastructure reliance is materially at issue;
     - safety;
     - participation; and
     - other constitutional floors.
@@ -450,21 +450,21 @@ Each step below states what the chapter owns and what it produces, filling in th
   - how forum cases are opened and kept;
   - how matters transfer or consolidate; and
   - how anti-self-judging rules prevent captured forums from being the sole final home.
-- **What it produces:** **Standing findings** that may open or update Standing Records, plus lawful routing toward remedy and [timely resolution](definitions/accountability_and_redress.md#defa-s123-timely-resolution). Forums supervise the pipeline; they do not replace Chapter Ten (*Standing Assessment*) standing measurement.
+- **What it produces:** **Standing findings** that may open or update Standing Records, plus lawful routing toward remedy and [timely resolution](z_subcore_definitions/accountability_and_redress.md#defa-s123-timely-resolution). Forums supervise the pipeline; they do not replace Chapter Ten (*Standing Assessment*) standing measurement.
 
 **[Chapter Sixteen — Forum families, escalation, timely resolution, and support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)**
 
 - **What it owns:** Who the forums are and how a matter keeps moving once a forum has it.
   - the forum families and their shared standards;
   - escalation and questions for ruling;
-  - how interim protection, including a narrow [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) on a named sentient's pathway, is routed, reviewed, and kept distinct from findings and standing locks;
+  - how interim protection, including a narrow [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) on a named sentient's pathway, is routed, reviewed, and kept distinct from findings and standing locks;
   - how windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) prevent matters from remaining unresolved until remedy no longer matters; and
   - how evidence and the sentients taking part are supported before, during, and after review.
 - **What it produces:** Forum families able to hear each class of matter, and resolution within the time that keeps remedy meaningful.
 
 **[Chapter Eighteen — Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement)**
 
-- **What it owns:** Who carries out a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) from the standing pipeline, a forum, or a certification process, within what time, and what stops it from being dodged, delayed, or quietly dropped.
+- **What it owns:** Who carries out a [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) from the standing pipeline, a forum, or a certification process, within what time, and what stops it from being dodged, delayed, or quietly dropped.
 - **What it produces:** Binding orders carried out in practice. It adds no new kind of consequence; it governs how the consequences set in [Chapter Ten — Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment) through [Chapter Sixteen — Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) are carried out.
 
 **[Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)**
@@ -489,8 +489,8 @@ Each summary below states what the chapter owns and what it produces.
 
 **[Chapter Nineteen — Constitutional contract, legitimacy, and stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)**
 
-- **What it owns:** The [**Constitutional Contract Layer**](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) — who may govern, by what legitimacy mechanism, under what scope and durable terms, and what stewardship character must be maintained.
-- **What it produces:** Authorization and legitimacy requirements distinct from [**Stakeholder System Participation**](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) in already-authorized systems. These are rules for governing authority itself, not just for participation inside it.
+- **What it owns:** The [**Constitutional Contract Layer**](z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) — who may govern, by what legitimacy mechanism, under what scope and durable terms, and what stewardship character must be maintained.
+- **What it produces:** Authorization and legitimacy requirements distinct from [**Stakeholder System Participation**](z_subcore_definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) in already-authorized systems. These are rules for governing authority itself, not just for participation inside it.
 
 **[Chapter Twenty — Non-regression](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)**
 
@@ -523,9 +523,9 @@ Beyond the core chapters, four adopted corpora complete the [constitutional owne
 - **[corpus_institutions](corpus_institutions.md)** — institutional formation, governance, oversight, proportionality, and dissolution discipline.
 - **[corpus_forum](corpus_forum.md)** — forum operations: panel formation, recusal, review lanes, routing detail, and forensic support.
 
-When an adopter validly incorporates them under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these files bind as implementation text within the adoption scope. Sentient Constitution meaning still controls — they **implement, not narrow**, the chapters above. Edition pinning, custody chains, and the no-silent-drift rule keep adopted text traceable to what was actually ratified. The canonical list and boundary rules live in [Corpus](definitions/corpus_and_authority.md#defi13-corpus).
+When an adopter validly incorporates them under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these files bind as implementation text within the adoption scope. Sentient Constitution meaning still controls — they **implement, not narrow**, the chapters above. Edition pinning, custody chains, and the no-silent-drift rule keep adopted text traceable to what was actually ratified. The canonical list and boundary rules live in [Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus).
 
-Between the chapters and the adopted corpora sits the [**subcore**](definitions/corpus_and_authority.md#subcore): the files that hold the full detail of guarantees and procedure that must be the same for every adopter. Each belongs to one chapter, binds as that chapter does, and changes only by amendment under [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity). The chapter states each guarantee in plain words; its subcore file gives the full rule. Cites show which layer they point to: a cite that begins "Chapter Ten (*Standing Assessment*)" points to fixed guarantee text, one that begins "Subcore 8-E" points to standardized detail, and the two have the same force. Chapter Three's definitions are cited by the defined term.
+Between the chapters and the adopted corpora sits the [**subcore**](z_subcore_definitions/corpus_and_authority.md#subcore): the files that hold the full detail of guarantees and procedure that must be the same for every adopter. Each belongs to one chapter, binds as that chapter does, and changes only by amendment under [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity). The chapter states each guarantee in plain words; its subcore file gives the full rule. Cites show which layer they point to: a cite that begins "Chapter Ten (*Standing Assessment*)" points to fixed guarantee text, one that begins "Subcore 8-E" points to standardized detail, and the two have the same force. Chapter Three's definitions are cited by the defined term.
 
 Principles, definitions, rights, process pipelines, governance, amendment rules, the subcore, and incorporated implementation must be read together to preserve the Constitution's protective purpose.
 

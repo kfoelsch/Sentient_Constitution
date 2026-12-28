@@ -12,11 +12,11 @@
   - من [المادة XV-A](../../../../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*هيكل عدم الاستحواذ*) إلى [المادة XV-C](../../../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*العزل لسبب وإعادة التحقق*)؛
   - من [المادة XVI-A](../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*حدود الاتصال والتأثير والضغط*) إلى [المادة XVI-D](../../../../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*الأصوات الأصيلة والتأثير بوساطة النظام*)؛ و
   - [النواة الفرعية 4-B](../../../../subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*محفزات النزاهة والإنفاذ*).
-- مكوّن المجموعة: [هيكل الحوكمة واللامركزية والتركز](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- مكوّن المجموعة: [هيكل الحوكمة واللامركزية والتركز](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - يُقرأ مع:
-  - [الطرف ذو المصلحة](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
-  - [الاستقلال](../../../../definitions/governance_architecture.md#independence)، و
-  - [الدور الأساسي](../../../../definitions/governance_architecture.md#defa-s35-primary-role).
+  - [الطرف ذو المصلحة](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)،
+  - [الاستقلال](../../../../z_subcore_definitions/governance_architecture.md#independence)، و
+  - [الدور الأساسي](../../../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role).
 - الطبقة: ينطبق ضمن كل من **طبقة العقد الدستوري (CCL)** و**مشاركة أصحاب المصلحة في النظام (SSP)** بموجب [الديباجة §3.2](../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -34,7 +34,7 @@
   - **يعتمد على:** [المصلحة المادية](../../../../core_00.000_preamble.md#material-stake)، التي تتناسب معها متطلبات الجهة المشمولة.
 <a id="covered-body-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — لاختبار ما إذا كان قد تم تحديد كل هيئة تمارس سلطة القرار أو الفصل أو التفسير على الآخرين وإخضاعها للحدود الدنيا لعدم الاستحواذ ومقاومة التأثير المطبقة على الجهات المشمولة.
+  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — لاختبار ما إذا كان قد تم تحديد كل هيئة تمارس سلطة القرار أو الفصل أو التفسير على الآخرين وإخضاعها للحدود الدنيا لعدم الاستحواذ ومقاومة التأثير المطبقة على الجهات المشمولة.
 
     **التقييم الأساسي:** قيّم ما إذا كان:
     1. قد تم تحديد كل هيئة تقرر للآخرين أو تفصل أو تفسر على أنها مشمولة، بصرف النظر عن اسمها أو شكلها القانوني؛ و

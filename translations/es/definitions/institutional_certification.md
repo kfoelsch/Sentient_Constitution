@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/institutional_certification.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/institutional_certification.md)
 
 # Institutional Certification
 

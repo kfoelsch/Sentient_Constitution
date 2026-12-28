@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "cs4_inspectable_action_log.schema.json",
   "title": "CS-19.305 §10 inspectable attributable action log",
-  "description": "Machine-checkable form of the CS-19.305 §10 five-element set. Same schema for human and AI stewards. Binding home: corpus_systems/cs_19.305_critical_system_stewardship.md#10-inspectable-attributable-action. This file is a validating schema, not a standing record. Timestamps against Chapter Sixteen §5 / Article XXX-C tier clocks are required when a numeric bound applies.",
+  "description": "Machine-checkable form of the CS-19.305 §10 five-element set. Same schema for human and AI stewards. Binding home: z_corpus_systems/cs_19.305_critical_system_stewardship.md#10-inspectable-attributable-action. This file is a validating schema, not a standing record. Timestamps against Chapter Sixteen §5 / Article XXX-C tier clocks are required when a numeric bound applies.",
   "type": "object",
   "additionalProperties": false,
   "required": [

@@ -51,7 +51,7 @@ The [sizing page](MINIMUM_VIABLE_ADOPTER.md#61-profile-1--operations-guide-crew)
 
 | Section | Words | Why |
 |---|---|---|
-| [Domain-Specific Materiality](../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | 2,250 | The nine questions, with what counts and what does not |
+| [Domain-Specific Materiality](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | 2,250 | The nine questions, with what counts and what does not |
 | [Chapter Five §§3.3–3.4](../../core_05.000_charters.md#33-what-class-p-is) | 540 | What the smallest class ("Class P") is, and what ends it |
 | [Chapter Twenty-Three §5](../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) | 470 | What adopting means, and what not adopting means |
 
@@ -138,7 +138,7 @@ Whoever takes the fitness screen in step 3 also reads its [instructions](../../e
    Who approved it, and in what role:
    ```
 
-   These are the first four items of the [full log standard](../../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action). The fifth concerns official Standing Records, which your group cannot create.
+   These are the first four items of the [full log standard](../../z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action). The fifth concerns official Standing Records, which your group cannot create.
 2. **Agree on three refusals.** Nobody accepts a reward for hiding a problem, skips the log to meet a deadline, or breaks the rules because someone offers to take the blame. This covers people and AI assistants alike.
 3. **Take the fitness screen.** Everyone who acts for the group answers it separately. It asks whether this Constitution is worth using. Anyone who answers "yes" or "mixed" can write a declaration about **their own** conduct. Several declarations together are still not adoption. Keep the answers with your own records.
 4. **Answer every complaint in writing.** Where you can, have someone who did not make the decision reply.
@@ -199,7 +199,7 @@ Whoever takes the fitness screen in step 3 also reads its [instructions](../../e
 
 Leave this guide when either of these happens:
 
-- **One of the nine answers becomes "yes."** Your group is then at least [Class L](../../subcore_08.010_system_classification.md#4-finding-the-system-class), whatever its size. The Constitution calls for a published charter: a plain statement of what you do, what you do not do, who is affected, and who holds each job. Its full name is a [System Charter](../../definitions/systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter), depending on what you run.
+- **One of the nine answers becomes "yes."** Your group is then at least [Class L](../../subcore_08.010_system_classification.md#4-finding-the-system-class), whatever its size. The Constitution calls for a published charter: a plain statement of what you do, what you do not do, who is affected, and who holds each job. Its full name is a [System Charter](../../z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](../../z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter), depending on what you run.
 - **You want to say you comply with the Constitution.** That claim also calls for a charter, even if every answer is "no" ([Chapter Five §3.4](../../core_05.000_charters.md#34-class-p-optional-charters-and-when-they-become-required)).
 
 **What to do next:**

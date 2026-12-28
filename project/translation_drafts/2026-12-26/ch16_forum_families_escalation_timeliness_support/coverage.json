@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_16.000_forum_families_escalation_timeliness_support.md",
-  "source_file_sha256": "c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2",
+  "source_file_sha256": "05cf437f3efea7b395cace84b8f58f179a6879409d7e3336797876742e1ca1a4",
   "comparison_source": {
     "note": "Scoped citation-title reconciliations were checked against the historical source and current text. Changed operative headings retain their original pins for review. The current whole file has not been re-signed."
   },
@@ -966,7 +966,7 @@
     "3.6": {
       "source_title": "3.6 Constitutional Forums",
       "source_anchor": "36-constitutional-forums",
-      "source_section_sha256": "ccc3663eafce32205b751908e960043913fa7f9a944616b8a74f0f1a2e5f8b43",
+      "source_section_sha256": "b6a5fbee181e23eea32d51e4ea7bd5986ed2052bbc75ec88e72aef92c653575d",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1069,7 +1069,7 @@
     "3.7": {
       "source_title": "3.7 Provisional Implementation Operational Law",
       "source_anchor": "37-provisional-implementation-operational-law",
-      "source_section_sha256": "1583bb8f75f957f144e1c8816b8f13508e3316679c857ed73c4f452b922c032e",
+      "source_section_sha256": "5bb72fe4a3d1ecc6e86e2eb50d09e3e45c0c01d980aa135a1558ccf0e843723a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1172,7 +1172,7 @@
     "4": {
       "source_title": "4. Escalation and Questions for Ruling",
       "source_anchor": "4-escalation-and-questions-for-ruling",
-      "source_section_sha256": "c5cf3d1c913947c63602fe3fadf1b2c01011a68fc9afdb35a8fb9df4823819b6",
+      "source_section_sha256": "5b6ff7b974ae8b7c9839196071fe67adb2428bd208cc115dedc1a180ee2e8cdd",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -1275,7 +1275,7 @@
     "ways-a-matter-moves-between-forums": {
       "source_title": "Ways a Matter Moves Between Forums",
       "source_anchor": "ways-a-matter-moves-between-forums",
-      "source_section_sha256": "30835f378a50d3a3adefec75de180f2aea6249197616a954cfc322e33aa7c78b",
+      "source_section_sha256": "3ef1ade946204f1dc84524a9e1b9164cc1e1a9b7b19f3e1d71ac489c41778ccc",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1584,7 +1584,7 @@
     "sending-questions-to-constitutional-forums-for-ruling": {
       "source_title": "Sending Questions to **Constitutional** Forums for Ruling",
       "source_anchor": "sending-questions-to-constitutional-forums-for-ruling",
-      "source_section_sha256": "62f8c73b0c420881bf135268caf168b47be09654cc973a955822905c94d1d554",
+      "source_section_sha256": "c19b01d10b8a94564abf0cfa71a0e33f25440d1c0fa851f665cf6a9d3a2000c6",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1790,7 +1790,7 @@
     "interim-protection": {
       "source_title": "Interim Protection",
       "source_anchor": "interim-protection",
-      "source_section_sha256": "857ce1ec419e78995087833222c4e634360348e95b7ba4bdeb8cba164a5b1a4d",
+      "source_section_sha256": "acb07265e4dea2f6fa5d15db17d73ce2f3671082298f44b9b41caa7dda0d97c1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2411,7 +2411,7 @@
     "5": {
       "source_title": "5. Timely Resolution, Materiality Tiers, and Anti-Delay Discipline",
       "source_anchor": "5-timely-resolution-materiality-tiers-and-anti-delay-discipline",
-      "source_section_sha256": "90efd7161f136bc262092196e158235a14e43d4e3525dc1768a09ba32ef5ba53",
+      "source_section_sha256": "6ae29839b63779b33680d77f3c8b433ec80f5397c5abc265190ae5aa75bfd346",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2722,7 +2722,7 @@
     "5.3": {
       "source_title": "5.3 Windows for Particular Steps",
       "source_anchor": "53-windows-for-particular-steps",
-      "source_section_sha256": "3e2b364afcc77b8dbbb49474913b95732c66c4081bf547bb27864ac078dc8dd4",
+      "source_section_sha256": "9af07ef992cadbd00a8e508bb9653d12674d65e574a25114ffc7a777f87c2167",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2929,7 +2929,7 @@
     "6": {
       "source_title": "6. Emergency Measures and Continuation Burden",
       "source_anchor": "6-emergency-measures-and-continuation-burden",
-      "source_section_sha256": "949b14b98c619c10a93c2cee1fc3c8c1ad318fafce0fb687e9b58f38bbeff6a4",
+      "source_section_sha256": "2d8c576f894c88f479c7622d7d998f83b17864979cc4e633fbaa551ed2ffdffa",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3445,7 +3445,7 @@
     "7.2": {
       "source_title": "7.2 Capacity",
       "source_anchor": "72-capacity",
-      "source_section_sha256": "7adff203803971e4bf9f201dd6c622be01da6dec9f6634d9a6d2b47aecadb5b4",
+      "source_section_sha256": "f3f5603cb13adc50ee9aa85dcf889c43fedbc6bb86281e597521bcff9ef7a0ae",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3755,7 +3755,7 @@
     "7.5": {
       "source_title": "7.5 What an Institutional Emergency Also Unlocks",
       "source_anchor": "75-what-an-institutional-emergency-also-unlocks",
-      "source_section_sha256": "af6224436af0fa9d86244e626310492bdf9aa8fd84ed0821ed1f7c0b4f83f65c",
+      "source_section_sha256": "48417eaaf5267169c0a0be2c6e2747538be3ddc2cc3cc89d43454e8263b6f828",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3961,7 +3961,7 @@
     "8": {
       "source_title": "8. Forum Support Before, during, and After Review — Oversight Architecture",
       "source_anchor": "8-forum-support-before-during-and-after-review--oversight-architecture",
-      "source_section_sha256": "5e9a3bba45dd52b661263f62b284a32315427b2f2f66687998b2a31beaa088eb",
+      "source_section_sha256": "71d8c67527127a5f687d3554844e49ef688a3560a50b013b829a94aa71f75703",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

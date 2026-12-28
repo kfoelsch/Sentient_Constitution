@@ -77,12 +77,12 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [재결 및 분쟁 해결](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [절차적 공정성](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [시의적절한 해결](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [회복적 사법](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [재결 및 분쟁 해결](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [절차적 공정성](../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) · [O](../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) · [M](../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [시의적절한 해결](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [회복적 사법](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
 - [감사가능성](definitions/transparency_and_audit.md#감사-가능성) · [O](definitions/transparency_and_audit.md#감사-가능성) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [이의제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [이의제기 가능성](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
 - [투명성](definitions/transparency_and_audit.md#투명) · [O](definitions/transparency_and_audit.md#투명) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 
 </details>
@@ -106,7 +106,7 @@ flowchart TB
 - 이의를 제기할 수 있을 것;
 - 실제로 이용할 수 있을 것.
 
-헌법적 의미의 재결과 분쟁 해결은 **제5장**의 [*재결 및 분쟁 해결*](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional)과 [*시의적절한 해결*](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)로 정의되며, 이들은 [*책임성, 이의제기 가능성, 재결 및 분쟁 해결, 집단적 책임성 실패 및 불가항력*](definitions/apex_accountability_leg.md#accountability) 묶음의 구성원입니다.
+헌법적 의미의 재결과 분쟁 해결은 **제5장**의 [*재결 및 분쟁 해결*](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional)과 [*시의적절한 해결*](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional)로 정의되며, 이들은 [*책임성, 이의제기 가능성, 재결 및 분쟁 해결, 집단적 책임성 실패 및 불가항력*](definitions/apex_accountability_leg.md#accountability) 묶음의 구성원입니다.
 
 *인접 조항:*
 
@@ -174,9 +174,9 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [회복적 사법](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
-- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
-- [이의제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [회복적 사법](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
+- [비례성](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [이의제기 가능성](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -214,11 +214,11 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [시의적절한 해결](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [재결 및 분쟁 해결](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [시의적절한 해결](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [재결 및 분쟁 해결](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
 - [헌법적 효율성](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 - [회피 가능한 부담](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [해결 경로의 포획](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [해결 경로의 포획](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [중요도](definitions/materiality_and_scrutiny.md#실질성-인정) · [O](definitions/materiality_and_scrutiny.md#실질성-인정) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
@@ -241,7 +241,7 @@ flowchart TB
   - 초과 기간 검토; 및
   - 지연 방지 규율.
   
-  수치화된 단계별 기본 기간과 단계표: [CF-11.3.1 목표 기간 및 시간 기준선](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md). 분야별 설명 사례: [제9~12장 적용 사례](../../core_10.005_application_vignettes.md#chapters-ten-thirteen-application-vignettes).
+  수치화된 단계별 기본 기간과 단계표: [CF-11.3.1 목표 기간 및 시간 기준선](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md). 분야별 설명 사례: [제9~12장 적용 사례](../../core_10.005_application_vignettes.md#chapters-ten-thirteen-application-vignettes).
 - **비상사태 이후 이의제기 복구:** 동일한 등급별 외부 한계가 비상 상황 억제 후 통지와 이의제기 가능성을 복구하는 기본 시한이며, [**제15장 §6.1 비상 조치와 지속 부담**](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden)에 따릅니다. 해당 시한을 넘어 계속하려면 그 절에서 문서화된 필요성 입증이 필요합니다. 이 조항은 더 느린 비상 시계를 만들지 않습니다.
 
 ### 제27조: 헌법의 진화와 고착 방지
@@ -277,7 +277,7 @@ flowchart TB
 
 - [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 - [투명성](definitions/transparency_and_audit.md#투명) · [O](definitions/transparency_and_audit.md#투명) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [이해관계자](../../definitions/collective_choice_and_association.md#stakeholder) · [O](../../definitions/collective_choice_and_association.md#stakeholder) · [M](../../definitions/collective_choice_and_association.md#stakeholder-a) · [A](../../definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../definitions/collective_choice_and_association.md#stakeholder-c)
+- [이해관계자](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) · [O](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) · [M](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-a) · [A](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-a) · [C](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-c)
 
 </details>
 
@@ -307,7 +307,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
 - [투명성](definitions/transparency_and_audit.md#투명) · [O](definitions/transparency_and_audit.md#투명) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [이의제기 가능성](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [이의제기 가능성](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
 - [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
 </details>
@@ -374,10 +374,10 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
 - [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [비례성](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 - [웰빙](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [증거 보존](definitions/transparency_and_audit.md#증거-보존) · [O](definitions/transparency_and_audit.md#증거-보존) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [필요성](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [필요성](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -453,8 +453,8 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
 - [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [필요성](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [필요성](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [비례성](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -533,10 +533,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
-- [보호되는 신고(내부고발)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
-- [필요성](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [실질적 공정성](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [O](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [M](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [A](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional-a) · [C](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional-c)
+- [보호되는 신고(내부고발)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [O](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing) · [M](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [필요성](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [비례성](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -558,7 +558,7 @@ flowchart TB
 - **필수 보호조치:** 과도기 범위의 박탈 또는 유인 프로그램은 다음을 충족해야 합니다.
   - 입증 가능한 **필요성**과 **비례성**을 갖춘 [**최소 제한·기간 한정·검토 가능한 제약 원칙**](core_01_b_interaction_interpretation.md#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle);
   - 신속한 통지, 명시된 이유 및 실제 이용 가능한 이의제기 경로; 그리고
-  - **제6-C조**와 **제5-B조** 및 [실질적 공정성](../../definitions/community_and_fairness.md#substantive-fairness-constitutional)에 따른 **차별적**, **구실을 위한** 또는 **선별적** 집행 방지.
+  - **제6-C조**와 **제5-B조** 및 [실질적 공정성](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional)에 따른 **차별적**, **구실을 위한** 또는 **선별적** 집행 방지.
 - **제한 효과 규칙:** 주된 효과가 시정, 원상회복, 보존 또는 장래의 보호를 넘는 박탈이나 제한은 **제20-B조**(*제한 기준선*)를 발동합니다.
 - **파괴적 처분 기준선:** 과도기는 피해를 막기 위해 재산을 격리하거나 보유할 수 있습니다. 그러나 영구히 빼앗거나 파괴하거나 지성체의 경제적 이해관계를 없애려면 훨씬 높은 기준을 충족해야 합니다. 다음이 필요합니다.
   - 더 강한 문서화된 이유;

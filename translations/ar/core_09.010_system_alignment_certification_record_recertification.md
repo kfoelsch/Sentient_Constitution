@@ -27,7 +27,7 @@ SHA-256 للمصدر: 514660246137f474b92cc37a717a64e0dd4f4890aca64cc95a0176b92c
 
 - أعلى: [الجزء A §1](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role)؛ الجزء A §§2–5؛ [الجزء B §6](core_09.005_system_alignment_certification_record_process.md#6-forum-process) و[§7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes)؛ [الفصل الثامن §2 شرط المقاعد الأربعة](core_07_functional_independence_segregation_of_duties.md#2-four-seat-constitutional-requirement)؛ [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad)؛ و[المقصدان الدستوريان](core_00_preamble.md#two-constitutional-aims).
 - أسفل: [§8](#8-system-certification-record) إلى [§11](#11-relationship-to-standing)؛ [الفصل الحادي عشر](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)؛ و[الفصل الخامس عشر](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction).
-- يُقرأ مع [CF-15.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*عمليات التوجيه والنقل والأسئلة للفصل فيها والمعاملة التمثيلية*) و[CF-15.425](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*ضمانات النزاهة ومكافحة الاستحواذ ومنع الفصل الذاتي*).
+- يُقرأ مع [CF-15.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*عمليات التوجيه والنقل والأسئلة للفصل فيها والمعاملة التمثيلية*) و[CF-15.425](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*ضمانات النزاهة ومكافحة الاستحواذ ومنع الفصل الذاتي*).
 
 </details>
 
@@ -67,7 +67,7 @@ SHA-256 للمصدر: 514660246137f474b92cc37a717a64e0dd4f4890aca64cc95a0176b92c
 
 يحدد السجل نظامًا بعينه والقرار المتعلق به: هل اعتُمد النظام، وبأي شروط، في إصدار النظام ونطاقه، بناءً على تصنيفه والأدلة عند إجراء المراجعة. وكل جولة تصديق لاحقة قرار جديد وسجل جديد ([§9 إعادة التصديق وإعادة الفتح](#9-recertification-and-reopening)). ويبين السجل أثر النظام المادي، وإصدار النظام، والمشغّل أو القائم على رعايته، والنطاق، وأنواع البيانات، والفترة التي يغطيها. ويشمل إصدار النظام مكوناته واعتماداته المادية، مثل نظام أعلى أو مكون مورّد، واعتماد الكائنات الواعية عليه؛ وقد تؤدي التغييرات المادية في أي منها إلى إعادة فتح المراجعة.
 
-وللسجل إصداراته الخاصة. وتصحيح سجل مكتمل يضيف إصدارًا جديدًا من السجل نفسه ولا يغيّر إصدار النظام أو ينشئ سجل تصديق جديدًا؛ إذ يظل الإصدار الذي جرى الاعتماد عليه محفوظًا وموسومًا بأنه مصحح ([سلامة السجل](../../definitions/accountability_and_redress.md#record-integrity)). وتبدأ فترة السجل عند فتحه في الخطوة الأولى من [الجزء B §6.2 التسلسل الإشرافي](core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence)، وتنتهي عند إدخال النتيجة وخطة التشغيل واكتمالهما ([§8.1.8](#818-outcome-and-reliance-limits) و[§8.1.9](#819-operating-plan)).
+وللسجل إصداراته الخاصة. وتصحيح سجل مكتمل يضيف إصدارًا جديدًا من السجل نفسه ولا يغيّر إصدار النظام أو ينشئ سجل تصديق جديدًا؛ إذ يظل الإصدار الذي جرى الاعتماد عليه محفوظًا وموسومًا بأنه مصحح ([سلامة السجل](../../z_subcore_definitions/accountability_and_redress.md#record-integrity)). وتبدأ فترة السجل عند فتحه في الخطوة الأولى من [الجزء B §6.2 التسلسل الإشرافي](core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence)، وتنتهي عند إدخال النتيجة وخطة التشغيل واكتمالهما ([§8.1.8](#818-outcome-and-reliance-limits) و[§8.1.9](#819-operating-plan)).
 
 يستوفي السجل أيضًا قواعد [السجل الموثق لفعل ملزم ماديًا](../../core_05.035_band_accountability.md#materially-binding-act-record) و[الفصل الثامن §8 سجلات الأفعال وعمليات التسليم القابلة للإسناد](core_07_functional_independence_segregation_of_duties.md#8-act-records-and-attributable-handoffs)، ويمكن أن يتضمن تلك المواد أو يحيل إليها مع بيان منشئ كل إحالة والحفاظ على تاريخ الإصدارات؛ ولا يلزم سجل موازٍ. ويتولى **مقعد السجل** فتح السجل وإدخاله وتعديله وحفظه ونشره ([الجزء B §6.1.1 المقاعد الأربعة في جولة التصديق](core_09.005_system_alignment_certification_record_process.md#611-four-seats-in-a-certification)). ويجوز للمشغّل أو الراعي أو مقدم الطلب تقديم أدلة وطلب تغيير، لا إدخال السجل أو تغييره؛ وتُسجل الطلبات سواء نُفذت أم لا. وأثناء فتح السجل، يكون كل تعديل إصدارًا جديدًا يبين ما تغير. وبعد اكتماله لا تعدّل مدخلاته في موضعها: يُسجل التصحيح أو الاستنتاج اللاحق في إصدار جديد، وتضاف أدلة التشغيل كمدخلات مرتبطة، أما الجولة الجديدة فتفتح سجلًا جديدًا مرتبطًا بالمكتمل. ولا يجمد الطعن السجل أو يمحوه؛ يظل قابلًا للفحص، وتبقى إصداراته السابقة محفوظة، وتظهر حالة الطعن فيه. وتتناسب صرامة الحفظ وسجل الإصدارات مع فئة النظام وأثره، ولا تزيل أي فئة وجوب الإسناد أو تاريخ الإصدارات أو حظر تعديل سجل مكتمل في موضعه.
 
@@ -95,7 +95,7 @@ SHA-256 للمصدر: 514660246137f474b92cc37a717a64e0dd4f4890aca64cc95a0176b92c
 
 ##### 8.1.3 سجل أنواع بيانات النظام
 
-يحدد السجل [سجل أنواع بيانات النظام](../../core_05.040_band_continuity.md#system-data-types-record)، أو محتواه المطلوب بموجب CS-6.305 وCS-6.310، الصادر أو المتحقق منه في [الجزء A §3.4 تقييم أنواع البيانات ومعالجتها](core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)، ويبين: أنواع البيانات ذات الأهمية المادية؛ مسوّغ تصنيف البيانات الملتبسة أو متعددة الأنواع؛ ضوابط الفصل والربط بين المجالات؛ حالة المعالجة والاحتفاظ ودورة الحياة وضمان البنية التحتية؛ قدرة الإسناد اللازمة لدعم [الفعل القابل للإسناد](../../definitions/accountability_and_redress.md#attributable-action) و[نزاهة الإسناد](../../definitions/accountability_and_redress.md#attribution-integrity)؛ وآخر إعادة تقييم مجدولة لأنواع البيانات وتاريخها أو معرّف دورتها ووتيرتها المتناسبة مع فئة النظام وأثره وأي إعادة تصنيف مادي. كما يبين قيود الإفصاح أو الوصول إلى التدقيق ومقابلها العام حيث تلزم قواعد CS-6.305 وCS-6.310 بذلك. وإذا انطبق خط أساس النوع O، يوضح كيف يغطي [إفصاح خط أساس الرقابة العامة](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) النطاق المعتمد: حقول صك النظام المعتمدة، واستنتاجات الحدود، وفجوات التغطية أو شروط التصديق.
+يحدد السجل [سجل أنواع بيانات النظام](../../core_05.040_band_continuity.md#system-data-types-record)، أو محتواه المطلوب بموجب CS-6.305 وCS-6.310، الصادر أو المتحقق منه في [الجزء A §3.4 تقييم أنواع البيانات ومعالجتها](core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)، ويبين: أنواع البيانات ذات الأهمية المادية؛ مسوّغ تصنيف البيانات الملتبسة أو متعددة الأنواع؛ ضوابط الفصل والربط بين المجالات؛ حالة المعالجة والاحتفاظ ودورة الحياة وضمان البنية التحتية؛ قدرة الإسناد اللازمة لدعم [الفعل القابل للإسناد](../../z_subcore_definitions/accountability_and_redress.md#attributable-action) و[نزاهة الإسناد](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity)؛ وآخر إعادة تقييم مجدولة لأنواع البيانات وتاريخها أو معرّف دورتها ووتيرتها المتناسبة مع فئة النظام وأثره وأي إعادة تصنيف مادي. كما يبين قيود الإفصاح أو الوصول إلى التدقيق ومقابلها العام حيث تلزم قواعد CS-6.305 وCS-6.310 بذلك. وإذا انطبق خط أساس النوع O، يوضح كيف يغطي [إفصاح خط أساس الرقابة العامة](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) النطاق المعتمد: حقول صك النظام المعتمدة، واستنتاجات الحدود، وفجوات التغطية أو شروط التصديق.
 
 <a id="814-rights-floor-and-domain-findings"></a>
 
@@ -165,7 +165,7 @@ SHA-256 للمصدر: 514660246137f474b92cc37a717a64e0dd4f4890aca64cc95a0176b92c
 
 *بعبارات بسيطة: لا يؤدي السجل غرضه إلا إذا أمكن للكائنات الواعية قراءته والتحقق منه. ويضع هذا القسم متطلبات محددة للشفافية وقابلية التدقيق على سجل تصديق النظام نفسه. ولا ينقل اختصاص [المادة XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) ولا يحل محلها أو محل أنماط التدقيق الأخرى.*
 
-يطبق هذا القسم [الشفافية](definitions/transparency_and_audit.md#transparency) و[قابلية التدقيق](definitions/transparency_and_audit.md#auditability) على سجل تصديق النظام. وهما جانبا إمكان الوصول وإعادة البناء في [سلامة السجل](../../definitions/accountability_and_redress.md#record-integrity). وتظل مواضع التعريفات واختصاصات المالك في [سجل المالكين الدستوري](core_00_preamble.md#4-principles-definitions-and-rights) و[تسلسل السلطات والهرمية الداخلية](definitions/corpus_and_authority.md#owner-non-relocation). وبموجب الرباعية الدستورية:
+يطبق هذا القسم [الشفافية](definitions/transparency_and_audit.md#transparency) و[قابلية التدقيق](definitions/transparency_and_audit.md#auditability) على سجل تصديق النظام. وهما جانبا إمكان الوصول وإعادة البناء في [سلامة السجل](../../z_subcore_definitions/accountability_and_redress.md#record-integrity). وتظل مواضع التعريفات واختصاصات المالك في [سجل المالكين الدستوري](core_00_preamble.md#4-principles-definitions-and-rights) و[تسلسل السلطات والهرمية الداخلية](definitions/corpus_and_authority.md#owner-non-relocation). وبموجب الرباعية الدستورية:
 
 **قابلية التدقيق** — يجب أن تتمكن الكائنات الواعية من إعادة بناء السجل والتحقق منه:
 
@@ -248,7 +248,7 @@ SHA-256 للمصدر: 514660246137f474b92cc37a717a64e0dd4f4890aca64cc95a0176b92c
   - اختلال التصنيف.
 - **صك النظام وحوكمة المشغّل:**
   - تعديل [صك النظام](../../core_05.040_band_continuity.md#system-charter)، أو عدم تطابق الصك والسلوك، أو تشغيل مادي خارج النطاق المحدد في الصك، أو تأخر المراجعة الدورية المقررة للصك؛
-  - مخالفة حوكمة مؤسسة تضم محفظتها [النظام](../../definitions/efficiency_capacity_dependency.md#portfolio)، وفق تعريف [الفصل العاشر §9.6 إعادة فتح أنظمة المؤسسة](core_10.000_institutional_alignment_certification.md#96-reopening-the-institutions-systems). ولا تؤدي إلى إعادة الفتح إلا إذا كانت مادية.
+  - مخالفة حوكمة مؤسسة تضم محفظتها [النظام](../../z_subcore_definitions/efficiency_capacity_dependency.md#portfolio)، وفق تعريف [الفصل العاشر §9.6 إعادة فتح أنظمة المؤسسة](core_10.000_institutional_alignment_certification.md#96-reopening-the-institutions-systems). ولا تؤدي إلى إعادة الفتح إلا إذا كانت مادية.
 - **اختلال التقييم:** اختلال أو عيب وارد في سجل تصديق النظام بموجب أي تقييم من تقييمات الجزء A التي تنطبق، من [§2 تقييم فئة النظام](core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) إلى [§5 تقييمات أرضية الحقوق والمجالات](core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)، بما في ذلك عيوب تقييم المخاطر أو الإفصاح عنها وفق [§3.2 عوامل النطاق والمخاطر المنظومية](core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors).
 
 **أهمية إعادة الفتح.** تحمي إعادة الفتح بسبب اختلال المواءمة أو نمو الاعتماد أو طعن موثوق مقصد **الاستمرارية** في [المقصدين الدستوريين](core_00_preamble.md#two-constitutional-aims). ويكتسب ذلك أهمية حين تتحكم الأنظمة المشتركة في الإمداد المستدام بضروريات البقاء أو الوصول التعليمي أو مسارات بناء القدرات أو الاعتماد الجدير بالثقة أو السلامة. ولا يجوز أن يحل تصديق متقادم محل الامتثال الحالي لأرضية الحقوق.
@@ -269,12 +269,12 @@ Source SHA-256: 514660246137f474b92cc37a717a64e0dd4f4890aca64cc95a0176b92ce28ec1
 
 يكون التصديق بإحدى حالتين. ولكل حالة فاصلها الخاص لإعادة التصديق، ويُذكر في سجل تصديق النظام بموجب [§8.1 الحد الأدنى لمحتويات السجل](#81-minimum-record-contents):
 
-- **[التصديق المؤقت](../../definitions/system_certification.md#provisional-certification)** هو حالة:
+- **[التصديق المؤقت](../../z_subcore_definitions/system_certification.md#provisional-certification)** هو حالة:
   - التصديق الأول للنظام، بما في ذلك النظام المنشور حديثاً؛ و
   - النظام الذي صُدّق عليه بعد إخفاق إعادة التصديق، أو بعد مراجعة أُعيد فتحها أو مراجعة جديدة وجدت اختلالاً في المواءمة.
 
   يسري التصديق المؤقت بفاصل مؤقت أقصر من فاصل التصديق الكامل للفئة النظامية نفسها. وتُذكر قيود الاعتماد على النظام في سجل تصديق النظام.
-- **[التصديق الكامل](../../definitions/system_certification.md#full-certification)** لا يُمنح إلا عند إعادة تصديق نظام يحمل تصديقاً مؤقتاً، ولا يُمنح إلا إذا تحققت الشروط الثلاثة كلها:
+- **[التصديق الكامل](../../z_subcore_definitions/system_certification.md#full-certification)** لا يُمنح إلا عند إعادة تصديق نظام يحمل تصديقاً مؤقتاً، ولا يُمنح إلا إذا تحققت الشروط الثلاثة كلها:
   1. أن يكون النظام قد أكمل العدد المطلوب من عمليات إعادة التصديق المؤقتة المتتالية الخالية من الاختلال؛ عملية واحدة على الأقل، وعدد أكبر للفئات النظامية الأعلى، وفق ما تحدده الوثيقة المعتمدة؛
   2. ألا يكون هناك اختلال قائم في المواءمة: فلا يُظهر سجل تصديق النظام اختلالاً مفتوحاً أو عيباً لم يُعالج أو فحصاً متأخراً أو اختبار تراجع فاشلاً؛ و
   3. ألا يشير أي مؤشر رصد إلى اختلال وشيك في المواءمة: فلا تُظهر محفزات الرصد ومقاييس الاتجاه المذكورة في السجل تجاوز عتبة أو اتجاهاً نحوها.
@@ -328,7 +328,7 @@ Source SHA-256: 514660246137f474b92cc37a717a64e0dd4f4890aca64cc95a0176b92ce28ec1
 إذا كان اختلال المواءمة ناشئاً عن التصميم:
 
 - يبقى عدّ عمليات إعادة التصديق الخالية من الاختلال عند الصفر إلى أن يُنفذ التصميم الجديد ويُتحقق منه؛
-- يتحقق من التصميم الجديد المنتدى الذي حدد السبب، أو المنتدى التالي المكلف بموجب [الجزء ب §6.2 تسلسل الإشراف](core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence)، خلال [هدف الاستلام المطابق](../../definitions/timing_and_urgency.md#tier-window)، ويجوز له إجراء ذلك عند أول إعادة تصديق مؤقتة؛
+- يتحقق من التصميم الجديد المنتدى الذي حدد السبب، أو المنتدى التالي المكلف بموجب [الجزء ب §6.2 تسلسل الإشراف](core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence)، خلال [هدف الاستلام المطابق](../../z_subcore_definitions/timing_and_urgency.md#tier-window)، ويجوز له إجراء ذلك عند أول إعادة تصديق مؤقتة؛
 - لا تُحتسب **نتيجة تقييم مكوّن** (جزء مكوّن واحد من جولة التصديق، وفق تعريف [الجزء ب §6.1 إشراف المنتدى وأدوار المكوّنات](core_09.005_system_alignment_certification_record_process.md#61-forum-supervision-and-component-roles)) أُجريت قبل التحقق من التصميم الجديد ضمن العدد المطلوب، مهما كانت نتيجتها خالية من الاختلال؛ و
 - لا يفي تغيير طريقة تشغيل النظام بهذه الخطوة.
 
@@ -400,7 +400,7 @@ Source SHA-256: 514660246137f474b92cc37a717a64e0dd4f4890aca64cc95a0176b92ce28ec1
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [قابلية الطعن](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [قابلية الطعن](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -410,7 +410,7 @@ Source SHA-256: 514660246137f474b92cc37a717a64e0dd4f4890aca64cc95a0176b92ce28ec1
 
 تندرج هذه المادة ضمن المرحلة الفرعية **VIa** من المرحلة السادسة (التشغيل)، مع [§9 إعادة التصديق وإعادة الفتح](#9-recertification-and-reopening). وهي تبين كيفية طعن الأطراف المتأثرة في سجل تصديق النظام. ويُفتح مسار الطعن المنشور في السجل عند نشر النتيجة، كما توضح [§10.1 متى يُفتح المسار](#101-when-the-path-opens).
 
-وبموجب [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad)، تُفعّل [قابلية الطعن](../../definitions/accountability_and_redress.md#contestability) **المساءلة** وتبقي **المشاركة** مفتوحة في مسارات الطعن. وتُفعّل مهل الطعن بموجب [المادة XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*أرضية الحل في الوقت المناسب ومكافحة التأخير*) **حسن التوقيت**.
+وبموجب [الرباعية الدستورية](core_00_preamble.md#constitutional-tetrad)، تُفعّل [قابلية الطعن](../../z_subcore_definitions/accountability_and_redress.md#contestability) **المساءلة** وتبقي **المشاركة** مفتوحة في مسارات الطعن. وتُفعّل مهل الطعن بموجب [المادة XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*أرضية الحل في الوقت المناسب ومكافحة التأخير*) **حسن التوقيت**.
 
 يجب أن تتاح للأطراف المتأثرة وسائل حقيقية للطعن في سجل تصديق النظام:
 

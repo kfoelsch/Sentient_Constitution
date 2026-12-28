@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ตามรอย</span></strong></summary>
 
 - อ่านคู่กับ: [ขีดความสามารถในการผลิต](../../../core_05.040_band_continuity.md#productive-capacity-constitutional) [ประสิทธิภาพทางรัฐธรรมนูญ](../../../core_05.040_band_continuity.md#constitutional-efficiency) และ [ภาระที่หลีกเลี่ยงได้](../../../core_05.040_band_continuity.md#avoidable-burden) — หลักประกันทางรัฐธรรมนูญสำหรับการตามรอยรางวัลที่ชอบธรรมภายใต้ [บทที่หนึ่ง §11.1.3 การบริหารอย่างรับผิดชอบและการใช้โดยผู้ดำเนิน](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application); ในที่ที่ผู้กล่าวอ้างให้เหตุผลแก่การกีดกันด้วยผลได้ขีดความสามารถหรือประสิทธิภาพ ข้อกล่าวอ้างเหล่านั้นต้องยังตามรอยไปถึงผลลัพธ์ได้ภายใต้ [§11.1.5 วินัยข้อกล่าวอ้างผลลัพธ์ทางรัฐธรรมนูญ](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline)
-- สำหรับนวัตกรรมที่มีผลกระทบทางรัฐธรรมนูญโดยตรง ประโยชน์สาธารณะอาจถูกประเมินด้วย [หน่วยเทียบอายุขัย (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) เป็นการวัดหนึ่งของขนาดการมีส่วนช่วยภายใต้บทที่แปด
+- สำหรับนวัตกรรมที่มีผลกระทบทางรัฐธรรมนูญโดยตรง ประโยชน์สาธารณะอาจถูกประเมินด้วย [หน่วยเทียบอายุขัย (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) เป็นการวัดหนึ่งของขนาดการมีส่วนช่วยภายใต้บทที่แปด
 
 </details>
 
@@ -30,8 +30,8 @@
       - ทบทวนได้; และ
       - มีเหตุผล
     - การระบุผู้สร้างไม่ใช่การกีดกัน; เครดิตและประวัติแหล่งอาจคงอยู่หลังการกีดกันใดสิ้นสุด
-    - ใช้บังคับในที่ที่โครงสร้างรางวัลอาจกระทบ [ความผาสุก](../../../core_05.040_band_continuity.md#wellbeing) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) หรือ [พลังกระทำการที่มีความหมาย](../../../definitions/agency_consent_expression.md#meaningful-agency)
-  - **พึ่งพา:** [ความจำเป็น](../../../definitions/harm_and_proportionality.md#necessity) [สัดส่วน](../../../definitions/harm_and_proportionality.md#proportionality) และ [การล็อกเชิงระบบ](../../../core_05.040_band_continuity.md#systemic-lock-in) — ขอบเขตก่อรูป การกีดกันใดต้องมีเหตุผลจากความจำเป็นและสัดส่วน และการควบคุมการใช้ต้องไม่แข็งเป็น:
+    - ใช้บังคับในที่ที่โครงสร้างรางวัลอาจกระทบ [ความผาสุก](../../../core_05.040_band_continuity.md#wellbeing) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) หรือ [พลังกระทำการที่มีความหมาย](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)
+  - **พึ่งพา:** [ความจำเป็น](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) [สัดส่วน](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) และ [การล็อกเชิงระบบ](../../../core_05.040_band_continuity.md#systemic-lock-in) — ขอบเขตก่อรูป การกีดกันใดต้องมีเหตุผลจากความจำเป็นและสัดส่วน และการควบคุมการใช้ต้องไม่แข็งเป็น:
     - ความขาดแคลนถาวร;
     - การล็อกเชิงระบบ; หรือ
     - การกดการซ่อม การทำงานร่วมกันได้ การเรียนรู้ งานความปลอดภัย การเปิดเผยที่เป็นจริง หรือการทดลองปลายทาง
@@ -49,7 +49,7 @@
     **การประเมินหลัก:** ประเมินข้อกล่าวอ้างรางวัลนวัตกรรมตามลำดับนี้:
     1. **ระบุการมีส่วนช่วยจริง:** ประเมินภาระการพัฒนา ความเพียงพอของการเปิดเผย และประโยชน์สาธารณะ รางวัลต้องการการมีส่วนช่วยจริงและการเปิดเผยพอสำหรับการเข้าใจอิสระ การตรวจ และการนำไปใช้ภายหลัง — อยู่ภายใต้ขีดจำกัดชั่วคราวที่มีเหตุผลเท่านั้น
     2. **แยกการระบุผู้สร้างจากการกีดกัน:** ผู้กล่าวอ้างอาจเก็บเครดิต แหล่งกำเนิด และการรับรู้หลังระยะกีดกันใดสิ้นสุด ผลประโยชน์เหล่านี้โดยตัวเองไม่ให้เหตุผลแก่การควบคุมการซ่อม การใช้ซ้ำ ความเข้ากันได้ การวิจัย การศึกษา การย้าย หรือการนำไปใช้เพื่อประโยชน์สาธารณะ
-    3. **ทดสอบความจำเป็นและสัดส่วน:** ถามว่าการกีดกันจำเป็นเลยหรือไม่ ถามว่าประโยชน์สาธารณะเดียวกันหรือมากกว่าจะมาผ่านเครื่องมือรางวัลที่จำกัดน้อยกว่าได้หรือไม่ การกีดกันใดต้องแคบ มีขอบเวลา และทบทวนได้ภายใต้ [ความจำเป็น](../../../definitions/harm_and_proportionality.md#necessity) และ [สัดส่วน](../../../definitions/harm_and_proportionality.md#proportionality)
+    3. **ทดสอบความจำเป็นและสัดส่วน:** ถามว่าการกีดกันจำเป็นเลยหรือไม่ ถามว่าประโยชน์สาธารณะเดียวกันหรือมากกว่าจะมาผ่านเครื่องมือรางวัลที่จำกัดน้อยกว่าได้หรือไม่ การกีดกันใดต้องแคบ มีขอบเวลา และทบทวนได้ภายใต้ [ความจำเป็น](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) และ [สัดส่วน](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)
     4. **ปรับตามบริบท:** ปรับการวิเคราะห์ตาม:
        - ชั้นของระบบ;
        - [การพึ่งพา](../../../core_05.040_band_continuity.md#dependency);
@@ -128,7 +128,7 @@
 - การตรวจจับความไม่สอดคล้อง: [บทที่หนึ่ง §11.3 การตรวจจับความไม่สอดคล้อง](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection)
 - การแก้เชิงรุกและการยกระดับการยึดครอง: [บทที่หนึ่ง §11.4 การแก้ความไม่สอดคล้องและการตอบการยึดครอง](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response)
 - องค์ประกอบกลุ่ม: [ความสอดคล้องของสิ่งจูงใจ ความครบถ้วนของตัวแทนวัด และการชำระที่มีเงื่อนไข](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- อ่านคู่กับ: [*สถาปัตยกรรมการปกครอง การกำกับดูแล การพึ่งพา การกระจายอำนาจ ความกระจุก โครงสร้างตลาด และความครบถ้วนของเส้นทางออก*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) ในที่ที่การพึ่งพา ความกระจุก สิ่งจูงใจของรูปแบบการปกครอง หรือการวิเคราะห์คุณภาพทางออกถูกพาดพิงเป็นสาระ; [บทที่ห้า *ข้อเรียกร้องที่มีเงื่อนไข ตลาดสัญญาเหตุการณ์ เกมแห่งโอกาส และข้อได้เปรียบวงใน*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) ในที่ที่โครงสร้างที่มีเงื่อนไขถูกพาดพิงเป็นสาระ; การยึดครองระบบ ความคลาดของตัวแทนวัด ความจริง (ข้อจำกัดทางรัฐธรรมนูญ) ความครบถ้วนของความรู้ และพลังกระทำการที่มีความหมาย
+- อ่านคู่กับ: [*สถาปัตยกรรมการปกครอง การกำกับดูแล การพึ่งพา การกระจายอำนาจ ความกระจุก โครงสร้างตลาด และความครบถ้วนของเส้นทางออก*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) ในที่ที่การพึ่งพา ความกระจุก สิ่งจูงใจของรูปแบบการปกครอง หรือการวิเคราะห์คุณภาพทางออกถูกพาดพิงเป็นสาระ; [บทที่ห้า *ข้อเรียกร้องที่มีเงื่อนไข ตลาดสัญญาเหตุการณ์ เกมแห่งโอกาส และข้อได้เปรียบวงใน*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) ในที่ที่โครงสร้างที่มีเงื่อนไขถูกพาดพิงเป็นสาระ; การยึดครองระบบ ความคลาดของตัวแทนวัด ความจริง (ข้อจำกัดทางรัฐธรรมนูญ) ความครบถ้วนของความรู้ และพลังกระทำการที่มีความหมาย
 
 </details>
 
@@ -156,10 +156,10 @@
     - [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk);
     - [ภัย](../../../core_05.035_band_accountability.md#harm); และ
-    - [พลังกระทำการที่มีความหมาย](../../../definitions/agency_consent_expression.md#meaningful-agency)
+    - [พลังกระทำการที่มีความหมาย](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)
 
     เมื่อหัวข้อลูกที่เฉพาะกว่าภายใต้กลุ่มนี้อยู่ในเดิมพันเป็นสาระ ให้ตามเส้นทางการประเมินของลูกนั้น
-  - **การวัดรอง:** [ความผาสุก](../../../core_05.040_band_continuity.md#wellbeing) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) และ [พลังกระทำการที่มีความหมาย](../../../definitions/agency_consent_expression.md#meaningful-agency) — การวัดร่วมที่อาจทำให้ความสอดคล้องพ่ายแม้เมื่อเป้าตามชื่อดูถูกสนอง
+  - **การวัดรอง:** [ความผาสุก](../../../core_05.040_band_continuity.md#wellbeing) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) และ [พลังกระทำการที่มีความหมาย](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — การวัดร่วมที่อาจทำให้ความสอดคล้องพ่ายแม้เมื่อเป้าตามชื่อดูถูกสนอง
 
     **การประเมินรอง:** เมื่อตรวจการวัดหลัก ถามว่าการวัดร่วมเหล่านี้ยังแสดงความไม่สอดคล้องแม้เมื่อคะแนนทางการดูดี รวม [การยึดครองระบบ](../../../core_05.040_band_continuity.md#system-capture) (โครงสร้างควบคุมที่กระจุกหรือถูกบังซึ่งทำให้การโต้แย้งหรือการกำกับดูแลพ่ายในที่ที่ถูกพาดพิงเป็นสาระ)
   - **การวัดลำดับสาม:** [ความคลาดของตัวแทนวัด](materiality_and_scrutiny.md#ความคลาดของตวแทนวด) — ในที่ที่เส้นทางรางวัล มาตรวัด หรือสัญญาณการปกครองทดแทนผลลัพธ์ทางรัฐธรรมนูญจริง
@@ -206,7 +206,7 @@
 
 - **มันคืออะไร**
   - **ในขอบเขต:** โครงสร้างสิ่งจูงใจที่กระทำต่อตัวกระทำการ ผู้ดำเนิน หรือองค์ประกอบส่วนประกอบ — เส้นทางรางวัล เป้า สัญญาณการปกครอง และโครงสร้างที่เทียบได้ซึ่งหล่อความประพฤติข้ามผลที่ล่าช้าและผลรวมอย่างคาดการณ์ได้
-  - **พึ่งพา:** [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) [ความไว้วางใจ](../../../core_05.040_band_continuity.md#trust) และ [พลังกระทำการที่มีความหมาย](../../../definitions/agency_consent_expression.md#meaningful-agency) — เป้าความสอดคล้องก่อรูป โครงสร้างสิ่งจูงใจต้องสอดคล้องกับขอบเหล่านี้และกับเสถียรภาพเชิงระบบที่เอื้อต่อ [ความไว้วางใจ](../../../core_05.040_band_continuity.md#trust) ที่มีเหตุผล
+  - **พึ่งพา:** [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) [ความไว้วางใจ](../../../core_05.040_band_continuity.md#trust) และ [พลังกระทำการที่มีความหมาย](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — เป้าความสอดคล้องก่อรูป โครงสร้างสิ่งจูงใจต้องสอดคล้องกับขอบเหล่านี้และกับเสถียรภาพเชิงระบบที่เอื้อต่อ [ความไว้วางใจ](../../../core_05.040_band_continuity.md#trust) ที่มีเหตุผล
   - **นอกขอบเขต:** การปรับรางวัลท้องถิ่นขอบฟ้าสั้นที่ไม่หล่อความประพฤติที่ล่าช้าหรือผลรวมต้านขอบความปลอดภัย ความจริง ความไว้วางใจ หรือพลังกระทำการที่มีความหมาย
   - **อ่านคู่กับ:** [ความคลาดของตัวแทนวัด](materiality_and_scrutiny.md#ความคลาดของตวแทนวด) ในที่ที่คะแนนหรือมาตรวัดอาจบังผลลัพธ์จริงต้านขอบเหล่านั้น — เป็นของชั้นลำดับสามของ [ความสอดคล้องของสิ่งจูงใจ](markets_incentives_innovation.md#ความสอดคลองของสงจงใจ)
 - **วิธีวัดและประเมิน**
@@ -231,7 +231,7 @@
 
 - ปลายทาง: หลักการ: [บทที่หนึ่ง §11.5 ข้อเรียกร้องที่มีเงื่อนไข เกมแห่งโอกาส และตลาดสัญญาเหตุการณ์](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)
 - องค์ประกอบกลุ่ม: [ความสอดคล้องของสิ่งจูงใจ ความครบถ้วนของตัวแทนวัด และการชำระที่มีเงื่อนไข](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- อ่านคู่กับ: [ความสอดคล้องของสิ่งจูงใจ](markets_incentives_innovation.md#ความสอดคลองของสงจงใจ); [ข้อเรียกร้องที่มีเงื่อนไข ตลาดสัญญาเหตุการณ์ เกมแห่งโอกาส และข้อได้เปรียบวงใน](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)
+- อ่านคู่กับ: [ความสอดคล้องของสิ่งจูงใจ](markets_incentives_innovation.md#ความสอดคลองของสงจงใจ); [ข้อเรียกร้องที่มีเงื่อนไข ตลาดสัญญาเหตุการณ์ เกมแห่งโอกาส และข้อได้เปรียบวงใน](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)
 
 </details>
 
@@ -240,7 +240,7 @@
 *พูดแบบตรง ๆ: การเดิมพัน ตลาดทำนาย และการจ่ายตามโอกาสต้องไม่ให้รางวัลภัยที่ผิดกฎหมาย อำนาจวงใน หรือการบิดการตัดสินใจสาธารณะหรือผู้รับมอบอำนาจ*
 
 - **มันคืออะไร**
-  - **ในขอบเขต:** โครงสร้าง [ข้อเรียกร้องที่มีเงื่อนไข](../../../definitions/markets_incentives_innovation.md#contingent-claim) รวมรูปแบบ [เกมแห่งโอกาส](../../../definitions/markets_incentives_innovation.md#game-of-chance) และ [ตลาดสัญญาเหตุการณ์](../../../definitions/markets_incentives_innovation.md#event-contract-market) ในที่ที่เกี่ยวข้องเป็นสาระ
+  - **ในขอบเขต:** โครงสร้าง [ข้อเรียกร้องที่มีเงื่อนไข](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) รวมรูปแบบ [เกมแห่งโอกาส](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) และ [ตลาดสัญญาเหตุการณ์](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) ในที่ที่เกี่ยวข้องเป็นสาระ
   - **นอกขอบเขต:**
     - สัญญาหรือการแลกเปลี่ยนหน้าที่คงที่ธรรมดาที่ไม่ใช่รูปแบบข้อเรียกร้องที่มีเงื่อนไข เกมแห่งโอกาส หรือสัญญาเหตุการณ์; หรือ
     - ราคาชำระหรืออัตราต่อรองในฐานะสัญญาณตลาดอย่างเดียว —
@@ -250,20 +250,20 @@
   - **การวัดหลัก:** [ตระกูลการวัดความรับผิดชอบ](apex_accountability_leg.md#accountability-measurement-family) — *โครงสร้างรางวัล อำนาจตลาด และการต้องตอบคำถามทำให้หน้าที่ยังจริงอยู่หรือไม่* ใช้ที่นี่เพื่อถามว่าการเดิมพัน ตลาดทำนาย และการจ่ายตามโอกาสหลีกเลี่ยงการให้รางวัลภัยที่ผิดกฎหมาย อำนาจวงใน หรือการบิดการตัดสินใจสาธารณะหรือผู้รับมอบอำนาจหรือไม่
 
     **การประเมินหลัก:** ระบบเช่นนั้นต้องสนอง [บทที่หนึ่ง §11.5](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets) รวม:
-    - ใช้ [ความจำเป็น](../../../definitions/harm_and_proportionality.md#necessity) และ [สัดส่วน](../../../definitions/harm_and_proportionality.md#proportionality) กับเหตุการณ์ฐานที่ผู้มีความรู้สึกอาจเดิมพันหรือชำระเทียบ;
+    - ใช้ [ความจำเป็น](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) และ [สัดส่วน](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) กับเหตุการณ์ฐานที่ผู้มีความรู้สึกอาจเดิมพันหรือชำระเทียบ;
     - คงการยุติผลลัพธ์ให้เป็นธรรมและอิสระ — ใช้มากกว่าหนึ่งแหล่งในที่ที่ใช้ได้ และคงเส้นทางข้อพิพาทเปิดต่อการโต้แย้ง;
     - จำกัดว่าตัวกระทำการใดจะรับความกระจุก คานงัด และการเปิดรับได้มากเพียงใด ปรับตามว่าผู้มีความรู้สึกและระบบที่กว้างกว่าเปราะเพียงใด;
     - ตรวจการใช้ผิดภายใต้เงื่อนไขการประสานและขนาดสูง; และ
     - ปฏิบัติต่อราคาและอัตราต่อรองเป็นสัญญาณตลาดเท่านั้น — ไม่ใช่โดยตัวเอง เป็นหลักฐานความจริงหรือการปฏิบัติตาม; ใช้มาตรฐานหลักฐานเดียวกับการตัดสินใจผลกระทบสูงอื่น
-  - **การวัดรอง:** [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) [การยึดครองเส้นทางการยุติ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) และ [ข้อได้เปรียบวงใน](../../../definitions/markets_incentives_innovation.md#insider-advantage) — ชั้นทับความครบถ้วนที่อาจทำให้ความสอดคล้องของการชำระที่มีเงื่อนไขพ่ายแม้เมื่อการควบคุมออกแบบของ §11.5 ดูถูกสนอง
+  - **การวัดรอง:** [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) [การยึดครองเส้นทางการยุติ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) และ [ข้อได้เปรียบวงใน](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — ชั้นทับความครบถ้วนที่อาจทำให้ความสอดคล้องของการชำระที่มีเงื่อนไขพ่ายแม้เมื่อการควบคุมออกแบบของ §11.5 ดูถูกสนอง
 
     **การประเมินรอง:** เมื่อตรวจการวัดหลัก ถามว่าชั้นทับเหล่านี้ยังแสดงความไม่สอดคล้อง:
     - [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) ของการบิดผลลัพธ์;
-    - [การยึดครองเส้นทางการยุติ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); หรือ
-    - [ข้อได้เปรียบวงใน](../../../definitions/markets_incentives_innovation.md#insider-advantage) หรือเส้นทางข้อมูลเอกสิทธิ์อื่น
+    - [การยึดครองเส้นทางการยุติ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); หรือ
+    - [ข้อได้เปรียบวงใน](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) หรือเส้นทางข้อมูลเอกสิทธิ์อื่น
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **สิ่งที่ต้องคงอยู่**
-  - **ความล้มเหลวหลัก:** โครงสร้างการชำระภายใน [ข้อเรียกร้องที่มีเงื่อนไข](../../../definitions/markets_incentives_innovation.md#contingent-claim) [เกมแห่งโอกาส](../../../definitions/markets_incentives_innovation.md#game-of-chance) หรือ [ตลาดสัญญาเหตุการณ์](../../../definitions/markets_incentives_innovation.md#event-contract-market) ที่ให้รางวัลอย่างคาดการณ์ได้แก่:
+  - **ความล้มเหลวหลัก:** โครงสร้างการชำระภายใน [ข้อเรียกร้องที่มีเงื่อนไข](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) [เกมแห่งโอกาส](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) หรือ [ตลาดสัญญาเหตุการณ์](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) ที่ให้รางวัลอย่างคาดการณ์ได้แก่:
     - ภัยที่ผิดกฎหมาย;
     - ข้อได้เปรียบทุจริตจากอำนาจที่ไม่เปิดเผยต่อสาธารณะ; หรือ
     - การบิดที่เป็นสาระของการตัดสินใจผู้รับมอบอำนาจหรือสาธารณะ

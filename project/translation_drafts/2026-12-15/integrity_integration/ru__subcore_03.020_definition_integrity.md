@@ -383,7 +383,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 Систему также могут признать не соответствующей более подробным операционным правилам совместного корпуса реализации. Для таких выводов именно совместный корпус предлагает стандартные профили (метки вида проблемы, §5.5) и объясняет их применение. См. CJS-3.105, библиотеку операционных кластеров (oDef).
 
-[CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
+[CJS-3.105](../../../../z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
 
 <a id="55-finding-profiles"></a>
 #### 5.5 Профили выводов

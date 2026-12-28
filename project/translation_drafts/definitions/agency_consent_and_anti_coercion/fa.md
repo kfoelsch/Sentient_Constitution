@@ -10,12 +10,12 @@
 **زمینه نیمه‌مستقل (تعریف‌های مؤلفه ممکن است بیرون از محدوده کاربرد مشترک نیز عمل کنند)**
 
 - **کاربرد مشترک:** هرگاه عاملیت معنادار، رضایت، رضایت جنسی یا اجبار و دستکاری مهم باشد.
-- **دامنه:** در صورت کاربرد مشترک، این مرجع مشارکت برای دو پرسش است. آیا موجودات حساس می‌توانند انتخاب آگاهانه و بدون اجبار کنند و رضایت واقعی در برابر اجبار چیست؟ این تعریف‌ها با تضمین فهم اصیل در انتخاب‌ها به جای بهره‌کشی از [وابستگی](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) یا طراحی فریبنده، از [آزادی (عاملیت محدود)](../../../../definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency) حفاظت می‌کنند.
+- **دامنه:** در صورت کاربرد مشترک، این مرجع مشارکت برای دو پرسش است. آیا موجودات حساس می‌توانند انتخاب آگاهانه و بدون اجبار کنند و رضایت واقعی در برابر اجبار چیست؟ این تعریف‌ها با تضمین فهم اصیل در انتخاب‌ها به جای بهره‌کشی از [وابستگی](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) یا طراحی فریبنده، از [آزادی (عاملیت محدود)](../../../../z_subcore_definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency) حفاظت می‌کنند.
 
 **اعضای گروه موضوعی.** این گروه شامل موارد زیر است:
-- [عاملیت معنادار](../../../../definitions/agency_consent_expression.md#defp-s14-meaningful-agency) — توان عملی انتخاب آگاهانه و بدون اجبار.
-- [رضایت](../../../../definitions/agency_consent_expression.md#defp-s12-consent) — توافق معتبر درباره تصمیم مشخص میان گزینه‌های متمایز و معنادار که عاملیت معنادار می‌خواهد.
-- [رضایت جنسی](../../../../definitions/agency_consent_expression.md#defp-s13-consent-sexual) — الزامات بیشتر برای تماس جنسی و صمیمیت.
-- [اجبار و دستکاری](../../../../definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) — رفتاری که داوطلبانه بودن واقعی را تضعیف می‌کند.
+- [عاملیت معنادار](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s14-meaningful-agency) — توان عملی انتخاب آگاهانه و بدون اجبار.
+- [رضایت](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent) — توافق معتبر درباره تصمیم مشخص میان گزینه‌های متمایز و معنادار که عاملیت معنادار می‌خواهد.
+- [رضایت جنسی](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual) — الزامات بیشتر برای تماس جنسی و صمیمیت.
+- [اجبار و دستکاری](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) — رفتاری که داوطلبانه بودن واقعی را تضعیف می‌کند.
 
 *سنجش‌ها (ارجاع به خانواده):* در خانواده سنجش مشارکت سنجیده می‌شود. سنجه‌های مشخص در تعریف‌های اعضای زیر آمده‌اند.

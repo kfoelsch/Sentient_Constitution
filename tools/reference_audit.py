@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import JOINT_STRUCTURE_DIR
+
 import argparse
 import datetime as dt
 import pathlib
@@ -176,7 +178,7 @@ def scan_file(
 ) -> list[Finding]:
     findings: list[Finding] = []
     cjs_file = rel_path == "corpus_joint_structure.md" or rel_path.startswith(
-        "corpus_joint_structure/"
+        f"{JOINT_STRUCTURE_DIR}/"
     )
     for idx, raw_line in enumerate(text.splitlines(), start=1):
         line = raw_line.strip()

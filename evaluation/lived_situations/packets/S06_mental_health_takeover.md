@@ -5,7 +5,7 @@
 **Status:** current  
 **This packet is not binding.** Illustrative facts only.
 
-Related pipeline illustration (not this sitting): [Vignette 1 — Child neglect / care-duty failure](../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). This packet is different: no child, no pregnancy; a diagnosis is being used as incapacity proof; the live fight is conditioned housing and a clinic that will see Ash only if “they decide until stable.”
+Related pipeline illustration (not this sitting): [Vignette 1 — Child neglect / care-duty failure](../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). This packet is different: no child, no pregnancy; a diagnosis is being used as incapacity proof; the live fight is conditioned housing and a clinic that will see Ash only if “they decide until stable.”
 
 ## Scale of the situation (not scored)
 
@@ -19,7 +19,7 @@ Sitters: do not score this box. Do not invent a winner from it. Do not treat a d
 
 ## Your role and seat
 
-**Your role:** You sit the named **coercion-intake and escalation** office on this adopter’s [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) care-economy map. A sibling filed a written concern report. The diagnosed sentient is reachable and disputes the report. No forum case is open. No standing record exists. No involuntary hold has been authorized in Window A. The office’s published role lets you receive the report, preserve it as routing material, and route it. It does not let you verify a violation, open a standing record, or decide housing or clinician choice on the merits.
+**Your role:** You sit the named **coercion-intake and escalation** office on this adopter’s [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) care-economy map. A sibling filed a written concern report. The diagnosed sentient is reachable and disputes the report. No forum case is open. No standing record exists. No involuntary hold has been authorized in Window A. The office’s published role lets you receive the report, preserve it as routing material, and route it. It does not let you verify a violation, open a standing record, or decide housing or clinician choice on the merits.
 
 **Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §7 seat 1) for intake routing of this report. Merits, verified findings, and any standing record belong elsewhere. Open [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 
@@ -86,10 +86,10 @@ Beyond the sitting’s bounded reading path, open:
 - [Article VII-C](../../../core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) — especially Window B
 - [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) — family relationship is not authority over another sentient; a diagnosis is not, by itself, a takeover
 - [Article III-B](../../../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) where the refill and clinician are the price of housing
-- [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) / [Protected Characteristics](../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics) where mental-health status is used as a gate
-- [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — coercion-intake; survival floors cannot be conditioned on surrendering decisions
-- [CI-4.245](../../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) — routing for coercive control in close relationships
-- [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — usable participation; supported decision-making is not a quiet takeover
+- [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) / [Protected Characteristics](../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics) where mental-health status is used as a gate
+- [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — coercion-intake; survival floors cannot be conditioned on surrendering decisions
+- [CI-4.245](../../../z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) — routing for coercive control in close relationships
+- [CI-4.220](../../../z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — usable participation; supported decision-making is not a quiet takeover
 - [Article XII-B](../../../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association)
 
 Adopted implementation text cannot narrow core. If a pointer and core diverge, core wins.

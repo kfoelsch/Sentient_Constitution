@@ -52,7 +52,7 @@
 - This file: purpose and role; final ACMD for Violation Axis slot 7–9; decision sequence; ACMD criteria; due-process safeguards; Chapters Twenty through Twenty-Two boundary. Named-pattern routing continues in [Subcore 14-A Anti-Constitutional Misconduct — Pattern Applications and Criteria Routing](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing).
 - Downstream: [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Trust Lock and standing-effect integration after final anti-constitutional-misconduct designation*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum routing and certification*); [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*governance legitimacy consequences*).
 - Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*change-path conduct may implicate criteria 1–4* (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*)).
-- Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+- Worked examples (they add no rule): [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 
 <br>
@@ -126,8 +126,8 @@ A violation can be serious in its own right and also attack the system of protec
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): those who attack the protections everyone depends on must answer for it;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): an anti-constitutional misconduct designation is narrow and carries extra safeguards against misuse;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): those who attack the protections everyone depends on must answer for it;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): an anti-constitutional misconduct designation is narrow and carries extra safeguards against misuse;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): the protections every sentient relies on are defended;
     - [Continuity](core_00.000_preamble.md#continuity): naming the gravest harm protects the constitutional order over time;
@@ -250,7 +250,7 @@ Steps 3 and 4 list the **section 7** parts in the order they are presented. Once
 - Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) for record, custody, and verification expectations tied to **criteria 1–4** (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*); [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*).
 </details>
 
-<strong><span style="color: #2563eb;">Definition:</span></strong> [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">Definition:</span></strong> [Necessity](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 
 *In plain terms: evaluators first accept the Chapter Ten (Standing Assessment) impact slot, then build one coherent picture of what happened: one episode, one sustained campaign, or another unified incident. They use six checks—intent, records, rollback, real-world blockage, forcible takeover, and practical nullification of remedies—to decide whether the anti-constitutional designation applies. A genuine drafting mistake that is fixed promptly may defeat designation in some change or record cases, but it does not excuse a real coup path. When only the rollback or real-world-blockage check is met, honest failure is not enough: the Standing Record must also show purpose, knowledge, reckless disregard, or a refusal to correct when correction was possible. Dissent, protest, journalism, and whistleblowing are not anti-constitutional misconduct. They may not split one scheme to game the anti-constitutional-misconduct designation.*
 
@@ -324,7 +324,7 @@ An honest, good-faith drafting mistake is not anti-constitutional misconduct if 
 
 #### 5.5 Dissent and Peaceful Protest Carve-Out
 
-Dissent, advocacy for amendment or replacement of authority by lawful means, peaceful protest, and [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) are not anti-constitutional misconduct. Nor are press and journalistic activity under [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+Dissent, advocacy for amendment or replacement of authority by lawful means, peaceful protest, and [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) are not anti-constitutional misconduct. Nor are press and journalistic activity under [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 - They satisfy no criterion — including **criterion 5** or **6** (*Insurrection or material forcible subversion* or *Operative nullification*) — through their message, intensity, popularity, or aim of changing who holds authority or what the Constitution says.
 - Selecting, withholding to protect a source, or publishing material from constitutional records in the course of journalism or protected reporting is not *material omission* or *custody manipulation* under **criterion 2** (*Knowing falsification or suppression*). That criterion reaches those who keep or alter constitutional custody and verification records, and falsifying a custody or verification record stays separable conduct.
@@ -382,8 +382,8 @@ Once it attaches:
 
 A final ACMD requires:
 
-- review under [highest scrutiny](definitions/materiality_and_scrutiny.md#highest-scrutiny);
-- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- review under [highest scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#highest-scrutiny);
+- [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation);
 - published remediation controls;
 - proportional sanctions or repair where confirmed; and
 - the matching Chapter Ten (*Standing Assessment*) standing consequences.
@@ -483,10 +483,10 @@ Chapter Ten (*Standing Assessment*) remains the owner of general remedy, lock de
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [Restorative Justice](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
-- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Redress and Remediation](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Restorative Justice](z_subcore_definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](z_subcore_definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
+- [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability) · [O](z_subcore_definitions/apex_accountability_leg.md#accountability) · [M](z_subcore_definitions/apex_accountability_leg.md#accountability-m) · [A](z_subcore_definitions/apex_accountability_leg.md#accountability-a) · [C](z_subcore_definitions/apex_accountability_leg.md#accountability-c)
+- [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -557,7 +557,7 @@ After final designation under **section 6** with **section 7** safeguards met:
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 **Previous file:** [Subcore 13-A — subcore_13.010_cross_adopter_checks_remedy_durability.md](subcore_13.010_cross_adopter_checks_remedy_durability.md)
 

@@ -7,9 +7,9 @@ Bản dịch dự thảo chưa được rà soát. Nguồn tiếng Anh `definiti
 - Chủ sở hữu chuẩn tắc: [Chương Bảy §3 Điều gì khiến một cơ quan độc lập](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*Xử lý thông tin và quyền riêng tư*).
 - Thành phần cụm: không có.
 - Đọc cùng:
-  - [Tiểu bộ luật 7-D](../../../../subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Văn phòng Thông tin Công chúng*),
-  - [Tiểu bộ luật 7-E](../../../../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Văn phòng Rủi ro Công chúng*), và
-  - [Tiểu bộ luật 7-F](../../../../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Văn phòng An toàn Công chúng*).
+  - [Tiểu bộ luật 7-D](../../../../z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*Văn phòng Thông tin Công chúng*),
+  - [Tiểu bộ luật 7-E](../../../../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*Văn phòng Rủi ro Công chúng*), và
+  - [Tiểu bộ luật 7-F](../../../../z_subcore_offices/subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*Văn phòng An toàn Công chúng*).
 
 </details>
 
@@ -30,7 +30,7 @@ Bản dịch dự thảo chưa được rà soát. Nguồn tiếng Anh `definiti
   - Quy tắc được nêu trong [Chương Bảy §3 Điều gì khiến một cơ quan độc lập](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Xử lý thông tin và quyền riêng tư*); mục này chỉ nêu ý nghĩa trong Chương Ba.
 <a id="one-way-statistics-rule-a"></a>
 - **Đo lường và đánh giá**
-  - **Thước đo chính:** [Nhóm đo lường giám sát](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Các chủ thể có tri giác có thể nhìn thấy, xác minh và tin cậy những gì hệ thống thể hiện không?*
+  - **Thước đo chính:** [Nhóm đo lường giám sát](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Các chủ thể có tri giác có thể nhìn thấy, xác minh và tin cậy những gì hệ thống thể hiện không?*
 
     **Đánh giá chính:** Đánh giá xem dữ liệu lưu giữ cho thống kê, nghiên cứu hoặc đo lường có được tách khỏi các quyết định về những chủ thể có tri giác mà dữ liệu nhận diện hay không, mọi lần chuyển giao có được ghi lại hay không, và hành động đối với một chủ thể có tri giác có dựa trên hồ sơ gốc thay vì bản sao thống kê hay không.
 <a id="one-way-statistics-rule-c"></a>

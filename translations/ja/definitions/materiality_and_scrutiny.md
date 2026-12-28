@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -114,7 +114,7 @@
 - **測定と評価の仕方**
   - **第一次の測定：** [監督の測定ファミリー](apex_oversight_leg.md#oversight-measurement-family) — *感知者は、システムが表すものを見、検証し、依拠できるか。* ここで問うのに用いよ： oversight depth and verification burden match the system's real stake, impact, dependency, and risk — not a self-assigned low class.
 
-**一次評価:** [マテリアリティ](../../../definitions/materiality_and_scrutiny.md#materiality) および [システム境界整合性](../../../core_05.040_band_continuity.md#system-boundary-integrity) を参照して、実装ルールに基づいて実際のクラスを使用します。システムの完全な効果がより強力な [監督](apex_oversight_leg.md#oversight-constitutional) またはガバナンスを必要とする場合、自己割り当てまたは非公式の下位クラスでは十分ではありません。 [第 9 章 §3 システム全体の認証評価](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)、[§4 関係する評価](../../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated)、および [§5 権利フロアとドメインの評価](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) に基づくシステム全体のレビューは、クラスごとにスケールされます。
+**一次評価:** [マテリアリティ](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) および [システム境界整合性](../../../core_05.040_band_continuity.md#system-boundary-integrity) を参照して、実装ルールに基づいて実際のクラスを使用します。システムの完全な効果がより強力な [監督](apex_oversight_leg.md#oversight-constitutional) またはガバナンスを必要とする場合、自己割り当てまたは非公式の下位クラスでは十分ではありません。 [第 9 章 §3 システム全体の認証評価](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)、[§4 関係する評価](../../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated)、および [§5 権利フロアとドメインの評価](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) に基づくシステム全体のレビューは、クラスごとにスケールされます。
     - **Class A**, **Class B**, and **Class C** — full depth, mandatory;
     - **Class L** — mandatory, but sized to the impact; and
     - **Class P** — encouraged while the system is validly **Class P**.
@@ -226,7 +226,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **所管：****第二条E**（*データ取扱いとネットワーク依存*）、**第九条**（*肖像、経験データ、公表権*）、**第十六条**（*監査、透明性、独立検証*）、[第十章§3.7 記録の保管と開示権限](../core_11_standing_assessment.md#5-record-custody-and-opening-authority)。
 <a id="domain-specific-materiality-information"></a>
 - **情報と真実：** *他者は安全、金銭、健康、権利、地位を決める際に、運営当事者の発言を真実として頼るか。*
-  - **重要となる場合：** 運営当事者が、発言、公表、評価、認証した内容を、情報源を知る者の範囲を越える他者が、上記の判断に際して真実として依拠すると予見できる場合。または他者が情報の発見・評価に使う[情報圏](../../../definitions/privacy_and_information.md#info-sphere)基盤（プラットフォーム、索引、評価システムなど）を運営する場合。
+  - **重要となる場合：** 運営当事者が、発言、公表、評価、認証した内容を、情報源を知る者の範囲を越える他者が、上記の判断に際して真実として依拠すると予見できる場合。または他者が情報の発見・評価に使う[情報圏](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)基盤（プラットフォーム、索引、評価システムなど）を運営する場合。
   - **重要でない場合：** 意見、芸術、個人的な体験談、それらとして提示された通信、および情報源を知る者同士の正確な共有。
   - **所管：**[真実（憲法上の制約）](truth_and_publication.md#真理憲法上の制約)、**第九条C**（*真実に即した公表と高影響公表の制限*）、**第十三条C**（*偽りの信頼と誤解を招く依拠の禁止*）、**第十五条**（*情報圏の健全性*）。
 - **評価：** 各領域の回答と理由を記録する。名称、規模、法的形式ではなく、実際の活動、決定、保管物、影響を見る。実際に同じ権力中心が指揮する運営当事者はまとめて数え、すでに逼迫した共有の河川、市場、ネットワークに各運営当事者が加える意味のある負荷も数える。影響を受ける人が脆弱または依存状態なら線を下げる。不可逆の害は、信頼できる因果経路があれば足りる。通常の地域活動は線の下と推定するが、運営当事者は短い理由を書面で示す。本文は数値を定めず、採用された数値は目安にとどまり、判定を置き換えない。
@@ -313,7 +313,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - ダウンストリーム: 原則: [第 9 章 §3 システム全体の認証評価](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (9.000 §3) から [§5 権利フロアおよびドメインの評価](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)。 [2.1.交渉不可能な制約: 安全性と真実](../core_01_a_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**安全性** / **真実** 劣化パス)。
-- あわせて読む： [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [システム的実質性](../../../core_03.000_definitions_home.md#accountability-band), [リスク](../../../core_05.040_band_continuity.md#risk), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [認識的誠実性](truth_and_publication.md#認識的誠実性), and [意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- あわせて読む： [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [システム的実質性](../../../core_03.000_definitions_home.md#accountability-band), [リスク](../../../core_05.040_band_continuity.md#risk), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [認識的誠実性](truth_and_publication.md#認識的誠実性), and [意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -325,7 +325,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **範囲内：** A non-trivial drop in how well a protected constitutional condition holds, covering:
     - [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint);
     - [認識的誠実性](truth_and_publication.md#認識的誠実性); or
-    - [意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **範囲外：** Trivial dips in operational metrics or system throughput, planned maintenance, or temporary blips that do not meaningfully reduce safety, epistemic integrity, or meaningful agency.
 <a id="material-degradation-a"></a>
 - **測定と評価の仕方**
@@ -338,7 +338,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <a id="material-degradation-c"></a>
 - **成り立たねばならないこと**
   - **第一次の失敗：** material degradation not treated as material under [実質性の判定](materiality_and_scrutiny.md#実質性の判定).
-  - **第二次の失敗：** keeping proxy indicators looking stable while [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [認識的誠実性](truth_and_publication.md#認識的誠実性), or [意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **第二次の失敗：** keeping proxy indicators looking stable while [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [認識的誠実性](truth_and_publication.md#認識的誠実性), or [意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

@@ -37,7 +37,7 @@ If a body that actually runs the systems in your life adopted this Constitution:
 
 **Capital formation is a named activity, not a loophole.**
 - **Today:** “Investor” is either a villain class or an untouchable class.
-- **With this Constitution:** Capital formation and investment sit inside [Business Creation](../../../definitions/collective_choice_and_association.md#defp-s22-business-creation). Shutting comparable ventures out of capital markets, infrastructure, or legal recognition while incumbents keep them is a failure.
+- **With this Constitution:** Capital formation and investment sit inside [Business Creation](../../../z_subcore_definitions/collective_choice_and_association.md#defp-s22-business-creation). Shutting comparable ventures out of capital markets, infrastructure, or legal recognition while incumbents keep them is a failure.
 
 **A gift does not cancel harm.**
 - **Today:** A company you put money into puts extra rules on the AI so the product looks careful, while the founders still take the bonus and can still say “ship it anyway.” After the tool hurts customers or workers, the company announces a donation, posts a write-up about safety, or points to the last funding round — and the harm is treated as closed.
@@ -67,7 +67,7 @@ See: [Chapter Two §11.2](../../../core_02.010_values_principles_continuity_aim.
 - **Today:** Any floor is “anti-investor.”
 - **With this Constitution:** Survival access cannot be made to depend on premium purchase. Voluntary markets may still operate above that floor.
 
-See: [CI-8.210 §4](../../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md).
+See: [CI-8.210 §4](../../../z_corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md).
 
 ## What you might reasonably object to
 

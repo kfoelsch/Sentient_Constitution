@@ -12,16 +12,16 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - पूर्वाधार: [अनुच्छेद XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity); [अनुच्छेद XXXIII-E](../../../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization).
 - मूळ अधिकार: स्वीकार संक्रमण द्वाराचे निकष.
 - सोबत वाचा:
-  - [स्वीकार संक्रमण द्वार](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [लेखापरीक्षणक्षमता](../../../../definitions/transparency_and_audit.md#defo11-auditability), [आक्षेपक्षमता](../../../../definitions/accountability_and_redress.md#defa-s17-contestability).
-  - [वर्गीकरणानुसार शासन](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [पूर्ववत करण्याची क्षमता](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [स्वीकार संक्रमण द्वार](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [लेखापरीक्षणक्षमता](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [आक्षेपक्षमता](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - [वर्गीकरणानुसार शासन](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [पूर्ववत करण्याची क्षमता](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">अंमलबजावणी (गैर-कार्यकारी)</span></strong></summary>
 
-- [स्वीकार संक्रमण संविधान आणि स्थलांतर शासन](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [स्वीकार संक्रमण शासन आणि संस्थात्मक उत्क्रांती](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+- [स्वीकार संक्रमण संविधान आणि स्थलांतर शासन](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [स्वीकार संक्रमण शासन आणि संस्थात्मक उत्क्रांती](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
 
 </details>
 <br>
@@ -32,7 +32,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 - **हे काय आहे**
   - **व्याप्तीत:**
-    - **समावेश:** पुढे जाण्याच्या किंवा विस्ताराच्या मोजता येणाऱ्या अटी टप्प्यापूर्वी प्रकाशित कराव्यात. {0} उघडण्यापूर्वी पडताळलेल्या पुराव्यांनी पूर्तता दाखवावी. प्रत्येक निकषात माप, मर्यादा, जबाबदार आणि स्वतंत्र पडताळणीकर्ता असतो. [स्वीकार संक्रमण द्वार](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+    - **समावेश:** पुढे जाण्याच्या किंवा विस्ताराच्या मोजता येणाऱ्या अटी टप्प्यापूर्वी प्रकाशित कराव्यात. {0} उघडण्यापूर्वी पडताळलेल्या पुराव्यांनी पूर्तता दाखवावी. प्रत्येक निकषात माप, मर्यादा, जबाबदार आणि स्वतंत्र पडताळणीकर्ता असतो. [स्वीकार संक्रमण द्वार](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
     - **नियम:** निकष महत्त्वानुसार जुळवावेत. अत्यावश्यक सेवांचे व जगण्यासाठीच्या प्रवेशाचे सातत्य, देखरेख, लेखापरीक्षण व आक्षेपाची तयारी, पूर्ववत करणे व पर्यायांची व्यवहार्यता आणि {1} अंतर्गत हक्कांच्या किमान स्तराची प्राप्ती व अंमलबजावणी तयारीचे टप्पे समाविष्ट करावेत.
   - **व्याप्तीबाहेर:**
     - मोजता न येणारी उद्दिष्टे किंवा आकांक्षा
@@ -42,11 +42,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-criteria-a"></a>
 
 - **मापन आणि मूल्यांकन**
-  - **मुख्य माप:** [देखरेख मापन कुटुंब](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **मुख्य माप:** [देखरेख मापन कुटुंब](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **मुख्य मूल्यांकन:** कृती नोंदीत टप्प्यापूर्वी प्रकाशन, प्रत्येकाचे माप, मर्यादा, मालक व स्वतंत्र पडताळणीकर्ता, पुराव्याची स्वतंत्र पडताळणी आणि प्रभावितांना स्वीकारापूर्वी टिप्पणी व नंतर पुरावा व निर्णय पाहण्याची संधी तपासा.
 
-  - दुय्यम माप: [लेखापरीक्षणक्षमता](../../../../definitions/transparency_and_audit.md#defo11-auditability), [आक्षेपक्षमता](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [वर्गीकरणानुसार शासन](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+  - दुय्यम माप: [लेखापरीक्षणक्षमता](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [आक्षेपक्षमता](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [वर्गीकरणानुसार शासन](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
     **दुय्यम मूल्यांकन:** मुख्य मूल्यमापनासोबत प्रणालीचा वर्ग व नव्या जबाबदाऱ्या किंवा बदलांचे महत्त्व यासाठी निकष पुरेसे कठोर आहेत का आणि प्रत्येक सूटला स्वतंत्र मंजुरी व कालबद्ध भरपाई नियंत्रण आहे का तपासा.
 
@@ -64,4 +64,4 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 ---
 
-[मागील फाइल](../../../../definitions/timing_and_urgency.md) | [पुढील फाइल](../../../../definitions/inter_adopter_relations.md)
+[मागील फाइल](../../../../z_subcore_definitions/timing_and_urgency.md) | [पुढील फाइल](../../../../z_subcore_definitions/inter_adopter_relations.md)

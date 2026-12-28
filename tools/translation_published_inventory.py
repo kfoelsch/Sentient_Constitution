@@ -7,6 +7,8 @@ No translation or review metadata is modified.
 """
 from __future__ import annotations
 
+from corpus_paths import numbered_subcore_paths
+
 import argparse
 from collections import Counter
 from functools import lru_cache
@@ -166,8 +168,8 @@ def main() -> int:
         if not records:
             parser.error("Unknown locale")
     current = []
-    for path in sorted([*ROOT.glob("core_*.md"), *ROOT.glob("subcore_*.md")]):
-        current.extend(sections(path.name, path.read_text(encoding="utf-8")))
+    for path in sorted([*ROOT.glob("core_*.md"), *numbered_subcore_paths(ROOT)]):
+        current.extend(sections(path.relative_to(ROOT).as_posix(), path.read_text(encoding="utf-8")))
     history = {}
     if args.search_history:
         wanted = {r["source_sha256"] for r in records}

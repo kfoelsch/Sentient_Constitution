@@ -11,12 +11,12 @@ Rascunho de tradução assistida por IA, ainda não revisado. Fonte em inglês: 
   - [Subcore 4-B §5 Quando um Gatilho se Torna Má Conduta](../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*integridade em conflitos, prevenção de captura e anticorrupção*); e
   - **CJS-3.110 §6** (*operações de garantia de integridade e resiliência*).
-- Componente do agrupamento: [Arquitetura de Governança, Descentralização e Concentração](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Componente do agrupamento: [Arquitetura de Governança, Descentralização e Concentração](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Ler com:
-  - [Parte Interessada](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Independência](../../../../definitions/governance_architecture.md#independence),
-  - [Captura do Sistema](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), e
-  - [Anticaptura](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [Parte Interessada](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Independência](../../../../z_subcore_definitions/governance_architecture.md#independence),
+  - [Captura do Sistema](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture), e
+  - [Anticaptura](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture).
 - Camada: aplica-se tanto à [Camada de Contrato Constitucional (CCL) quanto à Participação no Sistema de Partes Interessadas (SSP)](../../../../core_00.000_preamble.md#32-governance-layers), conforme o Preâmbulo §3.2.
 </details>
 
@@ -29,11 +29,11 @@ Rascunho de tradução assistida por IA, ainda não revisado. Fonte em inglês: 
     - **Não é defesa:** Um gatilho não é uma constatação de violação verificada nem uma designação de má conduta.
   - **Fora da abrangência:** Um gatilho não é uma constatação de violação verificada, um Registro Permanente de violação ou uma designação de má conduta anticonstitucional. Discordar de uma decisão, apresentar uma reclamação sem fundamento declarado ou haver muitas reclamações não constitui, por si só, um gatilho.
   - **Depende de:**
-    - [Parte Interessada](../../../../definitions/governance_architecture.md#defa-s46-interested-party)
-    - [Independência](../../../../definitions/governance_architecture.md#independence)
+    - [Parte Interessada](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)
+    - [Independência](../../../../z_subcore_definitions/governance_architecture.md#independence)
 <a id="integrity-trigger-a"></a>
 - **Como medir e avaliar**
-  - **Métrica principal:** [Família de medição de responsabilização](../../../../definitions/apex_accountability_leg.md#measuring-accountability) e [família de medição de supervisão](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — usadas em conjunto para verificar se os gatilhos foram reconhecidos, registrados e investigados por uma instância independente.
+  - **Métrica principal:** [Família de medição de responsabilização](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) e [família de medição de supervisão](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — usadas em conjunto para verificar se os gatilhos foram reconhecidos, registrados e investigados por uma instância independente.
     **Avaliação principal:** Avaliar se:
     1. o relato ou sinal foi classificado na categoria correta e seu fundamento declarado foi registrado;
     2. foi investigado por uma instância independente das pessoas envolvidas ou por um Fórum de Integridade; e

@@ -29,7 +29,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 > - **Titular constitucional (conjuntamente con las Partes B y C):** **certificación de alineación del sistema y registros relacionados** supervisados por el foro — ámbitos de evaluación (Parte A); proceso del foro, secuencia de supervisión y resultados de certificación con la condición de autorización de puesta en operación (Parte B); deberes del Registro de Certificación del Sistema, vía de impugnación, recertificación y reapertura, y puente de entradas verificadas al Capítulo Once (todo en la Parte C). Bajo el pilar de **supervisión** de la Tétrada, SAC es uno de varios procesos de auditoría especialmente amplios y de gran importancia; los mínimos de auditoría siguen bajo el **Artículo XVI** (*Auditoría, transparencia y verificación independiente*) y la [Auditabilidad](definitions/transparency_and_audit.md#auditability) del Capítulo Cinco.
 > - **Titular de la base de verificación:** el [Capítulo Cuatro — Carga de la prueba, trazabilidad y verificación](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (dentro de los Capítulos Dos a Cuatro) es titular de la asignación de la carga, las pruebas de cumplimiento, la trazabilidad de las definiciones, la observabilidad y la verificación limitada por la seguridad. El Capítulo Nueve **aplica** esa disciplina a los Registros de Certificación del Sistema; **no** vuelve a enunciar las secciones **1** a **5** del Capítulo Cuatro.
 > - **Sede de auditoría (no se traslada aquí):** el **Artículo XVI** (*Auditoría, transparencia y verificación independiente*), **Def.O1** (*Transparencia, auditabilidad y verificación*) y **CJS-5.110 §3 y CJS-5.115 §3** (*Sede del proceso de auditoría*)–**CJS-5.110 §5** son titulares de los mínimos de auditoría y los términos operativos. El Capítulo Nueve lleva a cabo un proceso de auditoría SAC especialmente amplio que debe satisfacer esos mínimos; no es titular de todas las auditorías.
-> - **Titular de implementación:** el tratamiento por clase del sistema, CS-6.345 (*Ciclo de vida del sistema*) y los detalles del proceso del foro en los archivos de implementación designados deben ser coherentes con el Capítulo Nueve y pueden ser más estrictos cuando el corpus ya incluya una regla de [Máximo efecto protector](../../definitions/interpretation_and_compliance.md#fullest-protective-effect).
+> - **Titular de implementación:** el tratamiento por clase del sistema, CS-6.345 (*Ciclo de vida del sistema*) y los detalles del proceso del foro en los archivos de implementación designados deben ser coherentes con el Capítulo Nueve y pueden ser más estrictos cuando el corpus ya incluya una regla de [Máximo efecto protector](../../z_subcore_definitions/interpretation_and_compliance.md#fullest-protective-effect).
 > - **Regla contra el traslado:** la Parte A no vuelve a enunciar las definiciones canónicas del Capítulo Cinco, la disciplina contra la evasión del Capítulo Tres (véase [Parte C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)), la contribución y medición de posición del Capítulo Doce ni los efectos de posición del Capítulo Trece. **[Parte C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** establece el puente hacia la posición.
 >
 > **Fuentes previas:** definiciones del Capítulo Cinco; registro, verificación, carga y trazabilidad de definiciones a resultados de los Capítulos Dos a Cuatro; y el [Capítulo Ocho](core_07_functional_independence_segregation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), cuyo requisito de separación de funciones rige cada acto de certificación materialmente vinculante.
@@ -264,7 +264,7 @@ flowchart TB
 
 - Fuentes previas:
   - [§1](#1-purpose-and-role) (*propósito y función*); Materialidad integrativa (
-  - [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality)) (*Materialidad*);
+  - [Materialidad](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) (*Materialidad*);
   - [Tétrada Constitucional](core_00_preamble.md#constitutional-tetrad);
   - [Dos Fines Constitucionales](core_00_preamble.md#two-constitutional-aims);
   - [Impacto material](definitions/materiality_and_scrutiny.md#material-impact),
@@ -1000,7 +1000,7 @@ Los principios y defectos de [§5](#5-rights-floor-and-domain-evaluations) (*Eva
   - [Transparencia](definitions/transparency_and_audit.md#transparency),
   - [Auditabilidad](definitions/transparency_and_audit.md#auditability),
   - [Coacción y manipulación](definitions/agency_consent_expression.md#coercion-and-manipulation),
-  - [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality), y
+  - [Materialidad](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality), y
   - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency) (Capítulo Cinco).
 - Fuentes previas: Principios del Capítulo Uno
   - [§3.1 Equidad](core_01_a_values_principles.md#31-fairness) (en especial [§3.1.1 Acceso y oportunidad](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1045,7 +1045,7 @@ Esta sección no establece las reglas del funcionamiento de la educación. Otros
 
 La certificación debe comprobar si las vías de aprendizaje y credenciales de las que dependen realmente los seres sintientes les ofrecen una manera efectiva de desarrollar capacidades —no solo un certificado que parezca valioso en el papel— y si conservan medios viables para recapacitarse, seguir aprendiendo y superar transiciones cuando cambien significativamente las capacidades que necesitan.
 
-Quienes revisan también deben comprobar si las decisiones del sistema sobre clasificación, calificación, recomendaciones y asignaciones pueden verse, auditarse e impugnarse, como exige el **Artículo IV-C** (*Aprendizaje permanente y adaptativo e impugnabilidad*). La exigencia de esa comprobación depende de la importancia de lo que está en juego ([Materialidad](../../definitions/materiality_and_scrutiny.md#materiality)) y de cuánto dependan los seres sintientes del sistema ([Dependencia](definitions/efficiency_capacity_dependency.md#dependency)).
+Quienes revisan también deben comprobar si las decisiones del sistema sobre clasificación, calificación, recomendaciones y asignaciones pueden verse, auditarse e impugnarse, como exige el **Artículo IV-C** (*Aprendizaje permanente y adaptativo e impugnabilidad*). La exigencia de esa comprobación depende de la importancia de lo que está en juego ([Materialidad](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) y de cuánto dependan los seres sintientes del sistema ([Dependencia](definitions/efficiency_capacity_dependency.md#dependency)).
 
 Quienes revisan deben prestar atención a:
 
@@ -1351,7 +1351,7 @@ La discriminación documentada mediante indicadores indirectos o la inequidad su
   - [Parte C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*contenido del registro*);
   - [§2](#2-system-class-evaluation) (*evaluación de la clase del sistema*); familia de medición de Participación (*la accesibilidad como medición constitucional*); **Artículo VI-D** (*Accesibilidad*);
   - [Accesibilidad](definitions/community_and_fairness.md#accessibility),
-  - [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [Materialidad](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency),
   - [Agencia significativa](definitions/agency_consent_expression.md#meaningful-agency),
   - [Características protegidas](definitions/community_and_fairness.md#protected-characteristics),
@@ -1411,7 +1411,7 @@ Estos temas se encuentran en otros documentos que pueden incorporarse.
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 Requisito de evaluación
 
-La certificación debe comprobar si los seres sintientes pueden participar realmente en los ámbitos que controla el sistema, no solo si existen prestaciones formales, interfaces predeterminadas o adaptaciones en el papel. Debe probar el efecto real en la participación conforme a [Accesibilidad](definitions/community_and_fairness.md#accessibility), escalada según la [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality) y la [Dependencia](definitions/efficiency_capacity_dependency.md#dependency).
+La certificación debe comprobar si los seres sintientes pueden participar realmente en los ámbitos que controla el sistema, no solo si existen prestaciones formales, interfaces predeterminadas o adaptaciones en el papel. Debe probar el efecto real en la participación conforme a [Accesibilidad](definitions/community_and_fairness.md#accessibility), escalada según la [Materialidad](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) y la [Dependencia](definitions/efficiency_capacity_dependency.md#dependency).
 
 Quienes revisan deben prestar atención a:
 
@@ -1478,7 +1478,7 @@ Las barreras documentadas a la participación cuentan conforme a [Capítulo Uno 
   - [Resarcimiento y reparación](definitions/accountability_and_redress.md#redress-and-remediation),
   - [Alineación de incentivos](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [Reversibilidad](definitions/safety_resilience_emergency.md#reversibility),
-  - [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [Materialidad](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [Dependencia](definitions/efficiency_capacity_dependency.md#dependency), y
   - [Riesgo](definitions/safety_resilience_emergency.md#risk) (Capítulo Cinco).
 - Fuentes previas: Principios del Capítulo Uno
@@ -1536,7 +1536,7 @@ La evaluación también debe comprobar si:
 - las recompensas incorporadas al sistema favorezcan el engaño o los atajos (**Artículo XIII-D** (*Restricción de alineación de incentivos*)); y
 - el sistema pueda recuperarse de los fallos con honestidad, sin ocultarlos ni retirar silenciosamente derechos a nadie, cuando sea pertinente (**Artículo XIII-F** (*Nivel de referencia de resiliencia y autorreparación*)).
 
-Las pruebas se escalan según la [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality), la [Dependencia](definitions/efficiency_capacity_dependency.md#dependency) y el [Riesgo](definitions/safety_resilience_emergency.md#risk).
+Las pruebas se escalan según la [Materialidad](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality), la [Dependencia](definitions/efficiency_capacity_dependency.md#dependency) y el [Riesgo](definitions/safety_resilience_emergency.md#risk).
 
 La evaluación debe reflejar el efecto funcional a lo largo del tiempo, la escala y la dependencia, no:
 

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - Aşağı: İlkeler: [Önsöz §3.3 yönetişim katmanları](../core_00_preamble.md#33-yönetişim-katmanları); [Birinci Bölüm §5 Özgürlük](../core_01_a_values_principles.md#7-freedom-bounded-agency).
 - Sahip tabanı: [On İkinci Bölüm: Anayasal sözleşme, meşruiyet, yetkilendirme ve sorumlu yönetim](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); [Madde X-C: Yönetişim katılımı ve oy hakkı](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Küme bileşeni: [*Anayasal Sözleşme Katmanı ve Temel anayasal seçim*](corpus_and_authority.md#anayasal-sözleşme-katmanı)
-- Birlikte oku: [Temel anayasal seçim](corpus_and_authority.md#temel-anayasal-seçim), [Bağlayıcı etkilenen taraf seçimi](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Etkilenen taraf statüsü ve ağırlığı](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [Yönetişim](../../../core_05.035_band_accountability.md#governance).
+- Birlikte oku: [Temel anayasal seçim](corpus_and_authority.md#temel-anayasal-seçim), [Bağlayıcı etkilenen taraf seçimi](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Etkilenen taraf statüsü ve ağırlığı](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [Yönetişim](../../../core_05.035_band_accountability.md#governance).
 - Katman: **Anayasal Sözleşme Katmanı (CCL)** — kim yönetebilir, hangi meşruiyet mekanizmasıyla, hangi kalıcı koşullar altında. **Etkilenen Tarafların Sistem Katılımı (SSP)**nden ayrıdır.
 
 </details>
@@ -39,7 +39,7 @@
     - işletimsel katılım;
     - sistem kullanımı, marka ya da piyasa varlığı olarak böyle;
     - yapılar ve süreçler zaten yetkilendirildikten sonra sıradan alan yönetişimi; ve
-    - kurucu ya da yeniden yetkilendirme oylarını belirlemek için kullanılan sıradan [Etkilenen taraf ağırlığı](../../../definitions/collective_choice_and_association.md#stakeholder-weight) — daha çok etkilenenlere daha çok söz vermek ([Önsöz §3.3 yönetişim katmanları](../core_00_preamble.md#33-yönetişim-katmanları)).
+    - kurucu ya da yeniden yetkilendirme oylarını belirlemek için kullanılan sıradan [Etkilenen taraf ağırlığı](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) — daha çok etkilenenlere daha çok söz vermek ([Önsöz §3.3 yönetişim katmanları](../core_00_preamble.md#33-yönetişim-katmanları)).
   - **İşlemsel ev:** [On İkinci Bölüm](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) bu katman için bağlayıcı yetkilendirme, meşruiyet ve sorumlu yönetim kurallarını belirtir.
   - **Hak Tabanı:** [Madde X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Yönetişim katılımı ve oy hakkı*), o On İkinci Bölüm kurallarının daraltmaması gereken eşit-katılım hakkını belirtir.
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **Birincil başarısızlık:**
     - etkilenen taraf danışmasını, işletimsel katılımı, sistem kullanımını, markayı, piyasa varlığını ya da etkiye göre ağırlıklandırılmış etkilenen taraf sürecini belgelenmiş anayasal yetkilendirmenin yerine koymak;
     - [Temel anayasal seçim](corpus_and_authority.md#temel-anayasal-seçim)in siyasi-eşitlik tabanını istediği yerde, yönetme yetkisini kurmak ya da kalıcı biçimde yeniden yapılandırmak için etkiye göre ağırlıklandırılmış etkilenen taraf oylamasını kullanmak; ya da
-    - anayasal yetkilendirmeyi, zaten yetkilendirilmiş sistemler ya da sınırlı karar alanları içinde etkilenen taraf katılımı, temsil, [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) ya da [usul güvencesi](../../../definitions/accountability_and_redress.md#due-process-constitutional) ödevlerini ortadan kaldırıyormuş gibi ele almak ([Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları)).
+    - anayasal yetkilendirmeyi, zaten yetkilendirilmiş sistemler ya da sınırlı karar alanları içinde etkilenen taraf katılımı, temsil, [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) ya da [usul güvencesi](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) ödevlerini ortadan kaldırıyormuş gibi ele almak ([Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları)).
 
 ---
 
@@ -72,7 +72,7 @@
 - Aşağı: İlkeler: [Birinci Bölüm §5 Özgürlük](../core_01_a_values_principles.md#7-freedom-bounded-agency); [6. Süreç çatışması çözümü](../core_05__definitions_home.md#integrative-band).
 - Sahip tabanı: [On İkinci Bölüm Birinci Bölüm §4.1](../../../core_14.000_governance.md#41-entitlement-and-eligibility) (*Temel anayasal seçim için siyasi-eşitlik tabanı*; *Kalıcı siyasi-ses tabanı*); [Madde X-C: Yönetişim katılımı ve oy hakkı](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Küme bileşeni: [*Anayasal Sözleşme Katmanı ve Temel anayasal seçim*](corpus_and_authority.md#anayasal-sözleşme-katmanı)
-- Birlikte oku: [Anayasal Sözleşme Katmanı](corpus_and_authority.md#anayasal-sözleşme-katmanı), [Etkilenen taraf temsili ve ağırlık sınırları (bağlayıcı etkilenen taraf seçimi)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [Bağlayıcı etkilenen taraf seçimi](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Usul adilliği](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional).
+- Birlikte oku: [Anayasal Sözleşme Katmanı](corpus_and_authority.md#anayasal-sözleşme-katmanı), [Etkilenen taraf temsili ve ağırlık sınırları (bağlayıcı etkilenen taraf seçimi)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [Bağlayıcı etkilenen taraf seçimi](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Usul adilliği](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional).
 - Katman: **Anayasal Sözleşme Katmanı (CCL)**. Zaten yetkilendirilmiş sistemlerin içindeki **Etkilenen Tarafların Sistem Katılımı (SSP)**nden ayrıdır.
 
 </details>
@@ -92,7 +92,7 @@
     - Hak-katmanı işaretçisi: [Madde X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Yönetişim katılımı ve oy hakkı*).
     - [Algılama dışlamama](../../../core_05.055_band_participation.md#sentience-non-exclusion) altında uygulanır.
   - **Kapsam dışında:**
-    - bir alanın zaten yetkilendirilmiş yönetme yapıları ve süreçleri olduğunda sıradan etkiye göre ağırlıklandırılmış etkilenen taraf kararları — etkilenen algılayanlar, [Etkilenen taraf](../../../definitions/collective_choice_and_association.md#stakeholder) saptaması ve [Etkilenen taraf ağırlığı](../../../definitions/collective_choice_and_association.md#stakeholder-weight) yoluyla ( **Madde XII** (*Etkilenen Tarafların Sistem Katılımı, temsil ve usul güvencesi*) kısıtları dahil) ne kadar etkilendiklerine ölçeklenmiş bir söz alır, eşit-ağırlıklı kurucu sayım kuralları yoluyla değil; ve
+    - bir alanın zaten yetkilendirilmiş yönetme yapıları ve süreçleri olduğunda sıradan etkiye göre ağırlıklandırılmış etkilenen taraf kararları — etkilenen algılayanlar, [Etkilenen taraf](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) saptaması ve [Etkilenen taraf ağırlığı](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) yoluyla ( **Madde XII** (*Etkilenen Tarafların Sistem Katılımı, temsil ve usul güvencesi*) kısıtları dahil) ne kadar etkilendiklerine ölçeklenmiş bir söz alır, eşit-ağırlıklı kurucu sayım kuralları yoluyla değil; ve
     - o yetkiyi yetkilendirmeyen ya da kalıcı biçimde yeniden yapılandırmayan rutin işletim ya da politika seçimleri.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -105,7 +105,7 @@
     - Temel sorular, [Etkilenen taraf temsili ve ağırlık sınırları (bağlayıcı etkilenen taraf seçimi)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) altında yüksek-etkili ağırlıklandırılmış seçimler olarak yeniden yönlendirilemez.
     - [Algılama dışlamama](../../../core_05.055_band_participation.md#sentience-non-exclusion) uygulayın.
     - Alttaş sınıfına (biyolojik, sentetik ya da dijital tür), takvim yaşına ya da soya (ata, tür ya da türetim) göre daha çok ya da daha az kurucu ses vermeyin.
-    - Katılıma karşı çağrılan herhangi bir diskalifiyeye [Usul adilliği](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) uygulayın.
+    - Katılıma karşı çağrılan herhangi bir diskalifiyeye [Usul adilliği](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) uygulayın.
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **Neyin geçerli kalması gerekir**
@@ -130,7 +130,7 @@
 - Anayasal çerçeve: **Bütünleştirici** bacak; **Gelişim** amacı (birincil); [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination) aracılığıyla [maddi pay](../core_00_preamble.md#material-stake) ile ölçeklenir.
 - Bacaklar arası not: **Gözetim**, **Hesap verebilirlik** ve **Katılım** — yetki yığını tüm Dörtlü bacaklarını kaplar.
 - Birinci Bölüm temeli: Birinci Bölüm §8.1, §4, Birinci Bölüm §6.2, §12.2, §10 (bkz. [Beşinci Bölüm pusulası](../core_05__definitions_home.md#beşinci-bölüm-pusulası-ve-tanım-haritası) haritası).
-- Birlikte oku: Maddeten içerildiği yerde [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination) ve On Üçüncü Bölüm / On Beşinci Bölüm mekaniğini uygulayın.
+- Birlikte oku: Maddeten içerildiği yerde [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination) ve On Üçüncü Bölüm / On Beşinci Bölüm mekaniğini uygulayın.
 
 </details>
 
@@ -153,7 +153,7 @@ Kabul kapsamı karşılandığında, bu küme o soruların birlikte yanıtlanmas
 - **hangi metinlerin resmi Anayasa sayıldığı** — benimsenmiş, sürümlendirilmiş corpus; taslaklar, notlar ya da resmi olmayan kopyalar değil;
 - **yetkinin o corpus içinde nasıl sıralandığı** — konular örtüştüğünde hangi bölümlerin ve katmanların yönettiği, [Yetki yığını ve iç hiyerarşi](corpus_and_authority.md#authority-stack) altında sahip yer-değiştirmeme ve üstünlük etkisi dahil;
 - **geçerli bir benimseme sonrası hangi kaynağın kazandığı** — bağlayıcı yükümlülükler gerçekten benimsenen kapsam içinde üstün gelir; ve
-- **iddia edilen ödevlerin pratikte denetlenip yaptırılıp yaptırılamadığı** — [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) yoluyla, yalnızca kâğıtta iddia edilerek değil.
+- **iddia edilen ödevlerin pratikte denetlenip yaptırılıp yaptırılamadığı** — [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) yoluyla, yalnızca kâğıtta iddia edilerek değil.
 
 O sorulardan herhangi biri söz konusu olduğunda, küme üyelerini birlikte okuyun; birini tek başına yeterli saymayın.
 
@@ -162,7 +162,7 @@ O sorulardan herhangi biri söz konusu olduğunda, küme üyelerini birlikte oku
 - [Corpus](corpus_and_authority.md#corpus); ve
 - [Yetki yığını ve iç hiyerarşi](corpus_and_authority.md#authority-stack).
 
-[Anayasal kısıt](corpus_and_authority.md#anayasal-kısıt) bu kesitte küme ile birlikte okunan bir destek tanım olarak yaşar; bağımsız olarak istenmedikçe ek bir ortak-çağrı üyesi değildir. Hangi bölümün hangi maddi alana sahip olduğunun olumlu sahip sicili [Önsöz — olumlu sahip sicili](../core_00_preamble.md#4-ilkeler-tanımlar-ve-haklar)nde yaşar (4–7. kesitler). Sahip yer-değiştirmeme ve üstünlük etkisi [Yetki yığını ve iç hiyerarşi](corpus_and_authority.md#authority-stack) altında belirtilir. Bağlayıcı taleplerin pratik yaptırılabilirliği [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) altında yönlendirilir. Yönetişim-katmanı yerine-geçme karşıtı (Anayasal Sözleşme vs Etkilenen Tarafların Sistem Katılımı) [Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları) ve [Anayasal Sözleşme Katmanı](corpus_and_authority.md#anayasal-sözleşme-katmanı) altında yaşar.
+[Anayasal kısıt](corpus_and_authority.md#anayasal-kısıt) bu kesitte küme ile birlikte okunan bir destek tanım olarak yaşar; bağımsız olarak istenmedikçe ek bir ortak-çağrı üyesi değildir. Hangi bölümün hangi maddi alana sahip olduğunun olumlu sahip sicili [Önsöz — olumlu sahip sicili](../core_00_preamble.md#4-ilkeler-tanımlar-ve-haklar)nde yaşar (4–7. kesitler). Sahip yer-değiştirmeme ve üstünlük etkisi [Yetki yığını ve iç hiyerarşi](corpus_and_authority.md#authority-stack) altında belirtilir. Bağlayıcı taleplerin pratik yaptırılabilirliği [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) altında yönlendirilir. Yönetişim-katmanı yerine-geçme karşıtı (Anayasal Sözleşme vs Etkilenen Tarafların Sistem Katılımı) [Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları) ve [Anayasal Sözleşme Katmanı](corpus_and_authority.md#anayasal-sözleşme-katmanı) altında yaşar.
 
 **Atlatma karşıtı.** Kabul kapsamı içindeki bir mesele ayrı şu sorulara bölünmemelidir:
 
@@ -196,7 +196,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 - Aşağı: İlkeler: [2. Anayasal yorum](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation); [15. Bütünleşik uygulama](../core_01_c_stewardship_capacity_principles.md#20-integrated-application) (Yetki yığını vs İç hiyerarşi, Birinci Bölüm ile birlikte okunur).
 - Aşağı: [Birinci Bölüm — §8 Anayasal yorum](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation) (bütünleşik okuma ve son-çare hiyerarşi); [Birinci Bölüm §8.4 Anayasal anlam çatışması çözümü](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution) (*dahil etme katmanı dahil tek çatışma usulü*); [On Dördüncü Bölüm — Benimseyenler için iç hiyerarşi](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters); [On Altıncı Bölüm](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*dahil etme köprüsü — emanet, baskılar, benimseme; ikinci bir yığın ya da çatışma-düzeni evi değil*).
 - Aşağı: [Altıncı Bölüm — Katman kapsamı](../../../core_06.000_rights_part_a.md#12-layer-scope); [On Üçüncü Bölüm §4 Katman kapsamı](../../../core_15.000_non_regression.md#4-layer-scope) ve [On Beşinci Bölüm §12 Katman kapsamı](../../../core_17.000_amendment_ratification.md#12-layer-scope) (*yerel uygulanan sahip yer-değiştirmeme*); numaralı `core_*` aracı boyunca bölüm açılış sahip bildirimleri.
-- Birlikte oku: [Corpus](corpus_and_authority.md#corpus); [Önsöz — olumlu sahip sicili](../core_00_preamble.md#4-ilkeler-tanımlar-ve-haklar) (*olumlu alan→sahip haritası*, 4–7. kesitler); [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) (*bağlayıcı taleplerin pratik yaptırılabilirliği*); [Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları) ve [Anayasal Sözleşme Katmanı](corpus_and_authority.md#anayasal-sözleşme-katmanı) (*yönetişim-katmanı yerine-geçme karşıtı*); [Anayasal kısıt](corpus_and_authority.md#anayasal-kısıt); **CJS-0.1** (*uygulama konu yönlendirici*).
+- Birlikte oku: [Corpus](corpus_and_authority.md#corpus); [Önsöz — olumlu sahip sicili](../core_00_preamble.md#4-ilkeler-tanımlar-ve-haklar) (*olumlu alan→sahip haritası*, 4–7. kesitler); [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (*bağlayıcı taleplerin pratik yaptırılabilirliği*); [Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları) ve [Anayasal Sözleşme Katmanı](corpus_and_authority.md#anayasal-sözleşme-katmanı) (*yönetişim-katmanı yerine-geçme karşıtı*); [Anayasal kısıt](corpus_and_authority.md#anayasal-kısıt); **CJS-0.1** (*uygulama konu yönlendirici*).
 
 </details>
 
@@ -243,7 +243,7 @@ Bkz. **Ortak çağrı ve karşılama**.
     <a id="supremacy-and-enforceability-c"></a>
     - **Üstünlük:** Bağlayıcı corpus yükümlülükleri geçerli kaynak, benimseme ve yönetişim-katmanı kapsamları içinde üstün gelir. O üstünlük etkisi, bu girdiyi işlemsel [Corpus](corpus_and_authority.md#corpus) ve uygulanan benimseme ya da dahil etme aracıyla birlikte uygulamanın sonucudur — diğer normlara göreli [On Dördüncü Bölüm](../../../core_16.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms) üstünlüğü ve uygulanan dış hukukun yerinden edilmemesi [On Dördüncü Bölüm §5](../../../core_16.000_expansion_supremacy.md#5-relation-to-applicable-external-law) dahil. Uygulama, destek metni, özel düzenleme, acil durum çerçevelemesi ya da işletim uygulaması, o bağlayıcı yükümlülükleri geçerli kapsamları içinde daraltmamalıdır.
 
-    Bağlayıcı taleplerin pratik yaptırılabilirliği — kâğıt vaatler değil gözlemlenebilir, itiraz edilebilir uyum — [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) altında değerlendirilir. Yönetişim-katmanı yerine-geçme karşıtı (Anayasal Sözleşme vs Etkilenen Tarafların Sistem Katılımı) [Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları) ve [Anayasal Sözleşme Katmanı](corpus_and_authority.md#anayasal-sözleşme-katmanı) altında yaşar.
+    Bağlayıcı taleplerin pratik yaptırılabilirliği — kâğıt vaatler değil gözlemlenebilir, itiraz edilebilir uyum — [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) altında değerlendirilir. Yönetişim-katmanı yerine-geçme karşıtı (Anayasal Sözleşme vs Etkilenen Tarafların Sistem Katılımı) [Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları) ve [Anayasal Sözleşme Katmanı](corpus_and_authority.md#anayasal-sözleşme-katmanı) altında yaşar.
 
     Benimseyenler için, **On Dördüncü Bölüm**deki [Benimseyenler için iç hiyerarşi](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters) bu aynı eşleşik kuralı bağlayıcı Anayasa ile benimsenmiş uygulama metni arasındaki hatta uygular:
     - bu Anayasa ve bütünleşik tanımları, metnin nasıl okunduğunu ve neyin uyum sayıldığını yönetir; ve
@@ -262,7 +262,7 @@ Bkz. **Ortak çağrı ve karşılama**.
     - Uyuşmazlık terim anlamıysa, Beşinci Bölüm kanonik tanımı her katmanda yönetir.
     - CS, CI, CF ve CJS boyunca yönlendirilen uygulama konuları için, sahip saptamasından sonra **CJS-0.1** (Konu yönlendirici) uygulayın.
     - Bağlayıcı yükümlülüklerin geçerli benimseme ve yönetişim-katmanı kapsamı içinde üstün geldiğini ve uygulama, destek, özel ya da acil durum çerçevelemesinin onları daraltmadığını doğrulayın.
-    - O taleplerin pratik yaptırılabilirliği için [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) uygulayın; Sözleşme vs Etkilenen taraf yönlendirmesi için [Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları) uygulayın.
+    - O taleplerin pratik yaptırılabilirliği için [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) uygulayın; Sözleşme vs Etkilenen taraf yönlendirmesi için [Önsöz §3.3](../core_00_preamble.md#33-yönetişim-katmanları) uygulayın.
     - Şu yorumları reddedin:
       - kaynak önceliğini tersine çeviren;
       - kaynak statüsünü gizleyen;
@@ -311,7 +311,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 
     1. **Pazarlığa kapalı ilke kısıtları** — Birinci Bölümün pazarlığa kapalı sınırları olarak [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint) ve [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt).
     2. **Hak Tabanı kısıtları** — uygulama, süreç, yönetişim, acil durum, geçiş ya da özel-düzenleme çerçevelerinin korunan hakları daraltmasını önleyen Altıncı Bölüm asgari ve daralmama kuralları.
-    3. **Kısıtlama ve sınırlama kısıtları** — hakları etkileyen kısıtlamaları yöneten [Gereklilik](../../../definitions/harm_and_proportionality.md#necessity), [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality), en az kısıtlayıcı etkili seçim, süreyle sınırlılık, incelenebilirlik ve yük-en-aza-indirme disiplinleri.
+    3. **Kısıtlama ve sınırlama kısıtları** — hakları etkileyen kısıtlamaları yöneten [Gereklilik](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), en az kısıtlayıcı etkili seçim, süreyle sınırlılık, incelenebilirlik ve yük-en-aza-indirme disiplinleri.
     4. **Epistemik ve açıklama kısıtları** — [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), açıklama sınırları, yayımlama sınırları, korunan-veri ve iç-durum sınırları ve güvenlik-duyarlı açıklama dengesi.
     5. **Değerlendirme kısıtları** — [Değerlendirme tamlığı kısıtı](transparency_and_audit.md#değerlendirme-tamamlama-kısıtı), [Maddilik bütünlüğü kısıtı](materiality_and_scrutiny.md#maddiity-integrity-constraint), zaman-tutarlılığı, vekil-sapması geçersiz kılma ve Dördüncü Bölüm yük, izlenebilirlik ve doğrulama gerekleri.
     6. **İşletim ve uygulama kısıtları** — yalnızca geçerli benimseme ve kaynak-katmanı kapsamları içinde ve yalnızca daha yüksek türleri daraltmadıkları yerde tanınan kapasite, uygulanabilirlik, güvenlik, gizlilik, zamanlama, teknik ya da kaynak sınırları.
@@ -324,7 +324,7 @@ Bkz. **Ortak çağrı ve karşılama**.
       - emanet; ve
       - kaynak-statüsü disiplini.
     - Sınıflanmış yükümlülükler [Önsöz — olumlu sahip sicili](../core_00_preamble.md#4-ilkeler-tanımlar-ve-haklar) altında kanonik sahip evlerine ait kalır.
-    - Bağlayıcı kısıt iddialarının pratik yaptırılabilirliği [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) altında yönlendirilir.
+    - Bağlayıcı kısıt iddialarının pratik yaptırılabilirliği [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) ve [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) altında yönlendirilir.
   - **Kapsam dışında:** Bir anayasal iddianın, sistem eyleminin ya da yönetişim fiilinin geçerliliğini belirlemeyen isteğe bağlı rehber, yönelimsel normlar ya da politika tercihleri.
 <a id="constitutional-constraint-a"></a>
 - **Nasıl ölçülür ve değerlendirilir**

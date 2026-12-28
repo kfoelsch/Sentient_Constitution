@@ -7,6 +7,8 @@ preface rules) are not in case-insensitive alphabetical order.
 
 from __future__ import annotations
 
+from corpus_paths import JOINT_STRUCTURE_DIR
+
 import argparse
 import re
 import sys
@@ -14,7 +16,7 @@ from pathlib import Path
 
 from cjs_odef_format import titled_guidepost_entries
 
-CJS3_GLOB = "corpus_joint_structure/cjs_03*.md"
+CJS3_GLOB = f"{JOINT_STRUCTURE_DIR}/cjs_03*.md"
 
 SECTION_SPLIT_RE = re.compile(r"(?=^#{1,3} CJS-3\.(?:105|110|115|120|125|130|135)\b)", re.MULTILINE)
 SECTION_ID_RE = re.compile(r"^#{1,3} (CJS-3\.(?:105|110|115|120|125|130|135) §[\d.]+)", re.MULTILINE)

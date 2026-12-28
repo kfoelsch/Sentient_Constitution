@@ -39,7 +39,7 @@ If a body that actually runs the systems in your life adopted this Constitution:
 - **Today:** The lease ends in days. A relative offers a spare room, food, and rides if you quit the job, switch clinics, and agree in advance that “the family” will decide living arrangements after the birth, including whether the infant stays with you.
 - **With this Constitution:** The spare room, food, and rides cannot be offered only if you quit work, give up the clinician you chose, or agree in advance that “the family” will decide after the birth — including whether the infant stays with you. Using housing or survival help as the price of those decisions is a violation of this protection, not ordinary family terms you can refuse.
 
-See: [Reproductive Autonomy](../../../definitions/development_family_care.md#defp-s46-reproductive-autonomy); [Article VIII-B](../../../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy).
+See: [Reproductive Autonomy](../../../z_subcore_definitions/development_family_care.md#defp-s46-reproductive-autonomy); [Article VIII-B](../../../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy).
 
 **Being family is not a title over your body or your future infant.**
 - **Today:** “We’re family” is treated as authority to pick the clinician, the household, and who keeps the child.
@@ -57,7 +57,7 @@ See: [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-sile
 - **Today:** Work is irregular; the scheduler will not move a shift that collides with the prenatal appointment you chose. The only housing on the clock is the conditioned offer, so “choose” means accept the strings.
 - **With this Constitution:** A body that has agreed to follow this Constitution is supposed to route rest-breaks and reports of pressure without making unpaid care the price of staying housed.
 
-See: [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival); [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md).
+See: [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival); [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md).
 
 ## What you might reasonably object to
 

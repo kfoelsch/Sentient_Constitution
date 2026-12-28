@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -233,7 +233,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **Ответственные нормы:** **Статья II-E** (*Обработка данных и сетевая зависимость*), **Статья IX** (*Образ, данные опыта и права публикации*), **Статья XVI** (*Аудит, прозрачность и независимая проверка*) и [Глава Десятая §3.7 Хранение записей и полномочия на открытие](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
 <a id="domain-specific-materiality-information"></a>
 - **Информация и истина:** *Будут ли другие полагаться на слова операционной стороны как на истину, принимая решения о безопасности, деньгах, здоровье, правах или положении?*
-  - **Материально, если:** предсказуемо, что люди за пределами круга знающих источник будут полагаться как на истину на заявления, публикации, оценки или сертификаты операционной стороны при принятии таких решений; либо операционная сторона управляет инфраструктурой [инфосферы](../../../definitions/privacy_and_information.md#info-sphere), например платформой, индексом или системой рейтингов, которой другие пользуются для поиска или оценки информации.
+  - **Материально, если:** предсказуемо, что люди за пределами круга знающих источник будут полагаться как на истину на заявления, публикации, оценки или сертификаты операционной стороны при принятии таких решений; либо операционная сторона управляет инфраструктурой [инфосферы](../../../z_subcore_definitions/privacy_and_information.md#info-sphere), например платформой, индексом или системой рейтингов, которой другие пользуются для поиска или оценки информации.
   - **Не материально:** мнения, искусство, личные рассказы и переписка, представленные именно в таком качестве, а также точный обмен сведениями между теми, кто знает источник.
   - **Ответственные нормы:** [Истина (конституционное ограничение)](truth_and_publication.md#истина-конституционное-ограничение), **Статья IX-C** (*Правдивые публикации и ограничения публикаций с высоким воздействием*), **Статья XIII-C** (*Запрет ложного доверия и вводящего в заблуждение использования доверия*) и **Статья XV** (*Целостность инфосферы*).
 <a id="domain-specific-materiality-dependence"></a>
@@ -317,7 +317,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
 
 - Назначение: Принципы: [§3](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation); [Глава первая §3 Непереговорные ограничения принципа: Безопасность и Истина](../core_01_a_values_principles.md) (**Safety** / **Truth** degradation paths).
-- Читать вместе с: [Определение материальности](materiality_and_scrutiny.md#materiality-determination), [Системная материальность](../../../core_03.000_definitions_home.md#accountability-band), [Риск](../../../core_05.040_band_continuity.md#risk), [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constraint), [Эпистемическая целостность](truth_and_publication.md#эпистемическая-целостность), and [Значимая агентность](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- Читать вместе с: [Определение материальности](materiality_and_scrutiny.md#materiality-determination), [Системная материальность](../../../core_03.000_definitions_home.md#accountability-band), [Риск](../../../core_05.040_band_continuity.md#risk), [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constraint), [Эпистемическая целостность](truth_and_publication.md#эпистемическая-целостность), and [Значимая агентность](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -329,7 +329,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **В охвате:** A non-trivial drop in how well a protected constitutional condition holds, covering:
     - [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [Эпистемическая целостность](truth_and_publication.md#эпистемическая-целостность); or
-    - [Значимая агентность](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Значимая агентность](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **Вне охвата:** Trivial dips in operational metrics or system throughput, planned maintenance, or temporary blips that do not meaningfully reduce safety, epistemic integrity, or meaningful agency.
 <a id="material-degradation-a"></a>
 - **Как измерять и оценивать**
@@ -342,7 +342,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <a id="material-degradation-c"></a>
 - **Что должно держаться**
   - **Первичный сбой:** material degradation not treated as material under [Определение материальности](materiality_and_scrutiny.md#materiality-determination).
-  - **Вторичный сбой:** keeping proxy indicators looking stable while [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constraint), [Эпистемическая целостность](truth_and_publication.md#эпистемическая-целостность), or [Значимая агентность](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **Вторичный сбой:** keeping proxy indicators looking stable while [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constraint), [Эпистемическая целостность](truth_and_publication.md#эпистемическая-целостность), or [Значимая агентность](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

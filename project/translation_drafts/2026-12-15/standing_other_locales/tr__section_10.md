@@ -4,4 +4,4 @@
 
 Örnek 8 kıyı ortak onarımının doğrulanmış katkısını Soru 1 olgularından Soru 2 sonuçlarına kadar ölçer. Örnek 9 gizlenen test sonuçlarıyla havza sorumlusunun doğrulanmış ihlalini ölçer, bağlantılı katkı bunu dengelemez. CJS-14.105 örnekleri kural eklemez.
 
-[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+[CJS-14.105 §8](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)

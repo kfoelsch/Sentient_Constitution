@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_04.050_data_types_creative_works_and_grants.md",
-  "source_file_sha256": "0cc7a52111a2f622d8ca69670ff6a28e488aeca45a81cc0a379695eecc6b5e5d",
+  "source_file_sha256": "2653056b049b418238be280da9940e833fd81d636e4aedcfa0b741541e82c756",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 45455f80785fcb0ece1321370ce06fdb12241898 (move 1998) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -134,7 +134,7 @@
     "2": {
       "source_title": "2. Why Creators Keep Control",
       "source_anchor": "2-why-creators-keep-control",
-      "source_section_sha256": "c5cc3c1a670c53f48f33d058c7d449bc1da199cf49306f7e40aae65bf8044e0b",
+      "source_section_sha256": "e7e00dc67bc142d236fbe8703d52646b0d56b15cf9f073b8ed4f75709900dc4d",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -340,7 +340,7 @@
     "5.4": {
       "source_title": "5.4 Copies Held by Recipients",
       "source_anchor": "54-copies-held-by-recipients",
-      "source_section_sha256": "8994682f49cfddb3f9a84d250899350dd64a86a6d02bb56865c5bb4be95a425b",
+      "source_section_sha256": "b885cb2d790aa111edd5a2187929c52d89386f65a54a16ff400fac5678b1d6cf",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -546,7 +546,7 @@
     "8.6": {
       "source_title": "8.6 Disputes and Succession",
       "source_anchor": "86-disputes-and-succession",
-      "source_section_sha256": "af8984783055148bc0fc57b168e67bdcf564b849bd2df860414d8f321385fd03",
+      "source_section_sha256": "1bee1be9bdde202d028695a65920c5ceb1c0433dc2e530771c44b21300d59ac1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

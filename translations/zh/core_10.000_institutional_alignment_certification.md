@@ -47,8 +47,8 @@ Source SHA-256: a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221
   - [Article XI-E](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation)（*机构成立与企业创建*）。
 - 下游：[§1](#1-purpose-and-role)至[§11](#11-relationship-to-standing)；第十一章（[11.000](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)）；[Chapter Fourteen](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (14.000)。
 - 配合阅读：
-  - [Institutional Alignment Certification](../../definitions/institutional_certification.md#institutional-alignment-certification)和
-  - [Institutional Certification Record](../../definitions/institutional_certification.md#institutional-certification-record)（*第五章含义*）；
+  - [Institutional Alignment Certification](../../z_subcore_definitions/institutional_certification.md#institutional-alignment-certification)和
+  - [Institutional Certification Record](../../z_subcore_definitions/institutional_certification.md#institutional-certification-record)（*第五章含义*）；
   - **CI-8.205 §6**（*System和Institutional Charter内容、审查与成立模板*）；
   - **CF-14.425**（*完整性保障、反俘获运营及防止自我裁判支持*）。
 
@@ -84,7 +84,7 @@ Source SHA-256: a163a782114e584d09e295db66fe8b1b10a005b0f00116c8360396a0535ff221
   - [Institution](../../core_05.040_band_continuity.md#institution)；
   - [Institutional Charter](../../core_05.040_band_continuity.md#institutional-charter)；
   - [System Charter](../../core_05.040_band_continuity.md#system-charter)；
-  - [Business Creation](../../definitions/collective_choice_and_association.md#business-creation)。
+  - [Business Creation](../../z_subcore_definitions/collective_choice_and_association.md#business-creation)。
 
 </details>
 
@@ -127,7 +127,7 @@ System方面：
 
 #### 1.1 哪些对象接受认证
 
-Class L或更高类别的机构属于本章范围，类别依照[§2.1 Institution class](#21-institution-class)确定。这也包括完全不运行System的机构：它没有System Certification Record可供引用，其类别根据自身影响确定。机构的**组合**是其运营、尽责管理或实质控制的System集合（[Portfolio](../../definitions/efficiency_capacity_dependency.md#portfolio)）。
+Class L或更高类别的机构属于本章范围，类别依照[§2.1 Institution class](#21-institution-class)确定。这也包括完全不运行System的机构：它没有System Certification Record可供引用，其类别根据自身影响确定。机构的**组合**是其运营、尽责管理或实质控制的System集合（[Portfolio](../../z_subcore_definitions/efficiency_capacity_dependency.md#portfolio)）。
 
 - **Class A、B、C和L：**流程适用，并依照[§2.2 Scaling by class](#22-scaling-by-class)按类别调整。
 - **Class P：**鼓励采用该流程，也可以自愿使用。若重新分类为Class L或更高类别，或机构自愿声称符合宪法要求，流程即变为强制。Class P机构决定承担新的实质权限时，在依照[§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)发出通知时，即重新分类为至少Class L；因为该权限按定义具有实质意义（[§9.2.1 What counts as new material authority](#921-what-counts-as-new-material-authority)），而在任何领域具有实质影响的机构至少属于Class L（[§2.1 Institution class](#21-institution-class)，第2项）。重新分类自发出通知起持续有效，直至在核准前撤回通知，或该权限未获核准为止，前提是尚未行使该权限。此时机构恢复为Class P，有限的首次认证结束。新通知会重新启动该流程；未经核准便行使权限，仍依照[§9.2.2 Recertification for new material authority](#922-recertification-for-new-material-authority)（*未通知或尚未核准*）作出认定。这与[Chapter Nine Part A §1 Purpose and Role](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role)一致。
@@ -291,7 +291,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
      - 谁实际指挥该职务担任者；
      - 该担任者因何获得薪酬和晋升；
      - 该担任者在该职能中可核验地做过什么；以及
-     - 任何曾提出[受保护举报](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)或拒绝非法或违宪指令（[Chapter One §17.5 Duty to Resist](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）的人——包括该职务担任者本人——是否因此受到惩罚。
+     - 任何曾提出[受保护举报](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)或拒绝非法或违宪指令（[Chapter One §17.5 Duty to Resist](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）的人——包括该职务担任者本人——是否因此受到惩罚。
    - 不逐一核验未担任受涵盖职务的工作人员。工作人员保障核查（[Chapter Seven §5.6 Staff safeguards check](core_07_charters.md#56-staff-safeguards-check)）涵盖这些工作人员；评议所也以同样方式对照观察到的运行情况检验该核查。它须询问：
      - 机构的任命、薪酬、晋升和免职规则是否未奖励违背机构既定宗旨的行为；
      - 是否存在受保护举报渠道，且使用该渠道或拒绝非法或违宪指令的工作人员是否均未受惩罚；以及
@@ -306,7 +306,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
    - 第3、4和5项须与本项一并解读；同一事实不得在多个项目下重复认定。
 8. **机构自身的机构职责：**
    - 须依据观察到的运行情况检验机构是否遵守采纳的机构文本对其规定的机构职责，而非仅凭声明接受。相关职责见**CI-8.210**（*利益冲突完整性、反俘获与反腐败*）、**CI-6.205**（*透明度、参与以及可及的质疑和服务渠道*）、**CI-6.215**（*资源尽责管理与激励完整性*）和**CI-12.205**（*补救系统与机构救济能力*）。
-   - 检验须询问机构的监督、问责、参与和及时处理渠道是否存在、实际可用，并且是否在机构自行规定的期限内回应。该期限不得长于该机构类别的时间底线（[Article XXVI-C](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)（*及时解决与反拖延底线*）以及[CF-14.445 §3.1 Stage Targets and Outer Bounds](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)中相应等级的目标）；机构声明的期限若更长，本身即须作出认定。
+   - 检验须询问机构的监督、问责、参与和及时处理渠道是否存在、实际可用，并且是否在机构自行规定的期限内回应。该期限不得长于该机构类别的时间底线（[Article XXVI-C](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)（*及时解决与反拖延底线*）以及[CF-14.445 §3.1 Stage Targets and Outer Bounds](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)中相应等级的目标）；机构声明的期限若更长，本身即须作出认定。
    - 渠道仅存在于纸面上、无法触达或未能及时回应，均须分别作出认定。
    - 这些职责仍由上述文本管辖，此处只作引用，不予重述。第3至5项认定的事实不得在本项下重复认定。
 
@@ -704,7 +704,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
 
      只有该评议所有权裁定任何暂停、接管、结构性分离或解散。本章不创设上述任何措施。
 - **移送至对具名有感知者有管辖权的论坛：**如果认证结论依据的是职位持有人不真实，或某有感知者使用该机构实施违规，主论坛也应将事实移送至对该有感知者有管辖权的论坛。
-   - **转往锁定或临时限制：**若已核实的认定涉及违规，则应依据[第十二章 §5.5 特别锁定](../../core_13.000_standing_integration.md#65-special-locks)将事项转交至机构权限资格锁定机制。若只满足[临时限制](../../definitions/accountability_and_redress.md#interim-hold)的理由，则应依据[第十四章 §5 对具名感知者路径的临时限制](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)转交至临时限制程序。该限制针对的是该感知者的权限，绝不针对机构。
+   - **转往锁定或临时限制：**若已核实的认定涉及违规，则应依据[第十二章 §5.5 特别锁定](../../core_13.000_standing_integration.md#65-special-locks)将事项转交至机构权限资格锁定机制。若只满足[临时限制](../../z_subcore_definitions/accountability_and_redress.md#interim-hold)的理由，则应依据[第十四章 §5 对具名感知者路径的临时限制](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)转交至临时限制程序。该限制针对的是该感知者的权限，绝不针对机构。
 6. **资格地位：**影响仅通过[§11 与资格地位的关系](#11-relationship-to-standing)产生。首次认证遭拒也适用此规则：其背后的认定可以按照[§11.2 每一种认证结果](#112-every-certification-outcome)提供输入，条件与其他认证结果相同。
 
 未认证的机构可以继续存在、公布其机构章程、运营，并按照第九章 B 部分 §7.4（*并非永久禁入*）的条件重新申请。在再认证为新实质权限扫清障碍之前，该机构不得行使此类权限（[§9.2.2 新实质权限的再认证](#922-recertification-for-new-material-authority)）。
@@ -731,7 +731,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
   - [CS-6.310 B 部分 §9.3 O 类](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)。
 - 下游：[§9](#9-recertification-and-reopening)；[§10](#10-challenging-a-certification)；[§11](#11-relationship-to-standing)。
 - 配合阅读：
-  - [机构认证记录](../../definitions/institutional_certification.md#institutional-certification-record)；
+  - [机构认证记录](../../z_subcore_definitions/institutional_certification.md#institutional-certification-record)；
   - [章程角色图](../../core_05.040_band_continuity.md#charter-role-map)。
 
 </details>
@@ -796,9 +796,9 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
   - [第一章 §19.6 所有权或结构变化时继续承担责任](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes)（1.010 §19.6）。
 - 下游：[§10](#10-challenging-a-certification)；[§11](#11-relationship-to-standing)；[第十四章](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction)（14.000）。
 - 配合阅读：
-  - [再认证](../../definitions/system_certification.md#recertification)；
-  - [临时认证](../../definitions/system_certification.md#provisional-certification)；
-  - [完整认证](../../definitions/system_certification.md#full-certification)；
+  - [再认证](../../z_subcore_definitions/system_certification.md#recertification)；
+  - [临时认证](../../z_subcore_definitions/system_certification.md#provisional-certification)；
+  - [完整认证](../../z_subcore_definitions/system_certification.md#full-certification)；
   - **CF-14.435 §6**（*不得自行调查*）。
 
 </details>
@@ -857,7 +857,7 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
 - **职务担任者事件：**
   - 涉及职务的担任者发生变化；
   - 职务的控制者发生变化；
-  - 对某担任者实施经核实的资格锁定或[临时限制](../../definitions/accountability_and_redress.md#interim-hold)；或
+  - 对某担任者实施经核实的资格锁定或[临时限制](../../z_subcore_definitions/accountability_and_redress.md#interim-hold)；或
   - 认定成立审查陈述为虚假或不完整；
 - **准备度事件，**依据[第九章 B 部分 §7.3 补救准备度：纠正的意愿与能力](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct)：
   - 未在期限内完成证明步骤或认证条件；或
@@ -904,16 +904,16 @@ System的上线门槛彼此独立，仍由System自身承担。依照[Chapter Ni
   - **只核准，不拒绝：**自动筛查可以核准新权限，也可以按现行记录已有依据的认证条件核准。自动筛查不得自行指出阻碍事项（即[§9.2.3 阻止核准新实质权限的事项](#923-blockers-to-clearing-new-material-authority)所列事项），也不得拒绝核准。筛查可以标记潜在阻碍事项，但只有牵头评议所中的感知者审查员，在查看标记内容之后，才能认定存在阻碍事项。
   - **A、B 和 C 类：**牵头评议所中的感知者审查员应确认每项核准，核准之后才算正式答复。这适用于属于上述类别的机构，也适用于新权限将使其归入上述类别的机构。确认仍受受理目标期限约束。审查员隶属牵头评议所；该评议所已经持有核验或授权席位，且必须独立于该机构（[§6.1 机构认证中的四个席位](#61-four-seats-in-an-institutional-certification)）。
   - **L 和 P 类：**自动核准即为正式答复，无需确认。P 类机构发出通知时会被重新分类为至少 L 类（[§1.1 谁接受认证](#11-who-is-certified)），因此对该机构适用 L 类规则。
-  - **特殊情况：**在任何类别中，若筛查标记了潜在阻碍事项、无法判断该权限是否已被涵盖或是否具有实质性，或者机构或受影响的感知者要求审查，则改由感知者审查员处理。审查请求应在[相应受理目标期限](../../definitions/timing_and_urgency.md#tier-window)内答复，期限从提出请求之日起算。提出审查请求不会延长期限窗口。
+  - **特殊情况：**在任何类别中，若筛查标记了潜在阻碍事项、无法判断该权限是否已被涵盖或是否具有实质性，或者机构或受影响的感知者要求审查，则改由感知者审查员处理。审查请求应在[相应受理目标期限](../../z_subcore_definitions/timing_and_urgency.md#tier-window)内答复，期限从提出请求之日起算。提出审查请求不会延长期限窗口。
   - **同一记录与同一时钟：**记录应说明已执行的检查，因此可以像质疑其他决定一样质疑自动核准。自动化不会延长受理目标期限或分级期限窗口；筛查系统停机或未能答复，视为错过下方要点所述的答复期限。评议所应像对其使用的任何系统一样，对筛查系统负责（[§6.3 评议所、认证方与记录办公室作为机构](#63-forums-certifiers-and-record-offices-as-institutions)）。
 - **等待要求：**再认证核准该权限之前，机构不得行使新权限。
   - **所有类别都要等待：**任何类别都不豁免；紧急情形或情况紧迫都不能免除等待。
   - **其他一切照常继续：**机构已经开展的活动继续进行（[§1.2 成立或运营不需许可，也没有门槛](#12-no-permission-and-no-gate-on-forming-or-running)）。
   - **保护措施无需等待：**评议所无需等再认证完成，即可紧急保护受影响的感知者（[第九章 B 部分 §6.2 监督程序](core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence)）。这项保护是为了保护感知者，并非机构提前行使权限的理由。
-- **核准后即公布：**牵头评议所应在每项核准作出后立即公布，包括暂时核准，并开放[§10 对认证提出质疑](#10-challenging-a-certification)所规定的质疑途径。权限一经核准，机构即可行使；无需等待通知期届满或质疑得到裁定。受影响的感知者可以像质疑其他决定一样对核准提出质疑，也可以申请暂停执行或临时保护；此类申请无需等待（[§9.2.2 新实质权限的再认证](#922-recertification-for-new-material-authority)，*保护措施无需等待*）。公布时，牵头评议所还应通知其已知的受影响感知者以及相关系统的评议所。暂停执行或临时保护申请应在相应受理目标期限内答复（[CF-14.445 §3.1 阶段目标与外部界限](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)）；若适用紧急情境期限，则应在该期限内答复。
+- **核准后即公布：**牵头评议所应在每项核准作出后立即公布，包括暂时核准，并开放[§10 对认证提出质疑](#10-challenging-a-certification)所规定的质疑途径。权限一经核准，机构即可行使；无需等待通知期届满或质疑得到裁定。受影响的感知者可以像质疑其他决定一样对核准提出质疑，也可以申请暂停执行或临时保护；此类申请无需等待（[§9.2.2 新实质权限的再认证](#922-recertification-for-new-material-authority)，*保护措施无需等待*）。公布时，牵头评议所还应通知其已知的受影响感知者以及相关系统的评议所。暂停执行或临时保护申请应在相应受理目标期限内答复（[CF-14.445 §3.1 阶段目标与外部界限](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)）；若适用紧急情境期限，则应在该期限内答复。
 - **推定核准：**推定该权限已经核准。牵头评议所只有在根据记录中列明的证据证明存在[§9.2.3 阻止核准新实质权限的事项](#923-blockers-to-clearing-new-material-authority)所列阻碍事项时，才可以拒绝核准。若可以通过针对该阻碍事项附加认证条件加以控制，则应附加这些条件并核准权限，不得拒绝。
 - **核准的含义：**再认证以临时认证或完整认证告终，可以附加或不附加认证条件；行使该权限前必须完成的每项认证条件都已经过独立核验。
-- **评议所未能及时答复时：**牵头评议所必须在相应受理目标期限内作出正式答复（[CF-14.445 §3.1 阶段目标与外部界限](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)）。答复应核准该权限、附加认证条件后核准该权限，或说明阻碍事项及其依据证据。答复指出阻碍事项时，应给予机构答复机会，并由评议所在上述分级期限窗口内作出决定。
+- **评议所未能及时答复时：**牵头评议所必须在相应受理目标期限内作出正式答复（[CF-14.445 §3.1 阶段目标与外部界限](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)）。答复应核准该权限、附加认证条件后核准该权限，或说明阻碍事项及其依据证据。答复指出阻碍事项时，应给予机构答复机会，并由评议所在上述分级期限窗口内作出决定。
   - **暂时核准：**若在受理目标期限内未作出正式答复，或所述阻碍事项未能在分级期限窗口内裁定，则暂时核准该权限，并适用[第九章 B 部分 §7.2 认证缺陷与纠正](core_09.005_system_alignment_certification_record_process.md#72-certification-defects-and-correction)规定的临时保护和依赖限制。
   - **评议所缺陷：**错过目标期限或期限窗口是评议所的缺陷，并非机构的过错。应将其记入记录、纠正，并依照[第十四章 §6 及时解决、实质性分级与反拖延纪律](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline)（*超期审查*）对超期情况进行审查。
   - **移交给其他评议所：**再认证请求应转交给同一族系中的其他评议所（[第十四章 §3 移交、合并与协调](core_11_forum.md#3-transfer-consolidation-and-coordination--continuity-and-anti-capture)）。该评议所应按机构类别的常规期限窗口继续进行再认证，期限从移交之日起算。
@@ -966,7 +966,7 @@ flowchart TD
 - 评议所进行再认证的成本或工作量；或
 - 通过已公布途径对认定提出的善意争议（[第九章 B 部分 §7.3.1 意愿](core_09.005_system_alignment_certification_record_process.md#731-willingness)）。
 
-**限制措施与锁定仍然适用。** **第 XI-E 条**（*机构形成与企业创设*）中的三项有限门槛各自依其规定适用。针对具名感知者的[临时限制](../../definitions/accountability_and_redress.md#interim-hold)或资格锁定，会在所指明的路径范围内禁止该感知者取得或行使新权限。限制针对感知者，而非机构；它也不是针对机构的阻碍事项，因此仍可核准由其他持有方行使该权限。
+**限制措施与锁定仍然适用。** **第 XI-E 条**（*机构形成与企业创设*）中的三项有限门槛各自依其规定适用。针对具名感知者的[临时限制](../../z_subcore_definitions/accountability_and_redress.md#interim-hold)或资格锁定，会在所指明的路径范围内禁止该感知者取得或行使新权限。限制针对感知者，而非机构；它也不是针对机构的阻碍事项，因此仍可核准由其他持有方行使该权限。
 
 在评议所决定不予核准之前，应将阻碍事项及证据告知机构，并给予机构在分级期限窗口内答复的机会。决定应在记录中说明理由（[第九章 C 部分 §8.1 记录的最低内容](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents)）。
 
@@ -1084,7 +1084,7 @@ flowchart TD
 
 - **仅限实质性事项：**只有当某项认定对机构系统具有实质影响，且按机构类别调整后仍属实质性，才会重新开启系统审查。在首次申报中记录并纠正的轻微认定不会触发重新开启。
 - **每项认定只触发一次：**每项认定只会为每个系统重新开启一次审查。依据本节重新开启的审查中作出的原因认定或缺陷认定，不会因此成为该项认定触发本节的新的理由；未发出下述通知属于项目 3 下的缺陷，而非同一认定的新的触发理由。系统若因重新开启的审查而未通过或被撤销认证，仍属于[§9.2 重新开启的触发条件](#92-reopening-triggers)和[§9.5 系统认证引发的连锁影响](#95-cascade-from-system-certifications)所指的被引用系统事件。
-- **立即通知：**若机构认证被拒或撤销，本项通知与[§7.5 机构认证被拒或撤销的影响](#75-effects-of-denial-and-revocation-for-an-institution)（项目 2）中的通知相同。机构的治理权限方应将违规情况通知各相关系统认证审查的牵头评议所，并请求重新开启该系统的审查。通知应立即发出。若未发出，则由作出认定的评议所自认定之日起，按机构类别相应的受理目标期限发出通知（[CF-14.445 §3.1 阶段目标与外部界限](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)），通知上述牵头评议所和机构认证审查的牵头评议所。若不存在此类牵头评议所（例如 P 类机构、机构或系统仍处于首次期限窗口内，或认证审查已逾期），则作出认定的评议所应按照[§6.2 评议所职责与顺序](#62-forum-roles-and-sequence)，将重新开启的审查转交给本应承办该审查的评议所。治理权限方未发出通知，构成项目 3（承担问责责任的权限方）下的缺陷，并适用[§9.4 防规避](#94-non-evasion)。
+- **立即通知：**若机构认证被拒或撤销，本项通知与[§7.5 机构认证被拒或撤销的影响](#75-effects-of-denial-and-revocation-for-an-institution)（项目 2）中的通知相同。机构的治理权限方应将违规情况通知各相关系统认证审查的牵头评议所，并请求重新开启该系统的审查。通知应立即发出。若未发出，则由作出认定的评议所自认定之日起，按机构类别相应的受理目标期限发出通知（[CF-14.445 §3.1 阶段目标与外部界限](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)），通知上述牵头评议所和机构认证审查的牵头评议所。若不存在此类牵头评议所（例如 P 类机构、机构或系统仍处于首次期限窗口内，或认证审查已逾期），则作出认定的评议所应按照[§6.2 评议所职责与顺序](#62-forum-roles-and-sequence)，将重新开启的审查转交给本应承办该审查的评议所。治理权限方未发出通知，构成项目 3（承担问责责任的权限方）下的缺陷，并适用[§9.4 防规避](#94-non-evasion)。
 - **关闭重新开启的审查：**若认定与某系统无关，该系统的牵头评议所可在相应受理目标期限内以简短记录说明并关闭该系统的重新开启审查。
 - **重新审查每个系统：**每个系统认证审查的牵头评议所应依照[第九章 C 部分 §9.1 再认证时间表与新记录](core_09.010_system_alignment_certification_record_recertification.md#91-recertification-schedule-and-the-new-system-certification-record)，将审查作为重新开启的审查，并建立一份链接至上一份记录的新记录。机构的认定是[第九章 A 部分 §3.1 治理、激励与可质疑性纪律](core_09.000_system_alignment_certification_evaluation.md#31-governance-incentive-and-contestability-discipline)所指的一项证据；审查应考察违规对该系统的影响。审查按[第九章 C 部分 §9.3.4 分级期限窗口](core_09.010_system_alignment_certification_record_recertification.md#934-tier-windows)规定的期限窗口进行，级别推定与系统类别相同。
 - **这是审查，不是结果：**重新开启不会改变任何系统的结果、状态或认证条件。系统自身的认证审查应依据自身的认定决定后续事项。
@@ -1107,8 +1107,8 @@ flowchart TD
   - [领域特定实质性](definitions/materiality_and_scrutiny.md#domain-specific-materiality)。
 - 下游：[§11](#11-relationship-to-standing)。
 - 配合阅读：
-  - [机构认证记录](../../definitions/institutional_certification.md#institutional-certification-record)；
-  - [可质疑性](../../definitions/accountability_and_redress.md#contestability)。
+  - [机构认证记录](../../z_subcore_definitions/institutional_certification.md#institutional-certification-record)；
+  - [可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability)。
 
 </details>
 
@@ -1132,7 +1132,7 @@ flowchart TD
 
 [第九章 C 部分 §10.1 质疑途径何时开放](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens)适用；其中将系统理解为机构。质疑途径开放的时间及其持续开放的期限如下：
 
-- **已有利益相关者的机构：**其质疑途径已经开放，或在记录开启时开放。本规则适用于处于[第 XXVIII-A 条](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window)（*分阶段采纳与权利底线连续性*）过渡期的机构，也适用于正在进行[后续认证审查](../../definitions/system_certification.md#certification-pass)的机构。
+- **已有利益相关者的机构：**其质疑途径已经开放，或在记录开启时开放。本规则适用于处于[第 XXVIII-A 条](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window)（*分阶段采纳与权利底线连续性*）过渡期的机构，也适用于正在进行[后续认证审查](../../z_subcore_definitions/system_certification.md#certification-pass)的机构。
 - **尚无利益相关者的机构：**首次认证结果公布时，即开放已公布的记录质疑途径，无论结果为何。这样从一开始就能提出质疑并暂停依赖。在此之前，记录中仍须列明质疑途径（[§6.2 评议所职责与顺序](#62-forum-roles-and-sequence)），且审查期间始终可以使用[§10.2 可质疑途径](#102-contestability-paths)中的其他途径。
 
 上述两项取代了第九章 C 部分 §10.1 质疑途径何时开放中依赖系统上线的条款；其余规定仍按该节执行。利益相关者是机构对其产生实质影响或实质依赖机构的感知者，应由评估认定，而非由机构自行界定。只要机构有利益相关者，质疑途径就必须持续开放。若机构在认证后新增利益相关者，应依照[§9 再认证与重新开启](#9-recertification-and-reopening)重新开启审查。机构有利益相关者，却没有开放的记录质疑途径时，声称机构已实现对齐即缺乏依据。
@@ -1186,7 +1186,7 @@ flowchart TD
 
 #### 11.1 可以纳入资格地位评估的内容
 
-只有[机构认证记录](../../definitions/institutional_certification.md#institutional-certification-record)可以向资格地位评估传递事实；事实归入哪一方，应依照[两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)决定。任何内容都必须先通过第十一章的经核实输入门槛（[第十一章 §3 核实与记录要求](core_11_standing_assessment.md#25-verified-input-gate)）；具体见下文[§11.3 经核实输入门槛](#113-verified-input-gate)：
+只有[机构认证记录](../../z_subcore_definitions/institutional_certification.md#institutional-certification-record)可以向资格地位评估传递事实；事实归入哪一方，应依照[两项宪法宗旨](core_00_preamble.md#two-constitutional-aims)决定。任何内容都必须先通过第十一章的经核实输入门槛（[第十一章 §3 核实与记录要求](core_11_standing_assessment.md#25-verified-input-gate)）；具体见下文[§11.3 经核实输入门槛](#113-verified-input-gate)：
 
 - 若机构认证记录显示机构自身行为确实符合权利底线，则可为**繁盛**一方提供经核实的输入，用于建立**贡献型资格记录**（[§11.4 贡献型资格记录](#114-contribution-standing-record)）。
 - 若机构认证记录证明机构被错误分类、隐瞒缺陷，或以损害权利底线的方式运营，则可为**问责**一方提供经核实的输入，用于建立**违规型资格记录**（[§11.5 违规型资格记录](#115-violation-standing-record)）。

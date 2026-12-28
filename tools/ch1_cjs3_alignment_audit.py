@@ -14,6 +14,8 @@ Usage:
 
 from __future__ import annotations
 
+from corpus_paths import JOINT_STRUCTURE_DIR
+
 import argparse
 import csv
 import json
@@ -40,7 +42,7 @@ EXPECTED_CLUSTER_IDS = [
 ]
 
 
-CLUSTER_MAP_FILE = "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md"
+CLUSTER_MAP_FILE = f"{JOINT_STRUCTURE_DIR}/cjs_03.105_cross_implementation_operational_terms.md"
 _CLUSTER_ROW = re.compile(r"^\|\s*\*\*(CJS-3\.(?:110|115|120|125|130|135)\s+§\d+)")
 
 

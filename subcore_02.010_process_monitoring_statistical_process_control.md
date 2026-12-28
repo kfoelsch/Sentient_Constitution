@@ -78,7 +78,7 @@ A process can be steady and still cause too much harm. So each reading asks two 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk).
-- Read with: [Subcore 7-E §4.2 How It Assesses Risk](subcore_07.050_public_risk_office.md#42-how-it-assesses-risk).
+- Read with: [Subcore 7-E §4.2 How It Assesses Risk](z_subcore_offices/subcore_07.050_public_risk_office.md#42-how-it-assesses-risk).
 
 </details>
 
@@ -99,8 +99,8 @@ Every process is measured this way:
 
 Dangers too severe for an average alone are handled this way:
 
-- **Irreversible or catastrophic outcomes:** where a realistic outcome of the process, and not one that is merely conceivable, is [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, the yearly LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
-- **Shared existential causal pathways:** a causal pathway to [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets every condition of the existential-risk route in [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) is handled apart:
+- **Irreversible or catastrophic outcomes:** where a realistic outcome of the process, and not one that is merely conceivable, is [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, the yearly LEQU at risk is not less than the LEQU that would be lost in the worst such outcome.
+- **Shared existential causal pathways:** a causal pathway to [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets every condition of the existential-risk route in [Subcore 8-A §5.2 Class B](subcore_08.010_system_classification.md#52-class-b-critical-high-dependency-systemically-significant-systems) is handled apart:
   - **Published beside the figure:** it is assessed and published beside the yearly LEQU at risk, not added into it, and it makes the system at least Class B by that route
   - **Everything else counts:** all other harm the process can do counts in full, and so does a causal pathway that fails any of those conditions
 
@@ -108,7 +108,7 @@ Dangers too severe for an average alone are handled this way:
 
 *In plain terms: many small loads on nature add up to a large one. Each process counts the part it adds, so a small source stays small and a large source cannot hide in the crowd.*
 
-[Environmental stress](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) is the combined load that many sources put on living systems, as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes. Greenhouse gases are one part of it. Each process counts its [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share).
+[Environmental stress](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) is the combined load that many sources put on living systems, as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes. Greenhouse gases are one part of it. Each process counts its [Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share).
 
 <a id="331-finding-the-environmental-stress-share"></a>
 ##### 3.3.1 Finding the Environmental Stress Share
@@ -136,7 +136,7 @@ The Environmental Stress Share applies in full and uses published per-unit figur
 
 - **No excuse in being one of many:** the Environmental Stress Share counts in full, whether or not stopping this one source would change the outcome
 - **Not the whole catastrophe:** the Environmental Stress Share takes the place of the worst-outcome rule in [§3.2 Severe Dangers](#32-severe-dangers), unless the process's own amount could by itself bring about the outcome or cross a tipping point
-- **The figure per unit:** the Public Risk Office publishes it under [Subcore 7-E §4.2 How It Assesses Risk](subcore_07.050_public_risk_office.md#42-how-it-assesses-risk). Until it does, the Operating Party uses the best published independent estimate and says which.
+- **The figure per unit:** the Public Risk Office publishes it under [Subcore 7-E §4.2 How It Assesses Risk](z_subcore_offices/subcore_07.050_public_risk_office.md#42-how-it-assesses-risk). Until it does, the Operating Party uses the best published independent estimate and says which.
 
 The same method applies to any other danger that builds up from many sources.
 
@@ -145,7 +145,7 @@ The same method applies to any other danger that builds up from many sources.
 Each assessment is stated, published, and used on these terms:
 
 - **Uncertainty stated:** each assessment states its method, its data, and its uncertainty. Where the uncertainty spans a line of the class floor in [Subcore 8-A §4.1 Risk Line](subcore_08.010_system_classification.md#risk-line), the higher class applies until better data show otherwise.
-- **Published and open to challenge:** the assessment is published with the System Charter or Institutional Charter and reviewed at each certification. The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and any affected sentient may challenge it. The Operating Party that claims a lower risk carries the burden of showing it, under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation).
+- **Published and open to challenge:** the assessment is published with the System Charter or Institutional Charter and reviewed at each certification. The [Subcore 7-E Public Risk Office](z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and any affected sentient may challenge it. The Operating Party that claims a lower risk carries the burden of showing it, under [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation).
 - **What the figure does and does not do:**
   - **It sets duties of care:** the yearly LEQU at risk decides only two things: the lowest class the System or Institution can hold under the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line), and how closely each process is watched under §4 (*Monitoring Class*) and §5 (*What Each Class Requires*).
   - **It restricts no one:** a high figure is not by itself a reason to halt, limit, license, or penalize any sentient or Operating Party. Any such restriction needs its own showing under [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (*Restricting in risk's name*).
@@ -216,7 +216,7 @@ Higher classes add formal control charts, capability reporting, sensitive shift 
   - **Control charts:** keep control charts with stated control limits, stating how the limits were calculated, which signals warrant investigation, and the confidence a finding needs.
   - **Tolerance:** publish the tolerance for each measure and report, with each reading, whether the process is in control and whether it is in tolerance (§6 *Reading the Measures*).
   - **Capability:** report how much of the process's output falls within tolerance.
-  - **Verified:** the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the method at each certification.
+  - **Verified:** the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the method at each certification.
 - **Class A:**
   - **Sensitive detection:** add methods that detect small, sustained shifts early, such as cumulative-sum or weighted moving-average charts.
   - **As results arrive:** monitor as often as new results arrive, not only at review dates.
@@ -242,7 +242,7 @@ Control charts cannot see events that are too rare to chart. Where §3 (*Measuri
 
 A public institution's capacity figures under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) decide when lent staff, surge funding, and a handover start. So, whatever the monitoring class of its other processes, every public institution:
 
-- **At least Class B methods:** keeps control charts of its capacity figures under the Class B duties, with its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) and lower alert threshold marked on them;
+- **At least Class B methods:** keeps control charts of its capacity figures under the Class B duties, with its [capacity threshold](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) and lower alert threshold marked on them;
 - **Trend toward the threshold:** treats a sustained trend toward its capacity threshold as a special-cause signal, investigates it under §6 (*Reading the Measures*) before the threshold is reached, and reports it at once to the Public Backup Office; and
 - **Steadily near the threshold:** treats figures that are in control but stay near or past the threshold as in control but out of tolerance under §6 (*Reading the Measures*), so that the fix goes to staffing or funding, not to the staff who do the work.
 
@@ -283,11 +283,11 @@ Where no one can find the cause or a fix, the question is published under [§9 T
 
 A material signal in a public institution's results also goes automatically, in totals, to each office that can act on it:
 
-- **To judge the risk:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), where others may be at risk.
-- **To find the cause:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), where the institution cannot find it or the problem returns.
-- **To update a standard:** the [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), where a standard, design, or method may be part of the cause.
+- **To judge the risk:** the [Subcore 7-E Public Risk Office](z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), where others may be at risk.
+- **To find the cause:** the [Subcore 7-T Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), where the institution cannot find it or the problem returns.
+- **To update a standard:** the [Subcore 7-S Public Standards Office](z_subcore_offices/subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), where a standard, design, or method may be part of the cause.
 
-A System or Institution of Class A, B, or C also sends its monitoring results to the Public Audit Office as they arise, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
+A System or Institution of Class A, B, or C also sends its monitoring results to the Public Audit Office as they arise, under [Subcore 7-G §4.2 Automatic Audit Information](z_subcore_offices/subcore_07.070_public_audit_office.md#42-automatic-audit-information).
 
 <a id="63-when-it-becomes-a-forum-matter"></a>
 #### 6.3 When It Becomes a Forum Matter
@@ -307,7 +307,7 @@ The forum finds where the problem lies, whether in staffing, funding, methods, c
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2) (*Must not*).
-- Read with: [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity).
+- Read with: [Truth (Constitutional Constraint)](z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); [Epistemic Integrity](z_subcore_definitions/truth_and_publication.md#defo21-epistemic-integrity).
 
 </details>
 
@@ -378,7 +378,7 @@ Statistical process control is learned at every point where it is used:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (2.040 §15.2).
-- Read with: [Subcore 7-C §10 Basic Research](subcore_07.030_public_stewardship_office.md#10-basic-research); [Subcore 7-J §6 Public Registry of Replications, Null Results, and Corrections](subcore_07.100_public_research_evaluation_office.md#6-public-registry-of-replications-null-results-and-corrections).
+- Read with: [Subcore 7-C §10 Basic Research](z_subcore_offices/subcore_07.030_public_stewardship_office.md#10-basic-research); [Subcore 7-J §6 Public Registry of Replications, Null Results, and Corrections](z_subcore_offices/subcore_07.100_public_research_evaluation_office.md#6-public-registry-of-replications-null-results-and-corrections).
 
 </details>
 
@@ -403,7 +403,7 @@ A research request is due where the pattern is material and one of these is true
 Each research request is made and answered in the open:
 
 - **What it says:** the pattern, the data behind it in totals, what has been ruled out, and what research would need to answer.
-- **Where it goes:** to the open list that the [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) keeps, and from there to the adopter's public research funders. Similar requests are joined, so that a pattern seen in many places shows as one question.
+- **Where it goes:** to the open list that the [Subcore 7-J Public Research Evaluation Office](z_subcore_offices/subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) keeps, and from there to the adopter's public research funders. Similar requests are joined, so that a pattern seen in many places shows as one question.
 - **How it is answered:** each public funder weighs the requests under its published priority rules, and says in public which it will support and why. No funder has to support one.
 - **What comes back:** results go to everyone who raised the question, and they weigh whether to change the process.
 

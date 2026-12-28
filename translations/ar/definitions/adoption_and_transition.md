@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/adoption_and_transition.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/adoption_and_transition.md)
 
 # Adoption And Transition
 
@@ -14,7 +14,7 @@
 
 - المصب: أرضية الحقوق: [المادة XXVIII-A](../../../core_06.020_rights_part_e.md#article-xxviii-a-phased-adoption-and-rights-floor-continuity) (*الاعتماد المرحلي واستمرارية أرضية الحقوق*).
 - المالك المعياري: يبين هذا التعريف ماهية البوابة. وتحدد [معايير البوابة](adoption_and_transition.md#معايير-البوابة) ما يجب إثباته لفتحها. أما تفاصيل التنفيذ فترد في **CS-10.3** (*معايير البوابة وقواعد التقدم*) و**CI-14** (*الحوكمة الانتقالية والتطور المؤسسي*).
-- يُقرأ مع: [معايير البوابة](adoption_and_transition.md#معايير-البوابة)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)، و[قابلية الرجوع](../../../core_05.040_band_continuity.md#reversibility).
+- يُقرأ مع: [معايير البوابة](adoption_and_transition.md#معايير-البوابة)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، و[قابلية الرجوع](../../../core_05.040_band_continuity.md#reversibility).
 
 </details>
 
@@ -32,7 +32,7 @@
   - **المقياس الأساسي:** [عائلة مقاييس الرقابة](apex_oversight_leg.md#قياس-الرقابة-أسرة-قياس-الديباجة) — *هل يستطيع أصحاب الإحساس رؤية ما تمثله الأنظمة والتحقق منه والاعتماد عليه؟*
 
     **التقييم الأساسي:** تأكد من السجل من أن الخطة لم يكن بوسعها التقدم دون قرار موثق يستند إلى معايير منشورة، وأن القرار وأدلته وتاريخه ظاهرة للمتأثرين.
-  - **المقياس الثانوي:** [معايير البوابة](adoption_and_transition.md#معايير-البوابة)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability).
+  - **المقياس الثانوي:** [معايير البوابة](adoption_and_transition.md#معايير-البوابة)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability).
 
     **التقييم الثانوي:** عند تقييم المسار الأساسي، اختبر ما إذا كان بإمكان أصحاب المصلحة المتأثرين الطعن في قرار البوابة، وما إذا اتسع نطاق الاعتماد دون المرور ببوابة.
 <a id="gate-c"></a>
@@ -53,7 +53,7 @@
 
 - المصب: أرضية الحقوق: **[المادة XXVIII-A](../../../core_06.020_rights_part_e.md#article-xxviii-a-phased-adoption-and-rights-floor-continuity) (*الاعتماد المرحلي واستمرارية أرضية الحقوق*)**؛ **[المادة XXVIII-B](../../../core_06.020_rights_part_e.md#article-xxviii-b-transitional-authority-limits-and-reauthorization) (*حدود السلطات الانتقالية وإعادة الإذن*)**.
 - المالك المعياري: يبين هذا التعريف ماهية معايير البوابة. وتظل محتويات معايير أي خطة بعينها ضمن تلك الخطة وفق **CS-10.3** (*معايير البوابة وقواعد التقدم*) و**CI-14** (*الحوكمة الانتقالية والتطور المؤسسي*)، ولا يجوز لها تضييق هذا التعريف.
-- يُقرأ مع: [البوابة](adoption_and_transition.md#بوابة)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)، و[الحوكمة المتدرجة بحسب التصنيف](materiality_and_scrutiny.md#الحوكمة-المتدرجة-بحسب-التصنيف)، و[قابلية الرجوع](../../../core_05.040_band_continuity.md#reversibility).
+- يُقرأ مع: [البوابة](adoption_and_transition.md#بوابة)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، و[الحوكمة المتدرجة بحسب التصنيف](materiality_and_scrutiny.md#الحوكمة-المتدرجة-بحسب-التصنيف)، و[قابلية الرجوع](../../../core_05.040_band_continuity.md#reversibility).
 
 </details>
 
@@ -85,7 +85,7 @@
     - كل معيار يحدد مقياسه وحده والجهة المسؤولة عنه والمدقق المستقل؛
     - شخصاً مستقلاً عن الجهة المسؤولة تحقق من الأدلة؛ و
     - أتيح لأصحاب المصلحة المتأثرين التعليق على المعايير قبل اعتمادها، ورؤية الأدلة والقرار بعد ذلك.
-  - **المقياس الثانوي:** [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)، و[الحوكمة المتدرجة بحسب التصنيف](materiality_and_scrutiny.md#الحوكمة-المتدرجة-بحسب-التصنيف).
+  - **المقياس الثانوي:** [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، و[الحوكمة المتدرجة بحسب التصنيف](materiality_and_scrutiny.md#الحوكمة-المتدرجة-بحسب-التصنيف).
 
     **التقييم الثانوي:** عند تقييم المسار الأساسي، اختبر ما إذا كانت المعايير صارمة بما يكفي لفئة النظام والمصلحة المرتبطة بما ينتقل، وما إذا كانت أي إعفاءات قد اعتمدت باستقلال واقترنت بضوابط تعويضية محددة المدة.
 <a id="gate-criteria-c"></a>

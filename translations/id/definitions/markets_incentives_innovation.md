@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak rujukan</span></strong></summary>
 
 - Perintah konstitusional: berdasarkan [Bab Satu §19.1.3 pengelolaan bertanggung jawab dan Aplikasi Operator](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application), hadiah dapat secara sah melacak [Kapasitas Produktif](../../../core_05.040_band_continuity.md#productive-capacity) dan [Efisiensi Konstitusional](../../../core_05.040_band_continuity.md#constitutional-efficiency); [Beban yang Dapat Dihindari](../../../core_05.040_band_continuity.md#avoidable-burden) melindungi dari kesibukan kerja, pergudangan, atau gesekan dalam lingkup yang tidak memiliki tujuan konstitusional.
-- Bagi inovasi dengan dampak konstitusional langsung, manfaat publik boleh dinilai memakai [Unit setara masa hidup (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) sebagai satu ukuran magnitudo kontribusi di bawah Bab Delapan.
+- Bagi inovasi dengan dampak konstitusional langsung, manfaat publik boleh dinilai memakai [Unit setara masa hidup (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) sebagai satu ukuran magnitudo kontribusi di bawah Bab Delapan.
 
 </details>
 
@@ -30,8 +30,8 @@
       - dapat ditinjau; dan
       - beralasan.
     - Atribusi bukan pengecualian; kredit dan sejarah sumber boleh bertahan setelah pengecualian apa pun berakhir.
-    - Berlaku di mana struktur imbalan dapat memengaruhi [Kesejahteraan](../../../core_05.040_band_continuity.md#wellbeing), [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constraint), [Kebenaran (batasan konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional), atau [Keagenan bermakna](../../../definitions/agency_consent_expression.md#meaningful-agency).
-  - **Bergantung pada:** [Keperluan](../../../definitions/harm_and_proportionality.md#necessity), [Proporsionalitas](../../../definitions/harm_and_proportionality.md#proportionality), dan [Penguncian sistemik](../../../core_05.040_band_continuity.md#systemic-lock-in) — batas penyusun. Setiap pengecualian harus beralasan menurut keperluan dan proporsionalitas, dan kendali atas pemakaian tidak boleh mengeras menjadi:
+    - Berlaku di mana struktur imbalan dapat memengaruhi [Kesejahteraan](../../../core_05.040_band_continuity.md#wellbeing), [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constraint), [Kebenaran (batasan konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional), atau [Keagenan bermakna](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
+  - **Bergantung pada:** [Keperluan](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Proporsionalitas](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), dan [Penguncian sistemik](../../../core_05.040_band_continuity.md#systemic-lock-in) — batas penyusun. Setiap pengecualian harus beralasan menurut keperluan dan proporsionalitas, dan kendali atas pemakaian tidak boleh mengeras menjadi:
     - kelangkaan tetap;
     - Penguncian sistemik; atau
     - penekanan perbaikan, interoperabilitas, pembelajaran, kerja keselamatan, pengungkapan jujur, atau eksperimen hilir.
@@ -49,7 +49,7 @@
     **Penilaian primer:** Nilai klaim imbalan inovasi dalam urutan ini:
     1. **Identifikasi kontribusi aktual:** Nilai beban pengembangan, kecukupan pengungkapan, dan manfaat publik. Imbalan menuntut kontribusi nyata dan pengungkapan cukup bagi pemahaman mandiri, audit, dan implementasi kemudian — tunduk hanya pada batas sementara yang beralasan.
     2. **Pisahkan atribusi dari pengecualian:** Seorang penggugat boleh mempertahankan kredit, provenans, dan pengakuan setelah jangka pengecualian apa pun berakhir. Kepentingan itu tidak dengan sendirinya membenarkan kendali atas perbaikan, pemakaian ulang, kompatibilitas, penelitian, pendidikan, migrasi, atau implementasi kepentingan publik.
-    3. **Uji keperluan dan proporsionalitas:** Tanyakan apakah eksklusivitas dibutuhkan sama sekali. Tanyakan apakah manfaat publik yang sama atau lebih besar dapat datang lewat alat imbalan yang lebih tidak-membatasi. Setiap pengecualian harus sempit, berbatas waktu, dan dapat ditinjau di bawah [Keperluan](../../../definitions/harm_and_proportionality.md#necessity) dan [Proporsionalitas](../../../definitions/harm_and_proportionality.md#proportionality).
+    3. **Uji keperluan dan proporsionalitas:** Tanyakan apakah eksklusivitas dibutuhkan sama sekali. Tanyakan apakah manfaat publik yang sama atau lebih besar dapat datang lewat alat imbalan yang lebih tidak-membatasi. Setiap pengecualian harus sempit, berbatas waktu, dan dapat ditinjau di bawah [Keperluan](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) dan [Proporsionalitas](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
     4. **Skalakan ke konteks:** Sesuaikan analisis untuk:
        - kelas sistem;
        - [Ketergantungan](../../../core_05.040_band_continuity.md#dependency);
@@ -128,7 +128,7 @@
 - Hilir: Prinsip: [Bab Satu §19.3 Deteksi Ketidaksejajaran](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (1.010 §19.3).
 - Hilir: Prinsip: [Bab Satu §19.4 Koreksi Ketidaksejajaran dan Respon Tangkapan](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) (1.010 §19.4).
 - Komponen klaster: [Keselarasan insentif, integritas indikator pengganti, dan penyelesaian kontingen](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Baca bersama: [*Arsitektur Tata Kelola, Pengawasan, Ketergantungan, Desentralisasi, Konsentrasi, Struktur Pasar, dan Integritas Jalur Keluar*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) di mana ketergantungan, konsentrasi, insentif bentuk tata kelola, atau analisis mutu keluar terlibat secara material; [Bab Lima *Klaim Kontingen, Pasar Kontrak Peristiwa, Permainan Peluang, dan Keuntungan Orang Dalam*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) di mana struktur kontingen terlibat secara material; Penguasaan sistem, Divergensi indikator pengganti, Kebenaran (batasan konstitusional), Integritas epistemik, dan Keagenan bermakna.
+- Baca bersama: [*Arsitektur Tata Kelola, Pengawasan, Ketergantungan, Desentralisasi, Konsentrasi, Struktur Pasar, dan Integritas Jalur Keluar*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) di mana ketergantungan, konsentrasi, insentif bentuk tata kelola, atau analisis mutu keluar terlibat secara material; [Bab Lima *Klaim Kontingen, Pasar Kontrak Peristiwa, Permainan Peluang, dan Keuntungan Orang Dalam*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) di mana struktur kontingen terlibat secara material; Penguasaan sistem, Divergensi indikator pengganti, Kebenaran (batasan konstitusional), Integritas epistemik, dan Keagenan bermakna.
 
 </details>
 
@@ -156,10 +156,10 @@
     - [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [Risiko](../../../core_05.040_band_continuity.md#risk);
     - [Bahaya](../../../core_05.035_band_accountability.md#harm); dan
-    - [Keagenan bermakna](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Keagenan bermakna](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     Ketika topik anak yang lebih spesifik di bawah klaster ini secara material dipertaruhkan, ikuti jalur penilaian anak itu.
-  - **Ukuran sekunder:** [Kesejahteraan](../../../core_05.040_band_continuity.md#wellbeing), [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constraint), [Integritas epistemik](truth_and_publication.md#integritas-epistemik), dan [Keagenan bermakna](../../../definitions/agency_consent_expression.md#meaningful-agency) — ukuran bersama yang dapat mengalahkan keselarasan bahkan ketika target nominal tampak terpenuhi.
+  - **Ukuran sekunder:** [Kesejahteraan](../../../core_05.040_band_continuity.md#wellbeing), [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constraint), [Integritas epistemik](truth_and_publication.md#integritas-epistemik), dan [Keagenan bermakna](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — ukuran bersama yang dapat mengalahkan keselarasan bahkan ketika target nominal tampak terpenuhi.
 
     **Penilaian sekunder:** Ketika memeriksa ukuran primer, tanyakan apakah ukuran bersama ini masih menunjukkan ketidakselarasan bahkan ketika skor resmi tampak baik. Sertakan [Penguasaan sistem](../../../core_05.040_band_continuity.md#system-capture) (struktur kendali terpusat atau tersembunyi yang mengalahkan gugatan atau pengawasan di mana terlibat secara material).
   - **Ukuran tersier:** [Divergensi indikator pengganti](materiality_and_scrutiny.md#penyimpangan-proksi) — di mana jalur imbalan, metrik, atau sinyal tata kelola menggantikan hasil konstitusional nyata.
@@ -206,7 +206,7 @@
 
 - **Apa itu**
   - **Dalam cakupan:** Struktur insentif yang bekerja pada agen, operator, atau komponen penyusun — jalur imbalan, target, sinyal tata kelola, dan struktur sebanding yang secara terduga membentuk perilaku lintas akibat tertunda dan teragregasi.
-  - **Bergantung pada:** [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constraint), [Kebenaran (batasan konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional), [Kepercayaan](../../../core_05.040_band_continuity.md#trust), dan [Keagenan bermakna](../../../definitions/agency_consent_expression.md#meaningful-agency) — target keselarasan penyusun. Struktur insentif harus selaras dengan batas ini dan dengan kestabilan sistemik yang menopang [Kepercayaan](../../../core_05.040_band_continuity.md#trust) yang beralasan.
+  - **Bergantung pada:** [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constraint), [Kebenaran (batasan konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional), [Kepercayaan](../../../core_05.040_band_continuity.md#trust), dan [Keagenan bermakna](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — target keselarasan penyusun. Struktur insentif harus selaras dengan batas ini dan dengan kestabilan sistemik yang menopang [Kepercayaan](../../../core_05.040_band_continuity.md#trust) yang beralasan.
   - **Di luar cakupan:** Penyetelan imbalan lokal berhorizon-pendek yang tidak membentuk perilaku tertunda atau teragregasi menentang batas Keselamatan, Kebenaran, Kepercayaan, atau Keagenan bermakna.
   - **Baca bersama:** [Divergensi indikator pengganti](materiality_and_scrutiny.md#penyimpangan-proksi) di mana skor atau metrik dapat menyembunyikan hasil nyata menentang batas itu — dimiliki pada tingkatan tersier [Keselarasan insentif](markets_incentives_innovation.md#keselarasan-insentif).
 - **Cara mengukur dan menilai**
@@ -231,7 +231,7 @@
 
 - Hilir: Prinsip: [Bab Satu §11.5 Klaim Kontingen, Permainan Peluang, dan Pasar Kontrak Peristiwa](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - Komponen klaster: [Keselarasan insentif, integritas indikator pengganti, dan penyelesaian kontingen](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Baca bersama: [Keselarasan insentif](markets_incentives_innovation.md#keselarasan-insentif); [Klaim Kontingen, Pasar Kontrak Peristiwa, Permainan Peluang, dan Keuntungan Orang Dalam](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- Baca bersama: [Keselarasan insentif](markets_incentives_innovation.md#keselarasan-insentif); [Klaim Kontingen, Pasar Kontrak Peristiwa, Permainan Peluang, dan Keuntungan Orang Dalam](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -240,7 +240,7 @@
 *Dalam bahasa sederhana: taruhan, pasar prediksi, dan pembayaran berbasis-peluang tidak boleh mengimbali bahaya melawan hukum, kuasa orang dalam, atau pembelokan keputusan publik atau fidusia.*
 
 - **Apa itu**
-  - **Dalam cakupan:** Struktur [Klaim kontingen](../../../definitions/markets_incentives_innovation.md#contingent-claim), termasuk bentuk [Permainan peluang](../../../definitions/markets_incentives_innovation.md#game-of-chance) dan [Pasar kontrak peristiwa](../../../definitions/markets_incentives_innovation.md#event-contract-market), di mana relevan secara material.
+  - **Dalam cakupan:** Struktur [Klaim kontingen](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), termasuk bentuk [Permainan peluang](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) dan [Pasar kontrak peristiwa](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market), di mana relevan secara material.
   - **Di luar cakupan:**
     - kontrak atau pertukaran kewajiban-tetap biasa yang bukan bentuk klaim-kontingen, permainan-peluang, atau kontrak-peristiwa; atau
     - harga penyelesaian atau odds sebagai sinyal pasar semata —
@@ -250,20 +250,20 @@
   - **Ukuran primer:** [Keluarga pengukuran Pertanggungjawaban](apex_accountability_leg.md#accountability-measurement-family) — *Apakah struktur imbalan, kuasa pasar, dan kewajiban menjawab menjaga kewajiban tetap nyata?* Pakai di sini untuk menanyakan apakah taruhan, pasar prediksi, dan pembayaran berbasis-peluang menghindari mengimbali bahaya melawan hukum, kuasa orang dalam, atau pembelokan keputusan publik atau fidusia.
 
 **Penilaian utama:** Sistem tersebut harus memenuhi [Bab Satu §19.5 Klaim Kontinjensi, Permainan Peluang, dan Pasar Kontrak Peristiwa](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets), termasuk:
-    - terapkan [Keperluan](../../../definitions/harm_and_proportionality.md#necessity) dan [Proporsionalitas](../../../definitions/harm_and_proportionality.md#proportionality) pada peristiwa dasar yang boleh dipertaruhkan atau diselesaikan makhluk sadar;
+    - terapkan [Keperluan](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) dan [Proporsionalitas](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) pada peristiwa dasar yang boleh dipertaruhkan atau diselesaikan makhluk sadar;
     - jaga resolusi hasil adil dan mandiri — pakai lebih dari satu sumber di mana dapat dikerjakan, dan jaga jalur sengketa terbuka untuk digugat;
     - batasi seberapa banyak konsentrasi, tuas, dan paparan yang dapat diambil pelaku mana pun, diskalakan ke seberapa rentan makhluk sadar dan sistem yang lebih luas;
     - periksa penyalahgunaan di bawah kondisi koordinasi dan berskala tinggi; dan
     - perlakukan harga dan odds hanya sebagai sinyal pasar — bukan, dengan sendirinya, sebagai bukti kebenaran atau kepatuhan; pakai standar bukti yang sama seperti keputusan berdampak-tinggi lain.
-  - **Ukuran sekunder:** [Risiko](../../../core_05.040_band_continuity.md#risk), [Penguasaan jalur resolusi](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), dan [Keuntungan orang dalam](../../../definitions/markets_incentives_innovation.md#insider-advantage) — lapisan integritas yang dapat mengalahkan keselarasan penyelesaian kontingen bahkan ketika kontrol rancangan §11.5 tampak terpenuhi.
+  - **Ukuran sekunder:** [Risiko](../../../core_05.040_band_continuity.md#risk), [Penguasaan jalur resolusi](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), dan [Keuntungan orang dalam](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — lapisan integritas yang dapat mengalahkan keselarasan penyelesaian kontingen bahkan ketika kontrol rancangan §11.5 tampak terpenuhi.
 
     **Penilaian sekunder:** Ketika memeriksa ukuran primer, tanyakan apakah lapisan ini masih menunjukkan ketidakselarasan:
     - [Risiko](../../../core_05.040_band_continuity.md#risk) manipulasi hasil;
-    - [Penguasaan jalur resolusi](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); atau
-    - [Keuntungan orang dalam](../../../definitions/markets_incentives_innovation.md#insider-advantage) atau jalur informasi istimewa lain.
+    - [Penguasaan jalur resolusi](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); atau
+    - [Keuntungan orang dalam](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) atau jalur informasi istimewa lain.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **Apa yang harus berlaku**
-  - **Kegagalan primer:** Struktur penyelesaian di dalam [Klaim kontingen](../../../definitions/markets_incentives_innovation.md#contingent-claim), [Permainan peluang](../../../definitions/markets_incentives_innovation.md#game-of-chance), atau [Pasar kontrak peristiwa](../../../definitions/markets_incentives_innovation.md#event-contract-market) yang secara terduga mengimbali:
+  - **Kegagalan primer:** Struktur penyelesaian di dalam [Klaim kontingen](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [Permainan peluang](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance), atau [Pasar kontrak peristiwa](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) yang secara terduga mengimbali:
     - bahaya melawan hukum;
     - keuntungan korup dari kuasa non-publik; atau
     - distorsi material atas keputusan fidusia atau publik

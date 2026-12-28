@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">کارپس میں مقام (غیرِ عملی): فائل کی ساخت اور پڑھنے کے قواعد</span></strong></summary>
 
-> یہ فائل [انگریزی باب پنجم، استمرار آئینی مقصد](../../../definitions/apex_continuity_aim.md) کا **قارئین کی زبان کا پائلٹ** ہے۔ یہ شعوری آئین کا **پابند حصہ نہیں**۔ یہ **دوسرا آئین نہیں**۔ یہ **ارسال ایڈیشن نہیں**۔ یہ `SC-Corpus-2026.08.09` پر **پن** ہے۔ اگر یہ ترجمہ اور انگریزی اصل میں اختلاف نظر آئے تو نمبر والی [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) جیتتی ہے۔ پڑھنے کا ترتیب اور ایڈیشن میٹاڈیٹا [README.md](../../../README.md) میں رہتے ہیں۔ طریقہ اور لغت: [translations/ur/README.md](../README.md)۔
+> یہ فائل [انگریزی باب پنجم، استمرار آئینی مقصد](../../../z_subcore_definitions/apex_continuity_aim.md) کا **قارئین کی زبان کا پائلٹ** ہے۔ یہ شعوری آئین کا **پابند حصہ نہیں**۔ یہ **دوسرا آئین نہیں**۔ یہ **ارسال ایڈیشن نہیں**۔ یہ `SC-Corpus-2026.08.09` پر **پن** ہے۔ اگر یہ ترجمہ اور انگریزی اصل میں اختلاف نظر آئے تو نمبر والی [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) جیتتی ہے۔ پڑھنے کا ترتیب اور ایڈیشن میٹاڈیٹا [README.md](../../../README.md) میں رہتے ہیں۔ طریقہ اور لغت: [translations/ur/README.md](../README.md)۔
 >
 > **پچھلا (اس زبان میں):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - بالائی: [باب پنجم قطب نما](../core_05__definitions_home.md#باب-پنجم-قطب-نما-اور-تعریف-کا-نقشہ)؛ [دو آئینی مقاصد](../core_00_preamble.md#two-constitutional-aims)؛ سادہ زبان کا مقصد [تمہید §1](../core_00_preamble.md#continuity) پر۔
 - زیریں: اصول: [باب یکم §4.1 لچک اور خود مرمت ڈیزائن](../core_01_a_values_principles.md#10-resilience-and-self-healing-design)؛ [§12 مشترکہ نظام کی صلاحیت](../core_01_c_stewardship_capacity_principles.md)؛ [§11.1.5 آئینی نتیجہ دعووں کی ضبط](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline)؛ [آئینی مقصد کی تحلیل](apex_continuity_aim.md#continuity-aim-decomposition)؛ استمرار کے موضوع جھرمٹ [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band) میں۔
-- ساتھ پڑھیں: [ذمہ دارانہ انتظام](../../../core_05.040_band_continuity.md#stewardship)، [ذمہ دارانہ انتظام کا عیب](../../../core_05.040_band_continuity.md#stewardship-defect)، [ماحولیاتی دیانت](../../../core_05.040_band_continuity.md#ecological-integrity)، [انحصار](../../../core_05.040_band_continuity.md#dependency)، [متبادل اشاروں کا انحراف](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)، [وجودی خطرہ](../../../core_05.040_band_continuity.md#existential-risk)، [زنجیری ناکامی](../../../core_05.040_band_continuity.md#cascading-failure)، [شگفتگی](apex_flourishing_aim.md#flourishing-constitutional) (جوڑا مقصد — کوئی ایک دوسرے کی قیمت پر نہیں پکڑی جا سکتی؛ قلیل مدتی نفع کا پیچھا جو **شرکت**، **نگرانی**، **جوابدہی**، یا **بروقت کارروائی** کو اس سے نیچے کھوکھلا کرے جو [مادی داؤ](../core_00_preamble.md#material-stake) مانگتا ہے **استمرار** ہارتا ہے، چاہے قریب مدتی نتائج بڑھ جائیں)، [آئینی چوکڑی](../core_00_preamble.md#constitutional-tetrad) [مادی داؤ](../core_00_preamble.md#material-stake) کے مطابق پیمانہ (استمرار جائز کیسے رہتی ہے — پانچواں تعمیراتی حصہ نہیں)، استمرار پیمائش خاندان، اور [باب پنجم کی حروف تہجی ڈائریکٹری](../core_05__definitions_home.md#chapter-five-alphabetical-directory)۔
+- ساتھ پڑھیں: [ذمہ دارانہ انتظام](../../../core_05.040_band_continuity.md#stewardship)، [ذمہ دارانہ انتظام کا عیب](../../../core_05.040_band_continuity.md#stewardship-defect)، [ماحولیاتی دیانت](../../../core_05.040_band_continuity.md#ecological-integrity)، [انحصار](../../../core_05.040_band_continuity.md#dependency)، [متبادل اشاروں کا انحراف](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)، [وجودی خطرہ](../../../core_05.040_band_continuity.md#existential-risk)، [زنجیری ناکامی](../../../core_05.040_band_continuity.md#cascading-failure)، [شگفتگی](apex_flourishing_aim.md#flourishing-constitutional) (جوڑا مقصد — کوئی ایک دوسرے کی قیمت پر نہیں پکڑی جا سکتی؛ قلیل مدتی نفع کا پیچھا جو **شرکت**، **نگرانی**، **جوابدہی**، یا **بروقت کارروائی** کو اس سے نیچے کھوکھلا کرے جو [مادی داؤ](../core_00_preamble.md#material-stake) مانگتا ہے **استمرار** ہارتا ہے، چاہے قریب مدتی نتائج بڑھ جائیں)، [آئینی چوکڑی](../core_00_preamble.md#constitutional-tetrad) [مادی داؤ](../core_00_preamble.md#material-stake) کے مطابق پیمانہ (استمرار جائز کیسے رہتی ہے — پانچواں تعمیراتی حصہ نہیں)، استمرار پیمائش خاندان، اور [باب پنجم کی حروف تہجی ڈائریکٹری](../core_05__definitions_home.md#chapter-five-alphabetical-directory)۔
 
 </details>
 
@@ -56,7 +56,7 @@
   - **بنیادی ناکامی:**
     - **استمرار** کو اصلاحیں ہمیشہ کے لیے ٹالنے کے لیے استعمال کرنا؛
     - «استحکام» کو اطاعت سمجھنا جب وہ چھپے خطرے کے انڈیل، ناقابلِ واپسی نقصان، یا ماحولیاتی بوجھ دوسروں پر سرکانے پر کھڑا ہو؛
-    - عام «روشنیاں جلائے رکھنا» کی بات سے [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) یا [بروقت حل](../../../definitions/accountability_and_redress.md#timely-resolution) روکنا؛ یا
+    - عام «روشنیاں جلائے رکھنا» کی بات سے [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) یا [بروقت حل](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) روکنا؛ یا
     - **استمرار** اس طرح پکڑنا جو [شگفتگی](apex_flourishing_aim.md#flourishing-constitutional) کو مادی طور پر ہرا دے بغیر واضح اجازت [باب یکم §6 عمل تنازعے کا حل](../core_01_b_interaction_interpretation.md) کے تحت۔
 
 ---
@@ -118,7 +118,7 @@
 
 *سادہ الفاظ میں: یہ سوال پوچھتے ہیں کہ شعوری وجود اور وہ زندہ نظام جن پر وہ انحصار کرتے ہیں ٹک سکتے ہیں یا نہیں — ماحولیاتی طور پر، قابلِ اعتماد طور پر، اور ناکامی کے پار۔ یہ استمرار پیمائش خاندان کا باب پنجم گھر ہے؛ تمہید §2 سادہ زبان کا زمرہ سوال رکھتی ہے، اور خاندانی جدول اور تعریف کی راہ بندی یہاں رہتے ہیں۔*
 
-*مادیت* ([مادیت کا تعین](../../../definitions/materiality_and_scrutiny.md#materiality)) انضمامی ہے — الگ پیمائش زمرہ نہیں۔ وہ پیمانہ کرتی ہے کہ یہ خاندان [مادی داؤ](../core_00_preamble.md#material-stake) کے تحت کتنی مضبوطی سے لاگو ہوتا ہے۔
+*مادیت* ([مادیت کا تعین](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) انضمامی ہے — الگ پیمائش زمرہ نہیں۔ وہ پیمانہ کرتی ہے کہ یہ خاندان [مادی داؤ](../core_00_preamble.md#material-stake) کے تحت کتنی مضبوطی سے لاگو ہوتا ہے۔
 
 | ذیلی خاندان | سادہ سوال | بنیادی آئینی استعمال |
 |---|---|---|
@@ -135,4 +135,4 @@
 
 **اگلی فائل (اس زبان میں):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**پابند اصل:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**پابند اصل:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

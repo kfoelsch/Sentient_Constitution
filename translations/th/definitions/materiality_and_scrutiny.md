@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -234,7 +234,7 @@
   - **ไม่เป็นสาระ:** เงินกองกลางสมาชิกที่ใช้ซื้อวัสดุของกลุ่มเอง และรายชื่อผู้ติดต่อที่สมาชิกทราบ ซึ่งเก็บไว้เพื่อประกาศของกลุ่มเอง.
   - **บทบัญญัติที่เป็นเจ้าของ:** **Article II-E** (*การจัดการข้อมูลและการพึ่งพาเครือข่าย*), **Article IX** (*รูปลักษณ์ ข้อมูลประสบการณ์ และสิทธิการเผยแพร่*), **Article XVI** (*การตรวจสอบ ความโปร่งใส และการยืนยันอย่างเป็นอิสระ*), และ [บทที่สิบ §3.7 การเก็บบันทึกและอำนาจเปิด](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
 - <a id="domain-specific-materiality-information"></a>**ข้อมูลและความจริง.** *ผู้อื่นจะเชื่อถือคำกล่าวของกลุ่มว่าเป็นจริงเมื่อตัดสินใจเรื่องความปลอดภัย เงิน สุขภาพ สิทธิ หรือสถานะหรือไม่?*
-  - **เป็นสาระเมื่อ:** กลุ่มกล่าว เผยแพร่ ให้คะแนน หรือรับรองสิ่งที่ผู้อื่นคาดหมายได้ว่าจะเชื่อว่าเป็นจริงเพื่อการตัดสินใจดังกล่าว โดยเผยแพร่เกินกลุ่มผู้รู้แหล่งที่มา; หรือดำเนินโครงสร้างพื้นฐาน [Info-Sphere](../../../definitions/privacy_and_information.md#info-sphere) เช่น แพลตฟอร์ม ดัชนี หรือการจัดอันดับ ซึ่งผู้อื่นใช้ค้นหาหรือตัดสินข้อมูล.
+  - **เป็นสาระเมื่อ:** กลุ่มกล่าว เผยแพร่ ให้คะแนน หรือรับรองสิ่งที่ผู้อื่นคาดหมายได้ว่าจะเชื่อว่าเป็นจริงเพื่อการตัดสินใจดังกล่าว โดยเผยแพร่เกินกลุ่มผู้รู้แหล่งที่มา; หรือดำเนินโครงสร้างพื้นฐาน [Info-Sphere](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) เช่น แพลตฟอร์ม ดัชนี หรือการจัดอันดับ ซึ่งผู้อื่นใช้ค้นหาหรือตัดสินข้อมูล.
   - **ไม่เป็นสาระ:** ความเห็น ศิลปะ เรื่องเล่าส่วนตัว และจดหมายโต้ตอบที่ระบุเช่นนั้น รวมถึงการแบ่งปันข้อมูลถูกต้องระหว่างผู้ที่รู้แหล่งที่มา.
   - **บทบัญญัติที่เป็นเจ้าของ:** [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ), **Article IX-C** (*การเผยแพร่ที่เป็นจริงและข้อจำกัดการเผยแพร่ผลกระทบสูง*), **Article XIII-C** (*ห้ามความไว้วางใจเท็จและการพึ่งพาที่ทำให้เข้าใจผิด*), และ **Article XV** (*ความครบถ้วนของ Info-Sphere*).
 <a id="domain-specific-materiality-dependence"></a>**การพึ่งพาและการออกจากกลุ่ม.** *หากผู้อื่นออกจากกลุ่ม ใช้สิ่งทดแทน หรือกลุ่มล้มเหลว พวกเขาจะสูญเสียสิ่งที่สำคัญจริงหรือไม่?*
@@ -316,7 +316,7 @@
 <summary><strong><span style="color: #2563eb;">ตามรอย</span></strong></summary>
 
 - ปลายทาง: หลักการ: [บทที่เจ็ด §3 การประเมินการรับรองทั้งระบบ](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation); [4. ข้อจำกัดที่ต่อรองไม่ได้: ความปลอดภัยและความจริง](../core_01_a_values_principles.md) (เส้นทางเสื่อม **ความปลอดภัย** / **ความจริง**)
-- อ่านคู่กับ: [การกำหนดความเป็นสาระ](materiality_and_scrutiny.md#การกำหนดความเปนสาระ) [ความเป็นสาระเชิงระบบ](../../../core_03.000_definitions_home.md#accountability-band) [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) และ [พลังกระทำการที่มีความหมาย](../../../definitions/agency_consent_expression.md#meaningful-agency)
+- อ่านคู่กับ: [การกำหนดความเป็นสาระ](materiality_and_scrutiny.md#การกำหนดความเปนสาระ) [ความเป็นสาระเชิงระบบ](../../../core_03.000_definitions_home.md#accountability-band) [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) และ [พลังกระทำการที่มีความหมาย](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)
 
 </details>
 
@@ -328,7 +328,7 @@
   - **ในขอบเขต:** การตกที่ไม่เล็กของว่าเงื่อนไขทางรัฐธรรมนูญที่คุ้มครองยังยืนดีแค่ไหน ครอบคลุม:
     - [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร); หรือ
-    - [พลังกระทำการที่มีความหมาย](../../../definitions/agency_consent_expression.md#meaningful-agency)
+    - [พลังกระทำการที่มีความหมาย](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)
   - **นอกขอบเขต:** การตกเล็กของมาตรวัดดำเนินงานหรือปริมาณงานระบบ การบำรุงตามแผน หรือการกะพริบชั่วที่ไม่ได้ลดความปลอดภัย ความครบถ้วนของความรู้ พลังกระทำการที่มีความหมายอย่างมีความหมาย
 <a id="material-degradation-a"></a>
 - **วิธีวัดและประเมิน**
@@ -341,7 +341,7 @@
 <a id="material-degradation-c"></a>
 - **สิ่งที่ต้องคงอยู่**
   - **ความล้มเหลวหลัก:** การเสื่อมที่เป็นสาระที่ไม่ถูกปฏิบัติว่าเป็นสาระภายใต้ [การกำหนดความเป็นสาระ](materiality_and_scrutiny.md#การกำหนดความเปนสาระ)
-  - **ความล้มเหลวรอง:** คงเครื่องหมายตัวแทนวัดให้ดูเสถียรขณะที่ [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) หรือ [พลังกระทำการที่มีความหมาย](../../../definitions/agency_consent_expression.md#meaningful-agency) เสื่อมเป็นสาระ
+  - **ความล้มเหลวรอง:** คงเครื่องหมายตัวแทนวัดให้ดูเสถียรขณะที่ [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) หรือ [พลังกระทำการที่มีความหมาย](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) เสื่อมเป็นสาระ
 
 ---
 

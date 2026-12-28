@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">جایگاه در پیکره (غیرعملیاتی): ساختار پرونده و قواعد خواندن</span></strong></summary>
 
-> این پرونده **آزمایش زبان خواننده** برای [فصل پنجم، هدف پیوستگی به انگلیسی](../../../definitions/apex_continuity_aim.md) است. **بخش الزام‌آور قانون اساسی حس‌مندان نیست**. **قانون اساسی دوم نیست**. **ویرایش ارسال نیست**. روی `SC-Corpus-2026.08.09` **قفل** شده است. اگر این ترجمه و اصل انگلیسی ناسازگار به‌نظر برسند، پروندهٔ شماره‌دار [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) برنده است. ترتیب خواندن و فرادادهٔ ویرایش در [README.md](../../../README.md) نگه داشته می‌شود. روش و واژه‌نامه: [translations/fa/README.md](../README.md).
+> این پرونده **آزمایش زبان خواننده** برای [فصل پنجم، هدف پیوستگی به انگلیسی](../../../z_subcore_definitions/apex_continuity_aim.md) است. **بخش الزام‌آور قانون اساسی حس‌مندان نیست**. **قانون اساسی دوم نیست**. **ویرایش ارسال نیست**. روی `SC-Corpus-2026.08.09` **قفل** شده است. اگر این ترجمه و اصل انگلیسی ناسازگار به‌نظر برسند، پروندهٔ شماره‌دار [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) برنده است. ترتیب خواندن و فرادادهٔ ویرایش در [README.md](../../../README.md) نگه داشته می‌شود. روش و واژه‌نامه: [translations/fa/README.md](../README.md).
 >
 > **قبلی (این زبان):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - بالادست: [قطب‌نمای فصل پنجم](../core_05__definitions_home.md#قطبنما-و-نقشه-تعریف-فصل-پنجم)؛ [دو هدف قانون اساسی](../core_00_preamble.md#two-constitutional-aims)؛ هدف به زبان ساده در [دیباچه §1](../core_00_preamble.md#continuity).
 - پایین‌دست: اصول: [فصل یکم §4.1 تاب‌آوری و طراحی خودترمیمی](../core_01_a_values_principles.md#10-resilience-and-self-healing-design)؛ [§12 ظرفیت نظام مشترک](../core_01_c_stewardship_capacity_principles.md)؛ [§11.1.5 انضباط ادعاهای پیامد قانون اساسی](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline)؛ [تجزیهٔ هدف قانون اساسی](apex_continuity_aim.md#continuity-aim-decomposition)؛ گروه‌های موضوع پیوستگی در [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band).
-- خوانده شود با: [مدیریت مسئولانه](../../../core_05.040_band_continuity.md#stewardship)، [نقص مدیریت مسئولانه](../../../core_05.040_band_continuity.md#stewardship-defect)، [یکپارچگی بوم‌شناختی](../../../core_05.040_band_continuity.md#ecological-integrity)، [وابستگی](../../../core_05.040_band_continuity.md#dependency)، [واگرایی شاخص جانشین](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)، [خطر وجودی](../../../core_05.040_band_continuity.md#existential-risk)، [شکست آبشاری](../../../core_05.040_band_continuity.md#cascading-failure)، [شکوفایی](apex_flourishing_aim.md#flourishing-constitutional) (هدف جفت — هیچ‌یک نباید به هزینهٔ دیگری دنبال شود؛ پیگیری سودهای کوتاه‌مدت که **مشارکت**، **نظارت**، **پاسخگویی** یا **به‌هنگامی** را زیر آنچه [منافع مادی](../core_00_preamble.md#material-stake) می‌خواهد خالی کند **پیوستگی** را می‌شکند، حتی اگر خروجی‌های نزدیک‌مدت بالا بروند)، [چهارگانهٔ قانون اساسی](../core_00_preamble.md#constitutional-tetrad) مقیاس‌شده با [منافع مادی](../core_00_preamble.md#material-stake) (پیوستگی چگونه مشروع می‌ماند — نه یک بلوک ساخت پنجم)، خانوادهٔ اندازه‌گیری پیوستگی، و [فهرست الفبایی فصل پنجم](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- خوانده شود با: [مدیریت مسئولانه](../../../core_05.040_band_continuity.md#stewardship)، [نقص مدیریت مسئولانه](../../../core_05.040_band_continuity.md#stewardship-defect)، [یکپارچگی بوم‌شناختی](../../../core_05.040_band_continuity.md#ecological-integrity)، [وابستگی](../../../core_05.040_band_continuity.md#dependency)، [واگرایی شاخص جانشین](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)، [خطر وجودی](../../../core_05.040_band_continuity.md#existential-risk)، [شکست آبشاری](../../../core_05.040_band_continuity.md#cascading-failure)، [شکوفایی](apex_flourishing_aim.md#flourishing-constitutional) (هدف جفت — هیچ‌یک نباید به هزینهٔ دیگری دنبال شود؛ پیگیری سودهای کوتاه‌مدت که **مشارکت**، **نظارت**، **پاسخگویی** یا **به‌هنگامی** را زیر آنچه [منافع مادی](../core_00_preamble.md#material-stake) می‌خواهد خالی کند **پیوستگی** را می‌شکند، حتی اگر خروجی‌های نزدیک‌مدت بالا بروند)، [چهارگانهٔ قانون اساسی](../core_00_preamble.md#constitutional-tetrad) مقیاس‌شده با [منافع مادی](../core_00_preamble.md#material-stake) (پیوستگی چگونه مشروع می‌ماند — نه یک بلوک ساخت پنجم)، خانوادهٔ اندازه‌گیری پیوستگی، و [فهرست الفبایی فصل پنجم](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -56,7 +56,7 @@
   - **شکست اولیه:**
     - به‌کاربردن **پیوستگی** برای به تعویق انداختن اصلاح‌ها برای همیشه؛
     - دانستن «ثبات» به‌عنوان انطباق وقتی بر تخلیهٔ پنهان خطر، آسیب برگشت‌ناپذیر، یا جابه‌جا کردن بارهای بوم‌شناختی به دیگران تکیه دارد؛
-    - به‌کاربردن سخن عادی «چراغ‌ها را روشن نگه داشتن» برای مسدود کردن [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) یا [حل به‌هنگام](../../../definitions/accountability_and_redress.md#timely-resolution)؛ یا
+    - به‌کاربردن سخن عادی «چراغ‌ها را روشن نگه داشتن» برای مسدود کردن [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) یا [حل به‌هنگام](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)؛ یا
     - دنبال کردن **پیوستگی** به شیوه‌ای که از نظر مادی [شکوفایی](apex_flourishing_aim.md#flourishing-constitutional) را شکست دهد بدون مجوز روشن زیر [فصل یکم §6](../core_01_b_interaction_interpretation.md).
 
 ---
@@ -118,7 +118,7 @@
 
 *به زبان ساده: این پرسش‌ها می‌پرسند آیا حس‌مندان و نظام‌های زنده‌ای که به آن‌ها وابسته‌اند می‌توانند دوام بیاورند — بوم‌شناختی، قابل‌اتکا و از میان شکست. این خانهٔ فصل پنجم برای خانوادهٔ اندازه‌گیری پیوستگی است؛ دیباچه §2 پرسش رده به زبان ساده را نگه می‌دارد، و جدول خانواده و مسیرگذاری تعریف اینجا زندگی می‌کنند.*
 
-*اهمیت مادی* ([تعیین اهمیت مادی](../../../definitions/materiality_and_scrutiny.md#materiality)) یکپارچه است — ردهٔ اندازه‌گیری جدا نیست. مقیاس می‌کند این خانواده با چه نیرویی زیر [منافع مادی](../core_00_preamble.md#material-stake) اعمال شود.
+*اهمیت مادی* ([تعیین اهمیت مادی](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) یکپارچه است — ردهٔ اندازه‌گیری جدا نیست. مقیاس می‌کند این خانواده با چه نیرویی زیر [منافع مادی](../core_00_preamble.md#material-stake) اعمال شود.
 
 | زیرخانواده | پرسش ساده | کاربرد قانون اساسی اصلی |
 |---|---|---|
@@ -135,4 +135,4 @@
 
 **پروندهٔ بعدی (این زبان):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**اصل الزام‌آور:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**اصل الزام‌آور:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

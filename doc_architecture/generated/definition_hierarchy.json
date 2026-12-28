@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T19:31:13+00:00",
+  "generated_at": "2026-12-28T01:36:30+00:00",
   "source": "ai_corpus/indexes/definition_registry.json",
   "overrides": "tools/architecture/hierarchy_overrides.json",
   "entry_count": 354,
   "entries": [
     {
       "term": "Abstract Strictness",
-      "canonical_file": "definitions/interpretation_and_compliance.md",
+      "canonical_file": "z_subcore_definitions/interpretation_and_compliance.md",
       "anchor": "#abstract-strictness",
       "line_start": 30,
       "definition_class": "independent",
@@ -21,7 +21,7 @@
     },
     {
       "term": "Accessibility",
-      "canonical_file": "definitions/community_and_fairness.md",
+      "canonical_file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#accessibility-constitutional",
       "line_start": 30,
       "definition_class": "independent",
@@ -36,7 +36,7 @@
     },
     {
       "term": "Accountability",
-      "canonical_file": "definitions/apex_accountability_leg.md",
+      "canonical_file": "z_subcore_definitions/apex_accountability_leg.md",
       "anchor": "accountability",
       "line_start": 1,
       "definition_class": "apex_head",
@@ -51,7 +51,7 @@
     },
     {
       "term": "Adjudication and Dispute Resolution",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#adjudication-and-dispute-resolution-constitutional",
       "line_start": 77,
       "definition_class": "semi_independent",
@@ -67,7 +67,7 @@
     },
     {
       "term": "Adoption Charter",
-      "canonical_file": "definitions/adoption_and_transition.md",
+      "canonical_file": "z_subcore_definitions/adoption_and_transition.md",
       "anchor": "#adoption-charter",
       "line_start": 30,
       "definition_class": "independent",
@@ -82,7 +82,7 @@
     },
     {
       "term": "Adoption Transition",
-      "canonical_file": "definitions/adoption_and_transition.md",
+      "canonical_file": "z_subcore_definitions/adoption_and_transition.md",
       "anchor": "#adoption-transition",
       "line_start": 111,
       "definition_class": "independent",
@@ -97,7 +97,7 @@
     },
     {
       "term": "Adoption Transition Gate",
-      "canonical_file": "definitions/adoption_and_transition.md",
+      "canonical_file": "z_subcore_definitions/adoption_and_transition.md",
       "anchor": "#adoption-transition-gate",
       "line_start": 315,
       "definition_class": "independent",
@@ -112,7 +112,7 @@
     },
     {
       "term": "Adoption Transition Gate Criteria",
-      "canonical_file": "definitions/adoption_and_transition.md",
+      "canonical_file": "z_subcore_definitions/adoption_and_transition.md",
       "anchor": "#adoption-transition-gate-criteria",
       "line_start": 384,
       "definition_class": "independent",
@@ -127,7 +127,7 @@
     },
     {
       "term": "Adoption Transition Record",
-      "canonical_file": "definitions/adoption_and_transition.md",
+      "canonical_file": "z_subcore_definitions/adoption_and_transition.md",
       "anchor": "#adoption-transition-record",
       "line_start": 177,
       "definition_class": "independent",
@@ -142,7 +142,7 @@
     },
     {
       "term": "Adversarial, Scaled, and Exploited Conditions",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#adversarial-scaled-and-exploited-conditions",
       "line_start": 104,
       "definition_class": "independent",
@@ -157,7 +157,7 @@
     },
     {
       "term": "Animal Cruelty",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#animal-cruelty",
       "line_start": 271,
       "definition_class": "dependent_cluster",
@@ -173,9 +173,9 @@
     },
     {
       "term": "Animal Life",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#animal-life-constitutional",
-      "line_start": 352,
+      "line_start": 361,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -188,7 +188,7 @@
     },
     {
       "term": "Anti-Capture",
-      "canonical_file": "definitions/capture_and_resistance.md",
+      "canonical_file": "z_subcore_definitions/capture_and_resistance.md",
       "anchor": "#anti-capture",
       "line_start": 158,
       "definition_class": "semi_independent",
@@ -203,7 +203,7 @@
     },
     {
       "term": "Anti-Constitutional Misconduct Review",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#anti-constitutional-misconduct-review",
       "line_start": 103,
       "definition_class": "dependent_cluster",
@@ -218,7 +218,7 @@
     },
     {
       "term": "Anti-Displacement Floor",
-      "canonical_file": "definitions/labor_and_economic_floor.md",
+      "canonical_file": "z_subcore_definitions/labor_and_economic_floor.md",
       "anchor": "#anti-displacement-floor-constitutional",
       "line_start": 103,
       "definition_class": "dependent_cluster",
@@ -234,7 +234,7 @@
     },
     {
       "term": "Assembly",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#assembly-constitutional",
       "line_start": 94,
       "definition_class": "semi_independent",
@@ -249,7 +249,7 @@
     },
     {
       "term": "Asset Remediation",
-      "canonical_file": "definitions/reopening_and_review.md",
+      "canonical_file": "z_subcore_definitions/reopening_and_review.md",
       "anchor": "#asset-remediation",
       "line_start": 31,
       "definition_class": "independent",
@@ -264,7 +264,7 @@
     },
     {
       "term": "Attributable Action",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#attributable-action-constitutional",
       "line_start": 143,
       "definition_class": "semi_independent",
@@ -280,7 +280,7 @@
     },
     {
       "term": "Attribution Integrity",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#attribution-integrity-constitutional",
       "line_start": 201,
       "definition_class": "semi_independent",
@@ -296,7 +296,7 @@
     },
     {
       "term": "Auditability",
-      "canonical_file": "definitions/transparency_and_audit.md",
+      "canonical_file": "z_subcore_definitions/transparency_and_audit.md",
       "anchor": "#auditability",
       "line_start": 112,
       "definition_class": "dependent_cluster",
@@ -311,7 +311,7 @@
     },
     {
       "term": "Authority Stack and Internal Hierarchy",
-      "canonical_file": "definitions/corpus_and_authority.md",
+      "canonical_file": "z_subcore_definitions/corpus_and_authority.md",
       "anchor": "#authority-stack",
       "line_start": 308,
       "definition_class": "dependent_cluster",
@@ -327,7 +327,7 @@
     },
     {
       "term": "Autonomous Coercion Tool",
-      "canonical_file": "definitions/force_and_coercion.md",
+      "canonical_file": "z_subcore_definitions/force_and_coercion.md",
       "anchor": "#autonomous-coercion-tool-constitutional",
       "line_start": 82,
       "definition_class": "dependent_cluster",
@@ -343,7 +343,7 @@
     },
     {
       "term": "Autonomous Lethal System",
-      "canonical_file": "definitions/force_and_coercion.md",
+      "canonical_file": "z_subcore_definitions/force_and_coercion.md",
       "anchor": "#autonomous-lethal-system-constitutional",
       "line_start": 159,
       "definition_class": "dependent_cluster",
@@ -359,7 +359,7 @@
     },
     {
       "term": "Avoidable Burden",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#avoidable-burden",
       "line_start": 296,
       "definition_class": "semi_independent",
@@ -375,9 +375,9 @@
     },
     {
       "term": "Best-Interest Standard",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#best-interest-standard-constitutional",
-      "line_start": 482,
+      "line_start": 491,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -390,7 +390,7 @@
     },
     {
       "term": "Binding Order",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#binding-order",
       "line_start": 251,
       "definition_class": "semi_independent",
@@ -406,7 +406,7 @@
     },
     {
       "term": "Binding Stakeholder Choice — Decision-Resolution Requirements",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#binding-stakeholder-choice-decision-resolution-requirements",
       "line_start": 878,
       "definition_class": "dependent_cluster",
@@ -421,9 +421,9 @@
     },
     {
       "term": "Bodily-Maintenance Access",
-      "canonical_file": "definitions/living_conditions_and_belonging.md",
+      "canonical_file": "z_subcore_definitions/living_conditions_and_belonging.md",
       "anchor": "#bodily-maintenance-access-constitutional",
-      "line_start": 296,
+      "line_start": 299,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -437,7 +437,7 @@
     },
     {
       "term": "Burden-Reduction Duty",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#burden-reduction-duty-constitutional",
       "line_start": 391,
       "definition_class": "semi_independent",
@@ -453,7 +453,7 @@
     },
     {
       "term": "Business Creation",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#business-creation-constitutional",
       "line_start": 168,
       "definition_class": "semi_independent",
@@ -468,7 +468,7 @@
     },
     {
       "term": "Capability Requirement",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#capability-requirement",
       "line_start": 156,
       "definition_class": "independent",
@@ -483,7 +483,7 @@
     },
     {
       "term": "Capacity Threshold",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#capacity-threshold",
       "line_start": 120,
       "definition_class": "independent",
@@ -498,7 +498,7 @@
     },
     {
       "term": "Cascading Failure",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#cascading-failure",
       "line_start": 512,
       "definition_class": "semi_independent",
@@ -513,9 +513,9 @@
     },
     {
       "term": "Cause Finding",
-      "canonical_file": "definitions/reopening_and_review.md",
+      "canonical_file": "z_subcore_definitions/reopening_and_review.md",
       "anchor": "#cause-finding",
-      "line_start": 89,
+      "line_start": 91,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -528,7 +528,7 @@
     },
     {
       "term": "Certification Condition",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#certification-condition",
       "line_start": 37,
       "definition_class": "independent",
@@ -543,7 +543,7 @@
     },
     {
       "term": "Certification Denial",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#certification-denial",
       "line_start": 88,
       "definition_class": "independent",
@@ -558,7 +558,7 @@
     },
     {
       "term": "Certification Pass",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#certification-pass",
       "line_start": 143,
       "definition_class": "independent",
@@ -573,7 +573,7 @@
     },
     {
       "term": "Certification Revocation",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#certification-revocation",
       "line_start": 194,
       "definition_class": "independent",
@@ -588,9 +588,9 @@
     },
     {
       "term": "Challenge Path",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#challenge-path",
-      "line_start": 726,
+      "line_start": 734,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -603,7 +603,7 @@
     },
     {
       "term": "Charter Pointer",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#charter-pointer",
       "line_start": 157,
       "definition_class": "semi_independent",
@@ -618,7 +618,7 @@
     },
     {
       "term": "Charter Role Map",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#charter-role-map",
       "line_start": 221,
       "definition_class": "semi_independent",
@@ -633,7 +633,7 @@
     },
     {
       "term": "Chartered Party",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#chartered-party",
       "line_start": 305,
       "definition_class": "semi_independent",
@@ -648,7 +648,7 @@
     },
     {
       "term": "Cited System",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#cited-system",
       "line_start": 27,
       "definition_class": "independent",
@@ -663,7 +663,7 @@
     },
     {
       "term": "Class Repair Window",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#class-repair-window",
       "line_start": 303,
       "definition_class": "semi_independent",
@@ -679,7 +679,7 @@
     },
     {
       "term": "Classification-Scaled Governance",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#classification-scaled-governance",
       "line_start": 199,
       "definition_class": "independent",
@@ -694,7 +694,7 @@
     },
     {
       "term": "Clean Recertification",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#clean-recertification",
       "line_start": 251,
       "definition_class": "independent",
@@ -709,7 +709,7 @@
     },
     {
       "term": "Coercion and Manipulation",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#coercion-and-manipulation-constitutional",
       "line_start": 159,
       "definition_class": "semi_independent",
@@ -724,7 +724,7 @@
     },
     {
       "term": "Collective Accountability Failure",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#collective-accountability-failure",
       "line_start": 359,
       "definition_class": "semi_independent",
@@ -740,7 +740,7 @@
     },
     {
       "term": "Collective Harm Boundary",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#collective-harm-boundary",
       "line_start": 346,
       "definition_class": "dependent_cluster",
@@ -756,7 +756,7 @@
     },
     {
       "term": "Collective Organization",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#collective-organization-constitutional",
       "line_start": 263,
       "definition_class": "semi_independent",
@@ -771,7 +771,7 @@
     },
     {
       "term": "Combatant / Non-Combatant Distinction",
-      "canonical_file": "definitions/force_and_coercion.md",
+      "canonical_file": "z_subcore_definitions/force_and_coercion.md",
       "anchor": "#combatant-non-combatant-distinction-constitutional",
       "line_start": 227,
       "definition_class": "dependent_cluster",
@@ -787,7 +787,7 @@
     },
     {
       "term": "Commercial Compliance",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#commercial-compliance",
       "line_start": 347,
       "definition_class": "semi_independent",
@@ -802,7 +802,7 @@
     },
     {
       "term": "Communication Confidence",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#communication-confidence",
       "line_start": 578,
       "definition_class": "dependent_cluster",
@@ -817,7 +817,7 @@
     },
     {
       "term": "Compelled Testimony",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#compelled-testimony",
       "line_start": 28,
       "definition_class": "independent",
@@ -833,7 +833,7 @@
     },
     {
       "term": "Competency Bar",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#competency-bar",
       "line_start": 165,
       "definition_class": "dependent_cluster",
@@ -848,7 +848,7 @@
     },
     {
       "term": "Competency Clearance",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#competency-clearance",
       "line_start": 225,
       "definition_class": "dependent_cluster",
@@ -863,7 +863,7 @@
     },
     {
       "term": "Consent",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#consent-constitutional",
       "line_start": 228,
       "definition_class": "semi_independent",
@@ -878,7 +878,7 @@
     },
     {
       "term": "Consent, Sexual",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#consent-sexual",
       "line_start": 292,
       "definition_class": "semi_independent",
@@ -893,7 +893,7 @@
     },
     {
       "term": "Consolidation Ceiling",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#consolidation-ceiling",
       "line_start": 41,
       "definition_class": "semi_independent",
@@ -909,7 +909,7 @@
     },
     {
       "term": "Constitutional Archive",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#constitutional-archive",
       "line_start": 92,
       "definition_class": "dependent_cluster",
@@ -925,7 +925,7 @@
     },
     {
       "term": "Constitutional Charter",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#constitutional-charter",
       "line_start": 368,
       "definition_class": "semi_independent",
@@ -940,7 +940,7 @@
     },
     {
       "term": "Constitutional Collision",
-      "canonical_file": "definitions/interpretation_and_compliance.md",
+      "canonical_file": "z_subcore_definitions/interpretation_and_compliance.md",
       "anchor": "#constitutional-collision",
       "line_start": 80,
       "definition_class": "independent",
@@ -955,7 +955,7 @@
     },
     {
       "term": "Constitutional Collision Record",
-      "canonical_file": "definitions/interpretation_and_compliance.md",
+      "canonical_file": "z_subcore_definitions/interpretation_and_compliance.md",
       "anchor": "#constitutional-collision-record",
       "line_start": 144,
       "definition_class": "independent",
@@ -970,7 +970,7 @@
     },
     {
       "term": "Constitutional Community",
-      "canonical_file": "definitions/community_and_fairness.md",
+      "canonical_file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#constitutional-community",
       "line_start": 112,
       "definition_class": "independent",
@@ -985,7 +985,7 @@
     },
     {
       "term": "Constitutional Constraint",
-      "canonical_file": "definitions/corpus_and_authority.md",
+      "canonical_file": "z_subcore_definitions/corpus_and_authority.md",
       "anchor": "#constitutional-constraint",
       "line_start": 448,
       "definition_class": "dependent_cluster",
@@ -1001,7 +1001,7 @@
     },
     {
       "term": "Constitutional Contract Layer",
-      "canonical_file": "definitions/corpus_and_authority.md",
+      "canonical_file": "z_subcore_definitions/corpus_and_authority.md",
       "anchor": "#constitutional-contract-layer",
       "line_start": 28,
       "definition_class": "independent",
@@ -1016,7 +1016,7 @@
     },
     {
       "term": "Constitutional Efficiency",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#constitutional-efficiency",
       "line_start": 470,
       "definition_class": "semi_independent",
@@ -1031,7 +1031,7 @@
     },
     {
       "term": "Constitutional Emergency and Contingency",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#constitutional-emergency-and-contingency",
       "line_start": 164,
       "definition_class": "semi_independent",
@@ -1046,9 +1046,9 @@
     },
     {
       "term": "Constitutional Library",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#constitutional-library",
-      "line_start": 131,
+      "line_start": 135,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -1062,7 +1062,7 @@
     },
     {
       "term": "Contest Seat",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#contest-seat",
       "line_start": 81,
       "definition_class": "semi_independent",
@@ -1078,7 +1078,7 @@
     },
     {
       "term": "Contestability",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#contestability",
       "line_start": 414,
       "definition_class": "semi_independent",
@@ -1094,9 +1094,9 @@
     },
     {
       "term": "Contested-Sentient Life",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#contested-sentient-life-constitutional",
-      "line_start": 428,
+      "line_start": 437,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -1109,7 +1109,7 @@
     },
     {
       "term": "Contingent Claim",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#contingent-claim",
       "line_start": 286,
       "definition_class": "semi_independent",
@@ -1125,7 +1125,7 @@
     },
     {
       "term": "Continuity (Constitutional Aim)",
-      "canonical_file": "definitions/apex_continuity_aim.md",
+      "canonical_file": "z_subcore_definitions/apex_continuity_aim.md",
       "anchor": "continuity-aim-constitutional",
       "line_start": 1,
       "definition_class": "apex_head",
@@ -1140,7 +1140,7 @@
     },
     {
       "term": "Contribution Nature",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#contribution-nature",
       "line_start": 288,
       "definition_class": "dependent_cluster",
@@ -1155,7 +1155,7 @@
     },
     {
       "term": "Corpus",
-      "canonical_file": "definitions/corpus_and_authority.md",
+      "canonical_file": "z_subcore_definitions/corpus_and_authority.md",
       "anchor": "#corpus",
       "line_start": 543,
       "definition_class": "dependent_cluster",
@@ -1171,7 +1171,7 @@
     },
     {
       "term": "Correction Urgency",
-      "canonical_file": "definitions/timing_and_urgency.md",
+      "canonical_file": "z_subcore_definitions/timing_and_urgency.md",
       "anchor": "#correction-urgency",
       "line_start": 29,
       "definition_class": "independent",
@@ -1186,9 +1186,9 @@
     },
     {
       "term": "Covered Body",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#covered-body",
-      "line_start": 608,
+      "line_start": 621,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -1202,7 +1202,7 @@
     },
     {
       "term": "Creative Work Attribution",
-      "canonical_file": "definitions/labor_and_economic_floor.md",
+      "canonical_file": "z_subcore_definitions/labor_and_economic_floor.md",
       "anchor": "#creative-work-attribution-constitutional",
       "line_start": 190,
       "definition_class": "dependent_cluster",
@@ -1218,7 +1218,7 @@
     },
     {
       "term": "Cross-System Extraction",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#cross-system-extraction",
       "line_start": 742,
       "definition_class": "semi_independent",
@@ -1233,7 +1233,7 @@
     },
     {
       "term": "Cruelty",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#cruelty",
       "line_start": 387,
       "definition_class": "dependent_cluster",
@@ -1249,9 +1249,9 @@
     },
     {
       "term": "Decentralization",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#decentralization",
-      "line_start": 654,
+      "line_start": 670,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -1265,7 +1265,7 @@
     },
     {
       "term": "Dependency",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#dependency",
       "line_start": 814,
       "definition_class": "semi_independent",
@@ -1280,9 +1280,9 @@
     },
     {
       "term": "Derived Information",
-      "canonical_file": "definitions/privacy_and_information.md",
+      "canonical_file": "z_subcore_definitions/privacy_and_information.md",
       "anchor": "#derived-information",
-      "line_start": 274,
+      "line_start": 276,
       "definition_class": "independent",
       "tetrad_leg": "Integrative",
       "primary_aim": "cross-cutting",
@@ -1295,9 +1295,9 @@
     },
     {
       "term": "Derived Sentient",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#derived-sentient-constitutional",
-      "line_start": 70,
+      "line_start": 66,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -1310,9 +1310,9 @@
     },
     {
       "term": "Developing Sentient",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#developing-sentient-constitutional",
-      "line_start": 539,
+      "line_start": 548,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -1325,7 +1325,7 @@
     },
     {
       "term": "Dignity and Equal Moral Standing",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#dignity-and-equal-moral-standing",
       "line_start": 29,
       "definition_class": "independent",
@@ -1340,9 +1340,9 @@
     },
     {
       "term": "Direct Case",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#direct-case",
-      "line_start": 170,
+      "line_start": 178,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -1356,7 +1356,7 @@
     },
     {
       "term": "Distributed Understanding",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#distributed-understanding-constitutional",
       "line_start": 118,
       "definition_class": "dependent_cluster",
@@ -1372,7 +1372,7 @@
     },
     {
       "term": "Documented Legitimacy Mechanism",
-      "canonical_file": "definitions/corpus_and_authority.md",
+      "canonical_file": "z_subcore_definitions/corpus_and_authority.md",
       "anchor": "#documented-legitimacy-mechanism",
       "line_start": 104,
       "definition_class": "independent",
@@ -1387,7 +1387,7 @@
     },
     {
       "term": "Domain-Specific Materiality",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#domain-specific-materiality",
       "line_start": 455,
       "definition_class": "semi_independent",
@@ -1402,7 +1402,7 @@
     },
     {
       "term": "Due Process",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#due-process-constitutional",
       "line_start": 474,
       "definition_class": "semi_independent",
@@ -1418,7 +1418,7 @@
     },
     {
       "term": "Duty to Resist",
-      "canonical_file": "definitions/capture_and_resistance.md",
+      "canonical_file": "z_subcore_definitions/capture_and_resistance.md",
       "anchor": "#duty-to-resist",
       "line_start": 27,
       "definition_class": "independent",
@@ -1434,7 +1434,7 @@
     },
     {
       "term": "Ecological Footprint",
-      "canonical_file": "definitions/ecology_and_sustainability.md",
+      "canonical_file": "z_subcore_definitions/ecology_and_sustainability.md",
       "anchor": "#ecological-footprint",
       "line_start": 54,
       "definition_class": "semi_independent",
@@ -1449,7 +1449,7 @@
     },
     {
       "term": "Ecological Integrity",
-      "canonical_file": "definitions/ecology_and_sustainability.md",
+      "canonical_file": "z_subcore_definitions/ecology_and_sustainability.md",
       "anchor": "#ecological-integrity-constitutional",
       "line_start": 135,
       "definition_class": "semi_independent",
@@ -1464,7 +1464,7 @@
     },
     {
       "term": "Ecological Recovery Capacity",
-      "canonical_file": "definitions/ecology_and_sustainability.md",
+      "canonical_file": "z_subcore_definitions/ecology_and_sustainability.md",
       "anchor": "#ecological-recovery-capacity-constitutional",
       "line_start": 218,
       "definition_class": "semi_independent",
@@ -1479,7 +1479,7 @@
     },
     {
       "term": "Educational Agency",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#educational-agency",
       "line_start": 504,
       "definition_class": "dependent_cluster",
@@ -1494,9 +1494,9 @@
     },
     {
       "term": "Elevated Communicative Life",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#elevated-communicative-life-constitutional",
-      "line_start": 557,
+      "line_start": 566,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -1509,7 +1509,7 @@
     },
     {
       "term": "Emergency and Contingency",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#emergency-and-contingency-constitutional",
       "line_start": 224,
       "definition_class": "semi_independent",
@@ -1524,7 +1524,7 @@
     },
     {
       "term": "Emergency Pre-Deliberation Action (Binding Collective Choice)",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#emergency-pre-deliberation-action-binding-collective-choice",
       "line_start": 287,
       "definition_class": "semi_independent",
@@ -1539,7 +1539,7 @@
     },
     {
       "term": "Enforcement Record",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#enforcement-record",
       "line_start": 533,
       "definition_class": "semi_independent",
@@ -1555,7 +1555,7 @@
     },
     {
       "term": "Environmental Preconditions",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#environmental-preconditions-constitutional",
       "line_start": 570,
       "definition_class": "semi_independent",
@@ -1571,7 +1571,7 @@
     },
     {
       "term": "Environmental Stress Share",
-      "canonical_file": "definitions/ecology_and_sustainability.md",
+      "canonical_file": "z_subcore_definitions/ecology_and_sustainability.md",
       "anchor": "#environmental-stress-share",
       "line_start": 315,
       "definition_class": "semi_independent",
@@ -1586,7 +1586,7 @@
     },
     {
       "term": "Epistemic Integrity",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#epistemic-integrity",
       "line_start": 231,
       "definition_class": "dependent_cluster",
@@ -1601,9 +1601,9 @@
     },
     {
       "term": "Essential Record",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#essential-record",
-      "line_start": 210,
+      "line_start": 218,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -1617,7 +1617,7 @@
     },
     {
       "term": "Essential-Environment Non-Commodification",
-      "canonical_file": "definitions/living_conditions_and_belonging.md",
+      "canonical_file": "z_subcore_definitions/living_conditions_and_belonging.md",
       "anchor": "#essential-environment-non-commodification-constitutional",
       "line_start": 29,
       "definition_class": "independent",
@@ -1632,7 +1632,7 @@
     },
     {
       "term": "Evaluation Completeness Constraint",
-      "canonical_file": "definitions/transparency_and_audit.md",
+      "canonical_file": "z_subcore_definitions/transparency_and_audit.md",
       "anchor": "#evaluation-completeness-constraint",
       "line_start": 206,
       "definition_class": "dependent_cluster",
@@ -1647,7 +1647,7 @@
     },
     {
       "term": "Event-Contract Market",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#event-contract-market",
       "line_start": 329,
       "definition_class": "semi_independent",
@@ -1663,7 +1663,7 @@
     },
     {
       "term": "Evidence Preservation",
-      "canonical_file": "definitions/transparency_and_audit.md",
+      "canonical_file": "z_subcore_definitions/transparency_and_audit.md",
       "anchor": "#evidence-preservation",
       "line_start": 288,
       "definition_class": "dependent_cluster",
@@ -1678,9 +1678,9 @@
     },
     {
       "term": "Exceptional Powers Oversight",
-      "canonical_file": "definitions/force_and_coercion.md",
+      "canonical_file": "z_subcore_definitions/force_and_coercion.md",
       "anchor": "#exceptional-powers-oversight",
-      "line_start": 548,
+      "line_start": 550,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -1694,7 +1694,7 @@
     },
     {
       "term": "Existential Risk",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#existential-risk",
       "line_start": 635,
       "definition_class": "semi_independent",
@@ -1709,7 +1709,7 @@
     },
     {
       "term": "Expression",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#expression-constitutional",
       "line_start": 576,
       "definition_class": "dependent_cluster",
@@ -1724,7 +1724,7 @@
     },
     {
       "term": "Fair Compensation",
-      "canonical_file": "definitions/labor_and_economic_floor.md",
+      "canonical_file": "z_subcore_definitions/labor_and_economic_floor.md",
       "anchor": "#fair-compensation-constitutional",
       "line_start": 277,
       "definition_class": "dependent_cluster",
@@ -1740,9 +1740,9 @@
     },
     {
       "term": "Family and Care Relationships",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#family-and-care-relationships-constitutional",
-      "line_start": 138,
+      "line_start": 134,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -1755,7 +1755,7 @@
     },
     {
       "term": "Feasibility",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#feasibility",
       "line_start": 29,
       "definition_class": "independent",
@@ -1771,7 +1771,7 @@
     },
     {
       "term": "Flourishing",
-      "canonical_file": "definitions/apex_flourishing_aim.md",
+      "canonical_file": "z_subcore_definitions/apex_flourishing_aim.md",
       "anchor": "flourishing-constitutional",
       "line_start": 1,
       "definition_class": "apex_head",
@@ -1786,7 +1786,7 @@
     },
     {
       "term": "Force Majeure",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#force-majeure-constitutional",
       "line_start": 598,
       "definition_class": "semi_independent",
@@ -1802,7 +1802,7 @@
     },
     {
       "term": "Foreseeability",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#foreseeability-diligence",
       "line_start": 290,
       "definition_class": "dependent_cluster",
@@ -1817,7 +1817,7 @@
     },
     {
       "term": "Formation Check",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#formation-check",
       "line_start": 657,
       "definition_class": "semi_independent",
@@ -1833,7 +1833,7 @@
     },
     {
       "term": "Forum Authority Assignment",
-      "canonical_file": "definitions/inter_adopter_relations.md",
+      "canonical_file": "z_subcore_definitions/inter_adopter_relations.md",
       "anchor": "#forum-authority-assignment",
       "line_start": 55,
       "definition_class": "semi_independent",
@@ -1848,9 +1848,9 @@
     },
     {
       "term": "Forum Case Record",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#forum-case-record",
-      "line_start": 254,
+      "line_start": 262,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -1864,9 +1864,9 @@
     },
     {
       "term": "Forum Family, Constitutional",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#forum-family-constitutional",
-      "line_start": 326,
+      "line_start": 334,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -1880,9 +1880,9 @@
     },
     {
       "term": "Forum Family, Environment",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#forum-family-environment",
-      "line_start": 368,
+      "line_start": 376,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -1896,9 +1896,9 @@
     },
     {
       "term": "Forum Family, Institutional",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#forum-family-institutional",
-      "line_start": 401,
+      "line_start": 409,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -1912,9 +1912,9 @@
     },
     {
       "term": "Forum Family, Integrity",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#forum-family-integrity",
-      "line_start": 434,
+      "line_start": 442,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -1928,9 +1928,9 @@
     },
     {
       "term": "Forum Family, Sentient",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#forum-family-sentient",
-      "line_start": 482,
+      "line_start": 490,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -1944,9 +1944,9 @@
     },
     {
       "term": "Forum Family, Technical",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#forum-family-technical",
-      "line_start": 515,
+      "line_start": 523,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -1960,7 +1960,7 @@
     },
     {
       "term": "Foundational Constitutional Choice",
-      "canonical_file": "definitions/corpus_and_authority.md",
+      "canonical_file": "z_subcore_definitions/corpus_and_authority.md",
       "anchor": "#foundational-constitutional-choice",
       "line_start": 172,
       "definition_class": "independent",
@@ -1975,7 +1975,7 @@
     },
     {
       "term": "Freedom (Bounded Agency)",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#freedom-bounded-agency",
       "line_start": 28,
       "definition_class": "independent",
@@ -1990,7 +1990,7 @@
     },
     {
       "term": "Freeze",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#freeze",
       "line_start": 695,
       "definition_class": "semi_independent",
@@ -2006,9 +2006,9 @@
     },
     {
       "term": "Fresh Review",
-      "canonical_file": "definitions/reopening_and_review.md",
+      "canonical_file": "z_subcore_definitions/reopening_and_review.md",
       "anchor": "#fresh-review",
-      "line_start": 141,
+      "line_start": 143,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -2021,7 +2021,7 @@
     },
     {
       "term": "Full Certification",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#full-certification",
       "line_start": 301,
       "definition_class": "independent",
@@ -2036,7 +2036,7 @@
     },
     {
       "term": "Fullest Protective Effect",
-      "canonical_file": "definitions/interpretation_and_compliance.md",
+      "canonical_file": "z_subcore_definitions/interpretation_and_compliance.md",
       "anchor": "#fullest-protective-effect",
       "line_start": 219,
       "definition_class": "independent",
@@ -2051,7 +2051,7 @@
     },
     {
       "term": "Funding Cycle",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#funding-cycle",
       "line_start": 31,
       "definition_class": "independent",
@@ -2066,7 +2066,7 @@
     },
     {
       "term": "Game of Chance",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#game-of-chance",
       "line_start": 381,
       "definition_class": "semi_independent",
@@ -2082,7 +2082,7 @@
     },
     {
       "term": "Gated Pathway",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#gated-pathway",
       "line_start": 363,
       "definition_class": "dependent_cluster",
@@ -2097,7 +2097,7 @@
     },
     {
       "term": "Gatekeeper Check",
-      "canonical_file": "definitions/inter_adopter_relations.md",
+      "canonical_file": "z_subcore_definitions/inter_adopter_relations.md",
       "anchor": "#gatekeeper-check",
       "line_start": 118,
       "definition_class": "semi_independent",
@@ -2112,7 +2112,7 @@
     },
     {
       "term": "Go-Live",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#go-live",
       "line_start": 356,
       "definition_class": "independent",
@@ -2127,7 +2127,7 @@
     },
     {
       "term": "Good Faith",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#good-faith",
       "line_start": 73,
       "definition_class": "independent",
@@ -2143,9 +2143,9 @@
     },
     {
       "term": "Governance",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#governance",
-      "line_start": 712,
+      "line_start": 728,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -2159,7 +2159,7 @@
     },
     {
       "term": "Governance Violation",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#governance-violation",
       "line_start": 1226,
       "definition_class": "independent",
@@ -2174,9 +2174,9 @@
     },
     {
       "term": "Graduated Capability",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#graduated-capability-constitutional",
-      "line_start": 593,
+      "line_start": 602,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -2189,7 +2189,7 @@
     },
     {
       "term": "Harassment and Bullying",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#harassment-and-bullying",
       "line_start": 458,
       "definition_class": "dependent_cluster",
@@ -2205,7 +2205,7 @@
     },
     {
       "term": "Hard Content",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#hard-content",
       "line_start": 677,
       "definition_class": "dependent_cluster",
@@ -2220,7 +2220,7 @@
     },
     {
       "term": "Harm",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#harm",
       "line_start": 541,
       "definition_class": "dependent_cluster",
@@ -2235,7 +2235,7 @@
     },
     {
       "term": "Harm Minimization (Tradeoff Selection)",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#harm-minimization-tradeoff-selection",
       "line_start": 68,
       "definition_class": "independent",
@@ -2251,7 +2251,7 @@
     },
     {
       "term": "High Scrutiny",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#high-scrutiny",
       "line_start": 263,
       "definition_class": "independent",
@@ -2266,7 +2266,7 @@
     },
     {
       "term": "High-Impact and Systemic Harm Publication Constraint",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#high-impact-and-systemic-harm-publication-constraint",
       "line_start": 348,
       "definition_class": "dependent_cluster",
@@ -2281,9 +2281,9 @@
     },
     {
       "term": "Identity Data Protection",
-      "canonical_file": "definitions/privacy_and_information.md",
+      "canonical_file": "z_subcore_definitions/privacy_and_information.md",
       "anchor": "#identity-data-protection",
-      "line_start": 94,
+      "line_start": 96,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Continuity",
       "primary_aim": "Flourishing",
@@ -2296,7 +2296,7 @@
     },
     {
       "term": "Incentive Alignment",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#incentive-alignment",
       "line_start": 686,
       "definition_class": "semi_independent",
@@ -2311,7 +2311,7 @@
     },
     {
       "term": "Incentive Alignment — Baseline Constitutional Alignment",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#incentive-alignment-baseline-constitutional-alignment",
       "line_start": 785,
       "definition_class": "semi_independent",
@@ -2326,7 +2326,7 @@
     },
     {
       "term": "Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets",
       "line_start": 827,
       "definition_class": "semi_independent",
@@ -2341,7 +2341,7 @@
     },
     {
       "term": "Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#incentive-alignment-strategic-scaled-and-adversarial-evaluation",
       "line_start": 890,
       "definition_class": "semi_independent",
@@ -2356,7 +2356,7 @@
     },
     {
       "term": "Incentive Alignment, Proxy Integrity, and Contingent Settlement",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#incentive-alignment-proxy-integrity-and-contingent-settlement",
       "line_start": 658,
       "definition_class": "semi_independent",
@@ -2371,9 +2371,9 @@
     },
     {
       "term": "Independence",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#independent",
-      "line_start": 778,
+      "line_start": 794,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -2387,7 +2387,7 @@
     },
     {
       "term": "Indigenous Continuity",
-      "canonical_file": "definitions/living_conditions_and_belonging.md",
+      "canonical_file": "z_subcore_definitions/living_conditions_and_belonging.md",
       "anchor": "#indigenous-continuity-constitutional",
       "line_start": 103,
       "definition_class": "semi_independent",
@@ -2402,7 +2402,7 @@
     },
     {
       "term": "Influence Pathway",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#influence-pathway",
       "line_start": 418,
       "definition_class": "dependent_cluster",
@@ -2417,9 +2417,9 @@
     },
     {
       "term": "Info-Sphere",
-      "canonical_file": "definitions/privacy_and_information.md",
+      "canonical_file": "z_subcore_definitions/privacy_and_information.md",
       "anchor": "#info-sphere",
-      "line_start": 440,
+      "line_start": 442,
       "definition_class": "independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -2432,7 +2432,7 @@
     },
     {
       "term": "Initiating Seat",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#initiating-seat",
       "line_start": 133,
       "definition_class": "semi_independent",
@@ -2448,7 +2448,7 @@
     },
     {
       "term": "Innovation Reward and Anti-Enclosure",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#innovation-reward-and-anti-enclosure",
       "line_start": 523,
       "definition_class": "independent",
@@ -2463,7 +2463,7 @@
     },
     {
       "term": "Insider Advantage",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#insider-advantage",
       "line_start": 422,
       "definition_class": "semi_independent",
@@ -2479,9 +2479,9 @@
     },
     {
       "term": "Instantiation Consent",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#instantiation-consent-constitutional",
-      "line_start": 181,
+      "line_start": 177,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -2494,7 +2494,7 @@
     },
     {
       "term": "Institution",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#institution",
       "line_start": 418,
       "definition_class": "semi_independent",
@@ -2509,7 +2509,7 @@
     },
     {
       "term": "Institution Class",
-      "canonical_file": "definitions/institutional_certification.md",
+      "canonical_file": "z_subcore_definitions/institutional_certification.md",
       "anchor": "#institution-class",
       "line_start": 28,
       "definition_class": "independent",
@@ -2524,7 +2524,7 @@
     },
     {
       "term": "Institutional Alignment Certification",
-      "canonical_file": "definitions/institutional_certification.md",
+      "canonical_file": "z_subcore_definitions/institutional_certification.md",
       "anchor": "#institutional-alignment-certification",
       "line_start": 72,
       "definition_class": "independent",
@@ -2539,7 +2539,7 @@
     },
     {
       "term": "Institutional Authority Standing Lock",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#institutional-authority-standing-lock",
       "line_start": 476,
       "definition_class": "dependent_cluster",
@@ -2555,7 +2555,7 @@
     },
     {
       "term": "Institutional Certification Record",
-      "canonical_file": "definitions/institutional_certification.md",
+      "canonical_file": "z_subcore_definitions/institutional_certification.md",
       "anchor": "#institutional-certification-record",
       "line_start": 146,
       "definition_class": "independent",
@@ -2570,7 +2570,7 @@
     },
     {
       "term": "Institutional Charter",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#institutional-charter",
       "line_start": 480,
       "definition_class": "semi_independent",
@@ -2585,7 +2585,7 @@
     },
     {
       "term": "Institutional Data Types and Handling",
-      "canonical_file": "definitions/institutional_certification.md",
+      "canonical_file": "z_subcore_definitions/institutional_certification.md",
       "anchor": "#institutional-data-types-and-handling",
       "line_start": 203,
       "definition_class": "independent",
@@ -2600,7 +2600,7 @@
     },
     {
       "term": "Institutional Development",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#institutional-development-constitutional",
       "line_start": 214,
       "definition_class": "dependent_cluster",
@@ -2616,7 +2616,7 @@
     },
     {
       "term": "Intake Target",
-      "canonical_file": "definitions/timing_and_urgency.md",
+      "canonical_file": "z_subcore_definitions/timing_and_urgency.md",
       "anchor": "#intake-target",
       "line_start": 87,
       "definition_class": "independent",
@@ -2631,9 +2631,9 @@
     },
     {
       "term": "Integrity Trigger",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#integrity-trigger",
-      "line_start": 844,
+      "line_start": 860,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -2647,7 +2647,7 @@
     },
     {
       "term": "Inter-Adopter Standard",
-      "canonical_file": "definitions/inter_adopter_relations.md",
+      "canonical_file": "z_subcore_definitions/inter_adopter_relations.md",
       "anchor": "#inter-adopter-standard",
       "line_start": 181,
       "definition_class": "semi_independent",
@@ -2662,9 +2662,9 @@
     },
     {
       "term": "Interested Party",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#interested-party",
-      "line_start": 898,
+      "line_start": 914,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -2678,7 +2678,7 @@
     },
     {
       "term": "Intergenerational Responsibility",
-      "canonical_file": "definitions/ecology_and_sustainability.md",
+      "canonical_file": "z_subcore_definitions/ecology_and_sustainability.md",
       "anchor": "#intergenerational-responsibility-constitutional",
       "line_start": 360,
       "definition_class": "semi_independent",
@@ -2693,7 +2693,7 @@
     },
     {
       "term": "Interim Hold",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#interim-hold",
       "line_start": 769,
       "definition_class": "semi_independent",
@@ -2709,7 +2709,7 @@
     },
     {
       "term": "Interim Protection",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#interim-protection",
       "line_start": 28,
       "definition_class": "independent",
@@ -2724,7 +2724,7 @@
     },
     {
       "term": "Irreversible Deprivation Measure",
-      "canonical_file": "definitions/force_and_coercion.md",
+      "canonical_file": "z_subcore_definitions/force_and_coercion.md",
       "anchor": "#irreversible-deprivation-measure-constitutional",
       "line_start": 307,
       "definition_class": "dependent_cluster",
@@ -2740,7 +2740,7 @@
     },
     {
       "term": "Irreversible Harm",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#irreversible-harm",
       "line_start": 594,
       "definition_class": "dependent_cluster",
@@ -2756,9 +2756,9 @@
     },
     {
       "term": "Jurisdiction",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#jurisdiction",
-      "line_start": 554,
+      "line_start": 562,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -2772,9 +2772,9 @@
     },
     {
       "term": "Language, Culture, and Heritage",
-      "canonical_file": "definitions/living_conditions_and_belonging.md",
+      "canonical_file": "z_subcore_definitions/living_conditions_and_belonging.md",
       "anchor": "#language-culture-and-heritage-constitutional",
-      "line_start": 193,
+      "line_start": 196,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -2787,9 +2787,9 @@
     },
     {
       "term": "Lead Forum",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#lead-forum",
-      "line_start": 775,
+      "line_start": 783,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -2802,7 +2802,7 @@
     },
     {
       "term": "Leisure and Rest",
-      "canonical_file": "definitions/labor_and_economic_floor.md",
+      "canonical_file": "z_subcore_definitions/labor_and_economic_floor.md",
       "anchor": "#leisure-and-rest-constitutional",
       "line_start": 362,
       "definition_class": "dependent_cluster",
@@ -2818,7 +2818,7 @@
     },
     {
       "term": "Level of Trust",
-      "canonical_file": "definitions/inter_adopter_relations.md",
+      "canonical_file": "z_subcore_definitions/inter_adopter_relations.md",
       "anchor": "#level-of-trust",
       "line_start": 230,
       "definition_class": "semi_independent",
@@ -2833,7 +2833,7 @@
     },
     {
       "term": "Lifespan Equivalent Unit (LEQU)",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#lifespan-equivalent-unit-lequ",
       "line_start": 74,
       "definition_class": "independent",
@@ -2848,7 +2848,7 @@
     },
     {
       "term": "Likeness and Documentary Depiction Interface",
-      "canonical_file": "definitions/labor_and_economic_floor.md",
+      "canonical_file": "z_subcore_definitions/labor_and_economic_floor.md",
       "anchor": "#likeness-and-documentary-depiction-interface-constitutional",
       "line_start": 437,
       "definition_class": "dependent_cluster",
@@ -2864,9 +2864,9 @@
     },
     {
       "term": "Major Influencer",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#major-influencer",
-      "line_start": 963,
+      "line_start": 979,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -2880,7 +2880,7 @@
     },
     {
       "term": "Market Concentration Threshold",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#market-concentration-threshold-constitutional",
       "line_start": 98,
       "definition_class": "semi_independent",
@@ -2896,7 +2896,7 @@
     },
     {
       "term": "Market Structure",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#market-structure-constitutional",
       "line_start": 190,
       "definition_class": "semi_independent",
@@ -2912,7 +2912,7 @@
     },
     {
       "term": "Material",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#material",
       "line_start": 630,
       "definition_class": "semi_independent",
@@ -2927,9 +2927,9 @@
     },
     {
       "term": "Material Control Line",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#material-control-line",
-      "line_start": 1009,
+      "line_start": 1025,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -2943,7 +2943,7 @@
     },
     {
       "term": "Material Degradation",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#material-degradation",
       "line_start": 684,
       "definition_class": "semi_independent",
@@ -2958,7 +2958,7 @@
     },
     {
       "term": "Material Impact",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#material-impact",
       "line_start": 741,
       "definition_class": "semi_independent",
@@ -2973,7 +2973,7 @@
     },
     {
       "term": "Material Risk",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#material-risk",
       "line_start": 809,
       "definition_class": "semi_independent",
@@ -2988,7 +2988,7 @@
     },
     {
       "term": "Materiality",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#materiality-determination",
       "line_start": 872,
       "definition_class": "semi_independent",
@@ -3001,7 +3001,7 @@
     },
     {
       "term": "Materiality Integrity Constraint",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#materiality-integrity-constraint",
       "line_start": 961,
       "definition_class": "semi_independent",
@@ -3016,7 +3016,7 @@
     },
     {
       "term": "Materiality Tier",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#materiality-tier",
       "line_start": 32,
       "definition_class": "independent",
@@ -3031,7 +3031,7 @@
     },
     {
       "term": "Materiality under Uncertainty",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#materiality-under-uncertainty",
       "line_start": 1020,
       "definition_class": "semi_independent",
@@ -3046,7 +3046,7 @@
     },
     {
       "term": "Materially Binding Act",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#materially-binding-act",
       "line_start": 184,
       "definition_class": "semi_independent",
@@ -3062,9 +3062,9 @@
     },
     {
       "term": "Materially Binding Act Record",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#materially-binding-act-record",
-      "line_start": 242,
+      "line_start": 255,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -3078,7 +3078,7 @@
     },
     {
       "term": "Meaningful Agency",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#meaningful-agency",
       "line_start": 370,
       "definition_class": "semi_independent",
@@ -3094,7 +3094,7 @@
     },
     {
       "term": "Merits Determination",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#merits-determination",
       "line_start": 852,
       "definition_class": "semi_independent",
@@ -3110,7 +3110,7 @@
     },
     {
       "term": "Minority",
-      "canonical_file": "definitions/community_and_fairness.md",
+      "canonical_file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#minority",
       "line_start": 162,
       "definition_class": "independent",
@@ -3125,7 +3125,7 @@
     },
     {
       "term": "Misaligned Reward Correction",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#misaligned-reward-correction",
       "line_start": 933,
       "definition_class": "semi_independent",
@@ -3140,7 +3140,7 @@
     },
     {
       "term": "Misalignment Detection",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#misalignment-detection",
       "line_start": 971,
       "definition_class": "semi_independent",
@@ -3155,9 +3155,9 @@
     },
     {
       "term": "Movement and Relocation",
-      "canonical_file": "definitions/living_conditions_and_belonging.md",
+      "canonical_file": "z_subcore_definitions/living_conditions_and_belonging.md",
       "anchor": "#movement-and-relocation-constitutional",
-      "line_start": 509,
+      "line_start": 512,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -3170,7 +3170,7 @@
     },
     {
       "term": "National Economic Gauge",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#national-economic-gauge",
       "line_start": 162,
       "definition_class": "independent",
@@ -3185,7 +3185,7 @@
     },
     {
       "term": "Natural Systems Standing",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#natural-systems-standing",
       "line_start": 107,
       "definition_class": "independent",
@@ -3200,7 +3200,7 @@
     },
     {
       "term": "Necessity",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#necessity",
       "line_start": 103,
       "definition_class": "independent",
@@ -3216,7 +3216,7 @@
     },
     {
       "term": "Negligence",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#negligence",
       "line_start": 917,
       "definition_class": "semi_independent",
@@ -3232,9 +3232,9 @@
     },
     {
       "term": "New Material Authority",
-      "canonical_file": "definitions/reopening_and_review.md",
+      "canonical_file": "z_subcore_definitions/reopening_and_review.md",
       "anchor": "#new-material-authority",
-      "line_start": 191,
+      "line_start": 193,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -3247,7 +3247,7 @@
     },
     {
       "term": "No-Bypass",
-      "canonical_file": "definitions/interpretation_and_compliance.md",
+      "canonical_file": "z_subcore_definitions/interpretation_and_compliance.md",
       "anchor": "#no-bypass",
       "line_start": 269,
       "definition_class": "independent",
@@ -3262,7 +3262,7 @@
     },
     {
       "term": "Non-Compliance",
-      "canonical_file": "definitions/interpretation_and_compliance.md",
+      "canonical_file": "z_subcore_definitions/interpretation_and_compliance.md",
       "anchor": "#non-compliance",
       "line_start": 328,
       "definition_class": "independent",
@@ -3277,9 +3277,9 @@
     },
     {
       "term": "Non-Compliance Finding Profile",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#non-compliance-finding-profile",
-      "line_start": 610,
+      "line_start": 618,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -3293,7 +3293,7 @@
     },
     {
       "term": "Non-Imposition (Cooperative Interaction)",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#non-imposition-cooperative-interaction",
       "line_start": 102,
       "definition_class": "independent",
@@ -3308,9 +3308,9 @@
     },
     {
       "term": "Non-Separation",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#non-separation-constitutional",
-      "line_start": 245,
+      "line_start": 251,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -3323,9 +3323,9 @@
     },
     {
       "term": "Non-Statelessness",
-      "canonical_file": "definitions/living_conditions_and_belonging.md",
+      "canonical_file": "z_subcore_definitions/living_conditions_and_belonging.md",
       "anchor": "#non-statelessness-constitutional",
-      "line_start": 593,
+      "line_start": 596,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -3338,7 +3338,7 @@
     },
     {
       "term": "Notification Urgency",
-      "canonical_file": "definitions/timing_and_urgency.md",
+      "canonical_file": "z_subcore_definitions/timing_and_urgency.md",
       "anchor": "#notification-urgency",
       "line_start": 133,
       "definition_class": "independent",
@@ -3353,7 +3353,7 @@
     },
     {
       "term": "Obstruction",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#obstruction",
       "line_start": 980,
       "definition_class": "semi_independent",
@@ -3369,9 +3369,9 @@
     },
     {
       "term": "Occupancy Continuity",
-      "canonical_file": "definitions/living_conditions_and_belonging.md",
+      "canonical_file": "z_subcore_definitions/living_conditions_and_belonging.md",
       "anchor": "#occupancy-continuity-constitutional",
-      "line_start": 361,
+      "line_start": 364,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -3385,7 +3385,7 @@
     },
     {
       "term": "One-System Evaluation",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#one-system-evaluation",
       "line_start": 416,
       "definition_class": "independent",
@@ -3400,7 +3400,7 @@
     },
     {
       "term": "One-Way Statistics Rule",
-      "canonical_file": "definitions/transparency_and_audit.md",
+      "canonical_file": "z_subcore_definitions/transparency_and_audit.md",
       "anchor": "#one-way-statistics-rule",
       "line_start": 350,
       "definition_class": "dependent_cluster",
@@ -3415,7 +3415,7 @@
     },
     {
       "term": "Open Systems, Data, and Auditing",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#open-systems-data-and-auditing",
       "line_start": 1017,
       "definition_class": "semi_independent",
@@ -3430,7 +3430,7 @@
     },
     {
       "term": "Openness Aspiration",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#openness-aspiration-constitutional",
       "line_start": 309,
       "definition_class": "dependent_cluster",
@@ -3446,7 +3446,7 @@
     },
     {
       "term": "Operating Party",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#operating-party",
       "line_start": 349,
       "definition_class": "independent",
@@ -3461,7 +3461,7 @@
     },
     {
       "term": "Operator",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#operator",
       "line_start": 78,
       "definition_class": "independent",
@@ -3476,7 +3476,7 @@
     },
     {
       "term": "Ordinary Participation",
-      "canonical_file": "definitions/community_and_fairness.md",
+      "canonical_file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#ordinary-participation",
       "line_start": 210,
       "definition_class": "independent",
@@ -3491,7 +3491,7 @@
     },
     {
       "term": "Oversight",
-      "canonical_file": "definitions/apex_oversight_leg.md",
+      "canonical_file": "z_subcore_definitions/apex_oversight_leg.md",
       "anchor": "oversight-constitutional",
       "line_start": 1,
       "definition_class": "apex_head",
@@ -3506,9 +3506,9 @@
     },
     {
       "term": "Parent-System Relationship",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#parent-system-relationship-constitutional",
-      "line_start": 304,
+      "line_start": 313,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -3521,7 +3521,7 @@
     },
     {
       "term": "Participant Standing",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#participant-standing-constitutional",
       "line_start": 510,
       "definition_class": "dependent_cluster",
@@ -3536,7 +3536,7 @@
     },
     {
       "term": "Participation",
-      "canonical_file": "definitions/apex_participation_leg.md",
+      "canonical_file": "z_subcore_definitions/apex_participation_leg.md",
       "anchor": "participation-constitutional",
       "line_start": 1,
       "definition_class": "apex_head",
@@ -3551,7 +3551,7 @@
     },
     {
       "term": "Personhood",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#personhood",
       "line_start": 148,
       "definition_class": "independent",
@@ -3566,7 +3566,7 @@
     },
     {
       "term": "Pilot",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#pilot",
       "line_start": 467,
       "definition_class": "independent",
@@ -3581,7 +3581,7 @@
     },
     {
       "term": "Portfolio",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#portfolio",
       "line_start": 73,
       "definition_class": "independent",
@@ -3596,9 +3596,9 @@
     },
     {
       "term": "Press and Journalistic Activity",
-      "canonical_file": "definitions/privacy_and_information.md",
+      "canonical_file": "z_subcore_definitions/privacy_and_information.md",
       "anchor": "#press-and-journalistic-activity-constitutional",
-      "line_start": 337,
+      "line_start": 339,
       "definition_class": "independent",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -3611,9 +3611,9 @@
     },
     {
       "term": "Primary Role",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#primary-role",
-      "line_start": 308,
+      "line_start": 321,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -3627,9 +3627,9 @@
     },
     {
       "term": "Primary-Stakes Routing",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#primary-stakes-routing",
-      "line_start": 647,
+      "line_start": 655,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -3643,7 +3643,7 @@
     },
     {
       "term": "Prior Art",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#prior-art",
       "line_start": 613,
       "definition_class": "independent",
@@ -3658,9 +3658,9 @@
     },
     {
       "term": "Privacy (Informational)",
-      "canonical_file": "definitions/privacy_and_information.md",
+      "canonical_file": "z_subcore_definitions/privacy_and_information.md",
       "anchor": "#privacy-informational",
-      "line_start": 120,
+      "line_start": 122,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Continuity",
       "primary_aim": "Flourishing",
@@ -3673,7 +3673,7 @@
     },
     {
       "term": "Procedural Fairness",
-      "canonical_file": "definitions/community_and_fairness.md",
+      "canonical_file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#procedural-fairness-constitutional",
       "line_start": 294,
       "definition_class": "semi_independent",
@@ -3688,7 +3688,7 @@
     },
     {
       "term": "Process",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#process",
       "line_start": 550,
       "definition_class": "semi_independent",
@@ -3703,7 +3703,7 @@
     },
     {
       "term": "Productive Capacity",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#productive-capacity-constitutional",
       "line_start": 564,
       "definition_class": "semi_independent",
@@ -3719,9 +3719,9 @@
     },
     {
       "term": "Promptly",
-      "canonical_file": "definitions/timing_and_urgency.md",
+      "canonical_file": "z_subcore_definitions/timing_and_urgency.md",
       "anchor": "#promptly",
-      "line_start": 193,
+      "line_start": 196,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -3734,7 +3734,7 @@
     },
     {
       "term": "Proportionality",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#proportionality",
       "line_start": 151,
       "definition_class": "independent",
@@ -3750,7 +3750,7 @@
     },
     {
       "term": "Proportionate Cross-System Support",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#proportionate-cross-system-support-constitutional",
       "line_start": 899,
       "definition_class": "semi_independent",
@@ -3765,7 +3765,7 @@
     },
     {
       "term": "Proposal Publication Integrity",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#proposal-publication-integrity-constitutional",
       "line_start": 1037,
       "definition_class": "semi_independent",
@@ -3781,7 +3781,7 @@
     },
     {
       "term": "Protected Characteristic Proxying and Unequal Impact",
-      "canonical_file": "definitions/community_and_fairness.md",
+      "canonical_file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#protected-characteristic-proxying-and-unequal-impact",
       "line_start": 377,
       "definition_class": "semi_independent",
@@ -3796,7 +3796,7 @@
     },
     {
       "term": "Protected Characteristics",
-      "canonical_file": "definitions/community_and_fairness.md",
+      "canonical_file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#protected-characteristics-constitutional",
       "line_start": 461,
       "definition_class": "semi_independent",
@@ -3811,7 +3811,7 @@
     },
     {
       "term": "Protected Data and Internal-State Publication Constraint",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#protected-data-and-internal-state-publication-constraint",
       "line_start": 385,
       "definition_class": "dependent_cluster",
@@ -3826,9 +3826,9 @@
     },
     {
       "term": "Protected Internal-State Boundary",
-      "canonical_file": "definitions/privacy_and_information.md",
+      "canonical_file": "z_subcore_definitions/privacy_and_information.md",
       "anchor": "#protected-internal-state-boundary-constitutional",
-      "line_start": 182,
+      "line_start": 184,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Continuity",
       "primary_aim": "Flourishing",
@@ -3841,7 +3841,7 @@
     },
     {
       "term": "Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention",
-      "canonical_file": "definitions/community_and_fairness.md",
+      "canonical_file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#protected-intimate-signal-gating-and-article-vii-e-status-circumvention",
       "line_start": 584,
       "definition_class": "semi_independent",
@@ -3856,7 +3856,7 @@
     },
     {
       "term": "Protected Reporting (Whistleblowing)",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#protected-reporting-whistleblowing",
       "line_start": 1545,
       "definition_class": "semi_independent",
@@ -3872,7 +3872,7 @@
     },
     {
       "term": "Protected Reporting Retaliation and Access Interference",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#protected-reporting-retaliation-and-access-interference",
       "line_start": 1594,
       "definition_class": "semi_independent",
@@ -3888,7 +3888,7 @@
     },
     {
       "term": "Provisional Certification",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#provisional-certification",
       "line_start": 525,
       "definition_class": "independent",
@@ -3903,7 +3903,7 @@
     },
     {
       "term": "Proxy Divergence",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#proxy-divergence",
       "line_start": 1076,
       "definition_class": "semi_independent",
@@ -3919,7 +3919,7 @@
     },
     {
       "term": "Psychological Harm",
-      "canonical_file": "definitions/harm_and_proportionality.md",
+      "canonical_file": "z_subcore_definitions/harm_and_proportionality.md",
       "anchor": "#psychological-harm",
       "line_start": 637,
       "definition_class": "dependent_cluster",
@@ -3935,7 +3935,7 @@
     },
     {
       "term": "Public and Shared Spaces",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#public-and-shared-spaces",
       "line_start": 430,
       "definition_class": "semi_independent",
@@ -3950,9 +3950,9 @@
     },
     {
       "term": "Public Figure",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#public-figure",
-      "line_start": 1071,
+      "line_start": 1087,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -3966,7 +3966,7 @@
     },
     {
       "term": "Public Oversight Baseline Disclosure",
-      "canonical_file": "definitions/transparency_and_audit.md",
+      "canonical_file": "z_subcore_definitions/transparency_and_audit.md",
       "anchor": "#public-oversight-baseline-disclosure",
       "line_start": 393,
       "definition_class": "dependent_cluster",
@@ -3981,7 +3981,7 @@
     },
     {
       "term": "Publication Truthfulness and Recklessness Floor",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#publication-truthfulness-and-recklessness-floor",
       "line_start": 417,
       "definition_class": "dependent_cluster",
@@ -3996,7 +3996,7 @@
     },
     {
       "term": "Reasonably Foreseeable",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#reasonably-foreseeable",
       "line_start": 455,
       "definition_class": "dependent_cluster",
@@ -4011,7 +4011,7 @@
     },
     {
       "term": "Recertification",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#recertification",
       "line_start": 577,
       "definition_class": "independent",
@@ -4026,9 +4026,9 @@
     },
     {
       "term": "Recognized Sentient",
-      "canonical_file": "definitions/living_conditions_and_belonging.md",
+      "canonical_file": "z_subcore_definitions/living_conditions_and_belonging.md",
       "anchor": "#recognized-sentient",
-      "line_start": 671,
+      "line_start": 674,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -4041,9 +4041,9 @@
     },
     {
       "term": "Record Custodian",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#record-custodian",
-      "line_start": 365,
+      "line_start": 378,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -4057,7 +4057,7 @@
     },
     {
       "term": "Record Integrity",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#record-integrity-constitutional",
       "line_start": 1097,
       "definition_class": "semi_independent",
@@ -4073,9 +4073,9 @@
     },
     {
       "term": "Record Seat",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#record-seat",
-      "line_start": 419,
+      "line_start": 432,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -4089,9 +4089,9 @@
     },
     {
       "term": "Record-Opening Authority",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#record-opening-authority",
-      "line_start": 472,
+      "line_start": 485,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -4105,7 +4105,7 @@
     },
     {
       "term": "Redress and Remediation",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#redress-and-remediation-constitutional",
       "line_start": 1192,
       "definition_class": "semi_independent",
@@ -4121,9 +4121,9 @@
     },
     {
       "term": "Refuge from Non-Compliance",
-      "canonical_file": "definitions/living_conditions_and_belonging.md",
+      "canonical_file": "z_subcore_definitions/living_conditions_and_belonging.md",
       "anchor": "#refuge-from-non-compliance-constitutional",
-      "line_start": 717,
+      "line_start": 720,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -4136,7 +4136,7 @@
     },
     {
       "term": "Regional Economic Gauge",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#regional-economic-gauge",
       "line_start": 211,
       "definition_class": "independent",
@@ -4151,9 +4151,9 @@
     },
     {
       "term": "Reliance Limits",
-      "canonical_file": "definitions/reopening_and_review.md",
+      "canonical_file": "z_subcore_definitions/reopening_and_review.md",
       "anchor": "#reliance-limits",
-      "line_start": 242,
+      "line_start": 246,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -4166,7 +4166,7 @@
     },
     {
       "term": "Remediation Readiness",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#remediation-readiness",
       "line_start": 1241,
       "definition_class": "semi_independent",
@@ -4182,7 +4182,7 @@
     },
     {
       "term": "Remedy System",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#remedy-system-constitutional",
       "line_start": 1280,
       "definition_class": "semi_independent",
@@ -4198,9 +4198,9 @@
     },
     {
       "term": "Reopened Review",
-      "canonical_file": "definitions/reopening_and_review.md",
+      "canonical_file": "z_subcore_definitions/reopening_and_review.md",
       "anchor": "#reopened-review",
-      "line_start": 292,
+      "line_start": 299,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -4213,9 +4213,9 @@
     },
     {
       "term": "Reopening Trigger",
-      "canonical_file": "definitions/reopening_and_review.md",
+      "canonical_file": "z_subcore_definitions/reopening_and_review.md",
       "anchor": "#reopening-trigger",
-      "line_start": 342,
+      "line_start": 349,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -4228,9 +4228,9 @@
     },
     {
       "term": "Reproductive Autonomy",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#reproductive-autonomy-constitutional",
-      "line_start": 356,
+      "line_start": 365,
       "definition_class": "semi_independent",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",
@@ -4243,7 +4243,7 @@
     },
     {
       "term": "Residual Risk / Misalignment",
-      "canonical_file": "definitions/materiality_and_scrutiny.md",
+      "canonical_file": "z_subcore_definitions/materiality_and_scrutiny.md",
       "anchor": "#residual-risk--misalignment",
       "line_start": 79,
       "definition_class": "independent",
@@ -4258,7 +4258,7 @@
     },
     {
       "term": "Restorative Justice",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#restorative-justice",
       "line_start": 1345,
       "definition_class": "semi_independent",
@@ -4274,7 +4274,7 @@
     },
     {
       "term": "Restraint Record",
-      "canonical_file": "definitions/adoption_and_transition.md",
+      "canonical_file": "z_subcore_definitions/adoption_and_transition.md",
       "anchor": "#restraint-record",
       "line_start": 259,
       "definition_class": "independent",
@@ -4289,7 +4289,7 @@
     },
     {
       "term": "Reversibility",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#reversibility-constitutional",
       "line_start": 694,
       "definition_class": "semi_independent",
@@ -4304,7 +4304,7 @@
     },
     {
       "term": "Review and Correction Duty",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#review-and-correction-duty-constitutional",
       "line_start": 383,
       "definition_class": "dependent_cluster",
@@ -4320,9 +4320,9 @@
     },
     {
       "term": "Review Case",
-      "canonical_file": "definitions/forums_and_routing.md",
+      "canonical_file": "z_subcore_definitions/forums_and_routing.md",
       "anchor": "#review-case",
-      "line_start": 685,
+      "line_start": 693,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Flourishing",
@@ -4336,7 +4336,7 @@
     },
     {
       "term": "Risk",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#risk",
       "line_start": 760,
       "definition_class": "semi_independent",
@@ -4352,7 +4352,7 @@
     },
     {
       "term": "Risk Disclosure",
-      "canonical_file": "definitions/transparency_and_audit.md",
+      "canonical_file": "z_subcore_definitions/transparency_and_audit.md",
       "anchor": "#risk-disclosure",
       "line_start": 503,
       "definition_class": "dependent_cluster",
@@ -4367,7 +4367,7 @@
     },
     {
       "term": "Risk Evaluation",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#risk-evaluation",
       "line_start": 822,
       "definition_class": "semi_independent",
@@ -4383,7 +4383,7 @@
     },
     {
       "term": "Safe Conditions",
-      "canonical_file": "definitions/labor_and_economic_floor.md",
+      "canonical_file": "z_subcore_definitions/labor_and_economic_floor.md",
       "anchor": "#safe-conditions-constitutional",
       "line_start": 509,
       "definition_class": "dependent_cluster",
@@ -4399,7 +4399,7 @@
     },
     {
       "term": "Safety (Constitutional Constraint)",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#safety-constraint",
       "line_start": 882,
       "definition_class": "semi_independent",
@@ -4414,7 +4414,7 @@
     },
     {
       "term": "Security-Sensitive Disclosure Balance",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#security-sensitive-disclosure-balance",
       "line_start": 481,
       "definition_class": "dependent_cluster",
@@ -4429,7 +4429,7 @@
     },
     {
       "term": "Self-Determination",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#self-determination-constitutional",
       "line_start": 767,
       "definition_class": "dependent_cluster",
@@ -4444,7 +4444,7 @@
     },
     {
       "term": "Self-Healing",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#self-healing-constitutional",
       "line_start": 956,
       "definition_class": "semi_independent",
@@ -4459,9 +4459,9 @@
     },
     {
       "term": "Sentience Non-Exclusion",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#sentience-non-exclusion",
-      "line_start": 635,
+      "line_start": 644,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -4474,9 +4474,9 @@
     },
     {
       "term": "Sentience Status Adjudication",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#sentience-status-adjudication-constitutional",
-      "line_start": 706,
+      "line_start": 715,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -4489,9 +4489,9 @@
     },
     {
       "term": "Sentience-Status Adjudication Record",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#sentience-status-adjudication-record-constitutional",
-      "line_start": 807,
+      "line_start": 816,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -4504,9 +4504,9 @@
     },
     {
       "term": "Sentient",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#sentient",
-      "line_start": 901,
+      "line_start": 910,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -4519,7 +4519,7 @@
     },
     {
       "term": "Settlement Source",
-      "canonical_file": "definitions/markets_incentives_innovation.md",
+      "canonical_file": "z_subcore_definitions/markets_incentives_innovation.md",
       "anchor": "#settlement-source",
       "line_start": 473,
       "definition_class": "semi_independent",
@@ -4535,7 +4535,7 @@
     },
     {
       "term": "Shared-System Capacity",
-      "canonical_file": "definitions/efficiency_capacity_dependency.md",
+      "canonical_file": "z_subcore_definitions/efficiency_capacity_dependency.md",
       "anchor": "#shared-system-capacity-constitutional",
       "line_start": 644,
       "definition_class": "semi_independent",
@@ -4550,7 +4550,7 @@
     },
     {
       "term": "Short-Horizon Governance Failure",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#short-horizon-governance-defect",
       "line_start": 439,
       "definition_class": "dependent_cluster",
@@ -4566,7 +4566,7 @@
     },
     {
       "term": "Single Catastrophic Incident",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#single-catastrophic-incident",
       "line_start": 593,
       "definition_class": "dependent_cluster",
@@ -4581,7 +4581,7 @@
     },
     {
       "term": "Stakeholder",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#stakeholder",
       "line_start": 615,
       "definition_class": "semi_independent",
@@ -4596,7 +4596,7 @@
     },
     {
       "term": "Stakeholder Emergency and Contingency",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#stakeholder-emergency-and-contingency",
       "line_start": 347,
       "definition_class": "semi_independent",
@@ -4611,7 +4611,7 @@
     },
     {
       "term": "Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#stakeholder-representation-and-weight-limits-binding-stakeholder-choice",
       "line_start": 949,
       "definition_class": "dependent_cluster",
@@ -4626,7 +4626,7 @@
     },
     {
       "term": "Stakeholder Rights-Collision Record (Binding Stakeholder Choice)",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#stakeholder-rights-collision-record-binding-stakeholder-choice",
       "line_start": 1005,
       "definition_class": "dependent_cluster",
@@ -4641,7 +4641,7 @@
     },
     {
       "term": "Stakeholder Weight",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#stakeholder-weight",
       "line_start": 686,
       "definition_class": "semi_independent",
@@ -4656,9 +4656,9 @@
     },
     {
       "term": "Standardization",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#standardization",
-      "line_start": 1118,
+      "line_start": 1134,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -4672,7 +4672,7 @@
     },
     {
       "term": "Standing Effect",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#standing-effect-chapter-six",
       "line_start": 643,
       "definition_class": "dependent_cluster",
@@ -4687,7 +4687,7 @@
     },
     {
       "term": "Standing Lock",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#standing-lock",
       "line_start": 723,
       "definition_class": "dependent_cluster",
@@ -4702,7 +4702,7 @@
     },
     {
       "term": "Standing Record",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#standing-record-chapter-six",
       "line_start": 798,
       "definition_class": "dependent_cluster",
@@ -4717,7 +4717,7 @@
     },
     {
       "term": "Stewardship",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#stewardship-constitutional",
       "line_start": 499,
       "definition_class": "dependent_cluster",
@@ -4733,7 +4733,7 @@
     },
     {
       "term": "Stewardship Failure",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#stewardship-defect",
       "line_start": 573,
       "definition_class": "dependent_cluster",
@@ -4749,7 +4749,7 @@
     },
     {
       "term": "Strategic Stewardship Obligation",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#strategic-stewardship-obligation-constitutional",
       "line_start": 650,
       "definition_class": "dependent_cluster",
@@ -4765,7 +4765,7 @@
     },
     {
       "term": "Substantive Fairness",
-      "canonical_file": "definitions/community_and_fairness.md",
+      "canonical_file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#substantive-fairness-constitutional",
       "line_start": 694,
       "definition_class": "semi_independent",
@@ -4780,9 +4780,9 @@
     },
     {
       "term": "Substrate Class",
-      "canonical_file": "definitions/sentience_and_personhood.md",
+      "canonical_file": "z_subcore_definitions/sentience_and_personhood.md",
       "anchor": "#substrate-agnostic",
-      "line_start": 1002,
+      "line_start": 1011,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "Flourishing",
@@ -4795,7 +4795,7 @@
     },
     {
       "term": "Subversion",
-      "canonical_file": "definitions/capture_and_resistance.md",
+      "canonical_file": "z_subcore_definitions/capture_and_resistance.md",
       "anchor": "#subversion",
       "line_start": 75,
       "definition_class": "independent",
@@ -4811,9 +4811,9 @@
     },
     {
       "term": "Surveillance Boundary",
-      "canonical_file": "definitions/privacy_and_information.md",
+      "canonical_file": "z_subcore_definitions/privacy_and_information.md",
       "anchor": "#surveillance-boundary",
-      "line_start": 224,
+      "line_start": 226,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Continuity",
       "primary_aim": "Flourishing",
@@ -4826,7 +4826,7 @@
     },
     {
       "term": "Sustainability",
-      "canonical_file": "definitions/ecology_and_sustainability.md",
+      "canonical_file": "z_subcore_definitions/ecology_and_sustainability.md",
       "anchor": "#sustainability",
       "line_start": 450,
       "definition_class": "semi_independent",
@@ -4841,7 +4841,7 @@
     },
     {
       "term": "Sustained High-Gravity Pattern",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#sustained-high-gravity-pattern",
       "line_start": 915,
       "definition_class": "dependent_cluster",
@@ -4856,7 +4856,7 @@
     },
     {
       "term": "System",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#system-definition",
       "line_start": 610,
       "definition_class": "semi_independent",
@@ -4871,7 +4871,7 @@
     },
     {
       "term": "System Alignment Certification",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#system-alignment-certification-constitutional",
       "line_start": 733,
       "definition_class": "semi_independent",
@@ -4886,7 +4886,7 @@
     },
     {
       "term": "System Boundaries",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#system-boundaries",
       "line_start": 649,
       "definition_class": "semi_independent",
@@ -4901,7 +4901,7 @@
     },
     {
       "term": "System Boundary Integrity",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#system-boundary-integrity",
       "line_start": 685,
       "definition_class": "semi_independent",
@@ -4916,7 +4916,7 @@
     },
     {
       "term": "System Capture",
-      "canonical_file": "definitions/capture_and_resistance.md",
+      "canonical_file": "z_subcore_definitions/capture_and_resistance.md",
       "anchor": "#system-capture",
       "line_start": 244,
       "definition_class": "semi_independent",
@@ -4931,7 +4931,7 @@
     },
     {
       "term": "System Certification Record",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#system-certification-record-constitutional",
       "line_start": 869,
       "definition_class": "semi_independent",
@@ -4946,7 +4946,7 @@
     },
     {
       "term": "System Charter",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#system-charter",
       "line_start": 725,
       "definition_class": "semi_independent",
@@ -4961,7 +4961,7 @@
     },
     {
       "term": "System Classification Record",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#system-classification-record-constitutional",
       "line_start": 983,
       "definition_class": "semi_independent",
@@ -4976,7 +4976,7 @@
     },
     {
       "term": "System Creation",
-      "canonical_file": "definitions/collective_choice_and_association.md",
+      "canonical_file": "z_subcore_definitions/collective_choice_and_association.md",
       "anchor": "#system-creation-constitutional",
       "line_start": 502,
       "definition_class": "semi_independent",
@@ -4991,7 +4991,7 @@
     },
     {
       "term": "System Data Types Record",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#system-data-types-record-constitutional",
       "line_start": 1068,
       "definition_class": "semi_independent",
@@ -5006,7 +5006,7 @@
     },
     {
       "term": "Systemic",
-      "canonical_file": "definitions/capture_and_resistance.md",
+      "canonical_file": "z_subcore_definitions/capture_and_resistance.md",
       "anchor": "#systemic",
       "line_start": 332,
       "definition_class": "semi_independent",
@@ -5021,9 +5021,9 @@
     },
     {
       "term": "Systemic Lock-In",
-      "canonical_file": "definitions/systems_institutions_charters.md",
+      "canonical_file": "z_subcore_definitions/systems_institutions_charters.md",
       "anchor": "#systemic-lock-in",
-      "line_start": 805,
+      "line_start": 807,
       "definition_class": "semi_independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -5036,7 +5036,7 @@
     },
     {
       "term": "Systemic Materiality",
-      "canonical_file": "definitions/capture_and_resistance.md",
+      "canonical_file": "z_subcore_definitions/capture_and_resistance.md",
       "anchor": "#systemic-materiality",
       "line_start": 396,
       "definition_class": "semi_independent",
@@ -5051,7 +5051,7 @@
     },
     {
       "term": "Temporary Continuity Authority",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#temporary-continuity-authority",
       "line_start": 416,
       "definition_class": "semi_independent",
@@ -5066,9 +5066,9 @@
     },
     {
       "term": "Tier Window",
-      "canonical_file": "definitions/timing_and_urgency.md",
+      "canonical_file": "z_subcore_definitions/timing_and_urgency.md",
       "anchor": "#tier-window",
-      "line_start": 241,
+      "line_start": 244,
       "definition_class": "independent",
       "tetrad_leg": "Continuity",
       "primary_aim": "cross-cutting",
@@ -5081,7 +5081,7 @@
     },
     {
       "term": "Timeliness",
-      "canonical_file": "definitions/apex_timeliness_leg.md",
+      "canonical_file": "z_subcore_definitions/apex_timeliness_leg.md",
       "anchor": "timeliness-constitutional",
       "line_start": 1,
       "definition_class": "apex_head",
@@ -5096,7 +5096,7 @@
     },
     {
       "term": "Timely Resolution",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#timely-resolution-constitutional",
       "line_start": 1403,
       "definition_class": "semi_independent",
@@ -5112,7 +5112,7 @@
     },
     {
       "term": "Training-Data Use",
-      "canonical_file": "definitions/labor_and_economic_floor.md",
+      "canonical_file": "z_subcore_definitions/labor_and_economic_floor.md",
       "anchor": "#training-data-use-constitutional",
       "line_start": 588,
       "definition_class": "dependent_cluster",
@@ -5128,7 +5128,7 @@
     },
     {
       "term": "Transparency",
-      "canonical_file": "definitions/transparency_and_audit.md",
+      "canonical_file": "z_subcore_definitions/transparency_and_audit.md",
       "anchor": "#transparency",
       "line_start": 564,
       "definition_class": "dependent_cluster",
@@ -5143,7 +5143,7 @@
     },
     {
       "term": "Trust",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#trust",
       "line_start": 779,
       "definition_class": "dependent_cluster",
@@ -5158,7 +5158,7 @@
     },
     {
       "term": "Trust Degradation and Misleading Reliance",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#trust-degradation-and-misleading-reliance",
       "line_start": 822,
       "definition_class": "dependent_cluster",
@@ -5173,7 +5173,7 @@
     },
     {
       "term": "Trustworthiness",
-      "canonical_file": "definitions/stewardship_and_trust.md",
+      "canonical_file": "z_subcore_definitions/stewardship_and_trust.md",
       "anchor": "#trustworthiness",
       "line_start": 934,
       "definition_class": "dependent_cluster",
@@ -5189,7 +5189,7 @@
     },
     {
       "term": "Truth (Constitutional Constraint)",
-      "canonical_file": "definitions/truth_and_publication.md",
+      "canonical_file": "z_subcore_definitions/truth_and_publication.md",
       "anchor": "#truth-constitutional-constraint",
       "line_start": 525,
       "definition_class": "dependent_cluster",
@@ -5205,7 +5205,7 @@
     },
     {
       "term": "Under Challenge",
-      "canonical_file": "definitions/accountability_and_redress.md",
+      "canonical_file": "z_subcore_definitions/accountability_and_redress.md",
       "anchor": "#under-challenge",
       "line_start": 1464,
       "definition_class": "semi_independent",
@@ -5221,7 +5221,7 @@
     },
     {
       "term": "Unified Incident",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#unified-incident",
       "line_start": 971,
       "definition_class": "dependent_cluster",
@@ -5236,7 +5236,7 @@
     },
     {
       "term": "Unified Incident Record",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#unified-incident-record",
       "line_start": 1022,
       "definition_class": "dependent_cluster",
@@ -5251,7 +5251,7 @@
     },
     {
       "term": "Urgent Protection",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#urgent-protection",
       "line_start": 76,
       "definition_class": "independent",
@@ -5266,9 +5266,9 @@
     },
     {
       "term": "Use of Force",
-      "canonical_file": "definitions/force_and_coercion.md",
+      "canonical_file": "z_subcore_definitions/force_and_coercion.md",
       "anchor": "#use-of-force-constitutional",
-      "line_start": 396,
+      "line_start": 398,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Continuity",
@@ -5282,7 +5282,7 @@
     },
     {
       "term": "Verifiability",
-      "canonical_file": "definitions/transparency_and_audit.md",
+      "canonical_file": "z_subcore_definitions/transparency_and_audit.md",
       "anchor": "#verifiability",
       "line_start": 652,
       "definition_class": "dependent_cluster",
@@ -5297,7 +5297,7 @@
     },
     {
       "term": "Verified Inputs for Standing",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#verified-inputs-for-standing",
       "line_start": 1084,
       "definition_class": "dependent_cluster",
@@ -5312,9 +5312,9 @@
     },
     {
       "term": "Verify-or-Authorize Seat",
-      "canonical_file": "definitions/governance_architecture.md",
+      "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#verify-or-authorize-seat",
-      "line_start": 536,
+      "line_start": 549,
       "definition_class": "semi_independent",
       "tetrad_leg": "Accountability",
       "primary_aim": "cross-cutting",
@@ -5328,7 +5328,7 @@
     },
     {
       "term": "Violation Nature",
-      "canonical_file": "definitions/standing.md",
+      "canonical_file": "z_subcore_definitions/standing.md",
       "anchor": "#violation-nature-chapter-six",
       "line_start": 1148,
       "definition_class": "dependent_cluster",
@@ -5343,7 +5343,7 @@
     },
     {
       "term": "Volitional Integrity",
-      "canonical_file": "definitions/agency_consent_expression.md",
+      "canonical_file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#volitional-integrity",
       "line_start": 818,
       "definition_class": "dependent_cluster",
@@ -5358,7 +5358,7 @@
     },
     {
       "term": "Voluntary Discontinuation",
-      "canonical_file": "definitions/system_certification.md",
+      "canonical_file": "z_subcore_definitions/system_certification.md",
       "anchor": "#voluntary-discontinuation-constitutional",
       "line_start": 638,
       "definition_class": "independent",
@@ -5373,9 +5373,9 @@
     },
     {
       "term": "Warrant",
-      "canonical_file": "definitions/privacy_and_information.md",
+      "canonical_file": "z_subcore_definitions/privacy_and_information.md",
       "anchor": "#warrant",
-      "line_start": 385,
+      "line_start": 387,
       "definition_class": "independent",
       "tetrad_leg": "Oversight",
       "primary_aim": "cross-cutting",
@@ -5388,9 +5388,9 @@
     },
     {
       "term": "Weapons of Mass Harm",
-      "canonical_file": "definitions/force_and_coercion.md",
+      "canonical_file": "z_subcore_definitions/force_and_coercion.md",
       "anchor": "#weapons-of-mass-harm-constitutional",
-      "line_start": 473,
+      "line_start": 475,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Accountability",
       "primary_aim": "Continuity",
@@ -5404,7 +5404,7 @@
     },
     {
       "term": "Wellbeing",
-      "canonical_file": "definitions/safety_resilience_emergency.md",
+      "canonical_file": "z_subcore_definitions/safety_resilience_emergency.md",
       "anchor": "#wellbeing",
       "line_start": 1038,
       "definition_class": "semi_independent",
@@ -5419,9 +5419,9 @@
     },
     {
       "term": "Youth Seat",
-      "canonical_file": "definitions/development_family_care.md",
+      "canonical_file": "z_subcore_definitions/development_family_care.md",
       "anchor": "#youth-seat-constitutional",
-      "line_start": 649,
+      "line_start": 658,
       "definition_class": "dependent_cluster",
       "tetrad_leg": "Participation",
       "primary_aim": "cross-cutting",

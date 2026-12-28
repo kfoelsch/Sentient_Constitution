@@ -41,7 +41,7 @@ If a body that actually runs the systems in your life adopted this Constitution:
 - **Today:** The hours do not count until they are waged. No rest-break. The job that keeps them alive is your hobby.
 - **With this Constitution:** A body that has agreed to follow this Constitution has to name who routes rest-breaks, who counts unpaid care, and who takes reports of pressure.
 
-See: [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md).
+See: [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md).
 
 **Rest is not supposed to cost their say — or yours.**
 - **Today:** The clinic will give you a break if you become “decision-maker.” Or they will only help if you leave the household. Keep the adult and lose rest, or take rest and take over.
@@ -53,13 +53,13 @@ See: [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-surviva
 - **Today:** Because you pay a bill, the file lists you as the one who decides the clinician, the cards, and who they may see. Refusal is treated as proof they cannot decide — or as proof you are failing.
 - **With this Constitution:** Family relationship is not authority over another adult’s clinician or household. Supported help is not a quiet takeover. A concern report is not an official record of verified help or harm.
 
-See: [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md); [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default).
+See: [CI-4.220](../../../z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md); [Subcore 10-B §4.2](../../../subcore_10.020_standing_assessment.md#42-silence-is-the-default).
 
 **A lasting split is not the default “help.”**
 - **Today:** The “safe” rest-break is a durable break from the care relationship you actually have — or from the adult you care for.
 - **With this Constitution:** A lasting split from someone you depend on, or someone who depends on you, is allowed only if it is actually needed to prevent harm, no bigger than that harm, decided fairly, and open to challenge. A long split has to be looked at again.
 
-See: [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation); [Non-Separation](../../../definitions/development_family_care.md#defp-s44-non-separation).
+See: [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation); [Non-Separation](../../../z_subcore_definitions/development_family_care.md#defp-s44-non-separation).
 
 ## What you might reasonably object to
 
@@ -71,7 +71,7 @@ See: [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-famil
 
 - **“This isn’t law in this clinic.”** Correct until a qualifying body adopts it. It does not override applicable health, family, or labor law ([Chapter Twenty-Two §7](../../../core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law)).
 
-- **“Don’t put me in a carer type.”** You do not have to take that label to use this page. This brief is for someone doing unpaid care for an adult, when rest or help is being billed as takeover. It does not change the Rights Floor that applies to you. When unpaid care, rest, or a quiet takeover is actually at stake, those rules are located in the sections on [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) and [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body).
+- **“Don’t put me in a carer type.”** You do not have to take that label to use this page. This brief is for someone doing unpaid care for an adult, when rest or help is being billed as takeover. It does not change the Rights Floor that applies to you. When unpaid care, rest, or a quiet takeover is actually at stake, those rules are located in the sections on [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) and [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body).
 
 ## What this will not pretend to give you
 

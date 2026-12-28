@@ -120,9 +120,9 @@
 
 - Предшествующие положения: [Глава первая §16 — Ответственное управление в глубине](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth); [Главы со второй по четвёртую](core_02_definition_structure.md); [Глава пятая](core_05__definitions_home.md#chapter-five-foundational-definitions).
 - Последующие положения: [§2](#2-question-1--what-happened) (*Вопрос 1*); [§4](#4-standing-record-operational-requirements) (*требования к проверке и записям*); [§5](#5-record-custody-and-opening-authority) (*хранение записи и полномочия на её открытие*); [§6](#6-handling-a-standing-record) (*обращение с записью траектории*); [Глава двенадцатая §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*измерение по Вопросу 2*); [Глава двенадцатая §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions) (*измерения входных данных для оценки*); [Глава двенадцатая §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles) (*каталоги дескрипторов маршрутов*); [Глава двенадцатая §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling) (*грамматика слотов и общая шкала*); [Глава двенадцатая §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*конституционные источники для назначения осей*); [Глава двенадцатая §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*единая пропорциональная шкала LEQU для обеих осей*); [Глава тринадцатая](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*Вопрос 3*).
-- [Материальность](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [Материальность](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Вред](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [Пропорциональность](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [Пропорциональность](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -453,7 +453,7 @@ flowchart TB
   - [§5](#5-record-custody-and-opening-authority) (*хранение записи и полномочие на её открытие*);
   - [§6](#6-handling-a-standing-record) (*ведение записи статуса*);
   - [Глава двенадцатая §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*Вопрос 2*).
-- Читать вместе с: [CF-15.415 §8 Полномочия в отношении ограниченной информации](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*первое место обращения при споре об ограничении раскрытия, указанном в [§4.1](#41-minimum-record-contents)*).
+- Читать вместе с: [CF-15.415 §8 Полномочия в отношении ограниченной информации](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*первое место обращения при споре об ограничении раскрытия, указанном в [§4.1](#41-minimum-record-contents)*).
 
 </details>
 
@@ -945,8 +945,8 @@ flowchart TB
 - Элемент(ы) Тетрады: **подотчётность** (названный участник отвечает за каждую запись); **надзор** (ни одна сторона не проверяет собственное утверждение). Основные цели: **Расцвет** и **Преемственность**.
 - Читать вместе с:
   - [Глава четвёртая §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*стандарт доказательств, применяемый местом проверки к заявлениям регистратора и сторон*);
-  - [Добросовестность](../../definitions/truth_and_publication.md#good-faith) (*презумпция откровенности, но не точности*);
-  - [Оспоримость](../../definitions/accountability_and_redress.md#contestability) и
+  - [Добросовестность](../../z_subcore_definitions/truth_and_publication.md#good-faith) (*презумпция откровенности, но не точности*);
+  - [Оспоримость](../../z_subcore_definitions/accountability_and_redress.md#contestability) и
   - [Статья XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*оспаривание, внесённое в запись о статусе, регистрируется и маршрутизируется до подачи любого документа*);
   - [Глава пятнадцатая §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*оспаривание записей, дошедших до форума*);
   - [Глава пятнадцатая §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*сроки по уровням, которые хранение не может продлить*) и
@@ -969,7 +969,7 @@ flowchart TB
 - **Поддержка, опровержение, согласие:** поддержка прежнего регистратора сама по себе не проверяет вклад; опровержение само по себе его не опровергает; согласие с субъектом или оспаривающей стороной само по себе ничего не разрешает.
 - **Доступность:** наличие или отсутствие прежнего регистратора не замораживает и не завершает запись. Если с ним нельзя связаться, это указывается в записи, и работа продолжается по оставшимся проверенным материалам.
 - **Кто определяет вес:** вес заявления регистратора — вопрос Глав второй — четвёртой для места проверки, а не вопрос хранения.
-- **Добросовестность и точность:** если нет обратных указаний, проверяющий орган принимает заявление как добросовестное по [Добросовестности](../../definitions/truth_and_publication.md#good-faith), но добросовестность относится к откровенности, а не точности; точность устанавливается подтверждением по [Главе четвёртой §5 Стандарт доказательств соблюдения](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
+- **Добросовестность и точность:** если нет обратных указаний, проверяющий орган принимает заявление как добросовестное по [Добросовестности](../../z_subcore_definitions/truth_and_publication.md#good-faith), но добросовестность относится к откровенности, а не точности; точность устанавливается подтверждением по [Главе четвёртой §5 Стандарт доказательств соблюдения](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 - **Подтверждённые заявления:** заявление, совпадающее с текущими журналами, прежними версиями, аудитами или независимой проверкой, имеет вес этих материалов.
 - **Заявления без подтверждения:** отдельное заявление является свидетельством и само по себе не несёт бремени доказывания. В этом отношении заявление заявителя, субъекта, оспаривающей стороны или подразделения в их линии контроля является самоудостоверением.
 - **Заявления, объясняющие пропуск:** объяснение, *почему* запись оставили без изменений (например, прежний регистратор сообщает, что пункт не был проверен), доказывает состояние записи и то, что тогда оставалось непроверенным. Оно не решает, проверен ли пропущенный факт с тех пор; это место проверки устанавливает по текущим материалам.
@@ -996,8 +996,8 @@ flowchart TB
 
 С момента получения оспаривание обрабатывается так:
 
-- **Статус, а не приостановление:** [*Оспаривается*](../../definitions/accountability_and_redress.md#under-challenge) — статус, а не приостановление: запись остаётся доступной для осмотра, прежние версии сохраняются, а полагаться на оспариваемую версию для последствий по Главе тринадцатой перестают лишь по распоряжению места оспаривания или форума.
-- **Регистрация, установка статуса, уведомление, маршрутизация:** [Оспоримость](../../definitions/accountability_and_redress.md#contestability) начинается не при обращении в форум. Когда затрагиваемая сторона оспаривает запись, её версию или выведенное из неё последствие перед хранителем, полномочием на открытие или любым подразделением учреждения, хранитель при получении:
+- **Статус, а не приостановление:** [*Оспаривается*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge) — статус, а не приостановление: запись остаётся доступной для осмотра, прежние версии сохраняются, а полагаться на оспариваемую версию для последствий по Главе тринадцатой перестают лишь по распоряжению места оспаривания или форума.
+- **Регистрация, установка статуса, уведомление, маршрутизация:** [Оспоримость](../../z_subcore_definitions/accountability_and_redress.md#contestability) начинается не при обращении в форум. Когда затрагиваемая сторона оспаривает запись, её версию или выведенное из неё последствие перед хранителем, полномочием на открытие или любым подразделением учреждения, хранитель при получении:
   - **Регистрирует:** оспаривание в самой записи по правилу *Атрибутированная запись* выше;
   - **Устанавливает статус:** по **§4.1** — *оспаривается*;
   - **Уведомляет:** субъекта и любого заявителя; и

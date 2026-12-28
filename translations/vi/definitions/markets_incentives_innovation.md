@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
 - Đọc cùng: [Năng lực sản xuất](../../../core_05.040_band_continuity.md#productive-capacity-constitutional), [Hiệu quả hiến pháp](../../../core_05.040_band_continuity.md#constitutional-efficiency), và [Gánh nặng có thể tránh](../../../core_05.040_band_continuity.md#avoidable-burden) — bảo chứng hiến pháp cho theo dõi thưởng chính danh dưới [Chương Một §11.1.3 Áp dụng quản trị có trách nhiệm và người vận hành](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application); nơi một bên đòi độc quyền bằng lợi năng lực hoặc hiệu quả, những tuyên bố đó phải vẫn truy được kết quả dưới [§11.1.5 Kỷ luật tuyên bố kết quả hiến pháp](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline).
-- Với đổi mới có tác động hiến pháp trực tiếp, lợi ích công có thể được đánh giá dùng [Đơn vị tương đương tuổi thọ (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) như một thước độ lớn đóng góp dưới Chương Tám.
+- Với đổi mới có tác động hiến pháp trực tiếp, lợi ích công có thể được đánh giá dùng [Đơn vị tương đương tuổi thọ (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) như một thước độ lớn đóng góp dưới Chương Tám.
 
 </details>
 
@@ -30,8 +30,8 @@
       - rà soát được; và
       - được biện minh.
     - Gán không phải loại trừ; tín và lịch sử nguồn có thể tồn tại sau khi mọi loại trừ kết thúc.
-    - Áp dụng nơi cấu trúc thưởng có thể tác động [Phúc lợi](../../../core_05.040_band_continuity.md#wellbeing), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), hoặc [Quyền năng có ý nghĩa](../../../definitions/agency_consent_expression.md#meaningful-agency).
-  - **Phụ thuộc vào:** [Sự cần thiết](../../../definitions/harm_and_proportionality.md#necessity), [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality), và [Khóa-trong hệ thống](../../../core_05.040_band_continuity.md#systemic-lock-in) — giới hạn cấu thành. Mọi loại trừ phải được biện minh bằng sự cần thiết và tính tương xứng, và kiểm soát dùng không được cứng thành:
+    - Áp dụng nơi cấu trúc thưởng có thể tác động [Phúc lợi](../../../core_05.040_band_continuity.md#wellbeing), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), hoặc [Quyền năng có ý nghĩa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
+  - **Phụ thuộc vào:** [Sự cần thiết](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), và [Khóa-trong hệ thống](../../../core_05.040_band_continuity.md#systemic-lock-in) — giới hạn cấu thành. Mọi loại trừ phải được biện minh bằng sự cần thiết và tính tương xứng, và kiểm soát dùng không được cứng thành:
     - khan hiếm vĩnh viễn;
     - Khóa-trong hệ thống; hoặc
     - dập sửa, khả năng tương tác, học, việc an toàn, công bố trung thực, hoặc thử nghiệm hạ nguồn.
@@ -49,7 +49,7 @@
     **Đánh giá sơ cấp:** Đánh giá tuyên bố thưởng đổi mới theo thứ tự này:
     1. **Nhận diện đóng góp thực:** Đánh giá gánh phát triển, đủ công bố, và lợi ích công. Thưởng đòi một đóng góp thực và đủ công bố cho hiểu độc lập, kiểm toán, và triển khai sau — chỉ chịu giới hạn tạm đã biện minh.
     2. **Tách gán khỏi loại trừ:** Một bên đòi có thể giữ tín, nguồn gốc, và ghi nhận sau khi mọi hạn loại trừ kết thúc. Những lợi ích này tự chúng không biện minh kiểm soát sửa, tái dùng, tương thích, nghiên cứu, giáo dục, di chuyển, hoặc triển khai vì lợi ích công.
-    3. **Thử sự cần thiết và tính tương xứng:** Hỏi liệu độc quyền có cần chút nào. Hỏi liệu cùng hoặc lớn hơn lợi ích công có thể đến qua công cụ thưởng hạn chế ít hơn. Mọi loại trừ phải hẹp, có hạn thời gian, và rà soát được dưới [Sự cần thiết](../../../definitions/harm_and_proportionality.md#necessity) và [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality).
+    3. **Thử sự cần thiết và tính tương xứng:** Hỏi liệu độc quyền có cần chút nào. Hỏi liệu cùng hoặc lớn hơn lợi ích công có thể đến qua công cụ thưởng hạn chế ít hơn. Mọi loại trừ phải hẹp, có hạn thời gian, và rà soát được dưới [Sự cần thiết](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) và [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
     4. **Chia tỷ lệ theo ngữ cảnh:** Điều chỉnh phân tích cho:
        - phân loại hệ thống;
        - [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency);
@@ -128,7 +128,7 @@
 - Phát hiện lệch lạc: [Chương Một §11.3 Phát hiện lệch lạc](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection).
 - Sửa chủ động và leo thang chiếm: [Chương Một §11.4 Sửa lệch lạc và đáp ứng chiếm](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response).
 - Thành phần cụm: [Thẳng hàng khuyến khích, tính toàn vẹn chỉ số thay thế, và thanh toán tùy điều kiện](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Đọc cùng: [*Kiến trúc quản trị, giám sát, phụ thuộc, phân tán, tập trung, cấu trúc thị trường, và tính toàn vẹn lối ra*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) nơi phụ thuộc, tập trung, khuyến khích dạng quản trị, hoặc phân tích chất lượng lối ra bị liên lụy vật chất; [Chương Năm *Yêu sách tùy điều kiện, thị trường hợp đồng sự kiện, trò chơi may rủi, và lợi thế nội bộ*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) nơi cấu trúc tùy điều kiện bị liên lụy vật chất; Chiếm hệ thống, Lệch chỉ số thay thế, Sự thật (Ràng buộc hiến pháp), Tính toàn vẹn nhận thức, và Quyền năng có ý nghĩa.
+- Đọc cùng: [*Kiến trúc quản trị, giám sát, phụ thuộc, phân tán, tập trung, cấu trúc thị trường, và tính toàn vẹn lối ra*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) nơi phụ thuộc, tập trung, khuyến khích dạng quản trị, hoặc phân tích chất lượng lối ra bị liên lụy vật chất; [Chương Năm *Yêu sách tùy điều kiện, thị trường hợp đồng sự kiện, trò chơi may rủi, và lợi thế nội bộ*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) nơi cấu trúc tùy điều kiện bị liên lụy vật chất; Chiếm hệ thống, Lệch chỉ số thay thế, Sự thật (Ràng buộc hiến pháp), Tính toàn vẹn nhận thức, và Quyền năng có ý nghĩa.
 
 </details>
 
@@ -156,10 +156,10 @@
     - [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [Rủi ro](../../../core_05.040_band_continuity.md#risk);
     - [Hại](../../../core_05.035_band_accountability.md#harm); và
-    - [Quyền năng có ý nghĩa](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Quyền năng có ý nghĩa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     Khi một chủ đề con cụ thể hơn dưới cụm này đang đặt lên bàn một cách vật chất, theo đường đánh giá của con đó.
-  - **Thước thứ cấp:** [Phúc lợi](../../../core_05.040_band_continuity.md#wellbeing), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), và [Quyền năng có ý nghĩa](../../../definitions/agency_consent_expression.md#meaningful-agency) — các đồng-thước có thể đánh bại thẳng hàng ngay khi mục tiêu danh nghĩa trông thỏa.
+  - **Thước thứ cấp:** [Phúc lợi](../../../core_05.040_band_continuity.md#wellbeing), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), và [Quyền năng có ý nghĩa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — các đồng-thước có thể đánh bại thẳng hàng ngay khi mục tiêu danh nghĩa trông thỏa.
 
     **Đánh giá thứ cấp:** Khi kiểm thước sơ cấp, hỏi liệu những đồng-thước này có vẫn cho thấy lệch thẳng hàng ngay khi điểm chính thức trông tốt. Gồm [Chiếm hệ thống](../../../core_05.040_band_continuity.md#system-capture) (cấu trúc kiểm soát tập trung hoặc bị che đánh bại tranh biện hoặc giám sát nơi bị liên lụy vật chất).
   - **Thước tam cấp:** [Lệch chỉ số thay thế](materiality_and_scrutiny.md#lệch-chỉ-số-thay-thế) — nơi đường thưởng, chỉ số, hoặc tín hiệu quản trị thay cho kết quả hiến pháp thực.
@@ -206,7 +206,7 @@
 
 - **Nó là gì**
   - **Trong phạm vi:** Cấu trúc khuyến khích tác động tác nhân, người vận hành, hoặc thành phần cấu thành — đường thưởng, mục tiêu, tín hiệu quản trị, và cấu trúc tương đương định hình hành vi một cách có thể thấy trước xuyên hiệu ứng trễ và gộp.
-  - **Phụ thuộc vào:** [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Tin cậy](../../../core_05.040_band_continuity.md#trust), và [Quyền năng có ý nghĩa](../../../definitions/agency_consent_expression.md#meaningful-agency) — mục tiêu thẳng hàng cấu thành. Cấu trúc khuyến khích phải thẳng hàng với những giới hạn này và với ổn định hệ thống thuận [Tin cậy](../../../core_05.040_band_continuity.md#trust) đã biện minh.
+  - **Phụ thuộc vào:** [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Tin cậy](../../../core_05.040_band_continuity.md#trust), và [Quyền năng có ý nghĩa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — mục tiêu thẳng hàng cấu thành. Cấu trúc khuyến khích phải thẳng hàng với những giới hạn này và với ổn định hệ thống thuận [Tin cậy](../../../core_05.040_band_continuity.md#trust) đã biện minh.
   - **Ngoài phạm vi:** Chỉnh thưởng địa phương tầm ngắn không định hình hành vi trễ hoặc gộp chống giới hạn An toàn, Sự thật, Tin cậy, hoặc Quyền năng có ý nghĩa.
   - **Đọc cùng:** [Lệch chỉ số thay thế](materiality_and_scrutiny.md#lệch-chỉ-số-thay-thế) nơi điểm hoặc chỉ số có thể che kết quả thực chống những giới hạn đó — sở hữu trên bậc tam cấp [Thẳng hàng khuyến khích](markets_incentives_innovation.md#thẳng-hàng-khuyến-khích).
 - **Cách đo và đánh giá**
@@ -231,7 +231,7 @@
 
 - Hạ nguồn: Nguyên tắc: [Chương Một §11.5 Yêu sách tùy điều kiện, trò chơi may rủi, và thị trường hợp đồng sự kiện](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - Thành phần cụm: [Thẳng hàng khuyến khích, tính toàn vẹn chỉ số thay thế, và thanh toán tùy điều kiện](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Đọc cùng: [Thẳng hàng khuyến khích](markets_incentives_innovation.md#thẳng-hàng-khuyến-khích); [Yêu sách tùy điều kiện, thị trường hợp đồng sự kiện, trò chơi may rủi, và lợi thế nội bộ](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- Đọc cùng: [Thẳng hàng khuyến khích](markets_incentives_innovation.md#thẳng-hàng-khuyến-khích); [Yêu sách tùy điều kiện, thị trường hợp đồng sự kiện, trò chơi may rủi, và lợi thế nội bộ](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -240,7 +240,7 @@
 *Nói thẳng: cược, thị trường dự đoán, và chi trả dựa may rủi không được thưởng hại bất hợp pháp, quyền lực nội bộ, hoặc vặn quyết định công hoặc ủy thác.*
 
 - **Nó là gì**
-  - **Trong phạm vi:** Cấu trúc [Yêu sách tùy điều kiện](../../../definitions/markets_incentives_innovation.md#contingent-claim), kể cả dạng [Trò chơi may rủi](../../../definitions/markets_incentives_innovation.md#game-of-chance) và [Thị trường hợp đồng sự kiện](../../../definitions/markets_incentives_innovation.md#event-contract-market), nơi có trọng.
+  - **Trong phạm vi:** Cấu trúc [Yêu sách tùy điều kiện](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), kể cả dạng [Trò chơi may rủi](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) và [Thị trường hợp đồng sự kiện](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market), nơi có trọng.
   - **Ngoài phạm vi:**
     - hợp đồng hoặc trao đổi nghĩa vụ cố định thường không phải dạng yêu sách tùy điều kiện, trò chơi may rủi, hoặc hợp đồng sự kiện; hoặc
     - giá thanh toán hoặc tỷ lệ như tín hiệu thị trường đơn —
@@ -250,20 +250,20 @@
   - **Thước sơ cấp:** [Gia đình đo lường Trách nhiệm giải trình](apex_accountability_leg.md#accountability-measurement-family) — *Cấu trúc thưởng, quyền lực thị trường, và khả năng phải trả lời có giữ nghĩa vụ thành thực không?* Dùng nó ở đây để hỏi liệu cược, thị trường dự đoán, và chi trả dựa may rủi có tránh thưởng hại bất hợp pháp, quyền lực nội bộ, hoặc vặn quyết định công hoặc ủy thác.
 
     **Đánh giá sơ cấp:** Những hệ thống đó phải thỏa [Chương Một §11.5](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets), kể cả:
-    - áp dụng [Sự cần thiết](../../../definitions/harm_and_proportionality.md#necessity) và [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality) cho các sự kiện nền các hữu tri có thể cược hoặc thanh toán chống;
+    - áp dụng [Sự cần thiết](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) và [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) cho các sự kiện nền các hữu tri có thể cược hoặc thanh toán chống;
     - giữ giải kết quả công bằng và độc lập — dùng hơn một nguồn nơi khả thi, và giữ đường tranh chấp mở để tranh biện;
     - giới hạn mức tập trung, đòn bẩy, và phơi mà mọi tác nhân có thể nhận, chia tỷ lệ theo mức các hữu tri và hệ thống rộng dễ tổn;
     - kiểm lạm dụng dưới điều kiện phối hợp và quy mô cao; và
     - đối xử giá và tỷ lệ chỉ như tín hiệu thị trường — không, tự chúng, như chứng sự thật hoặc tuân thủ; dùng cùng chuẩn bằng chứng như các quyết định tác động cao khác.
-  - **Thước thứ cấp:** [Rủi ro](../../../core_05.040_band_continuity.md#risk), [Chiếm đường dẫn giải quyết](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), và [Lợi thế nội bộ](../../../definitions/markets_incentives_innovation.md#insider-advantage) — lớp phủ tính toàn vẹn có thể đánh bại thẳng hàng thanh toán tùy điều kiện ngay khi kiểm soát thiết kế §11.5 trông thỏa.
+  - **Thước thứ cấp:** [Rủi ro](../../../core_05.040_band_continuity.md#risk), [Chiếm đường dẫn giải quyết](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), và [Lợi thế nội bộ](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — lớp phủ tính toàn vẹn có thể đánh bại thẳng hàng thanh toán tùy điều kiện ngay khi kiểm soát thiết kế §11.5 trông thỏa.
 
     **Đánh giá thứ cấp:** Khi kiểm thước sơ cấp, hỏi liệu những lớp phủ này có vẫn cho thấy lệch thẳng hàng:
     - [Rủi ro](../../../core_05.040_band_continuity.md#risk) thao túng kết quả;
-    - [Chiếm đường dẫn giải quyết](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); hoặc
-    - [Lợi thế nội bộ](../../../definitions/markets_incentives_innovation.md#insider-advantage) hoặc đường thông tin đặc quyền khác.
+    - [Chiếm đường dẫn giải quyết](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); hoặc
+    - [Lợi thế nội bộ](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) hoặc đường thông tin đặc quyền khác.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **Điều phải đứng**
-  - **Thất bại sơ cấp:** Cấu trúc thanh toán trong [Yêu sách tùy điều kiện](../../../definitions/markets_incentives_innovation.md#contingent-claim), [Trò chơi may rủi](../../../definitions/markets_incentives_innovation.md#game-of-chance), hoặc [Thị trường hợp đồng sự kiện](../../../definitions/markets_incentives_innovation.md#event-contract-market) thưởng một cách có thể thấy trước:
+  - **Thất bại sơ cấp:** Cấu trúc thanh toán trong [Yêu sách tùy điều kiện](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [Trò chơi may rủi](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance), hoặc [Thị trường hợp đồng sự kiện](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) thưởng một cách có thể thấy trước:
     - hại bất hợp pháp;
     - lợi thế tham nhũng từ quyền lực không công; hoặc
     - méo vật chất quyết định ủy thác hoặc công

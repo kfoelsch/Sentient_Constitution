@@ -91,7 +91,7 @@
 **ครอบครัวเวที** เป็นสถาบันหลักที่ตราสารนี้ **กำกับ** รางเหล่านั้น พวกมันต่างจากการบริหารฝ่ายปฏิบัติประจำวันของกฎที่ถูกตรา
 
 <a id="dispute-sequencing"></a>
-**ลำดับข้อพิพาท.** ภายในระบบ สถาบัน หรือแดนตัดสินที่มีขอบที่ได้รับอำนาจแล้ว ข้อพิพาทธรรมดาใช้เส้นทางท้าทายและกระบวนการที่ชอบธรรมของ [การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) ที่เผยแพร่ก่อน หากเส้นทางนั้นให้ผลที่ยังถูกโต้แย้ง ขาด ถูกยึดครอง หรือให้การเยียวยาที่จำเป็นโดยชอบด้วยกฎหมายไม่ได้ บทนี้จัดเส้นทางเรื่องตามส่วนได้เสียหลักภายใต้ **หมวด 2** **ความครบถ้วน** **โดเมนเวทีทางเทคนิค** **สิ่งแวดล้อม** และ **ทางรัฐธรรมนูญ** เป็นครอบครัวหัวปริยายเมื่อนั่นคือส่วนได้เสียหลัก — ไม่ใช่ข้อยกเว้นที่ข้ามลำดับ กระบวนการภายในที่ยังไม่จบ ป้ายการใช้จนหมด หรือคำกล่าวว่าการทบทวนภายในยังไม่จบ ต้องไม่หน่วงหัวเหล่านั้น ไม่ย้ายสาระของพวกมัน หรือกินนาฬิกา **มาตรา XXV-C** (*พื้นการยุติที่ทันเวลาและต้านความล่าช้า*) การเข้าถึงโดยตรงยังใช้ได้เมื่อความล่าช้าจะเป็นภัยอย่างเป็นสาระต่อสิทธิ หลักฐาน ความเป็นอิสระ หรือการคืนสภาพที่ใช้ปฏิบัติ
+**ลำดับข้อพิพาท.** ภายในระบบ สถาบัน หรือแดนตัดสินที่มีขอบที่ได้รับอำนาจแล้ว ข้อพิพาทธรรมดาใช้เส้นทางท้าทายและกระบวนการที่ชอบธรรมของ [การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) ที่เผยแพร่ก่อน หากเส้นทางนั้นให้ผลที่ยังถูกโต้แย้ง ขาด ถูกยึดครอง หรือให้การเยียวยาที่จำเป็นโดยชอบด้วยกฎหมายไม่ได้ บทนี้จัดเส้นทางเรื่องตามส่วนได้เสียหลักภายใต้ **หมวด 2** **ความครบถ้วน** **โดเมนเวทีทางเทคนิค** **สิ่งแวดล้อม** และ **ทางรัฐธรรมนูญ** เป็นครอบครัวหัวปริยายเมื่อนั่นคือส่วนได้เสียหลัก — ไม่ใช่ข้อยกเว้นที่ข้ามลำดับ กระบวนการภายในที่ยังไม่จบ ป้ายการใช้จนหมด หรือคำกล่าวว่าการทบทวนภายในยังไม่จบ ต้องไม่หน่วงหัวเหล่านั้น ไม่ย้ายสาระของพวกมัน หรือกินนาฬิกา **มาตรา XXV-C** (*พื้นการยุติที่ทันเวลาและต้านความล่าช้า*) การเข้าถึงโดยตรงยังใช้ได้เมื่อความล่าช้าจะเป็นภัยอย่างเป็นสาระต่อสิทธิ หลักฐาน ความเป็นอิสระ หรือการคืนสภาพที่ใช้ปฏิบัติ
 
 ```mermaid
 flowchart TD
@@ -485,7 +485,7 @@ flowchart TD
 - **สาระ** **ทางนิเวศ** ที่เทียบ
 - นี่รวมความล้มเหลวทางนิเวศ **แบบ** หรือ **เชิงระบบ** ในที่ที่การวัด **บทที่แปด** การบังคับใช้พื้นสิทธิ **บทที่หก** หรือ **บทที่ห้า** (*ความครบถ้วนทางนิเวศ* *เงื่อนไขเบื้องต้นทางสิ่งแวดล้อม*) พึ่งการกำหนดนั้น
 
-**การยื่นโดยผู้แทน.** คดีที่ส่วนได้เสียหลักคือ [ร่องรอยของระบบธรรมชาติ](../../definitions/sentience_and_personhood.md#natural-systems-standing) หรือความครบถ้วนทางนิเวศอาจถูกเปิดโดยผู้แทนที่เผยแพร่ — ชุมชนที่ได้รับผลกระทบ ผู้ถือความต่อเนื่องของชนพื้นเมือง หรือผู้พิทักษ์ที่กำหนด — ในผลประโยชน์ของระบบที่ค้ำชีวิตเอง นี่ไม่ทำให้ระบบเป็นผู้มีความรู้สึก การแต่งตั้ง การถอนตัว และการเผยแพร่ผู้แทนอยู่ใน [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*การปฏิบัติการจัดเส้นทาง การโอน การรับรอง และการปฏิบัติต่อผู้แทน*)) และต้อง **นำไปใช้ ไม่ทำให้แคบลง** พื้นนี้
+**การยื่นโดยผู้แทน.** คดีที่ส่วนได้เสียหลักคือ [ร่องรอยของระบบธรรมชาติ](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing) หรือความครบถ้วนทางนิเวศอาจถูกเปิดโดยผู้แทนที่เผยแพร่ — ชุมชนที่ได้รับผลกระทบ ผู้ถือความต่อเนื่องของชนพื้นเมือง หรือผู้พิทักษ์ที่กำหนด — ในผลประโยชน์ของระบบที่ค้ำชีวิตเอง นี่ไม่ทำให้ระบบเป็นผู้มีความรู้สึก การแต่งตั้ง การถอนตัว และการเผยแพร่ผู้แทนอยู่ใน [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*การปฏิบัติการจัดเส้นทาง การโอน การรับรอง และการปฏิบัติต่อผู้แทน*)) และต้อง **นำไปใช้ ไม่ทำให้แคบลง** พื้นนี้
 
 **เรื่องที่เป็นตัวอย่าง.** ครอบครัวนี้รวมการท้าทายเรื่อง:
 - ความครบถ้วนทางนิเวศหรือเส้นฐานและละเมิดเงื่อนไขเบื้องต้นทางสิ่งแวดล้อม;
@@ -791,7 +791,7 @@ flowchart TD
 - ต้นทาง: [มาตรา XXV-C](core_06_rights_part_d.md) (*พื้นที่ทันเวลา มีประสิทธิภาพ และยุติธรรม*); [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums); [มาตรา XIII-B](core_06_rights_part_c.md) (*การเข้าถึงการท้าทายและการเยียวยา*); [มาตรา XXIV-D](core_06_rights_part_d.md) (*วินัยความต่อเนื่อง*); [§5](#5-escalation-and-certification) (*นาฬิกายกระดับและการรับรองโต้ตอบกับ*)
 - ปลายทาง: [§7](#7-forum-support-before-during-and-after-review) (*การรองรับการตรวจ นิติวิทยาศาสตร์ และการติดตาม*); [§5](#interim-protection) (*การคุ้มครองชั่วคราว*); [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*หน้าต่างเป้าและพื้นกำหนดเวลา*)); [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*เส้นทางที่เข้าถึงได้*)); [vignettes การประยุกต์บทที่แปดถึงสิบเอ็ด](../../core_10.005_application_vignettes.md); [มาตรา XXIV-D](core_06_rights_part_d.md) (*ขอบนอกเดียวกับหน้าต่างคืน-ท้าทายปริยาย*)
 - ขาของจตุรภาค: **ความทันเวลา** (การบังคับใช้ข้ามแนว); **การมีส่วนร่วม** และ **การกำกับดูแล** (การรับเรื่องที่เข้าถึงได้และหลักไมล์ที่เผยแพร่) เป้าประสงค์หลัก: **ความเจริญงอกงาม** และ **ความต่อเนื่อง**
-- อ่านคู่กับ: ตระกูลการวัดความทันเวลา (*การยุติที่ทันเวลาและวินัยต้านความล่าช้าและเส้นทางการยุติ*); [การกำหนดความเป็นสาระ](definitions/materiality_and_scrutiny.md#materiality-determination); [การยุติที่ทันเวลา](../../definitions/accountability_and_redress.md#timely-resolution-constitutional); [การยึดครองเส้นทางการยุติ](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); [ประสิทธิภาพทางรัฐธรรมนูญ](../../core_05.040_band_continuity.md#constitutional-efficiency)
+- อ่านคู่กับ: ตระกูลการวัดความทันเวลา (*การยุติที่ทันเวลาและวินัยต้านความล่าช้าและเส้นทางการยุติ*); [การกำหนดความเป็นสาระ](definitions/materiality_and_scrutiny.md#materiality-determination); [การยุติที่ทันเวลา](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional); [การยึดครองเส้นทางการยุติ](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); [ประสิทธิภาพทางรัฐธรรมนูญ](../../core_05.040_band_continuity.md#constitutional-efficiency)
 - ประตูผู้บริหารอย่างรับผิดชอบ (ไม่ใช่บทบัญญัติที่ใช้บังคับ): คำแถลงก้าวถัดไปที่มีผลผูกพัน: [คำแถลงเชิงปฏิบัติของผู้บริหารอย่างรับผิดชอบ (มาตรา XXV-C)](core_06_rights_part_d.md) ตัวชี้สนับสนุนทำให้แคบลงไม่ได้
 
 </details>
@@ -799,9 +799,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">บทนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การยุติที่ทันเวลา](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [การยุติที่ทันเวลา](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [การกำหนดความเป็นสาระ](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [การยึดครองเส้นทางการยุติ](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [การยึดครองเส้นทางการยุติ](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [ประสิทธิภาพทางรัฐธรรมนูญ](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -824,7 +824,7 @@ flowchart TD
       - ภัยกั้นการมีส่วนร่วมในการตั้งที่ไม่สมมาตรของการพึ่ง;
       - การทบทวนช่องผลกระทบ **แกนการละเมิด s = 7, 8 หรือ 9** ของบทที่แปดขั้นสุดท้าย; หรือ
       - การกำหนดสถานะ **บทที่สิบ** ที่จับคู่ในที่ที่ใช้
-    - ความคาดหวัง: **การคุ้มครองชั่วคราว** ที่ชอบด้วยกฎหมายต้องใช้ได้โดยไม่รอสาระเต็ม; การรับเรื่อง การรับรู้ และการพิทักษ์หลักฐานต้องเริ่ม **ภายในวัน** ไม่ใช่สัปดาห์ เว้น [เหตุสุดวิสัย](../../definitions/accountability_and_redress.md#force-majeure-constitutional) หรือข้อจำกัดความปลอดภัยที่ถูกบันทึกกั้น
+    - ความคาดหวัง: **การคุ้มครองชั่วคราว** ที่ชอบด้วยกฎหมายต้องใช้ได้โดยไม่รอสาระเต็ม; การรับเรื่อง การรับรู้ และการพิทักษ์หลักฐานต้องเริ่ม **ภายในวัน** ไม่ใช่สัปดาห์ เว้น [เหตุสุดวิสัย](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional) หรือข้อจำกัดความปลอดภัยที่ถูกบันทึกกั้น
   - **ชั้น ข — ผลกระทบสิทธิที่เป็นสาระ ไม่ใกล้**
     - ขอบภัย: ภัยสิทธิ ร่องรอย หรือสถาบันที่เป็นสาระที่มีความหมายตอนนี้ แต่ยังไม่ใช่ภัยต่อเนื่องเฉียบพลันของความเร่งด่วนชั้น ก
     - ตัวอย่าง:
@@ -878,7 +878,7 @@ flowchart TD
   - ระบอบความล่าช้าที่ออกแบบมาเพื่อทำให้ผู้เรียกร้องหมดแรง;
   - ความล่าช้าที่สร้างเอง การซ้อนวิธีพิจารณา การเลือกเวที หรือการแตกบันทึกที่ใช้ยืดการยุติโดยไม่มีเหตุหลักไมล์;
   - การถือข้อกล่าวหาเป็นข้อมูลเข้าร่องรอยที่ตรวจสอบแล้วเพื่อซื้อเวลา ([บทที่แปด §3.1](core_08_standing_assessment.md#verified-inputs-for-standing));
-  - [การยึดครองเส้นทางการยุติ](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) ผ่านความล่าช้า ความทึบ หรืออคติของผู้ยุติ;
+  - [การยึดครองเส้นทางการยุติ](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) ผ่านความล่าช้า ความทึบ หรืออคติของผู้ยุติ;
   - ข้อกล่าวอ้างประสิทธิภาพที่ขัด [§12.2 ประสิทธิภาพทางรัฐธรรมนูญ](core_01_c_stewardship_capacity_principles.md) ของบทที่หนึ่ง ที่:
     - ข้ามการตรวจข้อเท็จจริง;
     - ลงโทษฝ่ายผิด;

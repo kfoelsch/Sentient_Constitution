@@ -29,7 +29,7 @@ _TOOLS = Path(__file__).resolve().parent
 if str(_TOOLS) not in sys.path:
     sys.path.insert(0, str(_TOOLS))
 
-from corpus_paths import binding_corpus_scope  # noqa: E402
+from corpus_paths import binding_corpus_scope, is_numbered_subcore  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "CHAPTER-S2-WHY-01"
@@ -77,7 +77,7 @@ def subcore_continuation_files(root: Path) -> set[str]:
 
 def in_scope(rel_path: str, continuations: set[str] | None = None) -> bool:
     name = Path(rel_path).name
-    if name != rel_path or name in EXEMPT:
+    if (name != rel_path and not is_numbered_subcore(rel_path)) or name in EXEMPT:
         return False
     if continuations and name in continuations:
         return False

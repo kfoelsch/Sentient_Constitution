@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_oversight_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_oversight_leg.md)
 
 <a id="oversight-constitutional"></a>
 <a id="chapter-five-definitions-oversight-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रह में स्थान (गैर-संक्रियात्मक): फ़ाइल संरचना और पढ़ने के नियम</span></strong></summary>
 
-> यह फ़ाइल [अंग्रेज़ी अध्याय पाँच, निगरानी चतुष्क टाँग](../../../definitions/apex_oversight_leg.md) का **पाठक-भाषा पायलट** है। यह संज्ञ संविधान का **बाध्यकारी भाग नहीं** है। यह **दूसरा संविधान नहीं** है। यह **प्रेषण संस्करण नहीं** है। यह `SC-Corpus-2026.08.09` से **जुड़ी** है। यदि यह अनुवाद और अंग्रेज़ी मूल में अंतर दिखे, तो क्रमांकित [`core_05_apex_oversight_leg.md`](../../../definitions/apex_oversight_leg.md) जीतता है। पढ़ने का क्रम और संस्करण मेटाडेटा [README.md](../../../README.md) में रहते हैं। विधि और शब्द-सूची: [translations/hi/README.md](../README.md)।
+> यह फ़ाइल [अंग्रेज़ी अध्याय पाँच, निगरानी चतुष्क टाँग](../../../z_subcore_definitions/apex_oversight_leg.md) का **पाठक-भाषा पायलट** है। यह संज्ञ संविधान का **बाध्यकारी भाग नहीं** है। यह **दूसरा संविधान नहीं** है। यह **प्रेषण संस्करण नहीं** है। यह `SC-Corpus-2026.08.09` से **जुड़ी** है। यदि यह अनुवाद और अंग्रेज़ी मूल में अंतर दिखे, तो क्रमांकित [`core_05_apex_oversight_leg.md`](../../../z_subcore_definitions/apex_oversight_leg.md) जीतता है। पढ़ने का क्रम और संस्करण मेटाडेटा [README.md](../../../README.md) में रहते हैं। विधि और शब्द-सूची: [translations/hi/README.md](../README.md)।
 >
 > **पिछला (इस लोकेल में):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 >
@@ -25,7 +25,7 @@
 - ऊर्ध्व: [अध्याय पाँच दिक्सूचक](../core_05__definitions_home.md#अधयय-पच-दकसचक-और-परभष-मनचतर); [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) (निगरानी टाँग; [भौतिक दाँव](../core_00_preamble.md#material-stake) स्केलिंग); [दो संवैधानिक उद्देश्य](../core_00_preamble.md#two-constitutional-aims); प्राथमिक उद्देश्य [समुन्नति](../core_00_preamble.md#flourishing)।
 - अधो: सिद्धांत: [§10 उत्तरदायी-प्रबंधन अनुशासन के अधीन शासन](../core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [चतुष्क टाँग विघटन](apex_oversight_leg.md#oversight-tetrad-leg-decomposition); निगरानी पट्टी की पत्ती परिभाषाएँ [core_05_band_oversight.md](../../../core_03.000_definitions_home.md#oversight-band) में।
 - समूह घटक: [शासन वास्तुकला, निगरानी, निर्भरता, विकेंद्रीकरण, संकेंद्रण, बाज़ार संरचना और निकास-मार्ग अखंडता](../../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)।
-- साथ पढ़ें: [*तात्विक प्रभाव, तात्विकता निर्धारण, वर्गीकरण-स्केल शासन, निगरानी और क्षमता अपेक्षा*](../../../definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity), [जवाबदेही](apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [पारदर्शिता](../../../definitions/transparency_and_audit.md#transparency), [लेखापरीक्षा-योग्यता](../../../definitions/transparency_and_audit.md#auditability), [प्रणाली कब्ज़ा](../../../core_05.040_band_continuity.md#system-capture), और निगरानी मापन परिवार।
+- साथ पढ़ें: [*तात्विक प्रभाव, तात्विकता निर्धारण, वर्गीकरण-स्केल शासन, निगरानी और क्षमता अपेक्षा*](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity), [जवाबदेही](apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [पारदर्शिता](../../../z_subcore_definitions/transparency_and_audit.md#transparency), [लेखापरीक्षा-योग्यता](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [प्रणाली कब्ज़ा](../../../core_05.040_band_continuity.md#system-capture), और निगरानी मापन परिवार।
 
 </details>
 
@@ -37,17 +37,17 @@
 
 - O: प्रणालियों पर नज़र रखना, उन्हें जाँचना, और सीमाओं के भीतर रखना — वह चतुष्क टाँग जिसका यह प्रविष्टि नाम लेती है।
   - **दायरे में:**
-    - प्रणालियाँ कैसे आचरण करती हैं, यह देखना, जाँचना, सत्यापित करना और सीमित करना, [प्रभावित पक्षों](../../../definitions/collective_choice_and_association.md#stakeholder), स्वतंत्र कर्ताओं, या संस्थाओं द्वारा किया गया, और जहाँ वह व्यवहार्य हो वहाँ फैलाया गया;
+    - प्रणालियाँ कैसे आचरण करती हैं, यह देखना, जाँचना, सत्यापित करना और सीमित करना, [प्रभावित पक्षों](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), स्वतंत्र कर्ताओं, या संस्थाओं द्वारा किया गया, और जहाँ वह व्यवहार्य हो वहाँ फैलाया गया;
     - उद्देश्य: गैर-अनुपालन पकड़ना और सुधारना, और सूचित [शासन](../../../core_05.035_band_accountability.md#governance) को सहारा देना;
-    - निगरानी को [लेखापरीक्षा-योग्यता](../../../definitions/transparency_and_audit.md#auditability) और **अनुच्छेद XVI** (*लेखापरीक्षा, पारदर्शिता और स्वतंत्र सत्यापन*) के अधीन संबद्ध लेखापरीक्षा लिखतों की आवश्यकता है;
-    - कितनी निगरानी अपेक्षित है यह [तात्विक प्रभाव](../../../definitions/materiality_and_scrutiny.md#material-impact), [निर्भरता](../../../core_05.040_band_continuity.md#dependency) और [जोखिम](../../../core_05.040_band_continuity.md#risk) के साथ स्केल करती है; और
+    - निगरानी को [लेखापरीक्षा-योग्यता](../../../z_subcore_definitions/transparency_and_audit.md#auditability) और **अनुच्छेद XVI** (*लेखापरीक्षा, पारदर्शिता और स्वतंत्र सत्यापन*) के अधीन संबद्ध लेखापरीक्षा लिखतों की आवश्यकता है;
+    - कितनी निगरानी अपेक्षित है यह [तात्विक प्रभाव](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact), [निर्भरता](../../../core_05.040_band_continuity.md#dependency) और [जोखिम](../../../core_05.040_band_continuity.md#risk) के साथ स्केल करती है; और
     - [प्रणाली-संरेखण प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification) उस अपेक्षा के अधीन एक विशेष रूप से बड़ी, उच्च-दाँव लेखापरीक्षा प्रक्रिया है — एकमात्र लेखापरीक्षा प्रक्रिया नहीं।
   - **निर्भर करता है:** वे शर्तें और मार्ग जिनकी इस टाँग को काम करने के लिए ज़रूरत है। प्रत्येक पद का विस्तृत दायरा और कैसे-मापें नियम उसकी अपनी परिभाषा पर रहते हैं; [चतुष्क टाँग विघटन](apex_oversight_leg.md#oversight-tetrad-leg-decomposition) से शुरू करें:
-    - [तात्विक प्रभाव](../../../definitions/materiality_and_scrutiny.md#material-impact);
+    - [तात्विक प्रभाव](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact);
     - [निर्भरता](../../../core_05.040_band_continuity.md#dependency);
     - [जोखिम](../../../core_05.040_band_continuity.md#risk);
-    - [पारदर्शिता](../../../definitions/transparency_and_audit.md#transparency); और
-    - [लेखापरीक्षा-योग्यता](../../../definitions/transparency_and_audit.md#auditability)।
+    - [पारदर्शिता](../../../z_subcore_definitions/transparency_and_audit.md#transparency); और
+    - [लेखापरीक्षा-योग्यता](../../../z_subcore_definitions/transparency_and_audit.md#auditability)।
   - **दायरे से बाहर:**
     - पत्ती-परिभाषा विवरण, मापन स्तर, और कार्यान्वयन यांत्रिकी जिनका स्वामित्व पत्ती प्रविष्टियों और CJS के पास है; या
     - [प्रणाली-संरेखण प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification) अन्य के बीच एक उच्च-दाँव लेखापरीक्षा प्रक्रिया के रूप में —
@@ -59,10 +59,10 @@
   - [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) के अधीन आकलन करें, [भौतिक दाँव](../core_00_preamble.md#material-stake) के अनुसार स्केल किया।
   - पूछें कि निगरानी वास्तविक है या नहीं — समस्याएँ देखने और परिणाम बदलने में सक्षम — केवल समारोह नहीं।
   - साथ पढ़ें:
-    - [लेखापरीक्षा-योग्यता](../../../definitions/transparency_and_audit.md#auditability);
-    - [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability);
-    - [पारदर्शिता](../../../definitions/transparency_and_audit.md#transparency); और
-    - [वर्गीकरण-स्केल शासन](../../../definitions/materiality_and_scrutiny.md#classification-scaled-governance)।
+    - [लेखापरीक्षा-योग्यता](../../../z_subcore_definitions/transparency_and_audit.md#auditability);
+    - [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability);
+    - [पारदर्शिता](../../../z_subcore_definitions/transparency_and_audit.md#transparency); और
+    - [वर्गीकरण-स्केल शासन](../../../z_subcore_definitions/materiality_and_scrutiny.md#classification-scaled-governance)।
 <a id="oversight-constitutional-c"></a>
 - C: गैर-अनुपालक जब:
   - जहाँ तात्विक रूप से अपेक्षित हो वहाँ कोई वास्तविक निगरानी मार्ग न हो;
@@ -85,12 +85,12 @@
 
 **आश्रित समूह** (**Def.O1–Def.O2**) — संयुक्त-आह्वान घर:
 
-- **पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन** — [Def.O1 *पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
-- **सत्य और ज्ञानमीमांसीय अखंडता** — [Def.O2 *सत्य और ज्ञानमीमांसीय अखंडता*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन** — [Def.O1 *पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- **सत्य और ज्ञानमीमांसीय अखंडता** — [Def.O2 *सत्य और ज्ञानमीमांसीय अखंडता*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 
 **अर्ध-स्वतंत्र विषय समूह** (प्रवेश दायरे के अनुसार आह्वान करें):
 
-- [तात्विकता, प्रभाव, जोखिम और स्थानापन्न अखंडता](../../../definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity)
+- [तात्विकता, प्रभाव, जोखिम और स्थानापन्न अखंडता](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity)
 
 **स्वतंत्र पद** [निगरानी: स्वतंत्र पद](../../../core_03.000_definitions_home.md#oversight-band) के अधीन रहते हैं।
 
@@ -105,7 +105,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुरेख</span></strong></summary>
 
-- अधो: निगरानी मापन परिवार — केवल-कड़ी रोलअप; प्रति-पद स्तर पत्ती परिभाषाओं पर रहते हैं — देखें [सत्य (संवैधानिक बंधन)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [ज्ञानमीमांसीय अखंडता](../../../definitions/truth_and_publication.md#epistemic-integrity), [पारदर्शिता](../../../definitions/transparency_and_audit.md#transparency), [लेखापरीक्षा-योग्यता](../../../definitions/transparency_and_audit.md#auditability), [सत्यापन-योग्यता](../../../definitions/transparency_and_audit.md#verifiability), [स्थानापन्न-संकेत विचलन](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [विश्वसनीयता](../../../core_05.040_band_continuity.md#trustworthiness), और [निगरानी](apex_oversight_leg.md#oversight-constitutional) (केवल-कड़ी टाँग-शीर्ष रोलअप)।
+- अधो: निगरानी मापन परिवार — केवल-कड़ी रोलअप; प्रति-पद स्तर पत्ती परिभाषाओं पर रहते हैं — देखें [सत्य (संवैधानिक बंधन)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [ज्ञानमीमांसीय अखंडता](../../../z_subcore_definitions/truth_and_publication.md#epistemic-integrity), [पारदर्शिता](../../../z_subcore_definitions/transparency_and_audit.md#transparency), [लेखापरीक्षा-योग्यता](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [सत्यापन-योग्यता](../../../z_subcore_definitions/transparency_and_audit.md#verifiability), [स्थानापन्न-संकेत विचलन](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [विश्वसनीयता](../../../core_05.040_band_continuity.md#trustworthiness), और [निगरानी](apex_oversight_leg.md#oversight-constitutional) (केवल-कड़ी टाँग-शीर्ष रोलअप)।
 - साथ पढ़ें: [समुन्नति](../core_00_preamble.md#flourishing) उद्देश्य के अधीन **सत्य** और **विश्वसनीयता**।
 
 </details>
@@ -114,7 +114,7 @@
 
 *साधारण शब्दों में: ये प्रश्न पूछते हैं कि संज्ञ प्राणी उच्च-प्रभाव प्रणालियाँ जो दर्शाती हैं उसे देख, सत्यापित और उस पर भरोसा कर सकते हैं या नहीं। यह निगरानी मापन परिवार का अध्याय पाँच घर है; प्रस्तावना §2 साधारण-भाषा श्रेणी प्रश्न रखती है, और परिवार तालिका तथा परिभाषा मार्गन यहाँ रहते हैं।*
 
-*तात्विकता* ([तात्विकता निर्धारण](../../../definitions/materiality_and_scrutiny.md#materiality)) एकीकृत है — अलग मापन श्रेणी नहीं; यह स्केल करती है कि यह परिवार [भौतिक दाँव](../core_00_preamble.md#material-stake) के अधीन कितनी दृढ़ता से लागू होता है।
+*तात्विकता* ([तात्विकता निर्धारण](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) एकीकृत है — अलग मापन श्रेणी नहीं; यह स्केल करती है कि यह परिवार [भौतिक दाँव](../core_00_preamble.md#material-stake) के अधीन कितनी दृढ़ता से लागू होता है।
 
 | मापन परिवार | साधारण प्रश्न | मुख्य संवैधानिक उपयोग |
 |---|---|---|
@@ -130,4 +130,4 @@
 
 **अगली फ़ाइल (इस भाषा में):** [core_05_apex_participation_leg.md](apex_participation_leg.md)
 
-**बाध्यकारी मूल:** [core_05_apex_oversight_leg.md](../../../definitions/apex_oversight_leg.md)
+**बाध्यकारी मूल:** [core_05_apex_oversight_leg.md](../../../z_subcore_definitions/apex_oversight_leg.md)

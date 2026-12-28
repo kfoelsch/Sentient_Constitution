@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रहस्थान (असंक्रियात्मक): फाइल रचना आणि वाचन नियम</span></strong></summary>
 
-> ही फाइल [इंग्रजी अध्याय पाच, सातत्य संवैधानिक उद्दिष्ट](../../../definitions/apex_continuity_aim.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
+> ही फाइल [इंग्रजी अध्याय पाच, सातत्य संवैधानिक उद्दिष्ट](../../../z_subcore_definitions/apex_continuity_aim.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
 >
 > **मागील (या भाषेत):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - वरून: [अध्याय पाच दिशा-सूचक](../core_05__definitions_home.md#अधयय-पच-दश-सचक-आण-वयखय-नकश); [दोन संवैधानिक उद्दिष्टे](../core_00_preamble.md#two-constitutional-aims); सोप्या भाषेतील उद्दिष्ट [प्रस्तावना §1](../core_00_preamble.md#continuity) वर.
 - पुढे: तत्त्वे: [अध्याय एक §4.1 लचीलापन आणि स्व-मरम्मत डिज़ाइन](../core_01_a_values_principles.md#10-resilience-and-self-healing-design); [§12 सामायिक-प्रणाली क्षमता](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 संवैधानिक निकाल-दावा शिस्त](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [संवैधानिक उद्दिष्ट विघटन](apex_continuity_aim.md#continuity-aim-decomposition); सातत्य विषय गट [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band) मध्ये.
-- सोबत वाचा: [उत्तरदायी व्यवस्थापन](../../../core_05.040_band_continuity.md#stewardship), [उत्तरदायी-व्यवस्थापन दोष](../../../core_05.040_band_continuity.md#stewardship-defect), [पारिस्थितिक अखंडता](../../../core_05.040_band_continuity.md#ecological-integrity), [अवलंबित्व](../../../core_05.040_band_continuity.md#dependency), [प्रतिनिधी-सूचक विचलन](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [अस्तित्वगत धोका](../../../core_05.040_band_continuity.md#existential-risk), [शृंखलाबद्ध विफलता](../../../core_05.040_band_continuity.md#cascading-failure), [समुन्नती](apex_flourishing_aim.md#flourishing-constitutional) (जोडीचे उद्दिष्ट — कोणतेही दुसऱ्याच्या किंमतीने साधता येत नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) जे मागतो त्याच्या खाली **सहभाग**, **देखरेख**, **उत्तरदायित्व**, किंवा **समयबद्धता** पोकळ करणारे अल्पकालीन लाभ साधणे **सातत्य** अपयशी ठरते, जवळच्या काळाचे निकाल वर गेले तरी), [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) [भौतिक दाव](../core_00_preamble.md#material-stake) नुसार प्रमाणित (सातत्य वैध कसे राहते — पाचवा बांधकाम घटक नाही), सातत्य मापन कुटुंब, आणि [अध्याय पाच वर्णमाला निर्देशिका](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- सोबत वाचा: [उत्तरदायी व्यवस्थापन](../../../core_05.040_band_continuity.md#stewardship), [उत्तरदायी-व्यवस्थापन दोष](../../../core_05.040_band_continuity.md#stewardship-defect), [पारिस्थितिक अखंडता](../../../core_05.040_band_continuity.md#ecological-integrity), [अवलंबित्व](../../../core_05.040_band_continuity.md#dependency), [प्रतिनिधी-सूचक विचलन](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [अस्तित्वगत धोका](../../../core_05.040_band_continuity.md#existential-risk), [शृंखलाबद्ध विफलता](../../../core_05.040_band_continuity.md#cascading-failure), [समुन्नती](apex_flourishing_aim.md#flourishing-constitutional) (जोडीचे उद्दिष्ट — कोणतेही दुसऱ्याच्या किंमतीने साधता येत नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) जे मागतो त्याच्या खाली **सहभाग**, **देखरेख**, **उत्तरदायित्व**, किंवा **समयबद्धता** पोकळ करणारे अल्पकालीन लाभ साधणे **सातत्य** अपयशी ठरते, जवळच्या काळाचे निकाल वर गेले तरी), [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) [भौतिक दाव](../core_00_preamble.md#material-stake) नुसार प्रमाणित (सातत्य वैध कसे राहते — पाचवा बांधकाम घटक नाही), सातत्य मापन कुटुंब, आणि [अध्याय पाच वर्णमाला निर्देशिका](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -56,7 +56,7 @@
   - **प्राथमिक अपयश:**
     - **सातत्य** वापरून दुरुस्त्या कायमच्या पुढे ढकलणे;
     - «स्थिरता» अनुपालन मानणे जेव्हा ती लपवलेल्या धोका-फेकण्यावर, अपरिवर्तनीय हानीवर, किंवा पारिस्थितिक भार इतरांवर ढकलण्यावर उभी असते;
-    - सामान्य «दिवे चालू ठेवा» बोलणे वापरून [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) किंवा [समयबद्ध निराकरण](../../../definitions/accountability_and_redress.md#timely-resolution) अडवणे; किंवा
+    - सामान्य «दिवे चालू ठेवा» बोलणे वापरून [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) किंवा [समयबद्ध निराकरण](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) अडवणे; किंवा
     - **सातत्य** अशा रीतीने साधणे जे [समुन्नती](apex_flourishing_aim.md#flourishing-constitutional) भौतिक रीतीने पराभूत करते, [अध्याय एक §6 प्रक्रिया संघर्ष निराकरण](../core_01_b_interaction_interpretation.md) खाली स्पष्ट परवानगीशिवाय.
 
 ---
@@ -118,7 +118,7 @@
 
 *सोप्या भाषेत: हे प्रश्न विचारतात की संज्ञ प्राणी आणि ते अवलंबून असलेल्या सजीव प्रणाली टिकू शकतात का — पारिस्थितिक रीतीने, विश्वासार्ह रीतीने, आणि अपयशापलीकडे. हे सातत्य मापन कुटुंबासाठी अध्याय पाच घर आहे; प्रस्तावना §2 सोप्या भाषेतील वर्ग प्रश्न ठेवते, आणि कुटुंब तक्ता व व्याख्या मार्गनिर्देशन येथे राहतात.*
 
-*भौतिकता* ([भौतिकता निर्धारण](../../../definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही. [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
+*भौतिकता* ([भौतिकता निर्धारण](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही. [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
 
 | उपकुटुंब | साधा प्रश्न | मुख्य संवैधानिक वापर |
 |---|---|---|
@@ -135,4 +135,4 @@
 
 **पुढील फाइल (या भाषेत):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**बंधनकारक मूळ:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**बंधनकारक मूळ:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

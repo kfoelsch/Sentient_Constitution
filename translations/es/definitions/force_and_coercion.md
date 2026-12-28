@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/force_and_coercion.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/force_and_coercion.md)
 
 # Force And Coercion
 

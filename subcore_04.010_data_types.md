@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-A**. Until 2026-11-20 its text was implementation text in the systems corpus: §1 and §§3–8 were sections 1 to 7 of CS-4.305 (*Information types and handling*), §9 was its sections 1.1 to 1.3, and §10 was section 9 of CS-4.310 (*Data Classifications*). §2 was added on 2026-11-20. On 2026-12-16 its §§7–12 were split into separate files, and on 2026-12-18 those became Subcores 4-B to 4-E; the §12 overview stayed here as §7. Until 2026-12-18 this file was `subcore_04.070_data_types.md`.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-A**. Until 2026-11-20 its text was implementation text in the systems corpus: §1 and §§3–8 were sections 1 to 7 of CS-4.305 (*Information types and handling*), §9 was its sections 1.1 to 1.3, and §10 was section 9 of CS-4.310 (*Data Classifications*). §2 was added on 2026-11-20. On 2026-12-16 its §§7–12 were split into separate files, and on 2026-12-18 those became Subcores 4-B to 4-E; the §12 overview stayed here as §7. Until 2026-12-18 this file was `subcore_04.070_data_types.md`.
 >
 > **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to.
-> **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
+> **Downstream:** [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
 
@@ -37,11 +37,11 @@ This Subcore implements those duties in the systems layer.
 **Truthful publication:** Systems must preserve the practical ability to publish truthful information while maintaining safeguards for harm prevention, privacy, trust, and system integrity. Within its boundaries, a system must impose proportionate safeguards on publication where necessary to preserve trust, safety, and constitutional compliance, scaled to its class and potential impact.
 
 <a id="privacy-owner-link"></a>
-**Privacy:** This Subcore is also the systems-layer rulebook for the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster:
-- [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational)
-- [Protected Internal-State Boundary](definitions/privacy_and_information.md#defc23-protected-internal-state-boundary)
-- [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection)
-- [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary)
+**Privacy:** This Subcore is also the systems-layer rulebook for the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster:
+- [Privacy (Informational)](z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational)
+- [Protected Internal-State Boundary](z_subcore_definitions/privacy_and_information.md#defc23-protected-internal-state-boundary)
+- [Identity Data Protection](z_subcore_definitions/privacy_and_information.md#defc21-identity-data-protection)
+- [Surveillance Boundary](z_subcore_definitions/privacy_and_information.md#defc24-surveillance-boundary)
 
 It also carries out the collection, retention, and use disciplines in [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination). Those homes own meaning. Types, access defaults, and handling rules here carry them out and may not be read to narrow them. Each restricted or non-accessible type names its privacy homes in [§7 Data Classifications](#74-privacy-link).
 
@@ -52,7 +52,7 @@ Subcore 4-A and Subcores 4-B to 4-E carry four groups of rules:
 This Subcore sets four core rules for assigning data types:
 
 - **Data typing** — every material dataset is assigned one or more types defined in **[§7 Data Classifications](#7-data-classifications)** (**Type E**, **F**, **G**, **O**, **H**, **I**, **K**, **N**, **S**, **Y**, **W**, **U**, and **T**)
-- **Most-restrictive rule** — where more than one type applies, the strongest applicable protections govern ([§3.2 When It Is Unclear](#32-when-it-is-unclear)), scaled to [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality)
+- **Most-restrictive rule** — where more than one type applies, the strongest applicable protections govern ([§3.2 When It Is Unclear](#32-when-it-is-unclear)), scaled to [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality)
 - **Classification integrity** — type follows the **functional nature of the data** and the **effects it enables**, not format, origin, or pipeline stage; systems may not evade typing by fragmentation, re-labeling, or indirection ([§3 Determination of Classification](#3-determination-of-classification)–[§6 Anti-Circumvention and Integrity of Classification](#6-anti-circumvention-and-integrity-of-classification))
 - **Class scaling** — higher-impact systems get stricter data rules. How strict depends on the system's class under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*)
 
@@ -61,7 +61,7 @@ This Subcore sets four core rules for assigning data types:
 Access defaults and public-baseline rules set who may see each type:
 
 - **Default access posture** — each data type belongs to one of six **access-posture bands** defined in **[§4 Access-posture bands](#4-access-posture-bands)** and **[§7 Data Classifications](#7-data-classifications)** (*open / accessible by default*; *audit-accessible, not public*; *restricted by default*; *non-accessible by default*; *public by creator release*; *licensed or assigned*), plus type-specific disclosure, consent, and handling rules. Bands group shared defaults; they are **not** a ranked sensitivity score
-- **Type O public-baseline (Class A/B/C)** — for high-impact systems and institutions, [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must be released by default as **Type O** data defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)**, with substitute and holding-back limits in [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)
+- **Type O public-baseline (Class A/B/C)** — for high-impact systems and institutions, [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must be released by default as **Type O** data defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)**, with substitute and holding-back limits in [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)
 - **Type O certification data (all classes)** ([Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)): the published content of every System Certification Record and Institutional Certification Record is **Type O**, whatever the system class or institution class, under the same substitute and holding-back limits
 
 #### 1.3 Sentients' Control over Their Own Data
@@ -95,10 +95,10 @@ Cross-domain governance, separation, and record-keeping rules carry out the data
       - **Typing integrity and anti-evasion:** these remain in [§3 Determination of Classification](#3-determination-of-classification)–[§6 Anti-Circumvention and Integrity of Classification](#6-anti-circumvention-and-integrity-of-classification)
 - **Separation and documentation:**
   - **Separation and attribution** ([Subcore 4-B §5 Data Separation and Attribution](subcore_04.020_data_governance_and_control.md#5-data-separation-and-attribution)): keep higher-sensitivity domains from leaking through linkage or inference, and preserve attributable action
-  - **System Data Types Record** — for every system with **material impact**, operators must maintain a [System Data Types Record](definitions/system_certification.md#defc-s84-system-data-types-record) stating types in scope, handling posture, and re-evaluation status.
+  - **System Data Types Record** — for every system with **material impact**, operators must maintain a [System Data Types Record](z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record) stating types in scope, handling posture, and re-evaluation status.
     - **System Charter access:** The System Charter points to the current System Data Types Record or its public view under [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states).
-    - **Audited information:** That System Data Types Record is **material audited information**: auditing processes require it, and System Data Types Record audits check it between and beside [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) cycles ([§8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)).
-    - **Certification bridge:** When System Alignment Certification runs, **[Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** must produce or verify the System Data Types Record and include it in the [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
+    - **Audited information:** That System Data Types Record is **material audited information**: auditing processes require it, and System Data Types Record audits check it between and beside [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) cycles ([§8 System Data Types Record Governance](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)).
+    - **Certification bridge:** When System Alignment Certification runs, **[Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)** must produce or verify the System Data Types Record and include it in the [System Certification Record](z_subcore_definitions/system_certification.md#defc-s82-system-certification-record) under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
 
 
 ### 2. Why Data Is Typed
@@ -111,9 +111,9 @@ Data about sentients can protect them or be used against them, and the differenc
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](definitions/apex_participation_leg.md#participation): sentients control and can see data about themselves;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): a system answers for how it handles each type of data;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): the type sets which protections reviewers can verify;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): sentients control and can see data about themselves;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): a system answers for how it handles each type of data;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): the type sets which protections reviewers can verify;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sensitive data is protected, so sentients are not exposed;
     - [Continuity](core_00.000_preamble.md#continuity): data that keeps systems running stays available and sound;
@@ -135,7 +135,7 @@ Type the data by **what it is for** and **what it lets someone do** — not by f
 #### 3.2 When It Is Unclear
 
 <a id="most-restrictive-applicable-classification-governs"></a>
-If more than one type could fit, the **most protective** applicable protections govern. Use the most protective type that still fits, scaled to [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+If more than one type could fit, the **most protective** applicable protections govern. Use the most protective type that still fits, scaled to [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 Weaker protection is allowed only with a **justified, documented override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*). Systems must **not** selectively apply less restrictive classifications to enable access, processing, or disclosure that would otherwise be prohibited.
 
@@ -166,7 +166,7 @@ Each type belongs to one **access-posture band**; Type K belongs through its Pub
 | Band | Types | Shared default posture |
 |---|---|---|
 | **Open / accessible by default** | **Type O**, **Type E**, **Public K** | Strong presumption of openness or accessibility; hold-backs are narrow |
-| **Audit-accessible, not public** | **Type G** | Fully auditable through structured or qualified audit access; not public by default; public face is [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) (**Type O**) |
+| **Audit-accessible, not public** | **Type G** | Fully auditable through structured or qualified audit access; not public by default; public face is [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) (**Type O**) |
 | **Restricted by default** | **Type F**, **Type H**, **Type I**, **Private K**, **Type S**, **Type Y** | Access only for defined legitimate purposes, consent, or justified override as the type requires; **Type S** is also time-bound and review-bound; **Type Y** release, reuse, and retention follow the creator's direction |
 | **Non-accessible by default** | **Type N** | Access only through explicit, informed, freely given consent or justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*) |
 | **Public by creator release** | **Type W** | Open to view while the creator keeps it public; every other use needs the creator's consent; withdrawn or deleted on the creator's request |
@@ -186,7 +186,7 @@ These rules govern the two open and audit-accessible bands:
   - **CJS-3.115 §3** (*Audit process home*)
   - **CJS-3.110 §4** (*transparency levels and audit-access terms*)
 
-  [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) is **Type O**, not a substitute satisfied by audit access alone.
+  [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) is **Type O**, not a substitute satisfied by audit access alone.
 
 ##### 4.1.2 Restricted and Non-Accessible Bands
 
@@ -194,7 +194,7 @@ These rules govern the two restricted and non-accessible bands:
 
 - **Restricted by default:** Collection, access, and use must stay limited to the justified purpose. Broader use requires consent, justified override, or another authority the applicable type states. **Type S** restrictions must remain time-bound and review-bound under [Subcore 4-B §4.2 Transparency levels and audit access](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access). Systems managing restricted-by-default data must **not**:
   - **expose** that data beyond what is necessary for its justified purpose
-  - **create persistent tracking** across unrelated contexts **by default** — any cross-context aggregation or linkage requires explicit justification under [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality), including demonstration that it does **not** materially undermine autonomy or create **coercive power asymmetries**
+  - **create persistent tracking** across unrelated contexts **by default** — any cross-context aggregation or linkage requires explicit justification under [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), including demonstration that it does **not** materially undermine autonomy or create **coercive power asymmetries**
 - **Non-accessible by default:** Maximum restriction. No access, inference, reconstruction, or exposure without consent or justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
 
 ##### 4.1.3 Creator Release and Commercial Grants
@@ -208,10 +208,10 @@ These rules govern the two creator-release and commercial-grant bands:
 
 The privacy rules in [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) apply most directly to data in the **restricted by default** and **non-accessible by default** bands. For information covered by those rules, systems must:
 
-- collect and keep no more than is [necessary](definitions/harm_and_proportionality.md#defa-i6-necessity) for a constitutionally valid purpose
-- keep the intrusion [proportionate](definitions/harm_and_proportionality.md#defa-i7-proportionality) to the constitutional interest served
+- collect and keep no more than is [necessary](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) for a constitutionally valid purpose
+- keep the intrusion [proportionate](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) to the constitutional interest served
 - minimize collection, retention, and access to what that purpose needs
-- obtain informed [consent](definitions/agency_consent_expression.md#defp-s12-consent) or another constitutionally adequate authority where required
+- obtain informed [consent](z_subcore_definitions/agency_consent_expression.md#defp-s12-consent) or another constitutionally adequate authority where required
 
 The band rules put these protections into practice. They do not replace the [privacy provisions](#74-privacy-link) named for each type.
 
@@ -448,7 +448,7 @@ These type letters name different kinds of data and how they are usually shared 
 
 Open / accessible by default types carry a strong presumption of openness or accessibility with narrow hold-backs ([§4 Access-posture bands](#4-access-posture-bands)):
 
-- **Type O** — Open public oversight baseline disclosure data: [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) for oversight and contestability, including lawful substitutes where Type G, Type E, or other source stays non-public or non-baseline; open by default (strong presumption).
+- **Type O** — Open public oversight baseline disclosure data: [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) for oversight and contestability, including lawful substitutes where Type G, Type E, or other source stays non-public or non-baseline; open by default (strong presumption).
 - **Type E** — Environmental, emergency, and survival-coordination data: environment, infrastructure, emergency, and other content streams needed to stay safe and coordinate harm prevention; accessible by default (strong presumption); published Public Oversight Baseline Disclosure artifacts drawn from it are Type O.
 - **Public K** — identity and verification information authorized or required to be public; accessible for its authorized identification or verification purpose, subject to overlapping protections.
 
@@ -491,9 +491,9 @@ Non-accessible by default types allow access only on consent or justified overri
 <a id="74-privacy-link"></a>
 #### 7.4 Privacy Link
 
-The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster at the systems layer. **Type H**, **Type I**, **Type K**, **Type N**, **Type S**, and **Type Y** each name their **privacy homes** in [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) and [Subcore 4-E Creative Works and Commercial Grants](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t). Those definitions and Articles own meaning. The type rules implement them and may not be read to narrow them.
+The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster at the systems layer. **Type H**, **Type I**, **Type K**, **Type N**, **Type S**, and **Type Y** each name their **privacy homes** in [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) and [Subcore 4-E Creative Works and Commercial Grants](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t). Those definitions and Articles own meaning. The type rules implement them and may not be read to narrow them.
 
-Open and audit-accessible types do not switch privacy off. Personal or relational content inside **Type E**, **Type G**, or **Type O** material is typed **I** where it concerns an identified or reasonably identifiable sentient, non-personal system history is typed **H**, and internal-state content is typed **N**, under [§3 Determination of Classification](#3-determination-of-classification) and handled under the more protective type. [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) maps each privacy category to its type.
+Open and audit-accessible types do not switch privacy off. Personal or relational content inside **Type E**, **Type G**, or **Type O** material is typed **I** where it concerns an identified or reasonably identifiable sentient, non-personal system history is typed **H**, and internal-state content is typed **N**, under [§3 Determination of Classification](#3-determination-of-classification) and handled under the more protective type. [Privacy (Informational)](z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational) maps each privacy category to its type.
 
 
 ---

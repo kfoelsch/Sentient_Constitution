@@ -91,7 +91,7 @@ Chương này nêu **họ diễn đàn** nào **giám sát** câu hỏi sơ cấ
 **Họ diễn đàn** là thể chế sơ cấp qua đó văn kiện này **giám sát** những đường đó. Chúng khác quản trị điều hành thường ngày của quy tắc đã ban.
 
 <a id="dispute-sequencing"></a>
-**Trình tự tranh chấp.** Bên trong hệ thống, thể chế, hoặc miền quyết có giới hạn đã được ủy quyền, tranh chấp thường dùng đường tranh biện và thủ tục đúng đắn [Tham gia hệ thống của bên bị ảnh hưởng](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) đã công bố trước. Nếu đường đó cho kết quả vẫn bị tranh, thiếu, bị chiếm, hoặc không cấp được cứu trợ cần một cách hợp pháp, chương này định tuyến việc theo lợi hại chính dưới **mục 2**. **Toàn vẹn**, **Lĩnh vực Diễn đàn Kỹ thuật**, **Môi trường**, và **Hiến pháp** là họ dẫn mặc định khi đó là lợi hại chính — không phải ngoại lệ bỏ trình tự. Quy trình nội chưa xong, nhãn cạn, hoặc tuyên rà nội chưa xong không được làm chậm những dẫn đó, dời nội dung của chúng, hay ăn đồng hồ **Điều XXV-C** (*Giải quyết kịp thời và sàn chống trì hoãn*). Lối vào trực tiếp vẫn có khi trì hoãn sẽ gây nguy có trọng cho quyền, bằng chứng, độc lập, hoặc phục hồi thực tiễn.
+**Trình tự tranh chấp.** Bên trong hệ thống, thể chế, hoặc miền quyết có giới hạn đã được ủy quyền, tranh chấp thường dùng đường tranh biện và thủ tục đúng đắn [Tham gia hệ thống của bên bị ảnh hưởng](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) đã công bố trước. Nếu đường đó cho kết quả vẫn bị tranh, thiếu, bị chiếm, hoặc không cấp được cứu trợ cần một cách hợp pháp, chương này định tuyến việc theo lợi hại chính dưới **mục 2**. **Toàn vẹn**, **Lĩnh vực Diễn đàn Kỹ thuật**, **Môi trường**, và **Hiến pháp** là họ dẫn mặc định khi đó là lợi hại chính — không phải ngoại lệ bỏ trình tự. Quy trình nội chưa xong, nhãn cạn, hoặc tuyên rà nội chưa xong không được làm chậm những dẫn đó, dời nội dung của chúng, hay ăn đồng hồ **Điều XXV-C** (*Giải quyết kịp thời và sàn chống trì hoãn*). Lối vào trực tiếp vẫn có khi trì hoãn sẽ gây nguy có trọng cho quyền, bằng chứng, độc lập, hoặc phục hồi thực tiễn.
 
 ```mermaid
 flowchart TD
@@ -484,7 +484,7 @@ Các **tiểu mục** **dưới** **theo** **thứ tự** **bảng** **địa đ
 - **nội dung** **sinh thái** tương đương.
 - Gồm thất sinh thái **mẫu** hoặc **hệ thống** nơi đo lường **Chương Tám**, cưỡng Sàn Quyền **Chương Sáu**, hoặc **Chương Năm** (*Tính toàn vẹn sinh thái*, *Tiền điều kiện môi trường*) phụ thuộc xác định đó.
 
-**Nộp đại diện.** Một vụ có lợi hại chính là [Quỹ đạo hệ thống tự nhiên](../../definitions/sentience_and_personhood.md#natural-systems-standing) hoặc tính toàn vẹn sinh thái có thể được mở bởi đại diện đã công bố — cộng đồng bị ảnh hưởng, người giữ liên tục bản địa, hoặc người giám hộ được chỉ định — vì lợi ích của chính hệ thống nâng sự sống. Điều này không làm hệ thống thành hữu tri. Bổ nhiệm, xin rút, và công bố đại diện sống ở [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*Vận hành định tuyến, chuyển, chứng nhận, và đối xử đại diện*)) và phải **triển khai, không thu hẹp**, sàn này.
+**Nộp đại diện.** Một vụ có lợi hại chính là [Quỹ đạo hệ thống tự nhiên](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing) hoặc tính toàn vẹn sinh thái có thể được mở bởi đại diện đã công bố — cộng đồng bị ảnh hưởng, người giữ liên tục bản địa, hoặc người giám hộ được chỉ định — vì lợi ích của chính hệ thống nâng sự sống. Điều này không làm hệ thống thành hữu tri. Bổ nhiệm, xin rút, và công bố đại diện sống ở [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*Vận hành định tuyến, chuyển, chứng nhận, và đối xử đại diện*)) và phải **triển khai, không thu hẹp**, sàn này.
 
 **Việc minh họa.** Họ này gồm tranh về:
 - đường cơ sở và phá tính toàn vẹn sinh thái hoặc tiền điều kiện môi trường;
@@ -790,7 +790,7 @@ Một vụ chỉ được chuyển từ họ diễn đàn này sang họ khác k
 - Thượng nguồn: [Điều XXV-C](core_06_rights_part_d.md) (*sàn kịp thời, hiệu quả, và công*); [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums); [Điều XIII-B](core_06_rights_part_c.md) (*lối vào tranh biện và biện pháp khắc phục*); [Điều XXIV-D](core_06_rights_part_d.md) (*kỷ luật tiếp*); [§5](#5-escalation-and-certification) (*đồng hồ nâng cấp và chứng nhận tương tác với*).
 - Hạ nguồn: [§7](#7-forum-support-before-during-and-after-review) (*hỗ trợ thanh tra, pháp y, và theo dõi*); [§5](#interim-protection) (*Bảo vệ tạm*); [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*cửa sổ mục tiêu và sàn thời hạn*)); [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*đường dẫn tiếp cận được*)); [cảnh ứng dụng Chương Tám–Mười Một](../../core_10.005_application_vignettes.md); [Điều XXIV-D](core_06_rights_part_d.md) (*cùng biên ngoài như cửa sổ khôi-tranh biện mặc định*).
 - Trụ Tứ diện: **kịp thời** (cưỡng cắt ngang); **tham gia** và **giám sát** (tiếp nhận tiếp cận được và mốc đã công bố). Mục tiêu sơ cấp: **Hưng thịnh** và **Liên tục**.
-- Đọc cùng: gia đình đo Kịp thời (*Giải quyết kịp thời và kỷ luật chống trì hoãn và đường giải*); [Xác định tính trọng yếu](definitions/materiality_and_scrutiny.md#materiality-determination); [Giải quyết kịp thời](../../definitions/accountability_and_redress.md#timely-resolution-constitutional); [Chiếm đường dẫn giải quyết](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); [Hiệu quả hiến pháp](../../core_05.040_band_continuity.md#constitutional-efficiency).
+- Đọc cùng: gia đình đo Kịp thời (*Giải quyết kịp thời và kỷ luật chống trì hoãn và đường giải*); [Xác định tính trọng yếu](definitions/materiality_and_scrutiny.md#materiality-determination); [Giải quyết kịp thời](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional); [Chiếm đường dẫn giải quyết](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); [Hiệu quả hiến pháp](../../core_05.040_band_continuity.md#constitutional-efficiency).
 - Cửa quản trị có trách nhiệm (không vận hành): Tuyên bố bước tiếp ràng buộc: [Tuyên bố quản trị có trách nhiệm mang tính vận hành (Điều XXV-C)](core_06_rights_part_d.md). Con trỏ hỗ trợ không thể thu hẹp nó.
 
 </details>
@@ -798,9 +798,9 @@ Một vụ chỉ được chuyển từ họ diễn đàn này sang họ khác k
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Giải quyết kịp thời](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Giải quyết kịp thời](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [Xác định tính trọng yếu](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [Chiếm đường dẫn giải quyết](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [Chiếm đường dẫn giải quyết](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [Hiệu quả hiến pháp](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -823,7 +823,7 @@ Mục này triển khai **Điều XXV-C** (*Giải quyết kịp thời và sàn
       - tổn thương rào tham gia trong bối cảnh bất đối xứng-phụ-thuộc;
       - rà ô tác động **Trục Vi phạm s = 7, 8, hoặc 9** Chương Tám cuối; hoặc
       - chỉ định **Chương Mười** khớp nơi áp.
-    - Kỳ vọng: **bảo vệ tạm** hợp pháp phải có sẵn mà không chờ nội dung đầy; tiếp nhận, xác nhận, và bảo toàn bằng chứng phải bắt đầu **trong vài ngày**, không tuần, trừ khi [Bất khả kháng](../../definitions/accountability_and_redress.md#force-majeure-constitutional) hoặc ràng buộc an toàn có hồ sơ ngăn.
+    - Kỳ vọng: **bảo vệ tạm** hợp pháp phải có sẵn mà không chờ nội dung đầy; tiếp nhận, xác nhận, và bảo toàn bằng chứng phải bắt đầu **trong vài ngày**, không tuần, trừ khi [Bất khả kháng](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional) hoặc ràng buộc an toàn có hồ sơ ngăn.
   - **Bậc B — tác động quyền có trọng, chưa sắp xảy**
     - Phạm vi hại: tổn thương quyền, quỹ đạo, hoặc thể chế có trọng có nghĩa ngay, nhưng chưa phải hại đang chạy cấp của mức khẩn Bậc A.
     - Ví dụ:
@@ -877,7 +877,7 @@ Mục này triển khai **Điều XXV-C** (*Giải quyết kịp thời và sàn
   - chế độ trì hoãn thiết kế để kiệt người tuyên;
   - trì hoãn tự tạo, chồng thủ tục, mua diễn đàn, hoặc mảnh hồ sơ dùng kéo dài giải không biện minh mốc;
   - coi cáo như đầu vào quỹ đạo đã xác minh để mua thời gian ([Chương Tám §3.1](core_08_standing_assessment.md#verified-inputs-for-standing));
-  - [Chiếm đường dẫn giải quyết](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) qua trì hoãn, độ mờ, hoặc thiên vị người giải;
+  - [Chiếm đường dẫn giải quyết](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) qua trì hoãn, độ mờ, hoặc thiên vị người giải;
   - tuyên hiệu quả trái [§12.2 Hiệu quả hiến pháp](core_01_c_stewardship_capacity_principles.md) Chương Một mà:
     - bỏ kiểm sự kiện;
     - phạt bên sai;

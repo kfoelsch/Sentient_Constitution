@@ -3,16 +3,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-G**. Until 2026-12-24 its text was in Subcore 8-A as §7
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-G**. Until 2026-12-24 its text was in Subcore 8-A as §7
 >
 > **Upstream:** [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), which decides the system class.
-> **Downstream:** [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class), which tests these duties; [CS-8.305 §8 Duties at a Glance for Each System Class](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class).
+> **Downstream:** [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class), which tests these duties; [CS-8.305 §8 Duties at a Glance for Each System Class](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class).
 
 </details>
 
 <br>
 
-Subcore 8-G is the constitutional owner of **the duties each system class carries**: what an [Operating Party](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) must do for a system of **Class A**, **Class B**, **Class C**, **Class L**, or **Class P**, and how strict each duty is.
+Subcore 8-G is the constitutional owner of **the duties each system class carries**: what an [Operating Party](z_subcore_definitions/materiality_and_scrutiny.md#defo-i7-operating-party) must do for a system of **Class A**, **Class B**, **Class C**, **Class L**, or **Class P**, and how strict each duty is.
 
 ---
 
@@ -25,7 +25,7 @@ Subcore 8-G is the constitutional owner of **the duties each system class carrie
 - Upstream: [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - Read with:
   - [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class); and
-  - [CS-8.305 §8 Duties at a Glance for Each System Class](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class).
+  - [CS-8.305 §8 Duties at a Glance for Each System Class](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class).
 
 </details>
 
@@ -39,7 +39,7 @@ Subcore 8-G is the constitutional owner of **the duties each system class carrie
 
 - **Before it:** [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) decides which system class a system is in.
 - **After it:** [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) tests whether the system meets these duties in actual operation.
-- **Beside it:** [CS-8.305 §8 Duties at a Glance for Each System Class](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class) lists the same duties one system class at a time, as a short summary.
+- **Beside it:** [CS-8.305 §8 Duties at a Glance for Each System Class](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class) lists the same duties one system class at a time, as a short summary.
 
 **Subcore scope:** This Subcore covers:
 
@@ -80,8 +80,8 @@ Subcore 8-G is the constitutional owner of **the duties each system class carrie
 - Upstream: [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - Read with:
   - [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class);
-  - [CS-8.305 §8 Duties at a Glance for Each System Class](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class); and
-  - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
+  - [CS-8.305 §8 Duties at a Glance for Each System Class](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class); and
+  - [CS-19.305](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
 
 </details>
 
@@ -111,10 +111,10 @@ Each duty has its own section below. The sections govern, and this summary is on
 
 These rules apply to every section:
 
-- **How strictness is set:** duties scale under [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+- **How strictness is set:** duties scale under [Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Classification-Scaled Governance](z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 - **Operating terms:** the terms in **CJS-3.105** (*Operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*) apply as strictly as the core duty of the system's class.
 - **Class P:** a Class P system follows these duties mainly as internal guidance, for as long as it stays Class P.
-- **One system class at a time:** [CS-8.305 §8 Duties at a Glance for Each System Class](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class) lists the same duties, one system class at a time.
+- **One system class at a time:** [CS-8.305 §8 Duties at a Glance for Each System Class](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class) lists the same duties, one system class at a time.
 
 <a id="4-core-duty"></a>
 ### 4. Core Duty
@@ -147,10 +147,10 @@ These rules apply to every section:
 
 - Upstream: [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - Read with:
-  - [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold);
+  - [Market Concentration Threshold](z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold);
   - [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (2.010 §11.4);
   - **CJS-3.125 §11.1** (*Market concentration threshold-setting discipline (adopter-tunable)*); and
-  - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
+  - [CS-19.305](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
 
 </details>
 
@@ -173,8 +173,8 @@ These rules apply to every section:
 
 **Critical System Stewards:** an organization that runs or controls a Class A, B, or C system can also carry steward duties:
 
-- **Class A:** the organization also carries the **CSS-A** duties in [CS-19.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab).
-- **Class B:** the organization also carries the **CSS-B** duties in [CS-19.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab).
+- **Class A:** the organization also carries the **CSS-A** duties in [CS-19.305 §11 Integrated Risk Governance (Class A/B)](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab).
+- **Class B:** the organization also carries the **CSS-B** duties in [CS-19.305 §11 Integrated Risk Governance (Class A/B)](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab).
 - **Class C:** steward duties apply only where [Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) brings the organization in.
 
 <a id="52-intervention"></a>
@@ -199,7 +199,7 @@ These rules apply to every section:
 
 *In plain terms: watch how much power gathers in one system, and act before no one can do without it.*
 
-**Concentration monitoring** is the ongoing tracking of how much control, dependency, interface gatekeeping, or allocation influence a system concentrates over time, measured against published trigger thresholds so mitigation and reclassification happen before single-point dependency or domination locks in. It applies [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) and [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) inside system classification. Operators must maintain concentration monitoring tied to system-class-scaled obligations:
+**Concentration monitoring** is the ongoing tracking of how much control, dependency, interface gatekeeping, or allocation influence a system concentrates over time, measured against published trigger thresholds so mitigation and reclassification happen before single-point dependency or domination locks in. It applies [Market Concentration Threshold](z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) and [Chapter Two §11.4 Resource and Dependency Concentration (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) inside system classification. Operators must maintain concentration monitoring tied to system-class-scaled obligations:
 
 | System class | What it requires |
 |--------------|------------------|
@@ -264,7 +264,7 @@ As a general floor (not a system-class eligibility test), participants must be a
 | **Class L** | A proportionate standard applies. The operator discloses more when someone contests it, and protection against attack is scaled to its limited impact. |
 | **Class P** | No standing independent complexity audit or public report on comprehensibility is required. The comprehensibility standard and the operating terms in [§3 The Duties Compared](#3-the-duties-compared) still guide the design, so that opaque or brittle behavior does not harm others and force a higher system class. |
 
-[CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*) set this duty.
+[CS-4.315](z_corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*) and **Article XX** (*Comprehensibility and Complexity Stewardship*) set this duty.
 
 <a id="7-auditing"></a>
 ### 7. Auditing
@@ -275,8 +275,8 @@ As a general floor (not a system-class eligibility test), participants must be a
 - Upstream: [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - Read with:
   - [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires);
-  - [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information); and
-  - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification).
+  - [Subcore 7-G §4.2 Automatic Audit Information](z_subcore_offices/subcore_07.070_public_audit_office.md#42-automatic-audit-information); and
+  - [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification).
 
 </details>
 
@@ -297,7 +297,7 @@ Each kind of auditing does work the others cannot:
 - **Active auditing** asks what the numbers miss: whether the system's governance, intervention, and recovery plans hold up in practice, and whether the passive tools themselves work.
 - **Internal auditing** finds problems early, and external auditors may see all of its findings. It never takes the place of an audit that must be independent.
 
-**To the Public Audit Office:** monitoring results and audit findings, internal and external, flow automatically to that office, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
+**To the Public Audit Office:** monitoring results and audit findings, internal and external, flow automatically to that office, under [Subcore 7-G §4.2 Automatic Audit Information](z_subcore_offices/subcore_07.070_public_audit_office.md#42-automatic-audit-information).
 
 <a id="71-monitoring"></a>
 #### 7.1 Monitoring
@@ -369,7 +369,7 @@ Continuous monitoring has these limits:
 
 *In plain terms: a forum-supervised process verifies the whole system, again and again.*
 
-[System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) is the forum-supervised process that verifies whether a system is truly aligned with this Constitution. Its evaluation under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) tests whether each duty is met in practice. Each interval below is the longest allowed between full certifications, and a first certification is provisional and runs on a shorter one.
+[System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) is the forum-supervised process that verifies whether a system is truly aligned with this Constitution. Its evaluation under [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class) tests whether each duty is met in practice. Each interval below is the longest allowed between full certifications, and a first certification is provisional and runs on a shorter one.
 
 | System class | What it requires |
 |--------------|------------------|
@@ -437,9 +437,9 @@ Two other texts complete this duty:
 
 - Upstream: [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - Read with:
-  - [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
   - [Subcore 8-A §3.3 Survival Timeframes](subcore_08.010_system_classification.md#33-survival-timeframes); and
-  - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
+  - [CS-19.305](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
 
 </details>
 
@@ -454,7 +454,7 @@ Two other texts complete this duty:
 
 | System class | What it requires |
 |--------------|------------------|
-| **Class A** | The ways it can fail are explicitly modeled, minimized, and continuously tested. By default it fails safe or preserves survival. Uncontrolled or unbounded [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is unacceptable. |
+| **Class A** | The ways it can fail are explicitly modeled, minimized, and continuously tested. By default it fails safe or preserves survival. Uncontrolled or unbounded [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is unacceptable. |
 | **Class B** | The ways it can fail are explicitly modeled and disclosed. It fails safe or stays contained where possible, and it is designed to prevent uncontrolled or unbounded cascading failure and systemic disruption. |
 | **Class C** | Failures are visible, controlled, and never hidden or misrepresented. They **must not** silently spread or grow beyond those who depend on the system. |
 | **Class L** | Failures are visible and contained, and they are **prevented** from growing into broader systemic harm. |
@@ -543,7 +543,7 @@ When a system offers scarce capacity — network access, compute, model inferenc
 Commercial-scale use of shared capacity is governed as follows:
 
 - Operators may charge commercial-scale API users, high-volume business interfaces, premium latency plans, or automated bulk consumers for the extra burden they put on shared capacity
-- Those charges must be disclosed, proportionate, contestable where material, and consistent with [**CI-4.210**](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*)
+- Those charges must be disclosed, proportionate, contestable where material, and consistent with [**CI-4.210**](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public revenue, fees, recurring charges, and billing integrity*)
 - Revenue should be traceably available for operations, security, resilience, compute expansion, remedy capacity, and ecosystem/public-good support under **CS-4.335** (*Resource allocation and funding stewardship*)
 - Charges must **not** become a hidden way to deny baseline participation or lock in chokepoint control
 

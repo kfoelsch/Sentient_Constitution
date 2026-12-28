@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - Aşağı: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - Bacaklar arası not: integrative with **Accountability** where contest and correction are implicated.
 - Birinci Bölüm dayanağı: Birinci Bölüm §8.2, §3.3, §4, §12.1, §12.2 (see [Beşinci Bölüm pusulası](../core_05__definitions_home.md#beşinci-bölüm-pusulası-ve-tanım-haritası) map).
-- Birlikte oku: Apply [İyi niyet](../../../definitions/truth_and_publication.md#good-faith), [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Bağımlılık](../../../core_05.040_band_continuity.md#dependency), [Şeffaflık](transparency_and_audit.md#şeffaflık), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Risk](../../../core_05.040_band_continuity.md#risk), ve Chapters Two through Four mechanics where materially implicated.
+- Birlikte oku: Apply [İyi niyet](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Bağımlılık](../../../core_05.040_band_continuity.md#dependency), [Şeffaflık](transparency_and_audit.md#şeffaflık), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Risk](../../../core_05.040_band_continuity.md#risk), ve Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -76,7 +76,7 @@ Bu iç içe alt-blok, Def.O2 *Doğruluk ve epistemik bütünlük* içindeki yay�
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- Birlikte oku: Apply [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Değerlendirme tamamlama kısıtı](transparency_and_audit.md#değerlendirme-tamamlama-kısıtı), [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality), [Sistem sınırları](../../../core_05.040_band_continuity.md#system-boundaries), ve Chapters Two through Four mechanics where materially implicated.
+- Birlikte oku: Apply [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Değerlendirme tamamlama kısıtı](transparency_and_audit.md#değerlendirme-tamamlama-kısıtı), [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [Sistem sınırları](../../../core_05.040_band_continuity.md#system-boundaries), ve Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -138,9 +138,9 @@ Bkz. **Ortak çağrı ve karşılama**.
     - prestij;
     - ölçek; ya da
     - karmaşıklık.
-  - **İkincil ölçü:** [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [Şeffaflık](transparency_and_audit.md#şeffaflık), ve [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **İkincil ölçü:** [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [Şeffaflık](transparency_and_audit.md#şeffaflık), ve [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **İkincil değerlendirme:** Birincil yanıtı denetlerken, also check [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), ve [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Öngörülebilirlik özeni](truth_and_publication.md#öngörülebilirlik-özeni).
+    **İkincil değerlendirme:** Birincil yanıtı denetlerken, also check [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), ve [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Öngörülebilirlik özeni](truth_and_publication.md#öngörülebilirlik-özeni).
   - **Üçüncül ölçü:** [Vekil sapması](materiality_and_scrutiny.md#vekil-sapması) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **Üçüncül değerlendirme:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [Vekil sapması](materiality_and_scrutiny.md#vekil-sapması) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 
 - **Nedir**
   - **Kapsamda:** Etkiye boyutlandırılmış makul çözümleme standardı, şunları kapsayarak:
-    - analysis depth that scales with [Maddi etki](materiality_and_scrutiny.md#maddi-impact), [Risk](../../../core_05.040_band_continuity.md#risk), ve [Bağımlılık](../../../core_05.040_band_continuity.md#dependency) under [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [Maddi etki](materiality_and_scrutiny.md#maddi-impact), [Risk](../../../core_05.040_band_continuity.md#risk), ve [Bağımlılık](../../../core_05.040_band_continuity.md#dependency) under [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - gereken değerlendirme sınırları, şunlar dahil:
       - etkileşimler;
       - bağımlılık;
@@ -233,7 +233,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 *Yalın dille: hedef alınmış zararı, zorlamayı, büyük-ölçekli zararlı eşgüdümü ya da zincirleme başarısızlığı öngörülebilir biçimde olanaklı kıldığında doğru yayımlama bile kısıtlanabilir.*
 
 - **Nedir**
-  - **Kapsamda:** Publication that goes out through channels that can broadly affect the shared information environment ([Bilgi-küresi](../../../definitions/privacy_and_information.md#info-sphere)), cause [Zarar](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **Kapsamda:** Publication that goes out through channels that can broadly affect the shared information environment ([Bilgi-küresi](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [Zarar](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **Kapsam dışında:** Öngörülebilir bir sistemik-zarar ya da zararlı-eşgüdüm yolu olmadan sıradan doğru haber, ya da pervasızlık tabanı altında sıradan doğruluk anlaşmazlıkları.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **Nasıl ölçülür ve değerlendirilir**
@@ -243,12 +243,12 @@ Bkz. **Ortak çağrı ve karşılama**.
     - eşgüdüm;
     - [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint);
     - zayıflıkların sömürülmesi; ve
-    - [Bilgi-küresi](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [Bilgi-küresi](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **Neyin geçerli kalması gerekir**
   - Even factually accurate publication is constrained where its primary or [Makul öngörülebilir](truth_and_publication.md#makul-öngörülebilir) effect is to enable:
     - targeted [Zarar](../../../core_05.035_band_accountability.md#harm);
-    - [Zorlama ve manipülasyon](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [Zorlama ve manipülasyon](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - büyük-ölçekli zararlı eşgüdüm;
     - [Zincirleme arıza](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük).
@@ -266,7 +266,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 *Yalın dille: kısıtlı veriyi yayımlamayın ya da başka bir algılayanın korunan iç bilişsel ya da duygusal durumlarını açığa çıkarmayın.*
 
 - **Nedir**
-  - **Kapsamda:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Bilgi-küresi](../../../definitions/privacy_and_information.md#info-sphere).
+  - **Kapsamda:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Bilgi-küresi](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Kapsam dışında:** Sıradan kamusal olgular, yasal olarak serbest bırakılmış bilgi, ya da korunan veri ya da iç-durum ifşası için değil sistemik-zarar gerekçeleriyle sınırlanmış yayımlama.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **Nasıl ölçülür ve değerlendirilir**
@@ -288,7 +288,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 *Yalın dille: bir şeyi olgu diye yayımlarsanız, bilerek yalan söylemeyin — ve doğruluğu, belirsizliği, bağlamı ya da maddi yorum sınırlarını pervasızca yok saymayın.*
 
 - **Nedir**
-  - **Kapsamda:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Bilgi-küresi](../../../definitions/privacy_and_information.md#info-sphere).
+  - **Kapsamda:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Bilgi-küresi](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Kapsam dışında:**
     - olgusal bir iddia olarak sunulmayan görüş, yorum ya da yergi; ve
     - bilerek yanlışlık ya da doğruluğa, belirsizliğe, bağlama ya da maddi yorum sınırlarına pervasız kayıtsızlık olmayan iyi niyetli hata.
@@ -301,10 +301,10 @@ Bkz. **Ortak çağrı ve karşılama**.
     - belirsizlik;
     - bağlam; ya da
     - maddi yorum sınırları,
-    from good-faith observation and bounded interpretation, under [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt) and [İyi niyet](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt) and [İyi niyet](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **Neyin geçerli kalması gerekir**
-  - Good-faith publication of observations, evidence, ve bounded interpretations is governed by On Birinci Bölüm **Articles IX**, **XIII**, ve **XIV** as applicable and must satisfy this cluster jointly under [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [İyi niyet](../../../definitions/truth_and_publication.md#good-faith), ve [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük).
+  - Good-faith publication of observations, evidence, ve bounded interpretations is governed by On Birinci Bölüm **Articles IX**, **XIII**, ve **XIV** as applicable and must satisfy this cluster jointly under [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [İyi niyet](../../../z_subcore_definitions/truth_and_publication.md#good-faith), ve [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük).
   - **Birincil başarısızlık:** bilerek yanlış yayımlama, ya da şuna pervasız kayıtsızlıkla yapılan yayımlama:
     - doğruluk;
     - belirsizlik;
@@ -407,5 +407,5 @@ Bkz. **Ortak çağrı ve karşılama**.
     - seçici açıklama; ya da
     - yapısal olarak yanıltıcı sunum —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, ve uncertain.
-  - **İkincil başarısızlık:** jargon, stacked complexity, or procedural opacity used to defeat [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) or [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) where materially relevant.
+  - **İkincil başarısızlık:** jargon, stacked complexity, or procedural opacity used to defeat [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik) where materially relevant.
   - **Üçüncül başarısızlık:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where Birinci Bölüm forbids that substitution, or refusal of correction after [Vekil sapması](materiality_and_scrutiny.md#vekil-sapması) is reasonably observable.

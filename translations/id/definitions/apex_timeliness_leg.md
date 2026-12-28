@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_timeliness_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_timeliness_leg.md)
 
 <a id="timeliness-constitutional"></a>
 <a id="chapter-five-definitions-timeliness-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Letak dalam korpus (non-operatif): struktur berkas dan aturan baca</span></strong></summary>
 
-> Berkas ini adalah **uji coba bahasa pembaca** atas [Bab Lima, kaki Ketepatan waktu Tetrad bahasa Inggris](../../../definitions/apex_timeliness_leg.md). **Bukan** bagian mengikat Konstitusi Makhluk Sadar. **Bukan** konstitusi kedua. **Bukan** edisi kirim. **Disematkan** pada `SC-Corpus-2026.08.09`. Jika terjemahan ini dan sumber bahasa Inggris tampak berselisih, berkas bernomor [`core_05_apex_timeliness_leg.md`](../../../definitions/apex_timeliness_leg.md) yang menang. Urutan baca dan metadata edisi tetap di [README.md](../../../README.md). Metode dan glosarium: [translations/id/README.md](../README.md).
+> Berkas ini adalah **uji coba bahasa pembaca** atas [Bab Lima, kaki Ketepatan waktu Tetrad bahasa Inggris](../../../z_subcore_definitions/apex_timeliness_leg.md). **Bukan** bagian mengikat Konstitusi Makhluk Sadar. **Bukan** konstitusi kedua. **Bukan** edisi kirim. **Disematkan** pada `SC-Corpus-2026.08.09`. Jika terjemahan ini dan sumber bahasa Inggris tampak berselisih, berkas bernomor [`core_05_apex_timeliness_leg.md`](../../../z_subcore_definitions/apex_timeliness_leg.md) yang menang. Urutan baca dan metadata edisi tetap di [README.md](../../../README.md). Metode dan glosarium: [translations/id/README.md](../README.md).
 >
 > **Sebelumnya (lokal ini):** [core_05_apex_participation_leg.md](apex_participation_leg.md)
 >
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">Jejak rujukan</span></strong></summary>
 
 - Hulu: [Kompas Bab Lima](../core_05__definitions_home.md#kompas-dan-peta-definisi-bab-lima); [Tetrad Konstitusional](../core_00_preamble.md#constitutional-tetrad) (kaki ketepatan waktu; penskalaan [taruhan material](../core_00_preamble.md#material-stake)); [Dua Tujuan Konstitusional](../core_00_preamble.md#two-constitutional-aims); tujuan primer [Berkembang](../core_00_preamble.md#flourishing).
-- Hilir: [Penyelesaian tepat waktu](../../../definitions/accountability_and_redress.md#timely-resolution) (*mengimplementasikan kaki ketepatan waktu bagi jalur resolusi*); **Pasal XXV-C** (*Penyelesaian tepat waktu dan lantai anti-tunda*); [README — Standing pipeline and forums](../../../README.md#standing-pipeline-and-forums); [Dekomposisi kaki Tetrad](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition); definisi daun yang mengimplementasikan Ketepatan waktu di [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band).
-- Baca bersama: [Penguasaan jalur resolusi](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), [Pertanggungjawaban](apex_accountability_leg.md#accountability), [Efisiensi konstitusional](../../../core_05.040_band_continuity.md#constitutional-efficiency), [Beban yang dapat dihindari](../../../core_05.040_band_continuity.md#avoidable-burden), [Cacat pengelolaan bertanggung jawab](../../../core_05.040_band_continuity.md#stewardship-defect), [Kewajiban tinjauan dan koreksi](../../../core_05.040_band_continuity.md#review-and-correction-duty), dan [Pengelolaan bertanggung jawab](../../../core_05.040_band_continuity.md#stewardship).
+- Hilir: [Penyelesaian tepat waktu](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) (*mengimplementasikan kaki ketepatan waktu bagi jalur resolusi*); **Pasal XXV-C** (*Penyelesaian tepat waktu dan lantai anti-tunda*); [README — Standing pipeline and forums](../../../README.md#standing-pipeline-and-forums); [Dekomposisi kaki Tetrad](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition); definisi daun yang mengimplementasikan Ketepatan waktu di [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band).
+- Baca bersama: [Penguasaan jalur resolusi](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), [Pertanggungjawaban](apex_accountability_leg.md#accountability), [Efisiensi konstitusional](../../../core_05.040_band_continuity.md#constitutional-efficiency), [Beban yang dapat dihindari](../../../core_05.040_band_continuity.md#avoidable-burden), [Cacat pengelolaan bertanggung jawab](../../../core_05.040_band_continuity.md#stewardship-defect), [Kewajiban tinjauan dan koreksi](../../../core_05.040_band_continuity.md#review-and-correction-duty), dan [Pengelolaan bertanggung jawab](../../../core_05.040_band_continuity.md#stewardship).
 
 </details>
 
@@ -43,11 +43,11 @@
     - koreksi pengelolaan bertanggung jawab
     dalam daur hidup koordinasi konstitusional.
   - **Bergantung pada:** syarat dan saluran yang dibutuhkan kaki ini agar bekerja. Cakupan rinci setiap istilah dan aturan cara-mengukur hidup pada definisinya sendiri; mulai dari [Dekomposisi kaki Tetrad](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition):
-    - [Penyelesaian tepat waktu](../../../definitions/accountability_and_redress.md#timely-resolution);
-    - [Penguasaan jalur resolusi](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+    - [Penyelesaian tepat waktu](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution);
+    - [Penguasaan jalur resolusi](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
     - [Efisiensi konstitusional](../../../core_05.040_band_continuity.md#constitutional-efficiency); dan
     - [Beban yang dapat dihindari](../../../core_05.040_band_continuity.md#avoidable-burden).
-  - **Di luar cakupan:** rincian definisi daun, tingkatan pengukuran, dan mekanika implementasi yang dimiliki [Penyelesaian tepat waktu](../../../definitions/accountability_and_redress.md#timely-resolution), daun saudara, dan CJS.
+  - **Di luar cakupan:** rincian definisi daun, tingkatan pengukuran, dan mekanika implementasi yang dimiliki [Penyelesaian tepat waktu](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution), daun saudara, dan CJS.
 <a id="timeliness-constitutional-m"></a>
 - M: Apakah masalah benar-benar bergerak tepat waktu? Baris ini hanya menamai apa yang harus dilihat; aturan cara-mengukur hidup pada setiap definisi tertaut. Peta topik: [Dekomposisi kaki Tetrad](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition).
 <a id="timeliness-constitutional-a"></a>
@@ -55,8 +55,8 @@
   - Nilai menurut [Tetrad Konstitusional](../core_00_preamble.md#constitutional-tetrad), diskalakan ke [taruhan material](../core_00_preamble.md#material-stake).
   - Tanyakan apakah ketepatan waktu nyata — kecepatan yang menjaga hak, bukan aliran mentah — bukan hanya upacara.
   - Baca bersama:
-    - [Penyelesaian tepat waktu](../../../definitions/accountability_and_redress.md#timely-resolution);
-    - [Penguasaan jalur resolusi](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+    - [Penyelesaian tepat waktu](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution);
+    - [Penguasaan jalur resolusi](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
     - [Efisiensi konstitusional](../../../core_05.040_band_continuity.md#constitutional-efficiency);
     - [Beban yang dapat dihindari](../../../core_05.040_band_continuity.md#avoidable-burden);
     - [Cacat pengelolaan bertanggung jawab](../../../core_05.040_band_continuity.md#stewardship-defect); dan
@@ -85,7 +85,7 @@ Definisi daun di bawah kaki ini mewarisi cakupannya kecuali mereka secara tegas 
 
 **Daun keluarga pengukuran Ketepatan waktu** — tingkatan pengukuran operatif:
 
-- [Penyelesaian tepat waktu](../../../definitions/accountability_and_redress.md#timely-resolution)
+- [Penyelesaian tepat waktu](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)
 - [Penangkapan Jalur Resolusi](../../../core_05.040_band_continuity.md#capture-of-resolution-pathways);
 
 **Lintas-potong.** Ketepatan waktu berjalan melalui partisipasi, pengawasan, dan pertanggungjawaban; kaki itu harus terjadi tepat waktu agar berguna.
@@ -102,7 +102,7 @@ Definisi daun di bawah kaki ini mewarisi cakupannya kecuali mereka secara tegas 
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak rujukan</span></strong></summary>
 
-- Hilir: keluarga pengukuran Ketepatan waktu — rollup hanya-tautan; tingkatan per istilah hidup pada definisi daun — lihat [Penyelesaian tepat waktu](../../../definitions/accountability_and_redress.md#timely-resolution), [Penguasaan jalur resolusi](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), dan [Ketepatan waktu](apex_timeliness_leg.md#timeliness-constitutional) (rollup kepala-kaki hanya-tautan).
+- Hilir: keluarga pengukuran Ketepatan waktu — rollup hanya-tautan; tingkatan per istilah hidup pada definisi daun — lihat [Penyelesaian tepat waktu](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution), [Penguasaan jalur resolusi](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), dan [Ketepatan waktu](apex_timeliness_leg.md#timeliness-constitutional) (rollup kepala-kaki hanya-tautan).
 - Baca bersama: [Partisipasi](apex_participation_leg.md#participation-constitutional), [Pengawasan](apex_oversight_leg.md#oversight-constitutional), dan [Pertanggungjawaban](apex_accountability_leg.md#accountability) — Ketepatan waktu juga berjalan melalui tiga kaki Tetrad lainnya; kaki itu harus terjadi tepat waktu agar berguna.
 - Baca bersama: [Bab Sebelas §6](../core_11_forum.md#6-penyelesaian-tepat-waktu-tingkat-materialitas-dan-disiplin-anti-tunda).
 
@@ -112,12 +112,12 @@ Definisi daun di bawah kaki ini mewarisi cakupannya kecuali mereka secara tegas 
 
 *Dalam bahasa sederhana: pertanyaan ini menanyakan apakah masalah benar-benar bergerak tepat waktu — bukan apakah dasbor menampilkan aliran. Ini rumah Bab Lima bagi keluarga pengukuran Ketepatan waktu; Pembukaan §2 menyimpan pertanyaan kategori dalam bahasa sederhana, dan tabel keluarga serta perutean definisi hidup di sini.*
 
-*Materialitas* ([Penentuan materialitas](../../../definitions/materiality_and_scrutiny.md#materiality)) bersifat Integratif — bukan kategori pengukuran terpisah; ia menskala seberapa kuat keluarga ini berlaku di bawah [taruhan material](../core_00_preamble.md#material-stake).
+*Materialitas* ([Penentuan materialitas](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) bersifat Integratif — bukan kategori pengukuran terpisah; ia menskala seberapa kuat keluarga ini berlaku di bawah [taruhan material](../core_00_preamble.md#material-stake).
 
 | Keluarga pengukuran | Pertanyaan sederhana | Penggunaan konstitusional utama |
 |---|---|---|
-| [Penyelesaian tepat waktu](../../../definitions/accountability_and_redress.md#timely-resolution) | Apakah sengketa diselesaikan selagi pemulihan masih berarti? | Mencegah tunda mengosongkan hak |
-| Disiplin anti-tunda dan jalur penyelesaian | Apakah insentif dan struktur menghindari antrean yang dirancang, penguasaan, dan tenggat hampa? | Mendeteksi rezim tunda dan [Penguasaan jalur resolusi](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| [Penyelesaian tepat waktu](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) | Apakah sengketa diselesaikan selagi pemulihan masih berarti? | Mencegah tunda mengosongkan hak |
+| Disiplin anti-tunda dan jalur penyelesaian | Apakah insentif dan struktur menghindari antrean yang dirancang, penguasaan, dan tenggat hampa? | Mendeteksi rezim tunda dan [Penguasaan jalur resolusi](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
 
 Ukuran ini menanyakan apakah jam proses, jalur resolusi, dan kecepatan perbaikan menjaga kaki **ketepatan waktu** dari [Tetrad Konstitusional](../core_00_preamble.md#constitutional-tetrad) nyata dalam praktik — bukan semata hadir di atas kertas.
 
@@ -128,4 +128,4 @@ Ukuran ini menanyakan apakah jam proses, jalur resolusi, dan kecepatan perbaikan
 
 **Berkas berikutnya (masih bahasa Inggris):** [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band)
 
-**Sumber mengikat:** [core_05_apex_timeliness_leg.md](../../../definitions/apex_timeliness_leg.md)
+**Sumber mengikat:** [core_05_apex_timeliness_leg.md](../../../z_subcore_definitions/apex_timeliness_leg.md)

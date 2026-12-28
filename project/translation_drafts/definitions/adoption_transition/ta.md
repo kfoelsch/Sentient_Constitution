@@ -11,12 +11,12 @@
 
 - மூல உரிமையாளர்: [உறுப்பு XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (ஏற்றுக்கொள்ளல் மாற்றத்தின் ஆளுகை, தொடர்ச்சி மற்றும் அடிப்படை மறுநிர்ணயம்).
 - குழுக் கூறு: இல்லை. தொடர்ச்சிப் பிரிவில் இந்தப் பதிவு தனித்தது.
-- கீழ்நிலை ஆதாரங்கள்: [உறுப்பு XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (படிப்படியான ஏற்றுக்கொள்ளலும் உரிமைக் குறைந்தபட்சத் தொடர்ச்சியும்); [CS-4.350](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (ஏற்றுக்கொள்ளல் மாற்றத்தின் அரசியலமைப்பும் இடமாற்ற ஆளுகையும்); [CI-4.275](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (ஏற்றுக்கொள்ளல் மாற்ற ஆளுகையும் நிறுவன வளர்ச்சியும்).
+- கீழ்நிலை ஆதாரங்கள்: [உறுப்பு XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (படிப்படியான ஏற்றுக்கொள்ளலும் உரிமைக் குறைந்தபட்சத் தொடர்ச்சியும்); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (ஏற்றுக்கொள்ளல் மாற்றத்தின் அரசியலமைப்பும் இடமாற்ற ஆளுகையும்); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (ஏற்றுக்கொள்ளல் மாற்ற ஆளுகையும் நிறுவன வளர்ச்சியும்).
 - இவற்றுடன் வாசிக்கவும்:
-  - [செயல்பாட்டுத் தொடக்கம்](../../../../definitions/system_certification.md#defc-i18-go-live),
-  - [ஏற்றுக்கொள்ளல் மாற்றச் சோதனை வாயில்](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [ஏற்றுக்கொள்ளல் மாற்றச் சோதனை வாயில் அளவுகோல்கள்](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), மற்றும்
-  - [மீளக்கூடிய தன்மை](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [செயல்பாட்டுத் தொடக்கம்](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
+  - [ஏற்றுக்கொள்ளல் மாற்றச் சோதனை வாயில்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [ஏற்றுக்கொள்ளல் மாற்றச் சோதனை வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), மற்றும்
+  - [மீளக்கூடிய தன்மை](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@
       - **அதிகாரமும் திருத்த நடவடிக்கையும்:**
         - இடைக்கால அதிகாரம், அதன் எல்லைகள், மறுஅங்கீகாரம்;
         - தோல்வியிலிருந்து வெளியேறும் வழிகளும் அடிப்படை மறுநிர்ணயமும்; மற்றும்
-        - மாற்றத்திற்குள் மட்டுப்படுத்தப்பட்ட [சொத்து நிவாரணம்](../../../../definitions/reopening_and_review.md#defc-i4-asset-remediation).
+        - மாற்றத்திற்குள் மட்டுப்படுத்தப்பட்ட [சொத்து நிவாரணம்](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation).
     - **விதி:** [உறுப்பு XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (ஏற்றுக்கொள்ளல் மாற்றத்தின் ஆளுகை, தொடர்ச்சி மற்றும் அடிப்படை மறுநிர்ணயம்) படி ஆவணம் நடைமுறைக்கு வரும் நாளிலிருந்து பழைய செயல்பாட்டிலிருந்து அரசியலமைப்புச் செயல்பாட்டிற்கு மாறுவதைப் பதிவு செய்யவும்.
     - **தற்காப்பாக ஏற்க முடியாது:** வழக்கமான செயல்பாட்டு மாற்றம் ஏற்றுக்கொள்ளல் மாற்றத்தை நிறுவாது.
   - **வரம்புக்கு வெளியே:**
     - அதிக தாக்க வகுப்புக்கு அமைப்பு உயர்வது உறுப்பு XXIII-C (அதிகக் கடமை முறைகளுக்கு உயர்வு) மூலம் ஆளப்படுகிறது;
-    - புதிய அமைப்பின் செயல்பாட்டுத் தொடக்கம் அல்லது குறிப்பிடத்தக்க விரிவாக்கம் [செயல்பாட்டுத் தொடக்கம்](../../../../definitions/system_certification.md#defc-i18-go-live) மூலம் ஆளப்படுகிறது;
+    - புதிய அமைப்பின் செயல்பாட்டுத் தொடக்கம் அல்லது குறிப்பிடத்தக்க விரிவாக்கம் [செயல்பாட்டுத் தொடக்கம்](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) மூலம் ஆளப்படுகிறது;
     - தொடர்ச்சிச் செயல்பாடுகளில் முறை அல்லது நிலை மாற்றம், வழங்குநர்கள் அல்லது வடிவங்களுக்கிடையேயான வழக்கமான இடமாற்றம், இயக்குநர்களுக்கிடையேயான அதிகார மாற்றம்; மற்றும்
     - தொழிலாளர் இடப்பெயர்வும் தனிநபர் தொழில் மாற்றமும்—
     அவற்றுக்கான தனி விதிகளுக்கு உட்பட்டவை.
-  - **சார்ந்திருப்பது:** [ஏற்றுக்கொள்ளல் மாற்றச் சோதனை வாயில் அளவுகோல்கள்](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **சார்ந்திருப்பது:** [ஏற்றுக்கொள்ளல் மாற்றச் சோதனை வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - செயல்பாட்டு விதிகள் [உறுப்பு XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (ஏற்றுக்கொள்ளல் மாற்றத்தின் ஆளுகை, தொடர்ச்சி மற்றும் அடிப்படை மறுநிர்ணயம்) மற்றும் அதன் துணை உறுப்புகளில் உள்ளன. இந்தப் பதிவு மூன்றாம் அத்தியாயத்தின் (அடிப்படை வரையறைகள்) பொருளை மட்டுமே தருகிறது. நூலில் தனியாக வரும் “மாற்றம்” சாதாரணப் பொருளைக் கொண்டது; வரையறுக்கப்பட்ட சொல் எப்போதும் ஏற்றுக்கொள்ளல் மாற்றம் என்றே எழுதப்படும்.
 <a id="adoption-transition-a"></a>
 - **அளவிடுவதும் மதிப்பிடுவதும் எப்படி**
-  - **முதன்மை அளவு:** [தொடர்ச்சி அளவீட்டு வகை](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — உணர்வுள்ள உயிர்களும் அமைப்புகளும் சூழலியல் அடிப்படையிலும் நம்பகமாகவும் தோல்விகளைக் கடந்தும் நீடிக்க முடியுமா?
+  - **முதன்மை அளவு:** [தொடர்ச்சி அளவீட்டு வகை](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — உணர்வுள்ள உயிர்களும் அமைப்புகளும் சூழலியல் அடிப்படையிலும் நம்பகமாகவும் தோல்விகளைக் கடந்தும் நீடிக்க முடியுமா?
 
     **முதன்மை மதிப்பீடு:** இவற்றை மதிப்பிடவும்.
     1. மாற்றம் வெளியிடப்பட்ட கட்டத் திட்டப்படி நடக்கிறதா, காலம் கடந்ததாலோ வசதியாலோ அழுத்தத்தாலோ அன்றி சரிபார்க்கப்பட்ட சான்றில் வெளியிடப்பட்ட அளவுகோல்கள் நிறைவேறும்போது வாயில்கள் திறக்கின்றனவா;

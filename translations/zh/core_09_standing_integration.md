@@ -204,7 +204,7 @@
 **路径区分 — 治理投票 vs 受影响方参与：**
 
 - **治理投票**覆盖在 [第十二章 §4.1](../../core_14_governance.md#41-entitlement-and-eligibility) 下参与治理投票与可比正当性机制约束性集体选择，包括**基础宪法选择**。它**不**包括已获授权系统、机构或有界决定域内部的按利害加权声音。
-- **受影响方参与**覆盖按利害加权的影响、约束性受影响方选择，以及 [受影响方权重](../../definitions/collective_choice_and_association.md#stakeholder-weight) 与 [约束性受影响方选择](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) 下可比的受影响方的系统参与路径。它**不**抹去[受影响方](../../definitions/collective_choice_and_association.md#stakeholder)地位本身，也**不**替代一项**治理投票**锁定。
+- **受影响方参与**覆盖按利害加权的影响、约束性受影响方选择，以及 [受影响方权重](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) 与 [约束性受影响方选择](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) 下可比的受影响方的系统参与路径。它**不**抹去[受影响方](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder)地位本身，也**不**替代一项**治理投票**锁定。
 
 凡经核实的受影响方路径腐败、俘获、虚假利害滥用或强制性参与权重博弈是触发之处，适用 [§5.5](#55-special-locks) 下的[受影响方参与轨迹锁定](#55-special-locks)。
 
@@ -467,9 +467,9 @@
   - 按利害加权的影响；
   - 约束性受影响方选择参与；
   - 受影响方代表权威；以及
-  - 在受影响系统、机构或有界决定域内，[受影响方权重](../../definitions/collective_choice_and_association.md#stakeholder-weight) 与 [约束性受影响方选择](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) 下可比的受影响方的系统参与路径。
+  - 在受影响系统、机构或有界决定域内，[受影响方权重](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) 与 [约束性受影响方选择](../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster) 下可比的受影响方的系统参与路径。
 - **本身不限制：**
-  - [受影响方](../../definitions/collective_choice_and_association.md#stakeholder)地位，或该感知者被实质影响的承认；
+  - [受影响方](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder)地位，或该感知者被实质影响的承认；
   - **治理投票**路径、**基础宪法选择**，或 [第十二章 §4.1](../../core_14_governance.md#41-entitlement-and-eligibility) 下可比正当性机制约束性集体选择；
   - 权利底线最低限度、生存关键通路，或宪法所要求的审计、质疑与救济路径。
 - **风险：** 继续俘获或扭曲受影响方声音、虚假利害主导、被强制的参与权重，以及在同一或相关域中受影响方路径滥用的复发。
@@ -734,7 +734,7 @@
 - 槽位 **4**、**5** 或 **6** 认定在一段已公布期间之后归档，该期间不得超过 [§6.1](#61-recency-and-currentness) 贡献半衰期；
 - 槽位 **7**、**8** 或 **9** 认定无限期保持有效，受 [§5.5](#55-special-locks) 恢复规则与第十章约束。
 
-归档不是删除。[证据保全](definitions/transparency_and_audit.md#evidence-preservation)继续；归档记录在有记载的展示说明它关涉进行中事项的复发风险时，仍可为评议所触及；归档记入[第八章 §3.4](core_08_standing_assessment.md#34-versioning) 下的版本历史。归档记录不产出具名路径效果，不向具名路径看门人披露，也不是能力门槛的输入，除非针对特定高敏感具名路径的已公布门槛陈述更长回溯，且该陈述本身满足[必要性](../../definitions/harm_and_proportionality.md#necessity)与[相称性](../../definitions/harm_and_proportionality.md#proportionality)。
+归档不是删除。[证据保全](definitions/transparency_and_audit.md#evidence-preservation)继续；归档记录在有记载的展示说明它关涉进行中事项的复发风险时，仍可为评议所触及；归档记入[第八章 §3.4](core_08_standing_assessment.md#34-versioning) 下的版本历史。归档记录不产出具名路径效果，不向具名路径看门人披露，也不是能力门槛的输入，除非针对特定高敏感具名路径的已公布门槛陈述更长回溯，且该陈述本身满足[必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity)与[相称性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)。
 
 <a id="9-enforcement-realism"></a>
 <a id="9-enforcement-realism-and-remedy-systems"></a>
@@ -742,7 +742,7 @@
 
 *用直白的话说：轨迹后果与补救只有在真实制度能够交付它们时才算数。本节是该机制的宪法底线。日常人员、资金、积压与继任规则住在制度层。*
 
-第九章主责问题 3 后果及相关补救必须在制度上真实的宪法底线。[救济系统](../../definitions/accountability_and_redress.md#remedy-system-constitutional)是交付质疑、收件、保全、审查、修复、监测、保障执行与锁定审查的耐久能力 — 不是纸面路径。实施细节由 [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md)（*救济系统与制度补救能力*）主责。与 **Article XIII-B**（《质疑、审查与救济权》）及[第十一章](core_11_forum.md#chapter-eleven-forums-and-jurisdiction)一并阅读，用于评议所监督。
+第九章主责问题 3 后果及相关补救必须在制度上真实的宪法底线。[救济系统](../../z_subcore_definitions/accountability_and_redress.md#remedy-system-constitutional)是交付质疑、收件、保全、审查、修复、监测、保障执行与锁定审查的耐久能力 — 不是纸面路径。实施细节由 [CI-27](../../corpus_institutions/ci_11.205_remedy_systems_institutional_redress_capacity.md)（*救济系统与制度补救能力*）主责。与 **Article XIII-B**（《质疑、审查与救济权》）及[第十一章](core_11_forum.md#chapter-eleven-forums-and-jurisdiction)一并阅读，用于评议所监督。
 
 若后果只存在于纸面，轨迹整合即失败。采纳者必须维持实践、及时的能力，以实施纠正、资助救济、审查限制、保全记录、执行保障，并防止经成本、拖延、边界、重组或形式身份变更而逃脱。
 
@@ -968,7 +968,7 @@
   - [§4](#4-violation-correction-and-prevention)（*救济、纠正与预防*）；
   - [§4.2](#42-general-standing-locks)（*路径区分 — 治理投票 vs 受影响方参与*）；以及
   - [§5.5](#55-special-locks)（*受影响方参与轨迹锁定*）。
-- **不可协商：** 受影响方参与轨迹锁定在其经核实触发被满足时附着。它限制受影响域中按利害加权的影响与约束性受影响方选择。它本身不剥夺**治理投票**、**基础宪法选择**或[受影响方](../../definitions/collective_choice_and_association.md#stakeholder)地位。**治理投票**锁定不是本锁定的替代。
+- **不可协商：** 受影响方参与轨迹锁定在其经核实触发被满足时附着。它限制受影响域中按利害加权的影响与约束性受影响方选择。它本身不剥夺**治理投票**、**基础宪法选择**或[受影响方](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder)地位。**治理投票**锁定不是本锁定的替代。
 
 <a id="1013-obstruction-of-accountability"></a>
 #### 10.13 阻碍问责
@@ -980,7 +980,7 @@
   - [§5.4](#54-special-violation-rules)（*隐瞒、规避、欺骗与职责相关塑造*）；
   - [§5.5](#55-special-locks)（*仅当 [§10.3](#103-forum-integrity-deception-or-recusal-failure) 下评议所完整性 / 应回避触发被满足时的评议所服务轨迹锁定*）；以及
   - [§10.8](#108-anti-constitutional-misconduct-allegation)（*当 `s` = 7–9 且反宪法不当行为被实质指控时的第十章门户*）。
-- **不可协商：** 本线索不创造阻碍锁定或其他 [§5.5](#55-special-locks) 类型。阻碍品格从不移动违规轴槽位。普通具名路径锁定在任何槽位都从固定记录推进。指定侧标准路由仍在[第十章 §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction)；只有最终指定触发 [§10.8](#108-anti-constitutional-misconduct-allegation) 下的反宪法信任锁定。把经核实阻碍*行为*与作为结构条件的[解决路径俘获](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)区分开。
+- **不可协商：** 本线索不创造阻碍锁定或其他 [§5.5](#55-special-locks) 类型。阻碍品格从不移动违规轴槽位。普通具名路径锁定在任何槽位都从固定记录推进。指定侧标准路由仍在[第十章 §5.11](../../core_12_b_misconduct_pattern_applications.md#511-obstruction-of-accountability-criteria-interaction)；只有最终指定触发 [§10.8](#108-anti-constitutional-misconduct-allegation) 下的反宪法信任锁定。把经核实阻碍*行为*与作为结构条件的[解决路径俘获](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)区分开。
 
 <a id="1014-verified-cruelty-character"></a>
 #### 10.14 经核实残忍品格

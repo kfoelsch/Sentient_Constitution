@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Alt kaynaklar: [12. Anayasal çatışma çözüm süreci](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process); [§17 Gözetim disiplini altında yönetişim](../../../../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) — misilleme veya erişim engeli itiraz ve hesap verebilirlik yollarını çarpıttığında.
-- Grup bileşeni: [Korunan Bildirim ve Misilleme Karşıtlığı](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- Grup bileşeni: [Korunan Bildirim ve Misilleme Karşıtlığı](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - Birlikte okuyun:
-  - [Korunan Bildirim (Usulsüzlük İhbarı)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-  - [İtiraz Edilebilirlik](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Hesap Verebilirlik](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Kanıtın korunması](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Usuli hakkaniyet](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness),
-  - [Giderim ve düzeltme](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [Sistemin ele geçirilmesi](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture).
+  - [Korunan Bildirim (Usulsüzlük İhbarı)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
+  - [İtiraz Edilebilirlik](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Hesap Verebilirlik](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Kanıtın korunması](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [Usuli hakkaniyet](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+  - [Giderim ve düzeltme](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Sistemin ele geçirilmesi](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
@@ -28,13 +28,13 @@
 
 - **Nedir**
   - **Kapsam içi:**
-    - **Kapsar:** Korunan bildirim, kanıtın korunması, denetime katılım, itiraz, inceleme veya giderime erişimle maddi bağı olan her misilleme, tehdit, ceza, dışlama, itibar zararı, erişim reddi, kayıt manipülasyonu veya süreç engeli. [Kanıtın korunması](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
+    - **Kapsar:** Korunan bildirim, kanıtın korunması, denetime katılım, itiraz, inceleme veya giderime erişimle maddi bağı olan her misilleme, tehdit, ceza, dışlama, itibar zararı, erişim reddi, kayıt manipülasyonu veya süreç engeli. [Kanıtın korunması](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
     - **Kural:** Korunan bildirim veya incelemeye katılımla maddi bağı olan olumsuz eylemi ya da engellemeyi önleyin.
     - **Savunma değildir:** Misilleme karşıtı etiket etkili korumayı kanıtlamaz.
   - **Kapsam dışı:** Korunan bildirim veya incelemeye katılımla maddi bağı olmayan olağan performans yönetimi, planlama ya da kaynak tahsisi.
 <a id="protected-reporting-retaliation-and-access-interference-a"></a>
 - **Ölçme ve değerlendirme**
-  - **Birincil ölçü:** [Hesap verebilirlik ölçüm ailesi](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — Ödül yapıları, piyasa gücü ve hesap verebilirlik görevleri gerçek kılıyor mu?
+  - **Birincil ölçü:** [Hesap verebilirlik ölçüm ailesi](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — Ödül yapıları, piyasa gücü ve hesap verebilirlik görevleri gerçek kılıyor mu?
 
     **Birincil değerlendirme:** Dolaylı ve gecikmiş misillemeyi dahil edin. Örnekler
 
@@ -45,7 +45,7 @@
     - bağımlılığı baskı için kullanmak
     - gizliliği kötüye kullanmak
     - bildireni veya talep edeni tüketmek için süreci geciktirmek
-  - **İkincil ölçü:** [Korunan Bildirim (Usulsüzlük İhbarı)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [İtiraz Edilebilirlik](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [Usuli hakkaniyet](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), [Sistemin ele geçirilmesi](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture) — Kâğıt üzerinde politika olsa bile misilleme karşıtı disiplini boşa çıkarabilen eşlikçi ölçüler.
+  - **İkincil ölçü:** [Korunan Bildirim (Usulsüzlük İhbarı)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [İtiraz Edilebilirlik](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Usuli hakkaniyet](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness), [Sistemin ele geçirilmesi](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture) — Kâğıt üzerinde politika olsa bile misilleme karşıtı disiplini boşa çıkarabilen eşlikçi ölçüler.
 
     **İkincil değerlendirme:** Erişim engeli bildirimi, incelemeyi veya giderimi gerçekten önlediğinde misillemeyle yakından ilişkili sayın.
 <a id="protected-reporting-retaliation-and-access-interference-c"></a>

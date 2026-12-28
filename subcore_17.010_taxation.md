@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-A**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-A**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*); Subcore 7-C (*Public Stewardship Office*) for the strategic-development list that bounds tax incentives.
-> **Downstream:** [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*) for user fees and charges; adopted implementation text that names an adopter's taxes, rates, and revenue office.
+> **Downstream:** [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*) for user fees and charges; adopted implementation text that names an adopter's taxes, rates, and revenue office.
 
 </details>
 
@@ -35,7 +35,7 @@ Subcore 17-A is the constitutional owner of the **standard detail of taxation**:
 
 **Role:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) states the guarantees: no tax is levied except by an assembly's general rule, and each tier taxes only within its matters under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers). This file says how that power is used. It does not set any adopter's tax bases or rates. Each assembly chooses those, within the rules below.
 
-**Subcore scope:** This file applies to every tax, duty, levy, or compulsory charge that raises general revenue for a polity adopter, at every tier. A user fee that only pays for a service the payer chooses to use is governed by [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*) instead. A charge that raises more than the cost of the service it pays for is a tax and must meet this file. **Taxpayer** in this file means any sentient or institution that owes, pays, or collects a tax.
+**Subcore scope:** This file applies to every tax, duty, levy, or compulsory charge that raises general revenue for a polity adopter, at every tier. A user fee that only pays for a service the payer chooses to use is governed by [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*) instead. A charge that raises more than the cost of the service it pays for is a tax and must meet this file. **Taxpayer** in this file means any sentient or institution that owes, pays, or collects a tax.
 
 <a id="2-why-the-tax-rules-are-the-same-for-every-adopter"></a>
 
@@ -60,9 +60,9 @@ Each of these is a choice an assembly could make under pressure. Fixed tests, pr
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](definitions/apex_participation_leg.md#participation): taxes are set in the open by assemblies the community chooses, and every taxpayer can understand and contest what is asked of them;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): every tax and every tax break is enacted, recorded, costed, and answered for;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): collection is audited, enforcement is reviewable, and outcomes are measured and published;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): taxes are set in the open by assemblies the community chooses, and every taxpayer can understand and contest what is asked of them;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every tax and every tax break is enacted, recorded, costed, and answered for;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): collection is audited, enforcement is reviewable, and outcomes are measured and published;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): taxes never reach what sentients need to survive, and the cost of complying is kept low;
     - [Continuity](core_00.000_preamble.md#continuity): stable, adequate, broadly shared revenue keeps public institutions running;
@@ -90,7 +90,7 @@ Each of these is a choice an assembly could make under pressure. Fixed tests, pr
 
 *In plain terms: before an assembly enacts or keeps a tax, it must be able to say yes to each of these questions, in writing.*
 
-Every tax, and every change to a tax, must pass the tests in the subsections below. The assembly states in its [Act Record](definitions/governance_architecture.md#act-record) how the tax passes each one.
+Every tax, and every change to a tax, must pass the tests in the subsections below. The assembly states in its [Act Record](z_subcore_definitions/governance_architecture.md#act-record) how the tax passes each one.
 
 <a id="31-fair-and-open"></a>
 
@@ -167,7 +167,7 @@ First and second in priority are taxes on harm to the living world and other cos
   - **Risk to shared systems:** activity that puts shared systems at risk, such as excess borrowing by large financial institutions.
   - **Harmful products:** the share of a product's harm that falls on sentients other than the buyer.
   - **Discouraged activities:** activities that adults may lawfully choose but that the assembly decides to discourage, taxed under the discouragement rule of [§4.3 Taxes on Harm](#43-taxes-on-harm):
-    - **Gambling:** [games of chance](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance), betting, and [event-contract markets](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market) under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), taxed on what operators keep: the stakes they take minus the winnings they pay out.
+    - **Gambling:** [games of chance](z_subcore_definitions/markets_incentives_innovation.md#defa-s63-game-of-chance), betting, and [event-contract markets](z_subcore_definitions/markets_incentives_innovation.md#defa-s62-event-contract-market) under [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), taxed on what operators keep: the stakes they take minus the winnings they pay out.
     - **Intoxicants:** alcohol, tobacco and nicotine, cannabis, and other intoxicating substances that are lawful to sell, taxed by the quantity of the active substance, such as the alcohol or nicotine content, rather than by price.
 
 <a id="412-shared-gains-and-income"></a>
@@ -357,12 +357,12 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 
 Tax incentives are restricted to technologies and industries on the independent strategic-development list:
 
-- **The stewardship list:** a tax incentive may support only a technology or industry on the **strategic-development list** that the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) publishes with its stewardship guidance under [Subcore 7-C §6.2 Strategic-Development List](subcore_07.030_public_stewardship_office.md#62-strategic-development-list), drawing on its Long-Term Outlook. The office is independent of the assemblies that grant incentives, so no assembly can add an entry for those it wishes to favor. Each entry states:
+- **The stewardship list:** a tax incentive may support only a technology or industry on the **strategic-development list** that the [Subcore 7-C Public Stewardship Office](z_subcore_offices/subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) publishes with its stewardship guidance under [Subcore 7-C §6.2 Strategic-Development List](z_subcore_offices/subcore_07.030_public_stewardship_office.md#62-strategic-development-list), drawing on its Long-Term Outlook. The office is independent of the assemblies that grant incentives, so no assembly can add an entry for those it wishes to favor. Each entry states:
   - the technology or industry, defined so that any taxpayer can tell whether its activity qualifies;
   - why its development serves the [Flourishing](core_00.000_preamble.md#flourishing) or [Continuity](core_00.000_preamble.md#continuity) aim, such as clean energy, public-health capacity, supply of what the polity cannot safely do without, or research that markets underfund;
   - why markets will not develop it enough without help, and why a tax incentive serves better than a grant, a loan, a public purchase, or a rule; and
   - the measure of success and the date by which it should be met.
-- **Asking for an entry:** an assembly, or any sentient, may ask the office to add or withdraw an entry. The office decides, publishes its reasons, and may be asked to correct an error of fact or method under [Subcore 7-C §14 Records, Audit, and Challenge](subcore_07.030_public_stewardship_office.md#14-records-audit-and-challenge).
+- **Asking for an entry:** an assembly, or any sentient, may ask the office to add or withdraw an entry. The office decides, publishes its reasons, and may be asked to correct an error of fact or method under [Subcore 7-C §14 Records, Audit, and Challenge](z_subcore_offices/subcore_07.030_public_stewardship_office.md#14-records-audit-and-challenge).
 - **Not location alone:** drawing a business, its profits, or its headquarters to the polity, or keeping it from leaving, is never by itself a strategic purpose.
 - **Review and withdrawal:** the office reviews each entry in each Yearly Stewardship Report against its measure of success. Once an entry is withdrawn, no new incentive may rely on it, and an incentive that already relies on it ends at its own lapse under [§4.4 Tax Breaks Under Review](#44-tax-breaks-under-review) without renewal.
 
@@ -423,7 +423,7 @@ Permits shrink over time, expire without creating property claims, and never exc
 - **Fewer every year:** the number of permits never exceeds the limit, and falls every year until the total is within what living systems can recover from. After that it stays within it.
 - **Permits, not property:** a permit expires at the end of its stated period. The assembly may cut the number faster when the evidence calls for it, and owes holders no compensation for the cut.
 - **No loopholes:** paying for a reduction somewhere else (an offset) never takes the place of a permit, and no permit is borrowed from a later year.
-- **What it does not do:** a permit never makes lawful a harm that this Constitution or the assembly's rules forbid, and it does not reduce the holder's [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
+- **What it does not do:** a permit never makes lawful a harm that this Constitution or the assembly's rules forbid, and it does not reduce the holder's [Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
 
 <a id="473-fair-sale-and-use"></a>
 
@@ -456,9 +456,9 @@ A steep local surcharge prevents permit trading from concentrating harm in parti
 Measurement, public registries, enforcement, and risk monitoring backstop every permit market:
 
 - **One permit for each unit:** each unit released needs one permit, once, and a permit for one pressure never covers another. The assembly's rule says who must hold it, such as whoever first brings a fuel into the economy.
-- **Open register:** every sale, trade, holding, and use is in a public register. Releases are measured and independently checked, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits the register.
+- **Open register:** every sale, trade, holding, and use is in a public register. Releases are measured and independently checked, and the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits the register.
 - **Going over:** a release without a permit is not settled by paying for it. The holder gives up permits for the same amount from its next holding, and the violation is decided and remedied like any other.
-- **Backstop:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#45-environmental-stress) checks whether harm is still moving toward particular places or communities despite the concentration charge. Where it is, the assembly raises the charge, and narrows or stops the trading that causes it until the charge works.
+- **Backstop:** the [Subcore 7-E Public Risk Office](z_subcore_offices/subcore_07.050_public_risk_office.md#45-environmental-stress) checks whether harm is still moving toward particular places or communities despite the concentration charge. Where it is, the assembly raises the charge, and narrows or stops the trading that causes it until the charge works.
 
 <a id="48-how-taxes-are-lowered"></a>
 #### 4.8 How Taxes Are Lowered
@@ -472,7 +472,7 @@ When an assembly lowers taxes with the spare money of [Subcore 17-B §8.2 Its Ta
 
 Each group is lowered as far as is practicable before the next one is touched:
 
-1. **Standby steps:** any step of the standby tax schedule still on, highest-numbered first, once [Subcore 7-H §7.5 Switching On and Off](subcore_07.080_public_tax_office.md#75-switching-on-and-off) allows it to switch off.
+1. **Standby steps:** any step of the standby tax schedule still on, highest-numbered first, once [Subcore 7-H §7.5 Switching On and Off](z_subcore_offices/subcore_07.080_public_tax_office.md#75-switching-on-and-off) allows it to switch off.
 2. **The last group:** taxes on hiring, on trade, and on turnover.
 3. **The fourth group:** taxes on income and on consumption, with those who have less helped first. The tax-free allowance and the consumption offset are raised before any rate is lowered.
 
@@ -493,7 +493,7 @@ Every reduction under this subsection meets these terms:
   - **Essentials funded first:** every supply plan adopted under [Subcore 4-H §5.3 Money and Decisions](subcore_04.080_securing_essentials.md#53-money-and-decisions) is fully funded before it.
 - **For how long:**
   - **Temporary by default:** it is a credit with an end date, stated in the rule that enacts it. The end date is public for at least a full tax notice period, so that no one is surprised when the usual tax returns.
-  - **Lasting only if it can last:** a lasting reduction needs a certified forecast of a cyclically adjusted surplus that continues without the money it gives up. [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies it, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies it.
+  - **Lasting only if it can last:** a lasting reduction needs a certified forecast of a cyclically adjusted surplus that continues without the money it gives up. [Subcore 7-H Public Tax Office](z_subcore_offices/subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies it, and [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies it.
 - **Within the other limits:**
   - **The same for all:** it goes to every taxpayer in the same position, and is never a break for a few.
   - **The profits-tax floor:** it takes no business below the floor of [§4.5 The Profits Tax Floor](#45-the-profits-tax-floor).
@@ -527,7 +527,7 @@ Taxation requires an enacted general rule within the tier's matters and prospect
 
 - **Tax without a general rule:** levy a tax, or set or change a rate, base, or tax break, other than by the assembly's general rule.
   - An executive may not be given power to set rates.
-  - A standby tax schedule under [Subcore 7-H §7.4 The Standby Tax Schedule](subcore_07.080_public_tax_office.md#74-the-standby-tax-schedule) is a general rule, and the office that switches it on sets no rate; its notice may be served in advance, as [Subcore 7-H §7.3 Early Warning](subcore_07.080_public_tax_office.md#73-early-warning) provides.
+  - A standby tax schedule under [Subcore 7-H §7.4 The Standby Tax Schedule](z_subcore_offices/subcore_07.080_public_tax_office.md#74-the-standby-tax-schedule) is a general rule, and the office that switches it on sets no rate; its notice may be served in advance, as [Subcore 7-H §7.3 Early Warning](z_subcore_offices/subcore_07.080_public_tax_office.md#73-early-warning) provides.
 - **Tax outside its tier:** tax a matter outside the tier's published matters under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers).
 - **Tax in an emergency without a rule:** an emergency under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) does not unlock any power to tax.
 - **Tax backward:** impose a new tax, a higher rate, or a narrower tax break on income, transactions, or holdings from before the rule was enacted. A change that only lowers tax may apply backward.
@@ -540,7 +540,7 @@ Taxation may never undermine survival, protected rights, nondiscrimination, or p
 
 - **Tax away survival:** levy or collect tax in a way that leaves a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
 - **Tax a right:** tax voting, standing for office, petitioning, worship, speech, peaceful assembly, or bringing a case to a forum, or make any of them depend on having paid tax.
-- **Tax by identity:** set a tax, rate, or tax break by a characteristic protected under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), including [Substrate Class](definitions/sentience_and_personhood.md#substrate-class), or by viewpoint or political affiliation.
+- **Tax by identity:** set a tax, rate, or tax break by a characteristic protected under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), including [Substrate Class](z_subcore_definitions/sentience_and_personhood.md#substrate-class), or by viewpoint or political affiliation.
 - **Create a cliff past one hundred percent:** design taxes and benefit withdrawals so that earning one more unit leaves a sentient worse off than before.
 
 <a id="513-hiding-or-bending-the-system"></a>
@@ -601,7 +601,7 @@ Opaque renewals, rigid earmarks, and complex filing designs require written just
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article VI-D](core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*).
-- Read with: [CI-4.210 Public Revenue, Fees, Recurring Charges, and Billing Integrity](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity).
+- Read with: [CI-4.210 Public Revenue, Fees, Recurring Charges, and Billing Integrity](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity).
 
 </details>
 
@@ -732,7 +732,7 @@ Collection is limited by these rules:
 The work of taxation is split under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):
 
 - the assembly sets the rules;
-- the revenue office, which is the [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), assesses and collects;
+- the revenue office, which is the [Subcore 7-H Public Tax Office](z_subcore_offices/subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), assesses and collects;
 - a **taxpayer advocate**, independent of the revenue office, helps taxpayers with problems the office has not resolved and reports each year to the assembly on the most serious ones; and
 - appeals go to a forum under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), never to the official who made the assessment.
 

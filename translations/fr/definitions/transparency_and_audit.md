@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [enjeu matériel](../core_00_preamble.md#material-stake) via [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité).
 - Chapitre un basis: Chapitre un §8.2, §4, §12.1, §12.2 (see [boussole](../core_05__definitions_home.md#boussole-et-carte-des-définitions-du-chapitre-cinq) map).
-- Lire avec : Apply [Reddition de comptes](apex_accountability_leg.md#accountability), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), [Équité procédurale](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [Signalement protégé (alerte)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Risque](../../../core_05.040_band_continuity.md#risk), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), and Chapitres deux à quatre mechanics where matériellement impliqué.
+- Lire avec : Apply [Reddition de comptes](apex_accountability_leg.md#accountability), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Équité procédurale](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [Signalement protégé (alerte)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Risque](../../../core_05.040_band_continuity.md#risk), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), and Chapitres deux à quatre mechanics where matériellement impliqué.
 
 </details>
 
@@ -72,7 +72,7 @@ Voir **Invocation conjointe et satisfaction**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Composante de groupe : [Def.O1 Transparence, auditabilité et vérification](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- Lire avec : [Tétrade constitutionnelle](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [Reddition de comptes](apex_accountability_leg.md#accountability), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), [Transparence](transparency_and_audit.md#transparence), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Préservation de la preuve](transparency_and_audit.md#préservation-de-la-preuve), and [Contrainte de complétude de l’évaluation](transparency_and_audit.md#contrainte-de-complétude-de-lévaluation).
+- Lire avec : [Tétrade constitutionnelle](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [Reddition de comptes](apex_accountability_leg.md#accountability), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), [Transparence](transparency_and_audit.md#transparence), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Préservation de la preuve](transparency_and_audit.md#préservation-de-la-preuve), and [Contrainte de complétude de l’évaluation](transparency_and_audit.md#contrainte-de-complétude-de-lévaluation).
 - Lire avec : **Article XVI** (*Audit, Transparency, and Independent Verification*); [Certification d’alignement du système](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [core_02_definition_structure.md](../core_02_definition_structure.md) Chapitres deux à quatre.
 - Steward door (non-operative): This definition is the property layer of the audit stack. Binding next-step statement: [Operative steward statement (Article XVI)](../core_06_rights_part_c.md). Three-layer picture: [Article XVI](../../../core_06.010_rights_part_c.md#audit-three-layers).
 
@@ -96,7 +96,7 @@ Voir **Invocation conjointe et satisfaction**.
 - **Comment mesurer et évaluer**
   - **Mesure primaire :** [Famille de mesure Supervision](apex_oversight_leg.md#oversight-measurement-family) — *Les êtres sentients peuvent-ils voir, vérifier et s’appuyer sur ce que les systèmes représentent ?* Utilisez-la ici pour demander si outsiders can reconstruct and check what the system did across the material times, states, and contexts — including whether claimed compliance rests on real capability, not paper alone.
 
-    **Évaluation primaire :** It must work across relevant conditions and [Partie affectée](../../../definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [Contestabilité](../../../definitions/accountability_and_redress.md#contestability) and [Supervision](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [Risque](../../../core_05.040_band_continuity.md#risk), and désalignement constitutionnel across:
+    **Évaluation primaire :** It must work across relevant conditions and [Partie affectée](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability) and [Supervision](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [Risque](../../../core_05.040_band_continuity.md#risk), and désalignement constitutionnel across:
     - [Limites du système](../../../core_05.040_band_continuity.md#system-boundaries);
     - operating états ; and
     - [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées).
@@ -106,10 +106,10 @@ Voir **Invocation conjointe et satisfaction**.
       - paper controls;
       - emergency practice; or
       - unobservable claims.
-  - **Mesure secondaire :** [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Préservation de la preuve](transparency_and_audit.md#préservation-de-la-preuve), and [Contestabilité](../../../definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
+  - **Mesure secondaire :** [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Préservation de la preuve](transparency_and_audit.md#préservation-de-la-preuve), and [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
 
     **Évaluation secondaire :** When checking the primary answer:
-    - where stewardship relies on repeated comparable measures, audit paths should support reviewing variation over time and threshold-triggered follow-through when claimed ([§9.3 Développement institutionnel](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality)); and
+    - where stewardship relies on repeated comparable measures, audit paths should support reviewing variation over time and threshold-triggered follow-through when claimed ([§9.3 Développement institutionnel](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); and
     - confirm audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, and effects that matter — and is available for independent [Vérifiabilité](transparency_and_audit.md#vérifiabilité) and [Supervision](apex_oversight_leg.md#oversight-constitutional).
   - **Mesure tertiaire :** [Divergence d’indicateurs substituts](materiality_and_scrutiny.md#divergence-dindicateurs-substituts) — where sampling, metrics, or ceremonial review stands in for practical reconstruction.
 
@@ -141,7 +141,7 @@ Voir **Invocation conjointe et satisfaction**.
       - états ;
       - contexts; or
       - [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées);
-    - supremacy or compliance claims while suppressing [Contestabilité](../../../definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
+    - supremacy or compliance claims while suppressing [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
   - **Défaillance tertiaire :** audit sampling or "the metric looks fine" treated as decisive where [Divergence d’indicateurs substituts](materiality_and_scrutiny.md#divergence-dindicateurs-substituts) is reasonably observable.
 
 ---
@@ -157,7 +157,7 @@ Voir **Invocation conjointe et satisfaction**.
 
 - Composante de groupe : [Def.O1 Transparence, auditabilité et vérification](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - En aval : Oversight measurement family (*evaluation coverage as constitutional measurement*); [§3](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*SAC whole-system evaluation*); [§6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record*); [CS-5 — Design, testing, verification, and deployment](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*testing, stress, and regression coverage*).
-- Lire avec : [Auditabilité](transparency_and_audit.md#auditabilité), [Certification d’alignement du système](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Charte](../../../core_03.000_definitions_home.md#continuity-band), [Limites du système](../../../core_05.040_band_continuity.md#system-boundaries), [Intégrité de la limite du système](../../../core_05.040_band_continuity.md#system-boundary-integrity), [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées), [Création de systèmes](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), and [Création d’entreprises](../../../definitions/collective_choice_and_association.md#business-creation-constitutional).
+- Lire avec : [Auditabilité](transparency_and_audit.md#auditabilité), [Certification d’alignement du système](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Charte](../../../core_03.000_definitions_home.md#continuity-band), [Limites du système](../../../core_05.040_band_continuity.md#system-boundaries), [Intégrité de la limite du système](../../../core_05.040_band_continuity.md#system-boundary-integrity), [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées), [Création de systèmes](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), and [Création d’entreprises](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional).
 
 </details>
 
@@ -215,7 +215,7 @@ Voir **Invocation conjointe et satisfaction**.
 
 - En aval : Principes : [2.1. Contraintes non négociables : sécurité et vérité](../core_01_a_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth), [13. Processus de résolution des conflits constitutionnels] (../../core_01_b_interaction_interpretation.md#13-constitutional-collision-resolution-process) et [13.2.1 Préservation de l'intégrité épistémique] (../../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity), où les preuves matériellement pertinentes doivent rester disponibles pour la véracité, la sécurité, l'examen et la correction.
 - Composante de groupe : [Def.O1 Transparence, auditabilité et vérification](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- Lire avec : [Auditabilité](transparency_and_audit.md#auditabilité), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Transparence](transparency_and_audit.md#transparence), [Reddition de comptes](apex_accountability_leg.md#accountability), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), [Équité procédurale](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [Signalement protégé (alerte)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), and [Réparation et remédiation](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
+- Lire avec : [Auditabilité](transparency_and_audit.md#auditabilité), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Transparence](transparency_and_audit.md#transparence), [Reddition de comptes](apex_accountability_leg.md#accountability), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Équité procédurale](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [Signalement protégé (alerte)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), and [Réparation et remédiation](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
 
 </details>
 
@@ -267,7 +267,7 @@ Voir **Invocation conjointe et satisfaction**.
 
 - Composante de groupe : [Def.O1 Transparence, auditabilité et vérification](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - En aval : **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Type O baseline for Class A/B/C systems*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*typing and O/E/G relationship*); [§3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*Data Types and Handling Evaluation*); [§6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*Certification record*); [§6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*Transparency, auditability, and contestability*).
-- Lire avec : [Transparence](transparency_and_audit.md#transparence), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), [Auditabilité](transparency_and_audit.md#auditabilité), [Divulgation du risque](transparency_and_audit.md#divulgation-du-risque), [Charte](../../../core_03.000_definitions_home.md#continuity-band), [Limites du système](../../../core_05.040_band_continuity.md#system-boundaries), [Certification d’alignement du système](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Registre de certification du système](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [Registre de classification du système](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [Registre des types de données du système](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [Gouvernance mise à l’échelle de la classification](materiality_and_scrutiny.md#gouvernance-mise-à-léchelle-de-la-classification), and **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Types d’information et traitement** (**Type O**).
+- Lire avec : [Transparence](transparency_and_audit.md#transparence), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Auditabilité](transparency_and_audit.md#auditabilité), [Divulgation du risque](transparency_and_audit.md#divulgation-du-risque), [Charte](../../../core_03.000_definitions_home.md#continuity-band), [Limites du système](../../../core_05.040_band_continuity.md#system-boundaries), [Certification d’alignement du système](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Registre de certification du système](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [Registre de classification du système](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [Registre des types de données du système](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [Gouvernance mise à l’échelle de la classification](materiality_and_scrutiny.md#gouvernance-mise-à-léchelle-de-la-classification), and **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Types d’information et traitement** (**Type O**).
 
 </details>
 
@@ -314,9 +314,9 @@ Voir **Invocation conjointe et satisfaction**.
     **Évaluation primaire :** Compare published disclosure to certified scope from [Charte](../../../core_03.000_definitions_home.md#continuity-band), assigned class, and [Limites du système](../../../core_05.040_band_continuity.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)**, confirm:
     - a usable public view of the [Charte](../../../core_03.000_definitions_home.md#continuity-band), [Registre de classification du système](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [Registre des types de données du système](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), and [Registre de certification du système](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (or required contents) at public-baseline fidelity;
     - that purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance are each covered at baseline depth;
-    - that lawful substitutes still support meaningful accountability and [Contestabilité](../../../definitions/accountability_and_redress.md#contestability); and
+    - that lawful substitutes still support meaningful accountability and [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability); and
     - that free online availability holds where lawful publication infrastructure exists.
-  - **Mesure secondaire :** [Transparence](transparency_and_audit.md#transparence), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), [Auditabilité](transparency_and_audit.md#auditabilité), and [Divulgation du risque](transparency_and_audit.md#divulgation-du-risque) — co-measures that can defeat the floor even when some public artifacts exist.
+  - **Mesure secondaire :** [Transparence](transparency_and_audit.md#transparence), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), [Auditabilité](transparency_and_audit.md#auditabilité), and [Divulgation du risque](transparency_and_audit.md#divulgation-du-risque) — co-measures that can defeat the floor even when some public artifacts exist.
 
     **Évaluation secondaire :** En vérifiant la mesure primaire, look for:
     - thin summaries;
@@ -349,7 +349,7 @@ Voir **Invocation conjointe et satisfaction**.
 
 - Composante de groupe : [Def.O1 Transparence, auditabilité et vérification](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - En aval : Oversight measurement family (*disclosure and assurance as constitutional measurement*); Principes : [Tétrade constitutionnelle](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [§3.1 Sécurité](../core_01_a_values_principles.md#4-safety-harm-constraint); [§3.1](../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) (*SAC evaluation-and-disclosure bridge*); [§6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record — not a separate named risk-disclosure record*).
-- Lire avec : [Évaluation du risque](../../../core_05.040_band_continuity.md#risk-evaluation), [Risque](../../../core_05.040_band_continuity.md#risk), [Transparence](transparency_and_audit.md#transparence), [Divulgation de base de supervision publique](transparency_and_audit.md#divulgation-de-base-de-supervision-publique), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), and [Certification d’alignement du système](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
+- Lire avec : [Évaluation du risque](../../../core_05.040_band_continuity.md#risk-evaluation), [Risque](../../../core_05.040_band_continuity.md#risk), [Transparence](transparency_and_audit.md#transparence), [Divulgation de base de supervision publique](transparency_and_audit.md#divulgation-de-base-de-supervision-publique), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), and [Certification d’alignement du système](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 
 </details>
 
@@ -371,7 +371,7 @@ Voir **Invocation conjointe et satisfaction**.
   - **Mesure primaire :** [Famille de mesure Supervision](apex_oversight_leg.md#oversight-measurement-family) — *Les êtres sentients peuvent-ils voir, vérifier et s’appuyer sur ce que les systèmes représentent ?* Utilisez-la ici pour demander si evaluated systemic risk actually reaches the sentients who need it — not only whether an evaluation exists somewhere.
 
     **Évaluation primaire :** Ask whether disclosure is timely, decision-relevant, and sized to enjeu matériel under [Transparence](transparency_and_audit.md#transparence). Read with [Évaluation du risque](../../../core_05.040_band_continuity.md#risk-evaluation) — disclosure without evaluation, or evaluation without disclosure, both fail.
-  - **Mesure secondaire :** [Évaluation du risque](../../../core_05.040_band_continuity.md#risk-evaluation), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), and [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique) — other checks that can show disclosure failed even when some risk wording is on file.
+  - **Mesure secondaire :** [Évaluation du risque](../../../core_05.040_band_continuity.md#risk-evaluation), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), and [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique) — other checks that can show disclosure failed even when some risk wording is on file.
 
     **Évaluation secondaire :** En vérifiant la mesure primaire, look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from actually understanding it in time.
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@ Voir **Invocation conjointe et satisfaction**.
 
 - Composante de groupe : [Def.O1 Transparence, auditabilité et vérification](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - En aval : principes : [Tétrade constitutionnelle](../core_00_preamble.md#constitutional-tetrad) — **supervision** jambe ; [Chapitre un §16 administration responsable en profondeur] (../../core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16), [13.2.1 Préservation de l'intégrité épistémique] (../../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity).
-- Lire avec : [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), [Auditabilité](transparency_and_audit.md#auditabilité), [Divulgation de base de supervision publique](transparency_and_audit.md#divulgation-de-base-de-supervision-publique), [Divulgation du risque](transparency_and_audit.md#divulgation-du-risque), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), and **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Types d’information et traitement** (**Type O** — open public oversight baseline disclosure data).
+- Lire avec : [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Auditabilité](transparency_and_audit.md#auditabilité), [Divulgation de base de supervision publique](transparency_and_audit.md#divulgation-de-base-de-supervision-publique), [Divulgation du risque](transparency_and_audit.md#divulgation-du-risque), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), and **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Types d’information et traitement** (**Type O** — open public oversight baseline disclosure data).
 
 </details>
 
@@ -405,7 +405,7 @@ Voir **Invocation conjointe et satisfaction**.
 - **Ce que c’est**
   - **Dans la portée :** Giving affected sentients enough information about how a system behaves outwardly — its limits, uncertainties, and what depends on it — that they can understand what it does and what risks it creates. Legitimate safety and security limits still apply, consistent with [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique) and [6.2 Contraintes de divulgation épistémique](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints).
     - If a material system, institution, forum process, or similar governed domain can lawfully publish online, its baseline transparency disclosure must be free to the public at the access level its class requires — not behind a paywall or available only to insiders — wherever [Divulgation de base de supervision publique](transparency_and_audit.md#divulgation-de-base-de-supervision-publique) applies.
-    - If publishing the raw material would break lawful protections, the owner must still publish the strongest public substitute reasonably possible online, without gutting accountability or [Contestabilité](../../../definitions/accountability_and_redress.md#contestability) — for example:
+    - If publishing the raw material would break lawful protections, the owner must still publish the strongest public substitute reasonably possible online, without gutting accountability or [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — for example:
       - aggregation;
       - de-identification;
       - summary disclosure;
@@ -440,7 +440,7 @@ Voir **Invocation conjointe et satisfaction**.
   - **Défaillance primaire :**
     - a data dump, mountain of documents, paywall, or insider-only access with no real decision-relevant clarity about function and risk for affected sentients; or
     - material omissions or disclosures that foreseeably block informed participation or [Supervision](apex_oversight_leg.md#oversight-constitutional) where required.
-  - **Défaillance secondaire :** safety- or security-framed limits that defeat materially required clarity without satisfying [Nécessité](../../../definitions/harm_and_proportionality.md#necessity) and [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality).
+  - **Défaillance secondaire :** safety- or security-framed limits that defeat materially required clarity without satisfying [Nécessité](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
   - **Défaillance tertiaire :** disclosure volume or formatting treated as decisive where [Divergence d’indicateurs substituts](materiality_and_scrutiny.md#divergence-dindicateurs-substituts) is reasonably observable.
 
 ---
@@ -463,7 +463,7 @@ Voir **Invocation conjointe et satisfaction**.
 
 - Composante de groupe : [Def.O1 Transparence, auditabilité et vérification](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Étage propriétaire : [Article XVI-C](../core_06_rights_part_c.md#article-xvi-c-verification-accessibility) (*Vérification Accessibilité*) pour un accès pratique à la vérification.
-- Lire avec : [Auditabilité](transparency_and_audit.md#auditabilité), [Transparence](transparency_and_audit.md#transparence), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality), [Faisabilité](../../../definitions/harm_and_proportionality.md#feasibility), [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), and [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées).
+- Lire avec : [Auditabilité](transparency_and_audit.md#auditabilité), [Transparence](transparency_and_audit.md#transparence), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [Faisabilité](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), and [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées).
 
 </details>
 
@@ -474,9 +474,9 @@ Voir **Invocation conjointe et satisfaction**.
 - **Ce que c’est**
   - **Dans la portée :** Whether system behavior, outputs, and effects can be externally detected, measured, and independently validated for [Auditabilité](transparency_and_audit.md#auditabilité). Constitutive conditions:
     - external detectability before independent validation counts;
-    - practical access ([Article XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Faisabilité](../../../definitions/harm_and_proportionality.md#feasibility));
+    - practical access ([Article XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Faisabilité](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - independence from operator self-assertion;
-    - proportionate burden under [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality) and [Impact matériel](materiality_and_scrutiny.md#impact-matériel); and
+    - proportionate burden under [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [Impact matériel](materiality_and_scrutiny.md#impact-matériel); and
     - reliability under ordinary stress, misuse, and [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées).
   - **Hors portée :**
     - internal telemetry or operator-facing instrumentation alone; or
@@ -499,11 +499,11 @@ Voir **Invocation conjointe et satisfaction**.
   - **Mesure secondaire :** [Famille de mesure Supervision](apex_oversight_leg.md#oversight-measurement-family) — *Les êtres sentients peuvent-ils voir, vérifier et s’appuyer sur ce que les systèmes représentent ?* Utilisez-la ici pour demander si observed behavior can be independently validated by reproducible methods in practice.
 
     **Évaluation secondaire :** Confirm independent validation by methods that:
-    - affected and appropriately authorized parties can actually perform ([Article XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Faisabilité](../../../definitions/harm_and_proportionality.md#feasibility));
+    - affected and appropriately authorized parties can actually perform ([Article XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Faisabilité](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - rest on externally detectable evidence — not internal claims or inferred intent;
-    - are sized to system impact under [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality) and [Impact matériel](materiality_and_scrutiny.md#impact-matériel); and
+    - are sized to system impact under [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [Impact matériel](materiality_and_scrutiny.md#impact-matériel); and
     - remain reliable under ordinary stress, misuse, and [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées).
-  - **Mesure tertiaire :** [Auditabilité](transparency_and_audit.md#auditabilité), [Impact matériel](materiality_and_scrutiny.md#impact-matériel), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), and [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle) — co-measures that can defeat verification even when methods are nominally documented.
+  - **Mesure tertiaire :** [Auditabilité](transparency_and_audit.md#auditabilité), [Impact matériel](materiality_and_scrutiny.md#impact-matériel), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), and [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle) — co-measures that can defeat verification even when methods are nominally documented.
 
     **Évaluation tertiaire :** When checking the primary and secondary answers, spot verification that fails any constitutive condition above even when a channel exists on paper.
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@ Voir **Invocation conjointe et satisfaction**.
 <a id="verifiability-c"></a>
 - **Ce qui doit tenir**
   - **Défaillance primaire :**
-    - insufficient external detectability that defeats [Auditabilité](transparency_and_audit.md#auditabilité), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), or independent validation;
+    - insufficient external detectability that defeats [Auditabilité](transparency_and_audit.md#auditabilité), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), or independent validation;
     - unverifiable claims under [Auditabilité](transparency_and_audit.md#auditabilité), [Transparence](transparency_and_audit.md#transparence), or [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle); or
     - operator self-assertion used as proof of externally detectable, independently validated behavior.
   - **Défaillance secondaire :**
@@ -525,4 +525,4 @@ Voir **Invocation conjointe et satisfaction**.
     - verification whose burden is excessive for low impact, or token for high impact;
     - verification that an independent qualified reviewer cannot reproduce with the required evidence and access; or
     - verification that becomes unreliable under [Raisonnablement prévisible](truth_and_publication.md#raisonnablement-prévisible) operating, degraded, scaled, or adversarial conditions.
-  - **Défaillance tertiaire :** a verification channel that exists on paper while [Contestabilité](../../../definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.
+  - **Défaillance tertiaire :** a verification channel that exists on paper while [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.

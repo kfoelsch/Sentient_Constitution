@@ -11,12 +11,12 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris: `definitio
   - [Subcore 4-B §5 Kapan Pemicu Menjadi Pelanggaran](../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*Integritas konflik, antipenguasaan, dan antikorupsi*); dan
   - **CJS-3.110 §6** (*operasi penjaminan integritas dan ketahanan*).
-- Komponen klaster: [Arsitektur Tata Kelola, Desentralisasi, dan Konsentrasi](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Komponen klaster: [Arsitektur Tata Kelola, Desentralisasi, dan Konsentrasi](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Baca bersama:
-  - [Pihak Berkepentingan](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Independensi](../../../../definitions/governance_architecture.md#independence),
-  - [Penguasaan Sistem](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture), dan
-  - [Antipenguasaan](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [Pihak Berkepentingan](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Independensi](../../../../z_subcore_definitions/governance_architecture.md#independence),
+  - [Penguasaan Sistem](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture), dan
+  - [Antipenguasaan](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture).
 - Lapisan: berlaku dalam [Lapisan Kontrak Konstitusional (CCL) dan Partisipasi Sistem Pemangku Kepentingan (SSP)](../../../../core_00.000_preamble.md#32-governance-layers), sesuai Preambule §3.2.
 </details>
 
@@ -29,11 +29,11 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris: `definitio
     - **Bukan pembelaan:** Pemicu bukan temuan pelanggaran terverifikasi atau penetapan pelanggaran.
   - **Di luar cakupan:** Pemicu bukan temuan pelanggaran terverifikasi, Catatan Tetap pelanggaran, atau penetapan pelanggaran anti-konstitusional. Ketidaksetujuan terhadap keputusan, keluhan tanpa dasar yang dinyatakan, atau banyaknya keluhan bukan pemicu dengan sendirinya.
   - **Bergantung pada:**
-    - [Pihak Berkepentingan](../../../../definitions/governance_architecture.md#defa-s46-interested-party)
-    - [Independensi](../../../../definitions/governance_architecture.md#independence)
+    - [Pihak Berkepentingan](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)
+    - [Independensi](../../../../z_subcore_definitions/governance_architecture.md#independence)
 <a id="integrity-trigger-a"></a>
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) dan [keluarga pengukuran pengawasan](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — digunakan bersama untuk menguji apakah pemicu dikenali, dicatat, dan diselidiki oleh pihak independen.
+  - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) dan [keluarga pengukuran pengawasan](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — digunakan bersama untuk menguji apakah pemicu dikenali, dicatat, dan diselidiki oleh pihak independen.
     **Penilaian utama:** Nilai apakah:
     1. laporan atau tanda dimasukkan ke kategori yang tepat dan dasar yang dinyatakan dicatat;
     2. hal itu diselidiki oleh pihak yang independen dari pihak yang terkait, atau oleh Forum Integritas; dan

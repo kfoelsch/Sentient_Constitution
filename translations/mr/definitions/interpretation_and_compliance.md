@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -13,7 +13,7 @@
 
 - वरून: [अध्याय दोन §1 — उद्दिष्ट आणि भूमिका](../core_02_definition_structure.md#1-उददषट-आण-भमक); [अध्याय दोन §2 व्याख्या-सचोटी अपेक्षा](../core_02_definition_structure.md#2-वयखय-सचट-अपकष); [अध्याय तीन §2 — प्रेक्षणीय प्रणाली वर्तनातून अनुपालन-भंग](../core_03_definition_integrity.md#2-परकषणय-परणल-वरतनतन-अनपलन-भग).
 - पुढे: [अध्याय चार §§1 आणि 4 — एकमेव अंमलबजावणी आणि भार वाटप; अनुपालन पुरावा मानक](../core_04_burden_traceability_verification.md#1-एकमव-अमलबजवण-आण-भर-वटप); [अध्याय आठ — योगदान, उल्लंघन आणि प्रस्थिति नमुना](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [अनुपालन-भंग निष्कर्ष प्रोफाइल](../../../core_05.035_band_accountability.md#non-compliance-finding-profile).
-- सोबत वाचा: [अध्याय एक §11.3 विसंरेखन पकडणे](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) आणि [§11.4 विसंरेखन सुधार आणि ताबा प्रतिक्रिया](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **संवैधानिक विसंरेखन** उत्तरदायी व्यवस्थापन आणि प्रोत्साहन विचलन आहे; ते **अनुपालन-भंग** साठी पर्यायी लेबल नाही; [अवशिष्ट धोका / विसंरेखन](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — शमनानंतरचा सीमाबद्ध अवशिष्ट धोका; [प्रणाली-संरेखन प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — अध्याय साततील प्रमाणन पूल, सामान्य अनुपालन-भंग निकाल नाही.
+- सोबत वाचा: [अध्याय एक §11.3 विसंरेखन पकडणे](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) आणि [§11.4 विसंरेखन सुधार आणि ताबा प्रतिक्रिया](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **संवैधानिक विसंरेखन** उत्तरदायी व्यवस्थापन आणि प्रोत्साहन विचलन आहे; ते **अनुपालन-भंग** साठी पर्यायी लेबल नाही; [अवशिष्ट धोका / विसंरेखन](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — शमनानंतरचा सीमाबद्ध अवशिष्ट धोका; [प्रणाली-संरेखन प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — अध्याय साततील प्रमाणन पूल, सामान्य अनुपालन-भंग निकाल नाही.
 
 </details>
 
@@ -30,7 +30,7 @@
     जी टाळाटाळ वर्तन व्याख्येचा पूर्ण अर्थ, मूल्यमापन, किंवा खऱ्या-जगातील अपेक्षा आकुंचित करते, ते [अध्याय तीन](../core_03_definition_integrity.md#अधयय-तन-वयखय-सचट-टळटळ-आण-अनपलन-भग) खाली अनुपालन-भंग मोजते. एका पान-व्याख्येबाहेरील संवैधानिक कर्तव्यांना तीच शिस्त लागू होते जिथे अध्याय दोन ते चार अर्थनिर्णय, पुरावा आणि माग-काढता येणे शासित करतात.
   - **व्याप्तीबाहेर:**
     - उत्तरदायी व्यवस्थापन आणि प्रोत्साहन स्तरावरील **संवैधानिक विसंरेखन** (अध्याय एक §11);
-    - शमनानंतरची सीमाबद्ध धोका-अवस्था म्हणून [अवशिष्ट धोका / विसंरेखन](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
+    - शमनानंतरची सीमाबद्ध धोका-अवस्था म्हणून [अवशिष्ट धोका / विसंरेखन](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
     - अध्याय सातखालील प्रणाली-संरेखन प्रमाणन स्थिती; आणि
     - अध्याय आठ उल्लंघन-अक्ष स्लॉट लेबले (ती सत्यापित निष्कर्ष वर्गीकृत करतात आणि व्याख्या पूर्ण झाली का ते पुन्हा व्याख्या करत नाहीत).
 <a id="non-compliance-a"></a>

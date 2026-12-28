@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Sumber hilir: [2.1 Batas tak dapat ditawar: keselamatan dan kebenaran](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 Evaluasi sertifikasi seluruh sistem](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 Evaluasi batas hak dan ranah](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — ketika laporan menyediakan bukti keselamatan, kebenaran, akuntabilitas, atau risiko material.
-- Komponen kelompok: [Pelaporan Terlindungi dan Antipembalasan](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- Komponen kelompok: [Pelaporan Terlindungi dan Antipembalasan](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - Baca bersama:
-  - [Akuntabilitas](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Kemungkinan Menggugat](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Kemampuan Diaudit](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Pelestarian bukti](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Transparansi](../../../../definitions/transparency_and_audit.md#defo17-transparency),
-  - [Pemulihan dan perbaikan](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [Pembalasan atas Pelaporan Terlindungi dan Gangguan Akses](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [Akuntabilitas](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Kemungkinan Menggugat](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Kemampuan Diaudit](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Pelestarian bukti](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [Transparansi](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
+  - [Pemulihan dan perbaikan](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Pembalasan atas Pelaporan Terlindungi dan Gangguan Akses](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **Di luar cakupan:** Umpan balik tempat kerja biasa, kotak saran, atau keluhan pribadi yang tidak menuntut perlindungan pelaporan konstitusional.
 <a id="protected-reporting-whistleblowing-a"></a>
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — Memeriksa apakah makhluk berperasaan dapat melaporkan kekhawatiran serius dengan aman dan apakah laporan diterima, disimpan, dan ditinjau.
+  - **Ukuran utama:** [Keluarga pengukuran akuntabilitas](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — Memeriksa apakah makhluk berperasaan dapat melaporkan kekhawatiran serius dengan aman dan apakah laporan diterima, disimpan, dan ditinjau.
 
-    **Penilaian utama:** Lihat fungsi laporan, bukan hanya namanya. Ini mencakup penerusan internal, pelaporan eksternal lewat jalur pengawasan atau forum yang sah, pelestarian bukti, dan partisipasi iktikad baik dalam audit atau peninjauan. [Pelestarian bukti](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **Ukuran sekunder:** [Akuntabilitas](../../../../definitions/apex_accountability_leg.md#accountability), [Kemungkinan Menggugat](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [Pelestarian bukti](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation), [Kemampuan Diaudit](../../../../definitions/transparency_and_audit.md#defo11-auditability) — Ukuran pendamping yang dapat menggagalkan pelaporan meski saluran formal tersedia.
+    **Penilaian utama:** Lihat fungsi laporan, bukan hanya namanya. Ini mencakup penerusan internal, pelaporan eksternal lewat jalur pengawasan atau forum yang sah, pelestarian bukti, dan partisipasi iktikad baik dalam audit atau peninjauan. [Pelestarian bukti](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
+  - **Ukuran sekunder:** [Akuntabilitas](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [Kemungkinan Menggugat](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Pelestarian bukti](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [Kemampuan Diaudit](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — Ukuran pendamping yang dapat menggagalkan pelaporan meski saluran formal tersedia.
 
     **Penilaian sekunder:** Pelapor tidak perlu merumuskan persoalan hukum secara sempurna. Perlindungan berlaku jika ada dasar wajar dan saluran sesuai keadaan.
 <a id="protected-reporting-whistleblowing-c"></a>

@@ -22,11 +22,11 @@
   - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect, restoration, and enforcement realism*);
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*);
-  - [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
+  - [CI-18.210](z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 - Read with:
-  - [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*Inspectable, attributable action*) for the minimum inspectable-action set that the [§4.4.3 Duty to Resist](#443-duty-to-resist) refusal log uses;
+  - [CS-19.305 §10 inspectable attributable action](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*Inspectable, attributable action*) for the minimum inspectable-action set that the [§4.4.3 Duty to Resist](#443-duty-to-resist) refusal log uses;
   - steward pointer (process support; cannot narrow this chapter): [`implementation/STEWARD_ENTRY_DOORS.md#shared-refusal-and-logging`](implementation/STEWARD_ENTRY_DOORS.md#shared-refusal-and-logging).
-- Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §9 Watershed steward negligence](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) and [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+- Worked examples (they add no rule): [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §9 Watershed steward negligence](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) and [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 
 <br>
@@ -70,8 +70,8 @@ Punishment alone leaves the harmed sentient unrepaired and the cause in place. T
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): whoever caused verified harm must repair it;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): repair and prevention come first, before the harm spreads;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): whoever caused verified harm must repair it;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): repair and prevention come first, before the harm spreads;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): those harmed are made whole where possible;
     - [Continuity](core_00.000_preamble.md#continuity): stopping harm from recurring protects shared systems;
@@ -182,7 +182,7 @@ Nothing else stands in for either output:
 - **Remedy side:** Imprisonment, standing locks, role exclusion, publication, apology, dissolving an institution, supervised operation, clawback from wrongdoers, or striking an unlawful decision or effect does not by itself count as remedy. It counts only when the Standing Record shows the measure actually repairs, compensates, restores, prevents recurrence, or supplies a proportionate substitute safeguard for the relevant harm. Public acknowledgment or apology is governed by [§3.3 Voluntary Public Accountability Expression](#33-voluntary-public-accountability-expression).
 - **Correction side:** Imprisonment, standing locks, role exclusion, or publication does not by itself count as correction. It counts only when the Standing Record shows it addresses the cause or stops continuation.
 
-No remedy, correction, or restriction may itself inflict suffering as an end or add gratuitous or degrading suffering. This holds in every case and applies in full where the violation record carries verified [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty) conduct character.
+No remedy, correction, or restriction may itself inflict suffering as an end or add gratuitous or degrading suffering. This holds in every case and applies in full where the violation record carries verified [Cruelty](z_subcore_definitions/harm_and_proportionality.md#defa13-cruelty) conduct character.
 
 <a id="32-prevention--general-standing-locks"></a>
 #### 3.2 Prevention — General Standing Locks
@@ -210,7 +210,7 @@ A **standing lock** is a prevention and risk-reduction measure. It blocks or lim
 - credit pathways, meaning credit for contribution (who is recognized as having done the work), which is not money or lending;
 - oversight pathways;
 - recognition pathways;
-- influence pathways, as [Influence Pathway](definitions/standing.md#defa36-influence-pathway) defines them;
+- influence pathways, as [Influence Pathway](z_subcore_definitions/standing.md#defa36-influence-pathway) defines them;
 - **governance-voting** pathways;
 - **stakeholder-participation** pathways;
 - care and stewardship pathways, as [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock) sets them out;
@@ -232,7 +232,7 @@ Detention, imprisonment, and other liberty restrictions are not standing locks (
 The two named gated pathways are distinct:
 
 - **governance-voting** covers participation in governance voting and comparable legitimacy-mechanism binding collective choice under [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility), including **Foundational Constitutional Choice**. It does **not** include stake-weighted voice inside an already-authorized system, institution, or bounded decision domain.
-- **stakeholder-participation** covers stake-weighted vote, binding stakeholder choice, and comparable Stakeholder System Participation pathways under [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) and [Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice). It does **not** erase [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) status itself, and it does **not** substitute for a **governance-voting** lock.
+- **stakeholder-participation** covers stake-weighted vote, binding stakeholder choice, and comparable Stakeholder System Participation pathways under [Stakeholder Weight](z_subcore_definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) and [Binding Stakeholder Choice](z_subcore_definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice). It does **not** erase [Stakeholder](z_subcore_definitions/collective_choice_and_association.md#defp-s61-stakeholder) status itself, and it does **not** substitute for a **governance-voting** lock.
 
 <a id="323-special-locks-for-particular-findings"></a>
 ##### 3.2.3 Special Locks for Particular Findings
@@ -352,7 +352,7 @@ A general standing lock under [§3.2 Prevention — General Standing Locks](#32-
   - the funding source; and
   - the start date.
 - **Not required:** completion of remedy. An opened remedy record is required.
-- **Not covered:** interim protective measures under [Chapter Sixteen §4 Interim Protection](core_16.000_forum_families_escalation_timeliness_support.md#interim-protection), including an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold), which needs no open remedy record because it is not a lock.
+- **Not covered:** interim protective measures under [Chapter Sixteen §4 Interim Protection](core_16.000_forum_families_escalation_timeliness_support.md#interim-protection), including an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold), which needs no open remedy record because it is not a lock.
 - <a id="341-special-locks-urgency-bridge"></a>**Special locks:** this precondition applies to the special locks under [§4.5 Special Locks](#45-special-locks) as well. Where waiting for the remedy record would risk serious harm, a special lock may attach first, but the remedy record for the same verified violation finding must be open within the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review)). If it is not, the lock is defective under the next provision. The attaching decision records the harm that could not wait.
 - **A defective lock:** a lock attached without an opened remedy record is defective and must be corrected or narrowed to interim protective scope on the [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier window.
 
@@ -393,9 +393,9 @@ Filings verified as contest-pathway flooding under [Subcore 14-A §4.2 Flooding 
 
 *In plain terms: a widening gap between locks issued and remedies delivered is a warning sign, not neutral data.*
 
-The ratio of locks issued to remedies commenced and restorations decided is a constitutional performance indicator under the [Constitutional Performance measurement family](definitions/apex_constitutional_performance.md#measuring-constitutional-performance). A ratio that widens over successive periods is evidence of:
+The ratio of locks issued to remedies commenced and restorations decided is a constitutional performance indicator under the [Constitutional Performance measurement family](z_subcore_definitions/apex_constitutional_performance.md#measuring-constitutional-performance). A ratio that widens over successive periods is evidence of:
 
-- [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) on the violation side; and
+- [Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) on the violation side; and
 - a [§5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) paper-pathway failure on the remedy side.
 
 The ratio is not a neutral operations metric.
@@ -481,7 +481,7 @@ A lock attaches as follows:
   - recurrence;
   - negligence;
   - duty;
-  - [duty to resist](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); or
+  - [duty to resist](z_subcore_definitions/capture_and_resistance.md#defa-i2-duty-to-resist); or
   - evasion.
 - **What character may do:**
   - It may shape scope, scrutiny, safeguards, and review, but only when that character is separately verified.
@@ -727,8 +727,8 @@ This rule fills the attachment fields as follows:
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **Adoption Transition exception:** During approved Adoption Transition phases under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*), read with [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the reporting duty and the forfeiture and retention rules for misaligned rewards do **not** apply to rewards flowing through shared systems solely because those systems are **not yet alignment-certified** or are **not yet fully aligned**, provided:
-  - operation stays within a **documented Adoption Transition plan** and published [Adoption Transition gate criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*);
-  - the system is proceeding toward [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) on a published cadence, including **conditional** or **deferred certification** where Chapter Eight (*System Alignment Certification*) allows; and
+  - operation stays within a **documented Adoption Transition plan** and published [Adoption Transition gate criteria](z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*);
+  - the system is proceeding toward [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) on a published cadence, including **conditional** or **deferred certification** where Chapter Eight (*System Alignment Certification*) allows; and
   - operators and beneficiaries are not **knowingly concealing** misalignment, operating outside approved Adoption Transition scope, or using Adoption Transition status to evade certification, correction, or protected reporting.
 
   The exception does **not** apply where any of the following is present:
@@ -824,7 +824,7 @@ This rule fills the attachment fields as follows:
 
 **What the lock closes, and when:**
 
-- **Gated pathway:** the [Influence Pathway](definitions/standing.md#defa36-influence-pathway), closed in one of two forms:
+- **Gated pathway:** the [Influence Pathway](z_subcore_definitions/standing.md#defa36-influence-pathway), closed in one of two forms:
   - **On-record-only lock**, the default: closes every route except the matter's open Forum Case Record and contact that is recorded and disclosed under [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*). It bars private channels, access seats, benefit exchange, manufactured support, and pressure.
   - **No-contact lock:** also closes recorded contact with the bodies, office-holders, or systems it names. The sentient can still file on the matter's open Forum Case Record, and the protections in [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict) stay in place.
 - **Finding:** a verified violation finding in which the sentient's use of an influence route was part of the violation.
@@ -851,7 +851,7 @@ A capacity lock closes a capacity that the sentient used to carry out a verified
 **When a capacity lock attaches:**
 
 - **Finding:** a verified violation finding in which the sentient's use of the named capacity was part of the violation. Having a capacity, or being able to use it, is never a finding ([§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to)).
-- **Same terms on every substrate:** each lock is defined by the capacity and applies in the same way to every sentient able to exercise it. No capacity lock attaches because of [Substrate Class](definitions/sentience_and_personhood.md#substrate-class), derivation, or origin, as **Article VI-C** (*Nondiscrimination*) requires.
+- **Same terms on every substrate:** each lock is defined by the capacity and applies in the same way to every sentient able to exercise it. No capacity lock attaches because of [Substrate Class](z_subcore_definitions/sentience_and_personhood.md#substrate-class), derivation, or origin, as **Article VI-C** (*Nondiscrimination*) requires.
 - <a id="body-and-mind-limit"></a>**Body-and-mind limit:** a capacity lock is enforced only by denying or conditioning outside means: facilities, services, tools, access, resources, roles, and authorizations. It never authorizes:
   - intruding into a sentient's body or mind;
   - deleting, overwriting, or altering memory, values, or other state-bearing components; or
@@ -912,9 +912,9 @@ This rule fills the attachment fields as follows:
   - gaslighting of named sentients: dishonest statements meant to make them doubt their own memory, perception, or judgment, or to damage their trust;
   - threats or calls for force against named sentients, bodies, or places;
   - a named false claim the sentient knowingly spread to defraud, to falsify a custody or verification record, or to flood the info-sphere.
-- **Finding:** a verified violation finding in which the sentient's own expression was the means of the harm, under [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty), [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) (gaslighting among its forms), [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm), or another Chapter Three (*Foundational Definitions*) definition the violation rests on. Expression that is only offensive, disturbing, critical, unpopular, or [hard content](definitions/agency_consent_expression.md#defp43-hard-content) is never a finding.
+- **Finding:** a verified violation finding in which the sentient's own expression was the means of the harm, under [Harassment and Bullying](z_subcore_definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), [Cruelty](z_subcore_definitions/harm_and_proportionality.md#defa13-cruelty), [Coercion and Manipulation](z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) (gaslighting among its forms), [Psychological Harm](z_subcore_definitions/harm_and_proportionality.md#defa17-psychological-harm), or another Chapter Three (*Foundational Definitions*) definition the violation rests on. Expression that is only offensive, disturbing, critical, unpopular, or [hard content](z_subcore_definitions/agency_consent_expression.md#defp43-hard-content) is never a finding.
 - **Choosing the form:**
-  - The lock is a limit based on what is said, so it must pass [highest scrutiny](definitions/materiality_and_scrutiny.md#highest-scrutiny) under **Article XI-B** (*Ordinary Expression*). The verified violation finding is the evidence that review needs.
+  - The lock is a limit based on what is said, so it must pass [highest scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#highest-scrutiny) under **Article XI-B** (*Ordinary Expression*). The verified violation finding is the evidence that review needs.
   - It is drawn as narrowly as the conduct allows: a no-contact bar toward the sentients harmed comes before any limit on what the sentient may say to others.
   - Where an influence-pathway lock or a reach or scale lock ([§4.4.6 Influence-Pathway Locks](#446-influence-pathway-locks); [§4.4.7 Capacity Locks](#447-capacity-locks)) can contain the risk, that lock is used instead ([§4.2 Proportionality and Calibration](#42-proportionality-and-calibration)).
 
@@ -959,7 +959,7 @@ These ten are the only special locks. The following fact families do not create 
 - obstruction of accountability, apart from the forum-integrity and required-recusal trigger in [§4.5.1 Forum-Service Standing Lock](#451-forum-service-standing-lock); and
 - verified cruelty character, apart from the trigger in [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock).
 
-For each of them, ordinary gated-pathway locks under [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks) proceed from the fixed violation record at any slot, whether or not an ACMD later attaches. Chapter Fourteen separately decides the ACMD criteria for these, for example under [Subcore 14-A — §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms), [Subcore 14-A — §4.2 Flooding the Zone and Contest-Pathway Denial](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial), [Subcore 14-A — §4.3 Info-Sphere Zone Flooding](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding), [Subcore 14-A — §7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct), and [Subcore 14-A — §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction). Only a final ACMD triggers the [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock). Verified obstruction *conduct* is different from [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways) as a structural condition.
+For each of them, ordinary gated-pathway locks under [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks) proceed from the fixed violation record at any slot, whether or not an ACMD later attaches. Chapter Fourteen separately decides the ACMD criteria for these, for example under [Subcore 14-A — §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms), [Subcore 14-A — §4.2 Flooding the Zone and Contest-Pathway Denial](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial), [Subcore 14-A — §4.3 Info-Sphere Zone Flooding](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding), [Subcore 14-A — §7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct), and [Subcore 14-A — §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction). Only a final ACMD triggers the [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock). Verified obstruction *conduct* is different from [Capture of Resolution Pathways](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) as a structural condition.
 
 This subsection has ten locks:
 
@@ -994,7 +994,7 @@ The full terms are in [Subcore 12-A — §3.2 Stakeholder-Participation Standing
 
 - **Trigger:** a verified violation finding that the subject corrupted, captured, coerced, gamed, or otherwise materially abused a stakeholder-participation pathway.
 - **What it closes:** stake-weighted votes, binding stakeholder choice, stakeholder representation authority, and comparable stakeholder-participation pathways in the affected system, institution, or bounded decision domain.
-- **What it leaves open:** [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) status, the governance-voting pathway and Foundational Constitutional Choice, the Rights-Floor minimums, survival-critical access, and the required audit, challenge, and remedy pathways.
+- **What it leaves open:** [Stakeholder](z_subcore_definitions/collective_choice_and_association.md#defp-s61-stakeholder) status, the governance-voting pathway and Foundational Constitutional Choice, the Rights-Floor minimums, survival-critical access, and the required audit, challenge, and remedy pathways.
 - **How it lifts:** only on an independent restoration finding, made outside the captured stakeholder-participation pathway, that recurrence risk has been materially reduced. Prior contribution, reputation, stake size, indispensability, or apology cannot lift it by itself.
 - **No substitution:** it is not a substitute for a governance-voting lock, and a governance-voting lock is not a substitute for it.
 
@@ -1126,10 +1126,10 @@ The full terms are in [Subcore 12-A — §3.10 Creation Lock](subcore_12.010_spe
 
 *In plain terms: a hold is what a forum may do on specific verified facts while the full facts are checked. A lock is what follows a verified violation finding. The two never merge. A hold creates no standing effect, is never turned into a lock, and the time a sentient spent under one counts toward a later lock's time bound.*
 
-An [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) is interim protection and not a lock. This subsection keeps the two apart:
+An [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) is interim protection and not a lock. This subsection keeps the two apart:
 
 - **Different trigger:** A hold rests on the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). A lock attaches only to a verified violation finding ([§4.1 Definition and Attachment](#41-definition-and-attachment)).
-- **No standing effect:** A hold is not a verified input, a [Standing Record](definitions/standing.md#defa312-standing-record), or a standing effect. It supplies nothing to Chapter Ten (*Standing Assessment*), and its lapse or its being set aside supplies nothing either.
+- **No standing effect:** A hold is not a verified input, a [Standing Record](z_subcore_definitions/standing.md#defa312-standing-record), or a standing effect. It supplies nothing to Chapter Ten (*Standing Assessment*), and its lapse or its being set aside supplies nothing either.
 - **Never converted:** A hold is not turned into a lock by passing time, by an extension, or by the merits matter being opened. If a violation finding is verified, the lock is designed and justified on its own integration record from the finding.
 - **Time counts:** Where a lock with a time bound later attaches on the same gated pathway for the same facts, time already spent under a hold on that gated pathway counts toward that bound. It does not count toward the corrective conditions, which are met by what is done.
 - **No substitute for a lock:** Once the hold's bound and its single extension have passed ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)), the gated pathway reopens unless a verified violation finding supports a lock.
@@ -1137,7 +1137,7 @@ An [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-ho
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §9 Watershed steward negligence](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) and [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §9 Watershed steward negligence](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) and [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 **Previous file:** [subcore_11.010_recency_competency_clearance.md](subcore_11.010_recency_competency_clearance.md)
 

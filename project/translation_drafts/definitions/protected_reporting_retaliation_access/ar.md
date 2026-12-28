@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - المصادر اللاحقة: [12. عملية حل التعارض الدستوري](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process); [§17 الحوكمة وفق انضباط الرعاية](../../../../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) — حين يشوه الانتقام أو عرقلة الوصول مسارات الطعن والمساءلة.
-- مكون المجموعة: [الإبلاغ المحمي ومناهضة الانتقام](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- مكون المجموعة: [الإبلاغ المحمي ومناهضة الانتقام](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - يُقرأ مع:
-  - [الإبلاغ المحمي (كشف المخالفات)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-  - [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [المساءلة](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [حفظ الأدلة](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [الإنصاف الإجرائي](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness),
-  - [الإنصاف والمعالجة](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [الاستحواذ على النظام](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture).
+  - [الإبلاغ المحمي (كشف المخالفات)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
+  - [قابلية الطعن](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [المساءلة](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [حفظ الأدلة](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [الإنصاف الإجرائي](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+  - [الإنصاف والمعالجة](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [الاستحواذ على النظام](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
@@ -28,13 +28,13 @@
 
 - **ما هو**
   - **ضمن النطاق:**
-    - **يشمل:** أي انتقام أو تهديد أو عقوبة أو استبعاد أو ضرر بالسمعة أو حرمان من الوصول أو تلاعب بالسجلات أو عرقلة للإجراءات ترتبط جوهريًا بالإبلاغ المحمي أو حفظ الأدلة أو المشاركة في التدقيق أو الطعن أو المراجعة أو الوصول إلى الإنصاف. [حفظ الأدلة](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
+    - **يشمل:** أي انتقام أو تهديد أو عقوبة أو استبعاد أو ضرر بالسمعة أو حرمان من الوصول أو تلاعب بالسجلات أو عرقلة للإجراءات ترتبط جوهريًا بالإبلاغ المحمي أو حفظ الأدلة أو المشاركة في التدقيق أو الطعن أو المراجعة أو الوصول إلى الإنصاف. [حفظ الأدلة](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
     - **القاعدة:** منع الإجراء الضار أو العرقلة المرتبطة جوهريًا بالإبلاغ المحمي أو المشاركة في المراجعة.
     - **ليس دفاعًا:** وصف السياسة بأنها مناهضة للانتقام لا يثبت الحماية الفعلية.
   - **خارج النطاق:** إدارة الأداء أو الجدولة أو توزيع الموارد المعتادة دون صلة جوهرية بالإبلاغ المحمي أو المشاركة في المراجعة.
 <a id="protected-reporting-retaliation-and-access-interference-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — هل تجعل هياكل المكافآت وقوة السوق والمساءلة الواجبات فعلية؟
+  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — هل تجعل هياكل المكافآت وقوة السوق والمساءلة الواجبات فعلية؟
 
     **التقييم الأساسي:** يشمل الانتقام غير المباشر والمتأخر. ومن الأمثلة
 
@@ -45,7 +45,7 @@
     - استخدام الاعتماد للضغط
     - إساءة استخدام السرية
     - تأخير الإجراءات لاستنزاف المبلغ أو المطالب
-  - **المقياس الثانوي:** [الإبلاغ المحمي (كشف المخالفات)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [الإنصاف الإجرائي](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), [الاستحواذ على النظام](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture) — مقاييس مصاحبة قد تفشل الانضباط المناهض للانتقام حتى مع وجود سياسات على الورق.
+  - **المقياس الثانوي:** [الإبلاغ المحمي (كشف المخالفات)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [قابلية الطعن](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [الإنصاف الإجرائي](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness), [الاستحواذ على النظام](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture) — مقاييس مصاحبة قد تفشل الانضباط المناهض للانتقام حتى مع وجود سياسات على الورق.
 
     **التقييم الثانوي:** تُعد عرقلة الوصول وثيقة الصلة بالانتقام حين تمنع فعليًا الإبلاغ أو المراجعة أو الإنصاف.
 <a id="protected-reporting-retaliation-and-access-interference-c"></a>

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -30,7 +30,7 @@
     Perilaku mengelak yang mempersempit makna penuh, penilaian, atau persyaratan dunia nyata suatu definisi dihitung sebagai ketidakpatuhan di bawah [Bab Tiga](../core_03_definition_integrity.md#bab-tiga-integritas-definisi-pengelakan-dan-ketidakpatuhan). Disiplin yang sama berlaku pada kewajiban konstitusional di luar satu definisi daun di mana Bab Dua sampai Empat mengatur tafsir, bukti, dan ketelusuran.
   - **Di luar cakupan:**
     - **ketidakselarasan konstitusional** pada lapisan pengelolaan bertanggung jawab dan insentif (Bab Satu §11);
-    - [Risiko residual / ketidakselarasan](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) sebagai keadaan risiko terbatas setelah mitigasi;
+    - [Risiko residual / ketidakselarasan](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) sebagai keadaan risiko terbatas setelah mitigasi;
     - status sertifikasi keselarasan sistem di bawah Bab Tujuh; dan
     - label slot sumbu pelanggaran Bab Delapan (itu mengklasifikasi temuan terverifikasi dan tidak mendefinisikan ulang apakah suatu definisi terpenuhi).
 <a id="non-compliance-a"></a>

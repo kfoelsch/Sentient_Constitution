@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_accountability_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_accountability_leg.md)
 
 <a id="accountability"></a>
 <a id="chapter-five-definitions-accountability-tetrad-leg"></a>
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">موضع الملف في المتن (غير تشغيلي): بنية الملف وقواعد القراءة</span></strong></summary>
 
 > لا يضيف التزامات ملزمة ولا ينقصها ولا يضيّقها في هذا الملف أو في فصول أخرى.
-> هذا الملف **تجريب بلغة القارئ** لـ[الفصل الخامس، رجل المساءلة في الرباعية بالإنجليزية](../../../definitions/apex_accountability_leg.md). **ليس** جزءًا ملزمًا من دستور الكائنات الواعية. **ليس** دستورًا ثانيًا. **ليس** طبعة إرسال. وهو **مثبّت** على `SC-Corpus-2026.08.09`. إذا بدا أن هذه الترجمة والأصل الإنجليزي يختلفان، يفوز الملف المرقّم [`core_05_apex_accountability_leg.md`](../../../definitions/apex_accountability_leg.md). ترتيب القراءة وبيانات الطبعة تُحفظ في [README.md](../../../README.md). المنهج والمسرد: [translations/ar/README.md](../README.md).
+> هذا الملف **تجريب بلغة القارئ** لـ[الفصل الخامس، رجل المساءلة في الرباعية بالإنجليزية](../../../z_subcore_definitions/apex_accountability_leg.md). **ليس** جزءًا ملزمًا من دستور الكائنات الواعية. **ليس** دستورًا ثانيًا. **ليس** طبعة إرسال. وهو **مثبّت** على `SC-Corpus-2026.08.09`. إذا بدا أن هذه الترجمة والأصل الإنجليزي يختلفان، يفوز الملف المرقّم [`core_05_apex_accountability_leg.md`](../../../z_subcore_definitions/apex_accountability_leg.md). ترتيب القراءة وبيانات الطبعة تُحفظ في [README.md](../../../README.md). المنهج والمسرد: [translations/ar/README.md](../README.md).
 >
 > **السابق (هذه اللغة):** [core_05__definitions_home.md](../core_05__definitions_home.md)
 >
@@ -26,7 +26,7 @@
 - أعلى: [بوصلة الفصل الخامس](../core_05__definitions_home.md#بوصلة-الفصل-الخامس-وخريطة-التعريفات)؛ [الرباعية الدستورية](../core_00_preamble.md#constitutional-tetrad) (رجل المساءلة؛ القياس بـ[الرهان المادي](../core_00_preamble.md#material-stake))؛ [المقصدان الدستوريان](../core_00_preamble.md#two-constitutional-aims)؛ المقصد الأولي [الازدهار](../core_00_preamble.md#flourishing).
 - أسفل: المبادئ: [§10 الحوكمة تحت انضباط الإدارة المسؤولة](../core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline)؛ [الفصل الأول §11.6 مسؤولية الخلف ومنع الهروب بالبنية الشكلية](../core_01_c_stewardship_capacity_principles.md)؛ [تفكيك رجل الرباعية](apex_accountability_leg.md#accountability-tetrad-leg-decomposition)؛ التعريفات الطرفية لنطاق المساءلة في [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band).
 - رجل الرباعية الشقيقة: [حسن التوقيت](apex_timeliness_leg.md#timeliness-constitutional).
-- يُقرأ مع: [عنقود المساءلة وقابلية الطعن والبتّ وحل النزاعات وفشل المساءلة الجماعية والقوة القاهرة](../core_05__definitions_home.md#integrative-band)، [قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)، [قابلية التدقيق](../../../definitions/transparency_and_audit.md#auditability)، [الفعل القابل للإسناد](../../../definitions/accountability_and_redress.md#attributable-action)، [نزاهة الإسناد](../../../definitions/accountability_and_redress.md#attribution-integrity)، [الفصل الأول §11.6](../core_01_c_stewardship_capacity_principles.md)، [الفصل الثالث §2.1.1 التلاعب بالتسمية الشكلية والتمثيل](../core_03_definition_integrity.md#211-التلاعب-بالتسمية-الشكلية-والتمثيل)، و[الفصل التاسع §9.1](../../../core_11.000_standing_integration.md#91-remediation-capacity-and-funding) / [§9.4](../../../core_11.000_standing_integration.md#94-anti-evasion-and-look-through-authority).
+- يُقرأ مع: [عنقود المساءلة وقابلية الطعن والبتّ وحل النزاعات وفشل المساءلة الجماعية والقوة القاهرة](../core_05__definitions_home.md#integrative-band)، [قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، [قابلية التدقيق](../../../z_subcore_definitions/transparency_and_audit.md#auditability)، [الفعل القابل للإسناد](../../../z_subcore_definitions/accountability_and_redress.md#attributable-action)، [نزاهة الإسناد](../../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity)، [الفصل الأول §11.6](../core_01_c_stewardship_capacity_principles.md)، [الفصل الثالث §2.1.1 التلاعب بالتسمية الشكلية والتمثيل](../core_03_definition_integrity.md#211-التلاعب-بالتسمية-الشكلية-والتمثيل)، و[الفصل التاسع §9.1](../../../core_11.000_standing_integration.md#91-remediation-capacity-and-funding) / [§9.4](../../../core_11.000_standing_integration.md#94-anti-evasion-and-look-through-authority).
 
 </details>
 
@@ -37,8 +37,8 @@
 *بعبارات بسيطة: اجعل الفاعلين ملزمين بالجواب — يجب أن يعمل الإسناد والسجلات والانتصاف الحقيقي، لا مجرد مراسم على الورق.*
 
 - O: اجعل الفاعلين ملزمين بالجواب — رجل الرباعية الذي تسمّيه هذه المدخلة.
-  - **داخل النطاق:** يمكن إسناد القرارات والإخفاقات والسلوكيات المادية إلى فاعلين أو أدوار أو مكوّنات نظام قابلة للتحديد، يمكن مطالبتهم بالجواب عبر المراجعة أو [الانتصاف](../../../definitions/accountability_and_redress.md#redress-and-remediation) أو التصحيح المتناسب مع الأثر.
-  - **يعتمد على:** [قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)، [قابلية التدقيق](../../../definitions/transparency_and_audit.md#auditability)، [الفعل القابل للإسناد](../../../definitions/accountability_and_redress.md#attributable-action)، [نزاهة الإسناد](../../../definitions/accountability_and_redress.md#attribution-integrity) و[الانتصاف والمعالجة](../../../definitions/accountability_and_redress.md#redress-and-remediation) — الشروط والقنوات التي يحتاجها هذا الرجل كي يعمل. يعيش النطاق التفصيلي لكل مصطلح وقواعد كيف-يُقاس في تعريفه ذاته؛ ابدأ من [تفكيك رجل الرباعية](apex_accountability_leg.md#accountability-tetrad-leg-decomposition).
+  - **داخل النطاق:** يمكن إسناد القرارات والإخفاقات والسلوكيات المادية إلى فاعلين أو أدوار أو مكوّنات نظام قابلة للتحديد، يمكن مطالبتهم بالجواب عبر المراجعة أو [الانتصاف](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation) أو التصحيح المتناسب مع الأثر.
+  - **يعتمد على:** [قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، [قابلية التدقيق](../../../z_subcore_definitions/transparency_and_audit.md#auditability)، [الفعل القابل للإسناد](../../../z_subcore_definitions/accountability_and_redress.md#attributable-action)، [نزاهة الإسناد](../../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity) و[الانتصاف والمعالجة](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation) — الشروط والقنوات التي يحتاجها هذا الرجل كي يعمل. يعيش النطاق التفصيلي لكل مصطلح وقواعد كيف-يُقاس في تعريفه ذاته؛ ابدأ من [تفكيك رجل الرباعية](apex_accountability_leg.md#accountability-tetrad-leg-decomposition).
   - خارج النطاق: تفاصيل التعريف الطرفي ومستويات القياس وميكانيكا التنفيذ التي تملكها المدخلات الطرفية وCJS.
 <a id="accountability-m"></a>
 - M: كيف تُعرف هل واجب الجواب حقيقي في الممارسة. يشير هذا السطر إلى المقاييس فقط؛ وقواعد كيف-يُقاس تقف على كل تعريف مرتبط. خريطة الموضوعات: [تفكيك رجل الرباعية](apex_accountability_leg.md#accountability-tetrad-leg-decomposition).
@@ -49,7 +49,7 @@
   - يكون الضرر المادي غير قابل للإسناد؛
   - تكون مسارات المساءلة غير وظيفية أو وهمية حيث تُطلب المساءلة ماديًا؛
   - تسميات أو مراسم لا تغيّر فعلًا السلوك المحكوم؛
-  - يوجد الإسناد في الشكل بينما تفتقر الأطراف المتأثرة إلى [قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability) الوظيفية لاستدعاء المراجعة أو الانتصاف أو التصحيح؛
+  - يوجد الإسناد في الشكل بينما تفتقر الأطراف المتأثرة إلى [قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability) الوظيفية لاستدعاء المراجعة أو الانتصاف أو التصحيح؛
   - تُطفأ الواجبات الموثَّقة بالحراسة القضائية أو إعادة الهيكلة أو نقل الأصول أو الحلّ أو تغييرٍ مقارن في البنية الشكلية وحده؛ أو
   - تترك ترتيبات الخلف أو التركة التزامات مادية بلا تعيين أو غير قابلة للإنفاذ عمليًا حيث كان النقل أو الاستيفاء المتناسبان ممكنين.
 
@@ -74,7 +74,7 @@
 
 **رجل الرباعية الشقيقة:** [حسن التوقيت](apex_timeliness_leg.md#timeliness-constitutional).
 
-تعيش **المصطلحات المستقلة وشبه المستقلة** تحت [المساءلة: مصطلحات مستقلة](../../../definitions/truth_and_publication.md#accountability-independent-terms) و[المساءلة: مصطلحات شبه مستقلة](../../../definitions/markets_incentives_innovation.md#accountability-semi-independent-terms).
+تعيش **المصطلحات المستقلة وشبه المستقلة** تحت [المساءلة: مصطلحات مستقلة](../../../z_subcore_definitions/truth_and_publication.md#accountability-independent-terms) و[المساءلة: مصطلحات شبه مستقلة](../../../z_subcore_definitions/markets_incentives_innovation.md#accountability-semi-independent-terms).
 
 ---
 
@@ -96,23 +96,23 @@
 
 *موطن الفصل الخامس لأسرة قياس المساءلة. تحفظ الديباجة §2 سؤال الفئة بلغة بسيطة في جدول النظرة العامة؛ وتعيش هنا جدول الأسرة والاستخدام الدستوري وتوجيه التعريفات.*
 
-*الأهمية المادية* ([تحديد الأهمية المادية](../../../definitions/materiality_and_scrutiny.md#materiality)) تكاملية — ليست فئة قياس منفصلة؛ وهي تقيس مدى قوة انطباق هذه الأسرة تحت [الرهان المادي](../core_00_preamble.md#material-stake).
+*الأهمية المادية* ([تحديد الأهمية المادية](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) تكاملية — ليست فئة قياس منفصلة؛ وهي تقيس مدى قوة انطباق هذه الأسرة تحت [الرهان المادي](../core_00_preamble.md#material-stake).
 
 | أسرة القياس | السؤال البسيط | الاستخدام الدستوري الرئيسي |
 |---|---|---|
-| مواءمة الحوافز ونزاهة المؤشرات البديلة | هل تتتبع المكافآت والمقاييس نواتج دستورية حقيقية؟ | يكشف الحوافز المنحرفة والاستيلاء و[تباعد المؤشرات البديلة](../../../definitions/materiality_and_scrutiny.md#proxy-divergence) |
+| مواءمة الحوافز ونزاهة المؤشرات البديلة | هل تتتبع المكافآت والمقاييس نواتج دستورية حقيقية؟ | يكشف الحوافز المنحرفة والاستيلاء و[تباعد المؤشرات البديلة](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence) |
 | بنية السوق وقابلية المنافسة | هل يمكن أن تبقى الدخول والخروج والمفاوضة والبدائل حقيقية؟ | يطبّق انضباط مكافحة التركيز ومكافحة الهيمنة حيث تعتمد مزاعم القدرة على أسواق مفتوحة |
 
 تسأل هذه المقاييس هل تُبقي بنى المكافأة وقوة السوق وواجب الجواب رجل **المساءلة** في [الرباعية الدستورية](../core_00_preamble.md#constitutional-tetrad) حقيقيًا في الممارسة — لا مجرد حضور على الورق.
 
 تعيش مستويات القياس التشغيلية في مواطن تعريف الفصل الخامس:
 
-- [مواءمة الحوافز](../../../definitions/markets_incentives_innovation.md#incentive-alignment)
-- [تباعد المؤشرات البديلة](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)
-- [قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)
+- [مواءمة الحوافز](../../../z_subcore_definitions/markets_incentives_innovation.md#incentive-alignment)
+- [تباعد المؤشرات البديلة](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)
+- [قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)
 - [بنية السوق](../../../core_05.035_band_accountability.md#market-structure)
 - [عتبة تركيز السوق](../../../core_05.035_band_accountability.md#market-concentration-threshold)
-- [الإبلاغ المحمي (كشف المخالفات)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)
+- [الإبلاغ المحمي (كشف المخالفات)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)
 - [المساءلة](apex_accountability_leg.md#accountability) (تجميع رأس الرجل بروابط فقط)
 
 
@@ -122,4 +122,4 @@
 
 **الملف التالي (هذه اللغة):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 
-**الأصل الملزم:** [core_05_apex_accountability_leg.md](../../../definitions/apex_accountability_leg.md)
+**الأصل الملزم:** [core_05_apex_accountability_leg.md](../../../z_subcore_definitions/apex_accountability_leg.md)

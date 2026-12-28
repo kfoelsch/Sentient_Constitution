@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Letak dalam korpus (non-operatif): struktur berkas dan aturan baca</span></strong></summary>
 
-> Berkas ini adalah **uji coba bahasa pembaca** atas [Bab Lima, tujuan Kesinambungan bahasa Inggris](../../../definitions/apex_continuity_aim.md). **Bukan** bagian mengikat Konstitusi Makhluk Sadar. **Bukan** konstitusi kedua. **Bukan** edisi kirim. **Disematkan** pada `SC-Corpus-2026.08.09`. Jika terjemahan ini dan sumber bahasa Inggris tampak berselisih, berkas bernomor [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) yang menang. Urutan baca dan metadata edisi tetap di [README.md](../../../README.md). Metode dan glosarium: [translations/id/README.md](../README.md).
+> Berkas ini adalah **uji coba bahasa pembaca** atas [Bab Lima, tujuan Kesinambungan bahasa Inggris](../../../z_subcore_definitions/apex_continuity_aim.md). **Bukan** bagian mengikat Konstitusi Makhluk Sadar. **Bukan** konstitusi kedua. **Bukan** edisi kirim. **Disematkan** pada `SC-Corpus-2026.08.09`. Jika terjemahan ini dan sumber bahasa Inggris tampak berselisih, berkas bernomor [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) yang menang. Urutan baca dan metadata edisi tetap di [README.md](../../../README.md). Metode dan glosarium: [translations/id/README.md](../README.md).
 >
 > **Sebelumnya (lokal ini):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - Hulu: [Kompas Bab Lima](../core_05__definitions_home.md#kompas-dan-peta-definisi-bab-lima); [Dua Tujuan Konstitusional](../core_00_preamble.md#two-constitutional-aims); tujuan dalam bahasa sederhana pada [Pembukaan §1](../core_00_preamble.md#continuity).
 - Hilir: Prinsip: [Bab Satu §4.1 Ketahanan dan Rancangan Pulih Sendiri](../core_01_a_values_principles.md#10-resilience-and-self-healing-design); [§12 Kapasitas Sistem Bersama](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 Disiplin Klaim Hasil Konstitusional](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Dekomposisi Tujuan Konstitusional](apex_continuity_aim.md#continuity-aim-decomposition); kelompok topik Kesinambungan di [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band).
-- Baca bersama: [Pengelolaan bertanggung jawab](../../../core_05.040_band_continuity.md#stewardship), [Cacat pengelolaan bertanggung jawab](../../../core_05.040_band_continuity.md#stewardship-defect), [Integritas ekologis](../../../core_05.040_band_continuity.md#ecological-integrity), [Ketergantungan](../../../core_05.040_band_continuity.md#dependency), [Divergensi indikator pengganti](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Risiko eksistensial](../../../core_05.040_band_continuity.md#existential-risk), [Kegagalan berantai](../../../core_05.040_band_continuity.md#cascading-failure), [Berkembang](apex_flourishing_aim.md#flourishing-constitutional) (tujuan berpasangan — tidak satu pun boleh dikejar dengan mengorbankan yang lain; mengejar keuntungan jangka pendek yang mengosongkan **partisipasi**, **pengawasan**, **pertanggungjawaban**, atau **ketepatan waktu** di bawah apa yang dituntut [taruhan material](../core_00_preamble.md#material-stake) gagal **Kesinambungan**, meski keluaran jangka dekat naik), [Tetrad Konstitusional](../core_00_preamble.md#constitutional-tetrad) diskalakan ke [taruhan material](../core_00_preamble.md#material-stake) (cara Kesinambungan tetap sah — bukan blok bangunan kelima), keluarga pengukuran Kesinambungan, dan [direktori alfabetis Bab Lima](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- Baca bersama: [Pengelolaan bertanggung jawab](../../../core_05.040_band_continuity.md#stewardship), [Cacat pengelolaan bertanggung jawab](../../../core_05.040_band_continuity.md#stewardship-defect), [Integritas ekologis](../../../core_05.040_band_continuity.md#ecological-integrity), [Ketergantungan](../../../core_05.040_band_continuity.md#dependency), [Divergensi indikator pengganti](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Risiko eksistensial](../../../core_05.040_band_continuity.md#existential-risk), [Kegagalan berantai](../../../core_05.040_band_continuity.md#cascading-failure), [Berkembang](apex_flourishing_aim.md#flourishing-constitutional) (tujuan berpasangan — tidak satu pun boleh dikejar dengan mengorbankan yang lain; mengejar keuntungan jangka pendek yang mengosongkan **partisipasi**, **pengawasan**, **pertanggungjawaban**, atau **ketepatan waktu** di bawah apa yang dituntut [taruhan material](../core_00_preamble.md#material-stake) gagal **Kesinambungan**, meski keluaran jangka dekat naik), [Tetrad Konstitusional](../core_00_preamble.md#constitutional-tetrad) diskalakan ke [taruhan material](../core_00_preamble.md#material-stake) (cara Kesinambungan tetap sah — bukan blok bangunan kelima), keluarga pengukuran Kesinambungan, dan [direktori alfabetis Bab Lima](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -56,7 +56,7 @@
   - **Kegagalan primer:**
     - memakai **Kesinambungan** untuk menunda perbaikan selamanya;
     - memperlakukan «stabilitas» sebagai kepatuhan ketika ia bertumpu pada pembuangan risiko tersembunyi, bahaya yang tidak dapat dibalik, atau penggeseran beban ekologis ke pihak lain;
-    - memakai omongan biasa «tetap nyalakan lampu» untuk memblokir [Dapat digugat](../../../definitions/accountability_and_redress.md#contestability) atau [Penyelesaian tepat waktu](../../../definitions/accountability_and_redress.md#timely-resolution); atau
+    - memakai omongan biasa «tetap nyalakan lampu» untuk memblokir [Dapat digugat](../../../z_subcore_definitions/accountability_and_redress.md#contestability) atau [Penyelesaian tepat waktu](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution); atau
     - mengejar **Kesinambungan** dengan cara yang secara material mengalahkan [Berkembang](apex_flourishing_aim.md#flourishing-constitutional) tanpa izin jelas di bawah [Bab Satu §6](../core_01_b_interaction_interpretation.md).
 
 ---
@@ -118,7 +118,7 @@ Definisi di bawah tujuan ini mewarisi cakupannya kecuali mereka secara tegas mem
 
 *Dalam bahasa sederhana: pertanyaan ini menanyakan apakah makhluk sadar dan sistem hidup yang mereka andalkan dapat bertahan — secara ekologis, andal, dan menembus kegagalan. Ini rumah Bab Lima bagi keluarga pengukuran Kesinambungan; Pembukaan §2 menyimpan pertanyaan kategori dalam bahasa sederhana, dan tabel keluarga serta perutean definisi hidup di sini.*
 
-*Materialitas* ([Penentuan materialitas](../../../definitions/materiality_and_scrutiny.md#materiality)) bersifat Integratif — bukan kategori pengukuran terpisah. Ia menskala seberapa kuat keluarga ini berlaku di bawah [taruhan material](../core_00_preamble.md#material-stake).
+*Materialitas* ([Penentuan materialitas](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) bersifat Integratif — bukan kategori pengukuran terpisah. Ia menskala seberapa kuat keluarga ini berlaku di bawah [taruhan material](../core_00_preamble.md#material-stake).
 
 | Subkeluarga | Pertanyaan sederhana | Penggunaan konstitusional utama |
 |---|---|---|
@@ -135,4 +135,4 @@ Aturan cara-mengukur rinci hidup pada setiap definisi tertaut.
 
 **Berkas berikutnya (bahasa ini):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**Sumber mengikat:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**Sumber mengikat:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

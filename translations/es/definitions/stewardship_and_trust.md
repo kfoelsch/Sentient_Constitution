@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/stewardship_and_trust.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/stewardship_and_trust.md)
 
 # Stewardship And Trust
 

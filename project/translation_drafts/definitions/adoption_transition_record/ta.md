@@ -9,44 +9,44 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
 
 - நியமிக்கப்பட்ட உரிமையாளர்: [பிரிவு XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*ஏற்பு மாற்ற ஆளுகை, தொடர்ச்சி, அடிப்படை மறுநிர்ணயம்*).
 - குழுமக் கூறு: இல்லை. தொடர்ச்சி வரம்பில் இந்தப் பதிவு தனித்து நிற்கிறது.
-- கீழ்நிலை மூலங்கள்: [பிரிவு XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*கட்டப்படியான ஏற்பும் உரிமைகள் குறைந்தபட்சத் தொடர்ச்சியும்*); [CS-4.350](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*ஏற்பு மாற்ற அரசியலமைப்பு மற்றும் இடமாற்ற ஆளுகை*); [CI-4.275](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*ஏற்பு மாற்ற ஆளுகை மற்றும் நிறுவன வளர்ச்சி*); [அத்தியாயம் பதினைந்து §5.6 ஏற்பு மாற்றப் பதிவுகள் குறித்த எதிர்ப்புகள்](../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*ஏற்பு மாற்றப் பதிவு குறித்த எதிர்ப்பை மன்றம் விசாரிக்கும் முறை*).
+- கீழ்நிலை மூலங்கள்: [பிரிவு XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*கட்டப்படியான ஏற்பும் உரிமைகள் குறைந்தபட்சத் தொடர்ச்சியும்*); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*ஏற்பு மாற்ற அரசியலமைப்பு மற்றும் இடமாற்ற ஆளுகை*); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*ஏற்பு மாற்ற ஆளுகை மற்றும் நிறுவன வளர்ச்சி*); [அத்தியாயம் பதினைந்து §5.6 ஏற்பு மாற்றப் பதிவுகள் குறித்த எதிர்ப்புகள்](../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*ஏற்பு மாற்றப் பதிவு குறித்த எதிர்ப்பை மன்றம் விசாரிக்கும் முறை*).
 - இவற்றுடன் சேர்த்துப் படிக்கவும்:
   - **மாற்றமும் ஒப்படைப்பும்:**
-    - [ஏற்பு மாற்றம்](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)
-    - [ஏற்பு சாசனம்](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)
+    - [ஏற்பு மாற்றம்](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition)
+    - [ஏற்பு சாசனம்](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter)
   - **ஆய்வுக் கட்டங்களும் தொடக்கமும்:**
-    - [ஏற்பு மாற்ற வாயில்](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
-    - [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
-    - [செயல்பாட்டுத் தொடக்கம்](../../../../definitions/system_certification.md#defc-i18-go-live).
-- வேறுபாடு: ஏற்பு மாற்றப் பதிவு என்பது ஓர் அமைப்பு இந்த அரசியலமைப்பை ஏற்கும் ஆவணமல்ல; மாற்றம் முடிந்தபின் நிலைபெற்ற ஏற்பாடுகளைச் சொல்லும் [ஏற்பு சாசனமும்](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter) அல்ல.
+    - [ஏற்பு மாற்ற வாயில்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
+    - [ஏற்பு மாற்ற வாயில் அளவுகோல்கள்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+    - [செயல்பாட்டுத் தொடக்கம்](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live).
+- வேறுபாடு: ஏற்பு மாற்றப் பதிவு என்பது ஓர் அமைப்பு இந்த அரசியலமைப்பை ஏற்கும் ஆவணமல்ல; மாற்றம் முடிந்தபின் நிலைபெற்ற ஏற்பாடுகளைச் சொல்லும் [ஏற்பு சாசனமும்](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) அல்ல.
 
 </details>
 
 <br>
 
-*எளிய சொற்களில், **ஏற்பு மாற்றப் பதிவு** என்பது [ஏற்பு மாற்றத்தின்](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) முன்னேற்றம் குறித்து ஏற்பவர் வெளியிடும் அறிக்கை. புதிய அமைப்புகளையும் செயல்முறைகளையும் அறிமுகப்படுத்தும்போது ஒரு நிறுவனத்திற்குப் பல ஆய்வுக் கட்டங்கள் இருக்கலாம். ஒவ்வொரு நிறுவனத்திலும் கடந்த மற்றும் மீதமுள்ள கட்டங்களையும், ஒரு படி ஆய்வுக்காகக் காத்திருக்கிறதா அல்லது ஆய்வில் குறை கண்டறியப்பட்டதா என்பதையும் காணலாம்.*
+*எளிய சொற்களில், **ஏற்பு மாற்றப் பதிவு** என்பது [ஏற்பு மாற்றத்தின்](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition) முன்னேற்றம் குறித்து ஏற்பவர் வெளியிடும் அறிக்கை. புதிய அமைப்புகளையும் செயல்முறைகளையும் அறிமுகப்படுத்தும்போது ஒரு நிறுவனத்திற்குப் பல ஆய்வுக் கட்டங்கள் இருக்கலாம். ஒவ்வொரு நிறுவனத்திலும் கடந்த மற்றும் மீதமுள்ள கட்டங்களையும், ஒரு படி ஆய்வுக்காகக் காத்திருக்கிறதா அல்லது ஆய்வில் குறை கண்டறியப்பட்டதா என்பதையும் காணலாம்.*
 
 *பதிவு படிநிலைத் திட்டம், ஒவ்வொரு உரிமைக் குறைந்தபட்சத்தை அடையும் முன்னேற்றம், பொறுப்பாளர்கள், இடைக்கால அதிகாரத்தின் வரம்புகள், தோல்வியின்போது வெளியேறும் வழிகள் அல்லது அடிப்படையை மீளமைத்தல் ஆகியவற்றையும் காட்டுகிறது. சில பதிவுகள் ஏற்புச் சாசனம் உறுதிசெய்யும் வரை தற்காலிகமாகக் குறிக்கப்படுகின்றன. நிலையான நிலையை அடைந்ததும் சாசனம் பொறுப்பேற்கிறது; வரலாறு முழுமையாகப் பாதுகாக்கப்பட்டுப் பதிவு மூடப்பட்டு ஆவணப்படுத்தப்படுகிறது.*
 
 - **இதன் பொருள்**
   - **வரம்புக்குள்:**
-    - **உள்ளடக்கம்:** ஏற்பு ஆவணம் செயலுக்கு வந்த நாளிலிருந்து நிலையான கட்டம் தொடங்கும் வரை ஏற்பவர் தனது [ஏற்பு மாற்றத்தை](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) பதிவு செய்யும் வெளியிடப்பட்ட ஆவணம். இதில் பின்வருவன உள்ளன:
-      - **திட்டமும் முன்னேற்றமும்:** படிநிலைத் திட்டமும் அதன் [ஏற்பு மாற்றக் கட்ட அளவுகோல்கள்](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria); ஒவ்வொரு நிறுவனமும் கடந்த மற்றும் மீதமுள்ள [ஏற்பு மாற்றக் கட்டங்கள்](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), இன்னும் ஆய்வு செய்யாதவை உட்பட; ஒவ்வொரு தீர்மானம், முடிவு, சரிபார்க்கப்பட்ட சான்று; ஒவ்வொரு தொடக்க அளவு, தீராத இடைவெளி, தேதியிட்ட பாதையைக் கொண்ட உரிமைக் குறைந்தபட்சப் பேரேடு.
+    - **உள்ளடக்கம்:** ஏற்பு ஆவணம் செயலுக்கு வந்த நாளிலிருந்து நிலையான கட்டம் தொடங்கும் வரை ஏற்பவர் தனது [ஏற்பு மாற்றத்தை](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition) பதிவு செய்யும் வெளியிடப்பட்ட ஆவணம். இதில் பின்வருவன உள்ளன:
+      - **திட்டமும் முன்னேற்றமும்:** படிநிலைத் திட்டமும் அதன் [ஏற்பு மாற்றக் கட்ட அளவுகோல்கள்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria); ஒவ்வொரு நிறுவனமும் கடந்த மற்றும் மீதமுள்ள [ஏற்பு மாற்றக் கட்டங்கள்](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), இன்னும் ஆய்வு செய்யாதவை உட்பட; ஒவ்வொரு தீர்மானம், முடிவு, சரிபார்க்கப்பட்ட சான்று; ஒவ்வொரு தொடக்க அளவு, தீராத இடைவெளி, தேதியிட்ட பாதையைக் கொண்ட உரிமைக் குறைந்தபட்சப் பேரேடு.
       - **பொறுப்பும் அதிகாரமும்:** மாற்றப் பொறுப்பாளர்களும் ஆய்வு அமைப்புகளும்; இடைக்கால அதிகாரம், அதன் வரம்புகள், ஒவ்வொரு மறுஅங்கீகாரம் அல்லது அடிப்படை மீளமைப்பு; தோல்வியின்போது பயன்படுத்திய வெளியேறும் வழிகள்.
-      - **தற்காலிகப் பதிவுகள்:** ஏற்புச் சாசனம் உறுதிசெய்யும் வரை [அரங்க அதிகார ஒதுக்கீடு](../../../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment), தகுதிப் பதிவின் காப்பாளர் மற்றும் [வாயிற்காப்பாளர் ஆய்வு](../../../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) தொடர்பாளர், வழங்கப்பட்ட ஒவ்வொரு [நம்பிக்கை நிலை](../../../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust) ஆகியவை தற்காலிகமாகக் குறிக்கப்படுகின்றன. இறுதிக் கட்டத்தில் சாசனம் அவற்றை உறுதிசெய்கிறது அல்லது மாற்றுகிறது; பதிவு மூடப்பட்டு ஆவணப்படுத்தப்படுகிறது. ([ஏற்பு சாசனம்](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter))
+      - **தற்காலிகப் பதிவுகள்:** ஏற்புச் சாசனம் உறுதிசெய்யும் வரை [அரங்க அதிகார ஒதுக்கீடு](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment), தகுதிப் பதிவின் காப்பாளர் மற்றும் [வாயிற்காப்பாளர் ஆய்வு](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) தொடர்பாளர், வழங்கப்பட்ட ஒவ்வொரு [நம்பிக்கை நிலை](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust) ஆகியவை தற்காலிகமாகக் குறிக்கப்படுகின்றன. இறுதிக் கட்டத்தில் சாசனம் அவற்றை உறுதிசெய்கிறது அல்லது மாற்றுகிறது; பதிவு மூடப்பட்டு ஆவணப்படுத்தப்படுகிறது. ([ஏற்பு சாசனம்](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter))
 
     - **விதி:** ஏற்பு ஆவணம் செயலுக்கு வரும் நாளிலிருந்து ஏற்பவரின் மாற்றப் பதிவை வெளியிடவும்.
     - **தற்காப்பாகாது:** ஏற்பு சாசனம் மட்டும் ஏற்பு மாற்றப் பதிவுக்குப் பதிலாகாது.
   - **வரம்புக்கு வெளியே:**
     - ஓர் அமைப்பு இந்த அரசியலமைப்பை ஏற்கும் ஆவணம்;
-    - மாற்றம் முடிந்ததும் தொடங்கும் [ஏற்பு சாசனம்](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter);
-    - புதிய முறைமை அல்லது பொருளளவிலான விரிவாக்கத்துக்கான [செயல்பாட்டுத் தொடக்க](../../../../definitions/system_certification.md#defc-i18-go-live) பதிவு; அல்லது
+    - மாற்றம் முடிந்ததும் தொடங்கும் [ஏற்பு சாசனம்](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+    - புதிய முறைமை அல்லது பொருளளவிலான விரிவாக்கத்துக்கான [செயல்பாட்டுத் தொடக்க](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) பதிவு; அல்லது
     - பொறுப்பான பராமரிப்பின் சுய-பயன்பாட்டு அறிவிப்பு; இது கட்டத்திற்குள் நுழைதல், வாயில் ஆதாரம் அல்லது செல்லுபடியான ஏற்பு அல்ல.
-  - **சார்ந்திருப்பது:** [ஏற்பு மாற்றம்](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+  - **சார்ந்திருப்பது:** [ஏற்பு மாற்றம்](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition).
   - திட்டம், வாயில்கள், கணக்கேடு, இடைக்கால அதிகாரத்துக்கான செயல்பாட்டு விதிகள் [பிரிவு XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*ஏற்பு மாற்ற ஆளுகை, தொடர்ச்சி, அடிப்படை மறுநிர்ணயம்*) மற்றும் அதன் துணைப் பிரிவுகளில் உள்ளன. இந்தப் பதிவு அத்தியாயம் மூன்றின் பொருளை மட்டுமே தருகிறது; புதிய கடமையை உருவாக்காது.
 <a id="adoption-transition-record-a"></a>
 - **அளவிடுவதும் மதிப்பிடுவதும் எப்படி**
-  - **முதன்மை அளவீடு:** [தொடர்ச்சி அளவீட்டுக் குடும்பம்](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *உணர்வுள்ள உயிரினங்களும் முறைமைகளும் சூழலியல் ரீதியாகவும், நம்பகமாகவும், தோல்வியைக் கடந்தும் நீடிக்க முடியுமா?*
+  - **முதன்மை அளவீடு:** [தொடர்ச்சி அளவீட்டுக் குடும்பம்](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *உணர்வுள்ள உயிரினங்களும் முறைமைகளும் சூழலியல் ரீதியாகவும், நம்பகமாகவும், தோல்வியைக் கடந்தும் நீடிக்க முடியுமா?*
 
     **முதன்மை மதிப்பீடு:** பின்வருவனவற்றை மதிப்பிடவும்:
     1. ஏற்பு ஆவணம் நடைமுறைக்கு வந்த நாளிலிருந்து பதிவு வெளியிடப்பட்டுப் புதுப்பிக்கப்படுகிறது.

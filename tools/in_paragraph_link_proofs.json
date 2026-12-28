@@ -1,7 +1,7 @@
 [
   {
     "id": "cjs-support-boundary-merits",
-    "file": "corpus_joint_structure/cjs_06.105_support_hosting_classification.md",
+    "file": "z_corpus_joint_structure/cjs_06.105_support_hosting_classification.md",
     "heading_contains": "CJS-6.105 §9: Boundary Between Support Roles",
     "body_must_contain": [
       "within the meaning of",
@@ -14,7 +14,7 @@
   },
   {
     "id": "cjs-operational-terms-oversight-role-merits",
-    "file": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md",
+    "file": "z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md",
     "text_anchor_contains": "Oversight or support role",
     "body_must_contain": [
       "within the meaning of",

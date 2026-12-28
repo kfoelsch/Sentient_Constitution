@@ -10,20 +10,20 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - المراجع السابقة: [المادة XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- المرجع الأصلي: بوابة الانتقال إلى التبني. [معايير بوابة الانتقال إلى التبني](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- المرجع الأصلي: بوابة الانتقال إلى التبني. [معايير بوابة الانتقال إلى التبني](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - يُقرأ مع:
-  - [معايير بوابة الانتقال إلى التبني](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [قابلية العكس](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [معايير بوابة الانتقال إلى التبني](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [قابلية التدقيق](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [قابلية الطعن](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [قابلية العكس](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التنفيذ (غير تشغيلي)</span></strong></summary>
 
-- [دستور الانتقال إلى التبني وحوكمة الترحيل](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [حوكمة الانتقال إلى التبني والتطور المؤسسي](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+- [دستور الانتقال إلى التبني وحوكمة الترحيل](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [حوكمة الانتقال إلى التبني والتطور المؤسسي](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
 
 </details>
 <br>
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **ما هو**
   - **داخل النطاق:**
     - **يشمل:** تشمل النقطة بين مرحلتين للخطة بموجب المادة XXXIII-A أو قبل توسيع نطاق التبني. يمكن وضع بوابات منفصلة لمراحل عمل المؤسسة نفسها.
-    - **القاعدة:** لا تتقدم الخطة عند كل بوابة إلا باستيفاء [معايير بوابة الانتقال إلى التبني](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) للخطوة، وإلا تتوقف مؤقتاً.
+    - **القاعدة:** لا تتقدم الخطة عند كل بوابة إلا باستيفاء [معايير بوابة الانتقال إلى التبني](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) للخطوة، وإلا تتوقف مؤقتاً.
   - **خارج النطاق:**
     - معالم عادية لا تفتح التشغيل الدستوري أو توسعه
     - موافقات تقديرية بلا معايير منشورة
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **القياس والتقييم**
-  - **المقياس الرئيسي:** [عائلة قياس الرقابة](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **المقياس الرئيسي:** [عائلة قياس الرقابة](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **التقييم الرئيسي:** تحقق من سجل الأفعال من استحالة التقدم دون قرار مسجل وفق المعايير المنشورة، ومن ظهور القرار وأدلته وتاريخه للمتأثرين.
 
-  - **القياس الثانوي:** [معايير بوابة الانتقال إلى التبني](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability), [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **القياس الثانوي:** [معايير بوابة الانتقال إلى التبني](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [قابلية التدقيق](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [قابلية الطعن](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
 
     **التقييم الثانوي:** إلى جانب التقييم الأساسي، اختبر قدرة المتأثرين على الطعن في القرار وما إذا توسع التبني دون اجتياز بوابة.
 

@@ -51,7 +51,7 @@ Measurement turns those ideas into practical questions:
 
 [Material stake](../core_00.000_preamble.md#material-stake) scales how demanding the answers must be; it is not a seventh score or a replacement for the Rights Floor.
 
-When provisions appear to pull in different directions, readers use integrated interpretation and the [Authority Stack and Internal Hierarchy](../definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy). A later process, adopted implementation text, metric, or convenience rule cannot bypass a binding source constraint or turn a proxy into the constitutional result.
+When provisions appear to pull in different directions, readers use integrated interpretation and the [Authority Stack and Internal Hierarchy](../z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy). A later process, adopted implementation text, metric, or convenience rule cannot bypass a binding source constraint or turn a proxy into the constitutional result.
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 
@@ -112,7 +112,7 @@ flowchart TB
     T["Constitutional Tetrad<br/><br/>Participation · Oversight<br/>Accountability · Timeliness<br/>Scaled to material stake"]
     P["Chapter Two: principles<br/><br/>Values, constraints and interpretation"]
     R["Chapter Four: rights articles<br/><br/>Protections that must remain usable"]
-    D["Chapter Three · definitions/<br/><br/>Home rules, compass, and subcore<br/>definition files (shared meanings)"]
+    D["Chapter Three · z_subcore_definitions/<br/><br/>Home rules, compass, and subcore<br/>definition files (shared meanings)"]
     V["Subcores 3-A to 3-C<br/><br/>Definition structure, integrity and verification"]
     X["Application to a real system or decision"]
     D -->|makes claims testable in| X
@@ -133,7 +133,7 @@ flowchart TB
     style X fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
-Read this as a relationship between **direction, protection, and precision**. Principles guide choices; articles state rights; Chapter Three and its `definitions/` subcore files let readers assess claims using the same meanings. Subcores 3-A to 3-C keep those meanings connected to verifiable behavior.
+Read this as a relationship between **direction, protection, and precision**. Principles guide choices; articles state rights; Chapter Three and its `z_subcore_definitions/` subcore files let readers assess claims using the same meanings. Subcores 3-A to 3-C keep those meanings connected to verifiable behavior.
 
 The **two aims** say what shared systems are for. The **Constitutional Tetrad** states the four duties through which their pursuit remains legitimate. **Chapter Two’s principles and Chapter Four’s rights** constrain the choices available along the way. A claimed improvement in outcomes therefore has to be examined together with how it was obtained and what protections remain available.
 
@@ -767,10 +767,10 @@ flowchart TB
 - Impact class and dependency type are separate findings. Matching letters do not collapse them into one score.
 - Class A through P describe impact and system role; Dep-A through P describe how difficult the system is to replace or operate without.
 - Classification must reflect actual and reasonably foreseeable effects, including dependency chains, concentration, interaction, aggregation, thresholds, and adversarial use.
-- Class P also covers ordinary community activity (giving, making, teaching, caring, hosting, sharing) that stays below every line of [Domain-Specific Materiality](../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Those nine questions, and not headcount or how often a group meets, decide whether an Operating Party reaches Class L and so needs a System Charter or Institutional Charter.
+- Class P also covers ordinary community activity (giving, making, teaching, caring, hosting, sharing) that stays below every line of [Domain-Specific Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Those nine questions, and not headcount or how often a group meets, decide whether an Operating Party reaches Class L and so needs a System Charter or Institutional Charter.
 - Uncertainty defaults toward protecting Foundational Rights. Reclassification is required when scale, reach, dependency, risk, resilience, or failure conditions materially change.
 
-The [System Data Types Record](../definitions/system_certification.md#defc-s84-system-data-types-record) and [System Classification Record](../definitions/system_certification.md#defc-s83-system-classification-record) are companion records in the certification and audit pipeline. Subcore 4-A owns data typing and handling; CS-8.305 and Subcore 8-A owns system classification and handling. Chapter Three supplies the canonical meanings, while Chapter Eight verifies that the records are present and honest.
+The [System Data Types Record](../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record) and [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record) are companion records in the certification and audit pipeline. Subcore 4-A owns data typing and handling; CS-8.305 and Subcore 8-A owns system classification and handling. Chapter Three supplies the canonical meanings, while Chapter Eight verifies that the records are present and honest.
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 
@@ -1088,7 +1088,7 @@ flowchart TB
 - After emergency containment, the same default outer bounds govern restoration of notice and challenge. The clock runs from the start of the measure or the deferral of notice or challenge, whichever is earlier. Continuing past the bound requires the Chapter Sixteen §6 (*Emergency Measures and Continuation Burden*) continuation showing; it does not start a new clock. Later filing or slower stage windows cannot reset or postpone that restoration clock. See [Chapter Sixteen’s restore-challenge rule](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 - A matter's time scale can also be faster. At the **Emergency setting** (Tier A only, for imminent loss of life, serious injury, or irreversible rights loss that nobody engineered), the steps that stop the harm must finish within 3 days, and restoring notice and challenge after a deferral takes 3 days, not 7. The finding steps keep the Tier A bound. See [Chapter Sixteen §5 Time-scale settings](../core_16.000_forum_families_escalation_timeliness_support.md#time-scale-settings).
 - "Promptly" has a length when someone is already under a measure. A hold, order, stay, or interim decision must be looked at by an independent reviewer inside the **prompt-review window**: 24 hours in Tier A, and 2, 4, 8, and 12 days in Tiers B, C, L, and P. It is a hard line, even in an emergency. See [Chapter Sixteen §5 Prompt review](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review).
-- Restricted evidence does not slow the clock. Access disputes go first to a neutral **restricted information authority** ([CF-15.415 §10](../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-10-restricted-information-authority)), which answers inside the matter's intake target. If it is slow, the matter goes on without the item.
+- Restricted evidence does not slow the clock. Access disputes go first to a neutral **restricted information authority** ([CF-15.415 §10](../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-10-restricted-information-authority)), which answers inside the matter's intake target. If it is slow, the matter goes on without the item.
 
 These are the [Chapter Sixteen §5](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) and [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) clocks. The labels mirror the system-classification alphabet, but dispute urgency is determined by the dispute’s own materiality; a forum escalation or added party does not automatically change the tier.
 
@@ -1151,12 +1151,12 @@ Together, these provisions connect everyday governance to its authorization and 
 ```mermaid
 flowchart TB
     subgraph Status["Source status"]
-        Core["core_*, subcore_*, and definitions/<br/><br/>One integrated constitutional source"]
+        Core["core_*, subcore_*, and z_subcore_definitions/<br/><br/>One integrated constitutional source"]
         Impl["Designated incorporated implementation<br/><br/>Binding only within valid adoption scope"]
         Support["Indexes, maps, lookup, and reader guidance<br/><br/>Point to source; do not bind"]
     end
     Owner["Find the substantive owner<br/><br/>Chapter One register + chapter opening claim"]
-    Defs["Use canonical definitions<br/><br/>Chapter Three and definitions/ own term meaning"]
+    Defs["Use canonical definitions<br/><br/>Chapter Three and z_subcore_definitions/ own term meaning"]
     Rules["Read the integrated Constitution<br/><br/>Principles, Rights Floor, non-regression,<br/>and no-bypass rules"]
     H["Internal Hierarchy<br/><br/>Last-resort residual conflict rule"]
     Result["Result<br/><br/>Owner-correct, bounded, contestable reading<br/>within valid source, adoption, and governance scope"]
@@ -1186,7 +1186,7 @@ This is a reading discipline, not a new precedence rule:
 - Identify the substantive owner, then use Chapter Three for canonical term meaning.
 - Read the numbered Constitution as one integrated text, preserving its principles, Rights Floor, non-regression, and no-bypass constraints.
 - Apply incorporated implementation only within its adopted scope. Use indexes and support pages to locate the source; they do not create duties.
-- Use Internal Hierarchy only after ordinary integrated reading has been exhausted and a genuine residual incompatibility remains inside the binding constitutional source. For that residual conflict, principles control over articles, and articles control over definitions read as independent substantive glosses. Canonical Chapter Three definitions still govern term meaning at every layer; the hierarchy does not resolve mere disagreement over that meaning. These are the last-resort rules in [Authority Stack and Internal Hierarchy](../definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), not a shortcut around integrated reading or Rights-Floor protections.
+- Use Internal Hierarchy only after ordinary integrated reading has been exhausted and a genuine residual incompatibility remains inside the binding constitutional source. For that residual conflict, principles control over articles, and articles control over definitions read as independent substantive glosses. Canonical Chapter Three definitions still govern term meaning at every layer; the hierarchy does not resolve mere disagreement over that meaning. These are the last-resort rules in [Authority Stack and Internal Hierarchy](../z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), not a shortcut around integrated reading or Rights-Floor protections.
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 

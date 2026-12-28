@@ -16,14 +16,14 @@ CH9_B = "subcore_08.040_system_alignment_certification_forum_process_outcomes.md
 CH9_C = "subcore_08.060_system_alignment_certification_records_recertification.md"
 CH10 = "subcore_09.020_institutional_alignment_certification_evaluation.md"
 CH1_A = "core_02.000_values_principles.md"
-CS_A = "corpus_systems/cs_04.305_information_types_and_handling.md"
-CS_B = "corpus_systems/cs_04.310_data_classifications.md"
-CJS = "corpus_joint_structure/cjs_03.110_oversight_operations.md"
+CS_A = "z_corpus_systems/cs_04.305_information_types_and_handling.md"
+CS_B = "z_corpus_systems/cs_04.310_data_classifications.md"
+CJS = "z_corpus_joint_structure/cjs_03.110_oversight_operations.md"
 CH9_A = "subcore_08.020_system_alignment_certification_evaluation.md"
 CH5 = "core_03.000_definitions_home.md"
-CS9_A = "corpus_systems/cs_08.305_system_classification_machinery.md"
-CS9_B = "corpus_systems/cs_08.310_system_impact_classifications.md"
-CS9_ILL = "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md"
+CS9_A = "z_corpus_systems/cs_08.305_system_classification_machinery.md"
+CS9_B = "z_corpus_systems/cs_08.310_system_impact_classifications.md"
+CS9_ILL = "z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md"
 
 B_LINK = f"{CH9_B}#72-certification-defects-and-correction"
 B_TEXT = "Part B §7.2 Certification Defects and Correction"
@@ -168,12 +168,12 @@ class PartCiteChapterTests(unittest.TestCase):
     def test_adopted_implementation_family_uses_the_document_id(self) -> None:
         sibling = f"See [Part A §5.0 Access posture bands](cs_04.305_information_types_and_handling.md#50-access-posture-bands).\n"
         self.assertEqual(findings_for({CS_B: FILES[CS_B] + sibling}), [])
-        cross = "See [Part A §5.0](../corpus_systems/cs_04.305_information_types_and_handling.md#50-access-posture-bands).\n"
+        cross = "See [Part A §5.0](../z_corpus_systems/cs_04.305_information_types_and_handling.md#50-access-posture-bands).\n"
         self.assertEqual(
             fixed_text({CJS: FILES[CJS] + cross}, CJS).splitlines()[-1],
-            "See [CS-4.305 Part A §5.0](../corpus_systems/cs_04.305_information_types_and_handling.md#50-access-posture-bands).",
+            "See [CS-4.305 Part A §5.0](../z_corpus_systems/cs_04.305_information_types_and_handling.md#50-access-posture-bands).",
         )
-        qualified = "See [CS-4.305 Part A §5.0](../corpus_systems/cs_04.305_information_types_and_handling.md#50-x).\n"
+        qualified = "See [CS-4.305 Part A §5.0](../z_corpus_systems/cs_04.305_information_types_and_handling.md#50-x).\n"
         self.assertEqual(findings_for({CJS: FILES[CJS] + qualified}), [])
 
     def test_code_headings_and_dated_rows_are_out_of_scope(self) -> None:

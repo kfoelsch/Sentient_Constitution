@@ -70,7 +70,7 @@ The disposition may be full, provisional, or not certified under the applicable 
 
 ### 4. Records and Continuing Review
 
-The System Certification Record carries the classification, evaluation, disposition, conditions, and review material required by the detailed rules. Its contents are in [Subcore 8-E System Certification Record Contents](subcore_08.050_system_certification_record_contents.md). Publication, monitoring, challenge, recertification, and reopening are governed by [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md). Worked illustrations are in [CS-8.320 — System Alignment Certification Illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations).
+The System Certification Record carries the classification, evaluation, disposition, conditions, and review material required by the detailed rules. Its contents are in [Subcore 8-E System Certification Record Contents](subcore_08.050_system_certification_record_contents.md). Publication, monitoring, challenge, recertification, and reopening are governed by [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md). Worked illustrations are in [CS-8.320 — System Alignment Certification Illustrations](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations).
 
 At certification and recertification, the reviewing forum must check the System’s compliance with [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) where it applies. The System Certification Record must show which corrections proved effective, the evidence for that conclusion, and what remains open for follow-up.
 
@@ -80,6 +80,6 @@ Certification findings and system operation may supply facts to Standing Records
 
 ---
 
-**Previous file:** [subcore_07.390_public_essentials_supply_office.md](subcore_07.390_public_essentials_supply_office.md)
+**Previous file:** [subcore_07.390_public_essentials_supply_office.md](z_subcore_offices/subcore_07.390_public_essentials_supply_office.md)
 
 **Next file:** [subcore_08.010_system_classification.md](subcore_08.010_system_classification.md)

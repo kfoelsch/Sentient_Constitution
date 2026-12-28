@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - زیریں: اصول: [تمہید §3.3 حکمرانی تہہ ضبط](../core_00_preamble.md#33-حکمرانی-کی-تہیں)؛ [باب یکم §5 آزادی](../core_01_a_values_principles.md#7-freedom-bounded-agency)۔
 - مالک تہہ: [باب دوازدہم: آئینی معاہدہ، جواز، اجازت اور ذمہ دارانہ انتظام](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)؛ [دفعہ X-C: حکمرانی میں شرکت اور ووٹ کا حق](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)۔
 - جھرمٹ جزو: [*آئینی معاہدہ تہہ اور بنیادی آئینی پسند*](corpus_and_authority.md#آئینی-معاہدہ-تہہ)
-- ساتھ پڑھیں: [بنیادی آئینی پسند](corpus_and_authority.md#بنیادی-آئینی-پسند)، [متاثر فریقوں کی پابند پسند](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [متاثر فریق حیثیت اور وزن](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)، [حکمرانی](../../../core_05.035_band_accountability.md#governance)۔
+- ساتھ پڑھیں: [بنیادی آئینی پسند](corpus_and_authority.md#بنیادی-آئینی-پسند)، [متاثر فریقوں کی پابند پسند](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [متاثر فریق حیثیت اور وزن](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)، [حکمرانی](../../../core_05.035_band_accountability.md#governance)۔
 - تہہ: **آئینی معاہدہ تہہ (CCL)** — کون حکومت کر سکتا ہے، کس جواز کے طریقے سے، کن پائیدار شرائط پر۔ **متاثر فریقوں کی نظامی شرکت (SSP)** سے الگ۔
 
 </details>
@@ -39,7 +39,7 @@
     - عملی شرکت؛
     - نظامی استعمال، برانڈ، یا بازاری موجودگی بذاتِ خود؛
     - ڈھانچے اور عمل پہلے سے مجاز ہونے کے بعد عام دائرے کی حکمرانی؛ اور
-    - عام [متاثر فریق وزن](../../../definitions/collective_choice_and_association.md#stakeholder-weight) — زیادہ متاثر کو زیادہ آواز دینا — بنیاد یا دوبارہ اجازت ووٹ طے کرنے کے لیے استعمال ([تمہید §3.3 حکمرانی تہہ ضبط](../core_00_preamble.md#33-حکمرانی-کی-تہیں))۔
+    - عام [متاثر فریق وزن](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) — زیادہ متاثر کو زیادہ آواز دینا — بنیاد یا دوبارہ اجازت ووٹ طے کرنے کے لیے استعمال ([تمہید §3.3 حکمرانی تہہ ضبط](../core_00_preamble.md#33-حکمرانی-کی-تہیں))۔
   - **عملی گھر:** [باب دوازدہم](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) اس تہہ کے پابند اجازت، جواز، اور ذمہ دارانہ انتظام کے قواعد بیان کرتا ہے۔
   - **حقوق کی تہہ:** [دفعہ X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*حکمرانی میں شرکت اور ووٹ کا حق*) وہ برابر شرکت کا حق بیان کرتی ہے جسے باب دوازدہم کے وہ قواعد تنگ نہیں کر سکتے۔
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **بنیادی ناکامی:**
     - متاثر فریق مشورہ، عملی شرکت، نظامی استعمال، برانڈ، بازاری موجودگی، یا اثر سے وزن شدہ متاثر فریق عمل کو دستاویزی آئینی اجازت کا متبادل سمجھنا؛
     - جہاں [بنیادی آئینی پسند](corpus_and_authority.md#بنیادی-آئینی-پسند) سیاسی برابری کی تہہ مانگتی ہے، وہاں اثر سے وزن شدہ متاثر فریق ووٹ سے حکمرانی کا اختیار قائم یا پائیدار طور پر دوبارہ ترتیب دینا؛ یا
-    - آئینی اجازت کو اس طرح سمجھنا جیسے وہ پہلے سے مجاز نظاموں یا محدود فیصلہ دائروں کے اندر متاثر فریق شرکت، نمائندگی، [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) یا [واجب العمل کارروائی](../../../definitions/accountability_and_redress.md#due-process-constitutional) کے فرائض مٹا دے ([تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں))۔
+    - آئینی اجازت کو اس طرح سمجھنا جیسے وہ پہلے سے مجاز نظاموں یا محدود فیصلہ دائروں کے اندر متاثر فریق شرکت، نمائندگی، [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) یا [واجب العمل کارروائی](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) کے فرائض مٹا دے ([تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں))۔
 
 ---
 
@@ -72,7 +72,7 @@
 - زیریں: اصول: [باب یکم §5 آزادی](../core_01_a_values_principles.md#7-freedom-bounded-agency)؛ [6. عمل تنازعے کا حل](../core_05__definitions_home.md#integrative-band)۔
 - مالک تہہ: [باب دوازدہم باب یکم §4.1](../../../core_14.000_governance.md#41-entitlement-and-eligibility) (*بنیادی آئینی پسند کے لیے سیاسی برابری کی تہہ*؛ *پائیدار سیاسی آواز کی تہہ*)؛ [دفعہ X-C: حکمرانی میں شرکت اور ووٹ کا حق](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)۔
 - جھرمٹ جزو: [*آئینی معاہدہ تہہ اور بنیادی آئینی پسند*](corpus_and_authority.md#آئینی-معاہدہ-تہہ)
-- ساتھ پڑھیں: [آئینی معاہدہ تہہ](corpus_and_authority.md#آئینی-معاہدہ-تہہ)، [متاثر فریق نمائندگی اور وزن کی حدیں (متاثر فریقوں کی پابند پسند)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)، [متاثر فریقوں کی پابند پسند](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [طریقہ کار انصاف](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional)۔
+- ساتھ پڑھیں: [آئینی معاہدہ تہہ](corpus_and_authority.md#آئینی-معاہدہ-تہہ)، [متاثر فریق نمائندگی اور وزن کی حدیں (متاثر فریقوں کی پابند پسند)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)، [متاثر فریقوں کی پابند پسند](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [طریقہ کار انصاف](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional)۔
 - تہہ: **آئینی معاہدہ تہہ (CCL)**۔ پہلے سے مجاز نظاموں کے اندر **متاثر فریقوں کی نظامی شرکت (SSP)** سے الگ۔
 
 </details>
@@ -92,7 +92,7 @@
     - حقوق تہہ پوائنٹر: [دفعہ X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*حکمرانی میں شرکت اور ووٹ کا حق*)۔
     - [شعور غیر اخراج](../../../core_05.055_band_participation.md#sentience-non-exclusion) کے تحت لاگو۔
   - **دائرے سے باہر:**
-    - کسی دائرے میں پہلے سے مجاز حکمرانی ڈھانچے اور عمل موجود ہونے کے بعد عام اثر سے وزن شدہ متاثر فریق فیصلے — متاثر شعوری وجودوں کو [متاثر فریق](../../../definitions/collective_choice_and_association.md#stakeholder) شناخت اور [متاثر فریق وزن](../../../definitions/collective_choice_and_association.md#stakeholder-weight) کے ذریعے اس پیمانے پر آواز ملتی ہے جتنا وہ متاثر ہیں (**دفعہ XII** (*متاثر فریقوں کی نظامی شرکت، نمائندگی اور واجب العمل کارروائی*) کی پابندیوں سمیت)، برابر وزن والے بنیادی گنتی قواعد سے نہیں؛ اور
+    - کسی دائرے میں پہلے سے مجاز حکمرانی ڈھانچے اور عمل موجود ہونے کے بعد عام اثر سے وزن شدہ متاثر فریق فیصلے — متاثر شعوری وجودوں کو [متاثر فریق](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) شناخت اور [متاثر فریق وزن](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) کے ذریعے اس پیمانے پر آواز ملتی ہے جتنا وہ متاثر ہیں (**دفعہ XII** (*متاثر فریقوں کی نظامی شرکت، نمائندگی اور واجب العمل کارروائی*) کی پابندیوں سمیت)، برابر وزن والے بنیادی گنتی قواعد سے نہیں؛ اور
     - روزمرہ عملی یا پالیسی پسند جو اس اختیار کو مجاز یا پائیدار طور پر دوبارہ ترتیب نہیں دیتیں۔
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -105,7 +105,7 @@
     - بنیادی سوال [متاثر فریق نمائندگی اور وزن کی حدیں (متاثر فریقوں کی پابند پسند)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) کے تحت اونچے اثر والے وزن شدہ پسند کے طور پر دوبارہ راہ نہیں دیے جا سکتے۔
     - [شعور غیر اخراج](../../../core_05.055_band_participation.md#sentience-non-exclusion) لاگو کریں۔
     - وجودی مادہ طبقے (حیاتی، ترکیبی، یا ڈیجیٹل قسم)، کیلنڈر عمر، یا نسب (اصل، نوع، یا ماخوذ) کی بنیاد پر زیادہ یا کم بنیادی آواز نہ دیں۔
-    - شرکت کے خلاف لائی گئی کسی نااہلی پر [طریقہ کار انصاف](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) لاگو کریں۔
+    - شرکت کے خلاف لائی گئی کسی نااہلی پر [طریقہ کار انصاف](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) لاگو کریں۔
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **کیا قائم رہنا چاہیے**
@@ -130,7 +130,7 @@
 - آئینی ڈھانچہ: **انضمامی** پٹی؛ مقصد **شگفتگی** (بنیادی)؛ [مادی داؤ](../core_00_preamble.md#material-stake) کے مطابق [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین) کے ذریعے پیمانہ کرتی ہے۔
 - ٹانگ پار نوٹ: **نگرانی**، **جوابدہی** اور **شرکت** — اختیار کا ڈھیر چوکڑی کی تمام ٹانگوں کے پار جاتا ہے۔
 - باب یکم بنیاد: باب یکم §8.1، §4، باب یکم §6.2، §12.2، §10 (دیکھیں [باب پنجم قطب نما](../core_05__definitions_home.md#باب-پنجم-قطب-نما-اور-تعریف-کا-نقشہ) کا نقشہ)۔
-- ساتھ پڑھیں: مادی طور پر شامل ہو تو [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری)، [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability)، [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی)، [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین) اور باب سیزدہم / باب پانزدہم کی مشینری لاگو کریں۔
+- ساتھ پڑھیں: مادی طور پر شامل ہو تو [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری)، [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی)، [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین) اور باب سیزدہم / باب پانزدہم کی مشینری لاگو کریں۔
 
 </details>
 
@@ -153,7 +153,7 @@
 - **کون سے متن سرکاری آئین گنے جاتے ہیں** — اختیار کردہ، ورژن شدہ کارپس، مسودے، نوٹس، یا غیر سرکاری نقول نہیں؛
 - **اس کارپس کے اندر اختیار کیسے مرتب ہوتا ہے** — موضوعات اوورلیپ کریں تو کون سے ابواب اور تہیں قابو رکھتی ہیں، بشمول [اختیار کا ڈھیر اور داخلی مراتب](corpus_and_authority.md#authority-stack) کے تحت مالک عدمِ منتقلی اور بالادستی اثر؛
 - **جائز اختیار کے بعد کون سا ماخذ جیتے** — پابند فرائض اس دائرے میں غالب رہتے ہیں جو حقیقتاً اختیار کیا گیا؛ اور
-- **دعویٰ شدہ فرائض عمل میں جانچے اور نافذ کیے جا سکتے ہیں یا نہیں** — [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) کے ذریعے، صرف کاغذ پر دعویٰ نہیں۔
+- **دعویٰ شدہ فرائض عمل میں جانچے اور نافذ کیے جا سکتے ہیں یا نہیں** — [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) کے ذریعے، صرف کاغذ پر دعویٰ نہیں۔
 
 جب ان سوالوں میں سے کوئی کھیل میں ہو، جھرمٹ ارکان کو ایک ساتھ پڑھیں، ایک کو اکیلے کافی نہ سمجھیں۔
 
@@ -162,7 +162,7 @@
 - [کارپس](corpus_and_authority.md#کارپس)؛ اور
 - [اختیار کا ڈھیر اور داخلی مراتب](corpus_and_authority.md#authority-stack)۔
 
-[آئینی پابندی](corpus_and_authority.md#آئینی-پابندی) اس قطعے میں جھرمٹ کے ساتھ پڑھی جانے والی معاون تعریف کے طور پر رہتی ہے؛ آزادانہ طور پر نہ مانگی جائے تو یہ اضافی مشترکہ استدعا رکن نہیں۔ کون سا باب کس جوہری دائرے کا مالک ہے اس کا مثبت مالک رجسٹر [تمہید — مثبت مالک رجسٹر](../core_00_preamble.md#4-اصول-تعریفیں-اور-حقوق) میں رہتا ہے (قطعے 4–7)۔ مالک عدمِ منتقلی اور بالادستی اثر [اختیار کا ڈھیر اور داخلی مراتب](corpus_and_authority.md#authority-stack) کے تحت بیان ہیں۔ پابند دعووں کی عملی نفاذ پذیری [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) کے تحت راہ پاتی ہے۔ حکمرانی تہہ متبادل مخالف (آئینی معاہدہ بمقابل متاثر فریقوں کی نظامی شرکت) [تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں) اور [آئینی معاہدہ تہہ](corpus_and_authority.md#آئینی-معاہدہ-تہہ) کے تحت رہتی ہے۔
+[آئینی پابندی](corpus_and_authority.md#آئینی-پابندی) اس قطعے میں جھرمٹ کے ساتھ پڑھی جانے والی معاون تعریف کے طور پر رہتی ہے؛ آزادانہ طور پر نہ مانگی جائے تو یہ اضافی مشترکہ استدعا رکن نہیں۔ کون سا باب کس جوہری دائرے کا مالک ہے اس کا مثبت مالک رجسٹر [تمہید — مثبت مالک رجسٹر](../core_00_preamble.md#4-اصول-تعریفیں-اور-حقوق) میں رہتا ہے (قطعے 4–7)۔ مالک عدمِ منتقلی اور بالادستی اثر [اختیار کا ڈھیر اور داخلی مراتب](corpus_and_authority.md#authority-stack) کے تحت بیان ہیں۔ پابند دعووں کی عملی نفاذ پذیری [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) کے تحت راہ پاتی ہے۔ حکمرانی تہہ متبادل مخالف (آئینی معاہدہ بمقابل متاثر فریقوں کی نظامی شرکت) [تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں) اور [آئینی معاہدہ تہہ](corpus_and_authority.md#آئینی-معاہدہ-تہہ) کے تحت رہتی ہے۔
 
 **بائی پاس مخالف۔** داخلے کے دائرے کے اندر کسی معاملے کو الگ سوالوں میں نہیں کاٹا جا سکتا:
 
@@ -196,7 +196,7 @@
 - زیریں: اصول: [2. آئینی تفسیر](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation)؛ [15. مربوط اطلاق](../core_01_c_stewardship_capacity_principles.md#20-integrated-application) (اختیار کا ڈھیر بمقابل داخلی مراتب باب یکم کے ساتھ پڑھے)۔
 - زیریں: [باب یکم — §8 آئینی تفسیر](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation) (مربوط پڑھائی اور آخری پناہ مراتب)؛ [باب یکم §8.4 آئینی معنی تنازعے کا حل](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution) (*واحد تنازعہ طریقہ کار، شمولیت تہہ سمیت*)؛ [باب چہاردہم — اختیار کنندگان کے لیے داخلی مراتب](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters)؛ [باب شانزدہم](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*شمولیت پل — حفاظت، ایڈیشن، اختیار؛ دوسرا ڈھیر یا تنازعہ ترتیب گھر نہیں*)۔
 - زیریں: [باب ششم — تہہ دائرہ](../../../core_06.000_rights_part_a.md#12-layer-scope)؛ [باب سیزدہم §4 تہہ دائرہ](../../../core_15.000_non_regression.md#4-layer-scope) اور [باب پانزدہم §12 تہہ دائرہ](../../../core_17.000_amendment_ratification.md#12-layer-scope) (*مالک عدمِ منتقلی مقامی طور پر لاگو*)؛ نمبر والے `core_*` دستاویز کے پار باب آغاز مالک بیانات۔
-- ساتھ پڑھیں: [کارپس](corpus_and_authority.md#کارپس)؛ [تمہید — مثبت مالک رجسٹر](../core_00_preamble.md#4-اصول-تعریفیں-اور-حقوق) (*مثبت دائرہ→مالک نقشہ*، قطعے 4–7)؛ [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) (*پابند دعووں کی عملی نفاذ پذیری*)؛ [تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں) اور [آئینی معاہدہ تہہ](corpus_and_authority.md#آئینی-معاہدہ-تہہ) (*حکمرانی تہہ متبادل مخالف*)؛ [آئینی پابندی](corpus_and_authority.md#آئینی-پابندی)؛ **CJS-0.1** (*نفاذ موضوع راہنما*)۔
+- ساتھ پڑھیں: [کارپس](corpus_and_authority.md#کارپس)؛ [تمہید — مثبت مالک رجسٹر](../core_00_preamble.md#4-اصول-تعریفیں-اور-حقوق) (*مثبت دائرہ→مالک نقشہ*، قطعے 4–7)؛ [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (*پابند دعووں کی عملی نفاذ پذیری*)؛ [تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں) اور [آئینی معاہدہ تہہ](corpus_and_authority.md#آئینی-معاہدہ-تہہ) (*حکمرانی تہہ متبادل مخالف*)؛ [آئینی پابندی](corpus_and_authority.md#آئینی-پابندی)؛ **CJS-0.1** (*نفاذ موضوع راہنما*)۔
 
 </details>
 
@@ -243,7 +243,7 @@
     <a id="supremacy-and-enforceability-c"></a>
     - **بالادستی:** کارپس کے پابند فرائض اپنے جائز ماخذ، اختیار، اور حکمرانی تہہ دائرے میں غالب رہتے ہیں۔ یہ بالادستی اثر اس اندراج کو عملی [کارپس](corpus_and_authority.md#کارپس) اور لاگو اختیار یا شمولیت دستاویز کے ساتھ لاگو کرنے کا نتیجہ ہے — بشمول [باب چہاردہم](../../../core_16.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms) کی دیگر پابند معیاروں کے مقابل بالادستی اور [باب چہاردہم §5](../../../core_16.000_expansion_supremacy.md#5-relation-to-applicable-external-law) کی لاگو بیرونی قانون کی عدمِ منتقلی۔ نفاذ، معاون متن، نجی ترتیب، ہنگامی فریم، یا عملی مشق ان پابند فرائض کو ان کے جائز دائرے میں تنگ نہیں کر سکتے۔
 
-    پابند دعووں کی عملی نفاذ پذیری — کاغذی وعدوں کی بجائے قابلِ مشاہدہ، چیلنج پذیر اطاعت — [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) کے تحت جانچی جاتی ہے۔ حکمرانی تہہ متبادل مخالف (آئینی معاہدہ بمقابل متاثر فریقوں کی نظامی شرکت) [تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں) اور [آئینی معاہدہ تہہ](corpus_and_authority.md#آئینی-معاہدہ-تہہ) کے تحت رہتی ہے۔
+    پابند دعووں کی عملی نفاذ پذیری — کاغذی وعدوں کی بجائے قابلِ مشاہدہ، چیلنج پذیر اطاعت — [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) کے تحت جانچی جاتی ہے۔ حکمرانی تہہ متبادل مخالف (آئینی معاہدہ بمقابل متاثر فریقوں کی نظامی شرکت) [تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں) اور [آئینی معاہدہ تہہ](corpus_and_authority.md#آئینی-معاہدہ-تہہ) کے تحت رہتی ہے۔
 
     اختیار کنندگان کے لیے، **باب چہاردہم** پر [اختیار کنندگان کے لیے داخلی مراتب](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters) پابند آئین اور اختیار کردہ نفاذ متن کی لکیر پر یہی جوڑا قاعدہ لاگو کرتا ہے:
     - یہ آئین اور اس کی مربوط تعریفیں قابو رکھتی ہیں کہ متن کیسے پڑھا جائے اور اطاعت کیا گنا جائے؛ اور
@@ -262,7 +262,7 @@
     - جہاں تنازعہ کسی اصطلاح کا معنی ہو، باب پنجم کی مستند تعریف ہر تہہ پر حکمرانی کرتی ہے۔
     - CS، CI، CF اور CJS کے پار راہ بند نفاذ موضوعات پر، مالک شناخت کے بعد **CJS-0.1** (موضوع راہنما) لاگو کریں۔
     - تصدیق کریں کہ پابند فرائض جائز اختیار اور حکمرانی تہہ دائرے میں غالب رہتے ہیں، اور نفاذ، معاون، نجی، یا ہنگامی فریم انہیں تنگ نہیں کرتے۔
-    - ان دعووں کی عملی نفاذ پذیری کے لیے [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) لاگو کریں؛ معاہدہ بمقابل متاثر فریق راہ بندی کے لیے [تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں) لاگو کریں۔
+    - ان دعووں کی عملی نفاذ پذیری کے لیے [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) لاگو کریں؛ معاہدہ بمقابل متاثر فریق راہ بندی کے لیے [تمہید §3.3](../core_00_preamble.md#33-حکمرانی-کی-تہیں) لاگو کریں۔
     - وہ تفسیریں رد کریں جو:
       - ماخذ تقدم الٹ دیں؛
       - ماخذ حیثیت چھپائیں؛
@@ -311,7 +311,7 @@
 
     1. **غیر مذاکرہ پذیر اصول پابندیاں** — باب یکم کی غیر مذاکرہ پذیر سرحدوں کے طور پر [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint) اور [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی)۔
     2. **حقوق کی تہہ پابندیاں** — باب ششم کی کم از کم اور عدمِ سکڑاؤ قواعد جو نفاذ، عمل، حکمرانی، ہنگامی، منتقلی، یا نجی ترتیب فریموں کو محفوظ حقوق تنگ کرنے نہیں دیتے۔
-    3. **حد بندی پابندیاں** — [ضرورت](../../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../../definitions/harm_and_proportionality.md#proportionality)، مؤثر کم سے کم پابندی کا انتخاب، وقت حد، نظرثانی پذیری، اور حقوق متاثر حد بندیوں پر حکمرانی کرنے والا بوجھ کم کرنے کا ضبط۔
+    3. **حد بندی پابندیاں** — [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)، [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)، مؤثر کم سے کم پابندی کا انتخاب، وقت حد، نظرثانی پذیری، اور حقوق متاثر حد بندیوں پر حکمرانی کرنے والا بوجھ کم کرنے کا ضبط۔
     4. **حقائق اور افشا پابندیاں** — [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی)، [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت)، افشا حدیں، اشاعت حدیں، محفوظ ڈیٹا اور داخلی حالت حدیں، اور حفاظت حساس افشا توازن۔
     5. **جائزہ پابندیاں** — [جائزے کی تکمیل کی پابندی](transparency_and_audit.md#جائزے-کی-تکمیل-کی-پابندی)، [مادیت کی دیانت کی پابندی](materiality_and_scrutiny.md#مادیت-کی-دیانت-کی-پابندی)، وقتی مطابقت، متبادل انحراف سے ابطال، اور باب چہارم کے بوجھ، سراغ، اور تصدیق تقاضے۔
     6. **عملی اور نفاذ پابندیاں** — صلاحیت، عمل پذیری، حفاظت، رازداری، وقت، تکنیکی، یا وسائل حدیں صرف اپنے جائز اختیار اور ماخذ تہہ دائرے میں پہچانی گئیں، اور صرف جہاں وہ اونچی اقسام تنگ نہ کریں۔
@@ -324,7 +324,7 @@
       - حفاظت؛ اور
       - ماخذ حیثیت ضبط۔
     - درجہ بند فرائض [تمہید — مثبت مالک رجسٹر](../core_00_preamble.md#4-اصول-تعریفیں-اور-حقوق) کے تحت اپنے مستند مالک گھروں کے مالک رہتے ہیں۔
-    - پابند پابندی دعووں کی عملی نفاذ پذیری [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) کے تحت راہ پاتی ہے۔
+    - پابند پابندی دعووں کی عملی نفاذ پذیری [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) اور [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) کے تحت راہ پاتی ہے۔
   - **دائرے سے باہر:** اختیاری رہنمائی، تمنائی معیار، یا پالیسی ترجیحات جو کسی آئینی دعوے، نظامی عمل، یا حکمرانی عمل کی صحت طے نہ کریں۔
 <a id="constitutional-constraint-a"></a>
 - **کیسے ناپیں اور جانچیں**

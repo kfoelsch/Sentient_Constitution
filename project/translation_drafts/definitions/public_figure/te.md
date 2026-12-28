@@ -4,7 +4,7 @@ AI సహాయంతో చేసిన అనువాద ముసాయి�
 
 ## జాడ మరియు సంబంధాలు
 
-- తదుపరి వినియోగం: [Subcore 7-I §8 Privacy and What It Keeps](../../../../subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps). వ్యక్తి తన ప్రయోజనం తరఫున మాత్రమే మాట్లాడినా ప్రభావ రిజిస్టర్‌లో పేరు నమోదు అవుతుంది.
+- తదుపరి వినియోగం: [Subcore 7-I §8 Privacy and What It Keeps](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps). వ్యక్తి తన ప్రయోజనం తరఫున మాత్రమే మాట్లాడినా ప్రభావ రిజిస్టర్‌లో పేరు నమోదు అవుతుంది.
 - సమూహ భాగం: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - వీటితో చదవండి: [Interested Party](governance_architecture.md#defa-s46-interested-party), [Major Influencer](governance_architecture.md#defa-s47-major-influencer), [Primary Role](governance_architecture.md#defa-s35-primary-role).
 - వర్తించే పొర: [Preamble §3.2](../../../../core_00.000_preamble.md#32-governance-layers)లోని Constitutional Contract Layer (CCL), Stakeholder System Participation (SSP).

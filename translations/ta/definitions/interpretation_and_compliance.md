@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -13,7 +13,7 @@
 
 - மேல்வழி: [அத்தியாயம் இரண்டு §1 — நோக்கமும் பங்கும்](../core_02_definition_structure.md#1-நககமம-பஙகம); [அத்தியாயம் இரண்டு §2 வரையறை முழுமைத் தேவை](../core_02_definition_structure.md#2-வரயற-மழமத-தவ); [அத்தியாயம் மூன்று §2 — கவனிக்கக்கூடிய அமைப்பு நடத்தையிலிருந்து இணக்கமின்மை](../core_03_definition_integrity.md#2-கவனககககடய-அமபப-நடததயலரநத-இணககமனம).
 - கீழ்வழி: [அத்தியாயம் நான்கு §§1 மற்றும் 4 — தனி அமலாக்கமும் சுமை ஒதுக்கீடும்; இணக்கச் சான்று நியமம்](../core_04_burden_traceability_verification.md#1-தன-அமலககமம-சம-ஒதககடம); [அத்தியாயம் எட்டு — பங்களிப்பு, மீறல், நிலைத்தட மாதிரி](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [இணக்கமின்மைக் கண்டறிதல் சுயவிவரம்](../../../core_05.035_band_accountability.md#non-compliance-finding-profile).
-- இதனுடன் படிக்க: [அத்தியாயம் ஒன்று §11.3 தவறான இணக்கக் கண்டறிதல்](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) மற்றும் [§11.4 தவறான இணக்கத் திருத்தமும் கைப்பற்றுதல் பதிலும்](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **அரசியலமைப்பு தவறான இணக்கம்** பொறுப்பான நிர்வாகமும் ஊக்குவிப்பும் பிரிதல்; அது **இணக்கமின்மைக்கு** பதிலீட்டுச் சிட்டை அல்ல; [எஞ்சிய இடர் / தவறான இணக்கம்](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — குறைப்புக்குப் பின் வரம்புடைய எஞ்சிய இடர்; [அமைப்பு இணக்கச் சான்றளிப்பு](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — அத்தியாயம் ஏழில் சான்றளிப்புப் பாலம், பொது இணக்கமின்மைத் தீர்ப்பு அல்ல.
+- இதனுடன் படிக்க: [அத்தியாயம் ஒன்று §11.3 தவறான இணக்கக் கண்டறிதல்](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) மற்றும் [§11.4 தவறான இணக்கத் திருத்தமும் கைப்பற்றுதல் பதிலும்](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **அரசியலமைப்பு தவறான இணக்கம்** பொறுப்பான நிர்வாகமும் ஊக்குவிப்பும் பிரிதல்; அது **இணக்கமின்மைக்கு** பதிலீட்டுச் சிட்டை அல்ல; [எஞ்சிய இடர் / தவறான இணக்கம்](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — குறைப்புக்குப் பின் வரம்புடைய எஞ்சிய இடர்; [அமைப்பு இணக்கச் சான்றளிப்பு](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — அத்தியாயம் ஏழில் சான்றளிப்புப் பாலம், பொது இணக்கமின்மைத் தீர்ப்பு அல்ல.
 
 </details>
 
@@ -30,7 +30,7 @@
     ஒரு வரையறையின் முழுப் பொருள், மதிப்பீடு, அல்லது உலகத் தேவைகளைச் சுருக்கும் தவிர்ப்பு நடத்தை [அத்தியாயம் மூன்றின்](../core_03_definition_integrity.md#அததயயம-மனற-வரயற-மழம-தவரபப-இணககமனம) கீழ் இணக்கமின்மையாக எண்ணப்படும். அதே கட்டுப்பாடு, அத்தியாயங்கள் இரண்டு முதல் நான்கு விளக்கம், சான்று, தடமறிதலை ஆளும் இடத்தில், ஒற்றை இலை வரையறைக்கு வெளியே உள்ள அரசியலமைப்புக் கடமைகளுக்கும் பொருந்தும்.
   - **எல்லைக்கு வெளியே:**
     - பொறுப்பான நிர்வாகமும் ஊக்குவிப்பு அடுக்கிலும் **அரசியலமைப்பு தவறான இணக்கம்** (அத்தியாயம் ஒன்று §11);
-    - குறைப்புக்குப் பின் வரம்புடைய இடர் நிலையாக [எஞ்சிய இடர் / தவறான இணக்கம்](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
+    - குறைப்புக்குப் பின் வரம்புடைய இடர் நிலையாக [எஞ்சிய இடர் / தவறான இணக்கம்](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
     - அத்தியாயம் ஏழின் கீழ் அமைப்பு இணக்கச் சான்றளிப்பு நிலை; மற்றும்
     - அத்தியாயம் எட்டு மீறல்-அச்சு இடச் சிட்டைகள் (அவை சரிபார்க்கப்பட்ட கண்டறிதல்களை வகைப்படுத்துகின்றன; ஒரு வரையறை நிறைவேறியதா என்பதை மீள்வரையறை செய்யா).
 <a id="non-compliance-a"></a>

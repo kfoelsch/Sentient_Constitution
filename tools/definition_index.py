@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import DEFINITIONS_DIR, JOINT_STRUCTURE_DIR
+
 import re
 import sys
 from dataclasses import dataclass, field
@@ -23,14 +25,14 @@ from ch5_single_definition_audit import (  # noqa: E402
 from cjs_odef_format import guidepost_complete  # noqa: E402
 
 CJS3_FILES = (
-    "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md",
-    "corpus_joint_structure/cjs_03.110_oversight_operations.md",
-    "corpus_joint_structure/cjs_03.120_participation_operations.md",
-    "corpus_joint_structure/cjs_03.125_accountability_operations.md",
-    "corpus_joint_structure/cjs_03.130_continuity_operations.md",
-    "corpus_joint_structure/cjs_03.135_integrative_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.105_cross_implementation_operational_terms.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.110_oversight_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.120_participation_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.125_accountability_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.130_continuity_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.135_integrative_operations.md",
 )
-CJS3_PROCESS_HOME = "corpus_joint_structure/cjs_03.115_audit_process.md"
+CJS3_PROCESS_HOME = f"{JOINT_STRUCTURE_DIR}/cjs_03.115_audit_process.md"
 
 CH01_FILES = (
     "core_00.000_preamble.md",
@@ -46,11 +48,11 @@ CLUSTER_HEADING_RE = re.compile(
     r"^##\s+(CJS-3\.(?:110|115|120|125|130|135)\s+§\d+)\s+(.+)$"
 )
 CH5_LINK_RE = re.compile(
-    r"(?:(?:definitions/[a-z_]+|core_05[a-z_\-]+)\.md|Chapter Three|chapter five)",
+    rf"(?:(?:{re.escape(DEFINITIONS_DIR)}/[a-z_]+|core_05[a-z_\-]+)\.md|Chapter Three|chapter five)",
     re.I,
 )
 CH5_TERM_LINK_RE = re.compile(
-    r"\[([^\]]+)\]\((?:\.\./)?((?:definitions/[a-z_]+|core_05[a-z_\-]+)\.md)(?:#[^)]*)?\)"
+    rf"\[([^\]]+)\]\((?:\.\./)?((?:{re.escape(DEFINITIONS_DIR)}/[a-z_]+|core_05[a-z_\-]+)\.md)(?:#[^)]*)?\)"
 )
 DEF_CLUSTER_RE = re.compile(r"\bDef\.([OPACI]\d+)\b")
 PRINCIPLE_HEADING_RE = re.compile(r"^(#{3,4})\s+(\d+(?:\.\d+)*)(?:\.)?\s+(.+)$")
@@ -443,15 +445,15 @@ def ch5_term_lookup(entries: list[Ch5Entry]) -> dict[str, Ch5Entry]:
 # Tetrad leg heads live in apex files as letter-form O/M/A/C without #### titles,
 # so collect_ch5_entries does not index them. Surface them for creep / anti-redefinition checks.
 TETRAD_APEX_HEADS: tuple[tuple[str, str, str], ...] = (
-    ("Participation", "definitions/apex_participation_leg.md", "#participation-constitutional"),
-    ("Oversight", "definitions/apex_oversight_leg.md", "#oversight-constitutional"),
-    ("Accountability", "definitions/apex_accountability_leg.md", "#accountability"),
-    ("Timeliness", "definitions/apex_timeliness_leg.md", "#timeliness-constitutional"),
+    ("Participation", f"{DEFINITIONS_DIR}/apex_participation_leg.md", "#participation-constitutional"),
+    ("Oversight", f"{DEFINITIONS_DIR}/apex_oversight_leg.md", "#oversight-constitutional"),
+    ("Accountability", f"{DEFINITIONS_DIR}/apex_accountability_leg.md", "#accountability"),
+    ("Timeliness", f"{DEFINITIONS_DIR}/apex_timeliness_leg.md", "#timeliness-constitutional"),
 )
 AIM_APEX_HEADS: tuple[tuple[str, str, str], ...] = (
-    ("Flourishing", "definitions/apex_flourishing_aim.md", "#flourishing-constitutional"),
-    ("Continuity", "definitions/apex_continuity_aim.md", "#continuity-aim-constitutional"),
-    ("Continuity (Constitutional Aim)", "definitions/apex_continuity_aim.md", "#continuity-aim-constitutional"),
+    ("Flourishing", f"{DEFINITIONS_DIR}/apex_flourishing_aim.md", "#flourishing-constitutional"),
+    ("Continuity", f"{DEFINITIONS_DIR}/apex_continuity_aim.md", "#continuity-aim-constitutional"),
+    ("Continuity (Constitutional Aim)", f"{DEFINITIONS_DIR}/apex_continuity_aim.md", "#continuity-aim-constitutional"),
 )
 
 

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_06.010_constitutional_lanes.md",
-  "source_file_sha256": "edb48f12a3c990a46559082cb0f386e6daf508f5046e3727e559ca823b700144",
+  "source_file_sha256": "4e798ba8fe6560c50cb6aba04318dd388f65a149ebacda8d061de8b00e3ff6fa",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 54c18ab5a19880191c54026a24244b4a6505796f (move 2161) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -134,7 +134,7 @@
     "3.2": {
       "source_title": "3.2 Standing-Record Seat Placement and Validity",
       "source_anchor": "32-standing-record-seat-placement-and-validity",
-      "source_section_sha256": "a08c3b1073dfa9508f25734de31566d3503a79d09538849cd0e852d9ae88ad6a",
+      "source_section_sha256": "4f9077567832e544e1db74cfceed86a5f9239288c59b092eb0cf38cb48d3cc18",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -237,7 +237,7 @@
     "3.4": {
       "source_title": "3.4 When Seat Placement Fails",
       "source_anchor": "34-when-seat-placement-fails",
-      "source_section_sha256": "a13e7dd81ba728943eab90d63ce0338ca68d37f86b7b379709ba55db16bab276",
+      "source_section_sha256": "4b3785566f9af1ee0d4ddeb5fb4b4da7b64802d167d54e21db29a4a31ce4812b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -443,7 +443,7 @@
     "4.2": {
       "source_title": "4.2 The Hybrid Mix",
       "source_anchor": "42-the-hybrid-mix",
-      "source_section_sha256": "b49919978e268340d532a509e53c4ce04e9c84d57bb6ae0620a2572df049ac02",
+      "source_section_sha256": "221716135f6a01dc63e33a8fd1ca025f4f43ae44423ab16b98ac8f9078e03aa0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

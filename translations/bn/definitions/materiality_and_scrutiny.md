@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -221,9 +221,9 @@ Implication can exist without misalignment. Misalignment always implies material
       - **বস্তুগত নয়:** গোষ্ঠীর নিজস্ব সামগ্রী কেনায় ব্যবহৃত সদস্যদের যৌথ তহবিল; এবং সদস্যদের জানা-শোনা সাপেক্ষে গোষ্ঠীর নিজস্ব বিজ্ঞপ্তির জন্য রাখা যোগাযোগ-তালিকা।
       - **দায়িত্বপ্রাপ্ত:** **Article II-E** (*Data Handling and Network Dependency*), **Article IX** (*Likeness, Experiential Data, and Publication Rights*), **Article XVI** (*Audit, Transparency, and Independent Verification*), এবং [Chapter Ten §3.7 Record custody and opening authority](../core_11_standing_assessment.md#5-record-custody-and-opening-authority)।
     - <a id="domain-specific-materiality-information"></a>**তথ্য ও সত্য।** *নিরাপত্তা, অর্থ, স্বাস্থ্য, অধিকার বা সামাজিক অবস্থান নিয়ে সিদ্ধান্তে অন্যরা কি পরিচালনাকারী পক্ষের কথাকে সত্য ধরে নির্ভর করবে?*
-      - **বস্তুগত যখন:** পরিচালনাকারী পক্ষটি এমন কিছু বলে, প্রকাশ করে, রেটিং দেয় বা প্রত্যয়ন করে যা অন্যরা এসব সিদ্ধান্তে সত্য বলে যুক্তিসঙ্গতভাবে নির্ভর করবে, এবং তা উৎসকে চেনেন এমনদের বাইরেও পৌঁছায়; অথবা এটি [Info-Sphere](../../../definitions/privacy_and_information.md#info-sphere) অবকাঠামো—যেমন প্ল্যাটফর্ম, সূচি বা রেটিং—চালায়, যা অন্যরা তথ্য খুঁজতে বা বিচার করতে ব্যবহার করে।
+      - **বস্তুগত যখন:** পরিচালনাকারী পক্ষটি এমন কিছু বলে, প্রকাশ করে, রেটিং দেয় বা প্রত্যয়ন করে যা অন্যরা এসব সিদ্ধান্তে সত্য বলে যুক্তিসঙ্গতভাবে নির্ভর করবে, এবং তা উৎসকে চেনেন এমনদের বাইরেও পৌঁছায়; অথবা এটি [Info-Sphere](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) অবকাঠামো—যেমন প্ল্যাটফর্ম, সূচি বা রেটিং—চালায়, যা অন্যরা তথ্য খুঁজতে বা বিচার করতে ব্যবহার করে।
       - **বস্তুগত নয়:** মতামত, শিল্প, ব্যক্তিগত বয়ান ও চিঠিপত্রকে সেভাবেই উপস্থাপন করা; এবং উৎসকে চেনেন এমনদের মধ্যে নির্ভুল তথ্য ভাগ করা।
-      - **দায়িত্বপ্রাপ্ত:** [Truth (Constitutional Constraint)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XIII-C** (*Prohibition of False Trust and Misleading Reliance*), এবং **Article XV** (*Info-Sphere Integrity*)।
+      - **দায়িত্বপ্রাপ্ত:** [Truth (Constitutional Constraint)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*), **Article XIII-C** (*Prohibition of False Trust and Misleading Reliance*), এবং **Article XV** (*Info-Sphere Integrity*)।
     - <a id="domain-specific-materiality-dependence"></a>**নির্ভরতা ও প্রস্থান।** *অন্যরা পরিচালনাকারী পক্ষ ছাড়লে, প্রতিস্থাপন করলে বা পরিচালনাকারী পক্ষটি ব্যর্থ হলে কি বাস্তব কিছু হারাবে?*
       - **বস্তুগত যখন:** অন্যরা পরিচালনাকারী পক্ষটির ওপর এমনভাবে নির্ভরশীল হয়ে পড়েছে যে পরিচালনাকারী পক্ষটিকে প্রত্যাখ্যান, প্রতিস্থাপন বা ত্যাগ করলে তাদের উল্লেখযোগ্য ক্ষতি হবে—যেমন প্রবেশাধিকার, উপাত্ত, আয়, সম্প্রদায় বা সহজে পুনরুদ্ধার করা যায় না এমন সময়; অথবা এর ব্যর্থতা বা প্রত্যাহার অন্যদের মধ্যে ছড়িয়ে পড়বে ([নির্ভরতা](../../../core_05.040_band_continuity.md#dependency), [ক্রমবর্ধমান ব্যর্থতা](../../../core_05.040_band_continuity.md#cascading-failure))।
       - **বস্তুগত নয়:** এমন নির্ভরতা যা অন্যরা উল্লেখযোগ্য ক্ষতি ছাড়াই ত্যাগ করতে পারে।
@@ -305,7 +305,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <summary><strong><span style="color: #2563eb;">সন্ধান</span></strong></summary>
 
 - Downstream: Principles: [Chapter Nine §3 Whole-System Certification Evaluation](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (9.000 §3) through [§5 Rights-Floor and Domain Evaluations](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations); [2.1. Non-Negotiable Constraints: Safety and Truth](../core_01_a_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**সুরক্ষা** / **সত্য** ঘাটতি পথে)
-- সঙ্গে পড়ুন: [তাৎপর্য নির্ণয়](materiality_and_scrutiny.md#তৎপরয-নরণয), [ব্যবস্থাগত তাৎপর্য](../../../core_03.000_definitions_home.md#accountability-band), [ঝুঁকি](../../../core_05.040_band_continuity.md#risk), [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত), and [অর্থপূর্ণ কর্তৃত্ব](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- সঙ্গে পড়ুন: [তাৎপর্য নির্ণয়](materiality_and_scrutiny.md#তৎপরয-নরণয), [ব্যবস্থাগত তাৎপর্য](../../../core_03.000_definitions_home.md#accountability-band), [ঝুঁকি](../../../core_05.040_band_continuity.md#risk), [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত), and [অর্থপূর্ণ কর্তৃত্ব](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -317,7 +317,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **পরিসরে:** A non-trivial drop in how well a protected constitutional condition holds, covering:
     - [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত); or
-    - [অর্থপূর্ণ কর্তৃত্ব](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [অর্থপূর্ণ কর্তৃত্ব](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **পরিসরের বাইরে:** Trivial dips in operational metrics or system throughput, planned maintenance, or temporary blips that do not meaningfully reduce safety, epistemic integrity, or meaningful agency.
 <a id="material-degradation-a"></a>
 - **কীভাবে পরিমাপ ও মূল্যায়ন করতে হয়**
@@ -330,7 +330,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <a id="material-degradation-c"></a>
 - **যা ধরে রাখতে হবে**
   - **প্রাথমিক ব্যর্থতা:** material degradation not treated as material under [তাৎপর্য নির্ণয়](materiality_and_scrutiny.md#তৎপরয-নরণয).
-  - **দ্বিতীয় ব্যর্থতা:** keeping proxy indicators looking stable while [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত), or [অর্থপূর্ণ কর্তৃত্ব](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **দ্বিতীয় ব্যর্থতা:** keeping proxy indicators looking stable while [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত), or [অর্থপূর্ণ কর্তৃত্ব](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

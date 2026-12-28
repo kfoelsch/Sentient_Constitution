@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - অধঃ: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - Cross-leg note: integrative with **Accountability** where contest and correction are implicated.
 - অধ্যায় এক basis: অধ্যায় এক §8.2, §3.3, §4, §12.1, §12.2 (see [কম্পাস](../core_05__definitions_home.md#অধযয-পচ-কমপস-ও-সজঞ-মনচতর) map).
-- সঙ্গে পড়ুন: Apply [সদ্বিশ্বাস](../../../definitions/truth_and_publication.md#good-faith), [তাৎপর্য নির্ণয়](materiality_and_scrutiny.md#তৎপরয-নরণয), [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency), [স্বচ্ছতা](transparency_and_audit.md#সবচছত), [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত), [যাচাইযোগ্যতা](transparency_and_audit.md#যচইযগযত), [চ্যালেঞ্জ-যোগ্যতা](../../../definitions/accountability_and_redress.md#contestability), [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [ঝুঁকি](../../../core_05.040_band_continuity.md#risk), and অধ্যায় দুই থেকে চার mechanics where বস্তুগতভাবে জড়িত.
+- সঙ্গে পড়ুন: Apply [সদ্বিশ্বাস](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [তাৎপর্য নির্ণয়](materiality_and_scrutiny.md#তৎপরয-নরণয), [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency), [স্বচ্ছতা](transparency_and_audit.md#সবচছত), [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত), [যাচাইযোগ্যতা](transparency_and_audit.md#যচইযগযত), [চ্যালেঞ্জ-যোগ্যতা](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [ঝুঁকি](../../../core_05.040_band_continuity.md#risk), and অধ্যায় দুই থেকে চার mechanics where বস্তুগতভাবে জড়িত.
 
 </details>
 
@@ -76,7 +76,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 <details>
 <summary><strong><span style="color: #2563eb;">সন্ধান</span></strong></summary>
 
-- সঙ্গে পড়ুন: Apply [তাৎপর্য নির্ণয়](materiality_and_scrutiny.md#তৎপরয-নরণয), [মূল্যায়ন সম্পূর্ণতা বন্ধন](transparency_and_audit.md#মলযযন-সমপরণত-বনধন), [বিরোধী, স্কেল করা ও শোষিত শর্ত](materiality_and_scrutiny.md#বরধ-সকল-কর-ও-শষত-শরত), [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত), [আনুপাতিকতা](../../../definitions/harm_and_proportionality.md#proportionality), [ব্যবস্থা সীমানা](../../../core_05.040_band_continuity.md#system-boundaries), and অধ্যায় দুই থেকে চার mechanics where বস্তুগতভাবে জড়িত.
+- সঙ্গে পড়ুন: Apply [তাৎপর্য নির্ণয়](materiality_and_scrutiny.md#তৎপরয-নরণয), [মূল্যায়ন সম্পূর্ণতা বন্ধন](transparency_and_audit.md#মলযযন-সমপরণত-বনধন), [বিরোধী, স্কেল করা ও শোষিত শর্ত](materiality_and_scrutiny.md#বরধ-সকল-কর-ও-শষত-শরত), [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত), [আনুপাতিকতা](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [ব্যবস্থা সীমানা](../../../core_05.040_band_continuity.md#system-boundaries), and অধ্যায় দুই থেকে চার mechanics where বস্তুগতভাবে জড়িত.
 
 </details>
 
@@ -138,9 +138,9 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - prestige;
     - scale; or
     - complexity.
-  - **দ্বিতীয় মাপ:** [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত), [যাচাইযোগ্যতা](transparency_and_audit.md#যচইযগযত), [স্বচ্ছতা](transparency_and_audit.md#সবচছত), and [চ্যালেঞ্জ-যোগ্যতা](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **দ্বিতীয় মাপ:** [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত), [যাচাইযোগ্যতা](transparency_and_audit.md#যচইযগযত), [স্বচ্ছতা](transparency_and_audit.md#সবচছত), and [চ্যালেঞ্জ-যোগ্যতা](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **দ্বিতীয় মূল্যায়ন:** প্রাথমিক মাপ পরীক্ষা করার সময় also check [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত), [যাচাইযোগ্যতা](transparency_and_audit.md#যচইযগযত), and [চ্যালেঞ্জ-যোগ্যতা](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [পূর্বদৃশ্যতা সতর্কতা](truth_and_publication.md#পরবদশযত-সতরকত).
+    **দ্বিতীয় মূল্যায়ন:** প্রাথমিক মাপ পরীক্ষা করার সময় also check [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত), [যাচাইযোগ্যতা](transparency_and_audit.md#যচইযগযত), and [চ্যালেঞ্জ-যোগ্যতা](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [পূর্বদৃশ্যতা সতর্কতা](truth_and_publication.md#পরবদশযত-সতরকত).
   - **তৃতীয় মাপ:** [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](materiality_and_scrutiny.md#সথলভষকত-সকত-বচযত) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **তৃতীয় মূল্যায়ন:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](materiality_and_scrutiny.md#সথলভষকত-সকত-বচযত) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 
 - **এটি কী**
   - **পরিসরে:** A standard of reasonable analysis sized to impact, covering:
-    - analysis depth that scales with [বস্তুগত প্রভাব](materiality_and_scrutiny.md#বসতগত-পরভব), [ঝুঁকি](../../../core_05.040_band_continuity.md#risk), and [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency) under [আনুপাতিকতা](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [বস্তুগত প্রভাব](materiality_and_scrutiny.md#বসতগত-পরভব), [ঝুঁকি](../../../core_05.040_band_continuity.md#risk), and [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency) under [আনুপাতিকতা](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - required evaluation boundaries, including:
       - interactions;
       - dependency;
@@ -233,7 +233,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *সহজ ভাষায়: even true publication can be constrained when it foreseeably enables targeted harm, coercion, large-scale harmful coordination, or cascading failure.*
 
 - **এটি কী**
-  - **পরিসরে:** Publication that goes out through channels that can broadly affect the shared information environment ([তথ্যমণ্ডল](../../../definitions/privacy_and_information.md#info-sphere)), cause [ক্ষতি](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **পরিসরে:** Publication that goes out through channels that can broadly affect the shared information environment ([তথ্যমণ্ডল](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [ক্ষতি](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **পরিসরের বাইরে:** Ordinary true reporting without a foreseeable systemic-harm or harmful-coordination pathway, or ordinary truthfulness disputes under the recklessness floor.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **কীভাবে পরিমাপ ও মূল্যায়ন করতে হয়**
@@ -243,12 +243,12 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - সমন্বয়;
     - [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint);
     - exploitation of vulnerabilities; and
-    - [তথ্যমণ্ডল](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [তথ্যমণ্ডল](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **যা ধরে রাখতে হবে**
   - Even factually accurate publication is constrained where its primary or [যুক্তিসঙ্গতভাবে পূর্বদৃশ্য](truth_and_publication.md#যকতসঙগতভব-পরবদশয) effect is to enable:
     - targeted [ক্ষতি](../../../core_05.035_band_accountability.md#harm);
-    - [জবরদস্তি ও কারসাজি](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [জবরদস্তি ও কারসাজি](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - large-scale harmful সমন্বয়;
     - [ধারাবাহিক ব্যর্থতা](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত).
@@ -266,7 +266,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *সহজ ভাষায়: do not publish restricted data or expose another sentient's protected inner cognitive or emotional states.*
 
 - **এটি কী**
-  - **পরিসরে:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [তথ্যমণ্ডল](../../../definitions/privacy_and_information.md#info-sphere).
+  - **পরিসরে:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [তথ্যমণ্ডল](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **পরিসরের বাইরে:** Ordinary public facts, lawfully released information, or publication limited for systemic-harm reasons rather than for protected data or internal-state exposure.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **কীভাবে পরিমাপ ও মূল্যায়ন করতে হয়**
@@ -288,7 +288,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *সহজ ভাষায়: if you publish something as fact, do not knowingly lie — and do not recklessly ignore accuracy, uncertainty, context, or material interpretive limits.*
 
 - **এটি কী**
-  - **পরিসরে:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [তথ্যমণ্ডল](../../../definitions/privacy_and_information.md#info-sphere).
+  - **পরিসরে:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [তথ্যমণ্ডল](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **পরিসরের বাইরে:**
     - opinion, commentary, or satire that is not presented as a factual assertion; and
     - good-faith error that is neither knowing falsity nor reckless disregard for accuracy, uncertainty, context, or material interpretive limits.
@@ -301,10 +301,10 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - uncertainty;
     - context; or
     - material interpretive limits,
-    from good-faith observation and bounded interpretation, under [সত্য (সাংবিধানিক বন্ধন)](truth_and_publication.md#সতয-সবধনক-বনধন) and [সদ্বিশ্বাস](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [সত্য (সাংবিধানিক বন্ধন)](truth_and_publication.md#সতয-সবধনক-বনধন) and [সদ্বিশ্বাস](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **যা ধরে রাখতে হবে**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by অধ্যায় এগারো **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [সত্য (সাংবিধানিক বন্ধন)](truth_and_publication.md#সতয-সবধনক-বনধন), [সদ্বিশ্বাস](../../../definitions/truth_and_publication.md#good-faith), and [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত).
+  - Good-faith publication of observations, evidence, and bounded interpretations is governed by অধ্যায় এগারো **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [সত্য (সাংবিধানিক বন্ধন)](truth_and_publication.md#সতয-সবধনক-বনধন), [সদ্বিশ্বাস](../../../z_subcore_definitions/truth_and_publication.md#good-faith), and [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত).
   - **প্রাথমিক ব্যর্থতা:** knowingly false publication, or publication made with reckless disregard for:
     - accuracy;
     - uncertainty;
@@ -407,5 +407,5 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - selective disclosure; or
     - structurally misleading presentation —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, and uncertain.
-  - **দ্বিতীয় ব্যর্থতা:** jargon, stacked complexity, or procedural opacity used to defeat [চ্যালেঞ্জ-যোগ্যতা](../../../definitions/accountability_and_redress.md#contestability) or [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত) where materially relevant.
+  - **দ্বিতীয় ব্যর্থতা:** jargon, stacked complexity, or procedural opacity used to defeat [চ্যালেঞ্জ-যোগ্যতা](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [নিরীক্ষাযোগ্যতা](transparency_and_audit.md#নরকষযগযত) where materially relevant.
   - **তৃতীয় ব্যর্থতা:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where অধ্যায় এক forbids that substitution, or refusal of correction after [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](materiality_and_scrutiny.md#সথলভষকত-সকত-বচযত) is reasonably observable.

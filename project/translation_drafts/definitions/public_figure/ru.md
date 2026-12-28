@@ -5,9 +5,9 @@
 <details>
 <summary>След</summary>
 
-- Последующее правило: [Subcore 7-I §8 Privacy and What It Keeps](../../../../subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps) (S7-I §8). Публичную фигуру указывают в реестре влияния, даже если она выступает только от собственного имени.
-- Компонент кластера: [Governance Architecture, Decentralization, and Concentration](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
-- Читать вместе с [Interested Party](../../../../definitions/governance_architecture.md#defa-s46-interested-party), [Major Influencer](../../../../definitions/governance_architecture.md#defa-s47-major-influencer) и [Primary Role](../../../../definitions/governance_architecture.md#defa-s35-primary-role).
+- Последующее правило: [Subcore 7-I §8 Privacy and What It Keeps](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps) (S7-I §8). Публичную фигуру указывают в реестре влияния, даже если она выступает только от собственного имени.
+- Компонент кластера: [Governance Architecture, Decentralization, and Concentration](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Читать вместе с [Interested Party](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party), [Major Influencer](../../../../z_subcore_definitions/governance_architecture.md#defa-s47-major-influencer) и [Primary Role](../../../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role).
 - Уровень: применяется в слоях **Constitutional Contract Layer (CCL)** и **Stakeholder System Participation (SSP)** согласно [Преамбуле §3.2](../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -16,15 +16,15 @@
 
 - **Что это такое**
   - **В пределах охвата:**
-    - **Охватывает:** разумное существо, которое занимает или занимало государственную должность, [Primary Role](../../../../definitions/governance_architecture.md#defa-s35-primary-role) либо место в [covered body](../../../../definitions/governance_architecture.md#defa-s41-covered-body), или является кандидатом на такую должность или место; либо широко известно публике, например как знаменитость, так что его имя придает контакту вес сверх его собственного интереса.
+    - **Охватывает:** разумное существо, которое занимает или занимало государственную должность, [Primary Role](../../../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role) либо место в [covered body](../../../../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body), или является кандидатом на такую должность или место; либо широко известно публике, например как знаменитость, так что его имя придает контакту вес сверх его собственного интереса.
     - **Правило:** применять указанные здесь критерии публичной фигуры к статусу разумного существа в данном деле.
     - **Не является защитой:** известность, возникшая только из-за рассматриваемого дела, не устанавливает статус публичной фигуры.
   - **Вне охвата:** разумное существо, известное только в своей общине, на работе или в профессиональной сфере, либо известное публике исключительно из-за данного дела.
-  - **Зависит от:** [Primary Role](../../../../definitions/governance_architecture.md#defa-s35-primary-role) и [Covered Body](../../../../definitions/governance_architecture.md#defa-s41-covered-body).
+  - **Зависит от:** [Primary Role](../../../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role) и [Covered Body](../../../../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body).
   - Эта запись задает значение Chapter Three; операционное правило приведено в Subcore 7-I §8.
 <a id="public-figure-a"></a>
 - **Как измерять и оценивать**
-  - **Основная мера:** [Accountability measurement family](../../../../definitions/apex_accountability_leg.md#measuring-accountability) проверяет, стала ли видимой власть людей, чьи имена имеют вес.
+  - **Основная мера:** [Accountability measurement family](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) проверяет, стала ли видимой власть людей, чьи имена имеют вес.
     **Основная оценка:** проверить, что каждое разумное существо, занимающее или занимавшее государственную должность, Primary Role либо место в covered body, считалось публичной фигурой, а его контакт, связанный с влиянием, был внесен в реестр влияния без публикации личных контактных данных.
 <a id="public-figure-c"></a>
 - **Что должно соблюдаться**

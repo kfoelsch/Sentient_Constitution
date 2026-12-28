@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - Anayasal çerçeve: **Oversight** leg; **Flourishing** aim (primary); scales with [maddi pay](../core_00_preamble.md#material-stake) via [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination).
 - Birinci Bölüm dayanağı: Birinci Bölüm §8.2, §4, §12.1, §12.2 (see [Beşinci Bölüm pusulası](../core_05__definitions_home.md#beşinci-bölüm-pusulası-ve-tanım-haritası) map).
-- Birlikte oku: Apply [Hesap verebilirlik](apex_accountability_leg.md#accountability), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Usul adilliği](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [Korumalı bildirim (İhbar)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Risk](../../../core_05.040_band_continuity.md#risk), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), ve Chapters Two through Four mechanics where materially implicated.
+- Birlikte oku: Apply [Hesap verebilirlik](apex_accountability_leg.md#accountability), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Usul adilliği](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [Korumalı bildirim (İhbar)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Risk](../../../core_05.040_band_continuity.md#risk), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), ve Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -72,7 +72,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Küme bileşeni: [Def.O1 Şeffaflık, denetlenebilirlik ve doğrulama](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- Birlikte oku: [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [Hesap verebilirlik](apex_accountability_leg.md#accountability), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), [Şeffaflık](transparency_and_audit.md#şeffaflık), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [Kanıt koruma](transparency_and_audit.md#kanıt-koruma), ve [Değerlendirme tamamlama kısıtı](transparency_and_audit.md#değerlendirme-tamamlama-kısıtı).
+- Birlikte oku: [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [Hesap verebilirlik](apex_accountability_leg.md#accountability), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), [Şeffaflık](transparency_and_audit.md#şeffaflık), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [Kanıt koruma](transparency_and_audit.md#kanıt-koruma), ve [Değerlendirme tamamlama kısıtı](transparency_and_audit.md#değerlendirme-tamamlama-kısıtı).
 - Birlikte oku: **Madde XVI** (*Audit, Transparency, ve Independent Verification*); [Sistem hizalama belgelendirmesi](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [core_02_definition_structure.md](../core_02_definition_structure.md) Chapters Two through Four.
 - Yönetici kapısı (işlemsel değil): This definition is the property layer of the audit stack. Binding next-step statement: [Operative steward statement (Madde XVI)](../core_06_rights_part_c.md). Three-layer picture: [Madde XVI](../../../core_06.010_rights_part_c.md#audit-three-layers).
 
@@ -96,7 +96,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 - **Nasıl ölçülür ve değerlendirilir**
   - **Birincil ölçü:** [Gözetim ölçüm ailesi](apex_oversight_leg.md#oversight-measurement-family) — *Algılayanlar sistemlerin temsil ettiğini görebilir, doğrulayabilir ve ona bel bağlayabilir mi?* Bunu burada şunu sormak için kullanın: outsiders can reconstruct and check what the system did across the material times, states, ve contexts — including whether claimed compliance rests on real capability, not paper alone.
 
-    **Birincil değerlendirme:** It must work across relevant conditions and [Etkilenen taraf](../../../definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) and [Gözetim](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [Risk](../../../core_05.040_band_continuity.md#risk), ve constitutional misalignment across:
+    **Birincil değerlendirme:** It must work across relevant conditions and [Etkilenen taraf](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) and [Gözetim](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [Risk](../../../core_05.040_band_continuity.md#risk), ve constitutional misalignment across:
     - [Sistem sınırları](../../../core_05.040_band_continuity.md#system-boundaries);
     - işletme durumları; ve
     - [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar).
@@ -106,10 +106,10 @@ Bkz. **Ortak çağrı ve karşılama**.
       - kâğıt denetimler;
       - acil durum pratiği; ya da
       - gözlemlenemez iddialar.
-  - **İkincil ölçü:** [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [Kanıt koruma](transparency_and_audit.md#kanıt-koruma), ve [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
+  - **İkincil ölçü:** [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [Kanıt koruma](transparency_and_audit.md#kanıt-koruma), ve [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
 
     **İkincil değerlendirme:** Birincil yanıtı denetlerken:
-    - sorumlu yönetim yinelenen karşılaştırılabilir ölçülere bel bağladığında, denetim yolları zaman içindeki değişimi ve iddia edildiğinde eşik-tetiklemeli izlemeyi incelemeyi desteklemelidir ([Birinci Bölüm §9.3 Institutional Development](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality)); and
+    - sorumlu yönetim yinelenen karşılaştırılabilir ölçülere bel bağladığında, denetim yolları zaman içindeki değişimi ve iddia edildiğinde eşik-tetiklemeli izlemeyi incelemeyi desteklemelidir ([Birinci Bölüm §9.3 Institutional Development](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); and
     - confirm audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, ve effects that matter — and is available for independent [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik) and [Gözetim](apex_oversight_leg.md#oversight-constitutional).
   - **Üçüncül ölçü:** [Vekil sapması](materiality_and_scrutiny.md#vekil-sapması) — where sampling, metrics, or ceremonial review stands in for practical reconstruction.
 
@@ -141,7 +141,7 @@ Bkz. **Ortak çağrı ve karşılama**.
       - durumlar;
       - bağlamlar; ya da
       - [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar);
-    - supremacy or compliance claims while suppressing [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
+    - supremacy or compliance claims while suppressing [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
   - **Üçüncül başarısızlık:** audit sampling or "the metric looks fine" treated as decisive where [Vekil sapması](materiality_and_scrutiny.md#vekil-sapması) is reasonably observable.
 
 ---
@@ -157,7 +157,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 
 - Küme bileşeni: [Def.O1 Şeffaflık, denetlenebilirlik ve doğrulama](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Aşağı: Oversight measurement family (*evaluation coverage as constitutional measurement*); [Yedinci Bölüm §3 Bütün-sistem belgelendirme değerlendirmesi](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*SAC whole-system evaluation*); [Yedinci Bölüm Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record*); [CS-5 — Design, testing, verification, ve deployment](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*testing, stress, ve regression coverage*).
-- Birlikte oku: [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Sistem hizalama belgelendirmesi](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Kapsam belgesi](../../../core_03.000_definitions_home.md#continuity-band), [Sistem sınırları](../../../core_05.040_band_continuity.md#system-boundaries), [Sistem sınırı bütünlüğü](../../../core_05.040_band_continuity.md#system-boundary-integrity), [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar), [Sistem oluşturma](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), ve [İşletme oluşturma](../../../definitions/collective_choice_and_association.md#business-creation-constitutional).
+- Birlikte oku: [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Sistem hizalama belgelendirmesi](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Kapsam belgesi](../../../core_03.000_definitions_home.md#continuity-band), [Sistem sınırları](../../../core_05.040_band_continuity.md#system-boundaries), [Sistem sınırı bütünlüğü](../../../core_05.040_band_continuity.md#system-boundary-integrity), [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar), [Sistem oluşturma](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), ve [İşletme oluşturma](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional).
 
 </details>
 
@@ -215,7 +215,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 
 - Aşağı: Principles: [§3 Pazarlığa kapalı ilke kısıtları: Güvenlik ve Doğruluk](../core_01_a_values_principles.md), [Birinci Bölüm §6 Süreç çatışması çözümü](apex_oversight_leg.md), ve [10.2.1 Preservation of Epistemic Integrity](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity), where materially relevant evidence must remain available for truth, safety, review, ve correction.
 - Küme bileşeni: [Def.O1 Şeffaflık, denetlenebilirlik ve doğrulama](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- Birlikte oku: [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [Şeffaflık](transparency_and_audit.md#şeffaflık), [Hesap verebilirlik](apex_accountability_leg.md#accountability), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Usul adilliği](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [Korumalı bildirim (İhbar)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), ve [Onarım ve giderme](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
+- Birlikte oku: [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), [Şeffaflık](transparency_and_audit.md#şeffaflık), [Hesap verebilirlik](apex_accountability_leg.md#accountability), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Usul adilliği](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [Korumalı bildirim (İhbar)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), ve [Onarım ve giderme](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
 
 </details>
 
@@ -267,7 +267,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 
 - Küme bileşeni: [Def.O1 Şeffaflık, denetlenebilirlik ve doğrulama](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Aşağı: **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Type O baseline for Class A/B/C systems*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*typing and O/E/G relationship*); [Yedinci Bölüm §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*Data Types and Handling Evaluation*); [Yedinci Bölüm Part B §6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*Certification record*); [Yedinci Bölüm Part B §6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*Transparency, auditability, ve contestability*).
-- Birlikte oku: [Şeffaflık](transparency_and_audit.md#şeffaflık), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Risk açıklaması](transparency_and_audit.md#risk-açıklaması), [Kapsam belgesi](../../../core_03.000_definitions_home.md#continuity-band), [Sistem sınırları](../../../core_05.040_band_continuity.md#system-boundaries), [Sistem hizalama belgelendirmesi](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Sistem belgelendirme kaydı](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [Sistem sınıflama kaydı](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [Sistem veri türleri kaydı](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [Sınıflamaya ölçeklenmiş yönetişim](materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim), ve **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
+- Birlikte oku: [Şeffaflık](transparency_and_audit.md#şeffaflık), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Risk açıklaması](transparency_and_audit.md#risk-açıklaması), [Kapsam belgesi](../../../core_03.000_definitions_home.md#continuity-band), [Sistem sınırları](../../../core_05.040_band_continuity.md#system-boundaries), [Sistem hizalama belgelendirmesi](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Sistem belgelendirme kaydı](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [Sistem sınıflama kaydı](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [Sistem veri türleri kaydı](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [Sınıflamaya ölçeklenmiş yönetişim](materiality_and_scrutiny.md#sınıflamaya-ölçeklenmiş-yönetişim), ve **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
 
 </details>
 
@@ -314,9 +314,9 @@ Bkz. **Ortak çağrı ve karşılama**.
     **Birincil değerlendirme:** Compare published disclosure to certified scope from [Kapsam belgesi](../../../core_03.000_definitions_home.md#continuity-band), assigned class, ve [Sistem sınırları](../../../core_05.040_band_continuity.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)**, confirm:
     - a usable public view of the [Kapsam belgesi](../../../core_03.000_definitions_home.md#continuity-band), [Sistem sınıflama kaydı](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [Sistem veri türleri kaydı](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), ve [Sistem belgelendirme kaydı](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (or required contents) at public-baseline fidelity;
     - that purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, ve constitutional compliance are each covered at baseline depth;
-    - that lawful substitutes still support meaningful accountability and [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability); and
+    - that lawful substitutes still support meaningful accountability and [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability); and
     - yasal yayımlama altyapısının bulunduğu yerde ücretsiz çevrimiçi erişilebilirliğin geçerli kalması.
-  - **İkincil ölçü:** [Şeffaflık](transparency_and_audit.md#şeffaflık), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), ve [Risk açıklaması](transparency_and_audit.md#risk-açıklaması) — co-measures that can defeat the floor even when some public artifacts exist.
+  - **İkincil ölçü:** [Şeffaflık](transparency_and_audit.md#şeffaflık), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), ve [Risk açıklaması](transparency_and_audit.md#risk-açıklaması) — co-measures that can defeat the floor even when some public artifacts exist.
 
     **İkincil değerlendirme:** Birincil yanıtı denetlerken, look for:
     - ince özetler;
@@ -349,7 +349,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 
 - Küme bileşeni: [Def.O1 Şeffaflık, denetlenebilirlik ve doğrulama](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Aşağı: Oversight measurement family (*disclosure and assurance as constitutional measurement*); Principles: [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [4.1 Safety](../core_01_a_values_principles.md#4-safety-harm-constraint); [Yedinci Bölüm §3.1 Systemic Scope and Risk Factors](../../../core_09.000_system_alignment_certification_evaluation.md#31-systemic-scope-and-risk-factors) (*SAC evaluation-and-disclosure bridge*); [Yedinci Bölüm Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record — not a separate named risk-disclosure record*).
-- Birlikte oku: [Risk değerlendirmesi](../../../core_05.040_band_continuity.md#risk-evaluation), [Risk](../../../core_05.040_band_continuity.md#risk), [Şeffaflık](transparency_and_audit.md#şeffaflık), [Kamusal gözetim taban açıklaması](transparency_and_audit.md#kamusal-gözetim-taban-açıklaması), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), ve [Sistem hizalama belgelendirmesi](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
+- Birlikte oku: [Risk değerlendirmesi](../../../core_05.040_band_continuity.md#risk-evaluation), [Risk](../../../core_05.040_band_continuity.md#risk), [Şeffaflık](transparency_and_audit.md#şeffaflık), [Kamusal gözetim taban açıklaması](transparency_and_audit.md#kamusal-gözetim-taban-açıklaması), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), ve [Sistem hizalama belgelendirmesi](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 
 </details>
 
@@ -371,7 +371,7 @@ Bkz. **Ortak çağrı ve karşılama**.
   - **Birincil ölçü:** [Gözetim ölçüm ailesi](apex_oversight_leg.md#oversight-measurement-family) — *Algılayanlar sistemlerin temsil ettiğini görebilir, doğrulayabilir ve ona bel bağlayabilir mi?* Bunu burada şunu sormak için kullanın: evaluated systemic risk actually reaches the sentients who need it — not only whether an evaluation exists somewhere.
 
     **Birincil değerlendirme:** Ask whether disclosure is timely, decision-relevant, ve sized to material stake under [Şeffaflık](transparency_and_audit.md#şeffaflık). Read with [Risk değerlendirmesi](../../../core_05.040_band_continuity.md#risk-evaluation) — disclosure without evaluation, or evaluation without disclosure, both fail.
-  - **İkincil ölçü:** [Risk değerlendirmesi](../../../core_05.040_band_continuity.md#risk-evaluation), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), ve [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük) — other checks that can show disclosure failed even when some risk wording is on file.
+  - **İkincil ölçü:** [Risk değerlendirmesi](../../../core_05.040_band_continuity.md#risk-evaluation), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), ve [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük) — other checks that can show disclosure failed even when some risk wording is on file.
 
     **İkincil değerlendirme:** Birincil yanıtı denetlerken, look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from actually understanding it in time.
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 
 - Küme bileşeni: [Def.O1 Şeffaflık, denetlenebilirlik ve doğrulama](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Aşağı: Principles: [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [§9 Sorumlu yönetim ve dağıtılmış anlayış](../core_01_c_stewardship_capacity_principles.md), [10.2.1 Preservation of Epistemic Integrity](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity).
-- Birlikte oku: [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Kamusal gözetim taban açıklaması](transparency_and_audit.md#kamusal-gözetim-taban-açıklaması), [Risk açıklaması](transparency_and_audit.md#risk-açıklaması), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), ve **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
+- Birlikte oku: [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Kamusal gözetim taban açıklaması](transparency_and_audit.md#kamusal-gözetim-taban-açıklaması), [Risk açıklaması](transparency_and_audit.md#risk-açıklaması), [Doğrulanabilirlik](transparency_and_audit.md#doğrulanabilirlik), ve **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
 
 </details>
 
@@ -405,7 +405,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 - **Nedir**
   - **Kapsamda:** Giving affected sentients enough information about how a system behaves outwardly — its limits, uncertainties, ve what depends on it — that they can understand what it does and what risks it creates. Legitimate safety and security limits still apply, consistent with [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük) and [6.2 Epistemic Disclosure Constraints](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints).
     - Maddi bir sistem, kurum, forum süreci ya da benzer yönetilen alan yasal olarak çevrimiçi yayımlayabiliyorsa, taban şeffaflık açıklaması sınıfının gerektirdiği erişim düzeyinde kamuya ücretsiz olmalıdır — not behind a paywall or available only to insiders — wherever [Kamusal gözetim taban açıklaması](transparency_and_audit.md#kamusal-gözetim-taban-açıklaması) applies.
-    - Ham maddeyi yayımlamak yasal korumaları bozacaksa, sahip yine de hesap verebilirliği ya da itiraz edilebilirliği oymadan, çevrimiçi makul biçimde mümkün en güçlü kamusal ikameyi yayımlamalıdır — [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) — for example:
+    - Ham maddeyi yayımlamak yasal korumaları bozacaksa, sahip yine de hesap verebilirliği ya da itiraz edilebilirliği oymadan, çevrimiçi makul biçimde mümkün en güçlü kamusal ikameyi yayımlamalıdır — [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — for example:
       - birleştirme;
       - kimliksizleştirme;
       - özet açıklama;
@@ -440,7 +440,7 @@ Bkz. **Ortak çağrı ve karşılama**.
   - **Birincil başarısızlık:**
     - etkilenen algılayanlar için işlev ve risk hakkında gerçek karar-ilgili açıklık olmadan veri dökümü, belge dağı, ödeme duvarı ya da yalnızca-içeriden erişim; ya da
     - material omissions or disclosures that foreseeably block informed participation or [Gözetim](apex_oversight_leg.md#oversight-constitutional) where required.
-  - **İkincil başarısızlık:** safety- or security-framed limits that defeat materially required clarity without satisfying [Gereklilik](../../../definitions/harm_and_proportionality.md#necessity) and [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality).
+  - **İkincil başarısızlık:** safety- or security-framed limits that defeat materially required clarity without satisfying [Gereklilik](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
   - **Üçüncül başarısızlık:** disclosure volume or formatting treated as decisive where [Vekil sapması](materiality_and_scrutiny.md#vekil-sapması) is reasonably observable.
 
 ---
@@ -463,7 +463,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 
 - Küme bileşeni: [Def.O1 Şeffaflık, denetlenebilirlik ve doğrulama](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Sahip tabanı: [Madde XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility) (*Verification Accessibility*) for practical verification access.
-- Birlikte oku: [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Şeffaflık](transparency_and_audit.md#şeffaflık), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality), [Uygulanabilirlik](../../../definitions/harm_and_proportionality.md#feasibility), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), ve [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar).
+- Birlikte oku: [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Şeffaflık](transparency_and_audit.md#şeffaflık), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [Uygulanabilirlik](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), ve [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar).
 
 </details>
 
@@ -474,9 +474,9 @@ Bkz. **Ortak çağrı ve karşılama**.
 - **Nedir**
   - **Kapsamda:** Whether system behavior, outputs, ve effects can be externally detected, measured, ve independently validated for [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik). Constitutive conditions:
     - bağımsız doğrulamadan önce dışarıdan saptanabilirlik sayılır;
-    - practical access ([Madde XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Uygulanabilirlik](../../../definitions/harm_and_proportionality.md#feasibility));
+    - practical access ([Madde XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Uygulanabilirlik](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - işleç öz-iddiasından bağımsızlık;
-    - proportionate burden under [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality) and [Maddi etki](materiality_and_scrutiny.md#maddi-impact); and
+    - proportionate burden under [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [Maddi etki](materiality_and_scrutiny.md#maddi-impact); and
     - reliability under ordinary stress, misuse, ve [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar).
   - **Kapsam dışında:**
     - yalnızca iç telemetri ya da işlece dönük donanım; ya da
@@ -499,11 +499,11 @@ Bkz. **Ortak çağrı ve karşılama**.
   - **İkincil ölçü:** [Gözetim ölçüm ailesi](apex_oversight_leg.md#oversight-measurement-family) — *Algılayanlar sistemlerin temsil ettiğini görebilir, doğrulayabilir ve ona bel bağlayabilir mi?* Bunu burada şunu sormak için kullanın: observed behavior can be independently validated by reproducible methods in practice.
 
     **İkincil değerlendirme:** Bağımsız doğrulamayı şu yöntemlerle doğrulayın:
-    - affected and appropriately authorized parties can actually perform ([Madde XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Uygulanabilirlik](../../../definitions/harm_and_proportionality.md#feasibility));
+    - affected and appropriately authorized parties can actually perform ([Madde XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Uygulanabilirlik](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - dışarıdan saptanabilir kanıta dayanın — iç iddialara ya da çıkarsanmış niyete değil;
-    - are sized to system impact under [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality) and [Maddi etki](materiality_and_scrutiny.md#maddi-impact); and
+    - are sized to system impact under [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [Maddi etki](materiality_and_scrutiny.md#maddi-impact); and
     - remain reliable under ordinary stress, misuse, ve [Karşıt, ölçeklenmiş ve sömürülen koşullar](materiality_and_scrutiny.md#karşıt-ölçeklenmiş-ve-sömürülen-koşullar).
-  - **Üçüncül ölçü:** [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Maddi etki](materiality_and_scrutiny.md#maddi-impact), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), ve [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt) — co-measures that can defeat verification even when methods are nominally documented.
+  - **Üçüncül ölçü:** [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Maddi etki](materiality_and_scrutiny.md#maddi-impact), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), ve [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt) — co-measures that can defeat verification even when methods are nominally documented.
 
     **Üçüncül değerlendirme:** Birincil ve ikincil yanıtları denetlerken, kâğıtta bir kanal varken bile yukarıdaki kurucu koşullardan herhangi birini karşılayamayan doğrulamayı saptayın.
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@ Bkz. **Ortak çağrı ve karşılama**.
 <a id="verifiability-c"></a>
 - **Neyin geçerli kalması gerekir**
   - **Birincil başarısızlık:**
-    - insufficient external detectability that defeats [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability), or independent validation;
+    - insufficient external detectability that defeats [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability), or independent validation;
     - unverifiable claims under [Denetlenebilirlik](transparency_and_audit.md#denetlenebilirlik), [Şeffaflık](transparency_and_audit.md#şeffaflık), or [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt); or
     - dışarıdan saptanabilir, bağımsız doğrulanmış davranışın kanıtı diye kullanılan işleç öz-iddiası.
   - **İkincil başarısızlık:**
@@ -525,4 +525,4 @@ Bkz. **Ortak çağrı ve karşılama**.
     - düşük etki için aşırı, yüksek etki için göstermelik yükü olan doğrulama;
     - bağımsız nitelikli bir inceleyenin gereken kanıt ve erişimle yeniden üretemediği doğrulama; ya da
     - verification that becomes unreliable under [Makul öngörülebilir](truth_and_publication.md#makul-öngörülebilir) operating, degraded, scaled, or adversarial conditions.
-  - **Üçüncül başarısızlık:** a verification channel that exists on paper while [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.
+  - **Üçüncül başarısızlık:** a verification channel that exists on paper while [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.

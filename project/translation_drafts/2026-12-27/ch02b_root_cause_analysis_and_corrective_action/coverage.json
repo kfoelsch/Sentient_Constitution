@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_02.020_root_cause_analysis_and_corrective_action.md",
-  "source_file_sha256": "a14c601d73d10e7f54c1ad8896a37cd98c3da1d3cff38297e30fb9a5231cdb46",
+  "source_file_sha256": "2f1d70a2815fc643bed4f659c1d00abfcdddcd22edc1e352133856b373320cf4",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at d814559379426df8375719ffe09a8165acf4f873 (move 1977) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },

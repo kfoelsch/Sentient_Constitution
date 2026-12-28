@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -13,7 +13,7 @@
 
 - Yukarı: [İkinci Bölüm §1 — Amaç ve rol](../core_02_definition_structure.md#1-amaç-ve-rol); [İkinci Bölüm §2 Tanım bütünlüğü gereği](../core_02_definition_structure.md#2-tanım-bütünlüğü-gereği); [Üçüncü Bölüm §2 — Gözlemlenebilir sistem davranışından uyumsuzluk](../core_03_definition_integrity.md#2-gözlemlenebilir-sistem-davranışından-uyumsuzluk).
 - Aşağı: [Dördüncü Bölüm §§1 ve 4 — Münhasır yaptırım ve yük tahsisi; Uyum kanıtı standardı](../core_04_burden_traceability_verification.md#1-münhasır-yaptırım-ve-yük-tahsisi); [Sekizinci Bölüm — Katkı, ihlal ve güzergâh modeli](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Uyumsuzluk bulgu profili](../../../core_05.035_band_accountability.md#non-compliance-finding-profile).
-- Birlikte oku: [Birinci Bölüm §11.3 Yanlış hizalanma saptaması](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) ve [§11.4 Yanlış hizalanma düzeltmesi ve ele geçirme yanıtı](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **anayasal yanlış hizalanma** sorumlu yönetim ve teşvik sapmasıdır; **uyumsuzluk** için bir yedek etiket değildir; [Artık risk / yanlış hizalanma](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — azaltmadan sonra sınırlı artık risk; [Sistem hizalama belgelendirmesi](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — Yedinci Bölümdeki belgelendirme köprüsü, genel uyumsuzluk hükmü değil.
+- Birlikte oku: [Birinci Bölüm §11.3 Yanlış hizalanma saptaması](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) ve [§11.4 Yanlış hizalanma düzeltmesi ve ele geçirme yanıtı](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **anayasal yanlış hizalanma** sorumlu yönetim ve teşvik sapmasıdır; **uyumsuzluk** için bir yedek etiket değildir; [Artık risk / yanlış hizalanma](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — azaltmadan sonra sınırlı artık risk; [Sistem hizalama belgelendirmesi](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — Yedinci Bölümdeki belgelendirme köprüsü, genel uyumsuzluk hükmü değil.
 
 </details>
 
@@ -30,7 +30,7 @@
     Bir tanımın tam anlamını, değerlendirmesini ya da gerçek-dünya gereklerini daraltan kaçınmacı davranış, [Üçüncü Bölüm](../core_03_definition_integrity.md#üçüncü-bölüm-tanim-bütünlüğü-kaçinma-ve-uyumsuzluk) altında uyumsuzluk sayılır. Aynı disiplin, yorum, kanıt ve izlenebilirliği İkinci Bölümden Dördüncü Bölümün yönettiği yerde, tek bir yaprak tanımın dışındaki anayasal yükümlülüklere de uygulanır.
   - **Kapsam dışında:**
     - sorumlu yönetim ve teşvik katmanındaki **anayasal yanlış hizalanma** (Birinci Bölüm §11);
-    - azaltmadan sonra sınırlı bir risk durumu olarak [Artık risk / yanlış hizalanma](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
+    - azaltmadan sonra sınırlı bir risk durumu olarak [Artık risk / yanlış hizalanma](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
     - Yedinci Bölüm altında sistem hizalama belgelendirme statüsü; ve
     - Sekizinci Bölüm ihlal-ekseni yuva etiketleri (bunlar doğrulanmış bulguları sınıflar ve bir tanımın karşılanıp karşılanmadığını yeniden tanımlamaz).
 <a id="non-compliance-a"></a>

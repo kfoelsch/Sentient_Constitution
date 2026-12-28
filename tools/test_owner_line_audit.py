@@ -168,51 +168,51 @@ class ImplTests(unittest.TestCase):
 
     def test_standard_sentence_passes(self):
         text = impl("This file is the systems implementation home for **CS-20.305** (*Critical system stewardship*).")
-        findings, keys = self.check("corpus_systems/cs_04_x.md", text)
+        findings, keys = self.check("z_corpus_systems/cs_04_x.md", text)
         self.assertEqual(findings, [])
         self.assertEqual(keys, [("CS-20.305", None)])
 
     def test_missing_sentence_fails(self):
-        findings, _ = self.check("corpus_systems/cs_04_x.md", impl("Some prose."))
+        findings, _ = self.check("z_corpus_systems/cs_04_x.md", impl("Some prose."))
         self.assertTrue(any("needs a visible" in f for f in findings))
 
     def test_sentence_only_in_widget_fails(self):
         text = ("# CS-20.305: X\n\n<details>\n<summary>p</summary>\n\n"
                 "This file is the systems implementation home for **CS-20.305**.\n\n</details>\n\n## CS-20.305 §1 A\n")
-        findings, _ = self.check("corpus_systems/cs_04_x.md", text)
+        findings, _ = self.check("z_corpus_systems/cs_04_x.md", text)
         self.assertTrue(any("needs a visible" in f for f in findings))
 
     def test_after_first_heading_fails(self):
         text = "# CS-20.305: X\n\n## CS-20.305 §1 A\n\nThis file is the systems implementation home for **CS-20.305**.\n"
-        findings, _ = self.check("corpus_systems/cs_04_x.md", text)
+        findings, _ = self.check("z_corpus_systems/cs_04_x.md", text)
         self.assertTrue(any("before the first '##'" in f for f in findings))
 
     def test_wrong_layer_and_prefix_fail(self):
         text = impl("This file is the forum implementation home for **CF-16.410** (*X*).")
-        findings, _ = self.check("corpus_systems/cs_04_x.md", text)
+        findings, _ = self.check("z_corpus_systems/cs_04_x.md", text)
         self.assertTrue(any("layer word" in f for f in findings))
         self.assertTrue(any("not a CS ID" in f for f in findings))
 
     def test_claimed_id_must_be_a_heading(self):
         text = impl("This file is the systems implementation home for **CS-4.345** (*X*).")
-        findings, _ = self.check("corpus_systems/cs_04_x.md", text)
+        findings, _ = self.check("z_corpus_systems/cs_04_x.md", text)
         self.assertTrue(any("not a heading in this file" in f for f in findings))
 
     def test_ids_after_the_first_sentence_are_pointers_not_claims(self):
         text = impl("This file is the systems implementation home for **CS-20.305** (*X*). The rest is in [f.md](f.md), **CS-4.335** (*Y*).")
-        findings, keys = self.check("corpus_systems/cs_04_x.md", text)
+        findings, keys = self.check("z_corpus_systems/cs_04_x.md", text)
         self.assertEqual(findings, [])
         self.assertEqual(keys, [("CS-20.305", None)])
 
     def test_part_letter_is_part_of_the_claim(self):
         text = ("# CS-4.305: X\n\n" + WIDGET +
                 "This file is the systems implementation home for **CS-4.305** (*X*), **Part A**. It owns **y**.\n\n## CS-4.305 §1 A\n")
-        findings, keys = self.check("corpus_systems/cs_02_a_x.md", text)
+        findings, keys = self.check("z_corpus_systems/cs_02_a_x.md", text)
         self.assertEqual(findings, [])
         self.assertEqual(keys, [("CS-4.305", "A")])
 
     def test_exempt_file_keeps_its_role_sentence(self):
-        rel = "corpus_joint_structure/cjs_reader_guide.md"
+        rel = "z_corpus_joint_structure/cjs_reader_guide.md"
         ok = "# Guide\n\nThis file is the joint-structure reader guide. It is reader guidance only.\n"
         self.assertEqual(self.check(rel, ok)[0], [])
         self.assertTrue(self.check(rel, "# Guide\n\nHello.\n")[0])
@@ -309,9 +309,9 @@ class CorpusTests(unittest.TestCase):
 
     def test_two_files_claiming_one_id_fail(self):
         root = Path(tempfile.mkdtemp())
-        (root / "corpus_systems").mkdir()
+        (root / "z_corpus_systems").mkdir()
         for n in ("a", "b"):
-            (root / "corpus_systems" / f"cs_04_{n}.md").write_text(
+            (root / "z_corpus_systems" / f"cs_04_{n}.md").write_text(
                 impl("This file is the systems implementation home for **CS-20.305** (*X*)."), encoding="utf-8")
         found = ola.audit(root)
         self.assertTrue(any("CS-20.305 is claimed by 2 files" in f for f in found))
@@ -331,12 +331,12 @@ class DefinitionOwnerTests(unittest.TestCase):
             + "Chapter Three (*Foundational Definitions*); it has the same binding force as that chapter.\n\n"
             + "### Contents\n"
         )
-        self.assertEqual(ola.check_definition("definitions/standing.md", text), [])
+        self.assertEqual(ola.check_definition("z_subcore_definitions/standing.md", text), [])
 
     def test_topic_definition_missing_owner_line_fails(self):
         text = "# DEFINITIONS: STANDING\n\n" + WIDGET + "### Contents\n"
         self.assertTrue(
-            any("OWNER-OPENING-03" in f for f in ola.check_definition("definitions/standing.md", text))
+            any("OWNER-OPENING-03" in f for f in ola.check_definition("z_subcore_definitions/standing.md", text))
         )
 
     def test_topic_definition_owner_line_after_contents_fails(self):
@@ -347,19 +347,19 @@ class DefinitionOwnerTests(unittest.TestCase):
             + "This file is the constitutional owner of definitions on **standing** under Chapter Three (*Foundational Definitions*).\n"
         )
         self.assertTrue(
-            any("before the first section heading" in f for f in ola.check_definition("definitions/standing.md", text))
+            any("before the first section heading" in f for f in ola.check_definition("z_subcore_definitions/standing.md", text))
         )
 
     def test_apex_definition_owner_line(self):
         ok = "# SUBCORE 3-D\n\n" + WIDGET + "Subcore 3-D is the constitutional owner of **Accountability**.\n\n### 1. Purpose, Role, and Scope\n"
         late = "# SUBCORE 3-D\n\n" + WIDGET + "### 1. Purpose, Role, and Scope\n\n**Role:** It is the constitutional owner of Accountability.\n"
         bad = "# SUBCORE 3-D\n\n" + WIDGET + "### 1. Purpose, Role, and Scope\n\nNo ownership line.\n"
-        self.assertEqual(ola.check_definition("definitions/apex_accountability_leg.md", ok), [])
+        self.assertEqual(ola.check_definition("z_subcore_definitions/apex_accountability_leg.md", ok), [])
         self.assertTrue(
-            any("before the first gloss" in f for f in ola.check_definition("definitions/apex_accountability_leg.md", late))
+            any("before the first gloss" in f for f in ola.check_definition("z_subcore_definitions/apex_accountability_leg.md", late))
         )
         self.assertTrue(
-            any("OWNER-OPENING-03" in f for f in ola.check_definition("definitions/apex_accountability_leg.md", bad))
+            any("OWNER-OPENING-03" in f for f in ola.check_definition("z_subcore_definitions/apex_accountability_leg.md", bad))
         )
 
 

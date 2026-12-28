@@ -12,15 +12,15 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 
 - Antecedentes: [Capítulo Dos §3.1 Justicia](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — [Capítulo Dos §3.1.3 Trato justo](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - Derivaciones: [12. Proceso de resolución de colisiones constitucionales](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) y [Capítulo Dos §12.1.5 Prueba de decisión ante colisión de derechos](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) — Proceso, razones y revisión preservan la integridad de las colisiones de derechos.
-- Componente del grupo: [grupo dependiente Justicia sustantiva y procesal](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Componente del grupo: [grupo dependiente Justicia sustantiva y procesal](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Leer con:
-  - [Debido proceso](../../../../definitions/accountability_and_redress.md#defa-s18-due-process),
-  - [Impugnabilidad](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Rendición de cuentas](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Auditabilidad](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Adjudicación y resolución de disputas](../../../../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Reparación y remediación](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), y
-  - [Justicia sustantiva](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+  - [Debido proceso](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process),
+  - [Impugnabilidad](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Rendición de cuentas](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Auditabilidad](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Adjudicación y resolución de disputas](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
+  - [Reparación y remediación](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), y
+  - [Justicia sustantiva](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness).
 
 </details>
 
@@ -35,21 +35,21 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
     - **Regla:** Aplíquese el proceso exigido a las decisiones materiales que afectan derechos en su contexto.
     - **No es defensa:** Un proceso formalmente documentado no demuestra justicia si fallan las salvaguardias requeridas.
   - **Fuera del alcance:**
-    - [Justicia sustantiva](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness) solo como comparación de resultados; o
+    - [Justicia sustantiva](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) solo como comparación de resultados; o
     - comunicación de cortesía ordinaria fuera de una decisión material que afecte derechos.
 
 <a id="procedural-fairness-constitutional-a"></a>
 
 - **Medida principal**
-  - **familia de medición de Participación:** [familia de medición de Participación](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — ¿Pueden los seres sintientes afectados participar justamente mediante voz, acceso, deliberación honesta, aprendizaje y privacidad? Pregúntese si en la práctica pueden comprender la decisión, impugnarla y obtener revisión.
+  - **familia de medición de Participación:** [familia de medición de Participación](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — ¿Pueden los seres sintientes afectados participar justamente mediante voz, acceso, deliberación honesta, aprendizaje y privacidad? Pregúntese si en la práctica pueden comprender la decisión, impugnarla y obtener revisión.
 
     **Evaluación principal:** Evalúe si esas capacidades se cumplen en la práctica para la decisión en cuestión.
 
   - **Medida secundaria:** Estos factores pueden derrotar la justicia del proceso aun cuando existan pasos formales.
-    - [Justicia sustantiva](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)
-    - [Impugnabilidad](../../../../definitions/accountability_and_redress.md#defa-s17-contestability)
-    - [Debido proceso](../../../../definitions/accountability_and_redress.md#defa-s18-due-process)
-    - [Auditabilidad](../../../../definitions/transparency_and_audit.md#defo11-auditability)
+    - [Justicia sustantiva](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+    - [Impugnabilidad](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)
+    - [Debido proceso](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process)
+    - [Auditabilidad](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability)
 
     **Evaluación secundaria:** Al evaluar la traza principal, ajuste el proceso al impacto material, urgencia, dependencia, riesgo y reversibilidad. Los límites de emergencia o viabilidad solo pueden modificar el momento o la forma en la medida justificada. Cuando se apliquen, preserve según se requiera la revisión posterior, las razones y la restauración.
 

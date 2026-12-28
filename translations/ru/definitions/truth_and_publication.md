@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - Назначение: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - Cross-leg note: integrative with **Accountability** where contest and correction are implicated.
 - Глава первая basis: Глава первая §8.2, §3.3, §4, §12.1, §12.2 (see [компас](../core_05__definitions_home.md#компас-и-карта-определений-главы-пятой) map).
-- Читать вместе с: Apply [Добросовестность](../../../definitions/truth_and_publication.md#good-faith), [Определение материальности](materiality_and_scrutiny.md#materiality-determination), [Зависимость](../../../core_05.040_band_continuity.md#dependency), [Прозрачность](transparency_and_audit.md#прозрачность), [Аудитируемость](transparency_and_audit.md#аудитируемость), [Проверяемость](transparency_and_audit.md#проверяемость), [Оспоримость](../../../definitions/accountability_and_redress.md#contestability), [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constraint), [Риск](../../../core_05.040_band_continuity.md#risk), and Глав со второй по четвёртую mechanics where материально вовлечено.
+- Читать вместе с: Apply [Добросовестность](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [Определение материальности](materiality_and_scrutiny.md#materiality-determination), [Зависимость](../../../core_05.040_band_continuity.md#dependency), [Прозрачность](transparency_and_audit.md#прозрачность), [Аудитируемость](transparency_and_audit.md#аудитируемость), [Проверяемость](transparency_and_audit.md#проверяемость), [Оспоримость](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constraint), [Риск](../../../core_05.040_band_continuity.md#risk), and Глав со второй по четвёртую mechanics where материально вовлечено.
 
 </details>
 
@@ -76,7 +76,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 <details>
 <summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
 
-- Читать вместе с: Apply [Определение материальности](materiality_and_scrutiny.md#materiality-determination), [Ограничение полноты оценки](transparency_and_audit.md#ограничение-полноты-оценки), [Противодействующие, масштабированные и эксплуатируемые условия](materiality_and_scrutiny.md#противодействующие-масштабированные-и-эксплуатируемые-условия), [Аудитируемость](transparency_and_audit.md#аудитируемость), [Соразмерность](../../../definitions/harm_and_proportionality.md#proportionality), [Границы системы](../../../core_05.040_band_continuity.md#system-boundaries), and Глав со второй по четвёртую mechanics where материально вовлечено.
+- Читать вместе с: Apply [Определение материальности](materiality_and_scrutiny.md#materiality-determination), [Ограничение полноты оценки](transparency_and_audit.md#ограничение-полноты-оценки), [Противодействующие, масштабированные и эксплуатируемые условия](materiality_and_scrutiny.md#противодействующие-масштабированные-и-эксплуатируемые-условия), [Аудитируемость](transparency_and_audit.md#аудитируемость), [Соразмерность](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [Границы системы](../../../core_05.040_band_continuity.md#system-boundaries), and Глав со второй по четвёртую mechanics where материально вовлечено.
 
 </details>
 
@@ -138,9 +138,9 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - prestige;
     - scale; or
     - complexity.
-  - **Вторичная мера:** [Аудитируемость](transparency_and_audit.md#аудитируемость), [Проверяемость](transparency_and_audit.md#проверяемость), [Прозрачность](transparency_and_audit.md#прозрачность), and [Оспоримость](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **Вторичная мера:** [Аудитируемость](transparency_and_audit.md#аудитируемость), [Проверяемость](transparency_and_audit.md#проверяемость), [Прозрачность](transparency_and_audit.md#прозрачность), and [Оспоримость](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **Вторичная оценка:** Проверяя первичную меру, also check [Аудитируемость](transparency_and_audit.md#аудитируемость), [Проверяемость](transparency_and_audit.md#проверяемость), and [Оспоримость](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Должная предвидимость](truth_and_publication.md#должная-предвидимость).
+    **Вторичная оценка:** Проверяя первичную меру, also check [Аудитируемость](transparency_and_audit.md#аудитируемость), [Проверяемость](transparency_and_audit.md#проверяемость), and [Оспоримость](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Должная предвидимость](truth_and_publication.md#должная-предвидимость).
   - **Третичная мера:** [Расхождение заместительных показателей](materiality_and_scrutiny.md#расхождение-заместительных-показателей) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **Третичная оценка:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [Расхождение заместительных показателей](materiality_and_scrutiny.md#расхождение-заместительных-показателей) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 
 - **Что это**
   - **В охвате:** A standard of reasonable analysis sized to impact, covering:
-    - analysis depth that scales with [Материальное воздействие](materiality_and_scrutiny.md#материальное-воздействие), [Риск](../../../core_05.040_band_continuity.md#risk), and [Зависимость](../../../core_05.040_band_continuity.md#dependency) under [Соразмерность](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [Материальное воздействие](materiality_and_scrutiny.md#материальное-воздействие), [Риск](../../../core_05.040_band_continuity.md#risk), and [Зависимость](../../../core_05.040_band_continuity.md#dependency) under [Соразмерность](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - required evaluation boundaries, including:
       - interactions;
       - dependency;
@@ -233,7 +233,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *Простыми словами: even true publication can be constrained when it foreseeably enables targeted harm, coercion, large-scale harmful coordination, or cascading failure.*
 
 - **Что это**
-  - **В охвате:** Publication that goes out through channels that can broadly affect the shared information environment ([Инфосфера](../../../definitions/privacy_and_information.md#info-sphere)), cause [Вред](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **В охвате:** Publication that goes out through channels that can broadly affect the shared information environment ([Инфосфера](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [Вред](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **Вне охвата:** Ordinary true reporting without a foreseeable systemic-harm or harmful-coordination pathway, or ordinary truthfulness disputes under the recklessness floor.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **Как измерять и оценивать**
@@ -243,12 +243,12 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - координация;
     - [Безопасность (ограничение)](../../../core_05.040_band_continuity.md#safety-constraint);
     - exploitation of vulnerabilities; and
-    - [Инфосфера](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [Инфосфера](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **Что должно держаться**
   - Even factually accurate publication is constrained where its primary or [Разумно предвидимое](truth_and_publication.md#разумно-предвидимое) effect is to enable:
     - targeted [Вред](../../../core_05.035_band_accountability.md#harm);
-    - [Принуждение и манипуляция](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [Принуждение и манипуляция](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - large-scale harmful координация;
     - [Каскадный сбой](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [Эпистемическая целостность](truth_and_publication.md#эпистемическая-целостность).
@@ -266,7 +266,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *Простыми словами: do not publish restricted data or expose another sentient's protected inner cognitive or emotional states.*
 
 - **Что это**
-  - **В охвате:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Инфосфера](../../../definitions/privacy_and_information.md#info-sphere).
+  - **В охвате:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Инфосфера](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Вне охвата:** Ordinary public facts, lawfully released information, or publication limited for systemic-harm reasons rather than for protected data or internal-state exposure.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **Как измерять и оценивать**
@@ -288,7 +288,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *Простыми словами: if you publish something as fact, do not knowingly lie — and do not recklessly ignore accuracy, uncertainty, context, or material interpretive limits.*
 
 - **Что это**
-  - **В охвате:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Инфосфера](../../../definitions/privacy_and_information.md#info-sphere).
+  - **В охвате:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Инфосфера](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Вне охвата:**
     - opinion, commentary, or satire that is not presented as a factual assertion; and
     - good-faith error that is neither knowing falsity nor reckless disregard for accuracy, uncertainty, context, or material interpretive limits.
@@ -301,10 +301,10 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - uncertainty;
     - context; or
     - material interpretive limits,
-    from good-faith observation and bounded interpretation, under [Истина (конституционное ограничение)](truth_and_publication.md#истина-конституционное-ограничение) and [Добросовестность](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [Истина (конституционное ограничение)](truth_and_publication.md#истина-конституционное-ограничение) and [Добросовестность](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **Что должно держаться**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Глава одиннадцатая **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [Истина (конституционное ограничение)](truth_and_publication.md#истина-конституционное-ограничение), [Добросовестность](../../../definitions/truth_and_publication.md#good-faith), and [Эпистемическая целостность](truth_and_publication.md#эпистемическая-целостность).
+  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Глава одиннадцатая **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [Истина (конституционное ограничение)](truth_and_publication.md#истина-конституционное-ограничение), [Добросовестность](../../../z_subcore_definitions/truth_and_publication.md#good-faith), and [Эпистемическая целостность](truth_and_publication.md#эпистемическая-целостность).
   - **Первичный сбой:** knowingly false publication, or publication made with reckless disregard for:
     - accuracy;
     - uncertainty;
@@ -407,5 +407,5 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - selective disclosure; or
     - structurally misleading presentation —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, and uncertain.
-  - **Вторичный сбой:** jargon, stacked complexity, or procedural opacity used to defeat [Оспоримость](../../../definitions/accountability_and_redress.md#contestability) or [Аудитируемость](transparency_and_audit.md#аудитируемость) where materially relevant.
+  - **Вторичный сбой:** jargon, stacked complexity, or procedural opacity used to defeat [Оспоримость](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [Аудитируемость](transparency_and_audit.md#аудитируемость) where materially relevant.
   - **Третичный сбой:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where Глава первая forbids that substitution, or refusal of correction after [Расхождение заместительных показателей](materiality_and_scrutiny.md#расхождение-заместительных-показателей) is reasonably observable.

@@ -11,23 +11,23 @@
 
 <details>
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
-- الحدود المرجعية: [المادة VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (الخدمات الجنسية التجارية الرضائية للبالغين والاستغلال الجنسي)؛ وتحدد [CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (أسواق الخدمات الشخصية الهشة والتنظيم العام وصلته بالمادة VII-E) مسارات منع التجاوز عند الاستشهاد بها.
+- الحدود المرجعية: [المادة VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (الخدمات الجنسية التجارية الرضائية للبالغين والاستغلال الجنسي)؛ وتحدد [CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (أسواق الخدمات الشخصية الهشة والتنظيم العام وصلته بالمادة VII-E) مسارات منع التجاوز عند الاستشهاد بها.
 - المبادئ السابقة: [الفصل الثاني §3.1 الإنصاف](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1)، وخاصة [الفصل الثاني §3.1.3 المعاملة المنصفة](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - المراجع اللاحقة:
   - المبادئ:
     - [المادة VI-C: عدم التمييز](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - [المادة VII-A: ملكية الجسد](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) عندما يمس الاستنتاج الحميم سلامة الجسد
     - [المادة XVIII-A: قابلية التدقيق والأدلة القابلة للملاحظة](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) لمسارات الأدلة والملاحظة المتصلة بمعالجة الإشارات الحميمة.
-- مكون المجموعة: [المجموعة التابعة لعدم التمييز والخصائص المحمية والكرامة وتقييد الإشارات الحميمة ووضع المادة VII-E](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- مكون المجموعة: [المجموعة التابعة لعدم التمييز والخصائص المحمية والكرامة وتقييد الإشارات الحميمة ووضع المادة VII-E](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - يقرأ مع:
-  - [الخصائص المحمية](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics)،
-  - [استخدام الخصائص المحمية كبدائل والأثر غير المتكافئ](../../../../definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)،
-  - [الموافقة](../../../../definitions/agency_consent_expression.md#defp-s12-consent)،
-  - [الموافقة الجنسية](../../../../definitions/agency_consent_expression.md#defp-s13-consent-sexual)،
-  - [الإكراه والتلاعب](../../../../definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)،
-  - [الكرامة والمكانة الأخلاقية المتساوية](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)،
-  - [الإنصاف الجوهري](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)، و
-  - [حد الحالات الداخلية المحمية ومنع تجاوز النوع N](../../../../definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [الخصائص المحمية](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics)،
+  - [استخدام الخصائص المحمية كبدائل والأثر غير المتكافئ](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact)،
+  - [الموافقة](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent)،
+  - [الموافقة الجنسية](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual)،
+  - [الإكراه والتلاعب](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)،
+  - [الكرامة والمكانة الأخلاقية المتساوية](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)،
+  - [الإنصاف الجوهري](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)، و
+  - [حد الحالات الداخلية المحمية ومنع تجاوز النوع N](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المشاركة](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — هل تستطيع الكائنات المتأثرة ذات الإحساس المشاركة بإنصاف مع الصوت والوصول والمداولة الصادقة والتعلم والخصوصية؟ اسأل عما إذا كان الآتي يحدث دون التبرير المحدود أو الشروط المطلوبة:
+  - **المقياس الأساسي:** [عائلة قياس المشاركة](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — هل تستطيع الكائنات المتأثرة ذات الإحساس المشاركة بإنصاف مع الصوت والوصول والمداولة الصادقة والتعلم والخصوصية؟ اسأل عما إذا كان الآتي يحدث دون التبرير المحدود أو الشروط المطلوبة:
     - استخدام الوسائط الحميمة أو إشارات التاريخ الجنسي أو استنتاجات مماثلة أو الوضع الفعلي أو المتصور للخدمات الجنسية التجارية لتقييد:
       - التوظيف؛
       - السكن؛
@@ -71,13 +71,13 @@
       - الوصول المماثل؛ أو
     - قواعد «محايدة» تثقل أساساً السلوك المحمي بالمادة VII-E.
 
-    **التقييم الأساسي:** تعامل مع عمليات استخراج الوسائط الحميمة أو إشارات التاريخ الجنسي أو فهرستها أو استنتاج معلومات منها أو تقييمها بالنقاط، بما فيها للتوظيف أو المكانة أو السمعة أو الفرز المماثل، بوصفها استخدامات عالية المخاطر للتمييز والضرر الناجم عن سوء استخدام المعلومات. يلزم تبرير محدود وفق [الضرورة](../../../../definitions/harm_and_proportionality.md#defa-i6-necessity) و[التناسب](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). ويجب أن تتفق مع:
+    **التقييم الأساسي:** تعامل مع عمليات استخراج الوسائط الحميمة أو إشارات التاريخ الجنسي أو فهرستها أو استنتاج معلومات منها أو تقييمها بالنقاط، بما فيها للتوظيف أو المكانة أو السمعة أو الفرز المماثل، بوصفها استخدامات عالية المخاطر للتمييز والضرر الناجم عن سوء استخدام المعلومات. يلزم تبرير محدود وفق [الضرورة](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) و[التناسب](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality). ويجب أن تتفق مع:
     - المادة VII-A (ملكية الجسد)؛
     - المادة XVIII-A (قابلية التدقيق والأدلة القابلة للملاحظة)؛
-    - [الفرع 4-A — أنواع البيانات](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) و[CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (أنواع المعلومات ومعالجتها)؛
-    - [الكرامة والمكانة الأخلاقية المتساوية](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)؛
-    - [قابلية الطعن](../../../../definitions/accountability_and_redress.md#defa-s17-contestability)؛
-    - [الشفافية](../../../../definitions/transparency_and_audit.md#defo17-transparency)؛ و
+    - [الفرع 4-A — أنواع البيانات](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) و[CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (أنواع المعلومات ومعالجتها)؛
+    - [الكرامة والمكانة الأخلاقية المتساوية](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing)؛
+    - [قابلية الطعن](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)؛
+    - [الشفافية](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency)؛ و
     - المادة VI-C (عدم التمييز).
 
     توخ الحذر خصوصاً عندما يحدد الوضع الفعلي أو المتصور للعمل في الخدمات الجنسية التجارية ضمن المادة VII-E الوصول إلى:
@@ -95,7 +95,7 @@
     - الاستدراج أو الوساطة؛ أو
     - ضرر مستقل.
 
-    تُقرأ هذه المخاطر وفق قواعد منع التجاوز في المادة و[CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (أسواق الخدمات الشخصية الهشة والتنظيم العام وصلته بالمادة VII-E).
+    تُقرأ هذه المخاطر وفق قواعد منع التجاوز في المادة و[CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (أسواق الخدمات الشخصية الهشة والتنظيم العام وصلته بالمادة VII-E).
 
     انتبه خصوصاً إلى:
     - التراخيص؛

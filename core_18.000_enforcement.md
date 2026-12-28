@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Eighteen** (*Enforcement*) — how the [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) that the standing pipeline, forums, and certification processes produce are carried out, by whom, and how that carrying out is kept from being avoided or delayed. It follows [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), which say who decides, and it is read before [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), which adds special-enforcement rules, and [Chapter Nineteen Governance](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), which governs the authority that carries binding orders out. Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Eighteen** (*Enforcement*) — how the [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) that the standing pipeline, forums, and certification processes produce are carried out, by whom, and how that carrying out is kept from being avoided or delayed. It follows [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), which say who decides, and it is read before [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), which adds special-enforcement rules, and [Chapter Nineteen Governance](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), which governs the authority that carries binding orders out. Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
 >
 > - **Constitutional owner:** how a binding order becomes real: who carries it out, when, and what stops it from being dodged, delayed, or quietly dropped.
 > - **Anti-relocation rule:** this chapter does not restate how binding orders are reached or who rules on disputes. The chapters that produce them keep their rules, and [§1](#1-purpose-role-and-scope) states what this chapter covers and leaves.
@@ -36,19 +36,19 @@
     - [Chapter Four §2.1](core_04.000_rights_part_a.md#21-practical-enforcement) (4.000 §2.1) (*practical enforcement of the Rights Floor*);
     - [Article XVII-B: Right to Redress and Remedy](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy).
   - **Public offices and evaluation standards:**
-    - [Subcore 7-L — Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*post-order remedy administration and default referrals to enforcement*);
+    - [Subcore 7-L — Public Remedy and Restoration Office](z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) (*post-order remedy administration and default referrals to enforcement*);
     - [Subcore 3-C §3](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (*a different use of "enforcement": the exclusive pathway for the evaluation standards in Subcores 3-A to 3-C, not the carrying out of binding orders*).
 </details>
 
 <br>
 
-Chapter Eighteen (*Enforcement*) is the constitutional owner of **how [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out**: who may do it, within what time, and the safeguards that keep them from being avoided or delayed.
+Chapter Eighteen (*Enforcement*) is the constitutional owner of **how [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out**: who may do it, within what time, and the safeguards that keep them from being avoided or delayed.
 
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: earlier chapters decide what happened and what follows, and the forum chapter says who rules on disputes. This chapter is about what comes next: making sure every binding order is carried out, on time, by someone, and that it cannot be dodged.*
 
-**Purpose:** Chapter Eighteen (*Enforcement*) states how the [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) of the standing pipeline, forum review, and certification processes are carried out, so that a binding order counts only when it is actually delivered.
+**Purpose:** Chapter Eighteen (*Enforcement*) states how the [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) of the standing pipeline, forum review, and certification processes are carried out, so that a binding order counts only when it is actually delivered.
 
 **Role:** Where this chapter sits:
 
@@ -90,8 +90,8 @@ A system gets more of whatever it rewards ([What Systems Reward](core_00.000_pre
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): a binding order counts as carried out only when the required action or restraint has actually occurred;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): ordered remedies are delivered without open-ended delay;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): a binding order counts as carried out only when the required action or restraint has actually occurred;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): ordered remedies are delivered without open-ended delay;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients receive the remedies they are owed;
     - [Continuity](core_00.000_preamble.md#continuity): harm stops paying, which protects shared systems;
@@ -108,9 +108,9 @@ A system gets more of whatever it rewards ([What Systems Reward](core_00.000_pre
 
 *In plain terms: anything a forum or the standing pipeline orders someone to do must be done, starting from a stated moment. Asking for review does not pause it unless a forum says so.*
 
-This section says which [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) must be carried out and from what moment they bind.
+This section says which [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) must be carried out and from what moment they bind.
 
-- **What counts as a binding order:** a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) is any of the following that requires someone to act or to stop acting:
+- **What counts as a binding order:** a [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) is any of the following that requires someone to act or to stop acting:
   - **Standing and violation directives:**
     - [Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect): a final standing effect;
     - [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction): a remedy or correction order; and
@@ -119,7 +119,7 @@ This section says which [binding orders](definitions/accountability_and_redress.
     - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden): a forum order, including an interim or emergency measure; and
     - a certification outcome that requires a system or institution to act.
 - **From when:** an interim or emergency measure binds when it is issued. Any other binding order binds from the date it states, or, where it states none, from the date it becomes final.
-- **Review does not pause it:** a pending challenge, appeal, or secondary review does not suspend a binding order unless the forum hearing it orders a [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze), with stated reasons and a defined lifting condition (bounded by [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) anti-delay limits).
+- **Review does not pause it:** a pending challenge, appeal, or secondary review does not suspend a binding order unless the forum hearing it orders a [Freeze](z_subcore_definitions/accountability_and_redress.md#defa-s112-freeze), with stated reasons and a defined lifting condition (bounded by [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) anti-delay limits).
 
 <a id="4-who-carries-out-binding-orders"></a>
 ### 4. Who Carries Out Binding Orders
@@ -127,9 +127,9 @@ This section says which [binding orders](definitions/accountability_and_redress.
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Institutional Failure and Dissolution](corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
-- [Institutional Accountability and Sanctions](corpus_institutions/ci_18.205_institutional_accountability_sanctions.md#ci-18205-institutional-accountability-and-sanctions)
-- [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
+- [Institutional Failure and Dissolution](z_corpus_institutions/ci_12.210_institutional_failure_dissolution.md#ci-12210-institutional-failure-and-dissolution)
+- [Institutional Accountability and Sanctions](z_corpus_institutions/ci_18.205_institutional_accountability_sanctions.md#ci-18205-institutional-accountability-and-sanctions)
+- [Remedy Systems and Institutional Redress Capacity](z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
 
 </details>
 <br>
@@ -163,7 +163,7 @@ This subsection keeps enforcement separate from adjudication, states how public 
 - **Separate seats:** the enforcement body that carries a binding order out acts within that order. It is not the body that decided it, and it does not judge a challenge to its own performance ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
   - **Entry, search, and seizure:** an enforcement body enters a home, searches, or takes anything only as [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) allows. It carries out a forum's order for an inspection an institution has refused under [Article XVIII-E](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
 - **Public offices:**
-  - [Subcore 7-L — Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) administers post-order remedy delivery and refers defaults to enforcement without holding coercive powers; and
+  - [Subcore 7-L — Public Remedy and Restoration Office](z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) administers post-order remedy delivery and refers defaults to enforcement without holding coercive powers; and
   - the Special Enforcement Office of [Subcore 18-A §3.4 Special Enforcement Office](subcore_18.010_special_enforcement.md#34-special-enforcement-office) carries out or coordinates high-risk enforcement steps, within the limits of the binding order.
 - **Reaching the bound actor:** where the bound actor has a System Charter or Institutional Charter, the binding order is served through its published enforcement contact ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), item 10), and serving it there counts as serving the bound actor.
 - **Institutional detail:** how institutions are sanctioned and supervised when they are the bound actor, and remedy-system capacity, are set out in the implementation text listed for this section.

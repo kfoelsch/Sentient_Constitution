@@ -35,7 +35,7 @@
   - [§10](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) (*अभिलेख, पुनर्प्रमाणन आणि स्थिती सेतू*);
   - [अध्याय दहा](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement) (10.000);
   - [अध्याय तेरा](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (13.000).
-- यांच्यासह वाचा: **[CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*कार्यवाही मार्गी लावणे, हस्तांतरण, प्रमाणन आणि प्रतिनिधिक वागणूक*) आणि **[CF-13.425](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*अखंडता संरक्षण, ताबा-प्रतिबंधक कार्यवाही आणि स्व-न्यायनिवाडा प्रतिबंधक मदत*).
+- यांच्यासह वाचा: **[CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*कार्यवाही मार्गी लावणे, हस्तांतरण, प्रमाणन आणि प्रतिनिधिक वागणूक*) आणि **[CF-13.425](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*अखंडता संरक्षण, ताबा-प्रतिबंधक कार्यवाही आणि स्व-न्यायनिवाडा प्रतिबंधक मदत*).
 
 </details>
 
@@ -146,7 +146,7 @@ flowchart TB
   - [अध्याय तेरा §4](core_11_forum.md#4-forum-family-definitions--accountability-through-adjudication) (13.000 §4) (*फोरम-कुटुंबे, अखंडता-नेतृत्वाखालील संरेखन प्रमाणन, घटक संदर्भण आणि प्रमाणीकरण*);
   - [अध्याय तेरा §3](core_11_forum.md#3-transfer-consolidation-and-coordination--continuity-and-anti-capture) (13.000 §3) (*अखंडता-नेतृत्वाखालील संरेखन समन्वय आणि स्व-निर्णयविरोधी व्यवस्था*); समयबद्धता मापन-कुटुंब (*वेळेत निराकरण आणि विलंबविरोधी शिस्त*);
   - [घटनात्मक चतुष्टय](core_00_preamble.md#constitutional-tetrad) — **सहभाग**, **पर्यवेक्षण**, **उत्तरदायित्व**, आणि **समयबद्धता**;
-  - [आव्हानक्षमता](../../definitions/accountability_and_redress.md#contestability).
+  - [आव्हानक्षमता](../../z_subcore_definitions/accountability_and_redress.md#contestability).
 - पुढे जाणारे:
   - [§7](#7-certification-outcomes) (*परिणाम आणि सुरू करण्याचा द्वारबिंदू*);
   - [भाग C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (*अभिलेखातील मजकूर व अखंडता*);
@@ -206,7 +206,7 @@ flowchart TB
 
 *सोप्या भाषेत: एखादी प्रणाली घटनात्मक संरेखन पूर्ण करते असे प्रमाणित करण्यासाठी पुरावे आणि हितधारकांच्या चिंता स्वतंत्रपणे तपासणे आवश्यक आहे. विविध प्रकारचे फोरम या कामातील नेमून दिलेला भाग हाताळतात. परिणाम प्रकाशित होण्यापूर्वी प्रभावित संवेदनशील जीव पुरावे जोडू शकतात आणि घटक व अखंडता आव्हान-मार्गांद्वारे पुनरावलोकनाला आव्हान देऊ शकतात. तांत्रिक पुनरावलोकन किंवा अखंडता समन्वयासह कोणतीही एक विशेषज्ञता संपूर्ण प्रक्रिया एकटी चालवू शकत नाही.*
 
-हा विभाग प्रणाली-संरेखन प्रमाणनात प्रत्येक फोरम-कुटुंबाची **घटक भूमिका** निश्चित करतो. यात प्रमाणन, प्रमाणीकरण किंवा पुनःप्रमाणनाची प्रत्येक फेरी—माघार किंवा अप्रमाणनाने संपणारी फेरीही—आणि [भाग C §8 प्रणाली प्रमाणन अभिलेख](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) अंतर्गत संबंधित अभिलेख समाविष्ट आहेत. या भूमिका [§6.2 पर्यवेक्षण क्रम](#62-supervisory-sequence) याला आधार देतात. फोरमच्या संपूर्ण व्याख्या आणि संदर्भनाचा तपशील [अध्याय तेरा](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction), [CF-13.405](../../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*फोरम निर्मिती, फोरम-संरचना नकाशण आणि कक्ष-संरचना*) आणि [CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*कारवाईचे संदर्भन, हस्तांतरण, प्रमाणन आणि प्रतिनिधिक वागणूक*) येथे राहतात. येथे प्रत्येक कुटुंबाला प्रमाणन अभिलेख तयार करणे, पर्यवेक्षण करणे किंवा आव्हान देणे यातील मर्यादित भूमिका मिळते; कोणतेही कुटुंब दुसऱ्याचे काम स्वतःकडे घेत नाही.
+हा विभाग प्रणाली-संरेखन प्रमाणनात प्रत्येक फोरम-कुटुंबाची **घटक भूमिका** निश्चित करतो. यात प्रमाणन, प्रमाणीकरण किंवा पुनःप्रमाणनाची प्रत्येक फेरी—माघार किंवा अप्रमाणनाने संपणारी फेरीही—आणि [भाग C §8 प्रणाली प्रमाणन अभिलेख](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) अंतर्गत संबंधित अभिलेख समाविष्ट आहेत. या भूमिका [§6.2 पर्यवेक्षण क्रम](#62-supervisory-sequence) याला आधार देतात. फोरमच्या संपूर्ण व्याख्या आणि संदर्भनाचा तपशील [अध्याय तेरा](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction), [CF-13.405](../../z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*फोरम निर्मिती, फोरम-संरचना नकाशण आणि कक्ष-संरचना*) आणि [CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*कारवाईचे संदर्भन, हस्तांतरण, प्रमाणन आणि प्रतिनिधिक वागणूक*) येथे राहतात. येथे प्रत्येक कुटुंबाला प्रमाणन अभिलेख तयार करणे, पर्यवेक्षण करणे किंवा आव्हान देणे यातील मर्यादित भूमिका मिळते; कोणतेही कुटुंब दुसऱ्याचे काम स्वतःकडे घेत नाही.
 
 <a id="611-four-seats-in-a-certification"></a>
 
@@ -381,10 +381,10 @@ flowchart TB
 
 समीक्षेदरम्यान केलेला प्रत्येक अर्ज अभिलेख-आसन धारक प्रणाली प्रमाणन अभिलेखाचा भाग म्हणून राखत असलेल्या एका **समीक्षा अर्ज नोंदवहीत** जातो. नोंदवही अशी कार्य करते:
 
-- **अर्ज कुठे पाठवायचा:** अभिलेख-आसन धारकाकडे किंवा नेमलेल्या कोणत्याही मंचाकडे. अर्ज स्वीकारणारा मंच तो प्रणालीच्या वर्गाशी जुळणाऱ्या स्तराच्या ग्रहण-लक्ष्य वेळेत अभिलेख-आसन धारकाकडे पाठवतो ([CF-13.445 §3.1](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*टप्पा लक्ष्य आणि बाह्य मर्यादा*)).
+- **अर्ज कुठे पाठवायचा:** अभिलेख-आसन धारकाकडे किंवा नेमलेल्या कोणत्याही मंचाकडे. अर्ज स्वीकारणारा मंच तो प्रणालीच्या वर्गाशी जुळणाऱ्या स्तराच्या ग्रहण-लक्ष्य वेळेत अभिलेख-आसन धारकाकडे पाठवतो ([CF-13.445 §3.1](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*टप्पा लक्ष्य आणि बाह्य मर्यादा*)).
 - **अभिलेख-आसन धारकाची कृती:** अर्जाची तारीख, स्रोत, आणि तो ज्या मंचाशी संबंधित आहे त्यासह नोंद करणे. अर्ज मिळाल्याचे अर्जदाराला सांगणे, तो संबंधित मंचाकडे पाठवणे, आणि मंचाने काय केले ते नंतर नोंदवणे.
 - **गाळणी नाही:** अभिलेख-आसन धारक अर्जाची प्रासंगिकता किंवा महत्त्व ठरवत नाही आणि तो नाकारू, वगळू, किंवा विलंबित करू शकत नाही.
-- **अनामिक आणि गोपनीय अर्ज:** अर्जदार अनामिकता किंवा गोपनीयता मागू शकतो. अग्रणी मंच निर्णय करेपर्यंत अर्जदाराची ओळख आणि अर्जातील ओळख उघड करू शकणारी कोणतीही माहिती, ऑपरेटरसह सर्वांपासून रोखली जाते. [संरक्षित अहवाल (व्हिसलब्लोइंग)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) ज्या प्रकारे अहवाल देणाऱ्याचे संरक्षण करते, त्याच प्रकारे गोपनीयता योग्य असल्याचे अग्रणी मंचाला वाटल्यास ओळख रोखलेली राहते आणि अर्जाची नोंद करून तो पुढे पाठवला जातो. गोपनीयता योग्य नसल्याचे मंचाला वाटल्यास, काहीही उघड करण्यापूर्वी तो अर्जदाराला कळवतो; अर्जदार अर्ज मागे घेऊ शकतो. अर्जदारावरील प्रतिशोध किंवा अर्ज करण्यातील हस्तक्षेप हे [संरक्षित अहवालावरील प्रतिशोध आणि प्रवेशातील हस्तक्षेप](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference) ठरते.
+- **अनामिक आणि गोपनीय अर्ज:** अर्जदार अनामिकता किंवा गोपनीयता मागू शकतो. अग्रणी मंच निर्णय करेपर्यंत अर्जदाराची ओळख आणि अर्जातील ओळख उघड करू शकणारी कोणतीही माहिती, ऑपरेटरसह सर्वांपासून रोखली जाते. [संरक्षित अहवाल (व्हिसलब्लोइंग)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing) ज्या प्रकारे अहवाल देणाऱ्याचे संरक्षण करते, त्याच प्रकारे गोपनीयता योग्य असल्याचे अग्रणी मंचाला वाटल्यास ओळख रोखलेली राहते आणि अर्जाची नोंद करून तो पुढे पाठवला जातो. गोपनीयता योग्य नसल्याचे मंचाला वाटल्यास, काहीही उघड करण्यापूर्वी तो अर्जदाराला कळवतो; अर्जदार अर्ज मागे घेऊ शकतो. अर्जदारावरील प्रतिशोध किंवा अर्ज करण्यातील हस्तक्षेप हे [संरक्षित अहवालावरील प्रतिशोध आणि प्रवेशातील हस्तक्षेप](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference) ठरते.
 - **नोंदवही कोण पाहू शकते:** कोणीही. नोंदवही अभिलेखासोबत प्रकाशित होते आणि [भाग C §8.2 अभिलेखाची पारदर्शकता आणि लेखापरीक्षणक्षमता](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) मधील प्रकटीकरण नियम लागू होतात. सुरक्षितता किंवा सुरक्षेमुळे न्याय्य ठरणारी मर्यादा असेल तेव्हाच एखादी नोंद दृश्यापासून रोखता येते.
 
 <a id="63-contestability-chain"></a>
@@ -519,7 +519,7 @@ flowchart TB
 
 *सोप्या भाषेत: गो-लाइव्ह ही परवानगी आहे, कामाचा स्वतंत्र टप्पा नाही. प्रणाली प्रमाणित झाल्यावर, सूचना कालावधी पूर्ण झाल्यावर, आणि गो-लाइव्हपूर्वी आवश्यक असलेल्या अटी स्वतंत्रपणे पडताळल्यावर ही परवानगी दिली जाते. अटींमध्ये कार्य सुरू करण्यापूर्वी काय केले पाहिजे, कार्यादरम्यान काय कायम ठेवले पाहिजे, आणि मर्यादित व्याप्तीत कोणते सुधारणा काम नंतर होऊ शकते, हे सांगितले जाते.*
 
-**प्रमाणनापूर्वी [गो-लाइव्ह](../../definitions/system_certification.md#go-live) नाही.** संज्ञांवर भौतिक परिणाम करणारी किंवा संज्ञ ज्यांच्यावर भौतिकरीत्या अवलंबून असतील अशी प्रणाली पुढील सर्व अटी पूर्ण होईपर्यंत गो-लाइव्ह होऊ शकत नाही:
+**प्रमाणनापूर्वी [गो-लाइव्ह](../../z_subcore_definitions/system_certification.md#go-live) नाही.** संज्ञांवर भौतिक परिणाम करणारी किंवा संज्ञ ज्यांच्यावर भौतिकरीत्या अवलंबून असतील अशी प्रणाली पुढील सर्व अटी पूर्ण होईपर्यंत गो-लाइव्ह होऊ शकत नाही:
 
 - **प्रमाणित:** तिच्या प्रणाली प्रमाणन अभिलेखात अटींसह किंवा अटींशिवाय तात्पुरते किंवा पूर्ण प्रमाणन आहे;
 - **प्रकाशित, आक्षेप मार्ग खुला:** पूर्ण निकाल सुलभ स्वरूपात प्रकाशित झाला आहे आणि [भाग C §9.1 प्रमाणनाला आव्हान देणे](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification) अंतर्गत प्रकाशित अभिलेखावरील आक्षेप मार्ग खुला आहे. गो-लाइव्ह निकालानंतरच होते. त्यामुळे निकाल प्रकाशित होताच मार्ग उघडतो, जेणेकरून प्रणाली गो-लाइव्ह होण्यापूर्वी आक्षेप दाखल करता येईल आणि अवलंब स्थगित करता येईल;
@@ -573,7 +573,7 @@ flowchart TB
 
 ##### 7.1.2 पायलट
 
-गो-लाइव्ह नियम पूर्ण तैनातीप्रमाणेच [पायलटला](../../definitions/system_certification.md#pilot) लागू होतो. पायलटचे स्वतःच्या अभिलेखावर प्रमाणन होते आणि त्याचा आकार [भाग A §2.3 पायलट प्रमाणन](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) नुसार ठरतो. त्याचे प्रमाणन फक्त त्या अभिलेखात नमूद व्याप्ती, लोकसंख्या, आणि कालावधीपुरते असते. पूर्ण तैनातीसाठी स्वतंत्र प्रमाणन आवश्यक आहे; त्यात पायलटचा अभिलेख आधार म्हणून वापरता येईल.
+गो-लाइव्ह नियम पूर्ण तैनातीप्रमाणेच [पायलटला](../../z_subcore_definitions/system_certification.md#pilot) लागू होतो. पायलटचे स्वतःच्या अभिलेखावर प्रमाणन होते आणि त्याचा आकार [भाग A §2.3 पायलट प्रमाणन](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) नुसार ठरतो. त्याचे प्रमाणन फक्त त्या अभिलेखात नमूद व्याप्ती, लोकसंख्या, आणि कालावधीपुरते असते. पूर्ण तैनातीसाठी स्वतंत्र प्रमाणन आवश्यक आहे; त्यात पायलटचा अभिलेख आधार म्हणून वापरता येईल.
 
 <a id="72-certification-defects-and-correction"></a>
 
@@ -702,7 +702,7 @@ flowchart TB
 
 ##### 7.4.1 नकार आणि रद्द करणे म्हणजे काय
 
-**नकार** ([प्रमाणन नकार](../../definitions/system_certification.md#certification-denial)) म्हणजे [प्रमाणन निकालां](#7-certification-outcomes) मधील अप्रमाणनाचा निकाल, जो प्रमाणन नाकारून गाठला जातो. **रद्द करणे** ([प्रमाणन रद्द करणे](../../definitions/system_certification.md#certification-revocation)) म्हणजे आधीपासून असलेले प्रमाणन मागे घेऊन गाठलेला माघारीचा निकाल. [§7 प्रमाणन निकाल](#7-certification-outcomes) मध्ये आधीच सूचीबद्ध निकालांची ही सोपी नावे आहेत.
+**नकार** ([प्रमाणन नकार](../../z_subcore_definitions/system_certification.md#certification-denial)) म्हणजे [प्रमाणन निकालां](#7-certification-outcomes) मधील अप्रमाणनाचा निकाल, जो प्रमाणन नाकारून गाठला जातो. **रद्द करणे** ([प्रमाणन रद्द करणे](../../z_subcore_definitions/system_certification.md#certification-revocation)) म्हणजे आधीपासून असलेले प्रमाणन मागे घेऊन गाठलेला माघारीचा निकाल. [§7 प्रमाणन निकाल](#7-certification-outcomes) मध्ये आधीच सूचीबद्ध निकालांची ही सोपी नावे आहेत.
 
 <a id="742-when-denial-or-revocation-is-required"></a>
 
@@ -771,7 +771,7 @@ flowchart TB
 - **संस्था:** संस्थेने दाखवलेल्या प्रमाणनाचे रद्द होणे म्हणजे [अकरावा अध्याय §9.5 प्रणाली प्रमाणनातून येणारी साखळी](core_10.000_institutional_alignment_certification.md#95-cascade-from-system-certifications) साठी मागे घेतलेले प्रमाणन.
 - **संदर्भ:** प्रमुख मंच प्रमाणन समस्येच्या प्रकारावर अधिकार असलेल्या मंचाकडे प्रकरण पाठवतो. हा अध्याय त्या मंचाच्या निर्णयांपैकी कोणताही निर्णय घेत नाही.
   - **नामनिर्दिष्ट संवेदनशील व्यक्तीच्या अधिकारक्षेत्रातील मंचाकडे:** प्रमाणनाचा निष्कर्ष एखाद्या संवेदनशील व्यक्तीने उल्लंघन करण्यासाठी प्रणालीचा वापर केल्यावर आधारित असल्यास, प्रमुख मंच तथ्ये त्या संवेदनशील व्यक्तीवर अधिकारक्षेत्र असलेल्या मंचाकडे पाठवतो.
-  - **लॉक किंवा अंतरिम होल्डकडे:** उल्लंघनाची सत्यापित नोंद असल्यास, प्रकरण [तेरावा अध्याय](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement) मधील स्थिती-लॉककडे जाते. फक्त [अंतरिम होल्ड](../../definitions/accountability_and_redress.md#interim-hold) ची कारणे पूर्ण होत असल्यास, ते [पंधरावा अध्याय §5 नामनिर्दिष्ट संवेदनक्षम अस्तित्वाच्या मार्गावर अंतरिम होल्ड](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) नुसार लागू होते.
+  - **लॉक किंवा अंतरिम होल्डकडे:** उल्लंघनाची सत्यापित नोंद असल्यास, प्रकरण [तेरावा अध्याय](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement) मधील स्थिती-लॉककडे जाते. फक्त [अंतरिम होल्ड](../../z_subcore_definitions/accountability_and_redress.md#interim-hold) ची कारणे पूर्ण होत असल्यास, ते [पंधरावा अध्याय §5 नामनिर्दिष्ट संवेदनक्षम अस्तित्वाच्या मार्गावर अंतरिम होल्ड](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) नुसार लागू होते.
 - **दर्जा-स्थिती:** नकार किंवा रद्द केल्याने स्वतःहून कोणाच्याही दर्जा-स्थितीत बदल होत नाही. तो निर्णय फक्त [अकरावा अध्याय](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement) आणि [तेरावा अध्याय](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) घेतात. त्यामागील तथ्ये उल्लंघन-दर्जा अभिलेखासाठी इनपुट होऊ शकतात, पण फक्त [Part C §11 Relationship to Standing](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) आणि त्याच्या पडताळलेल्या-इनपुट प्रवेशद्वारातून:
   - लपवाछपवी, फसवे पुरावे, भौतिक अटीचा भंग, किंवा प्रमाणित व्याप्तीबाहेरील संचालनासाठी रद्द करणे असा इनपुट देऊ शकते.
   - इच्छुक पण असक्षम असा निष्कर्ष कोणताही इनपुट देत नाही.

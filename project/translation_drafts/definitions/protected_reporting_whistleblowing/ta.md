@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
 - கீழ்நிலை மூலங்கள்: [2.1 பேரம் பேச முடியாத கட்டுப்பாடுகள்: பாதுகாப்பும் உண்மையும்](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 முழு அமைப்புச் சான்றளிப்பு மதிப்பீடு](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 உரிமைத் தளம் மற்றும் துறை மதிப்பீடுகள்](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — புகார் பாதுகாப்பு, உண்மை, பொறுப்புக்கூறல் அல்லது பொருள்சார் ஆபத்துக்கான சான்றை வழங்கும்போது.
-- குழுக் கூறு: [பாதுகாக்கப்பட்ட புகாரளிப்பும் பழிவாங்கல் எதிர்ப்பும்](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- குழுக் கூறு: [பாதுகாக்கப்பட்ட புகாரளிப்பும் பழிவாங்கல் எதிர்ப்பும்](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - இதனுடன் படிக்கவும்:
-  - [பொறுப்புக்கூறல்](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [எதிர்த்துக் கேட்கும் திறன்](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [தணிக்கை செய்யத்தக்க தன்மை](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [சான்றுப் பாதுகாப்பு](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [வெளிப்படைத்தன்மை](../../../../definitions/transparency_and_audit.md#defo17-transparency),
-  - [நிவாரணமும் சீரமைப்பும்](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [பாதுகாக்கப்பட்ட புகாரளிப்புக்குப் பழிவாங்கலும் அணுகல் தடையும்](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [பொறுப்புக்கூறல்](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [எதிர்த்துக் கேட்கும் திறன்](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [தணிக்கை செய்யத்தக்க தன்மை](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [சான்றுப் பாதுகாப்பு](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [வெளிப்படைத்தன்மை](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
+  - [நிவாரணமும் சீரமைப்பும்](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [பாதுகாக்கப்பட்ட புகாரளிப்புக்குப் பழிவாங்கலும் அணுகல் தடையும்](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **வரம்புக்கு வெளியே:** அரசியலமைப்புப் புகார்ப் பாதுகாப்பைக் கோராத சாதாரண பணியிடக் கருத்து, ஆலோசனைப் பெட்டி அல்லது தனிப்பட்ட குறை.
 <a id="protected-reporting-whistleblowing-a"></a>
 - **அளவிடுதலும் மதிப்பிடுதலும்**
-  - **முதன்மை அளவு:** [பொறுப்புக்கூறல் அளவீட்டுக் குடும்பம்](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — உணர்வுள்ள உயிர்கள் கடும் கவலைகளைப் பாதுகாப்பாகத் தெரிவிக்க முடியுமா, புகார்கள் பெறப்பட்டு, காக்கப்பட்டு, ஆய்வு செய்யப்படுகின்றனவா எனச் சரிபார்க்கிறது.
+  - **முதன்மை அளவு:** [பொறுப்புக்கூறல் அளவீட்டுக் குடும்பம்](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — உணர்வுள்ள உயிர்கள் கடும் கவலைகளைப் பாதுகாப்பாகத் தெரிவிக்க முடியுமா, புகார்கள் பெறப்பட்டு, காக்கப்பட்டு, ஆய்வு செய்யப்படுகின்றனவா எனச் சரிபார்க்கிறது.
 
-    **முதன்மை மதிப்பீடு:** பெயரை மட்டும் அல்லாமல் புகாரின் செயலைப் பாருங்கள். உள் மேலனுப்பல், அங்கீகரிக்கப்பட்ட மேற்பார்வை அல்லது மன்ற வழி வெளிப்புகார், சான்றுப் பாதுகாப்பு, தணிக்கை அல்லது ஆய்வில் நல்லெண்ணப் பங்கேற்பு ஆகியவை அடங்கும். [சான்றுப் பாதுகாப்பு](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **துணை அளவு:** [பொறுப்புக்கூறல்](../../../../definitions/apex_accountability_leg.md#accountability), [எதிர்த்துக் கேட்கும் திறன்](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [சான்றுப் பாதுகாப்பு](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation), [தணிக்கை செய்யத்தக்க தன்மை](../../../../definitions/transparency_and_audit.md#defo11-auditability) — முறையான வழிகள் இருந்தாலும் புகாரைத் தோற்கடிக்கக்கூடிய துணை அளவுகள்.
+    **முதன்மை மதிப்பீடு:** பெயரை மட்டும் அல்லாமல் புகாரின் செயலைப் பாருங்கள். உள் மேலனுப்பல், அங்கீகரிக்கப்பட்ட மேற்பார்வை அல்லது மன்ற வழி வெளிப்புகார், சான்றுப் பாதுகாப்பு, தணிக்கை அல்லது ஆய்வில் நல்லெண்ணப் பங்கேற்பு ஆகியவை அடங்கும். [சான்றுப் பாதுகாப்பு](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
+  - **துணை அளவு:** [பொறுப்புக்கூறல்](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [எதிர்த்துக் கேட்கும் திறன்](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [சான்றுப் பாதுகாப்பு](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [தணிக்கை செய்யத்தக்க தன்மை](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — முறையான வழிகள் இருந்தாலும் புகாரைத் தோற்கடிக்கக்கூடிய துணை அளவுகள்.
 
     **துணை மதிப்பீடு:** புகாரளிப்பவர் சட்டச் சிக்கலை முழுமையாகச் சொல்லத் தேவையில்லை. நியாயமான அடிப்படையும் சூழலுக்கு ஏற்ற வழியும் இருந்தால் பாதுகாப்பு பொருந்தும்.
 <a id="protected-reporting-whistleblowing-c"></a>

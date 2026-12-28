@@ -53,31 +53,31 @@
       "differs_from_head": false
     },
     {
-      "path": "corpus_systems/cs_08.305_system_classification_machinery.md",
+      "path": "z_corpus_systems/cs_08.305_system_classification_machinery.md",
       "head_sha256": "c396f21c4de891271c2229bad5565a0abbe98707eb97d23aec2e16bbc61656c1",
       "worktree_sha256": "c396f21c4de891271c2229bad5565a0abbe98707eb97d23aec2e16bbc61656c1",
       "differs_from_head": false
     },
     {
-      "path": "corpus_systems/cs_08.310_system_impact_classifications.md",
+      "path": "z_corpus_systems/cs_08.310_system_impact_classifications.md",
       "head_sha256": "91ace25a6339eafceb671113c8ffaf9c46dc56379e13c4319cf34ff1950090ac",
       "worktree_sha256": "91ace25a6339eafceb671113c8ffaf9c46dc56379e13c4319cf34ff1950090ac",
       "differs_from_head": false
     },
     {
-      "path": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md",
+      "path": "z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md",
       "head_sha256": "c8d3c08c4419dbae928ed411721811ba2aa8afa8c9e65e5a900b9bc3f4ee61b7",
       "worktree_sha256": "ffc69846cd9b13aa563ffb772238931e6518692e0ff05c46bdb082a30fdf97f1",
       "differs_from_head": true
     },
     {
-      "path": "corpus_institutions/ci_12.205_procedure_integrity_contestability_secondary_review.md",
+      "path": "z_corpus_institutions/ci_12.205_procedure_integrity_contestability_secondary_review.md",
       "head_sha256": "a97ec19f4efa0e14b221e6706302c6be7b7157d850601253f66c34485a98060c",
       "worktree_sha256": "a97ec19f4efa0e14b221e6706302c6be7b7157d850601253f66c34485a98060c",
       "differs_from_head": false
     },
     {
-      "path": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md",
+      "path": "z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md",
       "head_sha256": "0ad1c33a8fa9d06183635d91d34374e244c8ba00bcabf32fbfeb0b4fb5a34473",
       "worktree_sha256": "0ad1c33a8fa9d06183635d91d34374e244c8ba00bcabf32fbfeb0b4fb5a34473",
       "differs_from_head": false

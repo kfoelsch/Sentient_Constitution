@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/privacy_and_information.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/privacy_and_information.md)
 
 # Privacy And Information
 
@@ -27,7 +27,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
-- 集群组成部分：[信息领域、表达、新闻媒体与新闻活动及善意（按发布范围适用的完整性）](../../../definitions/privacy_and_information.md#info-sphere)
+- 集群组成部分：[信息领域、表达、新闻媒体与新闻活动及善意（按发布范围适用的完整性）](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)
 
 </details>
 
@@ -41,20 +41,20 @@
     - 消息来源保护；
     - 调查；以及
     - 发布。
-    从事这些工作的有感知者行使[表达](../../../core_05.055_band_participation.md#expression)与[集会](../../../definitions/collective_choice_and_association.md#assembly)权利底线，并依据[第 XI-C 条](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity)（*新闻媒体与新闻活动*）受到[加强审查](materiality_and_scrutiny.md#加强审查)保护，免受国家和运营者意图损害该活动的行为侵害。
+    从事这些工作的有感知者行使[表达](../../../core_05.055_band_participation.md#expression)与[集会](../../../z_subcore_definitions/collective_choice_and_association.md#assembly)权利底线，并依据[第 XI-C 条](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity)（*新闻媒体与新闻活动*）受到[加强审查](materiality_and_scrutiny.md#加强审查)保护，免受国家和运营者意图损害该活动的行为侵害。
   - **不适用范围：**记者证、机构头衔，或不属于新闻采集、调查或具有新闻功能之发布的一般商业言论。
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此用它检验新闻功能及针对新闻媒体的损害是否清晰可见且可供质疑，而非被资历、头衔或机构身份掩盖。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此用它检验新闻功能及针对新闻媒体的损害是否清晰可见且可供质疑，而非被资历、头衔或机构身份掩盖。
 
     **主要评估：**不看某人持有什么徽章、头衔、组织形式或机构身份，而是判断活动实际做了什么，是否涉及：
     - 新闻采集；
     - 消息来源保护；
     - 调查；或
     - 服务于信息环境的发布。
-    按实际效果识别损害新闻媒体的行为，并依据**第 XIV-A 条**（*安全、情报与秘密权力限制*）和**第 XI-C 条**（*新闻媒体与新闻活动*）将针对新闻媒体的性质视为加重因素。对[必要性](../../../definitions/harm_and_proportionality.md#necessity)和[比例性](../../../definitions/harm_and_proportionality.md#proportionality)适用加强审查，任何限制均须严格限缩。
+    按实际效果识别损害新闻媒体的行为，并依据**第 XIV-A 条**（*安全、情报与秘密权力限制*）和**第 XI-C 条**（*新闻媒体与新闻活动*）将针对新闻媒体的性质视为加重因素。对[必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)和[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)适用加强审查，任何限制均须严格限缩。
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **必须满足的条件**
   - **主要失效：**国家或运营者意图损害新闻活动，却未通过加强审查的限制分析；
-  - **次要失效：**扩张适用[善意](../../../definitions/truth_and_publication.md#good-faith)或**第 IX-C 条**（*真实发布与高影响发布限制*），以致这些标准阻止合法的批判性报道、调查性发布或异议；
+  - **次要失效：**扩张适用[善意](../../../z_subcore_definitions/truth_and_publication.md#good-faith)或**第 IX-C 条**（*真实发布与高影响发布限制*），以致这些标准阻止合法的批判性报道、调查性发布或异议；
   - **第三层失效：**在没有任何发挥新闻功能的新闻采集、调查或发布活动时，以记者证、机构身份或一般商业言论作为判断新闻活动的标准。

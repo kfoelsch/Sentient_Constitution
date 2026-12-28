@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-D**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.1.2 (*Sortition Integrity and Anti-Capture Use*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-D**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.1.2 (*Sortition Integrity and Anti-Capture Use*).
 >
 > **Upstream:** [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use).
-> **Downstream:** **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*); [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+> **Downstream:** **[CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*); [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 
 </details>
 
@@ -54,9 +54,9 @@ Sortition protects against capture only while the draw is verifiable and the mem
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): selection failure, manipulation, and capture can be contested;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): the draw and its rules are auditable;
-    - [Participation](definitions/apex_participation_leg.md#participation): any eligible sentient may be drawn, with support to serve;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): selection failure, manipulation, and capture can be contested;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): the draw and its rules are auditable;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): any eligible sentient may be drawn, with support to serve;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): bodies chosen by lot serve the community rather than patrons;
     - [Continuity](core_00.000_preamble.md#continuity): rotation and replacement rules keep bodies from entrenching;
@@ -70,7 +70,7 @@ Sortition protects against capture only while the draw is verifiable and the mem
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) (19.000 §3.1.2).
-- Read with: [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+- Read with: [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
 
 </details>
 
@@ -163,7 +163,7 @@ Published contact bars and challenge routes protect drawn members and let anyone
 
 #### 4.5 Youth Seat in Constitutional Deliberation
 
-A body drawn by lot to deliberate on a proposed amendment to this Constitution, or on [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
+A body drawn by lot to deliberate on a proposed amendment to this Constitution, or on [Foundational Constitutional Choice](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
 
 <a id="5-operational-safeguards"></a>
 
@@ -172,7 +172,7 @@ A body drawn by lot to deliberate on a proposed amendment to this Constitution, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) (19.000 §3.1.2).
-- Read with: [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+- Read with: [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
 
 </details>
 
@@ -180,7 +180,7 @@ A body drawn by lot to deliberate on a proposed amendment to this Constitution, 
 
 *In plain terms: the day-to-day protections that keep a lottery honest.*
 
-Operational safeguards for sortition integrity belong in designated implementation text and **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*) anti-capture and anti-corruption controls. Those safeguards include the controls in the subsections below.
+Operational safeguards for sortition integrity belong in designated implementation text and **[CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*) anti-capture and anti-corruption controls. Those safeguards include the controls in the subsections below.
 
 <a id="51-draw-and-screening"></a>
 
@@ -216,7 +216,7 @@ Protected reporting and response procedures address suspected capture:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (19.000 §3.2).
-- Read with: [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws).
+- Read with: [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws).
 
 </details>
 
@@ -241,7 +241,7 @@ Eligibility for the pool, area stratification, statistical sizing, and public ra
 - **The pool:** Only sentients elected to the smaller bodies are in the pool, drawn while they hold that seat or at the end of the term they were elected to. Candidates who stood and were not elected are not in the pool.
 - **A draw fair to every place:** The draw is stratified by area so that each area's share of the wider body's seats matches its share of the population that body serves, within a published tolerance. The mechanism publishes any further strata it uses and its reasons.
 - **Size against chance:** Before each draw, the mechanism publishes the chance that a bloc holding less than half of the pool wins a majority of the wider body. It sets the body's size or strata so that this chance stays below a bound it publishes with its reasons.
-- **A draw anyone can check:** The Electoral Office runs the draw under [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws), using a public source of randomness. The method and the inputs are published before the draw, so that anyone can reproduce the result.
+- **A draw anyone can check:** The Electoral Office runs the draw under [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws), using a public source of randomness. The method and the inputs are published before the draw, so that anyone can reproduce the result.
 
 <a id="62-accountability-and-representation"></a>
 
@@ -250,11 +250,11 @@ Eligibility for the pool, area stratification, statistical sizing, and public ra
 Recorded votes, end-of-term review, removal for cause, affected-group representation, and contact limits keep drawn members answerable:
 
 - **Answering for the term:** Drawn members do not face re-election to the wider body, so the mechanism provides all of these:
-  - each member's vote on every [materially binding act](definitions/governance_architecture.md#defa-s33-materially-binding-act) is recorded in its Act Record;
+  - each member's vote on every [materially binding act](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) is recorded in its Act Record;
   - each member's conduct is reviewed at the end of the term, by a seat independent of the wider body, and the review is published; and
   - removal for cause is available under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Affected classes:** Where the draw leaves a materially affected class without the representation pathway that [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires for a high-impact decision, the mechanism adds one, by a further stratum, reserved seats, or another published route.
-- **Contact in a standing assembly:** Where the wider body sits as a standing assembly, the private-contact bar of [§4 Published Integrity Rules](#4-published-integrity-rules) applies to contact by an [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
+- **Contact in a standing assembly:** Where the wider body sits as a standing assembly, the private-contact bar of [§4 Published Integrity Rules](#4-published-integrity-rules) applies to contact by an [**interested party**](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
 
 ---
 

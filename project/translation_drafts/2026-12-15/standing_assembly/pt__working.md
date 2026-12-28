@@ -507,7 +507,7 @@ Padrões não podem prevalecer sobre §8, Capítulo Dois ou Piso de Direitos do 
 
 A vinheta 8 mede a contribuição verificada da restauração cooperativa de margens, dos fatos da Pergunta 1 aos resultados da 2. A vinheta 9 mede violação verificada por negligência do gestor da bacia com testes ocultados, sem compensação pela contribuição ligada. As vinhetas CJS-14.105 não criam regras.
 
-[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+[CJS-14.105 §8](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
 
 <!-- Existing draft excerpt: standing_fresh/pt__section_11_guide_partial.md; unreviewed. -->
 

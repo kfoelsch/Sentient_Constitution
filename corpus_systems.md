@@ -39,14 +39,14 @@ This page is the non-operative navigation home for the Systems and Data layer. T
 
 **Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 
-**Already know your topic?** Open the [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) first, then expand **Systems index** below. Identifier rules remain in the [systems registry](corpus_systems/cs_00.305_registry_and_reading_rules.md).
+**Already know your topic?** Open the [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) first, then expand **Systems index** below. Identifier rules remain in the [systems registry](z_corpus_systems/cs_00.305_registry_and_reading_rules.md).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Compatibility and authority (non-operative)</span></strong></summary>
 
 > *(Edition alignment: same labels as the Sentient Constitution numbered `core_*.md` files (see [README.md](README.md)), `corpus_joint_structure.md`, `corpus_institutions.md`, and `corpus_forum.md`.)*
 >
-> **Compatibility entrypoint:** this root file is the stable navigation wrapper for the systems implementation file. Substantive CS text lives in the `corpus_systems/` subfiles. Broad references to `corpus_systems.md` continue to mean the systems implementation file as a whole.
+> **Compatibility entrypoint:** this root file is the stable navigation wrapper for the systems implementation file. Substantive CS text lives in the `z_corpus_systems/` subfiles. Broad references to `corpus_systems.md` continue to mean the systems implementation file as a whole.
 >
 > **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_systems.md` is incorporated under Sentient Constitution Chapter Twenty-Three (*Incorporation*). This wrapper is an index.
 
@@ -62,37 +62,37 @@ This page is the non-operative navigation home for the Systems and Data layer. T
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CS-0.305: Registry and identifier rules | [cs_00.305_registry_and_reading_rules.md](corpus_systems/cs_00.305_registry_and_reading_rules.md) |
+| CS-0.305: Registry and identifier rules | [cs_00.305_registry_and_reading_rules.md](z_corpus_systems/cs_00.305_registry_and_reading_rules.md) |
 
 ### Boundary
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CS-0.310: Scope, Purpose, and Boundary Interface | [cs_00.310_scope_purpose_identifier_rules.md](corpus_systems/cs_00.310_scope_purpose_identifier_rules.md) |
+| CS-0.310: Scope, Purpose, and Boundary Interface | [cs_00.310_scope_purpose_identifier_rules.md](z_corpus_systems/cs_00.310_scope_purpose_identifier_rules.md) |
 
 ### Taxonomy
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CS-4.305 — System Data Types Record (§8) | [cs_04.305_information_types_and_handling.md](corpus_systems/cs_04.305_information_types_and_handling.md) |
-| CS-8.305 — Classification machinery (§1, §7, and §8) | [cs_08.305_system_classification_machinery.md](corpus_systems/cs_08.305_system_classification_machinery.md) |
-| CS-8.315 — System alignment certification run sheet | [cs_08.315_system_alignment_certification_run_sheet.md](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md) |
-| CS-8.320 — System alignment certification illustrations | [cs_08.320_system_alignment_certification_illustrations.md](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md) |
-| CS-19.305 — Critical system stewardship | [cs_19.305_critical_system_stewardship.md](corpus_systems/cs_19.305_critical_system_stewardship.md) |
+| CS-4.305 — System Data Types Record (§8) | [cs_04.305_information_types_and_handling.md](z_corpus_systems/cs_04.305_information_types_and_handling.md) |
+| CS-8.305 — Classification machinery (§1, §7, and §8) | [cs_08.305_system_classification_machinery.md](z_corpus_systems/cs_08.305_system_classification_machinery.md) |
+| CS-8.315 — System alignment certification run sheet | [cs_08.315_system_alignment_certification_run_sheet.md](z_corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md) |
+| CS-8.320 — System alignment certification illustrations | [cs_08.320_system_alignment_certification_illustrations.md](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md) |
+| CS-19.305 — Critical system stewardship | [cs_19.305_critical_system_stewardship.md](z_corpus_systems/cs_19.305_critical_system_stewardship.md) |
 
 ### Engineering Protocols
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CS-4.345 — System lifecycle | [cs_04.345_design_testing_verification_deployment.md](corpus_systems/cs_04.345_design_testing_verification_deployment.md) |
-| CS-4.340 — System requirements | [cs_04.340_system_requirements.md](corpus_systems/cs_04.340_system_requirements.md) |
-| CS-4.315 — Comprehensibility and complexity stewardship | [cs_04.315_comprehensibility_complexity_stewardship.md](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md) |
-| CS-4.320 — Justice safeguards, restitution, and rehabilitation | [cs_04.320_justice_safeguards_restitution_rehabilitation.md](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md) |
-| CS-4.325 — Adaptive sustainability and ecosystem resilience | [cs_04.325_adaptive_sustainability_ecosystem_resilience.md](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md) |
-| CS-4.335 — Resource allocation and funding stewardship | [cs_04.335_resource_allocation_funding_stewardship.md](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md) |
-| CS-4.350 — Adoption Transition constitution and migration governance | [cs_04.350_adoption_transition_constitution_migration_governance.md](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md) |
-| CS-4.355 — Subversion response, replacement, and reconstitution | [cs_04.355_subversion_response_replacement_reconstitution.md](corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md) |
-| CS-4.330 — Decentralized continuity and partition resilience | [cs_04.330_decentralized_continuity_partition_resilience.md](corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md) |
+| CS-4.345 — System lifecycle | [cs_04.345_design_testing_verification_deployment.md](z_corpus_systems/cs_04.345_design_testing_verification_deployment.md) |
+| CS-4.340 — System requirements | [cs_04.340_system_requirements.md](z_corpus_systems/cs_04.340_system_requirements.md) |
+| CS-4.315 — Comprehensibility and complexity stewardship | [cs_04.315_comprehensibility_complexity_stewardship.md](z_corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md) |
+| CS-4.320 — Justice safeguards, restitution, and rehabilitation | [cs_04.320_justice_safeguards_restitution_rehabilitation.md](z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md) |
+| CS-4.325 — Adaptive sustainability and ecosystem resilience | [cs_04.325_adaptive_sustainability_ecosystem_resilience.md](z_corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md) |
+| CS-4.335 — Resource allocation and funding stewardship | [cs_04.335_resource_allocation_funding_stewardship.md](z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md) |
+| CS-4.350 — Adoption Transition constitution and migration governance | [cs_04.350_adoption_transition_constitution_migration_governance.md](z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md) |
+| CS-4.355 — Subversion response, replacement, and reconstitution | [cs_04.355_subversion_response_replacement_reconstitution.md](z_corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md) |
+| CS-4.330 — Decentralized continuity and partition resilience | [cs_04.330_decentralized_continuity_partition_resilience.md](z_corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md) |
 <!-- END GENERATED FAMILY INDEX -->
 
 </details>
@@ -101,4 +101,4 @@ This page is the non-operative navigation home for the Systems and Data layer. T
 
 ---
 
-**Next file:** [cs_00.310_scope_purpose_identifier_rules.md](corpus_systems/cs_00.310_scope_purpose_identifier_rules.md)
+**Next file:** [cs_00.310_scope_purpose_identifier_rules.md](z_corpus_systems/cs_00.310_scope_purpose_identifier_rules.md)

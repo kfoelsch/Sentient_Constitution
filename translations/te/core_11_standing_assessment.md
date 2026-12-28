@@ -128,9 +128,9 @@
   - [అధ్యాయం పన్నెండు §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*రాజ్యాంగ మూలాల ఆధారంగా కేటాయింపు*);
   - [అధ్యాయం పన్నెండు §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*రెండు అక్షాల కోసం ఏకీకృత అనుపాత LEQU స్కేలు*);
   - [అధ్యాయం పదమూడు](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*ప్రశ్న 3*).
-- [భౌతిక ప్రాముఖ్యత](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [భౌతిక ప్రాముఖ్యత](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [హాని](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [అనుపాతత్వం](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [అనుపాతత్వం](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -460,7 +460,7 @@ flowchart TB
   - [§5](#5-record-custody-and-opening-authority) (*ప్రస్థితి రికార్డు సంరక్షణ మరియు ప్రారంభ అధికారం*);
   - [§6](#6-handling-a-standing-record) (*ప్రస్థితి రికార్డు నిర్వహణ*);
   - [పన్నెండవ అధ్యాయం §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*ప్రశ్న 2*).
-- దీనితో చదవండి: [CF-15.415 §8 పరిమిత సమాచార అధికారం](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*[§4.1](#41-minimum-record-contents) కింద పేర్కొన్న బహిర్గత పరిమితిపై వివాదానికి మొదటి స్థానం*).
+- దీనితో చదవండి: [CF-15.415 §8 పరిమిత సమాచార అధికారం](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*[§4.1](#41-minimum-record-contents) కింద పేర్కొన్న బహిర్గత పరిమితిపై వివాదానికి మొదటి స్థానం*).
 
 </details>
 
@@ -955,8 +955,8 @@ flowchart TB
 - చతుష్టయ అంగాలు: **జవాబుదారీతనం** (ప్రతి నమోదుకు పేరుతో పేర్కొన్న కర్త జవాబుదారీ); **పర్యవేక్షణ** (ఏ పక్షమూ తన వాదనను తానే ధృవీకరించదు). ప్రధాన లక్ష్యాలు: **సమున్నతి** మరియు **కొనసాగింపు**.
 - దీనితో చదవండి:
   - [నాలుగవ అధ్యాయం §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*రికార్డర్, పక్షాల ప్రకటనలకు ధృవీకరణ సీటు వర్తింపజేసే సాక్ష్య ప్రమాణం*);
-  - [సద్భావన](../../definitions/truth_and_publication.md#good-faith) (*నిష్కపటతకు ఊహ, ఖచ్చితత్వానికి కాదు*);
-  - [సవాలు-యోగ్యత](../../definitions/accountability_and_redress.md#contestability) మరియు
+  - [సద్భావన](../../z_subcore_definitions/truth_and_publication.md#good-faith) (*నిష్కపటతకు ఊహ, ఖచ్చితత్వానికి కాదు*);
+  - [సవాలు-యోగ్యత](../../z_subcore_definitions/accountability_and_redress.md#contestability) మరియు
   - [ఆర్టికల్ XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*ప్రస్థితి రికార్డుపై లేవనెత్తిన సవాలు ఏదైనా దాఖలుకు ముందే లాగ్ అయి పంపబడుతుంది*);
   - [పదిహేనవ అధ్యాయం §2.3](../../core_15.000_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*వేదికకు చేరిన తర్వాత ప్రస్థితి రికార్డులపై సవాళ్లు*);
   - [పదిహేనవ అధ్యాయం §6](../../core_15.000_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*సంరక్షణ పొడిగించలేని స్థాయి-గడువులు*) మరియు
@@ -979,7 +979,7 @@ flowchart TB
 - **సమర్థన, ఖండన, అంగీకారం:** గత రికార్డర్ సమర్థించడం ఒక్కటే సహకారాన్ని ధృవీకరించదు; ఖండించడం ఒక్కటే దాన్ని నిరాకరించదు; విషయం లేదా సవాలుదారుతో అంగీకరించడం ఒక్కటే ఏదీ తేల్చదు.
 - **అందుబాటు:** గత రికార్డర్ అందుబాటులో ఉండటం లేదా లేకపోవడం ప్రస్థితి రికార్డును నిలిపివేయదు, పూర్తి చేయదు. చేరుకోలేని గత రికార్డర్ గురించి రికార్డులో చెప్పి, మిగిలిన ధృవీకరించిన సామగ్రితో కొనసాగాలి.
 - **బరువును ఎవరు నిర్ణయిస్తారు:** రికార్డర్ ప్రకటనకు ఎంత బరువు ఇవ్వాలో రెండవ అధ్యాయం నుండి నాలుగవ అధ్యాయం ప్రకారం ధృవీకరణ సీటు నిర్ణయిస్తుంది; ఇది సంరక్షణ ప్రశ్న కాదు.
-- **సద్భావన, ఖచ్చితత్వం:** విరుద్ధ సూచన లేకపోతే ధృవీకరణ అధికారం ప్రకటనను [సద్భావన](../../definitions/truth_and_publication.md#good-faith)తో చేసినదిగా చదువుతుంది; కానీ సద్భావన నిష్కపటతను సూచిస్తుంది, ఖచ్చితత్వాన్ని కాదు. ఖచ్చితత్వం [నాలుగవ అధ్యాయం §5 అనుసరణ సాక్షிய ప్రమాణం](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) కింద పరస్పర మద్దతుతో స్థాపించబడుతుంది.
+- **సద్భావన, ఖచ్చితత్వం:** విరుద్ధ సూచన లేకపోతే ధృవీకరణ అధికారం ప్రకటనను [సద్భావన](../../z_subcore_definitions/truth_and_publication.md#good-faith)తో చేసినదిగా చదువుతుంది; కానీ సద్భావన నిష్కపటతను సూచిస్తుంది, ఖచ్చితత్వాన్ని కాదు. ఖచ్చితత్వం [నాలుగవ అధ్యాయం §5 అనుసరణ సాక్షிய ప్రమాణం](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) కింద పరస్పర మద్దతుతో స్థాపించబడుతుంది.
 - **పరస్పర మద్దతు ఉన్న ప్రకటనలు:** సమకాలీన లాగ్‌లు, పాత సంచికలు, ఆడిట్‌లు లేదా స్వతంత్ర ధృవీకరణతో సరిపడే ప్రకటనకు ఆ సామగ్రి బరువే ఉంటుంది.
 - **ఒంటరిగా నిలిచే ప్రకటనలు:** ఒంటరిగా నిలిచే ప్రకటన ధృవీకరణ వాంగ్మూలం మాత్రమే; అది ఒక్కటే భారం మోయదు. హక్కుదారు, విషయం, సవాలుదారు లేదా వారి నియంత్రణ రేఖలోని కార్యాలయం ఇచ్చిన ప్రకటన ఆ ప్రయోజనానికి స్వీయ-ధృవీకరణ.
 - **విడిచిపెట్టిన అంశాన్ని వివరించే ప్రకటనలు:** ప్రస్థితి రికార్డులో అంశం *ఎందుకు* అలాగే ఉంచబడిందో ప్రకటన వివరిస్తే — ధృవీకరించని కారణంగా అంశాన్ని చేర్చలేదని గత రికార్డర్ చెప్పినట్లుగా — అది అప్పటి రికార్డు స్థితికి, అప్పుడు ధృవీకరించనిదానికి సాక్ష్యం. ఆ విడిచిపెట్టిన వాస్తవం అప్పటి నుండి ధృవీకరించబడిందా అని అది నిర్ణయించదు; ప్రస్తుత సామగ్రి ఆధారంగా ధృవీకరణ సీటే నిర్ణయిస్తుంది.
@@ -1006,8 +1006,8 @@ flowchart TB
 
 సవాలు అందిన క్షణం నుండి ఇలా నిర్వహించాలి:
 
-- **స్థితి; నిలుపుదల కాదు:** [*సవాలులో ఉంది*](../../definitions/accountability_and_redress.md#under-challenge) అనేది స్థితి మాత్రమే; నిలిపివేత కాదు. ప్రస్థితి రికార్డు పరిశీలించదగినదిగానే ఉంటుంది, పూర్వ సంచికలు అలాగే ఉంటాయి. సవాలు చేసిన సంచికపై ఆధారపడి పదమూడవ అధ్యాయం ప్రభావం చూపడాన్ని సవాలు సీటు లేదా వేదిక ఆదేశించినప్పుడు మాత్రమే తాత్కాలికంగా ఆపుతారు.
-- **లాగ్, స్థితి పెట్టు, నోటీసు, పంపు:** [సవాలు-యోగ్యత](../../definitions/accountability_and_redress.md#contestability) వేదిక వద్ద మొదలవదు. ప్రభావిత పక్షం ప్రస్థితి రికార్డును, సంచికను లేదా దాని నుండి కోరిన ప్రభావాన్ని సంరక్షకుడికి, రికార్డు-ప్రారంభ అధికారానికి లేదా సంస్థలోని ఏ కార్యాలయానికైనా సవాలు చేసినప్పుడు, సంరక్షకుడు అందిన వెంటనే:
+- **స్థితి; నిలుపుదల కాదు:** [*సవాలులో ఉంది*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge) అనేది స్థితి మాత్రమే; నిలిపివేత కాదు. ప్రస్థితి రికార్డు పరిశీలించదగినదిగానే ఉంటుంది, పూర్వ సంచికలు అలాగే ఉంటాయి. సవాలు చేసిన సంచికపై ఆధారపడి పదమూడవ అధ్యాయం ప్రభావం చూపడాన్ని సవాలు సీటు లేదా వేదిక ఆదేశించినప్పుడు మాత్రమే తాత్కాలికంగా ఆపుతారు.
+- **లాగ్, స్థితి పెట్టు, నోటీసు, పంపు:** [సవాలు-యోగ్యత](../../z_subcore_definitions/accountability_and_redress.md#contestability) వేదిక వద్ద మొదలవదు. ప్రభావిత పక్షం ప్రస్థితి రికార్డును, సంచికను లేదా దాని నుండి కోరిన ప్రభావాన్ని సంరక్షకుడికి, రికార్డు-ప్రారంభ అధికారానికి లేదా సంస్థలోని ఏ కార్యాలయానికైనా సవాలు చేసినప్పుడు, సంరక్షకుడు అందిన వెంటనే:
   - **లాగ్:** పైన *ఆపాదిత నమోదు* ప్రకారం సవాలును ప్రస్థితి రికార్డులో లాగ్ చేస్తాడు;
   - **స్థితి పెట్టు:** **విభాగం 4.1** కింద సమీక్ష స్థితిని *సవాలులో ఉంది*గా పెడతాడు;
   - **నోటీసు:** విషయానికి, హక్కుదారుకు నోటీసు ఇస్తాడు; మరియు

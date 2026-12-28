@@ -1,13 +1,13 @@
 {
   "_comment": "EXAMPLES-LINK-01. Each worked-example file the corpus keeps, and the core files it illustrates. A core file listed here must link to the example file in its Trace widget and in a closing '*Worked examples' line directly under its footer rule, above Previous/Next. tools/examples_link_audit.py reads it; the example file itself must link back to each core file named here.",
   "files": {
-    "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md": {
+    "z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md": {
       "illustrates": [
         "subcore_08.020_system_alignment_certification_evaluation.md",
         "subcore_09.020_institutional_alignment_certification_evaluation.md"
       ]
     },
-    "corpus_joint_structure/cjs_14.105_application_vignettes.md": {
+    "z_corpus_joint_structure/cjs_14.105_application_vignettes.md": {
       "illustrates": [
         "subcore_10.020_standing_assessment.md",
         "subcore_10.040_standing_measurement.md",

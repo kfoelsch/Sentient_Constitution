@@ -1,6 +1,6 @@
 # Def.C-I45 تحفظی فرض کا ریکارڈ
 
-AI-assisted, unreviewed translation draft. Source: [adoption_and_transition](../../../../definitions/adoption_and_transition.md). Signed baseline: 0d0246bffe.
+AI-assisted, unreviewed translation draft. Source: [adoption_and_transition](../../../../z_subcore_definitions/adoption_and_transition.md). Signed baseline: 0d0246bffe.
 
 ### Def.C-I45 تحفظی فرض کا ریکارڈ
 
@@ -11,10 +11,10 @@ AI-assisted, unreviewed translation draft. Source: [adoption_and_transition](../
 - بالائی حوالے: [آرٹیکل XXXIII-B](../../../../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness).
 - گروہ کا جزو: کوئی نہیں.
 - ساتھ پڑھیں:
-  - [قبولیت کی منتقلی کا ریکارڈ](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [محفوظ رپورٹنگ (وسل بلوئنگ)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-  - [فورم مقدمہ ریکارڈ](../../../../definitions/forums_and_routing.md#defa25-forum-case-record).
-- امتیاز: تحفظی فرض کا ریکارڈ [حیثیت کا ریکارڈ](../../../../definitions/standing.md#defa312-standing-record) نہیں، جو صرف تصدیق شدہ حقائق پر کھلتا ہے۔ یہ کسی ذی احساس ہستی کو روکنے یا قید کرنے کا ریکارڈ بھی نہیں، جسے [آرٹیکل XXIX-C](../../../../core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) منظم کرتا ہے۔
+  - [قبولیت کی منتقلی کا ریکارڈ](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [محفوظ رپورٹنگ (وسل بلوئنگ)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
+  - [فورم مقدمہ ریکارڈ](../../../../z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record).
+- امتیاز: تحفظی فرض کا ریکارڈ [حیثیت کا ریکارڈ](../../../../z_subcore_definitions/standing.md#defa312-standing-record) نہیں، جو صرف تصدیق شدہ حقائق پر کھلتا ہے۔ یہ کسی ذی احساس ہستی کو روکنے یا قید کرنے کا ریکارڈ بھی نہیں، جسے [آرٹیکل XXIX-C](../../../../core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) منظم کرتا ہے۔
 
 </details>
 
@@ -24,18 +24,18 @@ AI-assisted, unreviewed translation draft. Source: [adoption_and_transition](../
 
 - **یہ کیا ہے**
   - **دائرے میں:**
-    - **شامل ہے:** [قبولیت کی منتقلی](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) کے دوران متعلقہ نفاذ کے دائرے کا فورم تیار ہونے سے پہلے [ذیلی اصل 4-G §12.2 تحفظی فرائض کا عبوری نفاذ](../../../../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) کے تحت تحفظی فرض کی خلاف ورزی کی ایک شکایت کا سرکاری ریکارڈ۔ اس میں تاریخ اور موضوع، فرض اور دائرہ، درمیانی اقدامات اور نتیجہ ہوتا ہے۔
+    - **شامل ہے:** [قبولیت کی منتقلی](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition) کے دوران متعلقہ نفاذ کے دائرے کا فورم تیار ہونے سے پہلے [ذیلی اصل 4-G §12.2 تحفظی فرائض کا عبوری نفاذ](../../../../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) کے تحت تحفظی فرض کی خلاف ورزی کی ایک شکایت کا سرکاری ریکارڈ۔ اس میں تاریخ اور موضوع، فرض اور دائرہ، درمیانی اقدامات اور نتیجہ ہوتا ہے۔
     - **قاعدہ:** ہر شکایت کے لیے وصولی کے دن سے فیصلے تک ایک ریکارڈ رکھیں۔
     - **دفاع نہیں:** فورم کا تیار نہ ہونا شکایت رد کرنے، بند کرنے یا چھوڑنے کی وجہ نہیں۔
   - **دائرے سے باہر:**
-    - یہ [حیثیت کا ریکارڈ](../../../../definitions/standing.md#defa312-standing-record) یا تصدیق شدہ خلاف ورزی کا فیصلہ نہیں، کیونکہ یہ ریکارڈ اکیلا خلاف ورزی ثابت نہیں کرتا۔
-    - [فورم مقدمہ ریکارڈ](../../../../definitions/forums_and_routing.md#defa25-forum-case-record) جسے فورم مقدمہ لینے پر کھولتا ہے۔
+    - یہ [حیثیت کا ریکارڈ](../../../../z_subcore_definitions/standing.md#defa312-standing-record) یا تصدیق شدہ خلاف ورزی کا فیصلہ نہیں، کیونکہ یہ ریکارڈ اکیلا خلاف ورزی ثابت نہیں کرتا۔
+    - [فورم مقدمہ ریکارڈ](../../../../z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record) جسے فورم مقدمہ لینے پر کھولتا ہے۔
     - ایسے فراہمی کے فرض کی کمی جو ابھی نافذ نہیں، جسے حقوق کی کم از کم حد کی تکمیل کے کھاتے میں خلا کے طور پر رکھا جاتا ہے۔
-  - **منحصر ہے:** [قبولیت کی منتقلی](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)۔
+  - **منحصر ہے:** [قبولیت کی منتقلی](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition)۔
   - کھولنے، رکھنے اور بھیجنے کے قواعد [ذیلی اصل 4-G §12.2 تحفظی فرائض کا عبوری نفاذ](../../../../subcore_04.070_adoption_transition_architecture.md#122-interim-enforcement-of-restraint-duties) میں ہیں؛ یہ اندراج صرف اصطلاح بتاتا ہے۔
 
 - **پیمائش اور جائزہ**
-  - **بنیادی پیمانہ:** [تسلسل کی پیمائش کا خاندان](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — کیا ذی احساس ہستیاں اور نظام ماحولیاتی طور پر، قابل اعتماد انداز میں اور ناکامیوں کے پار قائم رہ سکتے ہیں؟
+  - **بنیادی پیمانہ:** [تسلسل کی پیمائش کا خاندان](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — کیا ذی احساس ہستیاں اور نظام ماحولیاتی طور پر، قابل اعتماد انداز میں اور ناکامیوں کے پار قائم رہ سکتے ہیں؟
 
     **جانچیں کہ**
     1. ہر موصولہ شکایت کا ریکارڈ ہے اور گنتی ملتی ہے؛

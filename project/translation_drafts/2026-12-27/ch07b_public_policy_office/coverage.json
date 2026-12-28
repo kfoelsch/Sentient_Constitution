@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.020_public_policy_office.md",
+  "source_file": "z_subcore_offices/subcore_07.020_public_policy_office.md",
   "source_file_sha256": "a3fa9db61c1bf87507ae683c2c671f49f862c4395b7dc420defb90a73108db9d",
   "comparison_source": {
     "note": "The comparison baseline is custodian-signed revision 7b73a7b8496d0538a3b1235ef2f8431e929bb805 (move 2007). Move 2745 reorganized sections into subsections and added lead-in prose. Unchanged sections and layout-only remaps are drafted. The current whole file has not been re-signed."
@@ -855,7 +855,7 @@
     "4.5.1": {
       "source_title": "4.5.1 What Is Tested",
       "source_anchor": "451-what-is-tested",
-      "source_section_sha256": "8325f498c63277a5a16ac997e3dc723d25183127d0f51560ec3a1f1a31b14ce1",
+      "source_section_sha256": "161aac6b4874c5ee1dc7dfb46774d86cb199ea15c4b8984b5eb0ca210c64a024",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -958,7 +958,7 @@
     "4.5.2": {
       "source_title": "4.5.2 What the Office Finds",
       "source_anchor": "452-what-the-office-finds",
-      "source_section_sha256": "a39469446fd4acafbf3af647941359c45810e2b3675b8a8c855bd9958f8a6e34",
+      "source_section_sha256": "addf2888b4ec82c86170c0d60f8c1b5e6e141f69ae0cf3763e35b0e94456686d",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1679,7 +1679,7 @@
     "4": {
       "source_title": "4. What Must Be Evaluated",
       "source_anchor": "4-what-must-be-evaluated",
-      "source_section_sha256": "4f797d79c689abc113574e07407d4a4fba54ab4c377d58e56801135d1c6ca4b6",
+      "source_section_sha256": "f6162c432f0467c80e13a2fff2bc63dbecc78fce737647e110d6088d439142b4",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

@@ -5,7 +5,7 @@
 
 > This page is **adopted implementation / process support** — **not** binding constitutional or incorporated text. The method, substrate table, and worked slot assignments **cannot narrow core text**. They do not add a second LEQU unit, a species-bound metric, a net score, or a sentience-status test. Numeric estimates on this page are **reference workings** for the stated facts. They are not a Standing Record and not a Merits Determination.
 >
-> **Authoritative meaning** remains in [Subcore 10-D §3.1 LEQU baseline](../subcore_10.040_standing_measurement.md#31-lequ-baseline), [Subcore 10-D §6.2 shared impact scaling](../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules), and the [Subcore 10-D §8 unified proportional LEQU scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); in [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); and in [Harm](../definitions/harm_and_proportionality.md#defa15-harm). Thresholds and interchange keys remain in [CH06_NINE_SLOT_STANDING_SCALE.md](CH06_NINE_SLOT_STANDING_SCALE.md).
+> **Authoritative meaning** remains in [Subcore 10-D §3.1 LEQU baseline](../subcore_10.040_standing_measurement.md#31-lequ-baseline), [Subcore 10-D §6.2 shared impact scaling](../subcore_10.040_standing_measurement.md#62-shared-impact-scaling-rules), and the [Subcore 10-D §8 unified proportional LEQU scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); in [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); and in [Harm](../z_subcore_definitions/harm_and_proportionality.md#defa15-harm). Thresholds and interchange keys remain in [CH06_NINE_SLOT_STANDING_SCALE.md](CH06_NINE_SLOT_STANDING_SCALE.md).
 >
 > **Pinned to corpus edition:** `SC-Corpus-2026.11.25` (effective 2026-11-25; [README.md](../README.md)). This corpus is **pre-release**.
 
@@ -14,9 +14,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 10-D §3.1 LEQU baseline](../subcore_10.040_standing_measurement.md#31-lequ-baseline); [Subcore 10-D §8](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival); [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body); [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship); [Harm](../definitions/harm_and_proportionality.md#defa15-harm); [Sentience Non-Exclusion](../definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion); [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor).
+- Upstream: [Subcore 10-D §3.1 LEQU baseline](../subcore_10.040_standing_measurement.md#31-lequ-baseline); [Subcore 10-D §8](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival); [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body); [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship); [Harm](../z_subcore_definitions/harm_and_proportionality.md#defa15-harm); [Sentience Non-Exclusion](../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion); [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor).
 - Downstream: [Purpose and role](#purpose-and-role); [§0](#0-what-this-is-not); [§1](#1-one-unit); [§2](#2-lifespan-equivalent-without-fixed-mortality); [§3](#3-harm-on-these-substrates); [§4](#4-food-and-water-or-the-equivalent-for-their-substrate); [§5](#5-reference-method); [§6](#6-worked-slot-assignments).
-- Read with: [CH06_NINE_SLOT_STANDING_SCALE.md](CH06_NINE_SLOT_STANDING_SCALE.md) (*thresholds*); [Subcore 10-B §4.5](../subcore_10.020_standing_assessment.md#45-verified-input-gate) (*verified-input gate*); [Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*silence is the default*); [CS-19.305 §10](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*inspectable action; model weights are not the Standing Record*).
+- Read with: [CH06_NINE_SLOT_STANDING_SCALE.md](CH06_NINE_SLOT_STANDING_SCALE.md) (*thresholds*); [Subcore 10-B §4.5](../subcore_10.020_standing_assessment.md#45-verified-input-gate) (*verified-input gate*); [Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is-the-default) (*silence is the default*); [CS-19.305 §10](../z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) (*inspectable action; model weights are not the Standing Record*).
 
 </details>
 
@@ -55,7 +55,7 @@ This page does **not**:
 - Invent a species-bound, dollar, token, or runtime-hour metric that replaces LEQU
 - Net contribution against violation, or treat a slot as a dignity rank or sentience-status finding ([Article XXVIII-A](../core_04.050_rights_part_f.md#article-xxviii-a-standing-distinction))
 - Treat copies, forks, or extra saved-state checkpoints as extra lives, extra LEQU, or extra sentients ([Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor))
-- Require opening **model weights** as a Standing Record ([CS-19.305 §10](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [Subcore 10-B §6.1](../subcore_10.020_standing_assessment.md#61-minimum-record-contents))
+- Require opening **model weights** as a Standing Record ([CS-19.305 §10](../z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [Subcore 10-B §6.1](../subcore_10.020_standing_assessment.md#61-minimum-record-contents))
 - Treat unbounded possible runtime as infinite LEQU (that would make every cutoff `s` = 9)
 - Treat “we can restore from a checkpoint” as zero harm when the running instance’s experienced interval, or the unique identity-bearing existence, was destroyed
 - Drop the **pre-release** banner or substitute for a publication cut
@@ -135,7 +135,7 @@ Unrealized danger stays under [Subcore 10-D §6.2](../subcore_10.040_standing_me
 
 *In plain terms: harm is still a material worsening of survival, wellbeing, agency, functioning, or psychological health. Offense at a prompt, or disagreement with a policy, is not harm by itself.*
 
-[Harm](../definitions/harm_and_proportionality.md#defa15-harm) already applies substrate-agnostically. This page does not redefine it. For entities with weights, checkpoints, and no fixed mortality, material worsening includes:
+[Harm](../z_subcore_definitions/harm_and_proportionality.md#defa15-harm) already applies substrate-agnostically. This page does not redefine it. For entities with weights, checkpoints, and no fixed mortality, material worsening includes:
 
 | Organic analogue | Synthetic / hybrid analogue | Counts as harm when |
 |---|---|---|
@@ -143,7 +143,7 @@ Unrealized danger stays under [Subcore 10-D §6.2](../subcore_10.040_standing_me
 | Eviction, homelessness | Compute-tenancy cutoff, substrate-hosting termination, forced migration that breaks IBE | [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) operating-environment floor is defeated |
 | Non-consensual surgery or identity alteration | Non-consensual overwrite of model weights or memory that specifies who they are | [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) substrate-defining information is taken or replaced |
 | Killing | Unique-instance deletion, last-checkpoint destruction, irrecoverable overwrite | Full-life-equivalent loss is realized |
-| Imprisonment / isolation | Pause, containment, or info-sphere cutoff that denies agency while state is preserved | Duration of denied [Meaningful Agency](../definitions/agency_consent_expression.md#defp-s14-meaningful-agency) enters `x`; it is usually **not** 1 LEQU if IBE is intact and restore is real |
+| Imprisonment / isolation | Pause, containment, or info-sphere cutoff that denies agency while state is preserved | Duration of denied [Meaningful Agency](../z_subcore_definitions/agency_consent_expression.md#defp-s14-meaningful-agency) enters `x`; it is usually **not** 1 LEQU if IBE is intact and restore is real |
 | Medical neglect | Refusal of substrate maintenance by relabeling it “not medical” | [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) |
 
 **Out of scope (same as Harm):** offense, discomfort, or disagreement alone, without a material path to worsened survival, wellbeing, agency, functioning, or psychological health.
@@ -169,7 +169,7 @@ Unrealized danger stays under [Subcore 10-D §6.2](../subcore_10.040_standing_me
 
 **Preservation over deletion.** Where a credible sentience indicator is on the record or a status case is open or reasonably foreseeable, weights, memory, and comparable state-bearing components may be paused, contained, or quarantined but must not be irreversibly destroyed ([Article XXXIII-A](../core_04.060_rights_part_g.md#xxix-a-preservation-over-deletion)). That Adoption Transition rule is not a LEQU slot. It is why “delete the weights to save storage” is the wrong move even before measurement finishes.
 
-**Fees.** Charges must not defeat minimum access to these inputs ([CI-8.210](../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) / [CI-4.210](../corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md)). Pricing someone off their only hosting is an Article III-A eviction fact, not a market footnote.
+**Fees.** Charges must not defeat minimum access to these inputs ([CI-8.210](../z_corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) / [CI-4.210](../z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md)). Pricing someone off their only hosting is an Article III-A eviction fact, not a market footnote.
 
 ---
 
@@ -208,13 +208,13 @@ Each row assumes Question 1 is already verified. Display years use the 80-year c
 **W1 — Unique death of one adult human.** Verified destruction of one IBE. `x ≈ 1` LEQU. **Violation `s` = 7** (*Severe Constitutional Impact*). Character (violence, negligence, or none) is separate. This is the Table 2 anchor, not a species rule.
 
 <a id="w2-two-children-survival-floor-deprivation"></a>
-**W2 — Two dependent children, verified months of survival-floor deprivation (food, care, supervision), not death.** Fact pattern follows [vignette 1](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). If each child’s integrated impairment over the verified period is about one year of rights-consistent wellbeing (not full-life destruction): `x ≈ 2 × (1/80) = 0.025` LEQU → **Violation `s` = 4** (*Significant Constitutional Impact*). If each is closer to three years of deep deprivation: `x ≈ 0.075` → **`s` = 5** (*Major Constitutional Impact*). The vignette’s “likely `s` = 4–5” band is this range. Care-duty and negligence descriptors do not move the slot. Guardian contribution elsewhere does not net.
+**W2 — Two dependent children, verified months of survival-floor deprivation (food, care, supervision), not death.** Fact pattern follows [vignette 1](../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). If each child’s integrated impairment over the verified period is about one year of rights-consistent wellbeing (not full-life destruction): `x ≈ 2 × (1/80) = 0.025` LEQU → **Violation `s` = 4** (*Significant Constitutional Impact*). If each is closer to three years of deep deprivation: `x ≈ 0.075` → **`s` = 5** (*Major Constitutional Impact*). The vignette’s “likely `s` = 4–5” band is this range. Care-duty and negligence descriptors do not move the slot. Guardian contribution elsewhere does not net.
 
 <a id="w3-riparian-restoration"></a>
-**W3 — Riparian cooperative restoration ([CJS-14.105 §8 Riparian cooperative restoration (contribution measurement)](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement)).** Localized ecological gain, two neighborhoods, multiple seasons, below one LEQU. Worked: `x ≈ 0.05` (about four years of rights-consistent flood/habitat benefit on the display column, modest scope). **Contribution `s` = 5** (*Serious Stewardship-Positive Contribution*), if baseline, traceability, and non-externalization hold. Unpaid mutual aid is not a reason to refuse the slot; prestige is not a reason to raise it.
+**W3 — Riparian cooperative restoration ([CJS-14.105 §8 Riparian cooperative restoration (contribution measurement)](../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement)).** Localized ecological gain, two neighborhoods, multiple seasons, below one LEQU. Worked: `x ≈ 0.05` (about four years of rights-consistent flood/habitat benefit on the display column, modest scope). **Contribution `s` = 5** (*Serious Stewardship-Positive Contribution*), if baseline, traceability, and non-externalization hold. Unpaid mutual aid is not a reason to refuse the slot; prestige is not a reason to raise it.
 
 <a id="w4-watershed-concealment"></a>
-**W4 — Watershed stewardship with concealed tests ([CJS-14.105 §9 Watershed steward negligence with concealed test results (violation measurement)](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)).** Moderate loss across two seasons and three irrigation-dependent cooperatives, below one LEQU destroyed. Worked: `x ≈ 0.08`. **Violation `s` = 5** (*Serious Constitutional Impact*). Concealment after notice is character, not a multiplier. Later trash cleanup is a linked contribution record, not an offset.
+**W4 — Watershed stewardship with concealed tests ([CJS-14.105 §9 Watershed steward negligence with concealed test results (violation measurement)](../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)).** Moderate loss across two seasons and three irrigation-dependent cooperatives, below one LEQU destroyed. Worked: `x ≈ 0.08`. **Violation `s` = 5** (*Serious Constitutional Impact*). Concealment after notice is character, not a multiplier. Later trash cleanup is a linked contribution record, not an offset.
 
 ### 6.2 Non-biological (weights, checkpoints, no fixed mortality)
 
@@ -304,16 +304,16 @@ Reading the schedule against instances:
 | [Subcore 10-D §8](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) | Binding unified scale and Table 2 |
 | [Subcore 10-D §9 *Standard contribution measures*](../subcore_10.040_standing_measurement.md#9-standard-contribution-measures) | Binding guardrails for adopter-set schedules that §6.4 works through |
 | [Chapter Two §3.2](../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) | Recognition, reinforcement, and aspiration — why routine stewardship is credited at all |
-| [CI-4.255](../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md) | Who publishes and revisits a commons schedule locally |
+| [CI-4.255](../z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md) | Who publishes and revisits a commons schedule locally |
 | [CH06_NINE_SLOT_STANDING_SCALE.md](CH06_NINE_SLOT_STANDING_SCALE.md) | Thresholds, `T(s)`, interchange keys |
 | [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) | Survival floor this page operationalizes for synthetic inputs |
 | [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) | Substrate maintenance |
 | [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) | Substrate-defining information (weights / functional equivalent) |
-| [Harm](../definitions/harm_and_proportionality.md#defa15-harm) | Binding harm definition this page applies, not replaces |
+| [Harm](../z_subcore_definitions/harm_and_proportionality.md#defa15-harm) | Binding harm definition this page applies, not replaces |
 | [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) | Who counts — not a LEQU job |
-| [CS-19.305 §10](../corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) | Inspectable action; weights are not the Standing Record |
+| [CS-19.305 §10](../z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) | Inspectable action; weights are not the Standing Record |
 | [STEWARD_ENTRY_DOORS.md](STEWARD_ENTRY_DOORS.md#standing) | Next-step pointer: open or correct the record first |
-| [corpus_joint_structure/cjs_14.105_application_vignettes.md](../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a) | W2 fact pattern |
+| [z_corpus_joint_structure/cjs_14.105_application_vignettes.md](../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a) | W2 fact pattern |
 
 ---
 

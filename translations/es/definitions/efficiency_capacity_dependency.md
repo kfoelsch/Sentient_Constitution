@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/efficiency_capacity_dependency.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/efficiency_capacity_dependency.md)
 
 # Efficiency Capacity Dependency
 

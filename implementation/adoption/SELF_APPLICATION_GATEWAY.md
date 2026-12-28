@@ -168,8 +168,8 @@ Fill the declaration (item 16) only if item 15 is Yes or Mixed. If item 15 is No
 | [`FORUM_FOUNDATION_KIT.md`](FORUM_FOUNDATION_KIT.md) | Independent-review naming and forum-family formation after the adoption path. Not this sitting. Not a forum family. |
 | [`MINIMUM_VIABLE_ADOPTER.md`](MINIMUM_VIABLE_ADOPTER.md) | Size *N* × Class *X* body and cost profile. Not this sitting. Not adoption. |
 | [`evaluation/two_party/`](../../evaluation/two_party) | Invite for two parties plus Option A routing compare |
-| [CS-0.310](../../corpus_systems/cs_00.310_scope_purpose_identifier_rules.md#operates-in-conjunction-with) | Systems-layer front door. Points here as process support; this sitting is not a second CS landing and not adoption. |
-| [CS-4.350](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) | Phased migration **after** a recorded Chapter Twenty-One adoption document. A declaration is not phase entry or gate evidence. |
+| [CS-0.310](../../z_corpus_systems/cs_00.310_scope_purpose_identifier_rules.md#operates-in-conjunction-with) | Systems-layer front door. Points here as process support; this sitting is not a second CS landing and not adoption. |
+| [CS-4.350](../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-1-purpose-role-and-scope) | Phased migration **after** a recorded Chapter Twenty-One adoption document. A declaration is not phase entry or gate evidence. |
 | [Chapter Twenty-One §12](../../core_21.000_amendment_ratification.md#12-ratification-and-adoption) | Only path to enforceable adoption |
 | [Chapter Twenty-Three §5](../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) | Model-constitution framing; custody and incorporation |
 

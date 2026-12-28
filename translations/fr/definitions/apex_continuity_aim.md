@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -12,7 +12,7 @@
 
 > Le contenu ci-dessous est **uniquement un guide de lecture**. Il n’ajoute, n’ôte ni ne resserre d’obligations contraignantes dans ce fichier ni dans d’autres chapitres.
 >
-> Ce fichier est un **pilote de langue de lecture** du [Chapitre cinq, fin Continuité en anglais](../../../definitions/apex_continuity_aim.md). **Ce n’est pas** une partie contraignante de la Constitution sentiente. **Ce n’est pas** une seconde constitution. **Ce n’est pas** une édition d’envoi. Il est **épinglé** à `SC-Corpus-2026.08.09`. Si cette traduction et la source anglaise semblent diverger, le fichier numéroté [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) l’emporte. L’ordre de lecture et les métadonnées d’édition restent dans [README.md](../../../README.md). Méthode et glossaire : [translations/fr/README.md](../README.md).
+> Ce fichier est un **pilote de langue de lecture** du [Chapitre cinq, fin Continuité en anglais](../../../z_subcore_definitions/apex_continuity_aim.md). **Ce n’est pas** une partie contraignante de la Constitution sentiente. **Ce n’est pas** une seconde constitution. **Ce n’est pas** une édition d’envoi. Il est **épinglé** à `SC-Corpus-2026.08.09`. Si cette traduction et la source anglaise semblent diverger, le fichier numéroté [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) l’emporte. L’ordre de lecture et les métadonnées d’édition restent dans [README.md](../../../README.md). Méthode et glossaire : [translations/fr/README.md](../README.md).
 >
 > **Précédent (cette langue) :** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -26,7 +26,7 @@
 
 - En amont : [Boussole du Chapitre cinq](../core_05__definitions_home.md#boussole-et-carte-des-définitions-du-chapitre-cinq) ; [Deux fins constitutionnelles](../core_00_preamble.md#two-constitutional-aims) ; fin en langage simple au [Préambule §1](../core_00_preamble.md#continuity).
 - En aval : Principes : [Chapitre un §4.1 Résilience et conception d’auto-guérison](../core_01_a_values_principles.md#10-resilience-and-self-healing-design) ; [§12 Capacité des systèmes partagés](../core_01_c_stewardship_capacity_principles.md) ; [§11.1.5 Discipline des revendications de résultats constitutionnels](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline) ; [Décomposition de la Fin constitutionnelle](apex_continuity_aim.md#continuity-aim-decomposition) ; groupes de thèmes de Continuité dans [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band).
-- Lire avec : [Administration responsable](../../../core_05.040_band_continuity.md#stewardship), [Défaut d’administration responsable](../../../core_05.040_band_continuity.md#stewardship-defect), [Intégrité écologique](../../../core_05.040_band_continuity.md#ecological-integrity), [Dépendance](../../../core_05.040_band_continuity.md#dependency), [Divergence d’indicateurs substituts](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Risque existentiel](../../../core_05.040_band_continuity.md#existential-risk), [Défaillance en cascade](../../../core_05.040_band_continuity.md#cascading-failure), [Épanouissement](apex_flourishing_aim.md#flourishing-constitutional) (la fin jumelée — aucune ne peut être poursuivie aux dépens de l’autre ; poursuivre des gains à court terme qui vident la **participation**, la **supervision**, la **reddition de comptes** ou l’**action en temps** au-dessous de ce qu’exige l’[enjeu matériel](../core_00_preamble.md#material-stake) échoue à la **Continuité**, même si les résultats de court terme montent), [Tétrade constitutionnelle](../core_00_preamble.md#constitutional-tetrad) mise à l’échelle de l’[enjeu matériel](../core_00_preamble.md#material-stake) (comment la Continuité reste légitime — pas un cinquième bloc de construction), famille de mesure Continuité, et [répertoire alphabétique du Chapitre cinq](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- Lire avec : [Administration responsable](../../../core_05.040_band_continuity.md#stewardship), [Défaut d’administration responsable](../../../core_05.040_band_continuity.md#stewardship-defect), [Intégrité écologique](../../../core_05.040_band_continuity.md#ecological-integrity), [Dépendance](../../../core_05.040_band_continuity.md#dependency), [Divergence d’indicateurs substituts](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Risque existentiel](../../../core_05.040_band_continuity.md#existential-risk), [Défaillance en cascade](../../../core_05.040_band_continuity.md#cascading-failure), [Épanouissement](apex_flourishing_aim.md#flourishing-constitutional) (la fin jumelée — aucune ne peut être poursuivie aux dépens de l’autre ; poursuivre des gains à court terme qui vident la **participation**, la **supervision**, la **reddition de comptes** ou l’**action en temps** au-dessous de ce qu’exige l’[enjeu matériel](../core_00_preamble.md#material-stake) échoue à la **Continuité**, même si les résultats de court terme montent), [Tétrade constitutionnelle](../core_00_preamble.md#constitutional-tetrad) mise à l’échelle de l’[enjeu matériel](../core_00_preamble.md#material-stake) (comment la Continuité reste légitime — pas un cinquième bloc de construction), famille de mesure Continuité, et [répertoire alphabétique du Chapitre cinq](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -58,7 +58,7 @@
   - **Défaillance primaire :**
     - utiliser la **Continuité** pour ajourner les corrections pour toujours ;
     - traiter la « stabilité » comme conforme lorsqu’elle repose sur un déversement caché de risque, un préjudice irréversible, ou le déplacement de charges écologiques sur d’autres ;
-    - utiliser le parler ordinaire de « garder les lumières allumées » pour bloquer la [Contestabilité](../../../definitions/accountability_and_redress.md#contestability) ou la [Résolution en temps](../../../definitions/accountability_and_redress.md#timely-resolution) ; ou
+    - utiliser le parler ordinaire de « garder les lumières allumées » pour bloquer la [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability) ou la [Résolution en temps](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) ; ou
     - poursuivre la **Continuité** d’une façon qui fasse matériellement échec à l’[Épanouissement](apex_flourishing_aim.md#flourishing-constitutional) sans permission claire sous le [Chapitre un §6 Résolution des conflits de processus](../core_01_b_interaction_interpretation.md).
 
 ---
@@ -120,7 +120,7 @@ Les définitions sous cette fin héritent de sa portée à moins qu’elles ne l
 
 *En termes simples : ces questions demandent si les êtres sentients et les systèmes vivants dont ils dépendent peuvent durer — écologiquement, de façon fiable, et à travers l’échec. Ceci est le foyer du Chapitre cinq pour la famille de mesure Continuité ; le Préambule §2 conserve la question de catégorie en langage simple, et le tableau de famille et le routage des définitions vivent ici.*
 
-La *Matérialité* ([Détermination de matérialité](../../../definitions/materiality_and_scrutiny.md#materiality)) est Intégrative — non une catégorie de mesure séparée. Elle met à l’échelle avec quelle force cette famille s’applique sous l’[enjeu matériel](../core_00_preamble.md#material-stake).
+La *Matérialité* ([Détermination de matérialité](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) est Intégrative — non une catégorie de mesure séparée. Elle met à l’échelle avec quelle force cette famille s’applique sous l’[enjeu matériel](../core_00_preamble.md#material-stake).
 
 | Sous-famille | Question simple | Usage constitutionnel principal |
 |---|---|---|
@@ -137,4 +137,4 @@ Les règles détaillées de comment mesurer vivent sur chaque définition liée.
 
 **Fichier suivant (cette langue) :** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**Original contraignant :** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**Original contraignant :** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus konumu (işlemsel değil): dosya yapısı ve okuma kuralları</span></strong></summary>
 
-> Bu dosya, [İngilizce Beşinci Bölüm, Gelişim Anayasal amacı](../../../definitions/apex_flourishing_aim.md)nın bir **okur-dili pilotudur**. Algılayanlar Anayasasının bağlayıcı bir parçası **değildir**. İkinci bir anayasa **değildir**. Bir gönderim baskısı **değildir**. `SC-Corpus-2026.08.09`a **sabitlenmiştir**. Bu çeviri ile İngilizce asıl görünür biçimde ayrışırsa, numaralı [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md) kazanır. Okuma sırası ve baskı üstverisi [README.md](../../../README.md)de tutulur. Yöntem ve sözlük: [translations/tr/README.md](../README.md).
+> Bu dosya, [İngilizce Beşinci Bölüm, Gelişim Anayasal amacı](../../../z_subcore_definitions/apex_flourishing_aim.md)nın bir **okur-dili pilotudur**. Algılayanlar Anayasasının bağlayıcı bir parçası **değildir**. İkinci bir anayasa **değildir**. Bir gönderim baskısı **değildir**. `SC-Corpus-2026.08.09`a **sabitlenmiştir**. Bu çeviri ile İngilizce asıl görünür biçimde ayrışırsa, numaralı [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md) kazanır. Okuma sırası ve baskı üstverisi [README.md](../../../README.md)de tutulur. Yöntem ve sözlük: [translations/tr/README.md](../README.md).
 >
 > **Önceki (bu dil):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - Yukarı: [Beşinci Bölüm pusulası](../core_05__definitions_home.md#beşinci-bölüm-pusulası-ve-tanım-haritası); [İki Anayasal Amaç](../core_00_preamble.md#two-constitutional-aims); ilke-katmanı açıklaması [Önsöz §1](../core_00_preamble.md#flourishing)de.
 - Aşağı: İlkeler: [§2 Temel hedef: Esenlik](../core_01_a_values_principles.md); [§3 Pazarlığa kapalı ilke kısıtları: Güvenlik ve Doğruluk](../core_01_a_values_principles.md); [§4 Güven](../core_01_a_values_principles.md); [§11.1.5 Anayasal sonuç iddiaları disiplini](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Anayasal amaç ayrıştırması](apex_flourishing_aim.md#flourishing-aim-decomposition); [Beşinci Bölüm pusulası](../core_05__definitions_home.md#beşinci-bölüm-pusulası-ve-tanım-haritası)na göre **Gelişim**in birincil amaç olduğu Dörtlü bant dosyaları.
-- Birlikte oku: [Esenlik](../../../core_05.040_band_continuity.md#wellbeing), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Doğruluk (Anayasal kısıt)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [Güvenilirlik](../../../core_05.040_band_continuity.md#trustworthiness), [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency), [Vekil sapması](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Sistem ele geçirmesi](../../../core_05.040_band_continuity.md#system-capture), [Süreklilik (Anayasal Amaç)](apex_continuity_aim.md#continuity-aim-constitutional) (eşlenik amaç — hiçbiri diğerinin pahasına izlenemez), [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad) [maddi pay](../core_00_preamble.md#material-stake)a ölçeklenmiş (bu amacın meşruiyet çerçevesi — beşinci bir kurucu öğe değil), ve Gelişim ölçüm ailesi.
+- Birlikte oku: [Esenlik](../../../core_05.040_band_continuity.md#wellbeing), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Doğruluk (Anayasal kısıt)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [Güvenilirlik](../../../core_05.040_band_continuity.md#trustworthiness), [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), [Vekil sapması](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Sistem ele geçirmesi](../../../core_05.040_band_continuity.md#system-capture), [Süreklilik (Anayasal Amaç)](apex_continuity_aim.md#continuity-aim-constitutional) (eşlenik amaç — hiçbiri diğerinin pahasına izlenemez), [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad) [maddi pay](../core_00_preamble.md#material-stake)a ölçeklenmiş (bu amacın meşruiyet çerçevesi — beşinci bir kurucu öğe değil), ve Gelişim ölçüm ailesi.
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: Algılayan esenliğini korumak ve iyileştirmek — bu girdinin adlandırdığı anayasal amaç.
   - **Kapsamda:** Sistemleri bu amaca karşı yargılamak, [Anayasal amaç ayrıştırması](apex_flourishing_aim.md#flourishing-aim-decomposition)nda listelenen Gelişim yapı taşları ve ölçüm ailelerini kullanarak.
   - **Bağlıdır:** [Önsöz §1](../core_00_preamble.md#flourishing)de adlandırılan yapı taşları. Her terimin ayrıntılı kapsamı ve nasıl-ölçüleceği kuralları kendi tanımında yaşar; [Anayasal amaç ayrıştırması](apex_flourishing_aim.md#flourishing-aim-decomposition)ndan başlayın:
-    - [Doğruluk (Anayasal kısıt)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint);
+    - [Doğruluk (Anayasal kısıt)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint);
     - [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint);
     - [Güvenilirlik](../../../core_05.040_band_continuity.md#trustworthiness); ve
-    - [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - Kapsam dışında: yaprak-tanım ayrıntıları, ölçüm kademeleri ve bant dosyaları ile CJS'nin sahip olduğu uygulama mekaniği.
 <a id="flourishing-constitutional-m"></a>
 - M: Algılayan esenliğinin gerçekten korunup iyileştirildiğini nasıl anlarsınız. Bu satır yalnızca ölçülere işaret eder; nasıl-ölçüleceği kuralları her bağlı tanımda oturur.
@@ -71,10 +71,10 @@ Bu amaç altındaki yaprak tanımlar, açıkça daraltmadıkça ya da genişletm
 
 **Kurucu öğeler** ([Önsöz §1](../core_00_preamble.md#flourishing)de adlandırılan) — tanım evi ve ortak-çağrı kümesi:
 
-- **Doğruluk** — [Doğruluk (Anayasal kısıt)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *Doğruluk ve epistemik bütünlük*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **Doğruluk** — [Doğruluk (Anayasal kısıt)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *Doğruluk ve epistemik bütünlük*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **Güvenlik** — [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint); [*Dayanıklılık, Güvenlik, Geri döndürülebilirlik, Kendini onarma, Zincirleme arıza, Varoluşsal risk, Çevresel önkoşullar ve Esenlik*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **Güvenilirlik** — [Güvenilirlik](../../../core_05.040_band_continuity.md#trustworthiness); [Def.C4 *Güven ve güvenilirlik*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **Anlamlı eylem yetisi** — [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *Kendi kaderini tayin, anlamlı eylem yetisi, ifade, eğitimsel eylem yetisi ve iradi bütünlük*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **Anlamlı eylem yetisi** — [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *Kendi kaderini tayin, anlamlı eylem yetisi, ifade, eğitimsel eylem yetisi ve iradi bütünlük*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **Diğer Gelişim-birincil kümeler** (kabul kapsamına göre çağırın; yukarıda kurucu-öğe evleri olarak listelenmemiştir):
 
@@ -82,10 +82,10 @@ Bu amaç altındaki yaprak tanımlar, açıkça daraltmadıkça ya da genişletm
 - [Def.P2 *Bağlayıcı etkilenen taraf seçimi*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *Kolektif zarar sınırı, zarar, ve taciz ve zorbalık*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *Forum aileleri ve uyuşmazlık yönlendirme*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *Şeffaflık, denetlenebilirlik ve doğrulama*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *Şeffaflık, denetlenebilirlik ve doğrulama*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *Güzergâh durumu, katkı ve ihlal*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *Mahremiyet (Bilgisel)*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *Corpus ve yetki yığını*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *Corpus ve yetki yığını*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@ Bu amaç altındaki yaprak tanımlar, açıkça daraltmadıkça ya da genişletm
 
 *Yalın dille: bu sorular algılayanların gerçekten esenlik, güvenlik ve eylem yetisinde sürdürülüp sürdürülmediğini sorar — vekil etkileşimi ya da işleme hacmi değil. Bu, Gelişim ölçüm ailesi için Beşinci Bölüm evidir; Önsöz §2 yalın-dil kategori sorusunu tutar ve aile tablosu ile tanım yönlendirmesi burada yaşar.*
 
-*Maddilik* ([Maddilik belirlemesi](../../../definitions/materiality_and_scrutiny.md#materiality)) Bütünleştiricidir — ayrı bir ölçüm kategorisi değildir; [maddi pay](../core_00_preamble.md#material-stake) altında bu ailenin ne kadar güçlü uygulandığını ölçekler.
+*Maddilik* ([Maddilik belirlemesi](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) Bütünleştiricidir — ayrı bir ölçüm kategorisi değildir; [maddi pay](../core_00_preamble.md#material-stake) altında bu ailenin ne kadar güçlü uygulandığını ölçekler.
 
 | Alt aile | Yalın soru | Başlıca anayasal kullanım |
 |---|---|---|
@@ -122,4 +122,4 @@ Bu amaç altındaki yaprak tanımlar, açıkça daraltmadıkça ya da genişletm
 
 **Sonraki dosya (bu dilde):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**Bağlayıcı asıl:** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**Bağlayıcı asıl:** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

@@ -6,13 +6,13 @@ Bản dịch chưa được rà soát. Nguồn tiếng Anh `definitions/standing
 
 - Chủ sở hữu chuẩn tắc: [Chapter Twelve §3.2](../../../../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*khóa tư cách và các loại lộ trình có điều kiện*).
 - Đọc cùng:
-  - [Cụm Tình trạng tư cách, Đóng góp và Vi phạm](../../../../definitions/standing.md#defa3-standing-state-contribution-and-violation),
-  - [Ảnh hưởng đến tư cách](../../../../definitions/standing.md#defa310-standing-effect),
-  - [Khóa tư cách](../../../../definitions/standing.md#defa311-standing-lock),
-  - [Ngưỡng năng lực](../../../../definitions/standing.md#defa32-competency-bar),
-  - [Chứng nhận năng lực](../../../../definitions/standing.md#defa33-competency-clearance),
-  - [Hồ sơ tư cách](../../../../definitions/standing.md#defa312-standing-record), và
-  - [Tư cách người tham gia](../../../../definitions/standing.md#defa38-participant-standing).
+  - [Cụm Tình trạng tư cách, Đóng góp và Vi phạm](../../../../z_subcore_definitions/standing.md#defa3-standing-state-contribution-and-violation),
+  - [Ảnh hưởng đến tư cách](../../../../z_subcore_definitions/standing.md#defa310-standing-effect),
+  - [Khóa tư cách](../../../../z_subcore_definitions/standing.md#defa311-standing-lock),
+  - [Ngưỡng năng lực](../../../../z_subcore_definitions/standing.md#defa32-competency-bar),
+  - [Chứng nhận năng lực](../../../../z_subcore_definitions/standing.md#defa33-competency-clearance),
+  - [Hồ sơ tư cách](../../../../z_subcore_definitions/standing.md#defa312-standing-record), và
+  - [Tư cách người tham gia](../../../../z_subcore_definitions/standing.md#defa38-participant-standing).
 
 </details>
 
@@ -23,9 +23,9 @@ Bản dịch chưa được rà soát. Nguồn tiếng Anh `definitions/standing
 - **Đây là gì**
   - **Trong phạm vi:**
     - **Bao gồm:**
-      - Một vai trò, đặc quyền hoặc loại quyền tiếp cận cụ thể mà [Ảnh hưởng đến tư cách](../../../../definitions/standing.md#defa310-standing-effect) có thể mở, mở kèm biện pháp bảo vệ, hạn chế hoặc chặn.
-      - Các loại gồm lòng tin, vai trò, thẩm quyền, thẩm quyền tài chính, tín dụng (ghi nhận đóng góp, không phải tiền hay cho vay), giám sát, công nhận, [ảnh hưởng](../../../../definitions/standing.md#defa36-influence-pathway), **bỏ-phiếu-quản-trị**, và **tham-gia-của-các-bên-liên-quan**, như được liệt kê tại [Chapter Twelve §3.2 Prevention — General Standing Locks](../../../../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
-      - Đây là đơn vị mà Subcore 10-F và Chapters Eleven đến Thirteen áp dụng. Một [Ngưỡng năng lực](../../../../definitions/standing.md#defa32-competency-bar) được đặt cho đơn vị này, một [Khóa tư cách](../../../../definitions/standing.md#defa311-standing-lock) đóng nó, và mỗi đơn vị có một ảnh hưởng đến tư cách cuối cùng được nêu rõ.
+      - Một vai trò, đặc quyền hoặc loại quyền tiếp cận cụ thể mà [Ảnh hưởng đến tư cách](../../../../z_subcore_definitions/standing.md#defa310-standing-effect) có thể mở, mở kèm biện pháp bảo vệ, hạn chế hoặc chặn.
+      - Các loại gồm lòng tin, vai trò, thẩm quyền, thẩm quyền tài chính, tín dụng (ghi nhận đóng góp, không phải tiền hay cho vay), giám sát, công nhận, [ảnh hưởng](../../../../z_subcore_definitions/standing.md#defa36-influence-pathway), **bỏ-phiếu-quản-trị**, và **tham-gia-của-các-bên-liên-quan**, như được liệt kê tại [Chapter Twelve §3.2 Prevention — General Standing Locks](../../../../../../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
+      - Đây là đơn vị mà Subcore 10-F và Chapters Eleven đến Thirteen áp dụng. Một [Ngưỡng năng lực](../../../../z_subcore_definitions/standing.md#defa32-competency-bar) được đặt cho đơn vị này, một [Khóa tư cách](../../../../z_subcore_definitions/standing.md#defa311-standing-lock) đóng nó, và mỗi đơn vị có một ảnh hưởng đến tư cách cuối cùng được nêu rõ.
       - Đơn vị được xác định theo điều nó kiểm soát, nên ảnh hưởng đối với một lộ trình không chuyển sang lộ trình khác.
       - Bản thân lộ trình không phải là mức tối thiểu của Rights-Floor. Khi Chapter Four đặt điều kiện cho một lộ trình, chẳng hạn cuộc bỏ phiếu quản trị theo [**Article X-B**](../../../../../../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Tham gia quản trị và quyền bỏ phiếu*), khóa chỉ có thể đóng lộ trình theo các điều kiện đó.
     - **Quy tắc:** Áp dụng ảnh hưởng đến tư cách cho vai trò, đặc quyền hoặc quyền tiếp cận cụ thể thuộc các loại đã liệt kê.
@@ -33,10 +33,10 @@ Bản dịch chưa được rà soát. Nguồn tiếng Anh `definitions/standing
   - **Ngoài phạm vi:**
     - các mức tối thiểu của Rights-Floor không phụ thuộc vào tư cách: phẩm giá vốn có, địa vị đạo đức bình đẳng, quyền tiếp cận thiết yếu cho sự sống còn, và các con đường khiếu nại, xem xét, kháng nghị và khắc phục;
     - tư cách tổng thể, danh tiếng hoặc thứ hạng của một hữu thể có tri giác; và
-    - bản thân [Hồ sơ tư cách](../../../../definitions/standing.md#defa312-standing-record), vốn nêu điều gì đã xảy ra và tốt hay xấu đến đâu chứ không nêu điều gì bị đặt dưới điều kiện.
+    - bản thân [Hồ sơ tư cách](../../../../z_subcore_definitions/standing.md#defa312-standing-record), vốn nêu điều gì đã xảy ra và tốt hay xấu đến đâu chứ không nêu điều gì bị đặt dưới điều kiện.
 <a id="gated-pathway-a"></a>
 - **Đo lường và đánh giá**
-  - **Phép đo chính:** [Nhóm phép đo trách nhiệm giải trình](../../../../definitions/apex_accountability_leg.md#measuring-accountability) và [Nhóm phép đo tính kịp thời](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — *Cơ cấu khen thưởng, sức mạnh thị trường và trách nhiệm giải trình có giữ cho nghĩa vụ được thực thi thực chất không?* / *Tranh chấp, sửa chữa và khắc phục có được giải quyết kịp lúc để biện pháp khắc phục phát huy tác dụng không?*
+  - **Phép đo chính:** [Nhóm phép đo trách nhiệm giải trình](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) và [Nhóm phép đo tính kịp thời](../../../../z_subcore_definitions/apex_timeliness_leg.md#measuring-timeliness) — *Cơ cấu khen thưởng, sức mạnh thị trường và trách nhiệm giải trình có giữ cho nghĩa vụ được thực thi thực chất không?* / *Tranh chấp, sửa chữa và khắc phục có được giải quyết kịp lúc để biện pháp khắc phục phát huy tác dụng không?*
 
     **Đánh giá chính:**
     - Kiểm tra xem mỗi ảnh hưởng đến tư cách có nêu rõ lộ trình cụ thể mà nó áp dụng hay không.

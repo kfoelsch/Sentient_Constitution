@@ -28,23 +28,23 @@ class IdResolverTests(unittest.TestCase):
         ids = self.payload["ids"]
         self.assertEqual(
             ids["CF-15.440"]["file"],
-            "corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md",
+            "z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md",
         )
         self.assertEqual(
             ids["CJS-3.125 §13"]["file"],
-            "corpus_joint_structure/cjs_03.125_accountability_operations.md",
+            "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
         )
         self.assertEqual(
             ids["CS-19.305"]["file"],
-            "corpus_systems/cs_19.305_critical_system_stewardship.md",
+            "z_corpus_systems/cs_19.305_critical_system_stewardship.md",
         )
         self.assertEqual(
             ids["CI-15.210"]["file"],
-            "corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md",
+            "z_corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md",
         )
         self.assertEqual(
             ids["Def.P1"]["file"],
-            "definitions/sentience_and_personhood.md",
+            "z_subcore_definitions/sentience_and_personhood.md",
         )
         self.assertEqual(ids["Def.P1"]["kind"], "cluster")
 
@@ -52,7 +52,7 @@ class IdResolverTests(unittest.TestCase):
         import re
         from local_markdown_fragment_audit import github_slug
         expected = {}
-        for path in (ROOT / "definitions").glob("*.md"):
+        for path in (ROOT / "z_subcore_definitions").glob("*.md"):
             for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
                 match = re.match(r"^#+ (Def\.\S+) ", line)
                 if match:
@@ -82,7 +82,7 @@ class IdResolverTests(unittest.TestCase):
         proportionality = next(
             item for item in self.payload["definitions"] if item["term"] == "Proportionality"
         )
-        self.assertEqual(proportionality["file"], "definitions/harm_and_proportionality.md")
+        self.assertEqual(proportionality["file"], "z_subcore_definitions/harm_and_proportionality.md")
         self.assertTrue(proportionality["anchor"].startswith("#"))
         self.assertNotIn("must", proportionality)
         self.assertNotIn("components", proportionality)

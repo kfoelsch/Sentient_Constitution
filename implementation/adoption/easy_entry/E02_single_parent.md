@@ -39,19 +39,19 @@ If a body that actually runs the systems in your life adopted this Constitution:
 - **Today:** Unpaid care is treated as your private hobby: no rest-break, no backup when you are sick. The job that keeps the child alive does not count until it is waged.
 - **With this Constitution:** A body that has agreed to follow this Constitution has to name who routes rest-breaks, who counts unpaid care, and who takes reports of pressure.
 
-See: [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md).
+See: [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md).
 
 **Survival is not the wage for parenting.**
 - **Today:** If you cannot make the schedule work, you are told to accept a household that will “help” by taking decisions over the child. Keep the child and lose the basic protections, or keep those protections and surrender care.
 - **With this Constitution:** Essential survival access cannot be made to depend on working, buying premium services, or unpaid care labor.
 
-See: [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival); [CI-8.210 §4](../../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) as CI-4.225 names it.
+See: [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival); [CI-8.210 §4](../../../z_corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) as CI-4.225 names it.
 
 **Family form is not a lesser level.**
 - **Today:** Someone hints that a single-parent home is already a risk. Single parent, chosen family, or non-marital care is treated as incomplete and therefore easier to override.
 - **With this Constitution:** You may form, keep, and leave family and care relationships of your choosing. A one-parent home is not itself a reason to take the child. A lasting split from a child you care for is allowed only if it is actually needed to prevent harm, no bigger than that harm, decided fairly, and open to challenge. A long split has to be looked at again.
 
-See: [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation); [Non-Separation](../../../definitions/development_family_care.md#defp-s44-non-separation).
+See: [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation); [Non-Separation](../../../z_subcore_definitions/development_family_care.md#defp-s44-non-separation).
 
 **The child’s interests are not a spare argument for the other adult’s convenience.**
 - **Today:** “For the child” is used to move the child, change who they live with, or put another adult in charge — without asking what actually helps this child, and without asking them as far as they can show what they want.

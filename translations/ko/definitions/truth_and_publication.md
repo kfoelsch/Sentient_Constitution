@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -15,7 +15,7 @@
 - 하류: 감독 측정 가족 (*헌법 측정으로서의 진실과 인식 완전성*).
 - 교차 다리 주: 다툼과 교정이 연루되는 곳에서 **책무**와 통합.
 - 제1장 근거: 제1장 §8.2, §3.3, §4, §12.1, §12.2 ([제5장 나침반](../core_05__definitions_home.md#제5장-나침반과-정의-지도) 지도를 보라).
-- 함께 읽기: 실질로 연루되는 곳에서 [선의](../../../definitions/truth_and_publication.md#good-faith), [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [의존](../../../core_05.040_band_continuity.md#dependency), [투명](transparency_and_audit.md#투명), [감사 가능성](transparency_and_audit.md#감사-가능성), [확인 가능성](transparency_and_audit.md#확인-가능성), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [위험](../../../core_05.040_band_continuity.md#risk), 그리고 제2장부터 제4장 기계를 적용하라.
+- 함께 읽기: 실질로 연루되는 곳에서 [선의](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [의존](../../../core_05.040_band_continuity.md#dependency), [투명](transparency_and_audit.md#투명), [감사 가능성](transparency_and_audit.md#감사-가능성), [확인 가능성](transparency_and_audit.md#확인-가능성), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [위험](../../../core_05.040_band_continuity.md#risk), 그리고 제2장부터 제4장 기계를 적용하라.
 
 </details>
 
@@ -75,7 +75,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 함께 읽기: 실질로 연루되는 곳에서 [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [평가 완전성 제약](transparency_and_audit.md#평가-완전성-제약), [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건), [감사 가능성](transparency_and_audit.md#감사-가능성), [비례](../../../definitions/harm_and_proportionality.md#proportionality), [체계 경계](../../../core_05.040_band_continuity.md#system-boundaries), 그리고 제2장부터 제4장 기계를 적용하라.
+- 함께 읽기: 실질로 연루되는 곳에서 [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [평가 완전성 제약](transparency_and_audit.md#평가-완전성-제약), [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건), [감사 가능성](transparency_and_audit.md#감사-가능성), [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [체계 경계](../../../core_05.040_band_continuity.md#system-boundaries), 그리고 제2장부터 제4장 기계를 적용하라.
 
 </details>
 
@@ -137,9 +137,9 @@
     - 위신;
     - 규모; 또는
     - 복잡도.
-  - **이차 측정:** [감사 가능성](transparency_and_audit.md#감사-가능성), [확인 가능성](transparency_and_audit.md#확인-가능성), [투명](transparency_and_audit.md#투명), 그리고 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability) — 방법이 형식으로 문서화되어도 완전성을 꺾을 수 있는 동반 측정.
+  - **이차 측정:** [감사 가능성](transparency_and_audit.md#감사-가능성), [확인 가능성](transparency_and_audit.md#확인-가능성), [투명](transparency_and_audit.md#투명), 그리고 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — 방법이 형식으로 문서화되어도 완전성을 꺾을 수 있는 동반 측정.
 
-    **이차 평가:** 일차 답을 점검할 때, 중요한 곳마다 [감사 가능성](transparency_and_audit.md#감사-가능성), [확인 가능성](transparency_and_audit.md#확인-가능성), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability)도 점검하라 — 그리고 [예견 가능성 주의](truth_and_publication.md#예견-가능성-주의) 아래 예견 가능한 오용과 적대 시험을 포함하라.
+    **이차 평가:** 일차 답을 점검할 때, 중요한 곳마다 [감사 가능성](transparency_and_audit.md#감사-가능성), [확인 가능성](transparency_and_audit.md#확인-가능성), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability)도 점검하라 — 그리고 [예견 가능성 주의](truth_and_publication.md#예견-가능성-주의) 아래 예견 가능한 오용과 적대 시험을 포함하라.
   - **삼차 측정:** [대리지표 이탈](materiality_and_scrutiny.md#대리지표-이탈) — 권위, 위신, 규모, 또는 복잡도가 입증 가능한 완전성을 대신하는 곳.
 
     **삼차 평가:** 운영자가 권위, 모형 불투명, 또는 확인할 수 없는 주장에 기대는 곳, [대리지표 이탈](materiality_and_scrutiny.md#대리지표-이탈)을 적용하라 — 오래가는 인식 완전성을 절차 형식과 가르라.
@@ -168,7 +168,7 @@
 
 - **그것이 무엇인가**
   - **범위 안:** 영향에 맞춰 크기 조절된 합리적 분석의 표준, 다음을 덮는다:
-    - [실질 영향](materiality_and_scrutiny.md#실질-영향), [위험](../../../core_05.040_band_continuity.md#risk), [의존](../../../core_05.040_band_continuity.md#dependency)에 맞춰 [비례](../../../definitions/harm_and_proportionality.md#proportionality) 아래 세기 조절되는 분석 깊이;
+    - [실질 영향](materiality_and_scrutiny.md#실질-영향), [위험](../../../core_05.040_band_continuity.md#risk), [의존](../../../core_05.040_band_continuity.md#dependency)에 맞춰 [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) 아래 세기 조절되는 분석 깊이;
     - 요구되는 평가 경계, 다음을 포함:
       - 상호작용;
       - 의존;
@@ -232,7 +232,7 @@
 *쉬운 말로: 참인 공개라도, 표적 해, 강제, 대규모 해로운 조율, 또는 연쇄 실패를 예견 가능하게 가능하게 할 때는 제약될 수 있습니다.*
 
 - **그것이 무엇인가**
-  - **범위 안:** 공유 정보 환경 ([정보권](../../../definitions/privacy_and_information.md#info-sphere))에 넓게 영향을 주고, [해](../../../core_05.035_band_accountability.md#harm)를 일으키거나, 감지자가 어떻게 조율하는지를 빚는 채널을 통해 나가는 공개.
+  - **범위 안:** 공유 정보 환경 ([정보권](../../../z_subcore_definitions/privacy_and_information.md#info-sphere))에 넓게 영향을 주고, [해](../../../core_05.035_band_accountability.md#harm)를 일으키거나, 감지자가 어떻게 조율하는지를 빚는 채널을 통해 나가는 공개.
   - **범위 밖:** 예견 가능한 체계 해나 해로운 조율 경로 없는 평범한 참 보도, 또는 무모함 바닥 아래 평범한 진실성 다툼.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **어떻게 측정하고 평가하는가**
@@ -242,12 +242,12 @@
     - 조율;
     - [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint);
     - 취약점의 착취; 그리고
-    - [정보권](../../../definitions/privacy_and_information.md#info-sphere) 완전성.
+    - [정보권](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) 완전성.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **무엇이 버티어야 하는가**
   - 사실로 정확한 공개라도, 그 일차 또는 [합리적으로 예견 가능한](truth_and_publication.md#합리적으로-예견-가능한) 효과가 다음을 가능하게 하는 곳에서는 제약된다:
     - 표적 [해](../../../core_05.035_band_accountability.md#harm);
-    - [강제와 조작](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [강제와 조작](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - 대규모 해로운 조율;
     - [연쇄 실패](../../../core_05.040_band_continuity.md#cascading-failure); 또는
     - [인식 완전성](truth_and_publication.md#인식-완전성)을 실질로 저하하는 패턴.
@@ -265,7 +265,7 @@
 *쉬운 말로: 제한 데이터를 공개하거나, 다른 감지자의 보호되는 안쪽 인지 또는 감정 상태를 노출하지 마십시오.*
 
 - **그것이 무엇인가**
-  - **범위 안:** [정보권](../../../definitions/privacy_and_information.md#info-sphere) 안에서 제한 데이터 규칙을 어기거나 보호되는 내부 상태를 노출하는 내용을 공개하는 한계.
+  - **범위 안:** [정보권](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) 안에서 제한 데이터 규칙을 어기거나 보호되는 내부 상태를 노출하는 내용을 공개하는 한계.
   - **범위 밖:** 평범한 공개 사실, 적법하게 내보낸 정보, 또는 보호 데이터나 내부상태 노출이 아니라 체계 해 이유로 한정된 공개.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **어떻게 측정하고 평가하는가**
@@ -287,7 +287,7 @@
 *쉬운 말로: 사실로 무언가를 공개하면, 알면서 거짓말하지 말라 — 그리고 정확성, 불확실성, 맥락, 또는 실질 해석 한계를 무모하게 무시하지 마십시오.*
 
 - **그것이 무엇인가**
-  - **범위 안:** [정보권](../../../definitions/privacy_and_information.md#info-sphere) 안에서 사실 주장으로 공개하거나 소통할 때의 소통 행위 한계.
+  - **범위 안:** [정보권](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) 안에서 사실 주장으로 공개하거나 소통할 때의 소통 행위 한계.
   - **범위 밖:**
     - 사실 주장으로 내세워지지 않은 의견, 논평, 또는 풍자; 그리고
     - 알면서의 거짓도, 정확성, 불확실성, 맥락, 또는 실질 해석 한계에 대한 무모한 무시도 아닌 선의의 오류.
@@ -300,10 +300,10 @@
     - 불확실성;
     - 맥락; 또는
     - 실질 해석 한계,
-    선의의 관찰과 한정된 해석과 가르라. [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약)과 [선의](../../../definitions/truth_and_publication.md#good-faith) 아래.
+    선의의 관찰과 한정된 해석과 가르라. [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약)과 [선의](../../../z_subcore_definitions/truth_and_publication.md#good-faith) 아래.
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **무엇이 버티어야 하는가**
-  - 관찰, 증거, 한정된 해석의 선의 공개는 적용되는 제11장 **제 VIII조**, **제 XII조**, **제 XIII조**가 다스리며, [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [선의](../../../definitions/truth_and_publication.md#good-faith), [인식 완전성](truth_and_publication.md#인식-완전성) 아래 이 무리를 함께 충족해야 한다.
+  - 관찰, 증거, 한정된 해석의 선의 공개는 적용되는 제11장 **제 VIII조**, **제 XII조**, **제 XIII조**가 다스리며, [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [선의](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [인식 완전성](truth_and_publication.md#인식-완전성) 아래 이 무리를 함께 충족해야 한다.
   - **일차 실패:** 알면서 거짓인 공개, 또는 다음에 대한 무모한 무시로 한 공개:
     - 정확성;
     - 불확실성;
@@ -406,5 +406,5 @@
     - 선택 공개; 또는
     - 구조적으로 오도하는 제시 —
     알려진 것, 알려지지 않은 것, 불확실한 것의 정직한 취급을 대체하는 공손한 어조나 절차 형식을 포함.
-  - **이차 실패:** 실질로 관련된 곳에서 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability)이나 [감사 가능성](transparency_and_audit.md#감사-가능성)을 꺾으려고 쓰는 전문어, 쌓인 복잡도, 또는 절차 불투명.
+  - **이차 실패:** 실질로 관련된 곳에서 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability)이나 [감사 가능성](transparency_and_audit.md#감사-가능성)을 꺾으려고 쓰는 전문어, 쌓인 복잡도, 또는 절차 불투명.
   - **삼차 실패:** 제1장이 그 대체를 금하는 곳에서 권리, 안전, 또는 거버넌스 진실 인정에 가격, 승산, 또는 시장 해결 원천을 충분하다고 씀, 또는 [대리지표 이탈](materiality_and_scrutiny.md#대리지표-이탈)이 합리적으로 관찰된 뒤 교정을 거절함.

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -13,7 +13,7 @@
 
 - Исход: [Глава вторая §1 — Назначение и роль](../core_02_definition_structure.md#1-назначение-и-роль); [Глава вторая §2 Требование целостности определения](../core_02_definition_structure.md#2-требование-целостности-определения); [Глава третья §2 — Несоответствие из наблюдаемого поведения системы](../core_03_definition_integrity.md#2-несоответствие-из-наблюдаемого-поведения-системы).
 - Назначение: [Глава четвёртая §§1 и 4 — Исключительное исполнение и распределение бремени; Стандарт доказательства соответствия](../core_04_burden_traceability_verification.md#1-исключительное-принуждение-и-распределение-бремени); [Глава восьмая — Модель вклада, нарушения и траектории](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Профиль нахождения несоответствия](../../../core_05.035_band_accountability.md#non-compliance-finding-profile).
-- Читать вместе с: [Глава первая §11.3 Обнаружение рассогласованности](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) и [§11.4 Исправление рассогласованности и ответ на захват](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **конституционная рассогласованность** есть расхождение ответственного управления и стимулов; это не заменяющий ярлык для **несоответствия**; [Остаточный риск / рассогласованность](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — ограниченный остаточный риск после смягчения; [Сертификация согласования системы](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — мост сертификации в Главе седьмой, не общий вердикт несоответствия.
+- Читать вместе с: [Глава первая §11.3 Обнаружение рассогласованности](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) и [§11.4 Исправление рассогласованности и ответ на захват](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **конституционная рассогласованность** есть расхождение ответственного управления и стимулов; это не заменяющий ярлык для **несоответствия**; [Остаточный риск / рассогласованность](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — ограниченный остаточный риск после смягчения; [Сертификация согласования системы](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — мост сертификации в Главе седьмой, не общий вердикт несоответствия.
 
 </details>
 
@@ -30,7 +30,7 @@
     Уклоняющееся поведение, которое сужает полный смысл, оценку или требования реального мира определения, считается несоответствием под [Главой третьей](../core_03_definition_integrity.md#глава-третья-целостность-определения-уклонение-и-несоответствие). Та же дисциплина применяется к конституционным обязанностям вне одного листового определения там, где Главы со второй по четвёртую управляют толкованием, доказательством и прослеживаемостью.
   - **Вне охвата:**
     - **конституционная рассогласованность** на слое ответственного управления и стимулов (Глава первая §11);
-    - [Остаточный риск / рассогласованность](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) как ограниченное состояние риска после смягчения;
+    - [Остаточный риск / рассогласованность](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) как ограниченное состояние риска после смягчения;
     - статус сертификации согласования системы под Главой седьмой; и
     - ярлыки ячеек оси нарушения Главы восьмой (они классифицируют проверенные нахождения и не переопределяют, держалось ли определение).
 <a id="non-compliance-a"></a>

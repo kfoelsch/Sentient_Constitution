@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -26,7 +26,7 @@
 <br>
 
 *平たい言葉で言えば：同一の行為、決定または設計に適用される複数の要件を、実行可能な代替案でもすべて満たせず、一つを満たすことが他を制限するときに衝突がある。事実や文書の不一致ではなく、要件を捨てる理由でもない。*
-- **それが何か：** 権利・価値・義務・制約が実質的に適用され、各要件を完全に読んでも緊張が残り、両方を満たす実行可能な代替案がない状況。権利衝突、価値衝突（安全、真実、信頼、自由、二つの憲法上の目的など）、義務衝突（開示とプライバシー、迅速性と審査など）を含む。文書層間の矛盾は[権限スタック](corpus_and_authority.md#権限スタックと内部階層)へ、事実・地位・本案の争いは[裁定と紛争解決](../../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution)へ送る。単なる好みや不便は範囲外。
+- **それが何か：** 権利・価値・義務・制約が実質的に適用され、各要件を完全に読んでも緊張が残り、両方を満たす実行可能な代替案がない状況。権利衝突、価値衝突（安全、真実、信頼、自由、二つの憲法上の目的など）、義務衝突（開示とプライバシー、迅速性と審査など）を含む。文書層間の矛盾は[権限スタック](corpus_and_authority.md#権限スタックと内部階層)へ、事実・地位・本案の争いは[裁定と紛争解決](../../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution)へ送る。単なる好みや不便は範囲外。
 <a id="constitutional-collision-a"></a>
 - **測定と評価：** [説明責任の測定ファミリー](apex_accountability_leg.md#説明責任を測る)で、両要件の適用と代替案の不存在、解決が安全・真実を優先し、憲法四元の各脚を実質的利害に必要な水準で保ち、必要性・比例性の範囲だけ譲歩を制限したこと、同じ行為を改称・迂回しても同じ解決となることを確認する。
 <a id="constitutional-collision-c"></a>
@@ -110,7 +110,7 @@
     定義の十全な意味、評価、または実世界の要件を狭める回避的行為は、[第三章](../core_03_definition_integrity.md#第三章定義の誠実性回避不遵守)のもとで不遵守として数える。同じ規律は、第二から第四章が解釈、証拠、追跡可能性を統治するところでは、単一の葉定義の外の憲法上の義務にも適用される。
   - **範囲外：**
     - 責務ある管理と誘因の層における**憲法上の不整合**（第一章 §11）；
-    - 緩和後の有界なリスク状態としての [残余リスク／不整合](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment)；
+    - 緩和後の有界なリスク状態としての [残余リスク／不整合](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment)；
     - 第七章のもとでのシステム整合認証の地位；および
     - 第八章の違反軸の箱ラベル（これらは検証済み所見を分類し、定義が成り立つかを再定義しない）。
 <a id="non-compliance-a"></a>

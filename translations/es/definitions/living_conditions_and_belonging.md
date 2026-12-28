@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/living_conditions_and_belonging.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/living_conditions_and_belonging.md)
 
 # Living Conditions And Belonging
 

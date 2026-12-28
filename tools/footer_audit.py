@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import SYSTEMS_DIR, INSTITUTIONS_DIR, FORUM_DIR
+
 import argparse
 import re
 import sys
@@ -11,7 +13,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
-from corpus_paths import binding_corpus_scope  # noqa: E402  (AUDIT-SCOPE-01)
+from corpus_paths import binding_corpus_scope, DEFINITIONS_DIR, OFFICES_DIR, FORUM_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, SYSTEMS_DIR  # noqa: E402  (AUDIT-SCOPE-01)
+
+def office_path(name: str) -> str:
+    return name if OFFICES_DIR == "." else f"{OFFICES_DIR}/{name}"
+
 
 CORE_CHAIN = (
     "core_00.000_preamble.md",
@@ -28,45 +34,45 @@ CORE_CHAIN = (
     "subcore_03.010_definition_structure.md",
     "subcore_03.020_definition_integrity.md",
     "subcore_03.030_burden_traceability_verification.md",
-    "definitions/apex_accountability_leg.md",
-    "definitions/apex_constitutional_performance.md",
-    "definitions/apex_continuity_aim.md",
-    "definitions/apex_flourishing_aim.md",
-    "definitions/apex_oversight_leg.md",
-    "definitions/apex_participation_leg.md",
-    "definitions/apex_timeliness_leg.md",
-    "definitions/corpus_and_authority.md",
-    "definitions/interpretation_and_compliance.md",
-    "definitions/sentience_and_personhood.md",
-    "definitions/agency_consent_expression.md",
-    "definitions/development_family_care.md",
-    "definitions/community_and_fairness.md",
-    "definitions/collective_choice_and_association.md",
-    "definitions/living_conditions_and_belonging.md",
-    "definitions/labor_and_economic_floor.md",
-    "definitions/markets_incentives_innovation.md",
-    "definitions/governance_architecture.md",
-    "definitions/stewardship_and_trust.md",
-    "definitions/privacy_and_information.md",
-    "definitions/truth_and_publication.md",
-    "definitions/transparency_and_audit.md",
-    "definitions/materiality_and_scrutiny.md",
-    "definitions/safety_resilience_emergency.md",
-    "definitions/ecology_and_sustainability.md",
-    "definitions/efficiency_capacity_dependency.md",
-    "definitions/systems_institutions_charters.md",
-    "definitions/capture_and_resistance.md",
-    "definitions/harm_and_proportionality.md",
-    "definitions/force_and_coercion.md",
-    "definitions/forums_and_routing.md",
-    "definitions/accountability_and_redress.md",
-    "definitions/standing.md",
-    "definitions/system_certification.md",
-    "definitions/institutional_certification.md",
-    "definitions/reopening_and_review.md",
-    "definitions/timing_and_urgency.md",
-    "definitions/adoption_and_transition.md",
-    "definitions/inter_adopter_relations.md",
+    f"{DEFINITIONS_DIR}/apex_accountability_leg.md",
+    f"{DEFINITIONS_DIR}/apex_constitutional_performance.md",
+    f"{DEFINITIONS_DIR}/apex_continuity_aim.md",
+    f"{DEFINITIONS_DIR}/apex_flourishing_aim.md",
+    f"{DEFINITIONS_DIR}/apex_oversight_leg.md",
+    f"{DEFINITIONS_DIR}/apex_participation_leg.md",
+    f"{DEFINITIONS_DIR}/apex_timeliness_leg.md",
+    f"{DEFINITIONS_DIR}/corpus_and_authority.md",
+    f"{DEFINITIONS_DIR}/interpretation_and_compliance.md",
+    f"{DEFINITIONS_DIR}/sentience_and_personhood.md",
+    f"{DEFINITIONS_DIR}/agency_consent_expression.md",
+    f"{DEFINITIONS_DIR}/development_family_care.md",
+    f"{DEFINITIONS_DIR}/community_and_fairness.md",
+    f"{DEFINITIONS_DIR}/collective_choice_and_association.md",
+    f"{DEFINITIONS_DIR}/living_conditions_and_belonging.md",
+    f"{DEFINITIONS_DIR}/labor_and_economic_floor.md",
+    f"{DEFINITIONS_DIR}/markets_incentives_innovation.md",
+    f"{DEFINITIONS_DIR}/governance_architecture.md",
+    f"{DEFINITIONS_DIR}/stewardship_and_trust.md",
+    f"{DEFINITIONS_DIR}/privacy_and_information.md",
+    f"{DEFINITIONS_DIR}/truth_and_publication.md",
+    f"{DEFINITIONS_DIR}/transparency_and_audit.md",
+    f"{DEFINITIONS_DIR}/materiality_and_scrutiny.md",
+    f"{DEFINITIONS_DIR}/safety_resilience_emergency.md",
+    f"{DEFINITIONS_DIR}/ecology_and_sustainability.md",
+    f"{DEFINITIONS_DIR}/efficiency_capacity_dependency.md",
+    f"{DEFINITIONS_DIR}/systems_institutions_charters.md",
+    f"{DEFINITIONS_DIR}/capture_and_resistance.md",
+    f"{DEFINITIONS_DIR}/harm_and_proportionality.md",
+    f"{DEFINITIONS_DIR}/force_and_coercion.md",
+    f"{DEFINITIONS_DIR}/forums_and_routing.md",
+    f"{DEFINITIONS_DIR}/accountability_and_redress.md",
+    f"{DEFINITIONS_DIR}/standing.md",
+    f"{DEFINITIONS_DIR}/system_certification.md",
+    f"{DEFINITIONS_DIR}/institutional_certification.md",
+    f"{DEFINITIONS_DIR}/reopening_and_review.md",
+    f"{DEFINITIONS_DIR}/timing_and_urgency.md",
+    f"{DEFINITIONS_DIR}/adoption_and_transition.md",
+    f"{DEFINITIONS_DIR}/inter_adopter_relations.md",
     "core_04.000_rights_part_a.md",
     "core_04.010_rights_part_b.md",
     "core_04.020_rights_part_c.md",
@@ -86,45 +92,45 @@ CORE_CHAIN = (
     "core_06.000_functional_independence_separation_of_duties.md",
     "subcore_06.010_constitutional_lanes.md",
     "core_07.000_independent_bodies.md",
-    "subcore_07.010_electoral_office.md",
-    "subcore_07.020_public_policy_office.md",
-    "subcore_07.030_public_stewardship_office.md",
-    "subcore_07.040_public_information_office.md",
-    "subcore_07.050_public_risk_office.md",
-    "subcore_07.060_public_safety_office.md",
-    "subcore_07.070_public_audit_office.md",
-    "subcore_07.080_public_tax_office.md",
-    "subcore_07.090_public_disclosure_office.md",
-    "subcore_07.100_public_research_evaluation_office.md",
-    "subcore_07.110_public_creation_and_invention_office.md",
-    "subcore_07.120_public_remedy_and_restoration_office.md",
-    "subcore_07.130_public_backup_office.md",
-    "subcore_07.140_public_compensation_office.md",
-    "subcore_07.150_public_consular_and_treaty_office.md",
-    "subcore_07.160_public_infrastructure_office.md",
-    "subcore_07.170_public_ecology_office.md",
-    "subcore_07.180_public_contracting_office.md",
-    "subcore_07.190_public_standards_office.md",
-    "subcore_07.200_public_root_cause_evaluation_office.md",
-    "subcore_07.210_public_reserve_office.md",
-    "subcore_07.220_public_education_office.md",
-    "subcore_07.230_exceptional_powers_review_office.md",
-    "subcore_07.240_public_intelligence_office.md",
-    "subcore_07.250_public_health_office.md",
-    "subcore_07.260_public_housing_office.md",
-    "subcore_07.270_public_inspection_office.md",
-    "subcore_07.280_public_monetary_office.md",
-    "subcore_07.290_public_financial_supervision_office.md",
-    "subcore_07.300_public_market_integrity_office.md",
-    "subcore_07.310_public_data_protection_office.md",
-    "subcore_07.320_public_support_and_care_office.md",
-    "subcore_07.330_public_labor_office.md",
-    "subcore_07.340_public_refuge_and_civil_registry_office.md",
-    "subcore_07.350_public_emergency_management_office.md",
-    "subcore_07.360_public_advocate_office.md",
-    "subcore_07.370_public_registry_and_licensing_office.md",
-    "subcore_07.380_public_archives_office.md",
-    "subcore_07.390_public_essentials_supply_office.md",
+    office_path("subcore_07.010_electoral_office.md"),
+    office_path("subcore_07.020_public_policy_office.md"),
+    office_path("subcore_07.030_public_stewardship_office.md"),
+    office_path("subcore_07.040_public_information_office.md"),
+    office_path("subcore_07.050_public_risk_office.md"),
+    office_path("subcore_07.060_public_safety_office.md"),
+    office_path("subcore_07.070_public_audit_office.md"),
+    office_path("subcore_07.080_public_tax_office.md"),
+    office_path("subcore_07.090_public_disclosure_office.md"),
+    office_path("subcore_07.100_public_research_evaluation_office.md"),
+    office_path("subcore_07.110_public_creation_and_invention_office.md"),
+    office_path("subcore_07.120_public_remedy_and_restoration_office.md"),
+    office_path("subcore_07.130_public_backup_office.md"),
+    office_path("subcore_07.140_public_compensation_office.md"),
+    office_path("subcore_07.150_public_consular_and_treaty_office.md"),
+    office_path("subcore_07.160_public_infrastructure_office.md"),
+    office_path("subcore_07.170_public_ecology_office.md"),
+    office_path("subcore_07.180_public_contracting_office.md"),
+    office_path("subcore_07.190_public_standards_office.md"),
+    office_path("subcore_07.200_public_root_cause_evaluation_office.md"),
+    office_path("subcore_07.210_public_reserve_office.md"),
+    office_path("subcore_07.220_public_education_office.md"),
+    office_path("subcore_07.230_exceptional_powers_review_office.md"),
+    office_path("subcore_07.240_public_intelligence_office.md"),
+    office_path("subcore_07.250_public_health_office.md"),
+    office_path("subcore_07.260_public_housing_office.md"),
+    office_path("subcore_07.270_public_inspection_office.md"),
+    office_path("subcore_07.280_public_monetary_office.md"),
+    office_path("subcore_07.290_public_financial_supervision_office.md"),
+    office_path("subcore_07.300_public_market_integrity_office.md"),
+    office_path("subcore_07.310_public_data_protection_office.md"),
+    office_path("subcore_07.320_public_support_and_care_office.md"),
+    office_path("subcore_07.330_public_labor_office.md"),
+    office_path("subcore_07.340_public_refuge_and_civil_registry_office.md"),
+    office_path("subcore_07.350_public_emergency_management_office.md"),
+    office_path("subcore_07.360_public_advocate_office.md"),
+    office_path("subcore_07.370_public_registry_and_licensing_office.md"),
+    office_path("subcore_07.380_public_archives_office.md"),
+    office_path("subcore_07.390_public_essentials_supply_office.md"),
     "core_08.000_system_alignment_certification_evaluation.md",
     "subcore_08.010_system_classification.md",
     "subcore_08.020_system_alignment_certification_evaluation.md",
@@ -192,27 +198,27 @@ CORE_CHAIN = (
 )
 
 CJS_CHAIN = (
-    "corpus_joint_structure/cjs_reader_guide.md",
-    "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md",
-    "corpus_joint_structure/cjs_23.105_drafting_contracts.md",
-    "corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md",
-    "corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md",
-    "corpus_joint_structure/cjs_06.105_support_hosting_classification.md",
-    "corpus_joint_structure/cjs_14.105_application_vignettes.md",
-    "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md",
-    "corpus_joint_structure/cjs_03.115_audit_process.md",
-    "corpus_joint_structure/cjs_03.110_oversight_operations.md",
-    "corpus_joint_structure/cjs_03.120_participation_operations.md",
-    "corpus_joint_structure/cjs_03.125_accountability_operations.md",
-    "corpus_joint_structure/cjs_03.130_continuity_operations.md",
-    "corpus_joint_structure/cjs_03.135_integrative_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_reader_guide.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_00.110_scope_purpose_boundary_interface.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_23.105_drafting_contracts.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.140_odef_parse_mechanics.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_23.110_specific_joint_interlocks.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_06.105_support_hosting_classification.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_14.105_application_vignettes.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.105_cross_implementation_operational_terms.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.115_audit_process.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.110_oversight_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.120_participation_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.125_accountability_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.130_continuity_operations.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.135_integrative_operations.md",
 )
 
 # Side-path registry annexes: not in the default wrapper → *-1 reading order.
-CJS_REGISTRY_ANNEX = "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md"
+CJS_REGISTRY_ANNEX = f"{JOINT_STRUCTURE_DIR}/cjs_00.105_registry_and_reading_rules.md"
 
 CS_CHAIN = tuple(
-    f"corpus_systems/{name}"
+    f"{SYSTEMS_DIR}/{name}"
     for name in (
         "cs_00.310_scope_purpose_identifier_rules.md",
         "cs_04.305_information_types_and_handling.md",
@@ -232,10 +238,10 @@ CS_CHAIN = tuple(
     )
 )
 
-CS_REGISTRY_ANNEX = "corpus_systems/cs_00.305_registry_and_reading_rules.md"
+CS_REGISTRY_ANNEX = f"{SYSTEMS_DIR}/cs_00.305_registry_and_reading_rules.md"
 
 CI_CHAIN = tuple(
-    f"corpus_institutions/{name}"
+    f"{INSTITUTIONS_DIR}/{name}"
     for name in (
         "ci_00.210_scope_purpose_legitimacy_interface.md",
         "ci_06.205_institutional_design_separation_of_powers.md",
@@ -269,10 +275,10 @@ CI_CHAIN = tuple(
     )
 )
 
-CI_REGISTRY_ANNEX = "corpus_institutions/ci_00.205_registry_and_reading_rules.md"
+CI_REGISTRY_ANNEX = f"{INSTITUTIONS_DIR}/ci_00.205_registry_and_reading_rules.md"
 
 CF_CHAIN = tuple(
-    f"corpus_forum/{name}"
+    f"{FORUM_DIR}/{name}"
     for name in (
         "cf_00.410_scope_authority_boundary_rules.md",
         "cf_15.405_forum_formation_chamber_structure.md",
@@ -293,7 +299,7 @@ CF_CHAIN = tuple(
     )
 )
 
-CF_REGISTRY_ANNEX = "corpus_forum/cf_00.405_registry_and_reading_rules.md"
+CF_REGISTRY_ANNEX = f"{FORUM_DIR}/cf_00.405_registry_and_reading_rules.md"
 
 REGISTRY_ANNEXES: tuple[tuple[str, str, str], ...] = (
     (CJS_REGISTRY_ANNEX, "corpus_joint_structure.md", CJS_CHAIN[0]),
@@ -333,9 +339,9 @@ WRAPPER_ROOTS = {
 }
 
 TERMINAL_ALIGNMENT_FILES = {
-    "corpus_joint_structure/cjs_03.135_integrative_operations.md",
-    "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md",
-    "corpus_institutions/ci_00.215_compliance_mapping_stable_registry.md",
+    f"{JOINT_STRUCTURE_DIR}/cjs_03.135_integrative_operations.md",
+    f"{SYSTEMS_DIR}/cs_04.330_decentralized_continuity_partition_resilience.md",
+    f"{INSTITUTIONS_DIR}/ci_00.215_compliance_mapping_stable_registry.md",
 }
 
 CORPUS_ALIGNMENT_RE = re.compile(r"\*Corpus alignment:\* edition")
@@ -359,21 +365,21 @@ def basename(path: str) -> str:
 
 
 def expected_next_link(current: str, nxt: str) -> str:
-    if current.startswith("definitions/") or nxt.startswith("definitions/"):
+    if any(p.startswith(f"{folder}/") for p in (current, nxt) for folder in (DEFINITIONS_DIR, OFFICES_DIR) if folder != "."):
         import os
         return os.path.relpath(nxt, os.path.dirname(current) or ".")
     """Return the link target string expected in the current file's Next footer."""
     if nxt.startswith("corpus_") and "/" not in nxt:
-        if current.startswith("corpus_joint_structure/"):
+        if current.startswith(f"{JOINT_STRUCTURE_DIR}/"):
             if nxt == "corpus_systems.md":
                 return "../corpus_systems.md"
-        if current.startswith("corpus_systems/"):
+        if current.startswith(f"{SYSTEMS_DIR}/"):
             if nxt == "corpus_institutions.md":
                 return "../corpus_institutions.md"
-        if current.startswith("corpus_institutions/"):
+        if current.startswith(f"{INSTITUTIONS_DIR}/"):
             if nxt == "corpus_forum.md":
                 return "../corpus_forum.md"
-        if current.startswith("corpus_forum/"):
+        if current.startswith(f"{FORUM_DIR}/"):
             if nxt == "doc_architecture.md":
                 return "../doc_architecture.md"
     if "/" in current and "/" in nxt:
@@ -388,7 +394,7 @@ def expected_next_link(current: str, nxt: str) -> str:
 
 
 def expected_prev_link(current: str, prev: str) -> str:
-    if current.startswith("definitions/") or prev.startswith("definitions/"):
+    if any(p.startswith(f"{folder}/") for p in (current, prev) for folder in (DEFINITIONS_DIR, OFFICES_DIR) if folder != "."):
         import os
         return os.path.relpath(prev, os.path.dirname(current) or ".")
     if "/" in current and prev in WRAPPER_ROOTS:

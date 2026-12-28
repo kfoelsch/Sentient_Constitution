@@ -7,9 +7,9 @@
 - 规范归属：[第七章 §3 何以使一个机构独立](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)（7.000 §3）（*信息处理与隐私*）。
 - 集群组成：无。
 - 配合阅读：
-  - [子核心 7-D](../../../../subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)（*公共信息办公室*）、
-  - [子核心 7-E](../../../../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)（*公共风险办公室*），以及
-  - [子核心 7-F](../../../../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office)（*公共安全办公室*）。
+  - [子核心 7-D](../../../../z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)（*公共信息办公室*）、
+  - [子核心 7-E](../../../../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)（*公共风险办公室*），以及
+  - [子核心 7-F](../../../../z_subcore_offices/subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office)（*公共安全办公室*）。
 
 </details>
 
@@ -30,7 +30,7 @@
   - 本规则载于[第七章 §3 何以使一个机构独立](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)（*信息处理与隐私*）；本条目仅说明第三章中的含义。
 <a id="one-way-statistics-rule-a"></a>
 - **测量与评估**
-  - **主要测量：**[监督测量类别](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知主体能否看见、核验并信赖系统所呈现的内容？*
+  - **主要测量：**[监督测量类别](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知主体能否看见、核验并信赖系统所呈现的内容？*
 
     **主要评估：**评估为统计、研究或测量而保存的数据是否与针对其所识别有感知主体的决定相隔离，是否记录了每一次转移，以及针对有感知主体采取的行动是否依据原始记录而非统计副本。
 <a id="one-way-statistics-rule-c"></a>

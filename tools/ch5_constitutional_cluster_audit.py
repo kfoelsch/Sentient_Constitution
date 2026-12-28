@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import DEFINITIONS_DIR
+
 import argparse
 import re
 import sys
@@ -26,38 +28,38 @@ EXPECTED_CLUSTER_IDS = [
 ]
 
 BAND_CLUSTER_RANGES = {
-    'definitions/accountability_and_redress.md': set(),
-    'definitions/adoption_and_transition.md': set(),
-    'definitions/inter_adopter_relations.md': set(),
-    'definitions/agency_consent_expression.md': {'Def.P4'},
-    'definitions/capture_and_resistance.md': set(),
-    'definitions/collective_choice_and_association.md': {'Def.P2'},
-    'definitions/community_and_fairness.md': set(),
-    'definitions/corpus_and_authority.md': {'Def.I1'},
-    'definitions/development_family_care.md': {'Def.P3'},
-    'definitions/ecology_and_sustainability.md': set(),
-    'definitions/efficiency_capacity_dependency.md': set(),
-    'definitions/force_and_coercion.md': {'Def.A4'},
-    'definitions/forums_and_routing.md': {'Def.A2'},
-    'definitions/governance_architecture.md': set(),
-    'definitions/harm_and_proportionality.md': {'Def.A1'},
-    'definitions/institutional_certification.md': set(),
-    'definitions/interpretation_and_compliance.md': set(),
-    'definitions/labor_and_economic_floor.md': {'Def.C1'},
-    'definitions/living_conditions_and_belonging.md': set(),
-    'definitions/markets_incentives_innovation.md': set(),
-    'definitions/materiality_and_scrutiny.md': set(),
-    'definitions/privacy_and_information.md': {'Def.C2'},
-    'definitions/reopening_and_review.md': set(),
-    'definitions/safety_resilience_emergency.md': set(),
-    'definitions/sentience_and_personhood.md': {'Def.P1'},
-    'definitions/standing.md': {'Def.A3'},
-    'definitions/stewardship_and_trust.md': {'Def.C3', 'Def.C4'},
-    'definitions/system_certification.md': set(),
-    'definitions/systems_institutions_charters.md': set(),
-    'definitions/timing_and_urgency.md': set(),
-    'definitions/transparency_and_audit.md': {'Def.O1'},
-    'definitions/truth_and_publication.md': {'Def.O2'},
+    f'{DEFINITIONS_DIR}/accountability_and_redress.md': set(),
+    f'{DEFINITIONS_DIR}/adoption_and_transition.md': set(),
+    f'{DEFINITIONS_DIR}/inter_adopter_relations.md': set(),
+    f'{DEFINITIONS_DIR}/agency_consent_expression.md': {'Def.P4'},
+    f'{DEFINITIONS_DIR}/capture_and_resistance.md': set(),
+    f'{DEFINITIONS_DIR}/collective_choice_and_association.md': {'Def.P2'},
+    f'{DEFINITIONS_DIR}/community_and_fairness.md': set(),
+    f'{DEFINITIONS_DIR}/corpus_and_authority.md': {'Def.I1'},
+    f'{DEFINITIONS_DIR}/development_family_care.md': {'Def.P3'},
+    f'{DEFINITIONS_DIR}/ecology_and_sustainability.md': set(),
+    f'{DEFINITIONS_DIR}/efficiency_capacity_dependency.md': set(),
+    f'{DEFINITIONS_DIR}/force_and_coercion.md': {'Def.A4'},
+    f'{DEFINITIONS_DIR}/forums_and_routing.md': {'Def.A2'},
+    f'{DEFINITIONS_DIR}/governance_architecture.md': set(),
+    f'{DEFINITIONS_DIR}/harm_and_proportionality.md': {'Def.A1'},
+    f'{DEFINITIONS_DIR}/institutional_certification.md': set(),
+    f'{DEFINITIONS_DIR}/interpretation_and_compliance.md': set(),
+    f'{DEFINITIONS_DIR}/labor_and_economic_floor.md': {'Def.C1'},
+    f'{DEFINITIONS_DIR}/living_conditions_and_belonging.md': set(),
+    f'{DEFINITIONS_DIR}/markets_incentives_innovation.md': set(),
+    f'{DEFINITIONS_DIR}/materiality_and_scrutiny.md': set(),
+    f'{DEFINITIONS_DIR}/privacy_and_information.md': {'Def.C2'},
+    f'{DEFINITIONS_DIR}/reopening_and_review.md': set(),
+    f'{DEFINITIONS_DIR}/safety_resilience_emergency.md': set(),
+    f'{DEFINITIONS_DIR}/sentience_and_personhood.md': {'Def.P1'},
+    f'{DEFINITIONS_DIR}/standing.md': {'Def.A3'},
+    f'{DEFINITIONS_DIR}/stewardship_and_trust.md': {'Def.C3', 'Def.C4'},
+    f'{DEFINITIONS_DIR}/system_certification.md': set(),
+    f'{DEFINITIONS_DIR}/systems_institutions_charters.md': set(),
+    f'{DEFINITIONS_DIR}/timing_and_urgency.md': set(),
+    f'{DEFINITIONS_DIR}/transparency_and_audit.md': {'Def.O1'},
+    f'{DEFINITIONS_DIR}/truth_and_publication.md': {'Def.O2'},
 }
 
 

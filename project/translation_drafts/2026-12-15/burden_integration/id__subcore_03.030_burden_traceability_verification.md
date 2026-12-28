@@ -224,7 +224,7 @@ Jika suatu batas menghalangi validasi independen yang bermakna, klaim kepatuhan 
 - metode yang tersisa mempertahankan integritas epistemik yang cukup untuk menentukan kepatuhan.
 
 **Kriptografi dan penanganan jenis informasi:**
-- harus selaras dengan Konstitusi dan **[Subcore 4-A — Jenis Data](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) serta [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Jenis informasi dan penanganannya*)**;
+- harus selaras dengan Konstitusi dan **[Subcore 4-A — Jenis Data](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) serta [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Jenis informasi dan penanganannya*)**;
 - tetap harus memungkinkan verifikasi kepatuhan penuh berdasarkan bab ini, jika relevan secara material; dan
 - tidak boleh menggantikan [Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint), [Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), atau kewajiban dalam **§§4, 5, atau 6**.
 

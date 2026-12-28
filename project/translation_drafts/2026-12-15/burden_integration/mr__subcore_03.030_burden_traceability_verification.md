@@ -212,7 +212,7 @@ Section 5 निरीक्षणीयता आवश्यक ठरवत�
 - उरलेली पद्धत अनुपालन ठरवण्यासाठी पुरेशी ज्ञानविषयक अखंडता जपते.
 
 क्रिप्टोग्राफी आणि माहिती-प्रकार हाताळणीने:
-- घटनात्मक मजकूर आणि **[Subcore 4-A — डेटा प्रकार](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) आणि [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*माहितीचे प्रकार आणि हाताळणी*)** यांच्याशी सुसंगत राहिले पाहिजे;
+- घटनात्मक मजकूर आणि **[Subcore 4-A — डेटा प्रकार](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) आणि [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*माहितीचे प्रकार आणि हाताळणी*)** यांच्याशी सुसंगत राहिले पाहिजे;
 - वस्तुनिष्ठदृष्ट्या संबंधित ठिकाणी या अध्यायानुसार संपूर्ण अनुपालन सत्यापन शक्य केले पाहिजे; आणि
 - [सत्य (घटनात्मक बंधन)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint), [सुरक्षितता (घटनात्मक बंधन)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint) किंवा **sections 4, 5 किंवा 6** मधील जबाबदाऱ्यांची जागा घेऊ नये.
 

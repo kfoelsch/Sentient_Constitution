@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_04.070_adoption_transition_architecture.md",
-  "source_file_sha256": "973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e",
+  "source_file_sha256": "7e4443353be667d99ec1f3afe5577d64e5fafbc5429c77bacf44fb0db1b4ef2b",
   "comparison_source": {
     "note": "Custodian sign-off in move 2734 covers the baseline at 6ba158c8db. Current headings match that baseline except for the navigation footer of §12.3.2 and the substantive change to §12.2.2. The latter retains its original pin and needs renewed sign-off."
   },
@@ -31,7 +31,7 @@
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
-      "source_section_sha256": "dc851378ac89f5e25bd72d2cbe05431fc31cf33a77d99e2ace423f29275f057a",
+      "source_section_sha256": "d38e3fe63a930eb661af718bd8fdb098c5c269573681b04e4c63bdaa07b8b386",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -134,7 +134,7 @@
     "2": {
       "source_title": "2. Why an Adoption Transition Runs as Five Parallel Pushes",
       "source_anchor": "2-why-an-adoption-transition-runs-as-five-parallel-pushes",
-      "source_section_sha256": "92706e59c86c3a2c30c3db4551cb0eca7248b799a1dcacc5d8ea79f8baca72cc",
+      "source_section_sha256": "4506e8faf97c652c20ca90923d50bd35628fb74f6c2af70f3c150c457c1a75f8",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -237,7 +237,7 @@
     "4": {
       "source_title": "4. Push 1: Map the Legacy Landscape",
       "source_anchor": "4-push-1-map-the-legacy-landscape",
-      "source_section_sha256": "d94886052f3573bd2580649c846b335efc9eea9c11233e38ede7411749952766",
+      "source_section_sha256": "7b125fefaa1a8c55cc1d29e6fd70fc7d5cbb6a6420b3fa9da0752ba4416db12c",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -649,7 +649,7 @@
     "5": {
       "source_title": "5. Push 2: Map and Bridge Qualifications onto Constitutional Roles",
       "source_anchor": "5-push-2-map-and-bridge-qualifications-onto-constitutional-roles",
-      "source_section_sha256": "e9659f3e48c8edf04609712e4c4da454b010cedf9993b1ceb7e8ffa2458a9705",
+      "source_section_sha256": "bd229d6782a810a8a0e565c32094558605263214e05fcf977f6f08cdef69ed22",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -752,7 +752,7 @@
     "5.1": {
       "source_title": "5.1 Role-to-Qualification Crosswalk",
       "source_anchor": "51-role-to-qualification-crosswalk",
-      "source_section_sha256": "ee1134df7890eda6dbfc2d8b7dcdf6f4835ef6cedf77ecb8f361d5a48d86c161",
+      "source_section_sha256": "56ef2a1c4fd5fa5010e8586ff38dc98f0e29ea78ea8b7083586feee2d28109c0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1473,7 +1473,7 @@
     "7": {
       "source_title": "7. Push 4: Transition Legacy Institutions and Systems",
       "source_anchor": "7-push-4-transition-legacy-institutions-and-systems",
-      "source_section_sha256": "2ae3b4fa563083a518da461783ee36de9f45c9faecbcd96fc21955a4b702b5e8",
+      "source_section_sha256": "5cb2f9d72f7a8d069936e44c35b2376f3c6719ede5fef79847a95b50bd6fa43b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1988,7 +1988,7 @@
     "7.5": {
       "source_title": "7.5 Unfixable or Non-Cooperating Legacy Assets",
       "source_anchor": "75-unfixable-or-non-cooperating-legacy-assets",
-      "source_section_sha256": "50d6ffe348a59e6ccdafd4ec304fc98d9414d9ad78731f78917f5641724deb88",
+      "source_section_sha256": "7c08026b429cbd57e202ff5d692e4a8f372ac6c80a1fdb18f5e2b79de91cab80",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2091,7 +2091,7 @@
     "8": {
       "source_title": "8. Push 5: Align New Institutions and Systems from Day One",
       "source_anchor": "8-push-5-align-new-institutions-and-systems-from-day-one",
-      "source_section_sha256": "1fc862e1afe9b15737649bd912e2ea99a1650064e2e1bd7baca0c28c20721081",
+      "source_section_sha256": "f3c0512d2992c49da2cd9eb598e5c4f54ddac6e37dc9a5fd6fb4456b31a7f430",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2194,7 +2194,7 @@
     "8.1": {
       "source_title": "8.1 Born-Compliant Design",
       "source_anchor": "81-born-compliant-design",
-      "source_section_sha256": "9a9bdfa21bc90c7fd7dbd83e8a5a0a0e8a1dd6640d728d90e77d60bf57342a59",
+      "source_section_sha256": "5b8da28f2059fffd7d028484918bc5ba4013ddb3b9210edb8efada8dfd7fec68",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2915,7 +2915,7 @@
     "10": {
       "source_title": "10. Verified Gates, Off-Ramps, and Steady-State Handoff",
       "source_anchor": "10-verified-gates-off-ramps-and-steady-state-handoff",
-      "source_section_sha256": "3976b32a776b3b55a5c593ccd8dac9dd9a7e05daa245097c15c8dbc2cb45c0da",
+      "source_section_sha256": "0ad602d3a62fb258474c2ebdfeeb7228d4188e799db902363bb01e80f7830b30",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3224,7 +3224,7 @@
     "10.3": {
       "source_title": "10.3 Closing the Adoption Transition",
       "source_anchor": "103-closing-the-adoption-transition",
-      "source_section_sha256": "e5765a419d237236b7f3256ecc0c0b96bb725844e97890861818643ff1d79013",
+      "source_section_sha256": "f29a505b6b8b28839d1c815e6f746c4f1065b00d2aaa6f923a04db6b7e7a7bdf",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3327,7 +3327,7 @@
     "11": {
       "source_title": "11. Rights-Floor Attainment Ledger",
       "source_anchor": "11-rights-floor-attainment-ledger",
-      "source_section_sha256": "3fbb7107ed72a23bcacccb1daa625fcd4355be6b62cfd21aab7a9f336c9190ab",
+      "source_section_sha256": "c19e918b56738bfb5ff7140b6d0df71ee8d1863297e323ade412cd8e6767ec28",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4460,7 +4460,7 @@
     "12": {
       "source_title": "12. Enforcement Readiness and Interim Protection",
       "source_anchor": "12-enforcement-readiness-and-interim-protection",
-      "source_section_sha256": "c9910083005c1430b282dbaf96dbcc7f51d87c543a10af9a79891902fb5c4ad8",
+      "source_section_sha256": "2c2cf681a5a330e2c9e474313d7e338ad8b83f2a672b326005c10f5320c6c6a6",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5594,7 +5594,7 @@
     "subcore": {
       "source_title": "SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES",
       "source_anchor": "subcore-4-g-adoption-transition-architecture-and-operational-pushes",
-      "source_section_sha256": "7e4020f87cdc9d5c040eb0400ff90fabfee14c379f9e525e1ac187c7276d3d75",
+      "source_section_sha256": "b5317cf4998e4788ce095256331cd6860cfabd49098e34b7f21c282e18f35646",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5697,7 +5697,7 @@
     "3": {
       "source_title": "3. Overview: The Five Pushes and the Phase-Gate Loop",
       "source_anchor": "3-overview-the-five-pushes-and-the-phase-gate-loop",
-      "source_section_sha256": "a38727b4d3a430737a251801e72cfb370ed01c71598150acb1dd50143a26e38e",
+      "source_section_sha256": "4edd7d008203914193b2cd17c0991ec8d85dd41f8be409656406fab8d41ee5b5",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

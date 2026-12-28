@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -231,7 +231,7 @@
   - **భౌతికం కాదు:** సంస్థ స్వంత సామగ్రికోసం ఖర్చయ్యే సభ్యుల ఉమ్మడి నిధి; సమూహ నోటీసుల కోసం సభ్యులకు తెలిసేలా ఉంచిన సంప్రదింపు జాబితా.
   - **నిబంధనలకు బాధ్యులు:** **Article II-E** (*డేటా నిర్వహణ మరియు నెట్‌వర్క్ ఆధారపడటం*), **Article IX** (*రూపసామ్యం, అనుభవ డేటా, ప్రచురణ హక్కులు*), **Article XVI** (*ఆడిట్, పారదర్శకత, స్వతంత్ర ధృవీకరణ*), మరియు [అధ్యాయం పది §3.7 రికార్డు సంరక్షణ మరియు తెరవడానికి అధికారం](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
 - <a id="domain-specific-materiality-information"></a>**సమాచారం మరియు సత్యం.** *భద్రత, డబ్బు, ఆరోగ్యం, హక్కులు లేదా స్థితి గురించి నిర్ణయాలప్పుడు సంస్థ చెప్పినదాన్ని ఇతరులు నిజమని నమ్మి ఆధారపడతారా?*
-  - **భౌతికమైనప్పుడు:** అలాంటి నిర్ణయాల కోసం ఇతరులు నిజమని ముందుగానే ఆధారపడే అవకాశం ఉన్న విషయాన్ని, మూలం తెలిసినవారిని మించిన పరిధిలో, సంస్థ చెబుతుంది/ప్రచురిస్తుంది/రేటింగ్ ఇస్తుంది/ధృవీకరిస్తుంది; లేదా సమాచారం వెతకడానికి లేదా అంచనా వేయడానికి ఇతరులు ఉపయోగించే వేదిక, సూచిక, రేటింగ్ వంటి [ఇన్ఫో-స్ఫియర్](../../../definitions/privacy_and_information.md#info-sphere) మౌలిక వసతులను నడుపుతుంది.
+  - **భౌతికమైనప్పుడు:** అలాంటి నిర్ణయాల కోసం ఇతరులు నిజమని ముందుగానే ఆధారపడే అవకాశం ఉన్న విషయాన్ని, మూలం తెలిసినవారిని మించిన పరిధిలో, సంస్థ చెబుతుంది/ప్రచురిస్తుంది/రేటింగ్ ఇస్తుంది/ధృవీకరిస్తుంది; లేదా సమాచారం వెతకడానికి లేదా అంచనా వేయడానికి ఇతరులు ఉపయోగించే వేదిక, సూచిక, రేటింగ్ వంటి [ఇన్ఫో-స్ఫియర్](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) మౌలిక వసతులను నడుపుతుంది.
   - **భౌతికం కాదు:** అభిప్రాయం, కళ, వ్యక్తిగత వృత్తాంతాలు, అవే అని స్పష్టపరిచిన ఉత్తరప్రత్యుత్తరాలు; మూలాన్ని తెలిసినవారి మధ్య ఖచ్చితమైన సమాచార భాగస్వామ్యం.
   - **నిబంధనలకు బాధ్యులు:** [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), **Article IX-C** (*నిజాయితీ ప్రచురణ మరియు అధిక-ప్రభావ ప్రచురణ పరిమితులు*), **Article XIII-C** (*తప్పుడు నమ్మకం మరియు తప్పుదారి పట్టించే ఆధారపడటంపై నిషేధం*), **Article XV** (*ఇన్ఫో-స్ఫియర్ సమగ్రత*).
 <a id="domain-specific-materiality-dependence"></a>**ఆధారపడటం మరియు నిష్క్రమణ.** *సంస్థను విడిచినా, దాని స్థానంలో మరొకదాన్ని పెట్టినా, లేదా అది విఫలమైనా ఇతరులు నిజంగా ఏదైనా కోల్పోతారా?*
@@ -319,7 +319,7 @@
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
 - గమ్యం: Principles: [అధ్యాయం ఏడు §3 మొత్తం-వ్యవస్థ ధృవీకరణ అంచనా](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation); [§3 రాజీలేని సూత్ర పరిమితులు: భద్రత మరియు సత్యం](../core_01_a_values_principles.md) (**Safety** / **Truth** degradation paths).
-- దీనితో చదవండి: [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [వ్యవస్థాగత భౌతికత](../../../core_03.000_definitions_home.md#accountability-band), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), మరియు [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- దీనితో చదవండి: [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [వ్యవస్థాగత భౌతికత](../../../core_03.000_definitions_home.md#accountability-band), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), మరియు [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -331,7 +331,7 @@
   - **పరిధిలో:** రక్షిత రాజ్యాంగ షరతు ఎంత బాగా నిలుస్తుందో దానిలో తక్కువ-కాని పతనం, వీటిని కవర్ చేస్తూ:
     - [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత); or
-    - [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **పరిధి బయట:** భద్రత, జ్ఞాన సమగ్రత, లేదా అర్థవంతమైన కర్తృత్వాన్ని అర్థవంతంగా తగ్గించని సంచాలక మెట్రిక్స్ లేదా వ్యవస్థ థ్రూపుట్‌లో చిన్న పతనాలు, ప్రణాళిక నిర్వహణ, లేదా తాత్కాలిక మెరుపులు.
 <a id="material-degradation-a"></a>
 - **కొలవడం మరియు అంచనా వేయడం ఎలా**
@@ -344,7 +344,7 @@
 <a id="material-degradation-c"></a>
 - **ఏది నిలవాలి**
   - **ప్రాథమిక వైఫల్యం:** material degradation not treated as material under [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination).
-  - **ద్వితీయ వైఫల్యం:** keeping proxy indicators looking stable while [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), or [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **ద్వితీయ వైఫల్యం:** keeping proxy indicators looking stable while [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), or [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -30,7 +30,7 @@
     رفتار گریز که معنای کامل، ارزیابی، یا الزامات جهان‌واقعی یک تعریف را تنگ کند، عدم‌انطباق است زیر [فصل سوم](../core_03_definition_integrity.md#فصل-سوم-یکپارچگی-تعریف-گریز-و-عدمانطباق). همان انضباط بر تعهدهای قانون اساسی بیرون یک تعریف برگ واحد اعمال می‌شود جایی که فصل‌های دوم تا چهارم بر تفسیر، شاهد و ردگیری‌پذیری حاکم‌اند.
   - **بیرون گستره:**
     - **ناهم‌راستایی قانون اساسی** در لایهٔ مدیریت مسئولانه و انگیزه (فصل یکم §11)؛
-    - [خطر باقی‌مانده / ناهم‌راستایی](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) به‌عنوان حالت خطر محدود پس از کاهش؛
+    - [خطر باقی‌مانده / ناهم‌راستایی](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) به‌عنوان حالت خطر محدود پس از کاهش؛
     - وضعیت گواهی هم‌راستایی نظام زیر فصل هفتم؛ و
     - برچسب‌های خانهٔ محور تخلف فصل هشتم (آن‌ها یافته‌های راستی‌آزمایی‌شده را طبقه‌بندی می‌کنند و بازتعریف نمی‌کنند که آیا تعریفی برآورده شده است).
 <a id="non-compliance-a"></a>

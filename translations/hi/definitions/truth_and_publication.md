@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - अधो: निगरानी मापन परिवार (*संवैधानिक मापन के रूप में सत्य और ज्ञानमीमांसीय अखंडता*)।
 - क्रॉस-टाँग नोट: जहाँ चुनौती और सुधार निहित हों वहाँ **जवाबदेही** के साथ एकीकृत।
 - अध्याय एक आधार: अध्याय एक §8.2, §3.3, §4, §12.1, §12.2 (देखें [अध्याय पाँच दिक्सूचक](../core_05__definitions_home.md#अधयय-पच-दकसचक-और-परभष-मनचतर) मानचित्र)।
-- साथ पढ़ें: जहाँ तात्विक रूप से निहित हो वहाँ [सद्भाव](../../../definitions/truth_and_publication.md#good-faith), [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [निर्भरता](../../../core_05.040_band_continuity.md#dependency), [पारदर्शिता](transparency_and_audit.md#परदरशत), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [जोखिम](../../../core_05.040_band_continuity.md#risk), और अध्याय दो से चार यांत्रिकी लागू करें।
+- साथ पढ़ें: जहाँ तात्विक रूप से निहित हो वहाँ [सद्भाव](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [निर्भरता](../../../core_05.040_band_continuity.md#dependency), [पारदर्शिता](transparency_and_audit.md#परदरशत), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [जोखिम](../../../core_05.040_band_continuity.md#risk), और अध्याय दो से चार यांत्रिकी लागू करें।
 
 </details>
 
@@ -76,7 +76,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुरेख</span></strong></summary>
 
-- साथ पढ़ें: जहाँ तात्विक रूप से निहित हो वहाँ [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [आकलन पूर्णता बंधन](transparency_and_audit.md#आकलन-परणत-बधन), [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality), [प्रणाली सीमाएँ](../../../core_05.040_band_continuity.md#system-boundaries), और अध्याय दो से चार यांत्रिकी लागू करें।
+- साथ पढ़ें: जहाँ तात्विक रूप से निहित हो वहाँ [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [आकलन पूर्णता बंधन](transparency_and_audit.md#आकलन-परणत-बधन), [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [प्रणाली सीमाएँ](../../../core_05.040_band_continuity.md#system-boundaries), और अध्याय दो से चार यांत्रिकी लागू करें।
 
 </details>
 
@@ -138,9 +138,9 @@
     - प्रतिष्ठा;
     - स्केल; या
     - जटिलता।
-  - **द्वितीयक माप:** [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [पारदर्शिता](transparency_and_audit.md#परदरशत), और [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability) — सह-माप जो अखंडता हरा सकते हैं भले विधियाँ औपचारिक रूप से प्रलेखित हों।
+  - **द्वितीयक माप:** [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [पारदर्शिता](transparency_and_audit.md#परदरशत), और [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — सह-माप जो अखंडता हरा सकते हैं भले विधियाँ औपचारिक रूप से प्रलेखित हों।
 
-    **द्वितीयक आकलन:** प्राथमिक उत्तर जाँचते समय [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), और [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability) भी जाँचें जहाँ वे मायने रखें — और [पूर्वानुमेयता तत्परता](truth_and_publication.md#परवनमयत-ततपरत) के अधीन पूर्वानुमेय दुरुपयोग और विरोधी परीक्षण शामिल करें।
+    **द्वितीयक आकलन:** प्राथमिक उत्तर जाँचते समय [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), और [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) भी जाँचें जहाँ वे मायने रखें — और [पूर्वानुमेयता तत्परता](truth_and_publication.md#परवनमयत-ततपरत) के अधीन पूर्वानुमेय दुरुपयोग और विरोधी परीक्षण शामिल करें।
   - **तृतीयक माप:** [स्थानापन्न-संकेत विचलन](materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) — जहाँ प्राधिकार, प्रतिष्ठा, स्केल, या जटिलता सिद्ध अखंडता का स्थान ले।
 
     **तृतीयक आकलन:** जहाँ संचालक प्राधिकार, मॉडल अपारदर्शिता, या अजाँचनीय दावे पर झुकें, [स्थानापन्न-संकेत विचलन](materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) लागू करें — टिकाऊ ज्ञानमीमांसीय अखंडता को प्रक्रियात्मक रूप से अलग करें।
@@ -169,7 +169,7 @@
 
 - **यह क्या है**
   - **दायरे में:** प्रभाव के आकार का यथोचित विश्लेषण मानक, कवर करते हुए:
-    - विश्लेषण गहराई जो [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality) के अधीन [तात्विक प्रभाव](materiality_and_scrutiny.md#ततवक-परभव), [जोखिम](../../../core_05.040_band_continuity.md#risk), और [निर्भरता](../../../core_05.040_band_continuity.md#dependency) के साथ स्केल करे;
+    - विश्लेषण गहराई जो [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) के अधीन [तात्विक प्रभाव](materiality_and_scrutiny.md#ततवक-परभव), [जोखिम](../../../core_05.040_band_continuity.md#risk), और [निर्भरता](../../../core_05.040_band_continuity.md#dependency) के साथ स्केल करे;
     - अपेक्षित आकलन सीमाएँ, सहित:
       - अंतःक्रियाएँ;
       - निर्भरता;
@@ -233,7 +233,7 @@
 *साधारण शब्दों में: सत्य प्रकाशन भी बाँधा जा सकता है जब वह पूर्वानुमेय रूप से लक्षित हानि, दबाव, बड़े-स्केल हानिकारक समन्वय, या शृंखलाबद्ध विफलता सक्षम करे।*
 
 - **यह क्या है**
-  - **दायरे में:** प्रकाशन जो ऐसे चैनलों से निकले जो साझा सूचना वातावरण ([सूचना-मंडल](../../../definitions/privacy_and_information.md#info-sphere)) को व्यापक प्रभावित कर सकें, [हानि](../../../core_05.035_band_accountability.md#harm) पैदा कर सकें, या संज्ञ प्राणी कैसे समन्वय करें आकार दे सकें।
+  - **दायरे में:** प्रकाशन जो ऐसे चैनलों से निकले जो साझा सूचना वातावरण ([सूचना-मंडल](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)) को व्यापक प्रभावित कर सकें, [हानि](../../../core_05.035_band_accountability.md#harm) पैदा कर सकें, या संज्ञ प्राणी कैसे समन्वय करें आकार दे सकें।
   - **दायरे से बाहर:** साधारण सत्य रिपोर्टिंग बिना पूर्वानुमेय प्रणालीगत-हानि या हानिकारक-समन्वय मार्ग के, या लापरवाही तल के अधीन साधारण सत्यता विवाद।
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **कैसे मापें और आकलन करें**
@@ -243,12 +243,12 @@
     - समन्वय;
     - [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint);
     - कमजोरियों का शोषण; और
-    - [सूचना-मंडल](../../../definitions/privacy_and_information.md#info-sphere) अखंडता।
+    - [सूचना-मंडल](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) अखंडता।
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **क्या टिकना चाहिए**
   - तथ्यात्मक रूप से यथार्थ प्रकाशन भी बाँधा जाता है जहाँ उसका प्राथमिक या [यथोचित पूर्वानुमेय](truth_and_publication.md#यथचत-परवनमय) प्रभाव सक्षम करना हो:
     - लक्षित [हानि](../../../core_05.035_band_accountability.md#harm);
-    - [दबाव और छल](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [दबाव और छल](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - बड़े-स्केल हानिकारक समन्वय;
     - [शृंखलाबद्ध विफलता](../../../core_05.040_band_continuity.md#cascading-failure); या
     - पैटर्न जो [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत) तात्विक रूप से क्षीण करें।
@@ -266,7 +266,7 @@
 *साधारण शब्दों में: प्रतिबंधित डेटा प्रकाशित न करें और दूसरे संज्ञ प्राणी की संरक्षित आंतरिक संज्ञानात्मक या भावनात्मक अवस्थाएँ न उजागर करें।*
 
 - **यह क्या है**
-  - **दायरे में:** [सूचना-मंडल](../../../definitions/privacy_and_information.md#info-sphere) के भीतर प्रतिबंधित-डेटा नियम तोड़ने या संरक्षित आंतरिक अवस्थाएँ उजागर करने वाली सामग्री प्रकाशित करने पर सीमाएँ।
+  - **दायरे में:** [सूचना-मंडल](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) के भीतर प्रतिबंधित-डेटा नियम तोड़ने या संरक्षित आंतरिक अवस्थाएँ उजागर करने वाली सामग्री प्रकाशित करने पर सीमाएँ।
   - **दायरे से बाहर:** साधारण सार्वजनिक तथ्य, वैध रूप से जारी जानकारी, या प्रकाशन जो संरक्षित डेटा या आंतरिक-अवस्था उजागर के बजाय प्रणालीगत-हानि कारणों से सीमित हो।
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **कैसे मापें और आकलन करें**
@@ -288,7 +288,7 @@
 *साधारण शब्दों में: यदि आप कुछ तथ्य के रूप में प्रकाशित करें, जानबूझकर झूठ न बोलें — और यथार्थता, अनिश्चितता, संदर्भ, या तात्विक व्याख्या सीमाओं की लापरवाह उपेक्षा न करें।*
 
 - **यह क्या है**
-  - **दायरे में:** [सूचना-मंडल](../../../definitions/privacy_and_information.md#info-sphere) के भीतर तथ्यात्मक दावे के रूप में प्रकाशित या संप्रेषित करते समय संप्रेषण आचरण पर सीमाएँ।
+  - **दायरे में:** [सूचना-मंडल](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) के भीतर तथ्यात्मक दावे के रूप में प्रकाशित या संप्रेषित करते समय संप्रेषण आचरण पर सीमाएँ।
   - **दायरे से बाहर:**
     - मत, टीका, या व्यंग्य जो तथ्यात्मक दावे के रूप में पेश न हो; और
     - सद्भाव त्रुटि जो न जानबूझकर असत्य हो न यथार्थता, अनिश्चितता, संदर्भ, या तात्विक व्याख्या सीमाओं की लापरवाह उपेक्षा।
@@ -301,10 +301,10 @@
     - अनिश्चितता;
     - संदर्भ; या
     - तात्विक व्याख्या सीमाएँ,
-    सद्भाव प्रेक्षण और सीमाबद्ध व्याख्या से, [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन) और [सद्भाव](../../../definitions/truth_and_publication.md#good-faith) के अधीन।
+    सद्भाव प्रेक्षण और सीमाबद्ध व्याख्या से, [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन) और [सद्भाव](../../../z_subcore_definitions/truth_and_publication.md#good-faith) के अधीन।
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **क्या टिकना चाहिए**
-  - प्रेक्षणों, साक्ष्य, और सीमाबद्ध व्याख्याओं का सद्भाव प्रकाशन अध्याय ग्यारह **अनुच्छेद IX**, **XIII**, और **XIV** द्वारा शासित है जहाँ लागू हो और इस समूह को संयुक्त रूप से [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [सद्भाव](../../../definitions/truth_and_publication.md#good-faith), और [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत) के अधीन संतुष्ट करना चाहिए।
+  - प्रेक्षणों, साक्ष्य, और सीमाबद्ध व्याख्याओं का सद्भाव प्रकाशन अध्याय ग्यारह **अनुच्छेद IX**, **XIII**, और **XIV** द्वारा शासित है जहाँ लागू हो और इस समूह को संयुक्त रूप से [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [सद्भाव](../../../z_subcore_definitions/truth_and_publication.md#good-faith), और [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत) के अधीन संतुष्ट करना चाहिए।
   - **प्राथमिक विफलता:** जानबूझकर असत्य प्रकाशन, या प्रकाशन निम्न की लापरवाह उपेक्षा के साथ:
     - यथार्थता;
     - अनिश्चितता;
@@ -407,5 +407,5 @@
     - चयनात्मक प्रकटीकरण; या
     - संरचनात्मक रूप से भ्रामक प्रस्तुति —
     विनम्र स्वर या प्रक्रियात्मक रूप सहित ज्ञात, अज्ञात, और अनिश्चित के ईमानदार उपचार के स्थानापन्न के रूप में।
-  - **द्वितीयक विफलता:** शब्दावली, ढेरी जटिलता, या प्रक्रियात्मक अपारदर्शिता [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability) या [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत) हराने के लिए जहाँ तात्विक रूप से प्रासंगिक हो।
+  - **द्वितीयक विफलता:** शब्दावली, ढेरी जटिलता, या प्रक्रियात्मक अपारदर्शिता [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) या [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत) हराने के लिए जहाँ तात्विक रूप से प्रासंगिक हो।
   - **तृतीयक विफलता:** कीमतें, बाज़ी, या बाज़ार समाधान स्रोत अधिकार, सुरक्षा, या शासन सत्य निर्धारणों के लिए पर्याप्त मानना जहाँ अध्याय एक वह प्रतिस्थापन वर्जित करे, या [स्थानापन्न-संकेत विचलन](materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) उचित रूप से प्रेक्षणीय होने के बाद सुधार से इनकार।

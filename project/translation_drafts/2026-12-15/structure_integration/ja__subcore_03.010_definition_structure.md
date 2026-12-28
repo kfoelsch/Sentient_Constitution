@@ -32,7 +32,7 @@ Source: subcore_03.010_definition_structure.md; commit da1576d8d; SHA-256 6e4882
 > - **Subcore 3-B** — 定義の完全性、回避、非遵守（[Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)）。
 > - **Subcore 3-C** — 立証責任、定義の追跡可能性、観察可能性、セキュリティ制約下の検証、検証へのアクセス可能性（[立証責任、追跡可能性、検証](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)）。
 > - **第3章とサブコア3-Dから3-O** — 測定、評価、遵守に共通する語彙。各目的と脚に一つの頂点ファイル（[サブコア3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg)から3-I）、各帯域に一つのファイル（[サブコア3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions)から3-J）がある。読み順と地図は [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
-> - **CJS** — 実装横断の用語に関する運用上の定義（[CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) 運用クラスターライブラリー）。Chapter Three の正規の定義の所在を適用し、再定義してはなりません。**CS**、**CI**、**CF** の領域別分類体系とプロトコルにも同じ規則が適用されます。
+> - **CJS** — 実装横断の用語に関する運用上の定義（[CJS-3.105](../../../../z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) 運用クラスターライブラリー）。Chapter Three の正規の定義の所在を適用し、再定義してはなりません。**CS**、**CI**、**CF** の領域別分類体系とプロトコルにも同じ規則が適用されます。
 >
 > 追加の案内：
 > - **反移設規則：** 定義の範囲を超える手続きの流れ、執行の仕組み、分類体系をこの章に取り込んではなりません。

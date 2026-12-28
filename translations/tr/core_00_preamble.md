@@ -44,11 +44,11 @@ Bir sistem ancak ilk sorunun yanıtı evet, ikincinin yanıtı hayırsa geçer. 
 
 **Birinci soru:** Aşağıdakilerden herhangi biri açıkça ya da sessizce ödüllendirilmez veya cezalandırılırsa sistem bu soruda başarısızdır:
 
-- iyi niyetle sorun bildirmek ([Korunan Bildirim (İhbar)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
+- iyi niyetle sorun bildirmek ([Korunan Bildirim (İhbar)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - bir karara itiraz etmek
 - suça ortak olmayı reddetmek ([Birinci Bölüm §17.5 Direnme Görevi](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-Ceza; kenara itme, misilleme ([Korunan Bildirime Misilleme ve Erişime Müdahale](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) veya yıldırıp yıpratma olabilir.
+Ceza; kenara itme, misilleme ([Korunan Bildirime Misilleme ve Erişime Müdahale](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) veya yıldırıp yıpratma olabilir.
 
 **İkinci soru:** Aşağıdakilerden herhangi biri açıkça ya da sessizce ödüllendirilirse sistem bu soruda başarısızdır:
 
@@ -106,10 +106,10 @@ Aşağıdaki genel bakış, [İki Anayasal Amaç](#two-constitutional-aims) ve [
 |---|---|---|
 | **[Gelişim](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | Algılayanlar yaşam, güvenlik ve temel ihtiyaçlara erişimde gerçekten destekleniyor mu? | [Esenlik](../../core_05.040_band_continuity.md#wellbeing) · [Güvenlik, zarar ve risk](../../core_05.040_band_continuity.md#safety-constraint) · [Hayatta kalma tabanına erişim](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[Süreklilik](definitions/apex_continuity_aim.md#continuity-measurement-family)** | Algılayanlar ve sistemler — ekolojik, güvenilir ve arıza boyunca — dayanabilir mi? | [Ekolojik ayak izi ve çevresel önkoşullar](../../core_05.040_band_continuity.md#ecological-footprint) · [Dayanıklılık, geri döndürülebilirlik ve sistemik risk](../../core_05.040_band_continuity.md#reversibility-constitutional) · [Bağımlılık ve kaynak akışları](../../core_05.040_band_continuity.md#dependency) · [Sistemler arası destek](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[Katılım](definitions/apex_participation_leg.md#participation-measurement-family)** | Etkilenen algılayanlar adil biçimde katılabilir mi — ses, erişim, öğrenme ve mahremiyet? | [Adillik, erişim ve eylem yetisi](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [Mahremiyet ve verinin sorumlu yönetimi](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[Katılım](definitions/apex_participation_leg.md#participation-measurement-family)** | Etkilenen algılayanlar adil biçimde katılabilir mi — ses, erişim, öğrenme ve mahremiyet? | [Adillik, erişim ve eylem yetisi](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [Mahremiyet ve verinin sorumlu yönetimi](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[Gözetim](definitions/apex_oversight_leg.md#oversight-measurement-family)** | Algılayanlar sistemlerin temsil ettiğini görebilir, doğrulayabilir ve ona bel bağlayabilir mi? | [Doğruluk ve epistemik bütünlük](definitions/truth_and_publication.md#truth-constitutional-constraint) · [Güvenilirlik](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability-measurement-family)** | Ödül yapıları, piyasa gücü ve yanıt verebilirlik ödevleri gerçek tutuyor mu? | [Teşvik hizalaması ve vekil bütünlüğü](definitions/markets_incentives_innovation.md#incentive-alignment) · [Piyasa yapısı ve itiraz edilebilirlik](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[Zamanındalık](definitions/apex_timeliness_leg.md#measuring-timeliness)** | Uyuşmazlıklar, düzeltmeler ve onarımlar, telafi hâlâ işe yararken çözüme kavuşturuluyor mu? | [Zamanında çözüm](../../definitions/accountability_and_redress.md#timely-resolution) · [Gecikmeyi önleme ve çözüm yolu disiplini](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
+| **[Zamanındalık](definitions/apex_timeliness_leg.md#measuring-timeliness)** | Uyuşmazlıklar, düzeltmeler ve onarımlar, telafi hâlâ işe yararken çözüme kavuşturuluyor mu? | [Zamanında çözüm](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) · [Gecikmeyi önleme ve çözüm yolu disiplini](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
 | **[Anayasal performans](definitions/apex_constitutional_performance.md#performance-measurement-family)** | Anayasal sonuçlar anlamsız israf olmadan verimli teslim ediliyor mu? | [Anayasal verimlilik](../../core_05.040_band_continuity.md#constitutional-efficiency) · [Önlenebilir yük](../../core_05.040_band_continuity.md#avoidable-burden) · [Üretken kapasite](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 Bu ölçüm kategorileri neyin önemli olduğunu gösterir — ama tek başlarına her sayıyı, finansman formülünü, arayüz kuralını, uyarlama listesini, teknik ölçütü ya da değerlendirme tasarımını koymaz. Yalnızca belirli bir bölüm ya da benimsenmiş bir belge bunları açıkça istediğinde bağlayıcı olurlar.
@@ -141,7 +141,7 @@ Altıncı Bölüm, [Dokuzuncu Bölüm](../../core_09.000_system_alignment_certif
 - **Durum kayıtları** ([On Birinci Bölüm](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — davranış veya zarar anayasal bakımdan önemliyse doğrulanmış olguları resmî katkı ya da ihlal dosyalarına kaydedin; söylenti ve itibar yeterli değildir.
 - **Düzeltme ve giderim** ([On Üçüncü Bölüm §5.1 (*Giderim ve düzeltme*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — altta yatan başarısızlığı düzeltin ve zarar görenlere orantılı kabul, onarım, eski hâle getirme veya tazmin sağlayın.
 - **Forum incelemesi** ([On Beşinci Bölüm](core_11_forum.md#1-purpose-and-role--participation-architecture))
-  - Zaten yetkilendirilmiş sistemlerin içindeki olağan uyuşmazlıklar önce yayımlanmış [Etkilenen Tarafların Sistem Katılımı](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) itiraz yolunu kullanır
+  - Zaten yetkilendirilmiş sistemlerin içindeki olağan uyuşmazlıklar önce yayımlanmış [Etkilenen Tarafların Sistem Katılımı](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) itiraz yolunu kullanır
   - Bu yol hâlâ itiraz ediliyorsa, eksikse, ele geçirilmişse ya da rahatlama veremiyorsa, birincil paya göre gözetimli forumlardan yönlendirin
   - Bu forumlar **Madde XXV-C** (*Zamanında çözüm ve gecikme karşıtı taban*) altında kanıtı, yasal aktarımı ve zamanında saatleri destekler
 <a id="33-governance-layers"></a>
@@ -152,13 +152,13 @@ Altıncı Bölüm, [Dokuzuncu Bölüm](../../core_09.000_system_alignment_certif
 Anayasamız altında [**Anayasal Dörtlü**](#constitutional-tetrad)yü yerine getirmek için yönetişimin birbiriyle ilişkili ama ayrı iki katmanı vardır:
 
 - [**Anayasal Sözleşme Katmanı**](definitions/corpus_and_authority.md#constitutional-contract-layer) yönetme yetkisinin kendisinin yetkilendirilmesini yönetir — kim yönetebilir, hangi meşruiyet düzeneğiyle ve hangi kapsam ve kalıcı koşullar altında.
-- [**Etkilenen Tarafların Sistem Katılımı**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) zaten yetkilendirilmiş sistemler, kurumlar ve sınırlı karar alanlarından maddi olarak etkilenen algılayanlara borçlu olunan katılımı, temsili, [itiraz edilebilirliği](../../definitions/accountability_and_redress.md#contestability) ve [usul güvencesini](../../definitions/accountability_and_redress.md#due-process-constitutional) yönetir.
+- [**Etkilenen Tarafların Sistem Katılımı**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) zaten yetkilendirilmiş sistemler, kurumlar ve sınırlı karar alanlarından maddi olarak etkilenen algılayanlara borçlu olunan katılımı, temsili, [itiraz edilebilirliği](../../z_subcore_definitions/accountability_and_redress.md#contestability) ve [usul güvencesini](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) yönetir.
 
 Bu katmanlar pratikte örtüşebilir. Bu örtüşme onları tek katmana çökertmez. Zaten yetkilendirilmiş sistemlerde etkilenen-taraf düzeyinde katılım, anayasal yetkilendirmenin yerine geçmez. Yayımlanmış bir itiraz yolu, bir katılım oyu ya da bir güven puanı tek başına kim yönetebilir sorusunu kararlaştırmaz.
 
 Katılım katmanındaki itiraz edilebilirlik, önceden yetkilendirilmiş sistemlerdeki uyuşmazlıkların olağan ilk adımıdır: etkilenen sentient'lar önce yayımlanmış itiraz yolunu kullanır. Bağımsız [forum incelemesi](core_11_forum.md#1-purpose-and-role--participation-architecture) bu yolun yerine geçmez; uyuşmazlık sürerse, yol eksik veya ele geçirilmişse ya da gereken giderimi sağlayamıyorsa yol da forum incelemesinin yerine geçmez. [Uyuşmazlık sıralaması](core_11_forum.md#dispute-sequencing), forum yönlendirmesinin ne zaman devreye gireceğini belirtir.
 
-Anayasal yetkilendirme ayrıca [Etkilenen Tarafların Sistem Katılımı](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) katmanı altında borçlu ödevleri silmez. Bu ödevler hâlâ zaten yetkilendirilmiş sistemler, kurumlar ve sınırlı karar alanlarından maddi olarak etkilenen algılayanlar için katılımı, temsili, [itiraz edilebilirliği](../../definitions/accountability_and_redress.md#contestability) ve [usul güvencesini](../../definitions/accountability_and_redress.md#due-process-constitutional) içerir.
+Anayasal yetkilendirme ayrıca [Etkilenen Tarafların Sistem Katılımı](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) katmanı altında borçlu ödevleri silmez. Bu ödevler hâlâ zaten yetkilendirilmiş sistemler, kurumlar ve sınırlı karar alanlarından maddi olarak etkilenen algılayanlar için katılımı, temsili, [itiraz edilebilirliği](../../z_subcore_definitions/accountability_and_redress.md#contestability) ve [usul güvencesini](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) içerir.
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. İlkeler, tanımlar ve haklar
 
@@ -373,7 +373,7 @@ Her özet, bölümün ne sahiplendiğini ve ne ürettiğini belirtir.
 **Yirminci Bölüm — Anayasal sözleşme, meşruiyet ve emanet sorumluluğu** ([core_16.000_governance.md](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
 - **Ne sahiplenir:** [**Anayasal Sözleşme Katmanı**](definitions/corpus_and_authority.md#constitutional-contract-layer)nı sahiplenir — kim yönetebilir, hangi meşruiyet düzeneğiyle, hangi kapsam ve kalıcı koşullar altında ve hangi sorumlu yönetim karakterinin sürdürülmesi gerektiği.
-- **Ne üretir:** Zaten yetkilendirilmiş sistemlerdeki [**Etkilenen Tarafların Sistem Katılımı**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)ndan ayrı yetkilendirme ve meşruiyet gerekleri — yönetme yetkisinin kendisinin kuralları, yalnızca onun içindeki katılım değil.
+- **Ne üretir:** Zaten yetkilendirilmiş sistemlerdeki [**Etkilenen Tarafların Sistem Katılımı**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)ndan ayrı yetkilendirme ve meşruiyet gerekleri — yönetme yetkisinin kendisinin kuralları, yalnızca onun içindeki katılım değil.
 
 **On Yedinci Bölüm — Gerilememe** ([core_17.000_non_regression.md](../../core_17.000_non_regression.md#chapter-seventeen-non-regression-and-substantive-amendment-validity))
 
@@ -404,7 +404,7 @@ Numaralı `core_*` bölümlerinin ötesinde, dört yoldaş corpus benimsenmiş *
 - **[corpus_institutions](../../corpus_institutions.md)** — kurumsal kuruluş, yönetişim, gözetim, orantılılık ve fesih disiplini.
 - **[corpus_forum](../../corpus_forum.md)** — forum işlemleri: panel kuruluşu, çekilme, inceleme şeritleri, yönlendirme ayrıntısı ve adli destek.
 
-Bir benimseyen bunları [Yirminci Bölüm](../../core_20.000_incorporation.md) uyarınca geçerli biçimde dâhil ettiğinde, dosyalar kabul kapsamındaki uygulama metni olarak bağlayıcı olur. Sentient Constitution'ın anlamı üstün kalır — bunlar yukarıdaki bölümleri **uygular, daraltmaz**. Sürüm sabitleme, muhafaza zincirleri ve sessiz sapma yasağı, kabul edilen metnin gerçekten onaylanan içeriğe kadar izlenmesini sağlar. Yetkili liste ve sınır kuralları [Beşinci Bölüm — Külliyat](../../definitions/corpus_and_authority.md#corpus) içindedir.
+Bir benimseyen bunları [Yirminci Bölüm](../../core_20.000_incorporation.md) uyarınca geçerli biçimde dâhil ettiğinde, dosyalar kabul kapsamındaki uygulama metni olarak bağlayıcı olur. Sentient Constitution'ın anlamı üstün kalır — bunlar yukarıdaki bölümleri **uygular, daraltmaz**. Sürüm sabitleme, muhafaza zincirleri ve sessiz sapma yasağı, kabul edilen metnin gerçekten onaylanan içeriğe kadar izlenmesini sağlar. Yetkili liste ve sınır kuralları [Beşinci Bölüm — Külliyat](../../z_subcore_definitions/corpus_and_authority.md#corpus) içindedir.
 
 İlkeler, tanımlar, haklar, süreç zincirleri, yönetişim, değişiklik kuralları ve içerilmiş uygulama, Anayasanın koruyucu amacını korumak için birlikte okunmalıdır.
 ---

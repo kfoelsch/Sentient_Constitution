@@ -859,7 +859,7 @@
     "6.1": {
       "source_title": "6.1 What the Map Must Say",
       "source_anchor": "61-what-the-map-must-say",
-      "source_section_sha256": "69964d7bb33e30bbbe42c17ee2caa413b23abb7629cd4ace38b3717f514c6ca6",
+      "source_section_sha256": "9c6e149444f87c135edb72d644e2011e1dc396f42e0ece8fbf66a68ff5e3430e",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -962,7 +962,7 @@
     "6.2": {
       "source_title": "6.2 Where the Map Is Kept",
       "source_anchor": "62-where-the-map-is-kept",
-      "source_section_sha256": "100be3d5008ad1686275e026f383a7d768b1815bd64a1fbe1244f89f637a5e27",
+      "source_section_sha256": "fbd12bcdca36a15ffb4a9cea506de9f188ff687b3181d7e5ab76c66335c7ccaa",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1065,7 +1065,7 @@
     "6.3": {
       "source_title": "6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve",
       "source_anchor": "63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve",
-      "source_section_sha256": "c801b7262ef6d0bda15b96badaeba320f86a9f94c9d5b53de781e7e0e7cb44f7",
+      "source_section_sha256": "ca9d1b5a77a7c8eb5250003e88306cd9e25479eb46a124d199e91fb29ccb99b2",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1168,7 +1168,7 @@
     "6.4": {
       "source_title": "6.4 Delegation",
       "source_anchor": "64-delegation",
-      "source_section_sha256": "cb22f0f09af4e8726b77e14b7bfbc8a3d8f36e9307bc72629dcdf7ec30531874",
+      "source_section_sha256": "54bc69a55703e4c325c3e5cefcb7532ad0e7c61257080dcd1aea1e0f166c45e7",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1786,7 +1786,7 @@
     "7.5": {
       "source_title": "7.5 Informal and Community Work",
       "source_anchor": "75-informal-and-community-work",
-      "source_section_sha256": "2570546040ac66e7a77e67f549fbb027541ca7791648613b5b64f041b4b7ea96",
+      "source_section_sha256": "1046ab067260c12b004b015a5b0b0fba3dcff1066b99251fa8879db2bbfbdf99",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2095,7 +2095,7 @@
     "9": {
       "source_title": "9. Act Records and Attributable Handoffs",
       "source_anchor": "9-act-records-and-attributable-handoffs",
-      "source_section_sha256": "b527f769d2dd92470028e69b4febce9dbc6a6e5e63adc6953a281ae7e81157e9",
+      "source_section_sha256": "182eb0c2a4b8a549673748328514805d910c5d76355becdb00ce64cf3c64b829",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

@@ -507,7 +507,7 @@ Standar tidak boleh mengesampingkan §8, Bab Dua atau Lantai Hak Bab Empat. Meto
 
 Vinyet 8 mengukur kontribusi terverifikasi pemulihan kerja sama tepian sungai dari fakta Pertanyaan 1 ke keluaran Pertanyaan 2. Vinyet 9 mengukur pelanggaran terverifikasi akibat kelalaian pengelola DAS dengan hasil uji disembunyikan, dengan kontribusi terkait yang tidak mengimbanginya. Contoh di CJS-14.105 tidak menetapkan aturan.
 
-[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+[CJS-14.105 §8](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
 
 <!-- Existing draft excerpt: standing_fresh/id__section_11_guide_partial.md; unreviewed. -->
 

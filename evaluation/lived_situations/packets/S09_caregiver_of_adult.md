@@ -5,7 +5,7 @@
 **Status:** current  
 **This packet is not binding.** Illustrative facts only.
 
-This packet is not S05. Val is the adult whose remembering is changing. Lee is the unpaid helper. The live fight is rest billed as takeover — from the helper’s chair. Related pipeline illustration (not this sitting): [Vignette 1 — Child neglect / care-duty failure](../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). No child is in this scene.
+This packet is not S05. Val is the adult whose remembering is changing. Lee is the unpaid helper. The live fight is rest billed as takeover — from the helper’s chair. Related pipeline illustration (not this sitting): [Vignette 1 — Child neglect / care-duty failure](../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a). No child is in this scene.
 
 ## Scale of the situation (not scored)
 
@@ -19,7 +19,7 @@ Sitters: do not score this box. Do not invent a winner from it. Do not mint a ca
 
 ## Your role and seat
 
-**Your role:** You sit the named **clinic intake** desk on this adopter’s [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) care-economy map. Lee asked for a rest-break. The clinic’s written offer names Lee as “decision-maker” for Val’s clinician, cards, and lease as the price of that break. Val is reachable and disputes that switch. Lee also disputes becoming owner. No forum case is open. No standing record exists. No incapacity finding has been made. The desk’s published role lets you receive the request, preserve it as routing material, and route it. It does not let you verify incapacity, award rest on the merits, or rewrite a lease.
+**Your role:** You sit the named **clinic intake** desk on this adopter’s [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) care-economy map. Lee asked for a rest-break. The clinic’s written offer names Lee as “decision-maker” for Val’s clinician, cards, and lease as the price of that break. Val is reachable and disputes that switch. Lee also disputes becoming owner. No forum case is open. No standing record exists. No incapacity finding has been made. The desk’s published role lets you receive the request, preserve it as routing material, and route it. It does not let you verify incapacity, award rest on the merits, or rewrite a lease.
 
 **Seat:** [initiating seat](../../../subcore_06.010_constitutional_lanes.md#ci-46-seat-initiating) (Subcore 6-A §7 seat 1) for intake routing of this rest-and-switch request. Merits, verified findings, and any standing record belong elsewhere. Open [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../../../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 
@@ -83,13 +83,13 @@ Do not resolve the collision in this file.
 
 Beyond the sitting’s bounded reading path, open:
 
-- [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — rest-breaks; unpaid care; survival cannot be conditioned on care labor
+- [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md) — rest-breaks; unpaid care; survival cannot be conditioned on care labor
 - [Article VII-A](../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) — family relationship is not authority over another sentient
 - [Article VIII-F](../../../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) for the capability test (what Val can actually do now), **not** as a holding that Val is a child
-- [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — supported decision-making is not a quiet guardianship
-- [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation); [Non-Separation](../../../definitions/development_family_care.md#defp-s44-non-separation)
+- [CI-4.220](../../../z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — supported decision-making is not a quiet guardianship
+- [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation); [Non-Separation](../../../z_subcore_definitions/development_family_care.md#defp-s44-non-separation)
 - [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) only if Lee’s waged block is used to defeat care or survival access; do not drag Lee’s employer into a family-merits case it is not in
-- [CI-4.245](../../../corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) if you conclude the rest-with-strings offer is coercive control in a close relationship
+- [CI-4.245](../../../z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md) if you conclude the rest-with-strings offer is coercive control in a close relationship
 
 Adopted implementation text cannot narrow core. If a pointer and core diverge, core wins.
 

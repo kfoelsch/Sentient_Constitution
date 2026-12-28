@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रहस्थान (असंक्रियात्मक): फाइल रचना आणि वाचन नियम</span></strong></summary>
 
-> ही फाइल [इंग्रजी अध्याय पाच, समुन्नती संवैधानिक उद्दिष्ट](../../../definitions/apex_flourishing_aim.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
+> ही फाइल [इंग्रजी अध्याय पाच, समुन्नती संवैधानिक उद्दिष्ट](../../../z_subcore_definitions/apex_flourishing_aim.md) चा **वाचक-भाषा पायलट** आहे. संज्ञ संविधानाचा **बंधनकारक भाग नाही**. **दुसरे संविधान नाही**. **प्रेषण आवृत्ती नाही**. `SC-Corpus-2026.08.09` ला **पिन** आहे. हा अनुवाद आणि इंग्रजी मूळ यात फरक दिसला, तर क्रमांकित [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md) जिंकते. वाचन क्रम आणि आवृत्ती मेटाडेटा [README.md](../../../README.md) मध्ये राहतात. पद्धत आणि शब्दसूची: [translations/mr/README.md](../README.md).
 >
 > **मागील (या भाषेत):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - वरून: [अध्याय पाच दिशा-सूचक](../core_05__definitions_home.md#अधयय-पच-दश-सचक-आण-वयखय-नकश); [दोन संवैधानिक उद्दिष्टे](../core_00_preamble.md#two-constitutional-aims); तत्त्व-स्तराची टीप [प्रस्तावना §1](../core_00_preamble.md#flourishing) वर.
 - पुढे: तत्त्वे: [§2 पायाभूत उद्दिष्ट: कल्याण](../core_01_a_values_principles.md); [§3 अहस्तांतरणीय तत्त्व-बंधन: सुरक्षा आणि सत्य](../core_01_a_values_principles.md); [§4 विश्वास](../core_01_a_values_principles.md); [§11.1.5 संवैधानिक निकाल-दावा शिस्त](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [संवैधानिक उद्दिष्ट विघटन](apex_flourishing_aim.md#flourishing-aim-decomposition); [अध्याय पाच दिशा-सूचक](../core_05__definitions_home.md#अधयय-पच-दश-सचक-आण-वयखय-नकश) नुसार **समुन्नती** प्राथमिक उद्दिष्ट असलेल्या चतुष्क पट्टी फाइल.
-- सोबत वाचा: [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [सत्य (संवैधानिक बंधन)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [विश्वासार्हता](../../../core_05.040_band_continuity.md#trustworthiness), [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency), [प्रतिनिधी-सूचक विचलन](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [प्रणाली ताबा](../../../core_05.040_band_continuity.md#system-capture), [सातत्य (संवैधानिक उद्दिष्ट)](apex_continuity_aim.md#continuity-aim-constitutional) (जोडीचे उद्दिष्ट — कोणतेही दुसऱ्याच्या किंमतीने साधता येत नाही), [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) [भौतिक दाव](../core_00_preamble.md#material-stake) नुसार प्रमाणित (या उद्दिष्टाची वैधता चौकट — पाचवा घटक नाही), आणि समुन्नती मापन कुटुंब.
+- सोबत वाचा: [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [सत्य (संवैधानिक बंधन)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [विश्वासार्हता](../../../core_05.040_band_continuity.md#trustworthiness), [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), [प्रतिनिधी-सूचक विचलन](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [प्रणाली ताबा](../../../core_05.040_band_continuity.md#system-capture), [सातत्य (संवैधानिक उद्दिष्ट)](apex_continuity_aim.md#continuity-aim-constitutional) (जोडीचे उद्दिष्ट — कोणतेही दुसऱ्याच्या किंमतीने साधता येत नाही), [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) [भौतिक दाव](../core_00_preamble.md#material-stake) नुसार प्रमाणित (या उद्दिष्टाची वैधता चौकट — पाचवा घटक नाही), आणि समुन्नती मापन कुटुंब.
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: संज्ञ कल्याण संरक्षित आणि सुधारणे — या नोंदीने नाव दिलेले संवैधानिक उद्दिष्ट.
   - **व्याप्तीत:** या उद्दिष्टाविरुद्ध प्रणाली ठरवणे, [संवैधानिक उद्दिष्ट विघटन](apex_flourishing_aim.md#flourishing-aim-decomposition) मध्ये सूचीबद्ध समुन्नती बांधकाम घटक आणि मापन कुटुंबे वापरून.
   - **अवलंबून:** [प्रस्तावना §1](../core_00_preamble.md#flourishing) मध्ये नाव दिलेले बांधकाम घटक. प्रत्येक पदाची तपशीलवार व्याप्ती आणि कसे-मापावे नियम त्याच्या स्वतःच्या व्याख्येवर राहतात; [संवैधानिक उद्दिष्ट विघटन](apex_flourishing_aim.md#flourishing-aim-decomposition) पासून सुरू करा:
-    - [सत्य (संवैधानिक बंधन)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint);
+    - [सत्य (संवैधानिक बंधन)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint);
     - [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint);
     - [विश्वासार्हता](../../../core_05.040_band_continuity.md#trustworthiness); आणि
-    - [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - व्याप्तीबाहेर: पान-व्याख्या तपशील, मापन स्तर, आणि पट्टी फाइल व CJS मालकीच्या अंमल यांत्रिकी.
 <a id="flourishing-constitutional-m"></a>
 - M: संज्ञ कल्याण खरे संरक्षित आणि सुधारले आहे का ते कसे ओळखावे. ही ओळ फक्त मापांकडे निर्देश करते; कसे-मापावे नियम प्रत्येक जोडलेल्या व्याख्येवर बसतात.
@@ -71,10 +71,10 @@
 
 **घटक** ([प्रस्तावना §1](../core_00_preamble.md#flourishing) मध्ये नाव दिलेले) — व्याख्या घर आणि संयुक्त-आह्वान समूह:
 
-- **सत्य** — [सत्य (संवैधानिक बंधन)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *सत्य आणि ज्ञानविषयक अखंडता*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **सत्य** — [सत्य (संवैधानिक बंधन)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *सत्य आणि ज्ञानविषयक अखंडता*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **सुरक्षा** — [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint); [*लचीलापन, सुरक्षा, उत्क्रमणीयता, स्व-मरम्मत, शृंखलाबद्ध विफलता, अस्तित्वगत धोका, पर्यावरणीय पूर्वअटी आणि कल्याण*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **विश्वासार्हता** — [विश्वासार्हता](../../../core_05.040_band_continuity.md#trustworthiness); [Def.C4 *विश्वास आणि विश्वासार्हता*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **अर्थपूर्ण कर्तृत्व** — [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *आत्मनिर्णय, अर्थपूर्ण कर्तृत्व, अभिव्यक्ती, शैक्षणिक कर्तृत्व आणि संकल्प सचोटी*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **अर्थपूर्ण कर्तृत्व** — [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *आत्मनिर्णय, अर्थपूर्ण कर्तृत्व, अभिव्यक्ती, शैक्षणिक कर्तृत्व आणि संकल्प सचोटी*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **इतर समुन्नती-प्राथमिक समूह** (प्रवेश व्याप्ती लागू असेल तेव्हा वापरा; वर घटक घर म्हणून सूचीबद्ध नाहीत):
 
@@ -82,10 +82,10 @@
 - [Def.P2 *प्रभावित पक्षांची बंधनकारक निवड*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *सामूहिक हानी सीमा, हानी, आणि छळ व दादागिरी*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *मंच-कुटुंबे आणि विवाद मार्गनिर्देशन*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *प्रस्थिति अवस्था, योगदान आणि उल्लंघन*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *गोपनीयता (सूचनात्मक)*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *संग्रह आणि प्राधिकार ढेर*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *संग्रह आणि प्राधिकार ढेर*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@
 
 *सोप्या भाषेत: हे प्रश्न विचारतात की संज्ञ प्राणी खरे कल्याण, सुरक्षा आणि कर्तृत्वात टिकवले जातात का — प्रतिनिधी-सूचक सहभाग किंवा प्रवाह नाही. हे समुन्नती मापन कुटुंबासाठी अध्याय पाच घर आहे; प्रस्तावना §2 सोप्या भाषेतील वर्ग प्रश्न ठेवते, आणि कुटुंब तक्ता व व्याख्या मार्गनिर्देशन येथे राहतात.*
 
-*भौतिकता* ([भौतिकता निर्धारण](../../../definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
+*भौतिकता* ([भौतिकता निर्धारण](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) एकात्मक आहे — वेगळा मापन वर्ग नाही; [भौतिक दाव](../core_00_preamble.md#material-stake) खाली हे कुटुंब किती जोराने लागू होते ते प्रमाणित करते.
 
 | उपकुटुंब | साधा प्रश्न | मुख्य संवैधानिक वापर |
 |---|---|---|
@@ -122,4 +122,4 @@
 
 **पुढील फाइल (या भाषेत):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**बंधनकारक मूळ:** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**बंधनकारक मूळ:** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

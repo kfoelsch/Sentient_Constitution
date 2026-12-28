@@ -11,12 +11,12 @@
 
 - Titular canónico: [Artículo XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Gobernanza, continuidad y reajuste de la transición de adopción).
 - Componente del grupo: ninguno. Esta entrada es independiente en la banda de Continuidad.
-- Fuentes descendentes: [Artículo XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (Adopción por fases y continuidad de los mínimos de derechos); [CS-4.350](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (Constitución y gobernanza de la migración de la transición de adopción); [CI-4.275](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (Gobernanza de la transición de adopción y evolución institucional).
+- Fuentes descendentes: [Artículo XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (Adopción por fases y continuidad de los mínimos de derechos); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (Constitución y gobernanza de la migración de la transición de adopción); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (Gobernanza de la transición de adopción y evolución institucional).
 - Leer junto con:
-  - [Entrada en funcionamiento](../../../../definitions/system_certification.md#defc-i18-go-live),
-  - [Puerta de transición de adopción](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [Criterios de las puertas de transición de adopción](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), y
-  - [Reversibilidad](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Entrada en funcionamiento](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
+  - [Puerta de transición de adopción](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [Criterios de las puertas de transición de adopción](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), y
+  - [Reversibilidad](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@ En términos sencillos: la **transición de adopción** es el período en que un
       - **Autoridad y medidas correctivas:**
         - la autoridad provisional, sus límites y su nueva autorización;
         - las vías de salida ante fallos y el reajuste; y
-        - la [Reparación de activos](../../../../definitions/reopening_and_review.md#defc-i4-asset-remediation) circunscrita a la transición de adopción.
+        - la [Reparación de activos](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation) circunscrita a la transición de adopción.
     - **Regla:** seguir el paso de la operación heredada a la constitucional desde la fecha de entrada en vigor del documento de adopción según el [Artículo XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Gobernanza, continuidad y reajuste de la transición de adopción).
     - **No es una defensa:** un cambio operativo ordinario no establece una transición de adopción.
   - **Fuera del ámbito:**
     - el ascenso de un sistema a una clase de mayor impacto, regido por el Artículo XXIII-C (Paso a regímenes de mayor obligación) y ajeno a esta entrada;
-    - la puesta en funcionamiento de un sistema nuevo o una ampliación material, regida por [Entrada en funcionamiento](../../../../definitions/system_certification.md#defc-i18-go-live);
+    - la puesta en funcionamiento de un sistema nuevo o una ampliación material, regida por [Entrada en funcionamiento](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live);
     - los cambios de modo o estado en operaciones de continuidad, la migración ordinaria entre proveedores o formatos y el cambio de autoridad entre operadores; y
     - el desplazamiento laboral y el cambio de carrera individual —
     corresponden a sus propias disposiciones.
-  - **Depende de:** [Criterios de las puertas de transición de adopción](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **Depende de:** [Criterios de las puertas de transición de adopción](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - Las reglas operativas se enuncian en el [Artículo XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Gobernanza, continuidad y reajuste de la transición de adopción) y sus subartículos. Esta entrada solo da el significado del capítulo tres (Definiciones fundamentales). Cuando el corpus usa la palabra «transición» sola tiene sentido ordinario y el término definido siempre se escribe transición de adopción.
 <a id="adoption-transition-a"></a>
 - **Cómo medir y evaluar**
-  - **Medida principal:** [Familia de medición de continuidad](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — ¿Pueden perdurar los seres sintientes y los sistemas, ecológicamente, de manera fiable y a través de fallos?
+  - **Medida principal:** [Familia de medición de continuidad](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — ¿Pueden perdurar los seres sintientes y los sistemas, ecológicamente, de manera fiable y a través de fallos?
 
     **Evaluación principal:** evaluar si:
     1. la transición de adopción sigue un plan publicado por fases cuyas puertas se abren al cumplir los criterios publicados con pruebas verificadas, y no por el tiempo transcurrido, la conveniencia o la presión;

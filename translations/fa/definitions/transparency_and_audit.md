@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - چارچوب قانون اساسی: **Oversight** leg; **Flourishing** aim (primary); scales with [منافع مادی](../core_00_preamble.md#material-stake) via [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination).
 - پایهٔ فصل یکم: فصل یکم §8.2, §4, §12.1, §12.2 (see [قطب‌نمای فصل پنجم](../core_05__definitions_home.md#قطبنما-و-نقشه-تعریف-فصل-پنجم) map).
-- خوانده شود با: Apply [پاسخگویی](apex_accountability_leg.md#accountability), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), [انصاف رویه‌ای](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [گزارشگری حمایت‌شده (افشاگری)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [خطر](../../../core_05.040_band_continuity.md#risk), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), و Chapters Two through Four mechanics where materially implicated.
+- خوانده شود با: Apply [پاسخگویی](apex_accountability_leg.md#accountability), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [انصاف رویه‌ای](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [گزارشگری حمایت‌شده (افشاگری)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [خطر](../../../core_05.040_band_continuity.md#risk), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), و Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -72,7 +72,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 <summary><strong><span style="color: #2563eb;">ردگیری</span></strong></summary>
 
 - مؤلفهٔ خوشه: [Def.O1 شفافیت، قابلیت حسابرسی و راستی‌آزمایی](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- خوانده شود با: [چهارگانهٔ قانون اساسی](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [پاسخگویی](apex_accountability_leg.md#accountability), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [حفظ شاهد](transparency_and_audit.md#حفظ-شاهد), و [قید کامل بودن ارزیابی](transparency_and_audit.md#قید-کامل-بودن-ارزیابی).
+- خوانده شود با: [چهارگانهٔ قانون اساسی](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [پاسخگویی](apex_accountability_leg.md#accountability), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [حفظ شاهد](transparency_and_audit.md#حفظ-شاهد), و [قید کامل بودن ارزیابی](transparency_and_audit.md#قید-کامل-بودن-ارزیابی).
 - خوانده شود با: **اصل XVI** (*Audit, Transparency, و Independent Verification*); [گواهی هم‌راستایی نظام](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [core_02_definition_structure.md](../core_02_definition_structure.md) Chapters Two through Four.
 - درِ متولی (غیرعملیاتی): This definition is the property layer of the audit stack. Binding next-step statement: [Operative steward statement (اصل XVI)](../core_06_rights_part_c.md). Three-layer picture: [اصل XVI](../../../core_06.010_rights_part_c.md#audit-three-layers).
 
@@ -96,7 +96,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **چگونه اندازه بگیریم و ارزیابی کنیم**
   - **سنجهٔ اولیه:** [خانوادهٔ اندازه‌گیری نظارت](apex_oversight_leg.md#oversight-measurement-family) — *آیا حس‌مندان می‌توانند ببینند، راستی‌آزمایی کنند و به آنچه نظام‌ها بازنمایی می‌کنند تکیه کنند؟* اینجا بپرسید آیا outsiders can reconstruct and check what the system did across the material times, states, و contexts — including whether claimed compliance rests on real capability, not paper alone.
 
-    **ارزیابی اولیه:** It must work across relevant conditions and [طرف اثرپذیر](../../../definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) and [نظارت](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [خطر](../../../core_05.040_band_continuity.md#risk), و constitutional misalignment across:
+    **ارزیابی اولیه:** It must work across relevant conditions and [طرف اثرپذیر](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) and [نظارت](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [خطر](../../../core_05.040_band_continuity.md#risk), و constitutional misalignment across:
     - [مرزهای نظام](../../../core_05.040_band_continuity.md#system-boundaries);
     - حالت‌های عملیاتی؛ و
     - [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده).
@@ -106,10 +106,10 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
       - کنترل‌های کاغذی;
       - رویهٔ اضطراری؛ یا
       - ادعاهای مشاهده‌ناپذیر.
-  - **سنجهٔ ثانویه:** [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [حفظ شاهد](transparency_and_audit.md#حفظ-شاهد), و [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
+  - **سنجهٔ ثانویه:** [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [حفظ شاهد](transparency_and_audit.md#حفظ-شاهد), و [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
 
     **ارزیابی ثانویه:** هنگام بررسی پاسخ اولیه:
-    - هرگاه سرپرستی بر سنجه‌های قابل‌مقایسه و تکرارشونده تکیه کند، مسیرهای حسابرسی باید امکان بررسی تغییرات در طول زمان و پیگیریِ ادعاشده در صورت عبور از آستانه را فراهم کنند (../../[فصل یکم §16.2 توسعهٔ نهادی](../core_01_c_stewardship_capacity_principles.md#162-institutional-development)؛ [تناسب](../../../definitions/harm_and_proportionality.md#proportionality))؛ و
+    - هرگاه سرپرستی بر سنجه‌های قابل‌مقایسه و تکرارشونده تکیه کند، مسیرهای حسابرسی باید امکان بررسی تغییرات در طول زمان و پیگیریِ ادعاشده در صورت عبور از آستانه را فراهم کنند (../../[فصل یکم §16.2 توسعهٔ نهادی](../core_01_c_stewardship_capacity_principles.md#162-institutional-development)؛ [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality))؛ و
     - confirm audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, و effects that matter — and is available for independent [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی) and [نظارت](apex_oversight_leg.md#oversight-constitutional).
   - **سنجهٔ سوم:** [واگرایی شاخص جانشین](materiality_and_scrutiny.md#واگرایی-شاخص-جانشین) — where sampling, metrics, or ceremonial review stands in for practical reconstruction.
 
@@ -141,7 +141,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
       - حالت‌ها;
       - بافت‌ها؛ یا
       - [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده);
-    - supremacy or compliance claims while suppressing [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
+    - supremacy or compliance claims while suppressing [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
   - **شکست سوم:** audit sampling or "the metric looks fine" treated as decisive where [واگرایی شاخص جانشین](materiality_and_scrutiny.md#واگرایی-شاخص-جانشین) is reasonably observable.
 
 ---
@@ -157,7 +157,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - مؤلفهٔ خوشه: [Def.O1 شفافیت، قابلیت حسابرسی و راستی‌آزمایی](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - پایین‌دست: Oversight measurement family (*evaluation coverage as constitutional measurement*); [فصل هفتم §3 ارزیابی گواهی کل‌نظام](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*SAC whole-system evaluation*); [فصل هفتم Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record*); [CS-5 — Design, testing, verification, و deployment](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*testing, stress, و regression coverage*).
-- خوانده شود با: [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [گواهی هم‌راستایی نظام](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [منشور](../../../core_03.000_definitions_home.md#continuity-band), [مرزهای نظام](../../../core_05.040_band_continuity.md#system-boundaries), [یکپارچگی مرز نظام](../../../core_05.040_band_continuity.md#system-boundary-integrity), [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده), [ایجاد نظام](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), و [ایجاد کسب‌وکار](../../../definitions/collective_choice_and_association.md#business-creation-constitutional).
+- خوانده شود با: [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [گواهی هم‌راستایی نظام](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [منشور](../../../core_03.000_definitions_home.md#continuity-band), [مرزهای نظام](../../../core_05.040_band_continuity.md#system-boundaries), [یکپارچگی مرز نظام](../../../core_05.040_band_continuity.md#system-boundary-integrity), [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده), [ایجاد نظام](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), و [ایجاد کسب‌وکار](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional).
 
 </details>
 
@@ -215,7 +215,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - پایین دست: اصول: [2.1. محدودیت‌های غیرقابل مذاکره: ایمنی و حقیقت](../core_01_a_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth)، [13. فرآیند حل و فصل برخورد قانون اساسی] (../../core_01_b_interaction_interpretation.md#13-constitutional-collision-resolution-process)، و [13.2.1 حفظ یکپارچگی معرفتی] (../../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity)، که در آن شواهد مادی مرتبط باید برای حقیقت، ایمنی، بررسی و اصلاح در دسترس باقی بماند.
 - مؤلفهٔ خوشه: [Def.O1 شفافیت، قابلیت حسابرسی و راستی‌آزمایی](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- خوانده شود با: [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [شفافیت](transparency_and_audit.md#شفافیت), [پاسخگویی](apex_accountability_leg.md#accountability), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), [انصاف رویه‌ای](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [گزارشگری حمایت‌شده (افشاگری)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), و [جبران و ترمیم](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
+- خوانده شود با: [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [شفافیت](transparency_and_audit.md#شفافیت), [پاسخگویی](apex_accountability_leg.md#accountability), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [انصاف رویه‌ای](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [گزارشگری حمایت‌شده (افشاگری)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), و [جبران و ترمیم](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
 
 </details>
 
@@ -267,7 +267,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - مؤلفهٔ خوشه: [Def.O1 شفافیت، قابلیت حسابرسی و راستی‌آزمایی](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - پایین‌دست: **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Type O baseline for Class A/B/C systems*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*typing and O/E/G relationship*); [فصل هفتم §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*Data Types and Handling Evaluation*); [فصل هفتم Part B §6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*Certification record*); [فصل هفتم Part B §6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*Transparency, auditability, و contestability*).
-- خوانده شود با: [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [افشای خطر](transparency_and_audit.md#افشای-خطر), [منشور](../../../core_03.000_definitions_home.md#continuity-band), [مرزهای نظام](../../../core_05.040_band_continuity.md#system-boundaries), [گواهی هم‌راستایی نظام](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [سابقهٔ گواهی نظام](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [سابقهٔ طبقه‌بندی نظام](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [سابقهٔ انواع دادهٔ نظام](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [حکمرانی مقیاس‌شده با طبقه‌بندی](materiality_and_scrutiny.md#حکمرانی-مقیاسشده-با-طبقهبندی), و **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
+- خوانده شود با: [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [افشای خطر](transparency_and_audit.md#افشای-خطر), [منشور](../../../core_03.000_definitions_home.md#continuity-band), [مرزهای نظام](../../../core_05.040_band_continuity.md#system-boundaries), [گواهی هم‌راستایی نظام](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [سابقهٔ گواهی نظام](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [سابقهٔ طبقه‌بندی نظام](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [سابقهٔ انواع دادهٔ نظام](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [حکمرانی مقیاس‌شده با طبقه‌بندی](materiality_and_scrutiny.md#حکمرانی-مقیاسشده-با-طبقهبندی), و **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
 
 </details>
 
@@ -314,9 +314,9 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
     **ارزیابی اولیه:** Compare published disclosure to certified scope from [منشور](../../../core_03.000_definitions_home.md#continuity-band), assigned class, و [مرزهای نظام](../../../core_05.040_band_continuity.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)**, confirm:
     - a usable public view of the [منشور](../../../core_03.000_definitions_home.md#continuity-band), [سابقهٔ طبقه‌بندی نظام](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [سابقهٔ انواع دادهٔ نظام](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), و [سابقهٔ گواهی نظام](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (or required contents) at public-baseline fidelity;
     - that purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, و constitutional compliance are each covered at baseline depth;
-    - that lawful substitutes still support meaningful accountability and [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability); and
+    - that lawful substitutes still support meaningful accountability and [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability); and
     - که دسترس رایگان برخط جایی که زیرساخت انتشار قانونی وجود دارد برقرار بماند.
-  - **سنجهٔ ثانویه:** [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), و [افشای خطر](transparency_and_audit.md#افشای-خطر) — co-measures that can defeat the floor even when some public artifacts exist.
+  - **سنجهٔ ثانویه:** [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), و [افشای خطر](transparency_and_audit.md#افشای-خطر) — co-measures that can defeat the floor even when some public artifacts exist.
 
     **ارزیابی ثانویه:** هنگام بررسی پاسخ اولیه, look for:
     - خلاصه‌های نازک;
@@ -349,7 +349,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - مؤلفهٔ خوشه: [Def.O1 شفافیت، قابلیت حسابرسی و راستی‌آزمایی](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - پایین‌دست: Oversight measurement family (*disclosure and assurance as constitutional measurement*); Principles: [چهارگانهٔ قانون اساسی](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [4.1 Safety](../../../core_01.000_values_principles.md#4-safety-harm-constraint); [فصل هفتم §3.1 Systemic Scope and Risk Factors](../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) (*SAC evaluation-and-disclosure bridge*); [فصل هفتم Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record — not a separate named risk-disclosure record*).
-- خوانده شود با: [ارزیابی خطر](../../../core_05.040_band_continuity.md#risk-evaluation), [خطر](../../../core_05.040_band_continuity.md#risk), [شفافیت](transparency_and_audit.md#شفافیت), [افشای خط پایهٔ نظارت عمومی](transparency_and_audit.md#افشای-خط-پایه-نظارت-عمومی), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), و [گواهی هم‌راستایی نظام](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
+- خوانده شود با: [ارزیابی خطر](../../../core_05.040_band_continuity.md#risk-evaluation), [خطر](../../../core_05.040_band_continuity.md#risk), [شفافیت](transparency_and_audit.md#شفافیت), [افشای خط پایهٔ نظارت عمومی](transparency_and_audit.md#افشای-خط-پایه-نظارت-عمومی), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), و [گواهی هم‌راستایی نظام](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 
 </details>
 
@@ -371,7 +371,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **سنجهٔ اولیه:** [خانوادهٔ اندازه‌گیری نظارت](apex_oversight_leg.md#oversight-measurement-family) — *آیا حس‌مندان می‌توانند ببینند، راستی‌آزمایی کنند و به آنچه نظام‌ها بازنمایی می‌کنند تکیه کنند؟* اینجا بپرسید آیا evaluated systemic risk actually reaches the sentients who need it — not only whether an evaluation exists somewhere.
 
     **ارزیابی اولیه:** Ask whether disclosure is timely, decision-relevant, و sized to material stake under [شفافیت](transparency_and_audit.md#شفافیت). Read with [ارزیابی خطر](../../../core_05.040_band_continuity.md#risk-evaluation) — disclosure without evaluation, or evaluation without disclosure, both fail.
-  - **سنجهٔ ثانویه:** [ارزیابی خطر](../../../core_05.040_band_continuity.md#risk-evaluation), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), و [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی) — other checks that can show disclosure failed even when some risk wording is on file.
+  - **سنجهٔ ثانویه:** [ارزیابی خطر](../../../core_05.040_band_continuity.md#risk-evaluation), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), و [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی) — other checks that can show disclosure failed even when some risk wording is on file.
 
     **ارزیابی ثانویه:** هنگام بررسی پاسخ اولیه, look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from actually understanding it in time.
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - مؤلفهٔ خوشه: [Def.O1 شفافیت، قابلیت حسابرسی و راستی‌آزمایی](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - پایین دست: اصول: [چهارگانهٔ قانون اساسی](../core_00_preamble.md#constitutional-tetrad) — **نظارت** پا; [فصل اول §16 مدیریت مسئولانه در عمق](../core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16)، [13.2.1 حفظ یکپارچگی معرفتی] (../../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity).
-- خوانده شود با: [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [افشای خط پایهٔ نظارت عمومی](transparency_and_audit.md#افشای-خط-پایه-نظارت-عمومی), [افشای خطر](transparency_and_audit.md#افشای-خطر), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), و **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
+- خوانده شود با: [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [افشای خط پایهٔ نظارت عمومی](transparency_and_audit.md#افشای-خط-پایه-نظارت-عمومی), [افشای خطر](transparency_and_audit.md#افشای-خطر), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), و **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
 
 </details>
 
@@ -405,7 +405,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **چیست**
   - **در گستره:** Giving affected sentients enough information about how a system behaves outwardly — its limits, uncertainties, و what depends on it — that they can understand what it does and what risks it creates. Legitimate safety and security limits still apply, consistent with [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی) and [6.2 Epistemic Disclosure Constraints](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints).
     - اگر یک نظام، نهاد، فرآیند مجمع یا حوزهٔ حکمرانی‌شدهٔ مادی مشابه بتواند قانونی برخط منتشر کند، افشای شفافیت خط پایه باید در سطح دسترسی که طبقه‌اش می‌طلبد برای عموم رایگان باشد — not behind a paywall or available only to insiders — wherever [افشای خط پایهٔ نظارت عمومی](transparency_and_audit.md#افشای-خط-پایه-نظارت-عمومی) applies.
-    - اگر انتشار مادهٔ خام حفاظ‌های قانونی را بشکند، مالک هنوز باید قوی‌ترین جایگزین عمومی معقول ممکن را برخط منتشر کند، بدون تهی‌کردن پاسخگویی یا [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) — for example:
+    - اگر انتشار مادهٔ خام حفاظ‌های قانونی را بشکند، مالک هنوز باید قوی‌ترین جایگزین عمومی معقول ممکن را برخط منتشر کند، بدون تهی‌کردن پاسخگویی یا [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — for example:
       - تجمیع;
       - هویت‌زدایی;
       - افشای خلاصه;
@@ -440,7 +440,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **شکست اولیه:**
     - تخلیهٔ داده، کوه اسناد، دیوار پرداخت، یا دسترسی فقط-درونی بدون وضوح مرتبط با تصمیم واقعی دربارهٔ کارکرد و خطر برای حس‌مندان اثرپذیر؛ یا
     - material omissions or disclosures that foreseeably block informed participation or [نظارت](apex_oversight_leg.md#oversight-constitutional) where required.
-  - **شکست ثانویه:** safety- or security-framed limits that defeat materially required clarity without satisfying [ضرورت](../../../definitions/harm_and_proportionality.md#necessity) and [تناسب](../../../definitions/harm_and_proportionality.md#proportionality).
+  - **شکست ثانویه:** safety- or security-framed limits that defeat materially required clarity without satisfying [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
   - **شکست سوم:** disclosure volume or formatting treated as decisive where [واگرایی شاخص جانشین](materiality_and_scrutiny.md#واگرایی-شاخص-جانشین) is reasonably observable.
 
 ---
@@ -463,7 +463,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - مؤلفهٔ خوشه: [Def.O1 شفافیت، قابلیت حسابرسی و راستی‌آزمایی](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - طبقه مالک: [مقاله XVI-C](../core_06_rights_part_c.md#article-xvi-c-verification-accessibility) (*دسترسی به تأیید*) برای دسترسی به تأیید عملی.
-- خوانده شود با: [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), [تناسب](../../../definitions/harm_and_proportionality.md#proportionality), [امکان‌پذیری](../../../definitions/harm_and_proportionality.md#feasibility), [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی), و [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده).
+- خوانده شود با: [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [امکان‌پذیری](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی), و [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده).
 
 </details>
 
@@ -474,9 +474,9 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **چیست**
   - **در گستره:** Whether system behavior, outputs, و effects can be externally detected, measured, و independently validated for [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی). Constitutive conditions:
     - قابلیت کشف بیرونی پیش از راستی‌آزمایی مستقل شمرده می‌شود;
-    - practical access ([اصل XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [امکان‌پذیری](../../../definitions/harm_and_proportionality.md#feasibility));
+    - practical access ([اصل XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [امکان‌پذیری](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - استقلال از خوداظهاری بهره‌بردار;
-    - proportionate burden under [تناسب](../../../definitions/harm_and_proportionality.md#proportionality) and [اثر مادی](materiality_and_scrutiny.md#مادی-impact); and
+    - proportionate burden under [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [اثر مادی](materiality_and_scrutiny.md#مادی-impact); and
     - reliability under ordinary stress, misuse, و [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده).
   - **بیرون گستره:**
     - فقط تله‌متری درونی یا ابزار رو به بهره‌بردار؛ یا
@@ -499,11 +499,11 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **سنجهٔ ثانویه:** [خانوادهٔ اندازه‌گیری نظارت](apex_oversight_leg.md#oversight-measurement-family) — *آیا حس‌مندان می‌توانند ببینند، راستی‌آزمایی کنند و به آنچه نظام‌ها بازنمایی می‌کنند تکیه کنند؟* اینجا بپرسید آیا observed behavior can be independently validated by reproducible methods in practice.
 
     **ارزیابی ثانویه:** راستی‌آزمایی مستقل را با روش‌هایی تأیید کنید که:
-    - affected and appropriately authorized parties can actually perform ([اصل XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [امکان‌پذیری](../../../definitions/harm_and_proportionality.md#feasibility));
+    - affected and appropriately authorized parties can actually perform ([اصل XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [امکان‌پذیری](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - بر شاهد قابل‌کشف بیرونی تکیه کنید — نه ادعاهای درونی یا قصد استنتاج‌شده;
-    - are sized to system impact under [تناسب](../../../definitions/harm_and_proportionality.md#proportionality) and [اثر مادی](materiality_and_scrutiny.md#مادی-impact); and
+    - are sized to system impact under [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [اثر مادی](materiality_and_scrutiny.md#مادی-impact); and
     - remain reliable under ordinary stress, misuse, و [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده).
-  - **سنجهٔ سوم:** [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [اثر مادی](materiality_and_scrutiny.md#مادی-impact), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), و [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی) — co-measures that can defeat verification even when methods are nominally documented.
+  - **سنجهٔ سوم:** [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [اثر مادی](materiality_and_scrutiny.md#مادی-impact), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), و [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی) — co-measures that can defeat verification even when methods are nominally documented.
 
     **ارزیابی سوم:** هنگام بررسی پاسخ‌های اولیه و ثانویه، راستی‌آزمایی را ببینید که حتی وقتی کانالی روی کاغذ وجود دارد هر شرط سازندهٔ بالا را شکست می‌دهد.
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 <a id="verifiability-c"></a>
 - **چه باید برقرار بماند**
   - **شکست اولیه:**
-    - insufficient external detectability that defeats [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), or independent validation;
+    - insufficient external detectability that defeats [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), or independent validation;
     - unverifiable claims under [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [شفافیت](transparency_and_audit.md#شفافیت), or [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی); or
     - خوداظهاری بهره‌بردار که به‌عنوان اثبات رفتار قابل‌کشف بیرونی، راستی‌آزمایی‌شدهٔ مستقل استفاده شده.
   - **شکست ثانویه:**
@@ -525,4 +525,4 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
     - راستی‌آزمایی که بارش برای اثر پایین بیش از حد، یا برای اثر بالا نمایشی است;
     - راستی‌آزمایی که یک بازبین مستقل واجد شرایط نمی‌تواند با شاهد و دسترسی لازم بازتولید کند؛ یا
     - verification that becomes unreliable under [به‌طور معقول پیش‌بینی‌پذیر](truth_and_publication.md#بهطور-معقول-پیشبینیپذیر) operating, degraded, scaled, or adversarial conditions.
-  - **شکست سوم:** a verification channel that exists on paper while [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.
+  - **شکست سوم:** a verification channel that exists on paper while [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.

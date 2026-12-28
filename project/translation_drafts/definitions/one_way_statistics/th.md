@@ -7,9 +7,9 @@
 - เจ้าของหลัก: [บทที่เจ็ด §3 อะไรทำให้หน่วยงานเป็นอิสระ](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*การจัดการข้อมูลและความเป็นส่วนตัว*).
 - องค์ประกอบของกลุ่ม: ไม่มี.
 - อ่านร่วมกับ:
-  - [ซับคอร์ 7-D](../../../../subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*สำนักงานข้อมูลสาธารณะ*),
-  - [ซับคอร์ 7-E](../../../../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*สำนักงานความเสี่ยงสาธารณะ*), และ
-  - [ซับคอร์ 7-F](../../../../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*สำนักงานความปลอดภัยสาธารณะ*).
+  - [ซับคอร์ 7-D](../../../../z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*สำนักงานข้อมูลสาธารณะ*),
+  - [ซับคอร์ 7-E](../../../../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*สำนักงานความเสี่ยงสาธารณะ*), และ
+  - [ซับคอร์ 7-F](../../../../z_subcore_offices/subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*สำนักงานความปลอดภัยสาธารณะ*).
 
 </details>
 
@@ -30,7 +30,7 @@
   - กฎนี้ระบุไว้ใน [บทที่เจ็ด §3 อะไรทำให้หน่วยงานเป็นอิสระ](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*การจัดการข้อมูลและความเป็นส่วนตัว*); รายการนี้ให้เฉพาะความหมายในบทที่สาม.
 <a id="one-way-statistics-rule-a"></a>
 - **การวัดและประเมิน**
-  - **ตัวชี้วัดหลัก:** [กลุ่มตัวชี้วัดการกำกับดูแล](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *ผู้มีสำนึกมองเห็น ตรวจสอบ และไว้วางใจสิ่งที่ระบบนำเสนอได้หรือไม่?*
+  - **ตัวชี้วัดหลัก:** [กลุ่มตัวชี้วัดการกำกับดูแล](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *ผู้มีสำนึกมองเห็น ตรวจสอบ และไว้วางใจสิ่งที่ระบบนำเสนอได้หรือไม่?*
 
     **การประเมินหลัก:** ประเมินว่าข้อมูลเพื่อสถิติ การวิจัย หรือการวัดผลถูกแยกจากการตัดสินใจเกี่ยวกับผู้มีสำนึกที่ข้อมูลระบุตัวได้หรือไม่ มีการบันทึกทุกครั้งที่ถ่ายโอนหรือไม่ และการดำเนินการต่อผู้มีสำนึกอาศัยบันทึกต้นฉบับแทนสำเนาทางสถิติหรือไม่.
 <a id="one-way-statistics-rule-c"></a>

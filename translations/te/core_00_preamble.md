@@ -44,11 +44,11 @@
 
 **మొదటి ప్రశ్న:** కింది వాటిలో ఏదైనా బహిరంగంగా లేదా నిశ్శబ్దంగా బహుమతి పొందకపోతే లేదా శిక్షించబడితే వ్యవస్థ విఫలమవుతుంది:
 
-- సద్భావంతో సమస్యను నివేదించడం ([రక్షిత నివేదన (విసిల్‌బ్లోయింగ్)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
+- సద్భావంతో సమస్యను నివేదించడం ([రక్షిత నివేదన (విసిల్‌బ్లోయింగ్)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - నిర్ణయాన్ని సవాలు చేయడం
 - తప్పులో భాగం కావడానికి నిరాకరించడం ([అధ్యాయం ఒకటి §17.5 ప్రతిఘటించే కర్తవ్యం](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-శిక్షలో పక్కకు నెట్టడం, ప్రతీకారం ([రక్షిత నివేదనపై ప్రతీకారం మరియు ప్రాప్యతలో జోక్యం](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) లేదా అలసిపోయేలా చేయడం ఉండవచ్చు.
+శిక్షలో పక్కకు నెట్టడం, ప్రతీకారం ([రక్షిత నివేదనపై ప్రతీకారం మరియు ప్రాప్యతలో జోక్యం](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) లేదా అలసిపోయేలా చేయడం ఉండవచ్చు.
 
 **రెండో ప్రశ్న:** కింది వాటిలో ఏదైనా బహిరంగంగా లేదా నిశ్శబ్దంగా లాభదాయకమైతే వ్యవస్థ విఫలమవుతుంది:
 
@@ -106,10 +106,10 @@
 |---|---|---|
 | **[సమున్నతి](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | సంజ్ఞ ప్రాణులు నిజంగా జీవితం, భద్రత, అవసరాల ప్రవేశంలో నిలబెట్టబడుతున్నారా? | [శ్రేయస్సు](../../core_05.040_band_continuity.md#wellbeing) · [భద్రత, హాని, ప్రమాదం](../../core_05.040_band_continuity.md#safety-constraint) · [మనుగడ-నేల ప్రవేశం](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[కొనసాగింపు](definitions/apex_continuity_aim.md#continuity-measurement-family)** | సంజ్ఞ ప్రాణులు, వ్యవస్థలు నిలవగలవా — పర్యావరణంగా, నమ్మదగినట్టుగా, వైఫల్యం గుండా? | [పర్యావరణ పాదముద్ర, పర్యావరణ ముందస్తు షరతులు](../../core_05.040_band_continuity.md#ecological-footprint) · [స్థితిస్థాపకత, తిరుగుదల, వ్యవస్థాగత ప్రమాదం](../../core_05.040_band_continuity.md#reversibility-constitutional) · [ఆధారపడటం, వనరుల ప్రవాహాలు](../../core_05.040_band_continuity.md#dependency) · [వ్యవస్థల మధ్య మద్దతు](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[పాల్గొనడం](definitions/apex_participation_leg.md#participation-measurement-family)** | ప్రభావిత సంజ్ఞ ప్రాణులు న్యాయంగా పాల్గొనగలరా — స్వరం, ప్రవేశం, నేర్చుకోవడం, గోప్యత? | [న్యాయం, ప్రవేశం, కర్తృత్వం](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [గోప్యత, డేటా బాధ్యతాయుత నిర్వహణ](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[పాల్గొనడం](definitions/apex_participation_leg.md#participation-measurement-family)** | ప్రభావిత సంజ్ఞ ప్రాణులు న్యాయంగా పాల్గొనగలరా — స్వరం, ప్రవేశం, నేర్చుకోవడం, గోప్యత? | [న్యాయం, ప్రవేశం, కర్తృత్వం](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [గోప్యత, డేటా బాధ్యతాయుత నిర్వహణ](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight-measurement-family)** | సంజ్ఞ ప్రాణులు వ్యవస్థలు చూపించేదాన్ని చూడగలరా, ధృవీకరించగలరా, ఆధారపడగలరా? | [సత్యం, జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#truth-constitutional-constraint) · [నమ్మదగినతనం](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability-measurement-family)** | బహుమతి నిర్మాణాలు, మార్కెట్ శక్తి, సమాధానం చెప్పే తనం కర్తవ్యాలను నిజంగా ఉంచుతున్నాయా? | [ప్రోత్సాహక అనుగుణత, ప్రతినిధి సమగ్రత](definitions/markets_incentives_innovation.md#incentive-alignment) · [మార్కెట్ నిర్మాణం, సవాలు-యోగ్యత](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[సకాలికత](definitions/apex_timeliness_leg.md#measuring-timeliness)** | పరిహారం ఇంకా ఉపయోగపడే సమయంలోనే వివాదాలు, సవరణలు, మరమ్మతులు పరిష్కరించబడుతున్నాయా? | [సకాలిక పరిష్కారం](../../definitions/accountability_and_redress.md#timely-resolution) · [ఆలస్య నిరోధం మరియు పరిష్కార మార్గ క్రమశిక్షణ](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
+| **[సకాలికత](definitions/apex_timeliness_leg.md#measuring-timeliness)** | పరిహారం ఇంకా ఉపయోగపడే సమయంలోనే వివాదాలు, సవరణలు, మరమ్మతులు పరిష్కరించబడుతున్నాయా? | [సకాలిక పరిష్కారం](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) · [ఆలస్య నిరోధం మరియు పరిష్కార మార్గ క్రమశిక్షణ](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
 | **[రాజ్యాంగ పనితీరు](definitions/apex_constitutional_performance.md#performance-measurement-family)** | రాజ్యాంగ ఫలితాలు వ్యర్థం లేకుండా సమర్థంగా అందుతున్నాయా? | [రాజ్యాంగ సమర్థత](../../core_05.040_band_continuity.md#constitutional-efficiency) · [నివారించదగిన భారం](../../core_05.040_band_continuity.md#avoidable-burden) · [ఉత్పాదక సామర్థ్యం](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 ఈ కొలత వర్గాలు ఏది ముఖ్యమో చూపిస్తాయి — కానీ అవి స్వయంగా ప్రతి సంఖ్య, నిధి సూత్రం, ఇంటర్‌ఫేస్ నియమం, సౌలభ్య జాబితా, సాంకేతిక మెట్రిక్, లేదా అంచనా రూపకల్పనను నిర్ణయించవు. ఒక నిర్దిష్ట అధ్యాయం లేదా అంగీకరించిన పత్రం వాటిని స్పష్టంగా కోరినప్పుడు మాత్రమే బంధనీయమవుతాయి.
@@ -141,7 +141,7 @@
 - **స్థితి రికార్డులు** ([అధ్యాయం పదకొండు](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — ప్రవర్తన లేదా హాని రాజ్యాంగపరంగా ముఖ్యమైనప్పుడు, ధృవీకరించిన వాస్తవాలను అధికారిక సహకారం లేదా ఉల్లంఘన కేసు ఫైళ్లలో నమోదు చేయండి; పుకార్లు, పేరు ప్రతిష్ఠలు సరిపోవు.
 - **సరిదిద్దడం మరియు పరిహారం** ([అధ్యాయం పదమూడు §5.1 (*పరిహారం మరియు సరిదిద్దడం*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — మూల వైఫల్యాన్ని సరిచేసి, హాని పొందినవారికి తగిన గుర్తింపు, మరమ్మత్తు, పునరుద్ధరణ లేదా పరిహారం అందించండి.
 - **ఫోరమ్ సమీక్ష** ([అధ్యాయం పదిహేను](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture))
-  - ఇప్పటికే అధికారం పొందిన వ్యవస్థల్లో సాధారణ వివాదాలు ముందు ప్రచురించిన [ప్రభావిత పక్షాల వ్యవస్థాగత పాల్గొనడం](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) సవాలు మార్గం వాడతాయి
+  - ఇప్పటికే అధికారం పొందిన వ్యవస్థల్లో సాధారణ వివాదాలు ముందు ప్రచురించిన [ప్రభావిత పక్షాల వ్యవస్థాగత పాల్గొనడం](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) సవాలు మార్గం వాడతాయి
   - ఆ మార్గం ఇంకా సవాలులో ఉంటే, లేకపోతే, స్వాధీనమైతే, లేదా ఉపశమనం ఇవ్వలేకపోతే, ప్రాథమిక పందెం ప్రకారం పర్యవేక్షిత వేదికల ద్వారా మార్గం పెట్టండి
   - ఆ వేదికలు **అనుచ్ఛేదం XXV-C** (*సమయానుకూల పరిష్కారం మరియు ఆలస్య-నిరోధ నేల*) కింద సాక్ష్యం, చట్టబద్ధ బదిలీ, సమయబద్ధ గడియారాలను ఆధారం చేస్తాయి
 <a id="33-governance-layers"></a>
@@ -152,13 +152,13 @@
 మన రాజ్యాంగం కింద [**రాజ్యాంగ చతుష్టయం**](#constitutional-tetrad)ను నెరవేర్చే పాలనకు రెండు సంబంధిత కానీ వేరు పొరలు ఉన్నాయి:
 
 - [**రాజ్యాంగ ఒప్పంద పొర**](definitions/corpus_and_authority.md#constitutional-contract-layer) పాలన అధికారం అధికారీకరణను పాలిస్తుంది — ఎవరు పాలించవచ్చు, ఏ ధర్మబద్ధత యంత్రాంగం ద్వారా, ఏ పరిధి, నిలకడ నిబంధనల కింద.
-- [**ప్రభావిత పక్షాల వ్యవస్థాగత పాల్గొనడం**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) ఇప్పటికే అధికారం పొందిన వ్యవస్థలు, సంస్థలు, పరిమిత నిర్ణయ డొమైన్‌ల ద్వారా భౌతికంగా ప్రభావితమైన సంజ్ఞ ప్రాణులకు రావాల్సిన పాల్గొనడం, ప్రాతినిధ్యం, సవాలు-యోగ్యత, [సముచిత ప్రక్రియ](../../definitions/accountability_and_redress.md#due-process-constitutional)ను పాలిస్తుంది.
+- [**ప్రభావిత పక్షాల వ్యవస్థాగత పాల్గొనడం**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) ఇప్పటికే అధికారం పొందిన వ్యవస్థలు, సంస్థలు, పరిమిత నిర్ణయ డొమైన్‌ల ద్వారా భౌతికంగా ప్రభావితమైన సంజ్ఞ ప్రాణులకు రావాల్సిన పాల్గొనడం, ప్రాతినిధ్యం, సవాలు-యోగ్యత, [సముచిత ప్రక్రియ](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional)ను పాలిస్తుంది.
 
 ఈ పొరలు ఆచరణలో అతివ్యాప్తి కావచ్చు. ఆ అతివ్యాప్తి వాటిని ఒకటిగా కుప్పకూల్చదు. ఇప్పటికే అధికారం పొందిన వ్యవస్థల్లో ప్రభావిత-పక్ష స్థాయి పాల్గొనడం రాజ్యాంగ అధికారీకరణకు ప్రత్యామ్నాయం కాదు. ప్రచురించిన సవాలు మార్గం, పాల్గొనడం ఓటు, లేదా విశ్వాస స్కోరు స్వయంగా ఎవరు పాలించవచ్చో నిర్ణయించవు.
 
 పాల్గొనిక పొరలోని సవాలుచేయగలగడం, ఇప్పటికే అధికారం పొందిన వ్యవస్థలలోని వివాదాలకు సాధారణ తొలి అడుగు: ప్రభావిత sentients మొదట ప్రచురిత సవాలు మార్గాన్ని ఉపయోగిస్తారు. స్వతంత్ర [ఫోరమ్ సమీక్ష](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture) ఆ మార్గానికి బదులు కాదు; వివాదం కొనసాగితే, మార్గం లేకపోతే లేదా స్వాధీనం చేసుకుంటే, లేదా అవసరమైన ఉపశమనాన్ని ఇవ్వలేకపోతే, ఆ మార్గం కూడా ఫోరమ్ సమీక్షకు బదులు కాదు. ఫోరమ్ రూటింగ్ ఎప్పుడు బాధ్యత తీసుకుంటుందో అధ్యాయం పదిహేను [వివాద క్రమీకరణ](../../core_15.000_forum.md#dispute-sequencing) చెబుతుంది.
 
-రాజ్యాంగ అధికారీకరణ కూడా [ప్రభావిత పక్షాల వ్యవస్థాగత పాల్గొనడం](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) పొర కింద రావాల్సిన కర్తవ్యాలను తుడిచేయదు. ఆ కర్తవ్యాల్లో ఇప్పటికే అధికారం పొందిన వ్యవస్థలు, సంస్థలు, పరిమిత నిర్ణయ డొమైన్‌ల ద్వారా భౌతికంగా ప్రభావితమైన సంజ్ఞ ప్రాణులకు పాల్గొనడం, ప్రాతినిధ్యం, [సవాలు-యోగ్యత](../../definitions/accountability_and_redress.md#contestability), [సముచిత ప్రక్రియ](../../definitions/accountability_and_redress.md#due-process-constitutional) ఇంకా ఉంటాయి.
+రాజ్యాంగ అధికారీకరణ కూడా [ప్రభావిత పక్షాల వ్యవస్థాగత పాల్గొనడం](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) పొర కింద రావాల్సిన కర్తవ్యాలను తుడిచేయదు. ఆ కర్తవ్యాల్లో ఇప్పటికే అధికారం పొందిన వ్యవస్థలు, సంస్థలు, పరిమిత నిర్ణయ డొమైన్‌ల ద్వారా భౌతికంగా ప్రభావితమైన సంజ్ఞ ప్రాణులకు పాల్గొనడం, ప్రాతినిధ్యం, [సవాలు-యోగ్యత](../../z_subcore_definitions/accountability_and_redress.md#contestability), [సముచిత ప్రక్రియ](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) ఇంకా ఉంటాయి.
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. సూత్రాలు, నిర్వచనాలు, హక్కులు
 
@@ -372,7 +372,7 @@ flowchart TB
 **అధ్యాయం ఇరవై — రాజ్యాంగ ఒప్పందం, చట్టబద్ధత, సంరక్షణ** ([`core_16.000_governance.md`](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
 - **దీని పరిధి:** [**రాజ్యాంగ ఒప్పంద పొర**](definitions/corpus_and_authority.md#constitutional-contract-layer) సొంతం — ఎవరు పాలించవచ్చు, ఏ ధర్మబద్ధత యంత్రాంగం ద్వారా, ఏ పరిధి, నిలకడ నిబంధనల కింద, ఏ బాధ్యతాయుత నిర్వహణ స్వభావం నిర్వహించాలి.
-- **ఇది ఇచ్చేది:** ఇప్పటికే అధికారం పొందిన వ్యవస్థల్లో [**ప్రభావిత పక్షాల వ్యవస్థాగత పాల్గొనడం**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) నుండి వేరు అధికారీకరణ, ధర్మబద్ధత అవసరాలు — పాలన అధికారం స్వయంగా నియమాలు, దాని లోపల పాల్గొనడం మాత్రమే కాదు.
+- **ఇది ఇచ్చేది:** ఇప్పటికే అధికారం పొందిన వ్యవస్థల్లో [**ప్రభావిత పక్షాల వ్యవస్థాగత పాల్గొనడం**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) నుండి వేరు అధికారీకరణ, ధర్మబద్ధత అవసరాలు — పాలన అధికారం స్వయంగా నియమాలు, దాని లోపల పాల్గొనడం మాత్రమే కాదు.
 
 **అధ్యాయం పదిహేడు — తిరోగమనం నిషేధం** ([`core_17.000_non_regression.md`](../../core_17.000_non_regression.md#chapter-seventeen-non-regression-and-substantive-amendment-validity))
 
@@ -403,7 +403,7 @@ flowchart TB
 - **[corpus_institutions](../../corpus_institutions.md)** — సంస్థాగత ఏర్పాటు, పాలన, పర్యవేక్షణ, అనుపాతత, రద్దు క్రమశిక్షణ.
 - **[corpus_forum](../../corpus_forum.md)** — వేదిక సంచాలన: ప్యానెల్ ఏర్పాటు, వైదొలగడం, సమీక్ష లేన్‌లు, మార్గ వివరం, ఫోరెన్సిక్ మద్దతు.
 
-స్వీకర్త [అధ్యాయం ఇరవై](../../core_20.000_incorporation.md) ప్రకారం వాటిని చెల్లుబాటుగా చేర్చినప్పుడు, స్వీకరణ పరిధిలో ఈ ఫైళ్లు అమలు పాఠ్యంగా బంధిస్తాయి. Sentient Constitution అర్థమే నియంత్రిస్తుంది — ఇవి పై అధ్యాయాలను **అమలు చేస్తాయి, పరిమితం చేయవు**. ఎడిషన్ పిన్నింగ్, సంరక్షణ గొలుసులు, నిశ్శబ్ద మార్పులేని నియమం స్వీకరించిన పాఠ్యాన్ని వాస్తవంగా ఆమోదించిన దానికి గుర్తించగలిగేలా ఉంచుతాయి. ప్రామాణిక జాబితా, సరిహద్దు నియమాలు [అధ్యాయం ఐదు — కార్పస్](../../definitions/corpus_and_authority.md#corpus)లో ఉన్నాయి.
+స్వీకర్త [అధ్యాయం ఇరవై](../../core_20.000_incorporation.md) ప్రకారం వాటిని చెల్లుబాటుగా చేర్చినప్పుడు, స్వీకరణ పరిధిలో ఈ ఫైళ్లు అమలు పాఠ్యంగా బంధిస్తాయి. Sentient Constitution అర్థమే నియంత్రిస్తుంది — ఇవి పై అధ్యాయాలను **అమలు చేస్తాయి, పరిమితం చేయవు**. ఎడిషన్ పిన్నింగ్, సంరక్షణ గొలుసులు, నిశ్శబ్ద మార్పులేని నియమం స్వీకరించిన పాఠ్యాన్ని వాస్తవంగా ఆమోదించిన దానికి గుర్తించగలిగేలా ఉంచుతాయి. ప్రామాణిక జాబితా, సరిహద్దు నియమాలు [అధ్యాయం ఐదు — కార్పస్](../../z_subcore_definitions/corpus_and_authority.md#corpus)లో ఉన్నాయి.
 
 సూత్రాలు, నిర్వచనాలు, హక్కులు, ప్రక్రియ గొలుసులు, పాలన, సవరణ నియమాలు, సమావేశీకరించిన అమలు రాజ్యాంగం రక్షణ ఉద్దేశాన్ని కాపాడేందుకు కలిసి చదవాలి.
 ---

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - يُقرأ مع: [القدرة الإنتاجية](../../../core_05.040_band_continuity.md#productive-capacity-constitutional)، [الكفاءة الدستورية](../../../core_05.040_band_continuity.md#constitutional-efficiency) و[العبء القابل للتجنّب](../../../core_05.040_band_continuity.md#avoidable-burden) — ضمانة دستورية للتتبع المشروع للمكافأة تحت [الفصل الأول §11.1.3 الإدارة المسؤولة وتطبيق المشغّل](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application)؛ حيث يبرّر مدّعٍ الحصرية بمكاسب قدرة أو كفاءة، يجب أن تبقى تلك الادعاءات قابلة للتتبع إلى نواتج تحت [§11.1.5 انضباط ادعاءات النتائج الدستورية](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline).
-- للابتكارات ذات الأثر الدستوري المباشر، يجوز تقييم النفع العام باستخدام [وحدة مكافئ العمر (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) مقياسًا لمقدار الإسهام تحت الفصل الثامن.
+- للابتكارات ذات الأثر الدستوري المباشر، يجوز تقييم النفع العام باستخدام [وحدة مكافئ العمر (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) مقياسًا لمقدار الإسهام تحت الفصل الثامن.
 
 </details>
 
@@ -30,8 +30,8 @@
       - قابلة للمراجعة؛ و
       - مبرَّرة.
     - الإسناد ليس حصرية؛ ويجوز أن يبقى الفضل وتاريخ المصدر بعد انتهاء أي حصرية.
-    - ينطبق حيث قد تؤثّر بنى المكافأة في [العافية](../../../core_05.040_band_continuity.md#wellbeing) أو [السلامة (قيد)](../../../core_05.040_band_continuity.md#safety-constraint) أو [الحقيقة (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري) أو [الوكالة ذات المعنى](../../../definitions/agency_consent_expression.md#meaningful-agency).
-  - **يعتمد على:** [الضرورة](../../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../../definitions/harm_and_proportionality.md#proportionality) و[الإقفال المنظومي](../../../core_05.040_band_continuity.md#systemic-lock-in) — حدود مكوِّنة. يجب أن تُبرَّر أي حصرية بالضرورة والتناسب، ويجب ألا تتصلّب السيطرة على الاستخدام إلى:
+    - ينطبق حيث قد تؤثّر بنى المكافأة في [العافية](../../../core_05.040_band_continuity.md#wellbeing) أو [السلامة (قيد)](../../../core_05.040_band_continuity.md#safety-constraint) أو [الحقيقة (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري) أو [الوكالة ذات المعنى](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
+  - **يعتمد على:** [الضرورة](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) و[التناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) و[الإقفال المنظومي](../../../core_05.040_band_continuity.md#systemic-lock-in) — حدود مكوِّنة. يجب أن تُبرَّر أي حصرية بالضرورة والتناسب، ويجب ألا تتصلّب السيطرة على الاستخدام إلى:
     - ندرة دائمة؛
     - إقفال منظومي؛ أو
     - كبت الإصلاح أو قابلية التشغيل البيني أو التعلّم أو عمل السلامة أو الإفصاح الصادق أو التجريب في المصبّ.
@@ -49,7 +49,7 @@
     **التقييم الأولي:** قيّم ادعاءات مكافأة الابتكار بهذا التسلسل:
     1. **حدّد الإسهام الحقيقي:** قيّم عبء التطوير وكفاية الإفصاح والنفع العام. تطلب المكافأة إسهامًا حقيقيًا وإفصاحًا كافيًا للفهم المستقل والتدقيق والتنفيذ اللاحق — خاضعًا فقط لحدود زمنية مبرَّرة.
     2. **افصل الإسناد عن الحصرية:** يجوز لمدّعٍ أن يحتفظ بالفضل والمنشأ والاعتراف بعد انتهاء أي أجل حصرية. تلك المصالح لا تبرّر وحدها السيطرة على الإصلاح أو إعادة الاستخدام أو التوافق أو البحث أو التعليم أو الهجرة أو التنفيذ للمصلحة العامة.
-    3. **اختبر الضرورة والتناسب:** اسأل هل تُحتاج الحصرية أصلًا. اسأل هل يمكن أن يأتي النفع العام نفسه أو نفع أكبر عبر أدوات مكافأة أقل تقييدًا. يجب أن تكون أي حصرية ضيقة ومحدودة زمنيًا وقابلة للمراجعة تحت [الضرورة](../../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../../definitions/harm_and_proportionality.md#proportionality).
+    3. **اختبر الضرورة والتناسب:** اسأل هل تُحتاج الحصرية أصلًا. اسأل هل يمكن أن يأتي النفع العام نفسه أو نفع أكبر عبر أدوات مكافأة أقل تقييدًا. يجب أن تكون أي حصرية ضيقة ومحدودة زمنيًا وقابلة للمراجعة تحت [الضرورة](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) و[التناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
     4. **قِس على السياق:** اضبط التحليل بـ:
        - صنف النظام؛
        - [الاعتماد](../../../core_05.040_band_continuity.md#dependency)؛
@@ -128,7 +128,7 @@
 - كشف عدم المواءمة: [الفصل الأول §11.3 كشف عدم المواءمة](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection).
 - التصحيح النشط وتصعيد الاستيلاء: [الفصل الأول §11.4 تصحيح عدم المواءمة والاستجابة للاستيلاء](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response).
 - مكوّن العنقود: [مواءمة الحوافز ونزاهة المؤشرات البديلة والتسوية المشروطة](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- يُقرأ مع: [*هندسة الحوكمة والرقابة والاعتماد واللامركزية والتركيز وبنية السوق ونزاهة مسار الخروج*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) حيث يكون الاعتماد أو التركيز أو حوافز شكل الحوكمة أو تحليل جودة الخروج داخل النطاق على نحو مادي الصلة؛ [الفصل الخامس *المطالبة المشروطة وسوق عقود الأحداث ولعبة الحظ وميزة المطلع*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) حيث تكون البنى المشروطة داخل النطاق على نحو مادي الصلة؛ استيلاء النظام، تباعد المؤشرات البديلة، الحقيقة (قيد دستوري)، النزاهة المعرفية والوكالة ذات المعنى.
+- يُقرأ مع: [*هندسة الحوكمة والرقابة والاعتماد واللامركزية والتركيز وبنية السوق ونزاهة مسار الخروج*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) حيث يكون الاعتماد أو التركيز أو حوافز شكل الحوكمة أو تحليل جودة الخروج داخل النطاق على نحو مادي الصلة؛ [الفصل الخامس *المطالبة المشروطة وسوق عقود الأحداث ولعبة الحظ وميزة المطلع*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) حيث تكون البنى المشروطة داخل النطاق على نحو مادي الصلة؛ استيلاء النظام، تباعد المؤشرات البديلة، الحقيقة (قيد دستوري)، النزاهة المعرفية والوكالة ذات المعنى.
 
 </details>
 
@@ -156,10 +156,10 @@
     - [السلامة (قيد)](../../../core_05.040_band_continuity.md#safety-constraint)؛
     - [المخاطر](../../../core_05.040_band_continuity.md#risk)؛
     - [الضرر](../../../core_05.035_band_accountability.md#harm)؛ و
-    - [الوكالة ذات المعنى](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [الوكالة ذات المعنى](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     حين يكون موضوع فرعي أكثر تخصيصًا تحت هذا العنقود داخل الرهان على نحو مادي، اتبع مسار تقييم ذلك الفرع.
-  - **القياس الثانوي:** [العافية](../../../core_05.040_band_continuity.md#wellbeing)، [السلامة (قيد)](../../../core_05.040_band_continuity.md#safety-constraint)، [النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية) و[الوكالة ذات المعنى](../../../definitions/agency_consent_expression.md#meaningful-agency) — مقاييس مرافقة قد تهزم المواءمة حتى حين تبدو الأهداف الاسمية مستوفاة.
+  - **القياس الثانوي:** [العافية](../../../core_05.040_band_continuity.md#wellbeing)، [السلامة (قيد)](../../../core_05.040_band_continuity.md#safety-constraint)، [النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية) و[الوكالة ذات المعنى](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — مقاييس مرافقة قد تهزم المواءمة حتى حين تبدو الأهداف الاسمية مستوفاة.
 
     **التقييم الثانوي:** عند فحص القياس الأولي، اسأل هل ما زالت هذه المقاييس المرافقة تُظهر عدم مواءمة حتى حين تبدو الدرجات الرسمية سليمة. أدرج [استيلاء النظام](../../../core_05.040_band_continuity.md#system-capture) (بنى سيطرة مركَّزة أو محجوبة تهزم الطعن أو الرقابة حيث تكون داخل النطاق على نحو مادي الصلة).
   - **القياس الثالثي:** [تباعد المؤشرات البديلة](materiality_and_scrutiny.md#تباعد-المؤشر-البديل) — حيث تحل مسارات المكافأة أو المقاييس أو إشارات الحوكمة محل نواتج دستورية حقيقية.
@@ -206,7 +206,7 @@
 
 - **ما هو**
   - **داخل النطاق:** بنى حوافز تعمل على الوكلاء أو المشغّلين أو المكوّنات المكوِّنة — مسارات مكافأة وأهداف وإشارات حوكمة وبنى مماثلة تشكّل السلوك على نحو قابل للتوقع عبر آثار مؤجَّلة ومجمَّعة.
-  - **يعتمد على:** [السلامة (قيد)](../../../core_05.040_band_continuity.md#safety-constraint)، [الحقيقة (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري)، [الثقة](../../../core_05.040_band_continuity.md#trust) و[الوكالة ذات المعنى](../../../definitions/agency_consent_expression.md#meaningful-agency) — أهداف مواءمة مكوِّنة. يجب أن تتواءم بنى الحوافز مع هذه الحدود ومع الاستقرار المنظومي المفضي إلى [ثقة](../../../core_05.040_band_continuity.md#trust) مبرَّرة.
+  - **يعتمد على:** [السلامة (قيد)](../../../core_05.040_band_continuity.md#safety-constraint)، [الحقيقة (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري)، [الثقة](../../../core_05.040_band_continuity.md#trust) و[الوكالة ذات المعنى](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — أهداف مواءمة مكوِّنة. يجب أن تتواءم بنى الحوافز مع هذه الحدود ومع الاستقرار المنظومي المفضي إلى [ثقة](../../../core_05.040_band_continuity.md#trust) مبرَّرة.
   - **خارج النطاق:** ضبط المكافأة المحلي قصير الأفق الذي لا يشكّل سلوكًا مؤجَّلًا أو مجمَّعًا ضد حدود السلامة أو الحقيقة أو الثقة أو الوكالة ذات المعنى.
   - **يُقرأ مع:** [تباعد المؤشرات البديلة](materiality_and_scrutiny.md#تباعد-المؤشر-البديل) حيث قد تحجب الدرجات أو المقاييس نواتج حقيقية ضد تلك الحدود — مملوك في المستوى الثالثي لـ[مواءمة الحوافز](markets_incentives_innovation.md#مواءمة-الحوافز).
 - **كيف يُقاس ويُقيَّم**
@@ -231,7 +231,7 @@
 
 - أسفل: المبادئ: [الفصل الأول §11.5 المطالبات المشروطة وألعاب الحظ وأسواق عقود الأحداث](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - مكوّن العنقود: [مواءمة الحوافز ونزاهة المؤشرات البديلة والتسوية المشروطة](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- يُقرأ مع: [مواءمة الحوافز](markets_incentives_innovation.md#مواءمة-الحوافز)؛ [المطالبة المشروطة وسوق عقود الأحداث ولعبة الحظ وميزة المطلع](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- يُقرأ مع: [مواءمة الحوافز](markets_incentives_innovation.md#مواءمة-الحوافز)؛ [المطالبة المشروطة وسوق عقود الأحداث ولعبة الحظ وميزة المطلع](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -240,7 +240,7 @@
 *بعبارات بسيطة: يجب ألا تكافئ الرهانات وأسواق التنبؤ والمدفوعات القائمة على الحظ الضرر غير القانوني أو قوة المطلعين أو ليّ القرارات العامة أو الائتمانية.*
 
 - **ما هو**
-  - **داخل النطاق:** بنى [المطالبة المشروطة](../../../definitions/markets_incentives_innovation.md#contingent-claim)، بما في ذلك أشكال [لعبة الحظ](../../../definitions/markets_incentives_innovation.md#game-of-chance) و[سوق عقود الأحداث](../../../definitions/markets_incentives_innovation.md#event-contract-market)، حيث تكون ذات صلة مادية.
+  - **داخل النطاق:** بنى [المطالبة المشروطة](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim)، بما في ذلك أشكال [لعبة الحظ](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) و[سوق عقود الأحداث](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market)، حيث تكون ذات صلة مادية.
   - **خارج النطاق:**
     - العقود أو التبادلات العادية ذات الالتزام الثابت التي ليست أشكال مطالبة مشروطة أو لعبة حظ أو عقد أحداث؛ أو
     - أسعار التسوية أو الاحتمالات بوصفها إشارات سوق وحدها —
@@ -250,20 +250,20 @@
   - **القياس الأولي:** [أسرة قياس المساءلة](apex_accountability_leg.md#accountability-measurement-family) — *هل تُبقي بنى المكافأة وقوة السوق وواجب الجواب الواجبات حقيقية؟* استخدمها هنا لتسأل هل تتجنّب الرهانات وأسواق التنبؤ والمدفوعات القائمة على الحظ مكافأة الضرر غير القانوني أو قوة المطلعين أو ليّ القرارات العامة أو الائتمانية.
 
     **التقييم الأولي:** يجب أن تستوفي تلك الأنظمة [الفصل الأول §11.5](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)، بما في ذلك:
-    - تطبيق [الضرورة](../../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../../definitions/harm_and_proportionality.md#proportionality) على الأحداث الأساسية التي يجوز للكائنات الواعية أن تراهن عليها أو تسوّيها؛
+    - تطبيق [الضرورة](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) و[التناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) على الأحداث الأساسية التي يجوز للكائنات الواعية أن تراهن عليها أو تسوّيها؛
     - إبقاء حل النواتج عادلًا ومستقلًا — استخدم أكثر من مصدر حيث يكون ذلك قابلًا للعمل، وأبقِ مسارات النزاع مفتوحة للطعن؛
     - الحدّ من كمّ التركيز والرافعة والتعرّض الذي يجوز لأي فاعل أن يتحمّله، مقيسًا على كمّ ضعف الكائنات الواعية والنظام الأوسع؛
     - فحص إساءة الاستخدام تحت شروط التنسيق والنطاق العالي؛ و
     - معاملة الأسعار والاحتمالات إشارات سوق فقط — لا، بذاتها، إثبات حقيقة أو امتثال؛ استخدم معايير الدليل نفسها لقرارات أخرى عالية الأثر.
-  - **القياس الثانوي:** [المخاطر](../../../core_05.040_band_continuity.md#risk)، [استيلاء مسارات الحل](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) و[ميزة المطلع](../../../definitions/markets_incentives_innovation.md#insider-advantage) — تراكبات نزاهة قد تهزم مواءمة التسوية المشروطة حتى حين تبدو ضوابط تصميم §11.5 مستوفاة.
+  - **القياس الثانوي:** [المخاطر](../../../core_05.040_band_continuity.md#risk)، [استيلاء مسارات الحل](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) و[ميزة المطلع](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — تراكبات نزاهة قد تهزم مواءمة التسوية المشروطة حتى حين تبدو ضوابط تصميم §11.5 مستوفاة.
 
     **التقييم الثانوي:** عند فحص القياس الأولي، اسأل هل ما زالت هذه التراكبات تُظهر عدم مواءمة:
     - [مخاطر](../../../core_05.040_band_continuity.md#risk) التلاعب بالنواتج؛
-    - [استيلاء مسارات الحل](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ أو
-    - [ميزة المطلع](../../../definitions/markets_incentives_innovation.md#insider-advantage) أو مسارات معلومات امتيازية أخرى.
+    - [استيلاء مسارات الحل](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ أو
+    - [ميزة المطلع](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) أو مسارات معلومات امتيازية أخرى.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **ما يجب أن يصمد**
-  - **الإخفاق الأولي:** بنى تسوية داخل [المطالبة المشروطة](../../../definitions/markets_incentives_innovation.md#contingent-claim) أو [لعبة الحظ](../../../definitions/markets_incentives_innovation.md#game-of-chance) أو [سوق عقود الأحداث](../../../definitions/markets_incentives_innovation.md#event-contract-market) تكافئ على نحو قابل للتوقع:
+  - **الإخفاق الأولي:** بنى تسوية داخل [المطالبة المشروطة](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) أو [لعبة الحظ](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) أو [سوق عقود الأحداث](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) تكافئ على نحو قابل للتوقع:
     - الضرر غير القانوني؛
     - الميزة الفاسدة من قوة غير علنية؛ أو
     - التشويه المادي لقرارات ائتمانية أو عامة

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/system_certification.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/system_certification.md)
 
 # System Certification
 

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 헌법 보증: [1장 §19.1.3 책임 있는 관리 및 운영자 신청](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application)에 따라 보상은 [생산 능력](../../../core_05.040_band_continuity.md#productive-capacity) 및 [헌법적 효율성](../../../core_05.040_band_continuity.md#constitutional-efficiency)을 합법적으로 추적할 수 있습니다. [피할 수 있는 부담](../../../core_05.040_band_continuity.md#avoidable-burden)은 바쁜 업무에 대한 보상, 창고 보관 또는 헌법상 목적에 부합하지 않는 인클로저 마찰로부터 보호합니다.
-- 직접 헌법 영향이 있는 혁신에 대해, 공익은 제8장 아래 기여 크기의 한 측정으로 [수명 등가 단위 (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ)를 써서 평가할 수 있다.
+- 직접 헌법 영향이 있는 혁신에 대해, 공익은 제8장 아래 기여 크기의 한 측정으로 [수명 등가 단위 (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ)를 써서 평가할 수 있다.
 
 </details>
 
@@ -30,8 +30,8 @@
       - 검토 가능하고; 그리고
       - 정당화된다.
     - 귀속은 배타가 아니다; 신용과 원천 이력은 배타가 끝난 뒤에도 남을 수 있다.
-    - 보상 구조가 [복지](../../../core_05.040_band_continuity.md#wellbeing), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), 또는 [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency)에 영향을 줄 수 있는 곳에서 적용된다.
-  - **의존:** [필요성](../../../definitions/harm_and_proportionality.md#necessity), [비례](../../../definitions/harm_and_proportionality.md#proportionality), [체계 잠금](../../../core_05.040_band_continuity.md#systemic-lock-in) — 구성적 한계. 어떤 배타든 필요성과 비례로 정당화되어야 하며, 사용에 대한 통제는 다음으로 굳어지면 안 된다:
+    - 보상 구조가 [복지](../../../core_05.040_band_continuity.md#wellbeing), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), 또는 [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)에 영향을 줄 수 있는 곳에서 적용된다.
+  - **의존:** [필요성](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [체계 잠금](../../../core_05.040_band_continuity.md#systemic-lock-in) — 구성적 한계. 어떤 배타든 필요성과 비례로 정당화되어야 하며, 사용에 대한 통제는 다음으로 굳어지면 안 된다:
     - 영구 희소;
     - 체계 잠금; 또는
     - 수리, 상호운용, 배움, 안전 작업, 정직한 공개, 하류 실험의 억압.
@@ -49,7 +49,7 @@
     **일차 평가:** 혁신 보상 주장을 이 순서로 평가하라:
     1. **실제 기여를 식별하라:** 개발 부담, 공개 충분성, 공익을 평가하라. 보상은 실제 기여와, 독립 이해, 감사, 이후 구현에 충분한 공개를 요구한다 — 정당화된 일시 한도에만 종속된다.
     2. **귀속과 배타를 갈라라:** 청구인은 배타 기간이 끝난 뒤에도 신용, 출처, 인정을 지킬 수 있다. 이 이익만으로 수리, 재사용, 호환, 연구, 교육, 이전, 공익 구현에 대한 통제를 정당화하지는 않는다.
-    3. **필요성과 비례를 시험하라:** 배타가 아예 필요한지 묻라. 같은 또는 더 큰 공익이 덜 제한적인 보상 도구로 올 수 있는지 묻라. 어떤 배타든 [필요성](../../../definitions/harm_and_proportionality.md#necessity)과 [비례](../../../definitions/harm_and_proportionality.md#proportionality) 아래 좁고, 시한 있고, 검토 가능해야 한다.
+    3. **필요성과 비례를 시험하라:** 배타가 아예 필요한지 묻라. 같은 또는 더 큰 공익이 덜 제한적인 보상 도구로 올 수 있는지 묻라. 어떤 배타든 [필요성](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)과 [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) 아래 좁고, 시한 있고, 검토 가능해야 한다.
     4. **맥락에 맞춰 세기를 조절하라:** 분석을 다음에 맞춰 조절하라:
        - 체계 분류;
        - [의존](../../../core_05.040_band_continuity.md#dependency);
@@ -128,7 +128,7 @@
 - 다운스트림: 원칙: [1장 §19.3 정렬 불량 감지](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection)(1.010 §19.3).
 - 다운스트림: 원칙: [1장 §19.4 오정렬 수정 및 캡처 응답](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response)(1.010 §19.4).
 - 무리 구성 요소: [유인 정합, 대리지표 완전성, 조건 결제](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- 함께 읽기: [*거버넌스 구조, 감독, 의존, 분권, 집중, 시장 구조, 출구 경로 완전성*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) — 의존, 집중, 거버넌스 형태 유인, 또는 출구 품질 분석이 실질로 연루되는 곳; [제5장 *조건 청구, 사건 계약 시장, 우연 게임, 내부자 이점*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) — 조건 구조가 실질로 연루되는 곳; 체계 포획, 대리지표 이탈, 진실(헌법 제약), 인식 완전성, 의미 있는 행위주체성.
+- 함께 읽기: [*거버넌스 구조, 감독, 의존, 분권, 집중, 시장 구조, 출구 경로 완전성*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) — 의존, 집중, 거버넌스 형태 유인, 또는 출구 품질 분석이 실질로 연루되는 곳; [제5장 *조건 청구, 사건 계약 시장, 우연 게임, 내부자 이점*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) — 조건 구조가 실질로 연루되는 곳; 체계 포획, 대리지표 이탈, 진실(헌법 제약), 인식 완전성, 의미 있는 행위주체성.
 
 </details>
 
@@ -156,10 +156,10 @@
     - [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [위험](../../../core_05.040_band_continuity.md#risk);
     - [해](../../../core_05.035_band_accountability.md#harm); 그리고
-    - [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     이 무리 아래 더 구체적인 자식 주제가 실질로 걸려 있으면, 그 자식의 평가 경로를 따르라.
-  - **이차 측정:** [복지](../../../core_05.040_band_continuity.md#wellbeing), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [인식 완전성](truth_and_publication.md#인식-완전성), [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency) — 명목 목표가 충족된 것처럼 보여도 정합을 꺾을 수 있는 동반 측정.
+  - **이차 측정:** [복지](../../../core_05.040_band_continuity.md#wellbeing), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [인식 완전성](truth_and_publication.md#인식-완전성), [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — 명목 목표가 충족된 것처럼 보여도 정합을 꺾을 수 있는 동반 측정.
 
     **이차 평가:** 일차 측정을 점검할 때, 공식 점수가 좋아 보여도 이 동반 측정이 여전히 어긋남을 보이는지 묻라. [체계 포획](../../../core_05.040_band_continuity.md#system-capture)을 포함하라 (실질로 연루되는 곳에서 다툼이나 감독을 꺾는 집중되거나 가려진 통제 구조).
   - **삼차 측정:** [대리지표 이탈](materiality_and_scrutiny.md#대리지표-이탈) — 보상 경로, 계량, 또는 거버넌스 신호가 실제 헌법 결과를 대신하는 곳.
@@ -206,7 +206,7 @@
 
 - **그것이 무엇인가**
   - **범위 안:** 행위자, 운영자, 또는 구성 요소에 작용하는 유인 구조 — 지연되고 합쳐진 효과에 걸쳐 행위를 예견 가능하게 빚는 보상 경로, 목표, 거버넌스 신호, 견줄 구조.
-  - **의존:** [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [신뢰](../../../core_05.040_band_continuity.md#trust), [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency) — 구성적 정합 목표. 유인 구조는 이 한계와, 정당화된 [신뢰](../../../core_05.040_band_continuity.md#trust)에 이바지하는 체계 안정에 정합해야 한다.
+  - **의존:** [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [신뢰](../../../core_05.040_band_continuity.md#trust), [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — 구성적 정합 목표. 유인 구조는 이 한계와, 정당화된 [신뢰](../../../core_05.040_band_continuity.md#trust)에 이바지하는 체계 안정에 정합해야 한다.
   - **범위 밖:** 안전, 진실, 신뢰, 의미 있는 행위주체성 한계에 반해 지연되거나 합쳐진 행위를 빚지 않는 짧은 시계의 국소 보상 조율.
   - **함께 읽기:** 점수나 계량이 그 한계에 반해 실제 결과를 가릴 수 있는 곳의 [대리지표 이탈](materiality_and_scrutiny.md#대리지표-이탈) — [유인 정합](markets_incentives_innovation.md#유인-정합) 삼차 층이 주관한다.
 - **어떻게 측정하고 평가하는가**
@@ -231,7 +231,7 @@
 
 - 하류: 원칙: [제1장 §11.5 조건 청구, 우연 게임, 사건 계약 시장](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - 무리 구성 요소: [유인 정합, 대리지표 완전성, 조건 결제](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- 함께 읽기: [유인 정합](markets_incentives_innovation.md#유인-정합); [조건 청구, 사건 계약 시장, 우연 게임, 내부자 이점](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- 함께 읽기: [유인 정합](markets_incentives_innovation.md#유인-정합); [조건 청구, 사건 계약 시장, 우연 게임, 내부자 이점](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -240,7 +240,7 @@
 *쉬운 말로: 내기, 예측 시장, 우연 기반 지급은 불법 해, 내부자 권력, 또는 공적·수탁 결정의 비틀기를 보상해서는 안 됩니다.*
 
 - **그것이 무엇인가**
-  - **범위 안:** 실질로 관련된 곳의 [조건 청구](../../../definitions/markets_incentives_innovation.md#contingent-claim) 구조, [우연 게임](../../../definitions/markets_incentives_innovation.md#game-of-chance)과 [사건 계약 시장](../../../definitions/markets_incentives_innovation.md#event-contract-market) 형태를 포함.
+  - **범위 안:** 실질로 관련된 곳의 [조건 청구](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) 구조, [우연 게임](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance)과 [사건 계약 시장](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) 형태를 포함.
   - **범위 밖:**
     - 조건 청구, 우연 게임, 또는 사건 계약 형태가 아닌 보통의 고정 의무 계약이나 교환; 또는
     - 시장 신호만으로서의 결제 가격이나 배당 —
@@ -250,20 +250,20 @@
   - **일차 측정:** [책무 측정 가족](apex_accountability_leg.md#accountability-measurement-family) — *보상 구조, 시장 힘, 답할 의무는 의무를 실제로 유지하는가?* 여기서는 내기, 예측 시장, 우연 기반 지급이 불법 해, 내부자 권력, 또는 공적·수탁 결정의 비틀기를 보상하지 않는지 묻는다.
 
 **1차 평가:** 이러한 시스템은 다음을 포함하여 [제1장 §19.5 불확정 클레임, 확률 게임 및 이벤트 계약 시장](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)을 충족해야 합니다.
-    - 감지자가 내기하거나 결제할 수 있는 바탕 사건에 [필요성](../../../definitions/harm_and_proportionality.md#necessity)과 [비례](../../../definitions/harm_and_proportionality.md#proportionality)를 적용하라;
+    - 감지자가 내기하거나 결제할 수 있는 바탕 사건에 [필요성](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)과 [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)를 적용하라;
     - 결과 해결을 공정하고 독립으로 유지하라 — 실행 가능한 곳에서 원천을 둘 이상 쓰고, 다툼 경로를 열려 두라;
     - 어떤 행위자가 맡을 수 있는 집중, 지렛대, 노출을, 감지자와 더 넓은 체계가 얼마나 취약한지에 맞춰 세기 조절해 한정하라;
     - 조정과 고규모 조건 아래 오용을 점검하라; 그리고
     - 가격과 배당을 시장 신호로만 다루라 — 그 자체로 진실이나 준수의 증거로가 아니다; 다른 고영향 결정과 같은 증거 표준을 쓰라.
-  - **이차 측정:** [위험](../../../core_05.040_band_continuity.md#risk), [해결 경로의 포획](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), [내부자 이점](../../../definitions/markets_incentives_innovation.md#insider-advantage) — §11.5 설계 통제가 충족된 것처럼 보여도 조건 결제 정합을 꺾을 수 있는 완전성 겹침.
+  - **이차 측정:** [위험](../../../core_05.040_band_continuity.md#risk), [해결 경로의 포획](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), [내부자 이점](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — §11.5 설계 통제가 충족된 것처럼 보여도 조건 결제 정합을 꺾을 수 있는 완전성 겹침.
 
     **이차 평가:** 일차 측정을 점검할 때, 이 겹침이 여전히 어긋남을 보이는지 묻라:
     - 결과 조작 [위험](../../../core_05.040_band_continuity.md#risk);
 - [해결 경로 캡처](../../../core_05.040_band_continuity.md#capture-of-resolution-pathways); 또는
-    - [내부자 이점](../../../definitions/markets_incentives_innovation.md#insider-advantage)이나 다른 특권 정보 경로.
+    - [내부자 이점](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage)이나 다른 특권 정보 경로.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **무엇이 버티어야 하는가**
-  - **일차 실패:** [조건 청구](../../../definitions/markets_incentives_innovation.md#contingent-claim), [우연 게임](../../../definitions/markets_incentives_innovation.md#game-of-chance), 또는 [사건 계약 시장](../../../definitions/markets_incentives_innovation.md#event-contract-market) 안의 결제 구조가 예견 가능하게 다음을 보상하는 것:
+  - **일차 실패:** [조건 청구](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [우연 게임](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance), 또는 [사건 계약 시장](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) 안의 결제 구조가 예견 가능하게 다음을 보상하는 것:
     - 불법 해;
     - 비공개 권력에서 오는 부패 이점; 또는
     - 수탁 또는 공적 결정의 실질 왜곡

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_14.000_misconduct_designation.md",
-  "source_file_sha256": "29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3",
+  "source_file_sha256": "f6528f5778f2ba72b5ae5b0e0d5b636af175d025884543c6dd0263cbe32bb300",
   "comparison_source": {
     "note": "Scoped citation-title reconciliations were checked against the historical source and current text. Changed operative headings retain their original pins for review. The current whole file has not been re-signed."
   },
@@ -759,7 +759,7 @@
     "5": {
       "source_title": "5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale",
       "source_anchor": "5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale",
-      "source_section_sha256": "ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd",
+      "source_section_sha256": "41e6ad7e2119112bb85304cfd4f0cc4bda97530f031563da0e1ab121c29c85de",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -1275,7 +1275,7 @@
     "5.5": {
       "source_title": "5.5 Dissent and Peaceful Protest Carve-Out",
       "source_anchor": "55-dissent-and-peaceful-protest-carve-out",
-      "source_section_sha256": "6c9ed1bc849533b4f9a2b207ed65d158a237729a5c116f97bd2a855f85e8a34d",
+      "source_section_sha256": "6a82b6af02c9698596a08c8a2be43dc48a32259c2b6bbeb7b4cd298195581c98",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1794,7 +1794,7 @@
     "7.3": {
       "source_title": "7.3 Voluntary Public Accountability Expression (Anti-Constitutional)",
       "source_anchor": "73-voluntary-public-accountability-expression-anti-constitutional",
-      "source_section_sha256": "95a9f30925c36e56585af76ebdece2b87c4fd0e4f52809d725899a1fc8b19fc7",
+      "source_section_sha256": "12aa5f36bda598d8ed54032b6bf0ecbdb4aa6f9afd2786564c4e34ee1ba140c4",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

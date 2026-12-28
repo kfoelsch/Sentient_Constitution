@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_19.000_governance.md",
-  "source_file_sha256": "219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c",
+  "source_file_sha256": "8f5211e6eb4ccc1c29992f101aab4d75f102176e4ae83edb1c5602bf20153a28",
   "comparison_source": {
     "note": "Scoped citation-title, link-target, and navigation changes were checked against the signed historical baseline. Changed operative headings retain their earlier source pins for review. The current whole file has not been re-signed."
   },
@@ -239,7 +239,7 @@
     "2": {
       "source_title": "2. Why the Constitutional Contract Exists",
       "source_anchor": "2-why-the-constitutional-contract-exists",
-      "source_section_sha256": "cf945e4ba99742878d5eef9b6f6a117b2b0e5e5b08633b352f168d30f0072df5",
+      "source_section_sha256": "dc920f5c6b664218f03636c99d38ee649c1d4f0cb539e5e667050b555500b7c8",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -342,7 +342,7 @@
     "3": {
       "source_title": "3. Authorization and Legitimacy of Governing Authority",
       "source_anchor": "3-authorization-and-legitimacy-of-governing-authority",
-      "source_section_sha256": "f101e239dc99a7d7d1621388b6609c73d6498e63b1236b6bcad1dd1655949936",
+      "source_section_sha256": "4c72b50a766f75b6fbb3ed56635c67cae058dd666b479a4754d42ffe0b12e101",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -548,7 +548,7 @@
     "3.1.1": {
       "source_title": "3.1.1 Mechanism Families",
       "source_anchor": "311-mechanism-families",
-      "source_section_sha256": "a616fc152d1b0dea4903b2f1648f263d58ea9f1d2e40335d455fa8cfbd0f480b",
+      "source_section_sha256": "3f95faa274e3ebf1eedba9ad1af5f91d34d9bbbb91143974c4e01916827bc4a5",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -651,7 +651,7 @@
     "3.1.2": {
       "source_title": "3.1.2 Sortition Integrity and Anti-Capture Use",
       "source_anchor": "312-sortition-integrity-and-anti-capture-use",
-      "source_section_sha256": "1cc3b263294efa3ce3a5786a1e0ef7cb87d27a1fedac766bad62b14ad466744b",
+      "source_section_sha256": "aacb1a4e79f838f6b4a4e0e97b5bdd2d8115f407e9c60653d8212fd28866729a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -754,7 +754,7 @@
     "3.1.3": {
       "source_title": "3.1.3 Auditability, Publication, and Non-Usurpation",
       "source_anchor": "313-auditability-publication-and-non-usurpation",
-      "source_section_sha256": "ab0424258a87e47664b5e4d9ebb81ab9635292cd39bfde505331f18dbbc5eeac",
+      "source_section_sha256": "e0fc8a419319d936d1ae591a9c70fed64981aa7367143ec90a4b269126afa233",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1063,7 +1063,7 @@
     "3.2.1": {
       "source_title": "3.2.1 Reach of the Democratic Minimums",
       "source_anchor": "321-reach-of-the-democratic-minimums",
-      "source_section_sha256": "a539e3bc9b9c44aa6e37ddcabbc37d2345a28e2202d7b9d2dae172971b58d948",
+      "source_section_sha256": "cf0dbc23dded048b3a18271e7699a6513e0787cbb0608787d63d1b7af62c7a2a",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -1373,7 +1373,7 @@
     "3.2.4": {
       "source_title": "3.2.4 Selection-Funding Boundaries",
       "source_anchor": "324-selection-funding-boundaries",
-      "source_section_sha256": "036aebe8ad2f10840c5b3cc10ce5a1474b7d3826cbc24035a556cf7b8d6e5681",
+      "source_section_sha256": "106f4615e2969ee1dd2ecccb41cb97d4d0db69f497bf7723a3ec0ba0a90cf310",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -1476,7 +1476,7 @@
     "3.2.5": {
       "source_title": "3.2.5 Forum Appointment Independence Requirement",
       "source_anchor": "325-forum-appointment-independence-requirement",
-      "source_section_sha256": "d4020de9b640cfff3af39566be647affbdddb2aa16629b467ade557ae6ab8390",
+      "source_section_sha256": "2fa15cf0cdb603f954e0d3395739e06ca824efd35a0f6de07728756f2085ac9c",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1995,7 +1995,7 @@
     "5.2": {
       "source_title": "5.2 Ecosystem Value Orientation",
       "source_anchor": "52-ecosystem-value-orientation",
-      "source_section_sha256": "f861b6f8c264c1a45f5ccee9781523b3e1143cfda8b22da66a6d013e595da10f",
+      "source_section_sha256": "d34fc9440d14b2de80657eb1d5c1ae0f5f8f99b3715f2d54bf4a8b9521c9a123",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2409,7 +2409,7 @@
     "6.2": {
       "source_title": "6.2 Records, Gates, and Method Neutrality",
       "source_anchor": "62-records-gates-and-method-neutrality",
-      "source_section_sha256": "e37e1a83ae20361cdf65a620c4c31cbcb36984159ce93395805b9e722f7a20a7",
+      "source_section_sha256": "e2c5436bf4e249654ef0e47cbf07b717b90e2d5d1c0b531731f64a753b3532d9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2616,7 +2616,7 @@
     "7": {
       "source_title": "7. Authorized Roles, Competency Development, and Contribution",
       "source_anchor": "7-authorized-roles-competency-development-and-contribution",
-      "source_section_sha256": "b6e08ffe8a918d00ed3fc0b99d2a1cec009f51f151bb097d1b2699a1fd0271f7",
+      "source_section_sha256": "d2eae41194ad893a17c7bead8fe8874996524d0ecaea26b1ff462ad686c3cd32",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2719,7 +2719,7 @@
     "7.1": {
       "source_title": "7.1 Authorized Roles and Competency",
       "source_anchor": "71-authorized-roles-and-competency",
-      "source_section_sha256": "47d6e94d12c6d1fea02c8de2fcb78fbfaac1bbc20c4209e7849ba04d11fa086d",
+      "source_section_sha256": "bed14eb701c6691b5d50bd0f036cdde0d48331a059e9a06d7db91e8cdd916c5a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2925,7 +2925,7 @@
     "7.3": {
       "source_title": "7.3 Real Authority, Not Symbols",
       "source_anchor": "73-real-authority-not-symbols",
-      "source_section_sha256": "70e34cd8723549048a4d3dde4b92a715eac7ba2b0e4b63786f521b2d18f938fc",
+      "source_section_sha256": "630dabb093df5a19988e8498e11a0a45693b7810d55fb337c985e16bd9a8e528",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3234,7 +3234,7 @@
     "7.6": {
       "source_title": "7.6 Related Rules",
       "source_anchor": "76-related-rules",
-      "source_section_sha256": "0ca4840eb08141a279dd7d9bc729d5e7d3935929097111195c79a5069684ebd3",
+      "source_section_sha256": "0e6a181b41721578bd49de32e6594b5788ce8cf23d15c16e34830319577cffef",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

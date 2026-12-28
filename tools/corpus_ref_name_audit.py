@@ -41,7 +41,7 @@ _TOOLS = Path(__file__).resolve().parent
 if str(_TOOLS) not in sys.path:
     sys.path.insert(0, str(_TOOLS))
 
-from corpus_paths import binding_corpus_scope  # noqa: E402
+from corpus_paths import binding_corpus_scope, SYSTEMS_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, FORUM_DIR  # noqa: E402
 import audit_baseline  # noqa: E402
 from local_markdown_fragment_audit import github_slug  # noqa: E402
 from heading_anchor_href import ids_for_fragment  # noqa: E402
@@ -62,12 +62,7 @@ def is_exempt_line(line: str) -> bool:
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE = "CORPUS-REF-NAME-01"
-FAMILY_DIRS = (
-    "corpus_systems",
-    "corpus_institutions",
-    "corpus_joint_structure",
-    "corpus_forum",
-)
+FAMILY_DIRS = (SYSTEMS_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, FORUM_DIR)
 
 ID_PATTERN = r"(?:CS|CI|CJS|CF)-\d{1,2}\.\d{3}(?:\s+§\s*\d+(?:\.\d+)*)?"
 ID_RE = re.compile(rf"\b({ID_PATTERN})\b")

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - پایین‌دست: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - یادداشت میان‌پا: integrative with **Accountability** where contest and correction are implicated.
 - پایهٔ فصل یکم: فصل یکم §8.2, §3.3, §4, §12.1, §12.2 (see [قطب‌نمای فصل پنجم](../core_05__definitions_home.md#قطبنما-و-نقشه-تعریف-فصل-پنجم) map).
-- خوانده شود با: Apply [حسن نیت](../../../definitions/truth_and_publication.md#good-faith), [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [وابستگی](../../../core_05.040_band_continuity.md#dependency), [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [خطر](../../../core_05.040_band_continuity.md#risk), و Chapters Two through Four mechanics where materially implicated.
+- خوانده شود با: Apply [حسن نیت](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [وابستگی](../../../core_05.040_band_continuity.md#dependency), [شفافیت](transparency_and_audit.md#شفافیت), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [خطر](../../../core_05.040_band_continuity.md#risk), و Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -76,7 +76,7 @@ Where admission scope is met, this cluster is the home for honest representation
 <details>
 <summary><strong><span style="color: #2563eb;">ردگیری</span></strong></summary>
 
-- خوانده شود با: Apply [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [قید کامل بودن ارزیابی](transparency_and_audit.md#قید-کامل-بودن-ارزیابی), [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [تناسب](../../../definitions/harm_and_proportionality.md#proportionality), [مرزهای نظام](../../../core_05.040_band_continuity.md#system-boundaries), و Chapters Two through Four mechanics where materially implicated.
+- خوانده شود با: Apply [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [قید کامل بودن ارزیابی](transparency_and_audit.md#قید-کامل-بودن-ارزیابی), [شرایط خصمانه، مقیاس‌شده و بهره‌کشی‌شده](materiality_and_scrutiny.md#شرایط-خصمانه-مقیاسشده-و-بهرهکشیشده), [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [مرزهای نظام](../../../core_05.040_band_continuity.md#system-boundaries), و Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -138,9 +138,9 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - اعتبار;
     - مقیاس؛ یا
     - پیچیدگی.
-  - **سنجهٔ ثانویه:** [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [شفافیت](transparency_and_audit.md#شفافیت), و [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **سنجهٔ ثانویه:** [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), [شفافیت](transparency_and_audit.md#شفافیت), و [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **ارزیابی ثانویه:** هنگام بررسی پاسخ اولیه, also check [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), و [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [دقت پیش‌بینی‌پذیری](truth_and_publication.md#دقت-پیشبینیپذیری).
+    **ارزیابی ثانویه:** هنگام بررسی پاسخ اولیه, also check [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی), [قابلیت راستی‌آزمایی](transparency_and_audit.md#قابلیت-راستیآزمایی), و [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [دقت پیش‌بینی‌پذیری](truth_and_publication.md#دقت-پیشبینیپذیری).
   - **سنجهٔ سوم:** [واگرایی شاخص جانشین](materiality_and_scrutiny.md#واگرایی-شاخص-جانشین) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **ارزیابی سوم:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [واگرایی شاخص جانشین](materiality_and_scrutiny.md#واگرایی-شاخص-جانشین) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 
 - **چیست**
   - **در گستره:** استاندارد تحلیل معقول اندازه‌گرفته با اثر، پوشاندن:
-    - analysis depth that scales with [اثر مادی](materiality_and_scrutiny.md#مادی-impact), [خطر](../../../core_05.040_band_continuity.md#risk), و [وابستگی](../../../core_05.040_band_continuity.md#dependency) under [تناسب](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [اثر مادی](materiality_and_scrutiny.md#مادی-impact), [خطر](../../../core_05.040_band_continuity.md#risk), و [وابستگی](../../../core_05.040_band_continuity.md#dependency) under [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - مرزهای ارزیابی لازم، شامل:
       - تعامل‌ها;
       - وابستگی;
@@ -233,7 +233,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *به زبان ساده: حتی انتشار درست می‌تواند مقید شود وقتی به‌طور پیش‌بینی‌پذیر آسیب هدف‌گرفته، اجبار، هماهنگی زیان‌بار مقیاس بزرگ یا شکست آبشاری را ممکن می‌کند.*
 
 - **چیست**
-  - **در گستره:** Publication that goes out through channels that can broadly affect the shared information environment ([سپهر اطلاعات](../../../definitions/privacy_and_information.md#info-sphere)), cause [آسیب](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **در گستره:** Publication that goes out through channels that can broadly affect the shared information environment ([سپهر اطلاعات](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [آسیب](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **بیرون گستره:** گزارش درست معمولی بدون مسیر آسیب سیستمی یا هماهنگی زیان‌بار پیش‌بینی‌پذیر، یا اختلاف صدق معمولی زیر کف بی‌پروایی.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **چگونه اندازه بگیریم و ارزیابی کنیم**
@@ -243,12 +243,12 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - هماهنگی;
     - [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint);
     - بهره‌کشی از آسیب‌پذیری‌ها؛ و
-    - [سپهر اطلاعات](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [سپهر اطلاعات](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **چه باید برقرار بماند**
   - Even factually accurate publication is constrained where its primary or [به‌طور معقول پیش‌بینی‌پذیر](truth_and_publication.md#بهطور-معقول-پیشبینیپذیر) effect is to enable:
     - targeted [آسیب](../../../core_05.035_band_accountability.md#harm);
-    - [اجبار و دستکاری](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [اجبار و دستکاری](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - هماهنگی زیان‌بار مقیاس بزرگ;
     - [شکست آبشاری](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی).
@@ -266,7 +266,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *به زبان ساده: دادهٔ محدود را منتشر نکنید یا حالت‌های شناختی یا هیجانی درونی حمایت‌شدهٔ حس‌مند دیگر را افشا نکنید.*
 
 - **چیست**
-  - **در گستره:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [سپهر اطلاعات](../../../definitions/privacy_and_information.md#info-sphere).
+  - **در گستره:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [سپهر اطلاعات](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **بیرون گستره:** واقعیات عمومی معمولی، اطلاعات قانونی منتشرشده، یا انتشار محدود به‌دلیل آسیب سیستمی نه به‌دلیل افشای دادهٔ حمایت‌شده یا حالت درونی.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **چگونه اندازه بگیریم و ارزیابی کنیم**
@@ -288,7 +288,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *به زبان ساده: اگر چیزی را به‌عنوان واقعیت منتشر می‌کنید، دانسته دروغ نگویید — و دقت، عدم‌قطعیت، بافت یا حدود تفسیری مادی را بی‌پروا نادیده نگیرید.*
 
 - **چیست**
-  - **در گستره:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [سپهر اطلاعات](../../../definitions/privacy_and_information.md#info-sphere).
+  - **در گستره:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [سپهر اطلاعات](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **بیرون گستره:**
     - نظر، شرح یا هجو که به‌عنوان ادعای واقعیتی عرضه نشده؛ و
     - خطای حُسن‌نیت که نه کذب دانسته است نه بی‌اعتنایی بی‌پروا به دقت، عدم‌قطعیت، بافت یا حدود تفسیری مادی.
@@ -301,10 +301,10 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - عدم‌قطعیت;
     - بافت؛ یا
     حدود تفسیری مادی،
-    from good-faith observation and bounded interpretation, under [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی) and [حسن نیت](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی) and [حسن نیت](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **چه باید برقرار بماند**
-  - Good-faith publication of observations, evidence, و bounded interpretations is governed by فصل یازدهم **Articles IX**, **XIII**, و **XIV** as applicable and must satisfy this cluster jointly under [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی), [حسن نیت](../../../definitions/truth_and_publication.md#good-faith), و [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی).
+  - Good-faith publication of observations, evidence, و bounded interpretations is governed by فصل یازدهم **Articles IX**, **XIII**, و **XIV** as applicable and must satisfy this cluster jointly under [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی), [حسن نیت](../../../z_subcore_definitions/truth_and_publication.md#good-faith), و [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی).
   - **شکست اولیه:** انتشار کذب دانسته، یا انتشار با بی‌اعتنایی بی‌پروا به:
     - دقت;
     - عدم‌قطعیت;
@@ -407,5 +407,5 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - افشای گزینشی؛ یا
     - ارائهٔ گمراه‌کنندهٔ ساختاری —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, و uncertain.
-  - **شکست ثانویه:** jargon, stacked complexity, or procedural opacity used to defeat [قابلیت اعتراض](../../../definitions/accountability_and_redress.md#contestability) or [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) where materially relevant.
+  - **شکست ثانویه:** jargon, stacked complexity, or procedural opacity used to defeat [قابلیت اعتراض](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [قابلیت حسابرسی](transparency_and_audit.md#قابلیت-حسابرسی) where materially relevant.
   - **شکست سوم:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where فصل یکم forbids that substitution, or refusal of correction after [واگرایی شاخص جانشین](materiality_and_scrutiny.md#واگرایی-شاخص-جانشین) is reasonably observable.

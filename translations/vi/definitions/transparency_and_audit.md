@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - Khung hiến pháp: **Oversight** leg; **Flourishing** aim (primary); scales with [lợi hại vật chất](../core_00_preamble.md#material-stake) via [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination).
 - Cơ sở Chương Một: Chương Một §8.2, §4, §12.1, §12.2 (see [la bàn](../core_05__definitions_home.md#la-bàn-và-bản-đồ-định-nghĩa-chương-năm) map).
-- Đọc cùng: Apply [Trách nhiệm giải trình](apex_accountability_leg.md#accountability), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Công bằng thủ tục](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [Báo cáo được bảo vệ (Tố giác)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Rủi ro](../../../core_05.040_band_continuity.md#risk), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), và Chapters Two through Four mechanics where materially implicated.
+- Đọc cùng: Apply [Trách nhiệm giải trình](apex_accountability_leg.md#accountability), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Công bằng thủ tục](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [Báo cáo được bảo vệ (Tố giác)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Rủi ro](../../../core_05.040_band_continuity.md#risk), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), và Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -72,7 +72,7 @@ Xem **Viện chung và thỏa**.
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
 - Thành phần cụm: [Def.O1 Minh bạch, khả năng kiểm toán, và xác minh](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- Đọc cùng: [Tứ diện Hiến pháp](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [Trách nhiệm giải trình](apex_accountability_leg.md#accountability), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Bảo toàn bằng chứng](transparency_and_audit.md#bảo-toàn-bằng-chứng), và [Ràng buộc đầy đủ đánh giá](transparency_and_audit.md#ràng-buộc-đầy-đủ-đánh-giá).
+- Đọc cùng: [Tứ diện Hiến pháp](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [Trách nhiệm giải trình](apex_accountability_leg.md#accountability), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Bảo toàn bằng chứng](transparency_and_audit.md#bảo-toàn-bằng-chứng), và [Ràng buộc đầy đủ đánh giá](transparency_and_audit.md#ràng-buộc-đầy-đủ-đánh-giá).
 - Đọc cùng: **Điều XVI** (*Audit, Transparency, và Independent Verification*); [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [core_02_definition_structure.md](../core_02_definition_structure.md) Chapters Two through Four.
 - Cửa quản trị (không vận hành): This definition is the property layer of the audit stack. Binding next-step statement: [Operative steward statement (Điều XVI)](../core_06_rights_part_c.md). Three-layer picture: [Điều XVI](../../../core_06.010_rights_part_c.md#audit-three-layers).
 
@@ -96,7 +96,7 @@ Xem **Viện chung và thỏa**.
 - **Cách đo và đánh giá**
   - **Thước sơ cấp:** [Gia đình đo lường Giám sát](apex_oversight_leg.md#oversight-measurement-family) — *Các hữu tri có thể thấy, xác minh, và dựa vào điều các hệ thống trình bày không?* Dùng ở đây để hỏi liệu outsiders can reconstruct and check what the system did across the material times, states, và contexts — including whether claimed compliance rests on real capability, not paper alone.
 
-    **Đánh giá sơ cấp:** It must work across relevant conditions and [Bên bị ảnh hưởng](../../../definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) and [Giám sát](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [Rủi ro](../../../core_05.040_band_continuity.md#risk), và constitutional misalignment across:
+    **Đánh giá sơ cấp:** It must work across relevant conditions and [Bên bị ảnh hưởng](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) and [Giám sát](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [Rủi ro](../../../core_05.040_band_continuity.md#risk), và constitutional misalignment across:
     - [Ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundaries);
     - trạng thái vận hành; và
     - [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác).
@@ -106,10 +106,10 @@ Xem **Viện chung và thỏa**.
       - kiểm soát giấy;
       - thực hành khẩn; hoặc
       - tuyên không quan sát được.
-  - **Thước thứ cấp:** [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Bảo toàn bằng chứng](transparency_and_audit.md#bảo-toàn-bằng-chứng), và [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
+  - **Thước thứ cấp:** [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Bảo toàn bằng chứng](transparency_and_audit.md#bảo-toàn-bằng-chứng), và [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
 
     **Đánh giá thứ cấp:** Khi kiểm câu trả lời sơ cấp:
-    - nơi quản trị dựa thước lặp tương đương, đường kiểm toán nên hỗ trợ rà biến thiên theo thời và theo dõi kích ngưỡng khi tuyên ([Chương Một §9.3 Institutional Development](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality)); and
+    - nơi quản trị dựa thước lặp tương đương, đường kiểm toán nên hỗ trợ rà biến thiên theo thời và theo dõi kích ngưỡng khi tuyên ([Chương Một §9.3 Institutional Development](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); and
     - confirm audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, và effects that matter — and is available for independent [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh) and [Giám sát](apex_oversight_leg.md#oversight-constitutional).
   - **Thước tam cấp:** [Lệch chỉ số thay thế](materiality_and_scrutiny.md#lệch-chỉ-số-thay-thế) — where sampling, metrics, or ceremonial review stands in for practical reconstruction.
 
@@ -141,7 +141,7 @@ Xem **Viện chung và thỏa**.
       - trạng thái;
       - ngữ cảnh; hoặc
       - [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác);
-    - supremacy or compliance claims while suppressing [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
+    - supremacy or compliance claims while suppressing [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
   - **Thất bại tam cấp:** audit sampling or "the metric looks fine" treated as decisive where [Lệch chỉ số thay thế](materiality_and_scrutiny.md#lệch-chỉ-số-thay-thế) is reasonably observable.
 
 ---
@@ -157,7 +157,7 @@ Xem **Viện chung và thỏa**.
 
 - Thành phần cụm: [Def.O1 Minh bạch, khả năng kiểm toán, và xác minh](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Hạ nguồn: Oversight measurement family (*evaluation coverage as constitutional measurement*); [Chương Bảy §3 Đánh giá chứng nhận toàn hệ thống](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*SAC whole-system evaluation*); [Chương Bảy Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record*); [CS-5 — Design, testing, verification, và deployment](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*testing, stress, và regression coverage*).
-- Đọc cùng: [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Điều lệ](../../../core_03.000_definitions_home.md#continuity-band), [Ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundaries), [Tính toàn vẹn ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundary-integrity), [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác), [Tạo hệ thống](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), và [Tạo doanh nghiệp](../../../definitions/collective_choice_and_association.md#business-creation-constitutional).
+- Đọc cùng: [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Điều lệ](../../../core_03.000_definitions_home.md#continuity-band), [Ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundaries), [Tính toàn vẹn ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundary-integrity), [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác), [Tạo hệ thống](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), và [Tạo doanh nghiệp](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional).
 
 </details>
 
@@ -215,7 +215,7 @@ Xem **Viện chung và thỏa**.
 
 - Hạ nguồn: Principles: [§3 Ràng buộc nguyên tắc không thương lượng: An toàn và Sự thật](../core_01_a_values_principles.md), [Chương Một §6](apex_oversight_leg.md), và [10.2.1 Preservation of Epistemic Integrity](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity), where materially relevant evidence must remain available for truth, safety, review, và correction.
 - Thành phần cụm: [Def.O1 Minh bạch, khả năng kiểm toán, và xác minh](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- Đọc cùng: [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Minh bạch](transparency_and_audit.md#minh-bạch), [Trách nhiệm giải trình](apex_accountability_leg.md#accountability), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Công bằng thủ tục](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [Báo cáo được bảo vệ (Tố giác)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), và [Khắc phục và sửa chữa](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
+- Đọc cùng: [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), [Minh bạch](transparency_and_audit.md#minh-bạch), [Trách nhiệm giải trình](apex_accountability_leg.md#accountability), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Công bằng thủ tục](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [Báo cáo được bảo vệ (Tố giác)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), và [Khắc phục và sửa chữa](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
 
 </details>
 
@@ -267,7 +267,7 @@ Xem **Viện chung và thỏa**.
 
 - Thành phần cụm: [Def.O1 Minh bạch, khả năng kiểm toán, và xác minh](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Hạ nguồn: **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Type O baseline for Class A/B/C systems*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*typing and O/E/G relationship*); [Chương Bảy §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*Data Types and Handling Evaluation*); [Chương Bảy Part B §6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*Certification record*); [Chương Bảy Part B §6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*Transparency, auditability, và contestability*).
-- Đọc cùng: [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Công bố rủi ro](transparency_and_audit.md#công-bố-rủi-ro), [Điều lệ](../../../core_03.000_definitions_home.md#continuity-band), [Ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundaries), [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Hồ sơ chứng nhận hệ thống](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [Hồ sơ phân loại hệ thống](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [Hồ sơ loại dữ liệu hệ thống](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [Quản trị chia tỷ lệ theo phân loại](materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại), và **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
+- Đọc cùng: [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Công bố rủi ro](transparency_and_audit.md#công-bố-rủi-ro), [Điều lệ](../../../core_03.000_definitions_home.md#continuity-band), [Ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundaries), [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [Hồ sơ chứng nhận hệ thống](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [Hồ sơ phân loại hệ thống](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [Hồ sơ loại dữ liệu hệ thống](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [Quản trị chia tỷ lệ theo phân loại](materiality_and_scrutiny.md#quản-trị-chia-tỷ-lệ-theo-phân-loại), và **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
 
 </details>
 
@@ -314,9 +314,9 @@ Xem **Viện chung và thỏa**.
     **Đánh giá sơ cấp:** Compare published disclosure to certified scope from [Điều lệ](../../../core_03.000_definitions_home.md#continuity-band), assigned class, và [Ranh giới hệ thống](../../../core_05.040_band_continuity.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)**, confirm:
     - a usable public view of the [Điều lệ](../../../core_03.000_definitions_home.md#continuity-band), [Hồ sơ phân loại hệ thống](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [Hồ sơ loại dữ liệu hệ thống](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), và [Hồ sơ chứng nhận hệ thống](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (or required contents) at public-baseline fidelity;
     - that purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, và constitutional compliance are each covered at baseline depth;
-    - that lawful substitutes still support meaningful accountability and [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability); and
+    - that lawful substitutes still support meaningful accountability and [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability); and
     - rằng sẵn có trực tuyến miễn phí đứng nơi hạ tầng công bố hợp pháp tồn tại.
-  - **Thước thứ cấp:** [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), và [Công bố rủi ro](transparency_and_audit.md#công-bố-rủi-ro) — co-measures that can defeat the floor even when some public artifacts exist.
+  - **Thước thứ cấp:** [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), và [Công bố rủi ro](transparency_and_audit.md#công-bố-rủi-ro) — co-measures that can defeat the floor even when some public artifacts exist.
 
     **Đánh giá thứ cấp:** Khi kiểm câu trả lời sơ cấp, look for:
     - tóm tắt mỏng;
@@ -349,7 +349,7 @@ Xem **Viện chung và thỏa**.
 
 - Thành phần cụm: [Def.O1 Minh bạch, khả năng kiểm toán, và xác minh](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Hạ nguồn: Oversight measurement family (*disclosure and assurance as constitutional measurement*); Principles: [Tứ diện Hiến pháp](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [4.1 Safety](../core_01_a_values_principles.md#4-safety-harm-constraint); [Chương Bảy §3.1 Systemic Scope and Risk Factors](../../../core_09.000_system_alignment_certification_evaluation.md#31-systemic-scope-and-risk-factors) (*SAC evaluation-and-disclosure bridge*); [Chương Bảy Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record — not a separate named risk-disclosure record*).
-- Đọc cùng: [Đánh giá rủi ro](../../../core_05.040_band_continuity.md#risk-evaluation), [Rủi ro](../../../core_05.040_band_continuity.md#risk), [Minh bạch](transparency_and_audit.md#minh-bạch), [Công bố sàn giám sát công cộng](transparency_and_audit.md#công-bố-sàn-giám-sát-công-cộng), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), và [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
+- Đọc cùng: [Đánh giá rủi ro](../../../core_05.040_band_continuity.md#risk-evaluation), [Rủi ro](../../../core_05.040_band_continuity.md#risk), [Minh bạch](transparency_and_audit.md#minh-bạch), [Công bố sàn giám sát công cộng](transparency_and_audit.md#công-bố-sàn-giám-sát-công-cộng), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), và [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 
 </details>
 
@@ -371,7 +371,7 @@ Xem **Viện chung và thỏa**.
   - **Thước sơ cấp:** [Gia đình đo lường Giám sát](apex_oversight_leg.md#oversight-measurement-family) — *Các hữu tri có thể thấy, xác minh, và dựa vào điều các hệ thống trình bày không?* Dùng ở đây để hỏi liệu evaluated systemic risk actually reaches the sentients who need it — not only whether an evaluation exists somewhere.
 
     **Đánh giá sơ cấp:** Ask whether disclosure is timely, decision-relevant, và sized to material stake under [Minh bạch](transparency_and_audit.md#minh-bạch). Read with [Đánh giá rủi ro](../../../core_05.040_band_continuity.md#risk-evaluation) — disclosure without evaluation, or evaluation without disclosure, both fail.
-  - **Thước thứ cấp:** [Đánh giá rủi ro](../../../core_05.040_band_continuity.md#risk-evaluation), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), và [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức) — other checks that can show disclosure failed even when some risk wording is on file.
+  - **Thước thứ cấp:** [Đánh giá rủi ro](../../../core_05.040_band_continuity.md#risk-evaluation), [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), và [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức) — other checks that can show disclosure failed even when some risk wording is on file.
 
     **Đánh giá thứ cấp:** Khi kiểm câu trả lời sơ cấp, look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from actually understanding it in time.
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@ Xem **Viện chung và thỏa**.
 
 - Thành phần cụm: [Def.O1 Minh bạch, khả năng kiểm toán, và xác minh](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Hạ nguồn: Principles: [Tứ diện Hiến pháp](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [§9 Quản trị có trách nhiệm và hiểu biết phân tán](../core_01_c_stewardship_capacity_principles.md), [10.2.1 Preservation of Epistemic Integrity](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity).
-- Đọc cùng: [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Công bố sàn giám sát công cộng](transparency_and_audit.md#công-bố-sàn-giám-sát-công-cộng), [Công bố rủi ro](transparency_and_audit.md#công-bố-rủi-ro), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), và **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
+- Đọc cùng: [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Công bố sàn giám sát công cộng](transparency_and_audit.md#công-bố-sàn-giám-sát-công-cộng), [Công bố rủi ro](transparency_and_audit.md#công-bố-rủi-ro), [Khả năng xác minh](transparency_and_audit.md#khả-năng-xác-minh), và **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
 
 </details>
 
@@ -405,7 +405,7 @@ Xem **Viện chung và thỏa**.
 - **Nó là gì**
   - **Trong phạm vi:** Giving affected sentients enough information about how a system behaves outwardly — its limits, uncertainties, và what depends on it — that they can understand what it does and what risks it creates. Legitimate safety and security limits still apply, consistent with [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức) and [6.2 Epistemic Disclosure Constraints](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints).
     - Nếu hệ thống, thể chế, quá trình diễn đàn, hoặc miền quản trị tương tự trọng có thể công bố trực tuyến hợp pháp, công bố minh bạch sàn phải miễn phí cho công ở mức truy cập hạng đòi — not behind a paywall or available only to insiders — wherever [Công bố sàn giám sát công cộng](transparency_and_audit.md#công-bố-sàn-giám-sát-công-cộng) applies.
-    - Nếu công bố vật liệu thô phá bảo vệ hợp pháp, chủ vẫn phải công bố thế công mạnh nhất hợp lý có thể trực tuyến, không moi trách nhiệm giải trình hoặc [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) — for example:
+    - Nếu công bố vật liệu thô phá bảo vệ hợp pháp, chủ vẫn phải công bố thế công mạnh nhất hợp lý có thể trực tuyến, không moi trách nhiệm giải trình hoặc [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — for example:
       - gộp;
       - hủy định danh;
       - công bố tóm tắt;
@@ -440,7 +440,7 @@ Xem **Viện chung và thỏa**.
   - **Thất bại sơ cấp:**
     - đổ dữ liệu, núi tài liệu, tường trả, hoặc truy cập chỉ-người trong không rõ liên quan quyết định thực về chức năng và rủi ro cho hữu tri bị ảnh hưởng; hoặc
     - material omissions or disclosures that foreseeably block informed participation or [Giám sát](apex_oversight_leg.md#oversight-constitutional) where required.
-  - **Thất bại thứ cấp:** safety- or security-framed limits that defeat materially required clarity without satisfying [Sự cần thiết](../../../definitions/harm_and_proportionality.md#necessity) and [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality).
+  - **Thất bại thứ cấp:** safety- or security-framed limits that defeat materially required clarity without satisfying [Sự cần thiết](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
   - **Thất bại tam cấp:** disclosure volume or formatting treated as decisive where [Lệch chỉ số thay thế](materiality_and_scrutiny.md#lệch-chỉ-số-thay-thế) is reasonably observable.
 
 ---
@@ -463,7 +463,7 @@ Xem **Viện chung và thỏa**.
 
 - Thành phần cụm: [Def.O1 Minh bạch, khả năng kiểm toán, và xác minh](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - Sàn chủ sở hữu: [Điều XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility) (*Verification Accessibility*) for practical verification access.
-- Đọc cùng: [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality), [Tính khả thi](../../../definitions/harm_and_proportionality.md#feasibility), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), và [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác).
+- Đọc cùng: [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Minh bạch](transparency_and_audit.md#minh-bạch), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [Tính khả thi](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), và [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác).
 
 </details>
 
@@ -474,9 +474,9 @@ Xem **Viện chung và thỏa**.
 - **Nó là gì**
   - **Trong phạm vi:** Whether system behavior, outputs, và effects can be externally detected, measured, và independently validated for [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán). Constitutive conditions:
     - khả năng phát hiện ngoài trước xác minh độc lập được tính;
-    - practical access ([Điều XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Tính khả thi](../../../definitions/harm_and_proportionality.md#feasibility));
+    - practical access ([Điều XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Tính khả thi](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - độc lập khỏi tự khẳng định vận hành;
-    - proportionate burden under [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality) and [Tác động vật chất](materiality_and_scrutiny.md#có-trọng-impact); and
+    - proportionate burden under [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [Tác động vật chất](materiality_and_scrutiny.md#có-trọng-impact); and
     - reliability under ordinary stress, misuse, và [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác).
   - **Ngoài phạm vi:**
     - chỉ đo xa nội hoặc dụng cụ hướng vận hành; hoặc
@@ -499,11 +499,11 @@ Xem **Viện chung và thỏa**.
   - **Thước thứ cấp:** [Gia đình đo lường Giám sát](apex_oversight_leg.md#oversight-measurement-family) — *Các hữu tri có thể thấy, xác minh, và dựa vào điều các hệ thống trình bày không?* Dùng ở đây để hỏi liệu observed behavior can be independently validated by reproducible methods in practice.
 
     **Đánh giá thứ cấp:** Xác nhận xác minh độc lập bằng phương pháp:
-    - affected and appropriately authorized parties can actually perform ([Điều XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Tính khả thi](../../../definitions/harm_and_proportionality.md#feasibility));
+    - affected and appropriately authorized parties can actually perform ([Điều XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [Tính khả thi](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - dựa bằng chứng phát hiện ngoài — không tuyên nội hoặc ý định suy;
-    - are sized to system impact under [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality) and [Tác động vật chất](materiality_and_scrutiny.md#có-trọng-impact); and
+    - are sized to system impact under [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [Tác động vật chất](materiality_and_scrutiny.md#có-trọng-impact); and
     - remain reliable under ordinary stress, misuse, và [Điều kiện đối kháng, chia tỷ lệ, và bị khai thác](materiality_and_scrutiny.md#điều-kiện-đối-kháng-chia-tỷ-lệ-và-bị-khai-thác).
-  - **Thước tam cấp:** [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Tác động vật chất](materiality_and_scrutiny.md#có-trọng-impact), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), và [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) — co-measures that can defeat verification even when methods are nominally documented.
+  - **Thước tam cấp:** [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Tác động vật chất](materiality_and_scrutiny.md#có-trọng-impact), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), và [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) — co-measures that can defeat verification even when methods are nominally documented.
 
     **Đánh giá tam cấp:** Khi kiểm câu trả lời sơ cấp và thứ cấp, phát hiện xác minh thất bại bất kỳ điều kiện cấu thành trên dù kênh tồn tại trên giấy.
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@ Xem **Viện chung và thỏa**.
 <a id="verifiability-c"></a>
 - **Điều phải đứng**
   - **Thất bại sơ cấp:**
-    - insufficient external detectability that defeats [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), or independent validation;
+    - insufficient external detectability that defeats [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), or independent validation;
     - unverifiable claims under [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Minh bạch](transparency_and_audit.md#minh-bạch), or [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp); or
     - tự khẳng định vận hành dùng làm chứng hành vi phát hiện ngoài, xác nhận độc lập.
   - **Thất bại thứ cấp:**
@@ -525,4 +525,4 @@ Xem **Viện chung và thỏa**.
     - xác minh gánh quá mức cho tác động thấp, hoặc tượng trưng cho tác động cao;
     - xác minh người rà độc lập đủ tư cách không tái tạo được với bằng chứng và truy cập bắt buộc; hoặc
     - verification that becomes unreliable under [Thấy trước được một cách hợp lý](truth_and_publication.md#thấy-trước-được-một-cách-hợp-lý) operating, degraded, scaled, or adversarial conditions.
-  - **Thất bại tam cấp:** a verification channel that exists on paper while [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.
+  - **Thất bại tam cấp:** a verification channel that exists on paper while [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.

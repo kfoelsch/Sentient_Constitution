@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-A**. Until 2026-11-20 most of its text was implementation text in the systems corpus: CS-8.305 (*System classification machinery*), CS-8.310 (*System Impact Classifications*), and CS-19.305 (*Critical System Stewardship*). §2 was added on 2026-11-20 and §1 on 2026-12-23, when §§3–9 were also regrouped. On 2026-12-24 the sections for each impact class were combined into §5, the duties moved to Subcore 8-G, and the steward sections moved to Subcore 9-A. On 2026-12-25 the small-business rule and the published domain map moved there too.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-A**. Until 2026-11-20 most of its text was implementation text in the systems corpus: CS-8.305 (*System classification machinery*), CS-8.310 (*System Impact Classifications*), and CS-19.305 (*Critical System Stewardship*). §2 was added on 2026-11-20 and §1 on 2026-12-23, when §§3–9 were also regrouped. On 2026-12-24 the sections for each impact class were combined into §5, the duties moved to Subcore 8-G, and the steward sections moved to Subcore 9-A. On 2026-12-25 the small-business rule and the published domain map moved there too.
 >
 > **Upstream:** [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the chapter this file is attached to.
-> **Downstream:** [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class); [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md) (classification governance, disclosure, and challenge); [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md) (steward obligations).
+> **Downstream:** [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class); [CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md) (classification governance, disclosure, and challenge); [CS-19.305](z_corpus_systems/cs_19.305_critical_system_stewardship.md) (steward obligations).
 
 </details>
 
@@ -28,10 +28,10 @@ Subcore 8-A is the constitutional owner of **system classification**:
 
 - Upstream: [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Read with:
-  - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); and
-  - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
+  - [Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk);
+  - [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency); and
+  - [CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
 
 </details>
 
@@ -45,8 +45,8 @@ Subcore 8-A is the constitutional owner of **system classification**:
 
 - [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Subcore 8-B — System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) apply system classification to certification and review.
 - [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) owns the canonical definitions of *Risk*, *Material Impact*, and *Dependency*; this Subcore owns how systems are classified using those meanings.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) owns the procedures for recording, disclosing, auditing, and challenging a classification. §9 (*Light Classification Challenge Procedure*) sets how a challenge about [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) runs on that route.
-- [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical system stewardship*) owns steward obligations. [Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) decides who is a steward.
+- [CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) owns the procedures for recording, disclosing, auditing, and challenging a classification. §9 (*Light Classification Challenge Procedure*) sets how a challenge about [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) runs on that route.
+- [CS-19.305](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical system stewardship*) owns steward obligations. [Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) decides who is a steward.
 
 **Subcore scope:** This Subcore covers:
 
@@ -83,8 +83,8 @@ If every system carried the full weight of every duty, small and private systems
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): the heaviest duties fall where failure would do the most harm;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): the system class sets how closely a system is reviewed;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): the heaviest duties fall where failure would do the most harm;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): the system class sets how closely a system is reviewed;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients get the most protection where they depend most;
     - [Continuity](core_00.000_preamble.md#continuity): critical shared systems get the strongest care;
@@ -103,10 +103,10 @@ If every system carried the full weight of every duty, small and private systems
 
 - Upstream: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Read with:
-  - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); and
-  - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk);
+  - [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact); and
+  - [Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 
@@ -209,13 +209,13 @@ Risk assessment must include the following where they materially alter risk, imp
   - **What follows from a system class:** [§7 Duties for Each System Class](#7-duties-for-each-system-class); [§8 Reclassification](#8-reclassification).
 - **Read with:**
   - **Definitions:**
-    - [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality); [Classification-Scaled Governance](z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **Implementation terms:**
-      - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [Systemic](definitions/capture_and_resistance.md#defc-s103-systemic); [Systemic Materiality](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk);
+      - [Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [Systemic](z_subcore_definitions/capture_and_resistance.md#defc-s103-systemic); [Systemic Materiality](z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [System Classification Record](z_subcore_definitions/system_certification.md#defc-s83-system-classification-record).
   - **Related sections:**
     - [Chapter Sixteen §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*forum materiality tiers A/B/C/L/P — alphabet mirror only*).
     - [Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS follows impact class and Dep-A / Dep-B; Class C gated).
@@ -234,7 +234,7 @@ This section takes the risk, impact, and dependency assessed under [§3 How to C
    - **survival-critical** systems
    - **foundational** infrastructure
    - **large-scale** sentient wellbeing
-4. **Where it is uncertain:** govern at the highest plausible system class until it is resolved ([CS-8.305 §1.2 Classification and Existential Risk](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk)).
+4. **Where it is uncertain:** govern at the highest plausible system class until it is resolved ([CS-8.305 §1.2 Classification and Existential Risk](z_corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk)).
 
 #### 4.1 Risk Line
 
@@ -250,7 +250,7 @@ A System's system class is at least the system class its **yearly LEQU at risk**
 
 **Environmental stress:** many sources, each of them small, can together wear down the living systems that sentients depend on. Greenhouse gases are one part of that combined load ([Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*)). For environmental stress, and for any other danger that builds up from many sources:
 
-- **What counts:** a System counts its [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share), or its matching part of another such danger, under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress). That figure is added to the System's other yearly LEQU at risk, and the total sets its place on the bands above.
+- **What counts:** a System counts its [Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share), or its matching part of another such danger, under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress). That figure is added to the System's other yearly LEQU at risk, and the total sets its place on the bands above.
 - **Small and large sources:** a System whose total stays below the Class L band can remain Class P if no other test puts it higher. A System whose total reaches a higher band is at least that system class, up to Class A.
 - **When the existential-risk routes apply:** adding to environmental stress is not by itself a material contribution under the existential-risk routes of [§5 The System Class Tests](#5-the-system-class-tests). Those routes apply only where the System's own amount could by itself bring about the outcome or cross a tipping point.
 
@@ -264,16 +264,16 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
 
 | System class | Risk | Impact | Dependency |
 |--------------|------|--------|------------|
-| **Class A** | At least 25 LEQU per year, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that the system could bring about by itself or that nothing independent of it could stop in time | Failure directly causes loss of survival conditions (counts only together with the dependency test) | No viable substitute within survival-relevant timeframes (counts only together with the impact test) |
-| **Class B** | At least 5 LEQU per year, or a material contribution to credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that also needs another independent failure and that an independent safeguard can stop in time | Failure stops dependents' core function, but does not by itself cause immediate loss of survival conditions (counts only together with the dependency test) | Required for dependents to function normally, though substitution is still possible within survival-relevant timeframes (counts only together with the impact test) |
-| **Class C** | At least 1 LEQU per year, or capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) | Materially shapes coordination across populations or institutions, or has material effects that reach many communities | Broad, durable, hard-to-replace reliance across larger populations, organizations, or systems |
+| **Class A** | At least 25 LEQU per year, or credible [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that the system could bring about by itself or that nothing independent of it could stop in time | Failure directly causes loss of survival conditions (counts only together with the dependency test) | No viable substitute within survival-relevant timeframes (counts only together with the impact test) |
+| **Class B** | At least 5 LEQU per year, or a material contribution to credible [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that also needs another independent failure and that an independent safeguard can stop in time | Failure stops dependents' core function, but does not by itself cause immediate loss of survival conditions (counts only together with the dependency test) | Required for dependents to function normally, though substitution is still possible within survival-relevant timeframes (counts only together with the impact test) |
+| **Class C** | At least 1 LEQU per year, or capacity for cross-domain [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) | Materially shapes coordination across populations or institutions, or has material effects that reach many communities | Broad, durable, hard-to-replace reliance across larger populations, organizations, or systems |
 | **Class L** | At least 1/5 LEQU per year | Material effects beyond a private unit, but local and containable | Meaningful outside reliance, but limited and replaceable |
-| **Class P** (all three must hold) | Below 1/5 LEQU per year | Effects stay private, or below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | No meaningful outside reliance |
+| **Class P** (all three must hold) | Below 1/5 LEQU per year | Effects stay private, or below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) | No meaningful outside reliance |
 
 <a id="cs-local-systemic-classification-language"></a>
-**Local “systemic” (classification posture):** In this impact-class catalog, **“systemic”** denotes capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) across dependents — not merely large-scale or widespread impact. That posture language is **distinct from** two other things:
+**Local “systemic” (classification posture):** In this impact-class catalog, **“systemic”** denotes capacity for cross-domain [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) across dependents — not merely large-scale or widespread impact. That posture language is **distinct from** two other things:
 
-- Continuity [Systemic](definitions/capture_and_resistance.md#defc-s103-systemic) and [Systemic Materiality](definitions/capture_and_resistance.md#defc-s104-systemic-materiality), which carry interaction and amplification meanings;
+- Continuity [Systemic](z_subcore_definitions/capture_and_resistance.md#defc-s103-systemic) and [Systemic Materiality](z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality), which carry interaction and amplification meanings;
 - the **Tier A/B/C/L/P** dispute windows in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), which mirror the alphabet only.
 
 ### 5. The System Class Tests
@@ -285,11 +285,11 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
   - [§3](#3-how-to-classify-a-system) (*How to Classify a System*).
   - [§6](#6-dependency-types-dep-ap) (*Dependency types* — often coincide with the system class).
   - [§3.3 Survival Timeframes](#33-survival-timeframes), [Subcore 8-G §9.1 Failure and Resilience](subcore_08.070_duties_by_system_class.md#91-failure-and-resilience), and [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity).
-  - [CS-8.305 §7](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
+  - [CS-8.305 §7](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge) (*Classification Governance, Disclosure, and Challenge*).
 - **Read with:**
   - **Implementation terms:**
     - **Comprehensibility and disclosure:**
-      - [CS-4.315](corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
+      - [CS-4.315](z_corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*); **Article XX** (*Comprehensibility and Complexity Stewardship*);
       - **CJS-3.120 §8** (*Participation: Comprehensibility and Cognitive Accessibility Terms*)–
       - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*),
     - **Verification (Class C):** **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
@@ -297,8 +297,8 @@ This table summarizes the tests by dimension. The full tests in [§5 The System 
       - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*),
       - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*),
       - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*).
-  - [CS-19.305 §11 Integrated Risk Governance (Class A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*material classification-record honesty*).
-  - [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 local “systemic”](#cs-local-systemic-classification-language).
+  - [CS-19.305 §11 Integrated Risk Governance (Class A/B)](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*material classification-record honesty*).
+  - [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 local “systemic”](#cs-local-systemic-classification-language).
 
 </details>
 
@@ -316,11 +316,11 @@ This section only decides which system class fits. These later tables say what c
 
 *In plain terms: if this system fails within survival-relevant time and there is no real substitute, sentients lose survival conditions — treat it as foundational infrastructure with maximal, non-negotiable duties. The same goes for a system that could bring about an existential disaster by itself, or that is the last thing standing in the way of one.*
 
-Class A systems typically have impacts at societal, environmental, or planetary scale, and failures that spread without viable containment, including as [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure). A system can also be Class A by its risk alone, such as a very large manufacturer whose yearly LEQU at risk reaches the Class A band, even if no one depends on it.
+Class A systems typically have impacts at societal, environmental, or planetary scale, and failures that spread without viable containment, including as [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure). A system can also be Class A by its risk alone, such as a very large manufacturer whose yearly LEQU at risk reaches the Class A band, even if no one depends on it.
 
 **Class A — threshold** (any one route is enough)
 - **Risk route:** the yearly LEQU at risk reaches the Class A band of the [§4.1 Risk Line](#41-risk-line)
-- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met, and either of these is true (for environmental stress, see [§4.1 Risk Line](#41-risk-line)):
+- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk), including low-probability, high-impact scenarios with irreversible consequences, regardless of baseline characteristics and whether or not the survival route is met, and either of these is true (for environmental stress, see [§4.1 Risk Line](#41-risk-line)):
   - **It could be the cause:** its own failure, misuse, or ordinary operation, together with any failures that would follow from it, could bring about the outcome without another independent failure
   - **Nothing else would stop it:** no safeguard independent of the system and its Operating Party has been shown able to stop the outcome before the harm becomes irreversible
 - **Survival route** (both must hold):
@@ -354,7 +354,7 @@ Class B systems are typically infrastructure, control or routing, or access-gate
 A system reaches at least Class B by any one of the following three routes:
 
 - **Risk route:** the yearly LEQU at risk reaches the Class B band of the [§4.1 Risk Line](#41-risk-line)
-- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), however unlikely the outcome is (for environmental stress, see [§4.1 Risk Line](#41-risk-line)). It stays in Class B, and out of Class A, only while all of these hold for every such causal pathway:
+- **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk), however unlikely the outcome is (for environmental stress, see [§4.1 Risk Line](#41-risk-line)). It stays in Class B, and out of Class A, only while all of these hold for every such causal pathway:
   - **Another failure is needed:** the outcome also requires at least one failure that is independent of the system and would not follow from the system's own failure
   - **An independent safeguard can stop it:** a safeguard outside the control of the system's Operating Party has been shown able to stop the outcome before the harm becomes irreversible. If that safeguard is lost, or can no longer be shown to work, the system is Class A
   - **Assessed together:** both points still hold when systems under common control, or systems that could fail from the same cause, are assessed as one
@@ -382,8 +382,8 @@ Typical patterns of Class B systems cover their operational role and how failure
 
 A system falls into Class C or Class A instead of Class B under these conditions:
 
-- the risk result is below Class B, dependents can continue in degraded/alternative configurations, and the system does not materially contribute to credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
-- survival-critical path with no substitute, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets the existential-risk route of [§5.1 Class A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**
+- the risk result is below Class B, dependents can continue in degraded/alternative configurations, and the system does not materially contribute to credible [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
+- survival-critical path with no substitute, or credible [Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets the existential-risk route of [§5.1 Class A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**
 
 #### 5.3 Class C: Wide-Impact, Non-Critical Systems
 
@@ -399,7 +399,7 @@ In both patterns, society recovers from a failure without irreversible loss of c
 **Class C — threshold** (at least Class C by any one route)
 - **Risk routes** (either is enough):
   - **Yearly risk:** the yearly LEQU at risk reaches the Class C band of the [§4.1 Risk Line](#41-risk-line)
-  - **Systemic risk:** its distributed/coordinated use produces systemic [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
+  - **Systemic risk:** its distributed/coordinated use produces systemic [Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk) under the [§4 local “systemic”](#cs-local-systemic-classification-language) posture
 - **Coordination route:** it **materially shapes coordination outcomes** across populations or institutions (any geography)
 - **Reliance route:** larger populations, organizations, or systems depend on it in a way that is **broad, durable, and hard to replace**
 - **Wide-effects route** (both must hold):
@@ -410,7 +410,7 @@ How to apply each route:
 
 - **Risk routes:**
   - **Yearly risk:** the figure decides by itself, whatever the system makes or does
-  - **Systemic risk:** a system whose distributed or coordinated use gives it capacity for cross-domain [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is **at least Class C**, even where its failures would not stay contained. Apply the [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems) test to it before settling on Class C
+  - **Systemic risk:** a system whose distributed or coordinated use gives it capacity for cross-domain [Cascading Failure](z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) is **at least Class C**, even where its failures would not stay contained. Apply the [§5.2 Class B](#52-class-b-critical-high-dependency-systemically-significant-systems) test to it before settling on Class C
 - **Coordination route:** the system organizes, mediates, or shapes how others coordinate, exchange, or see information, beyond a **bounded, replaceable** context. Any of these counts:
   - affecting decision-making, visibility, or interaction patterns **at scale**
   - creating shared coordination norms, expectations, or dependencies **beyond** a bounded local context
@@ -439,8 +439,8 @@ A system reaches at least Class L by either the risk route or the external-effec
 
 - **Risk route:** the yearly LEQU at risk reaches the Class L band of the [§4.1 Risk Line](#41-risk-line)
 - **External-effects route** (all must hold):
-  - External effects extend beyond a single private unit (as [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit) defines it) and are material, meaning either:
-    - the Operating Party's own activity crosses a line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (for example, it may take [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that bind others); or
+  - External effects extend beyond a single private unit (as [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit) defines it) and are material, meaning either:
+    - the Operating Party's own activity crosses a line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (for example, it may take [Materially Binding Acts](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) that bind others); or
     - its effects are a material externalization of harm, risk, dependency, or constitutional burden. Ordinary community activity below every line stays Class P
   - Effects remain localized, bounded, non-systemic, and reasonably containable
   - No high-dependency reliance for large populations, critical functions, or foundational systems
@@ -451,7 +451,7 @@ A system reaches at least Class L by either the risk route or the external-effec
 Class L covers local, non-critical systems where participants retain real exit options:
 
 - **What it covers:**
-  - **operate beyond** a single sentient, household, or tightly bounded private unit with multiple participants, and are not ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - **operate beyond** a single sentient, household, or tightly bounded private unit with multiple participants, and are not ordinary community activity below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
   - generate external effects **limited** in scope, scale, severity, and cumulative impact
 - **What it is not:**
   - are **not operational prerequisites** for critical infrastructure, essential services, large-scale coordination, or societal stability
@@ -479,11 +479,11 @@ A system moves to Class C or higher, or remains Class P, under these conditions:
 - it materially shapes coordination beyond a bounded replaceable context, its material effects reach many communities, or larger populations, organizations, or systems depend on it in a way that is broad, durable, and hard to replace → **C** or higher
 - it gates access to critical infrastructure, essential services, or foundational systems, or its failure or misuse could materially disrupt them → **C** or higher. Connecting to them or using them is not enough by itself
 - it materially influences large-scale public coordination, governance processes, or access to essential resources → **C** or higher
-- the risk result is below Class L and effects either stay inside a private unit or reach others only as ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
+- the risk result is below Class L and effects either stay inside a private unit or reach others only as ordinary community activity below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → **P**
 
 #### 5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems
 
-*In plain terms: every Constitutional Constraint binds a Class P Operating Party, as it binds every system class. If effects stay inside a private unit with no meaningful outside reliance, the process around the constraints is mainly internal guidance — reclassify at least to Class L when externalization becomes real. A group whose ordinary giving, making, teaching, caring, hosting, and sharing stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) also stays Class P, and it must show that.*
+*In plain terms: every Constitutional Constraint binds a Class P Operating Party, as it binds every system class. If effects stay inside a private unit with no meaningful outside reliance, the process around the constraints is mainly internal guidance — reclassify at least to Class L when externalization becomes real. A group whose ordinary giving, making, teaching, caring, hosting, and sharing stays below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) also stays Class P, and it must show that.*
 
 Class P systems typically support personal use, experimentation, learning, creativity, or private coordination, with consequences borne mostly within the private unit.
 
@@ -494,8 +494,8 @@ A system stays in Class P only while both risk and external effects remain below
 
 - **Risk:** the yearly LEQU at risk stays below the Class L band of the [§4.1 Risk Line](#41-risk-line)
 - **External effects** (all must hold):
-  - External effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and create no material expectations, coordination, or reliance beyond the private unit
-  - Effects are substantially contained in a single sentient, household, or tightly bounded private unit, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (see [§5.6 Class P Ordinary Community Activity](#56-class-p-ordinary-community-activity))
+  - External effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and create no material expectations, coordination, or reliance beyond the private unit
+  - Effects are substantially contained in a single sentient, household, or tightly bounded private unit, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (see [§5.6 Class P Ordinary Community Activity](#56-class-p-ordinary-community-activity))
   - No material externalization of harm, risk, dependency, or constitutional burden
 
 <a id="552-typical-patterns-and-containment"></a>
@@ -514,12 +514,12 @@ Class P has two typical patterns, a private unit and ordinary community activity
       - use remains ordinary and non-disruptive
       - it introduces no nontrivial external risk/burden/dependency
       - it does not materially extend beyond private boundaries
-- **Ordinary community pattern:** a group that gives, makes, teaches, cares, hosts, or shares, where no one is required to accept what it gives, it gates no one's access to anything they need, and its activity stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (a quilting circle that gives quilts to newly arrived refugees)
+- **Ordinary community pattern:** a group that gives, makes, teaches, cares, hosts, or shares, where no one is required to accept what it gives, it gates no one's access to anything they need, and its activity stays below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (a quilting circle that gives quilts to newly arrived refugees)
 
 How far containment goes depends on the pattern:
 
 - **Private unit:** containment includes informational and behavioral dimensions, so that outputs, data, or effects do not indirectly propagate into broader systems
-- **Ordinary community activity:** activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is not held to that containment test
+- **Ordinary community activity:** activity below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is not held to that containment test
 
 <a id="553-not-class-p-when"></a>
 ##### 5.5.3 Not Class P When
@@ -535,13 +535,13 @@ A system leaves Class P whenever risk, externalized harm, or domain-material act
     - meaningful load, instability, or vulnerability placed on shared infrastructure, or nontrivial interaction with shared or critical infrastructure
     - a need for outside mitigation, governance, or response
     - outside sentients or systems that come to depend on it in a meaningful way
-- recurring/structured engagement, shared expectations, or measurable shared-infrastructure impact beyond the private unit that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → at least **L** (without such a crossing these are indicators that prompt a domain check)
-- its own activity is material in any domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the private unit (for example, it takes [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that others must follow or may rely on as settled) → at least **L**
+- recurring/structured engagement, shared expectations, or measurable shared-infrastructure impact beyond the private unit that is material in a domain of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → at least **L** (without such a crossing these are indicators that prompt a domain check)
+- its own activity is material in any domain of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the private unit (for example, it takes [Materially Binding Acts](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) that others must follow or may rely on as settled) → at least **L**
 
 <a id="554-domain-review-indicators-and-what-does-not-end-class-p"></a>
 ##### 5.5.4 Domain-Review Indicators and What Does Not End Class P
 
-These signs call for a domain check under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). They move the system to Class L only if the domain check finds a line crossed:
+These signs call for a domain check under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). They move the system to Class L only if the domain check finds a line crossed:
 
 - several independent participants from beyond a private unit
 - recurring or structured interaction among participants
@@ -552,11 +552,11 @@ The following do not end Class P by themselves:
 
 - **Sensitive information:** processing sensitive or high-value information, unless it brings material risk beyond the private unit, external impact, or external dependency.
 - **Private decisions:** a materially binding act taken wholly inside the private unit, such as a household assistant approving the household's own spending.
-- **Giving:** aid, goods, labor, or services that no one is required to accept. Giving is conduct, not a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), and it is judged under the other tests in this section.
+- **Giving:** aid, goods, labor, or services that no one is required to accept. Giving is conduct, not a [Materially Binding Act](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act), and it is judged under the other tests in this section.
 
 #### 5.6 Class P Ordinary Community Activity
 
-An ordinary community group stays Class P as long as what it does stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). That is true even if it has many members, meets often, and matters a great deal to those it helps. For example, a quilting circle that gives quilts to newly arrived refugees is Class P.
+An ordinary community group stays Class P as long as what it does stays below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). That is true even if it has many members, meets often, and matters a great deal to those it helps. For example, a quilting circle that gives quilts to newly arrived refugees is Class P.
 
 **Size is a reason to check, not an answer.** Having many members or meeting often is a reason to check whether the group has crossed one of those lines. It never decides the system class by itself.
 
@@ -572,7 +572,7 @@ An ordinary community group stays Class P as long as what it does stays below ev
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Read with: [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record).
+- Read with: [System Classification Record](z_subcore_definitions/system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -593,8 +593,8 @@ Every system gets one or more of these dependency types:
 Find and record the dependency type this way:
 
 - **Use the strongest reliance found:** look at normal, degraded, and adversarial conditions. Include reliance that runs through dependency chains, comes from systems acting together, or adds up across many systems.
-- **Record it beside the system class:** the [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) must state both. The letters often match, but one finding never stands in for the other. For example, a very large manufacturer can be Class A by its risk alone while its buyers rely on it only at Dep-L.
-- **Where it is used:** the dependency type helps decide who is a Critical System Steward ([Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) and whether a component may be held to lighter duties ([CS-8.305 §7 Classification Governance, Disclosure, and Challenge](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).
+- **Record it beside the system class:** the [System Classification Record](z_subcore_definitions/system_certification.md#defc-s83-system-classification-record) must state both. The letters often match, but one finding never stands in for the other. For example, a very large manufacturer can be Class A by its risk alone while its buyers rely on it only at Dep-L.
+- **Where it is used:** the dependency type helps decide who is a Critical System Steward ([Subcore 9-A §6 Classification as Steward](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) and whether a component may be held to lighter duties ([CS-8.305 §7 Classification Governance, Disclosure, and Challenge](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).
 
 <a id="7-duties-for-each-system-class"></a>
 ### 7. Duties for Each System Class
@@ -605,7 +605,7 @@ Find and record the dependency type this way:
 - Upstream: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Read with:
   - [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class); and
-  - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
+  - [CS-19.305](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
 
 </details>
 
@@ -626,7 +626,7 @@ Every system class has the same kinds of duties, and the system class decides ho
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Read with: [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
+- Read with: [CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
 
 </details>
 
@@ -636,9 +636,9 @@ Every system class has the same kinds of duties, and the system class decides ho
 
 Classification reassessment under this section must be:
 
-- **verified** on each materially impactful [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) or recertification cycle under **[Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** (*System Class Evaluation*) and recorded under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
+- **verified** on each materially impactful [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC) or recertification cycle under **[Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** (*System Class Evaluation*) and recorded under **[Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)**
 - **reopened** under **[Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers)** where a material reassess trigger fires, or where a prior system class is retained after underlying conditions no longer support it
-- **carried through to [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) (IAC)** where an Institution operates the reclassified System and the higher system class raises the Institution's class or triggers system-linked reopening under [Subcore 9-E New Material Authority and Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)
+- **carried through to [Institutional Alignment Certification](z_subcore_definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) (IAC)** where an Institution operates the reclassified System and the higher system class raises the Institution's class or triggers system-linked reopening under [Subcore 9-E New Material Authority and Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)
 
 #### 8.1 When to Reassess a System's Class
 
@@ -667,7 +667,7 @@ Expansion in scale, reliance, or cross-domain coupling also triggers reassessmen
 <a id="813-timing-and-non-compliance"></a>
 ##### 8.1.3 Timing and Non-Compliance
 
-[CS-8.305 §7.5 Update the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#75-update-the-system-classification-record) sets the timing for acting on these triggers, including:
+[CS-8.305 §7.5 Update the System Classification Record](z_corpus_systems/cs_08.305_system_classification_machinery.md#75-update-the-system-classification-record) sets the timing for acting on these triggers, including:
 
 - **Deadline:** reclassification inside the intake target of the matching tier
 - **Before deployment:** reassessment before the system is deployed, where feasible
@@ -678,7 +678,7 @@ Expansion in scale, reliance, or cross-domain coupling also triggers reassessmen
 
 *In plain terms: the higher the system class, the deeper the evaluation.*
 
-Systems must undergo **continuous or regularly scheduled** evaluation. It must be sufficient to detect material changes to the system's risk, impact, or dependency, including those listed in [§8.1 When to Reassess a System's Class](#81-when-to-reassess-a-systems-class), within timeframes appropriate to system class and risk profile. In [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC), whole-system evaluation under **[Subcore 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Whole-System Certification Evaluation*, *Evaluations Where Implicated*, and *Rights-Floor and Domain Evaluations*) is:
+Systems must undergo **continuous or regularly scheduled** evaluation. It must be sufficient to detect material changes to the system's risk, impact, or dependency, including those listed in [§8.1 When to Reassess a System's Class](#81-when-to-reassess-a-systems-class), within timeframes appropriate to system class and risk profile. In [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) (SAC), whole-system evaluation under **[Subcore 8-B §§4–6](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)** (*Whole-System Certification Evaluation*, *Evaluations Where Implicated*, and *Rights-Floor and Domain Evaluations*) is:
 
 - **mandatory at full depth** for **Class A**, **Class B**, and **Class C**
 - **mandatory but proportionate** for **Class L** (including a lighter default schedule and simplified records where permitted), and done before classification, governance, limitation, or compliance claims stand
@@ -704,12 +704,12 @@ A system moves up when it comes to meet the test of a higher system class. No se
 
 *In plain terms: anyone inside who sees the group cross a line should say so, and is protected when they do.*
 
-Anyone inside an Operating Party that is below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) who notices it crossing a line has a duty to report the crossing:
+Anyone inside an Operating Party that is below every line of [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) who notices it crossing a line has a duty to report the crossing:
 
 - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what they see, not to investigate or to prove it. The report names a specific crossing in a named domain.
 - **Where it goes:** the route in [§9 Light Classification Challenge Procedure](#9-light-classification-challenge-procedure). Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)).
-- **Protection:** the report is [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), so reporting in good faith is never a valid basis for adverse action. A report made to harass, or known to be false, is not made in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) and has no protection.
-- **Records kept** ([Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)): from the day the Operating Party receives a report, it preserves the official records the report names and may not alter, hide, or delete them.
+- **Protection:** the report is [Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), so reporting in good faith is never a valid basis for adverse action. A report made to harass, or known to be false, is not made in [Good Faith](z_subcore_definitions/truth_and_publication.md#defa-i4-good-faith) and has no protection.
+- **Records kept** ([Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)): from the day the Operating Party receives a report, it preserves the official records the report names and may not alter, hide, or delete them.
 - **A crossing is not a wrong:** crossing a line is not itself a violation. It starts the duties that attach to it. Hiding the crossing, or leaving those duties undone once it is known, is the failure.
 - **Suppression** ([Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)): suppressing, burying, or refusing to receive a report through an institution or enterprise triggers the Institutional Authority Standing Lock.
 - **Contribution:** a report made in good faith may be recognized as contribution under the Constitutional Alignment descriptor ([Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)). A report that turns out not to show a crossing is not a mark against the reporter.
@@ -717,7 +717,7 @@ Anyone inside an Operating Party that is below every line of [Domain-Specific Ma
   - **no risk to oneself:** the duty does not require anyone to act against their own safety or the Rights Floor;
   - **the vulnerable:** a sentient who is developing, dependent, or unable to leave safely may report and is protected, and is not held to the duty;
   - **judging silence:** silence is judged against what the sentient knew, what the sentient could safely do, and the sentient's power in the group. It is never a valid basis for punishing a sentient who was dependent or afraid; and
-  - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), which separate Class P from Class L. Moves between higher system classes stay with [§8.3 Moving to a Higher System Class](#83-moving-to-a-higher-system-class) and [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
+  - **which lines:** the duty reaches the lines in [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), which separate Class P from Class L. Moves between higher system classes stay with [§8.3 Moving to a Higher System Class](#83-moving-to-a-higher-system-class) and [CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*).
 - **The burden stays:** the duty does not move the burden. Once a crossing is named, the Operating Party shows it is below that line.
 
 <a id="9-light-classification-challenge-procedure"></a>
@@ -726,8 +726,8 @@ Anyone inside an Operating Party that is below every line of [Domain-Specific Ma
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
-- Read with: [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
+- Upstream: [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Read with: [CS-8.305 §7.4 Challenge the System Classification Record](z_corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>
 
@@ -740,9 +740,9 @@ The challenger names a specific crossing, and the Operating Party answers with i
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 Where a Challenge Goes
 
-A classification finding resting on [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is challenged on the route that already exists for it, adding no office, forum, or fee:
+A classification finding resting on [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is challenged on the route that already exists for it, adding no office, forum, or fee:
 
-- **For a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
+- **For a System:** [CS-8.305 §7.4 Challenge the System Classification Record](z_corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **For an Institution:**
   - [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers); and
   - [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
@@ -766,8 +766,8 @@ These rules keep each challenge clear, and keep the same question from being dec
 
 - **A challenge that names no crossing is returned, not decided:** the Operating Party asks the challenger to name one:
   - **not a ruling:** this is a completeness step, not a ruling on the merits. It uses none of the challenger's clocks, and the challenge can be filed again; and
-  - **at a forum:** such a filing goes to the family's routine intake class under [CF-15.415 §3 Published Intake Classes](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-3-published-intake-classes), and is not refused at intake.
-- **Related challenges are heard once:** challenges naming the same crossing against the same Operating Party, or against Operating Parties counted as one operation under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), are heard as one matter under [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+  - **at a forum:** such a filing goes to the family's routine intake class under [CF-15.415 §3 Published Intake Classes](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-3-published-intake-classes), and is not refused at intake.
+- **Related challenges are heard once:** challenges naming the same crossing against the same Operating Party, or against Operating Parties counted as one operation under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), are heard as one matter under [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
 - **A finding stands until something changes:** a finding on a named crossing holds until the Operating Party's activity changes materially or new evidence about the crossing is shown, as [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) describes. A repeat challenge with neither is answered by pointing to the finding.
 
 <a id="94-operation-continues-during-a-challenge"></a>
@@ -796,7 +796,7 @@ Forums plan capacity for challenges. Waves of classification challenges, such as
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-B System Alignment Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Read with: [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
+- Read with: [CS-19.305](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Critical System Stewardship*).
 
 </details>
 
@@ -820,7 +820,7 @@ Markets, payment rails, matchers, ranking engines, and other intermediaries stay
     - isolated work
   - **Other rules that apply:** classification does not replace these:
     - **rights and principles:** the Rights Floor in [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) protects every sentient involved;
-    - **market rules:** [**CI-4.240**](corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*) sets the institutional rules for these services; and
+    - **market rules:** [**CI-4.240**](z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (*Vulnerable personal services markets — general regulation and Article VII-E (Adult consensual commercial sexual services and sexual exploitation) interface*) sets the institutional rules for these services; and
     - **stewardship:** **CS-19.305 — Critical system stewardship** sets how demanding the steward's duties are
 - **Betting and event markets** (*contingent claims*)
   - **Systems covered:** those that pair up the two sides of a bet or a similar contract, pool the money put at stake, or pay out depending on how an outside event turns out, such as a game, an election, or a price

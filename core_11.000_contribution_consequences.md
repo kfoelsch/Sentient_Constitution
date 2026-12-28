@@ -15,7 +15,7 @@
 - Upstream: [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*inputs and decision order*); [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) contribution Standing Records (*Question 1*); [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measurement (*Question 2*).
 - This file: Question 3 contribution consequences: recency and currentness, and competency bars and clearances; and contribution benefits (§4), read with [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list).
 - Downstream: [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*violation consequences; a lock controls the gated pathway it attaches to*); [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect*).
-- Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): the Question 3 continuation of [CJS-14.105 §8 Riparian cooperative restoration](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement).
+- Worked examples (they add no rule): [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): the Question 3 continuation of [CJS-14.105 §8 Riparian cooperative restoration](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement).
 </details>
 
 <br>
@@ -67,8 +67,8 @@ Recognition alone is thin. Work that ends a shortage should also leave the one w
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Participation](definitions/apex_participation_leg.md#participation): sentients who contribute see that their good work counts;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): contribution is credited only when verified;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): sentients who contribute see that their good work counts;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): contribution is credited only when verified;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): good work is encouraged without letting it buy past harm;
     - [Continuity](core_00.000_preamble.md#continuity): rewarding verified contribution builds the shared systems everyone depends on;
@@ -171,7 +171,7 @@ Gated pathway outcomes after bars and clearances are stated under [§3 Final Sta
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (2.050 §19.1.1); [Chapter Two §3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) (2.000 §3.2); [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
-- Read with: [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list); [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office).
+- Read with: [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list); [Subcore 7-AM Public Essentials Supply Office](z_subcore_offices/subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office).
 
 </details>
 
@@ -196,10 +196,10 @@ Contribution benefits attach to work on these terms:
 
 Each needed-work list says which of these it offers for each entry, and always offers the first:
 
-1. **Fair pay:** money for the work, at a rate that meets [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation) and is published before the work starts. This includes care, repair, and upkeep of shared places that have often gone unpaid. A contributor may choose to volunteer, and is never asked to. <!-- structure-density: keep -->
+1. **Fair pay:** money for the work, at a rate that meets [Fair Compensation](z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) and is published before the work starts. This includes care, repair, and upkeep of shared places that have often gone unpaid. A contributor may choose to volunteer, and is never asked to. <!-- structure-density: keep -->
 2. **A gain share:** where the work saves or improves more than was asked, part of that gain under section 4.3.
 3. **Paid learning:** training for listed work is free, with living costs paid while it lasts. Work done under a sub-license counts toward the full license or clearance under [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
-4. **Help to start:** grants, tools, premises, or a lease of public land for those who will supply what is missing, and a fair chance at a first contract under [Subcore 7-R §5 Past-Performance Ledger and New-Entrant Fairness](subcore_07.180_public_contracting_office.md#5-past-performance-ledger-and-new-entrant-fairness).
+4. **Help to start:** grants, tools, premises, or a lease of public land for those who will supply what is missing, and a fair chance at a first contract under [Subcore 7-R §5 Past-Performance Ledger and New-Entrant Fairness](z_subcore_offices/subcore_07.180_public_contracting_office.md#5-past-performance-ledger-and-new-entrant-fairness).
 5. **Proof that travels:** a verified account of the work that the contributor holds, may show or withhold, and may use toward a competency bar under section 3.2.
 6. **Recognition:** thanks in the form the contributor prefers, or none if they prefer that, under [Chapter Two §3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration).
 
@@ -212,7 +212,7 @@ A gain share rewards work that leaves more behind than it was paid for, on these
   - **How large:** by default, the gain share is one-fifth of the verified gain. An adopter may set another figure, never above one-half, and publishes it before the work starts.
   - **Wider benefit, smaller fraction:** the gain share is a smaller fraction as more sentients benefit, but never so fast that the total reward shrinks as the benefit spreads, as in [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*). Where a fee under that Article already pays for the same gain, only the difference is paid.
 - **How it is paid and checked:**
-  - **Paid when it lasts:** by default, half is paid when the gain is verified. The other half is paid once the gain has lasted a full [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and is held until then as [Subcore 7-N §6 Deferred Rewards](subcore_07.140_public_compensation_office.md#6-deferred-rewards) holds deferred rewards. It is reduced if the gain fades.
+  - **Paid when it lasts:** by default, half is paid when the gain is verified. The other half is paid once the gain has lasted a full [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and is held until then as [Subcore 7-N §6 Deferred Rewards](z_subcore_offices/subcore_07.140_public_compensation_office.md#6-deferred-rewards) holds deferred rewards. It is reduced if the gain fades.
   - **Shared by all who made it:** a team agrees in advance how to divide the gain share, and those who did support, care, or upkeep work are counted.
   - **Measured by others:** neither the contributor nor the program that pays verifies the gain. Where it is measured in LEQU, [Subcore 10-D §3.2 Limits on Using LEQU](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) applies.
   - **Nothing for harm or hiding:** a gain made by cutting safety, pay, or supply, or by hiding a problem, earns nothing, under [Chapter Two §3.2.7 Anti-Reward for Anti-Constitutional Conduct](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct).
@@ -241,7 +241,7 @@ Each program that pays contribution benefits stays open to view:
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): the Question 3 continuation of [CJS-14.105 §8 Riparian cooperative restoration](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): the Question 3 continuation of [CJS-14.105 §8 Riparian cooperative restoration](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement).
 
 **Previous file:** [subcore_10.060_standing_integration.md](subcore_10.060_standing_integration.md)
 

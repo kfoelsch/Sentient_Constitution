@@ -2,7 +2,7 @@
   "_comment": "PENDING-TESTS-01. Files the custodian has marked as waiting for testing, and each form or template in them that still needs a test. A listed file carries the 'Testing status: waiting for testing' line in its placement block, and every '## <ID> §N' section of a listed file is listed here. When a form has been tested, set its status to 'tested' with the date and a pointer to the evidence; when every form in a file is tested, remove the file entry and the status line together. `make pending-tests-audit` reports each pending form in the audit report.",
   "files": [
     {
-      "file": "corpus_institutions/ci_07.205_public_policy_office_templates_forms.md",
+      "file": "z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md",
       "id": "CI-7.205",
       "marked": "2026-12-15",
       "decided_by": "custodian, asked in session",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "file": "corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md",
+      "file": "z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md",
       "id": "CI-7.210",
       "marked": "2026-12-15",
       "decided_by": "custodian, asked in session",

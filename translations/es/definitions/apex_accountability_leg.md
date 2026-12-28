@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_accountability_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_accountability_leg.md)
 
 <a id="accountability"></a>
 <a id="chapter-five-definitions-accountability-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Ubicación en el corpus (no operativo): estructura del archivo y reglas de lectura</span></strong></summary>
 
-> Este archivo es un **piloto de idioma de lectura** del [Capítulo Cinco, pata Rendición de cuentas de la Tétrada en inglés](../../../definitions/apex_accountability_leg.md). **No** es parte vinculante de la Constitución Senciente. **No** es una segunda constitución. **No** es una edición de envío. Está **fijado** a `SC-Corpus-2026.08.09`. Si esta traducción y el original en inglés parecen discrepar, gana el archivo numerado [`core_05_apex_accountability_leg.md`](../../../definitions/apex_accountability_leg.md). El orden de lectura y los metadatos de edición se mantienen en [README.md](../../../README.md). Método y glosario: [translations/es/README.md](../README.md).
+> Este archivo es un **piloto de idioma de lectura** del [Capítulo Cinco, pata Rendición de cuentas de la Tétrada en inglés](../../../z_subcore_definitions/apex_accountability_leg.md). **No** es parte vinculante de la Constitución Senciente. **No** es una segunda constitución. **No** es una edición de envío. Está **fijado** a `SC-Corpus-2026.08.09`. Si esta traducción y el original en inglés parecen discrepar, gana el archivo numerado [`core_05_apex_accountability_leg.md`](../../../z_subcore_definitions/apex_accountability_leg.md). El orden de lectura y los metadatos de edición se mantienen en [README.md](../../../README.md). Método y glosario: [translations/es/README.md](../README.md).
 >
 > **Anterior (este idioma):** [core_05__definitions_home.md](../core_05__definitions_home.md)
 >
@@ -25,7 +25,7 @@
 - Origen: [Brújula del Capítulo Cinco](../core_05__definitions_home.md#brújula-y-mapa-de-definiciones-del-capítulo-cinco); [Tétrada Constitucional](../core_00_preamble.md#constitutional-tetrad) (pata de rendición de cuentas; escalamiento por [enjuego material](../core_00_preamble.md#material-stake)); [Dos Finalidades Constitucionales](../core_00_preamble.md#two-constitutional-aims); finalidad primaria [Florecimiento](../core_00_preamble.md#flourishing).
 - Destino: Principios: [§10 Gobernanza bajo disciplina de administración responsable](../core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Capítulo Uno §11.6 Responsabilidad de sucesores y no elusión por estructura formal](../core_01_c_stewardship_capacity_principles.md); [Descomposición de la pata de la Tétrada](apex_accountability_leg.md#accountability-tetrad-leg-decomposition); definiciones hoja de la banda Rendición de cuentas en [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band).
 - Pata hermana de la Tétrada: [Actuación a tiempo](apex_timeliness_leg.md#timeliness-constitutional).
-- Leer con: la [agrupación Rendición de cuentas, Impugnabilidad, Adjudicación y resolución de disputas, Falla colectiva de rendición de cuentas y Fuerza mayor](../core_05__definitions_home.md#integrative-band), [Impugnabilidad](../../../definitions/accountability_and_redress.md#contestability), [Auditabilidad](../../../definitions/transparency_and_audit.md#auditability), [Acción atribuible](../../../definitions/accountability_and_redress.md#attributable-action), [Integridad de atribución](../../../definitions/accountability_and_redress.md#attribution-integrity), [Capítulo Uno §11.6](../core_01_c_stewardship_capacity_principles.md), [Capítulo Tres §2.1.1 Juegos de etiqueta formal y de representación](../core_03_definition_integrity.md#211-juegos-de-etiqueta-formal-y-de-representación), y [Capítulo Nueve §9.1](../../../core_11.000_standing_integration.md#91-remediation-capacity-and-funding) / [§9.4](../../../core_11.000_standing_integration.md#94-anti-evasion-and-look-through-authority).
+- Leer con: la [agrupación Rendición de cuentas, Impugnabilidad, Adjudicación y resolución de disputas, Falla colectiva de rendición de cuentas y Fuerza mayor](../core_05__definitions_home.md#integrative-band), [Impugnabilidad](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Auditabilidad](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [Acción atribuible](../../../z_subcore_definitions/accountability_and_redress.md#attributable-action), [Integridad de atribución](../../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity), [Capítulo Uno §11.6](../core_01_c_stewardship_capacity_principles.md), [Capítulo Tres §2.1.1 Juegos de etiqueta formal y de representación](../core_03_definition_integrity.md#211-juegos-de-etiqueta-formal-y-de-representación), y [Capítulo Nueve §9.1](../../../core_11.000_standing_integration.md#91-remediation-capacity-and-funding) / [§9.4](../../../core_11.000_standing_integration.md#94-anti-evasion-and-look-through-authority).
 
 </details>
 
@@ -36,8 +36,8 @@
 *En términos sencillos: haga que los actores respondan — la atribución, los registros y el recurso real tienen que funcionar, no solo ceremonias en el papel.*
 
 - O: Hacer que los actores respondan — la pata de la Tétrada que esta entrada nombra.
-  - **En alcance:** Las decisiones, fallas y conductas materiales pueden atribuirse a actores, roles o componentes de sistema identificables, de quienes se puede exigir respuesta mediante revisión, [reparación](../../../definitions/accountability_and_redress.md#redress-and-remediation) o corrección proporcional al impacto.
-  - **Depende de:** [Impugnabilidad](../../../definitions/accountability_and_redress.md#contestability), [Auditabilidad](../../../definitions/transparency_and_audit.md#auditability), [Acción atribuible](../../../definitions/accountability_and_redress.md#attributable-action), [Integridad de atribución](../../../definitions/accountability_and_redress.md#attribution-integrity) y [Reparación y remediación](../../../definitions/accountability_and_redress.md#redress-and-remediation) — las condiciones y canales que esta pata necesita para funcionar. El alcance detallado de cada término y las reglas de cómo medir viven en su propia definición; empiece por [Descomposición de la pata de la Tétrada](apex_accountability_leg.md#accountability-tetrad-leg-decomposition).
+  - **En alcance:** Las decisiones, fallas y conductas materiales pueden atribuirse a actores, roles o componentes de sistema identificables, de quienes se puede exigir respuesta mediante revisión, [reparación](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation) o corrección proporcional al impacto.
+  - **Depende de:** [Impugnabilidad](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Auditabilidad](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [Acción atribuible](../../../z_subcore_definitions/accountability_and_redress.md#attributable-action), [Integridad de atribución](../../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity) y [Reparación y remediación](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation) — las condiciones y canales que esta pata necesita para funcionar. El alcance detallado de cada término y las reglas de cómo medir viven en su propia definición; empiece por [Descomposición de la pata de la Tétrada](apex_accountability_leg.md#accountability-tetrad-leg-decomposition).
   - Fuera de alcance: los detalles de definición hoja, los niveles de medición y la mecánica de implementación que titularizan las entradas hoja y el CJS.
 <a id="accountability-m"></a>
 - M: Cómo saber si la exigibilidad es real en la práctica. Esta línea solo apunta a las medidas; las reglas de cómo medir están en cada definición enlazada. Mapa de temas: [Descomposición de la pata de la Tétrada](apex_accountability_leg.md#accountability-tetrad-leg-decomposition).
@@ -48,7 +48,7 @@
   - el daño material es inatribuible;
   - las vías de rendición de cuentas son no funcionales o ilusorias donde la rendición de cuentas se exige de forma material;
   - etiquetas o ceremonias que no cambian de hecho la conducta gobernada;
-  - la atribución existe en la forma mientras las partes afectadas carecen de [Impugnabilidad](../../../definitions/accountability_and_redress.md#contestability) funcional para invocar revisión, reparación o corrección;
+  - la atribución existe en la forma mientras las partes afectadas carecen de [Impugnabilidad](../../../z_subcore_definitions/accountability_and_redress.md#contestability) funcional para invocar revisión, reparación o corrección;
   - los deberes verificados se extinguen por concurso, reestructuración, transferencia de activos, disolución o un cambio comparable de estructura formal por sí solos; o
   - los arreglos de sucesor o de patrimonio dejan obligaciones materiales sin asignar o prácticamente inexigibles donde la transferencia o la satisfacción proporcionadas eran factibles.
 
@@ -73,7 +73,7 @@ Las definiciones hoja bajo esta pata heredan su alcance a menos que lo estrechen
 
 **Pata hermana de la Tétrada:** [Actuación a tiempo](apex_timeliness_leg.md#timeliness-constitutional).
 
-Los **términos independientes y semiindependientes** viven bajo [Rendición de cuentas: términos independientes](../../../definitions/truth_and_publication.md#accountability-independent-terms) y [Rendición de cuentas: términos semiindependientes](../../../definitions/markets_incentives_innovation.md#accountability-semi-independent-terms).
+Los **términos independientes y semiindependientes** viven bajo [Rendición de cuentas: términos independientes](../../../z_subcore_definitions/truth_and_publication.md#accountability-independent-terms) y [Rendición de cuentas: términos semiindependientes](../../../z_subcore_definitions/markets_incentives_innovation.md#accountability-semi-independent-terms).
 
 ---
 
@@ -95,23 +95,23 @@ Los **términos independientes y semiindependientes** viven bajo [Rendición de 
 
 *Hogar del Capítulo Cinco para la familia de medición Rendición de cuentas. El Preámbulo §2 conserva la pregunta de categoría en lenguaje sencillo en la tabla de panorama; la tabla de familia, el uso constitucional y el enrutamiento de definiciones viven aquí.*
 
-La *Materialidad* ([Determinación de materialidad](../../../definitions/materiality_and_scrutiny.md#materiality)) es Integrativa — no una categoría de medición separada; escala con qué fuerza se aplica esta familia bajo [enjuego material](../core_00_preamble.md#material-stake).
+La *Materialidad* ([Determinación de materialidad](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) es Integrativa — no una categoría de medición separada; escala con qué fuerza se aplica esta familia bajo [enjuego material](../core_00_preamble.md#material-stake).
 
 | Familia de medición | Pregunta llana | Uso constitucional principal |
 |---|---|---|
-| Alineación de incentivos e integridad de proxy | ¿Las recompensas y las métricas rastrean resultados constitucionales reales? | Detecta incentivos perversos, captura y [Divergencia de proxy](../../../definitions/materiality_and_scrutiny.md#proxy-divergence) |
+| Alineación de incentivos e integridad de proxy | ¿Las recompensas y las métricas rastrean resultados constitucionales reales? | Detecta incentivos perversos, captura y [Divergencia de proxy](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence) |
 | Estructura de mercado e impugnabilidad | ¿Pueden seguir siendo reales la entrada, la salida, la negociación y las alternativas? | Aplica disciplina anticoncentración y antidomino donde las pretensiones de capacidad dependen de mercados abiertos |
 
 Estas medidas preguntan si las estructuras de recompensa, el poder de mercado y la exigibilidad mantienen real en la práctica la pata de **rendición de cuentas** de la [Tétrada Constitucional](../core_00_preamble.md#constitutional-tetrad) — no meramente presente en el papel.
 
 Los niveles operativos de medición viven en los hogares de definición del Capítulo Cinco:
 
-- [Alineación de incentivos](../../../definitions/markets_incentives_innovation.md#incentive-alignment)
-- [Divergencia de proxy](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)
-- [Impugnabilidad](../../../definitions/accountability_and_redress.md#contestability)
+- [Alineación de incentivos](../../../z_subcore_definitions/markets_incentives_innovation.md#incentive-alignment)
+- [Divergencia de proxy](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)
+- [Impugnabilidad](../../../z_subcore_definitions/accountability_and_redress.md#contestability)
 - [Estructura de mercado](../../../core_05.035_band_accountability.md#market-structure)
 - [Umbral de concentración de mercado](../../../core_05.035_band_accountability.md#market-concentration-threshold)
-- [Denuncia protegida (alertadores)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)
+- [Denuncia protegida (alertadores)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)
 - [Rendición de cuentas](apex_accountability_leg.md#accountability) (rollup de cabeza de pata solo-enlace)
 
 
@@ -121,4 +121,4 @@ Los niveles operativos de medición viven en los hogares de definición del Cap�
 
 **Siguiente archivo (este idioma):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 
-**Original vinculante:** [core_05_apex_accountability_leg.md](../../../definitions/apex_accountability_leg.md)
+**Original vinculante:** [core_05_apex_accountability_leg.md](../../../z_subcore_definitions/apex_accountability_leg.md)

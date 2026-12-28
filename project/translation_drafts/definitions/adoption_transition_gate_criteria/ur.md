@@ -12,16 +12,16 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - بالائی حوالے: [آرٹیکل XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity); [آرٹیکل XXXIII-E](../../../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization).
 - اصل اختیار: قبولیت کی منتقلی کے دروازے کے معیار.
 - ساتھ پڑھیں:
-  - [قبولیت کی منتقلی کا دروازہ](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [آڈٹ پذیری](../../../../definitions/transparency_and_audit.md#defo11-auditability), [اعتراض پذیری](../../../../definitions/accountability_and_redress.md#defa-s17-contestability).
-  - [درجہ بندی کے مطابق حکمرانی](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [واپسی کی صلاحیت](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [قبولیت کی منتقلی کا دروازہ](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [آڈٹ پذیری](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [اعتراض پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - [درجہ بندی کے مطابق حکمرانی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [واپسی کی صلاحیت](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">عمل درآمد (غیر عملیاتی)</span></strong></summary>
 
-- [قبولیت کی منتقلی کا آئین اور منتقلی کی حکمرانی](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [قبولیت کی منتقلی کی حکمرانی اور ادارہ جاتی ارتقا](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+- [قبولیت کی منتقلی کا آئین اور منتقلی کی حکمرانی](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [قبولیت کی منتقلی کی حکمرانی اور ادارہ جاتی ارتقا](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
 
 </details>
 <br>
@@ -32,7 +32,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 - **یہ کیا ہے**
   - **دائرے میں:**
-    - **شامل ہے:** آگے بڑھنے یا دائرہ بڑھانے کی قابل پیمائش شرائط مرحلے سے پہلے شائع ہوں۔ {0} کھولنے سے پہلے تصدیق شدہ شواہد تکمیل دکھائیں۔ ہر معیار پیمائش، حد، ذمہ دار اور آزاد تصدیق کار بتاتا ہے۔ [قبولیت کی منتقلی کا دروازہ](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+    - **شامل ہے:** آگے بڑھنے یا دائرہ بڑھانے کی قابل پیمائش شرائط مرحلے سے پہلے شائع ہوں۔ {0} کھولنے سے پہلے تصدیق شدہ شواہد تکمیل دکھائیں۔ ہر معیار پیمائش، حد، ذمہ دار اور آزاد تصدیق کار بتاتا ہے۔ [قبولیت کی منتقلی کا دروازہ](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
     - **قاعدہ:** معیار اہمیت کے مطابق ہوں۔ اہم خدمات اور بقا کے لیے رسائی کا تسلسل، نگرانی، آڈٹ اور اعتراض کی تیاری، واپسی اور متبادل کی عمل پذیری، اور {1} کے تحت حقوق کی کم از کم سطح کے حصول اور نفاذ کی تیاری کے مراحل شامل ہوں۔
   - **دائرے سے باہر:**
     - ناقابل پیمائش اہداف یا خواہشات
@@ -42,11 +42,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-criteria-a"></a>
 
 - **پیمائش اور جائزہ**
-  - **بنیادی پیمانہ:** [نگرانی کی پیمائش کا خاندان](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **بنیادی پیمانہ:** [نگرانی کی پیمائش کا خاندان](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **بنیادی جائزہ:** عمل کے ریکارڈ میں مرحلے سے پہلے اشاعت، ہر معیار کی پیمائش، حد، ذمہ دار اور آزاد تصدیق کار، شواہد کی آزاد تصدیق، متاثرین کی قبولیت سے پہلے رائے اور بعد میں شواہد اور فیصلہ دیکھنے کی سہولت کی تصدیق کریں۔
 
-  - ثانوی پیمانہ: [آڈٹ پذیری](../../../../definitions/transparency_and_audit.md#defo11-auditability), [اعتراض پذیری](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [درجہ بندی کے مطابق حکمرانی](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+  - ثانوی پیمانہ: [آڈٹ پذیری](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [اعتراض پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [درجہ بندی کے مطابق حکمرانی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
     **ثانوی جائزہ:** بنیادی جائزے کے ساتھ دیکھیں کہ نظام کے درجے اور نئی ذمہ داریوں یا تبدیلیوں کی اہمیت کے لیے معیار کافی سخت ہیں، اور ہر چھوٹ کو آزاد منظوری اور وقت بند تلافی کنٹرول ملے ہیں۔
 
@@ -64,4 +64,4 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 ---
 
-[پچھلی فائل](../../../../definitions/timing_and_urgency.md) | [اگلی فائل](../../../../definitions/inter_adopter_relations.md)
+[پچھلی فائل](../../../../z_subcore_definitions/timing_and_urgency.md) | [اگلی فائل](../../../../z_subcore_definitions/inter_adopter_relations.md)

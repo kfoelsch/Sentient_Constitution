@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">کارپس میں مقام (غیرِ عملی): فائل کی ساخت اور پڑھنے کے قواعد</span></strong></summary>
 
-> یہ فائل [انگریزی باب پنجم، شگفتگی آئینی مقصد](../../../definitions/apex_flourishing_aim.md) کا **قارئین کی زبان کا پائلٹ** ہے۔ یہ شعوری آئین کا **پابند حصہ نہیں**۔ یہ **دوسرا آئین نہیں**۔ یہ **ارسال ایڈیشن نہیں**۔ یہ `SC-Corpus-2026.08.09` پر **پن** ہے۔ اگر یہ ترجمہ اور انگریزی اصل میں اختلاف نظر آئے تو نمبر والی [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md) جیتتی ہے۔ پڑھنے کا ترتیب اور ایڈیشن میٹاڈیٹا [README.md](../../../README.md) میں رہتے ہیں۔ طریقہ اور لغت: [translations/ur/README.md](../README.md)۔
+> یہ فائل [انگریزی باب پنجم، شگفتگی آئینی مقصد](../../../z_subcore_definitions/apex_flourishing_aim.md) کا **قارئین کی زبان کا پائلٹ** ہے۔ یہ شعوری آئین کا **پابند حصہ نہیں**۔ یہ **دوسرا آئین نہیں**۔ یہ **ارسال ایڈیشن نہیں**۔ یہ `SC-Corpus-2026.08.09` پر **پن** ہے۔ اگر یہ ترجمہ اور انگریزی اصل میں اختلاف نظر آئے تو نمبر والی [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md) جیتتی ہے۔ پڑھنے کا ترتیب اور ایڈیشن میٹاڈیٹا [README.md](../../../README.md) میں رہتے ہیں۔ طریقہ اور لغت: [translations/ur/README.md](../README.md)۔
 >
 > **پچھلا (اس زبان میں):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - بالائی: [باب پنجم قطب نما](../core_05__definitions_home.md#باب-پنجم-قطب-نما-اور-تعریف-کا-نقشہ)؛ [دو آئینی مقاصد](../core_00_preamble.md#two-constitutional-aims)؛ اصولی تہہ کی وضاحت [تمہید §1](../core_00_preamble.md#flourishing) پر۔
 - زیریں: اصول: [§2 بنیادی مقصد: بہبود](../core_01_a_values_principles.md)؛ [§3 ناقابلِ سمجھوتہ اصولی پابندیاں: حفاظت اور سچائی](../core_01_a_values_principles.md)؛ [§4 اعتماد](../core_01_a_values_principles.md)؛ [§11.1.5 آئینی نتیجہ دعووں کی ضبط](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline)؛ [آئینی مقصد کی تحلیل](apex_flourishing_aim.md#flourishing-aim-decomposition)؛ چوکڑی کی پٹی فائلیں جہاں **شگفتگی** [باب پنجم قطب نما](../core_05__definitions_home.md#باب-پنجم-قطب-نما-اور-تعریف-کا-نقشہ) کے مطابق بنیادی مقصد ہے۔
-- ساتھ پڑھیں: [بہبود](../../../core_05.040_band_continuity.md#wellbeing)، [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)، [سچائی (آئینی پابندی)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)، [اعتبار](../../../core_05.040_band_continuity.md#trustworthiness)، [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency)، [متبادل اشاروں کا انحراف](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)، [نظام پر قبضہ](../../../core_05.040_band_continuity.md#system-capture)، [استمرار (آئینی مقصد)](apex_continuity_aim.md#continuity-aim-constitutional) (جوڑا مقصد — کوئی ایک دوسرے کی قیمت پر نہیں پکڑی جا سکتی)، [آئینی چوکڑی](../core_00_preamble.md#constitutional-tetrad) [مادی داؤ](../core_00_preamble.md#material-stake) کے مطابق پیمانہ (اس مقصد کا جواز فریم — پانچواں جزو نہیں)، اور شگفتگی پیمائش خاندان۔
+- ساتھ پڑھیں: [بہبود](../../../core_05.040_band_continuity.md#wellbeing)، [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)، [سچائی (آئینی پابندی)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)، [اعتبار](../../../core_05.040_band_continuity.md#trustworthiness)، [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)، [متبادل اشاروں کا انحراف](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)، [نظام پر قبضہ](../../../core_05.040_band_continuity.md#system-capture)، [استمرار (آئینی مقصد)](apex_continuity_aim.md#continuity-aim-constitutional) (جوڑا مقصد — کوئی ایک دوسرے کی قیمت پر نہیں پکڑی جا سکتی)، [آئینی چوکڑی](../core_00_preamble.md#constitutional-tetrad) [مادی داؤ](../core_00_preamble.md#material-stake) کے مطابق پیمانہ (اس مقصد کا جواز فریم — پانچواں جزو نہیں)، اور شگفتگی پیمائش خاندان۔
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: شعوری بہبود کی حفاظت اور بہتری — وہ آئینی مقصد جو یہ اندراج نام لیتی ہے۔
   - **دائرے میں:** اس مقصد کے خلاف نظاموں کا جائزہ [آئینی مقصد کی تحلیل](apex_flourishing_aim.md#flourishing-aim-decomposition) میں گنے گئے شگفتگی کے تعمیراتی حصوں اور پیمائش خاندانوں سے۔
   - **منحصر ہے:** [تمہید §1](../core_00_preamble.md#flourishing) میں نامزد تعمیراتی حصے۔ ہر اصطلاح کا تفصیلی دائرہ اور کیسے ناپنے کے قواعد اس کی اپنی تعریف پر رہتے ہیں؛ [آئینی مقصد کی تحلیل](apex_flourishing_aim.md#flourishing-aim-decomposition) سے شروع کریں:
-    - [سچائی (آئینی پابندی)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)؛
+    - [سچائی (آئینی پابندی)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)؛
     - [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)؛
     - [اعتبار](../../../core_05.040_band_continuity.md#trustworthiness)؛ اور
-    - [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency)۔
+    - [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)۔
   - دائرے سے باہر: برگ تعریف کی تفصیلات، پیمائش درجے، اور عمل درآمد میکانکس جن کے مالک پٹی فائلیں اور CJS ہیں۔
 <a id="flourishing-constitutional-m"></a>
 - M: کیسے جاننا کہ شعوری بہبود حقیقتاً محفوظ اور بہتر ہے۔ یہ سطر صرف پیمانوں کی طرف اشارہ کرتی ہے؛ کیسے ناپنے کے قواعد ہر جڑی تعریف پر بیٹھتے ہیں۔
@@ -71,10 +71,10 @@
 
 **اجزائے ترکیبی** ([تمہید §1](../core_00_preamble.md#flourishing) میں نامزد) — تعریف گھر اور مشترکہ استدعا جھرمٹ:
 
-- **سچائی** — [سچائی (آئینی پابندی)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)؛ [Def.O2 *سچائی اور حقائق کی دیانت*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **سچائی** — [سچائی (آئینی پابندی)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)؛ [Def.O2 *سچائی اور حقائق کی دیانت*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **حفاظت** — [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)؛ [*لچک، حفاظت، الٹ پھیر، خود مرمت، زنجیری ناکامی، وجودی خطرہ، ماحولیاتی پیش شرائط، اور بہبود*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **اعتبار** — [اعتبار](../../../core_05.040_band_continuity.md#trustworthiness)؛ [Def.C4 *اعتماد اور اعتبار*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **بامعنی فاعلیت** — [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency)؛ [Def.P3 *خود ارادیت، بامعنی فاعلیت، اظہار، تعلیمی فاعلیت، اور ارادی دیانت*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **بامعنی فاعلیت** — [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)؛ [Def.P3 *خود ارادیت، بامعنی فاعلیت، اظہار، تعلیمی فاعلیت، اور ارادی دیانت*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **دیگر شگفتگی-بنیادی جھرمٹ** (داخلہ دائرے کے مطابق پکاریں؛ اوپر اجزائے ترکیبی گھروں کے طور پر فہرست نہیں):
 
@@ -82,10 +82,10 @@
 - [Def.P2 *متاثر فریقوں کی پابند پسند*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *اجتماعی نقصان کی سرحد، نقصان، اور ہراساں کرنا اور دھونس*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *فورم خاندان اور تنازعے کی راہ بندی*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *شفافیت، آڈٹ پذیری، اور تصدیق*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *شفافیت، آڈٹ پذیری، اور تصدیق*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *کیفیت کی حالت، شراکت، اور خلاف ورزی*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *رازداری (معلوماتی)*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *کارپس اور اختیار کا ڈھیر*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *کارپس اور اختیار کا ڈھیر*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@
 
 *سادہ الفاظ میں: یہ سوال پوچھتے ہیں کہ شعوری وجود حقیقتاً بہبود، حفاظت، اور فاعلیت میں قائم رہتے ہیں یا نہیں — متبادل اشاروں کی مصروفیت یا بہاؤ نہیں۔ یہ شگفتگی پیمائش خاندان کا باب پنجم گھر ہے؛ تمہید §2 سادہ زبان کا زمرہ سوال رکھتی ہے، اور خاندانی جدول اور تعریف کی راہ بندی یہاں رہتے ہیں۔*
 
-*مادیت* ([مادیت کا تعین](../../../definitions/materiality_and_scrutiny.md#materiality)) انضمامی ہے — الگ پیمائش زمرہ نہیں؛ وہ پیمانہ کرتی ہے کہ یہ خاندان [مادی داؤ](../core_00_preamble.md#material-stake) کے تحت کتنی مضبوطی سے لاگو ہوتا ہے۔
+*مادیت* ([مادیت کا تعین](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) انضمامی ہے — الگ پیمائش زمرہ نہیں؛ وہ پیمانہ کرتی ہے کہ یہ خاندان [مادی داؤ](../core_00_preamble.md#material-stake) کے تحت کتنی مضبوطی سے لاگو ہوتا ہے۔
 
 | ذیلی خاندان | سادہ سوال | بنیادی آئینی استعمال |
 |---|---|---|
@@ -122,4 +122,4 @@
 
 **اگلی فائل (اس زبان میں):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**پابند اصل:** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**پابند اصل:** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

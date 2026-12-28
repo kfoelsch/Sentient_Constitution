@@ -381,7 +381,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 시스템은 공동 구현 코퍼스의 더 상세한 운영 규칙도 준수하지 못한 것으로 판정될 수 있다. 해당 판정의 기본 프로필(문제 유형을 나타내는 표지, §5.5)과 적용 방법은 이 하위헌법이 아닌 공동 구현 코퍼스가 제시한다. CJS-3.105 운영 클러스터 라이브러리(oDef) 참조.
 
-[CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
+[CJS-3.105](../../../../z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
 
 <a id="55-finding-profiles"></a>
 #### 5.5 판정 프로필

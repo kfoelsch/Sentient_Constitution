@@ -16,5 +16,15 @@ class MigratedInventoryTests(unittest.TestCase):
         self.assertNotIn(("Def.O9", "es"), mapped)
 
 
+class EnglishSourcePathTests(unittest.TestCase):
+    def test_locale_definitions_map_to_the_english_folder(self):
+        import translation_audit
+
+        name = "standing.md"
+        source = translation_audit.english_source_path(Path("definitions") / name)
+        self.assertEqual(source.parent.name, translation_audit.DEFINITIONS_DIR)
+        self.assertTrue(source.is_file())
+
+
 if __name__ == "__main__":
     unittest.main()

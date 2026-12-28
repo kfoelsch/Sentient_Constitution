@@ -9,9 +9,9 @@ from pathlib import Path
 
 from corpus_ref_name_audit import Section, build_index, scan_line
 
-CS_FILE = "corpus_systems/cs_04.350_demo.md"
-CI_FILE = "corpus_institutions/ci_04.275_demo.md"
-CS_LINK = "../corpus_systems/cs_04.350_demo.md"
+CS_FILE = "z_corpus_systems/cs_04.350_demo.md"
+CI_FILE = "z_corpus_institutions/ci_04.275_demo.md"
+CS_LINK = "../z_corpus_systems/cs_04.350_demo.md"
 
 
 def make_index() -> dict[str, Section]:
@@ -41,14 +41,14 @@ class CorpusRefNameTests(unittest.TestCase):
         return [f.detail for f in scan_line(self.root, "core_06_demo.md", 1, line, self.index)]
 
     def test_flags_unnamed_link(self) -> None:
-        out = self.details("See [**CS-4.350 §3**](corpus_systems/cs_04.350_demo.md#cs-4350-3-gate).")
+        out = self.details("See [**CS-4.350 §3**](z_corpus_systems/cs_04.350_demo.md#cs-4350-3-gate).")
         self.assertEqual(len(out), 1)
         self.assertIn("no name", out[0])
 
     def test_accepts_gloss_after_link(self) -> None:
         self.assertEqual(
             self.details(
-                "See [**CS-4.350 §3**](corpus_systems/cs_04.350_demo.md#cs-4350-3-gate) "
+                "See [**CS-4.350 §3**](z_corpus_systems/cs_04.350_demo.md#cs-4350-3-gate) "
                 "(*Gate criteria and advancement rules*)."
             ),
             [],
@@ -58,7 +58,7 @@ class CorpusRefNameTests(unittest.TestCase):
         self.assertEqual(
             self.details(
                 "See [CS-4.350 §3 Gate criteria and advancement rules]"
-                "(corpus_systems/cs_04.350_demo.md#cs-4350-3-gate)."
+                "(z_corpus_systems/cs_04.350_demo.md#cs-4350-3-gate)."
             ),
             [],
         )
@@ -91,25 +91,25 @@ class CorpusRefNameTests(unittest.TestCase):
 
     def test_flags_missing_anchor(self) -> None:
         out = self.details(
-            "See [**CS-4.350 §3**](corpus_systems/cs_04.350_demo.md#nope) (*Gate criteria and advancement rules*)."
+            "See [**CS-4.350 §3**](z_corpus_systems/cs_04.350_demo.md#nope) (*Gate criteria and advancement rules*)."
         )
         self.assertIn("not an anchor", out[0])
 
     def test_flags_section_link_without_anchor(self) -> None:
         out = self.details(
-            "See [**CS-4.350 §3**](corpus_systems/cs_04.350_demo.md) (*Gate criteria and advancement rules*)."
+            "See [**CS-4.350 §3**](z_corpus_systems/cs_04.350_demo.md) (*Gate criteria and advancement rules*)."
         )
         self.assertIn("without its section anchor", out[0])
 
     def test_flags_wrong_file(self) -> None:
         out = self.details(
-            "See [**CS-4.350 §3**](corpus_institutions/ci_04.275_demo.md#cs-4350-3-gate) "
+            "See [**CS-4.350 §3**](z_corpus_institutions/ci_04.275_demo.md#cs-4350-3-gate) "
             "(*Gate criteria and advancement rules*)."
         )
         self.assertTrue(any("is defined in" in d for d in out))
 
     def test_flags_missing_target_file(self) -> None:
-        out = self.details("See [**CS-4.350**](corpus_systems/gone.md) (*Adoption Transition constitution and migration governance*).")
+        out = self.details("See [**CS-4.350**](z_corpus_systems/gone.md) (*Adoption Transition constitution and migration governance*).")
         self.assertTrue(any("does not exist" in d for d in out))
 
     def test_list_label_entry_is_exempt(self) -> None:
@@ -117,7 +117,7 @@ class CorpusRefNameTests(unittest.TestCase):
 
     def test_table_rows_are_out_of_scope(self) -> None:
         # SECTION-CITE-NAME-01 scans tables; this rule does not.
-        row = "| Row | [**CS-4.350 §3**](corpus_systems/cs_04.350_demo.md#cs-4350-3-gate) |"
+        row = "| Row | [**CS-4.350 §3**](z_corpus_systems/cs_04.350_demo.md#cs-4350-3-gate) |"
         self.assertEqual(self.details(row), [])
 
     def test_ignores_code_spans_and_headings(self) -> None:
@@ -125,19 +125,19 @@ class CorpusRefNameTests(unittest.TestCase):
         self.assertEqual(self.details("## CS-4.350 §3 Heading"), [])
 
     def test_index_reads_heading_after_anchor_and_part_headings(self) -> None:
-        d = self.root / "corpus_systems"
+        d = self.root / "z_corpus_systems"
         (d / "cs_08.305_a.md").write_text("# CS-8.305: Machinery\n\n## CS-8.305 §1 Purpose\n", encoding="utf-8")
         (d / "cs_08.310_b.md").write_text(
             "# CS-8.310: Impact\n\n## CS-8.310 §8 Impact classes\n<a id=\"cs-8310-8-late\"></a>\n",
             encoding="utf-8",
         )
         index = build_index(self.root)
-        self.assertEqual(index["CS-8.305"].files, {"corpus_systems/cs_08.305_a.md"})
-        self.assertEqual(index["CS-8.310"].files, {"corpus_systems/cs_08.310_b.md"})
+        self.assertEqual(index["CS-8.305"].files, {"z_corpus_systems/cs_08.305_a.md"})
+        self.assertEqual(index["CS-8.310"].files, {"z_corpus_systems/cs_08.310_b.md"})
         self.assertIn("cs-8310-8-late", index["CS-8.310 §8"].anchors)
 
     def test_index_registers_numbered_subsection_headings(self) -> None:
-        d = self.root / "corpus_systems"
+        d = self.root / "z_corpus_systems"
         (d / "cs_08.305_a.md").write_text(
             "# CS-8.305: Machinery\n\n## CS-8.305 §3 Factors\n\n#### 3.5 Reclassification requirement\n",
             encoding="utf-8",
@@ -147,7 +147,7 @@ class CorpusRefNameTests(unittest.TestCase):
         self.assertIn("35-reclassification-requirement", index["CS-8.305 §3.5"].anchors)
 
     def test_index_registers_bold_run_in_subsections_after_anchor(self) -> None:
-        d = self.root / "corpus_systems"
+        d = self.root / "z_corpus_systems"
         (d / "cs_04.305_a.md").write_text(
             "# CS-4.305: Types\n\n## CS-4.305 §5 Governance\n\n<a id=\"52-reclass\"></a>\n\n**5.2. Reclassification and lifecycle governance.**\n",
             encoding="utf-8",
@@ -160,7 +160,7 @@ class CorpusRefNameTests(unittest.TestCase):
         self.assertEqual(
             self.details(
                 "See [CS-4.355 §10 inspectable attributable action]"
-                "(corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action)."
+                "(z_corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action)."
             ),
             [],
         )
@@ -169,7 +169,7 @@ class CorpusRefNameTests(unittest.TestCase):
         self.assertEqual(
             self.details(
                 "See [CS-4.355 Part A §10 inspectable attributable action]"
-                "(corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action)."
+                "(z_corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action)."
             ),
             [],
         )
@@ -194,7 +194,7 @@ class CorpusRefNameTests(unittest.TestCase):
     def test_gloss_after_section_number_link_names_the_subsection(self) -> None:
         self.assertEqual(
             self.details(
-                "See [CS-4.355 §10](corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action) "
+                "See [CS-4.355 §10](z_corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action) "
                 "(*Inspectable attributable action*)."
             ),
             [],
@@ -206,30 +206,30 @@ class CorpusRefNameTests(unittest.TestCase):
     def test_named_subsection_link_by_fragment_is_accepted(self) -> None:
         (self.root / CS_FILE).write_text("# x\n\n### Gate lane map\n", encoding="utf-8")
         self.assertEqual(
-            self.details("See [CS-4.350 §3 Gate lane map](corpus_systems/cs_04.350_demo.md#gate-lane-map)."),
+            self.details("See [CS-4.350 §3 Gate lane map](z_corpus_systems/cs_04.350_demo.md#gate-lane-map)."),
             [],
         )
 
     def test_flags_subsection_name_that_disagrees_with_fragment(self) -> None:
         (self.root / CS_FILE).write_text("# x\n\n### Gate lane map\n", encoding="utf-8")
-        out = self.details("See [CS-4.350 §3 Something else](corpus_systems/cs_04.350_demo.md#gate-lane-map).")
+        out = self.details("See [CS-4.350 §3 Something else](z_corpus_systems/cs_04.350_demo.md#gate-lane-map).")
         self.assertTrue(out)
 
     def test_flags_unnamed_subsection_cite(self) -> None:
         out = self.details(
-            "See [CS-4.355 §10](corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action)."
+            "See [CS-4.355 §10](z_corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action)."
         )
         self.assertEqual(len(out), 1)
         self.assertIn("has no name", out[0])
 
     def test_flags_wrong_subsection_name(self) -> None:
         out = self.details(
-            "See [CS-4.355 §10 unrelated thing](corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action)."
+            "See [CS-4.355 §10 unrelated thing](z_corpus_systems/cs_04.350_demo.md#10-inspectable-attributable-action)."
         )
         self.assertIn("does not match heading title", out[0])
 
     def test_index_attaches_deep_body_anchors_to_section(self) -> None:
-        d = self.root / "corpus_systems"
+        d = self.root / "z_corpus_systems"
         (d / "cs_04_demo.md").write_text(
             "# CS-20.305: Demo\n\n## CS-20.305 §10 Competency\n\nBody.\n\nMore body.\n\n"
             "<a id=\"10-inspectable-attributable-action\"></a>\n\n**Inspectable.**\n\n"

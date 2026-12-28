@@ -63,6 +63,8 @@ finding, ``--advisory`` reports without failing.
 
 from __future__ import annotations
 
+from corpus_paths import ADOPTED_IMPLEMENTATION_SUBDIRS
+
 import argparse
 import re
 import sys
@@ -300,7 +302,7 @@ def scan_text(rel: str, text: str) -> list[Finding]:
 
 
 def in_scope(rel: str) -> bool:
-    return not rel.startswith("corpus_")
+    return not (rel.startswith("corpus_") or rel.startswith(tuple(f"{folder}/" for folder in ADOPTED_IMPLEMENTATION_SUBDIRS)))
 
 
 def main() -> int:

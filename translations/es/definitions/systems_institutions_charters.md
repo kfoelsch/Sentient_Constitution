@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/systems_institutions_charters.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/systems_institutions_charters.md)
 
 # Systems Institutions Charters
 

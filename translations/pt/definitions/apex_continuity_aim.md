@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Lugar no corpus (não operativo): estrutura do arquivo e regras de leitura</span></strong></summary>
 
-> Este arquivo é um **piloto de idioma de leitura** do [Capítulo Cinco, fim Continuidade em inglês](../../../definitions/apex_continuity_aim.md). **Não** é parte vinculante da Constituição Senciente. **Não** é uma segunda constituição. **Não** é uma edição de envio. Está **fixado** a `SC-Corpus-2026.08.09`. Se esta tradução e o original em inglês parecerem discordar, ganha o arquivo numerado [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md). A ordem de leitura e os metadados de edição ficam em [README.md](../../../README.md). Método e glossário: [translations/pt/README.md](../README.md).
+> Este arquivo é um **piloto de idioma de leitura** do [Capítulo Cinco, fim Continuidade em inglês](../../../z_subcore_definitions/apex_continuity_aim.md). **Não** é parte vinculante da Constituição Senciente. **Não** é uma segunda constituição. **Não** é uma edição de envio. Está **fixado** a `SC-Corpus-2026.08.09`. Se esta tradução e o original em inglês parecerem discordar, ganha o arquivo numerado [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md). A ordem de leitura e os metadados de edição ficam em [README.md](../../../README.md). Método e glossário: [translations/pt/README.md](../README.md).
 >
 > **Anterior (este idioma):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - Origem: [Bússola do Capítulo Cinco](../core_05__definitions_home.md#bússola-e-mapa-de-definições-do-capítulo-cinco); [Dois Fins Constitucionais](../core_00_preamble.md#two-constitutional-aims); fim em linguagem simples no [Preâmbulo §1](../core_00_preamble.md#continuity).
 - Destino: Princípios: [Capítulo Um §4.1 Resiliência e desenho de autorreparo](../core_01_a_values_principles.md#10-resilience-and-self-healing-design); [§12 Capacidade de sistemas compartilhados](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 Disciplina de pretensões de resultado constitucional](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Decomposição do Fim constitucional](apex_continuity_aim.md#continuity-aim-decomposition); grupos de temas de Continuidade em [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band).
-- Ler com: [Administração responsável](../../../core_05.040_band_continuity.md#stewardship), [Defeito de administração responsável](../../../core_05.040_band_continuity.md#stewardship-defect), [Integridade ecológica](../../../core_05.040_band_continuity.md#ecological-integrity), [Dependência](../../../core_05.040_band_continuity.md#dependency), [Divergência de indicadores substitutos](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Risco existencial](../../../core_05.040_band_continuity.md#existential-risk), [Falha em cascata](../../../core_05.040_band_continuity.md#cascading-failure), [Florescimento](apex_flourishing_aim.md#flourishing-constitutional) (o fim emparelhado — nenhum pode ser perseguido à custa do outro; perseguir ganhos de curto prazo que esvaziem a **participação**, a **supervisão**, a **prestação de contas** ou a **atuação em tempo** abaixo do que exige a [aposta material](../core_00_preamble.md#material-stake) incumpre a **Continuidade**, embora subam os resultados de curto prazo), [Tétrade Constitucional](../core_00_preamble.md#constitutional-tetrad) escalada à [aposta material](../core_00_preamble.md#material-stake) (como a Continuidade continua legítima — não um quinto bloco de construção), família de medição de Continuidade, e [diretório alfabético do Capítulo Cinco](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- Ler com: [Administração responsável](../../../core_05.040_band_continuity.md#stewardship), [Defeito de administração responsável](../../../core_05.040_band_continuity.md#stewardship-defect), [Integridade ecológica](../../../core_05.040_band_continuity.md#ecological-integrity), [Dependência](../../../core_05.040_band_continuity.md#dependency), [Divergência de indicadores substitutos](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Risco existencial](../../../core_05.040_band_continuity.md#existential-risk), [Falha em cascata](../../../core_05.040_band_continuity.md#cascading-failure), [Florescimento](apex_flourishing_aim.md#flourishing-constitutional) (o fim emparelhado — nenhum pode ser perseguido à custa do outro; perseguir ganhos de curto prazo que esvaziem a **participação**, a **supervisão**, a **prestação de contas** ou a **atuação em tempo** abaixo do que exige a [aposta material](../core_00_preamble.md#material-stake) incumpre a **Continuidade**, embora subam os resultados de curto prazo), [Tétrade Constitucional](../core_00_preamble.md#constitutional-tetrad) escalada à [aposta material](../core_00_preamble.md#material-stake) (como a Continuidade continua legítima — não um quinto bloco de construção), família de medição de Continuidade, e [diretório alfabético do Capítulo Cinco](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -56,7 +56,7 @@
   - **Falha primária:**
     - usar a **Continuidade** para adiar as correções para sempre;
     - tratar a «estabilidade» como conformidade quando descansa em despejo oculto de risco, dano irreversível ou deslocar cargas ecológicas sobre outros;
-    - usar a fala ordinária de «manter as luzes acesas» para bloquear a [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability) ou a [Resolução oportuna](../../../definitions/accountability_and_redress.md#timely-resolution); ou
+    - usar a fala ordinária de «manter as luzes acesas» para bloquear a [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability) ou a [Resolução oportuna](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution); ou
     - perseguir a **Continuidade** de um modo que derrote de forma material o [Florescimento](apex_flourishing_aim.md#flourishing-constitutional) sem permissão clara sob o [Capítulo Um §6](../core_01_b_interaction_interpretation.md).
 
 ---
@@ -118,7 +118,7 @@ As definições sob este fim herdam o seu âmbito a menos que o estreitem ou o a
 
 *Em termos simples: estas perguntas perguntam se os sencientes e os sistemas vivos dos quais dependem podem durar — de forma ecológica, confiável e através da falha. Este é o lar do Capítulo Cinco para a família de medição Continuidade; o Preâmbulo §2 conserva a pergunta de categoria em linguagem simples, e a tabela de família e o roteamento de definições vivem aqui.*
 
-A *Materialidade* ([Determinação de materialidade](../../../definitions/materiality_and_scrutiny.md#materiality)) é Integrativa — não uma categoria de medição separada. Escala com que força esta família se aplica sob [aposta material](../core_00_preamble.md#material-stake).
+A *Materialidade* ([Determinação de materialidade](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) é Integrativa — não uma categoria de medição separada. Escala com que força esta família se aplica sob [aposta material](../core_00_preamble.md#material-stake).
 
 | Subfamília | Pergunta simples | Uso constitucional principal |
 |---|---|---|
@@ -135,4 +135,4 @@ As regras detalhadas de como medir vivem em cada definição ligada.
 
 **Próximo arquivo (este idioma):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**Original vinculante:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**Original vinculante:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

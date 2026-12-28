@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - أسفل: المبادئ: [الديباجة §3.3 انضباط طبقات الحوكمة](../core_00_preamble.md#33-طبقات-الحوكمة)؛ [الفصل الأول §5 الحرية](../core_01_a_values_principles.md#7-freedom-bounded-agency).
 - أرضية المالك: [الفصل الثاني عشر: العقد الدستوري والشرعية والترخيص والإدارة المسؤولة](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)؛ [المادة X-C: المشاركة في الحوكمة واستحقاق التصويت](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - مكوّن العنقود: [*طبقة العقد الدستوري والاختيار الدستوري التأسيسي*](corpus_and_authority.md#طبقة-العقد-الدستوري)
-- يُقرأ مع: [الاختيار الدستوري التأسيسي](corpus_and_authority.md#الاختيار-الدستوري-التأسيسي)، [الاختيار الملزم للأطراف المتأثرة](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [المشاركة النظامية للأطراف المتأثرة](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)، [الحوكمة](../../../core_05.035_band_accountability.md#governance).
+- يُقرأ مع: [الاختيار الدستوري التأسيسي](corpus_and_authority.md#الاختيار-الدستوري-التأسيسي)، [الاختيار الملزم للأطراف المتأثرة](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [المشاركة النظامية للأطراف المتأثرة](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)، [الحوكمة](../../../core_05.035_band_accountability.md#governance).
 - طبقة: **طبقة العقد الدستوري (CCL)** — من يجوز له أن يحكم، وبأي آلية شرعية، وتحت أي شروط دائمة. متميزة عن **المشاركة النظامية للأطراف المتأثرة (SSP)**.
 
 </details>
@@ -39,7 +39,7 @@
     - المشاركة التشغيلية؛
     - استخدام النظام أو العلامة أو الحضور السوقي بما هي كذلك؛
     - الحوكمة العادية للنطاق بعد أن تكون البنى والإجراءات مرخَّصًا لها أصلًا؛ و
-    - [وزن الطرف المتأثر](../../../definitions/collective_choice_and_association.md#stakeholder-weight) العادي — إعطاء صوت أكبر لمن هم أكثر تأثرًا — مستخدمًا لتثبيت أصوات التأسيس أو إعادة الترخيص ([الديباجة §3.3 انضباط طبقات الحوكمة](../core_00_preamble.md#33-طبقات-الحوكمة)).
+    - [وزن الطرف المتأثر](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) العادي — إعطاء صوت أكبر لمن هم أكثر تأثرًا — مستخدمًا لتثبيت أصوات التأسيس أو إعادة الترخيص ([الديباجة §3.3 انضباط طبقات الحوكمة](../core_00_preamble.md#33-طبقات-الحوكمة)).
   - **الموطن التشغيلي:** يبيّن [الفصل الثاني عشر](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) القواعد الملزمة لترخيص هذه الطبقة وشرعيتها وإدارتها المسؤولة.
   - **أرضية الحقوق:** تبيّن [المادة X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*المشاركة في الحوكمة واستحقاق التصويت*) استحقاق المشاركة المتساوية الذي يجب ألا تضيّقه قواعد الفصل الثاني عشر تلك.
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **الإخفاق الأولي:**
     - معاملة استشارة الأطراف المتأثرة أو المشاركة التشغيلية أو استخدام النظام أو العلامة أو الحضور السوقي أو إجراءات الأطراف المتأثرة الموزونة بالأثر بديلًا عن الترخيص الدستوري الموثَّق؛
     - استخدام تصويت الأطراف المتأثرة الموزون بالأثر لتكوين سلطة الحكم أو إعادة هيكلتها على نحو دائم حيث يطلب [الاختيار الدستوري التأسيسي](corpus_and_authority.md#الاختيار-الدستوري-التأسيسي) أرضية المساواة السياسية؛ أو
-    - معاملة الترخيص الدستوري كأنّه يمحو واجبات مشاركة الأطراف المتأثرة والتمثيل و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability) أو [الإجراءات الواجبة](../../../definitions/accountability_and_redress.md#due-process-constitutional) داخل أنظمة سبق الترخيص لها أو نطاقات قرار محدودة ([الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة)).
+    - معاملة الترخيص الدستوري كأنّه يمحو واجبات مشاركة الأطراف المتأثرة والتمثيل و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability) أو [الإجراءات الواجبة](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) داخل أنظمة سبق الترخيص لها أو نطاقات قرار محدودة ([الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة)).
 
 ---
 
@@ -72,7 +72,7 @@
 - أسفل: المبادئ: [الفصل الأول §5 الحرية](../core_01_a_values_principles.md#7-freedom-bounded-agency)؛ [6. حل نزاعات الإجراءات](../core_05__definitions_home.md#integrative-band).
 - أرضية المالك: [الفصل الثاني عشر الفصل الأول §4.1](../../../core_14.000_governance.md#41-entitlement-and-eligibility) (*أرضية المساواة السياسية للاختيار الدستوري التأسيسي*؛ *أرضية الصوت السياسي الدائم*)؛ [المادة X-C: المشاركة في الحوكمة واستحقاق التصويت](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - مكوّن العنقود: [*طبقة العقد الدستوري والاختيار الدستوري التأسيسي*](corpus_and_authority.md#طبقة-العقد-الدستوري)
-- يُقرأ مع: [طبقة العقد الدستوري](corpus_and_authority.md#طبقة-العقد-الدستوري)، [حدود تمثيل الأطراف المتأثرة ووزنها (الاختيار الملزم للأطراف المتأثرة)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)، [الاختيار الملزم للأطراف المتأثرة](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [الإنصاف الإجرائي](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional).
+- يُقرأ مع: [طبقة العقد الدستوري](corpus_and_authority.md#طبقة-العقد-الدستوري)، [حدود تمثيل الأطراف المتأثرة ووزنها (الاختيار الملزم للأطراف المتأثرة)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)، [الاختيار الملزم للأطراف المتأثرة](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)، [الإنصاف الإجرائي](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional).
 - طبقة: **طبقة العقد الدستوري (CCL)**. متميزة عن **المشاركة النظامية للأطراف المتأثرة (SSP)** داخل أنظمة سبق الترخيص لها.
 
 </details>
@@ -92,7 +92,7 @@
     - مؤشر طبقة الحقوق: [المادة X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*المشاركة في الحوكمة واستحقاق التصويت*).
     - ينطبق تحت [عدم استبعاد الوعي](../../../core_05.055_band_participation.md#sentience-non-exclusion).
   - **خارج النطاق:**
-    - قرارات الأطراف المتأثرة العادية الموزونة بالأثر متى كان لنطاق بنى وإجراءات حكم مرخَّص لها أصلًا — تحصل الكائنات الواعية المتأثرة على صوت مقيس على كمّ ما يتأثرون به عبر تعيين [الطرف المتأثر](../../../definitions/collective_choice_and_association.md#stakeholder) و[وزن الطرف المتأثر](../../../definitions/collective_choice_and_association.md#stakeholder-weight) (بما في ذلك قيود **المادة XII** (*المشاركة النظامية للأطراف المتأثرة والتمثيل والإجراءات الواجبة*))، لا عبر قواعد عدّ تأسيسية متساوية الوزن؛ و
+    - قرارات الأطراف المتأثرة العادية الموزونة بالأثر متى كان لنطاق بنى وإجراءات حكم مرخَّص لها أصلًا — تحصل الكائنات الواعية المتأثرة على صوت مقيس على كمّ ما يتأثرون به عبر تعيين [الطرف المتأثر](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) و[وزن الطرف المتأثر](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) (بما في ذلك قيود **المادة XII** (*المشاركة النظامية للأطراف المتأثرة والتمثيل والإجراءات الواجبة*))، لا عبر قواعد عدّ تأسيسية متساوية الوزن؛ و
     - الاختيارات التشغيلية أو السياساتية الروتينية التي لا ترخّص لتلك السلطة ولا تعيد هيكلتها على نحو دائم.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -105,7 +105,7 @@
     - الأسئلة التأسيسية ليست قابلة لإعادة التوجيه اختيارات موزونة عالية الأثر تحت [حدود تمثيل الأطراف المتأثرة ووزنها (الاختيار الملزم للأطراف المتأثرة)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice).
     - طبّق [عدم استبعاد الوعي](../../../core_05.055_band_participation.md#sentience-non-exclusion).
     - لا تُعطِ صوتًا تأسيسيًا أكثر ولا أقل بناءً على صنف الركيزة (النوع البيولوجي أو التركيبي أو الرقمي) أو العمر الزمني أو السلالة (الأصل أو النوع أو الاشتقاق).
-    - طبّق [الإنصاف الإجرائي](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) على أي تجريد يُستدعى ضد المشاركة.
+    - طبّق [الإنصاف الإجرائي](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) على أي تجريد يُستدعى ضد المشاركة.
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **ما يجب أن يصمد**
@@ -130,7 +130,7 @@
 - الإطار الدستوري: النطاق **التكاملي**؛ المقصد **الازدهار** (أولي)؛ يُقاس بـ[الرهان المادي](../core_00_preamble.md#material-stake) عبر [تحديد الأهمية المادية](materiality_and_scrutiny.md#materiality-determination).
 - ملاحظة عبور الأرجل: **الرقابة** و**المساءلة** و**المشاركة** — تمتد رصّة السلطة عبر جميع أرجل الرباعية.
 - أساس الفصل الأول: الفصل الأول §8.1، §4، الفصل الأول §6.2، §12.2، §10 (انظر خريطة [بوصلة الفصل الخامس](../core_05__definitions_home.md#بوصلة-الفصل-الخامس-وخريطة-التعريفات)).
-- يُقرأ مع: طبّق [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، [قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)، [الحقيقة (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري)، [تحديد الأهمية المادية](materiality_and_scrutiny.md#materiality-determination) وميكانيكا الفصلين الثالث عشر والخامس عشر حيث تكون داخل النطاق على نحو مادي الصلة.
+- يُقرأ مع: طبّق [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، [قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، [الحقيقة (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري)، [تحديد الأهمية المادية](materiality_and_scrutiny.md#materiality-determination) وميكانيكا الفصلين الثالث عشر والخامس عشر حيث تكون داخل النطاق على نحو مادي الصلة.
 
 </details>
 
@@ -153,7 +153,7 @@
 - **أي نصوص تُحتسب الدستور الرسمي** — المتن المعتمَد والمُصدَّر بطبعات، لا المسودات ولا الملاحظات ولا النسخ غير الرسمية؛
 - **كيف تُرتَّب السلطة داخل ذلك المتن** — أي فصول وطبقات تتحكم حين تتداخل الموضوعات، بما في ذلك عدم نقل المالك وأثر السمو تحت [رصّة السلطة والتسلسل الداخلي](corpus_and_authority.md#authority-stack)؛
 - **أي مصدر يفوز بعد اعتماد صحيح** — تسود الالتزامات الملزمة داخل النطاق الذي اعتُمد فعلًا؛ و
-- **هل يمكن فحص الواجبات المدَّعاة وإنفاذها في الممارسة** — عبر [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)، لا مدَّعاة على الورق وحده.
+- **هل يمكن فحص الواجبات المدَّعاة وإنفاذها في الممارسة** — عبر [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، لا مدَّعاة على الورق وحده.
 
 حين يكون أي من تلك الأسئلة داخل الرهان، اقرأ أعضاء العنقود معًا بدل معاملة واحد كافيًا بذاته.
 
@@ -162,7 +162,7 @@
 - [المتن](corpus_and_authority.md#المتن)؛ و
 - [رصّة السلطة والتسلسل الداخلي](corpus_and_authority.md#authority-stack).
 
-يعيش [القيد الدستوري](corpus_and_authority.md#القيد-الدستوري) في هذا القسم تعريف دعم يُقرأ مع العنقود؛ وهو ليس عضو استدعاء مشترك إضافي ما لم يُطلَب على نحو مستقل. يعيش السجل الإيجابي لأي فصل يملك أي مجال موضوعي في [الديباجة — سجل المالكين الإيجابي](../core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق) (الأقسام 4–7). يُبيَّن عدم نقل المالك وأثر السمو تحت [رصّة السلطة والتسلسل الداخلي](corpus_and_authority.md#authority-stack). تُوجَّه قابلية الإنفاذ العملية للادعاءات الملزمة تحت [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability). يعيش منع استبدال طبقات الحوكمة (العقد الدستوري مقابل المشاركة النظامية للأطراف المتأثرة) تحت [الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة) و[طبقة العقد الدستوري](corpus_and_authority.md#طبقة-العقد-الدستوري).
+يعيش [القيد الدستوري](corpus_and_authority.md#القيد-الدستوري) في هذا القسم تعريف دعم يُقرأ مع العنقود؛ وهو ليس عضو استدعاء مشترك إضافي ما لم يُطلَب على نحو مستقل. يعيش السجل الإيجابي لأي فصل يملك أي مجال موضوعي في [الديباجة — سجل المالكين الإيجابي](../core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق) (الأقسام 4–7). يُبيَّن عدم نقل المالك وأثر السمو تحت [رصّة السلطة والتسلسل الداخلي](corpus_and_authority.md#authority-stack). تُوجَّه قابلية الإنفاذ العملية للادعاءات الملزمة تحت [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability). يعيش منع استبدال طبقات الحوكمة (العقد الدستوري مقابل المشاركة النظامية للأطراف المتأثرة) تحت [الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة) و[طبقة العقد الدستوري](corpus_and_authority.md#طبقة-العقد-الدستوري).
 
 **منع الالتفاف.** يجب ألا يُجزَّأ أمر داخل نطاق القبول إلى أسئلة منفصلة عن:
 
@@ -196,7 +196,7 @@
 - أسفل: المبادئ: [2. التفسير الدستوري](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation)؛ [15. التطبيق المتكامل](../core_01_c_stewardship_capacity_principles.md#20-integrated-application) (رصّة السلطة مقابل التسلسل الداخلي مقروءين مع الفصل الأول).
 - أسفل: [الفصل الأول — §8 التفسير الدستوري](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation) (القراءة المتكاملة والتسلسل ملاذًا أخيرًا)؛ [الفصل الأول §8.4 حل نزاع معنى الدستور](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution) (*إجراء النزاع الوحيد، بما في ذلك طبقة الإدماج*)؛ [الفصل الرابع عشر — التسلسل الداخلي للمعتمِدين](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters)؛ [الفصل السادس عشر](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*جسر الإدماج — الحفظ والطبعات والاعتماد؛ ليس موطن رصّة ثانيًا ولا ترتيب نزاع*).
 - أسفل: [الفصل السادس — نطاق الطبقة](../../../core_06.000_rights_part_a.md#12-layer-scope)؛ [الفصل الثالث عشر §4 نطاق الطبقة](../../../core_15.000_non_regression.md#4-layer-scope) و[الفصل الخامس عشر §12 نطاق الطبقة](../../../core_17.000_amendment_ratification.md#12-layer-scope) (*عدم نقل المالك مطبَّق محليًا*)؛ ادعاءات مالك افتتاح الفصل عبر الصك المرقّم `core_*`.
-- يُقرأ مع: [المتن](corpus_and_authority.md#المتن)؛ [الديباجة — سجل المالكين الإيجابي](../core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق) (*الخريطة الإيجابية مجال→مالك*، الأقسام 4–7)؛ [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability) (*قابلية الإنفاذ العملية للادعاءات الملزمة*)؛ [الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة) و[طبقة العقد الدستوري](corpus_and_authority.md#طبقة-العقد-الدستوري) (*منع استبدال طبقات الحوكمة*)؛ [القيد الدستوري](corpus_and_authority.md#القيد-الدستوري)؛ **CJS-0.1** (*موجّه موضوعات التنفيذ*).
+- يُقرأ مع: [المتن](corpus_and_authority.md#المتن)؛ [الديباجة — سجل المالكين الإيجابي](../core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق) (*الخريطة الإيجابية مجال→مالك*، الأقسام 4–7)؛ [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (*قابلية الإنفاذ العملية للادعاءات الملزمة*)؛ [الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة) و[طبقة العقد الدستوري](corpus_and_authority.md#طبقة-العقد-الدستوري) (*منع استبدال طبقات الحوكمة*)؛ [القيد الدستوري](corpus_and_authority.md#القيد-الدستوري)؛ **CJS-0.1** (*موجّه موضوعات التنفيذ*).
 
 </details>
 
@@ -243,7 +243,7 @@
     <a id="supremacy-and-enforceability-c"></a>
     - **السمو:** تسود التزامات المتن الملزمة داخل نطاقها الصحيح من المصدر والاعتماد وطبقة الحوكمة. أثر السمو ذلك نتيجة تطبيق هذه المدخلة مع [المتن](corpus_and_authority.md#المتن) التشغيلي وصك الاعتماد أو الإدماج المنطبق — بما في ذلك سمو [الفصل الرابع عشر](../../../core_16.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms) نسبة إلى معايير أخرى وعدم إزاحة القانون الخارجي المنطبق في [الفصل الرابع عشر §5](../../../core_16.000_expansion_supremacy.md#5-relation-to-applicable-external-law). يجب ألا يضيّق التنفيذ أو نص الدعم أو الترتيب الخاص أو إطار الطوارئ أو الممارسة التشغيلية تلك الالتزامات الملزمة داخل نطاقها الصحيح.
 
-    تُقيَّم قابلية الإنفاذ العملية للادعاءات الملزمة — امتثال قابل للرصد وللطعن أكثر من وعود ورقية — تحت [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability). يعيش منع استبدال طبقات الحوكمة (العقد الدستوري مقابل المشاركة النظامية للأطراف المتأثرة) تحت [الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة) و[طبقة العقد الدستوري](corpus_and_authority.md#طبقة-العقد-الدستوري).
+    تُقيَّم قابلية الإنفاذ العملية للادعاءات الملزمة — امتثال قابل للرصد وللطعن أكثر من وعود ورقية — تحت [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability). يعيش منع استبدال طبقات الحوكمة (العقد الدستوري مقابل المشاركة النظامية للأطراف المتأثرة) تحت [الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة) و[طبقة العقد الدستوري](corpus_and_authority.md#طبقة-العقد-الدستوري).
 
     للمعتمِدين، يطبّق [التسلسل الداخلي للمعتمِدين](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters) في **الفصل الرابع عشر** القاعدة المزدوجة نفسها على الخط بين الدستور الملزم ونص التنفيذ المعتمَد:
     - يتحكم هذا الدستور وتعريفاته المدمجة في كيف يُقرأ النص وما يُحتسب امتثالًا؛ و
@@ -262,7 +262,7 @@
     - حيث النزاع معنى مصطلح، يحكم التعريف القانوني في الفصل الخامس في كل طبقة.
     - لموضوعات التنفيذ الموجَّهة عبر CS وCI وCF وCJS، طبّق **CJS-0.1** (موجّه الموضوعات) بعد تعيين المالك.
     - أكّد أن الالتزامات الملزمة تسود داخل النطاق الصحيح للاعتماد وطبقة الحوكمة، وأن إطار التنفيذ أو الدعم أو الخاص أو الطوارئ لا يضيّقها.
-    - لقابلية الإنفاذ العملية لتلك الادعاءات، طبّق [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)؛ لتوجيه العقد مقابل الأطراف المتأثرة، طبّق [الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة).
+    - لقابلية الإنفاذ العملية لتلك الادعاءات، طبّق [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)؛ لتوجيه العقد مقابل الأطراف المتأثرة، طبّق [الديباجة §3.3](../core_00_preamble.md#33-طبقات-الحوكمة).
     - ارفض تفسيرات:
       - تعكس أسبقية المصدر؛
       - تحجب مركز المصدر؛
@@ -311,7 +311,7 @@
 
     1. **قيود المبادئ غير القابلة للمساومة** — [السلامة (قيد)](../../../core_05.040_band_continuity.md#safety-constraint) و[الحقيقة (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري) بوصفهما حدودًا غير قابلة للمساومة في الفصل الأول.
     2. **قيود أرضية الحقوق** — حدّ أدنى الفصل السادس وقواعد عدم التضييق التي تمنع أطر التنفيذ أو الإجراءات أو الحوكمة أو الطوارئ أو الانتقال أو الترتيب الخاص من تضييق حقوق محمية.
-    3. **قيود التقييد** — [الضرورة](../../../definitions/harm_and_proportionality.md#necessity)، [التناسب](../../../definitions/harm_and_proportionality.md#proportionality)، الاختيار الفعّال الأقل تقييدًا، التحديد الزمني، قابلية المراجعة، وانضباطات تقليل العبء التي تحكم التقييدات التي تؤثّر في الحقوق.
+    3. **قيود التقييد** — [الضرورة](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)، [التناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)، الاختيار الفعّال الأقل تقييدًا، التحديد الزمني، قابلية المراجعة، وانضباطات تقليل العبء التي تحكم التقييدات التي تؤثّر في الحقوق.
     4. **قيود معرفية وإفصاح** — [الحقيقة (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري)، [النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية)، حدود الإفصاح، حدود النشر، حدود البيانات المحمية والحالة الداخلية، وتوازن الإفصاح الحساس أمنيًا.
     5. **قيود التقييم** — [قيد اكتمال التقييم](transparency_and_audit.md#قيد-اكتمال-التقييم)، [قيد نزاهة الأهمية المادية](materiality_and_scrutiny.md#قيد-نزاهة-المادية)، الاتساق الزمني، الإبطال بتباعد المؤشرات البديلة، ومتطلبات العبء وقابلية التتبع والتحقق في الفصل الرابع.
     6. **قيود تشغيلية وتنفيذ** — حدود القدرة أو الجدوى أو الأمن أو السرية أو المهل أو التقنية أو الموارد المعترَف بها فقط داخل نطاقها الصحيح من الاعتماد وطبقة المصدر، وفقط حيث لا تضيّق أنواعًا أعلى.
@@ -324,7 +324,7 @@
       - الحفظ؛ و
       - انضباط مركز المصدر.
     - تبقى الالتزامات المصنَّفة مملوكة لمواطن مالكها القانونية تحت [الديباجة — سجل المالكين الإيجابي](../core_00_preamble.md#4-المبادئ-والتعريفات-والحقوق).
-    - تُوجَّه قابلية الإنفاذ العملية لادعاءات القيد الملزم تحت [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability).
+    - تُوجَّه قابلية الإنفاذ العملية لادعاءات القيد الملزم تحت [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability).
   - **خارج النطاق:** التوجيه الاختياري أو المعايير الطموحية أو تفضيلات السياسة التي لا تقرر صحة ادعاء دستوري أو فعل نظام أو فعل حوكمة.
 <a id="constitutional-constraint-a"></a>
 - **كيف يُقاس ويُقيَّم**

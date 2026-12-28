@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - En aval : Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - Cross-leg note: integrative with **Accountability** where contest and correction are implicated.
 - Chapitre un basis: Chapitre un §8.2, §3.3, §4, §12.1, §12.2 (see [boussole](../core_05__definitions_home.md#boussole-et-carte-des-définitions-du-chapitre-cinq) map).
-- Lire avec : Apply [Bonne foi](../../../definitions/truth_and_publication.md#good-faith), [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Dépendance](../../../core_05.040_band_continuity.md#dependency), [Transparence](transparency_and_audit.md#transparence), [Auditabilité](transparency_and_audit.md#auditabilité), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Contestabilité](../../../definitions/accountability_and_redress.md#contestability), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Risque](../../../core_05.040_band_continuity.md#risk), and Chapitres deux à quatre mechanics where matériellement impliqué.
+- Lire avec : Apply [Bonne foi](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Dépendance](../../../core_05.040_band_continuity.md#dependency), [Transparence](transparency_and_audit.md#transparence), [Auditabilité](transparency_and_audit.md#auditabilité), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Risque](../../../core_05.040_band_continuity.md#risk), and Chapitres deux à quatre mechanics where matériellement impliqué.
 
 </details>
 
@@ -76,7 +76,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Lire avec : Apply [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Contrainte de complétude de l’évaluation](transparency_and_audit.md#contrainte-de-complétude-de-lévaluation), [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées), [Auditabilité](transparency_and_audit.md#auditabilité), [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality), [Limites du système](../../../core_05.040_band_continuity.md#system-boundaries), and Chapitres deux à quatre mechanics where matériellement impliqué.
+- Lire avec : Apply [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Contrainte de complétude de l’évaluation](transparency_and_audit.md#contrainte-de-complétude-de-lévaluation), [Conditions adversaires, mises à l’échelle et exploitées](materiality_and_scrutiny.md#conditions-adversaires-mises-à-léchelle-et-exploitées), [Auditabilité](transparency_and_audit.md#auditabilité), [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [Limites du système](../../../core_05.040_band_continuity.md#system-boundaries), and Chapitres deux à quatre mechanics where matériellement impliqué.
 
 </details>
 
@@ -138,9 +138,9 @@ Voir **Invocation conjointe et satisfaction**.
     - prestige;
     - scale; or
     - complexity.
-  - **Mesure secondaire :** [Auditabilité](transparency_and_audit.md#auditabilité), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Transparence](transparency_and_audit.md#transparence), and [Contestabilité](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **Mesure secondaire :** [Auditabilité](transparency_and_audit.md#auditabilité), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), [Transparence](transparency_and_audit.md#transparence), and [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **Évaluation secondaire :** En vérifiant la mesure primaire, also check [Auditabilité](transparency_and_audit.md#auditabilité), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), and [Contestabilité](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Diligence de prévisibilité](truth_and_publication.md#diligence-de-prévisibilité).
+    **Évaluation secondaire :** En vérifiant la mesure primaire, also check [Auditabilité](transparency_and_audit.md#auditabilité), [Vérifiabilité](transparency_and_audit.md#vérifiabilité), and [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [Diligence de prévisibilité](truth_and_publication.md#diligence-de-prévisibilité).
   - **Mesure tertiaire :** [Divergence d’indicateurs substituts](materiality_and_scrutiny.md#divergence-dindicateurs-substituts) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **Évaluation tertiaire :** Where operators lean on authority, model opacity, or unverifiable assertion, apply [Divergence d’indicateurs substituts](materiality_and_scrutiny.md#divergence-dindicateurs-substituts) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Voir **Invocation conjointe et satisfaction**.
 
 - **Ce que c’est**
   - **Dans la portée :** A standard of reasonable analysis sized to impact, covering:
-    - analysis depth that scales with [Impact matériel](materiality_and_scrutiny.md#impact-matériel), [Risque](../../../core_05.040_band_continuity.md#risk), and [Dépendance](../../../core_05.040_band_continuity.md#dependency) under [Proportionnalité](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [Impact matériel](materiality_and_scrutiny.md#impact-matériel), [Risque](../../../core_05.040_band_continuity.md#risk), and [Dépendance](../../../core_05.040_band_continuity.md#dependency) under [Proportionnalité](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - required evaluation boundaries, including:
       - interactions;
       - dependency;
@@ -233,7 +233,7 @@ Voir **Invocation conjointe et satisfaction**.
 *En termes simples : even true publication can be constrained when it foreseeably enables targeted harm, coercion, large-scale harmful coordination, or cascading failure.*
 
 - **Ce que c’est**
-  - **Dans la portée :** Publication that goes out through channels that can broadly affect the shared information environment ([Info-sphère](../../../definitions/privacy_and_information.md#info-sphere)), cause [Préjudice](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **Dans la portée :** Publication that goes out through channels that can broadly affect the shared information environment ([Info-sphère](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [Préjudice](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **Hors portée :** Ordinary true reporting without a foreseeable systemic-harm or harmful-coordination pathway, or ordinary truthfulness disputes under the recklessness floor.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **Comment mesurer et évaluer**
@@ -243,12 +243,12 @@ Voir **Invocation conjointe et satisfaction**.
     - coordination ;
     - [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint);
     - exploitation of vulnerabilities; and
-    - [Info-sphère](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [Info-sphère](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **Ce qui doit tenir**
   - Even factually accurate publication is constrained where its primary or [Raisonnablement prévisible](truth_and_publication.md#raisonnablement-prévisible) effect is to enable:
     - targeted [Préjudice](../../../core_05.035_band_accountability.md#harm);
-    - [Contrainte et manipulation](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [Contrainte et manipulation](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - large-scale harmful coordination ;
     - [Défaillance en cascade](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique).
@@ -266,7 +266,7 @@ Voir **Invocation conjointe et satisfaction**.
 *En termes simples : do not publish restricted data or expose another sentient's protected inner cognitive or emotional states.*
 
 - **Ce que c’est**
-  - **Dans la portée :** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Info-sphère](../../../definitions/privacy_and_information.md#info-sphere).
+  - **Dans la portée :** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [Info-sphère](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Hors portée :** Ordinary public facts, lawfully released information, or publication limited for systemic-harm reasons rather than for protected data or internal-state exposure.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **Comment mesurer et évaluer**
@@ -288,7 +288,7 @@ Voir **Invocation conjointe et satisfaction**.
 *En termes simples : if you publish something as fact, do not knowingly lie — and do not recklessly ignore accuracy, uncertainty, context, or material interpretive limits.*
 
 - **Ce que c’est**
-  - **Dans la portée :** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Info-sphère](../../../definitions/privacy_and_information.md#info-sphere).
+  - **Dans la portée :** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [Info-sphère](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Hors portée :**
     - opinion, commentary, or satire that is not presented as a factual assertion; and
     - good-faith error that is neither knowing falsity nor reckless disregard for accuracy, uncertainty, context, or material interpretive limits.
@@ -301,10 +301,10 @@ Voir **Invocation conjointe et satisfaction**.
     - uncertainty;
     - context; or
     - material interpretive limits,
-    from good-faith observation and bounded interpretation, under [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle) and [Bonne foi](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle) and [Bonne foi](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **Ce qui doit tenir**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapitre onze **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), [Bonne foi](../../../definitions/truth_and_publication.md#good-faith), and [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique).
+  - Good-faith publication of observations, evidence, and bounded interpretations is governed by Chapitre onze **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [Vérité (contrainte constitutionnelle)](truth_and_publication.md#vérité-contrainte-constitutionnelle), [Bonne foi](../../../z_subcore_definitions/truth_and_publication.md#good-faith), and [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique).
   - **Défaillance primaire :** knowingly false publication, or publication made with reckless disregard for:
     - accuracy;
     - uncertainty;
@@ -407,5 +407,5 @@ Voir **Invocation conjointe et satisfaction**.
     - selective disclosure; or
     - structurally misleading presentation —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, and uncertain.
-  - **Défaillance secondaire :** jargon, stacked complexity, or procedural opacity used to defeat [Contestabilité](../../../definitions/accountability_and_redress.md#contestability) or [Auditabilité](transparency_and_audit.md#auditabilité) where materially relevant.
+  - **Défaillance secondaire :** jargon, stacked complexity, or procedural opacity used to defeat [Contestabilité](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [Auditabilité](transparency_and_audit.md#auditabilité) where materially relevant.
   - **Défaillance tertiaire :** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where Chapitre un forbids that substitution, or refusal of correction after [Divergence d’indicateurs substituts](materiality_and_scrutiny.md#divergence-dindicateurs-substituts) is reasonably observable.

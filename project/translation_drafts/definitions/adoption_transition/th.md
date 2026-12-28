@@ -11,12 +11,12 @@
 
 - เจ้าของหลัก: [มาตรา XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (การกำกับดูแลการเปลี่ยนผ่านสู่การรับรอง ความต่อเนื่อง และการกำหนดฐานใหม่)
 - องค์ประกอบกลุ่ม: ไม่มี รายการนี้เป็นอิสระในหมวดความต่อเนื่อง
-- แหล่งอ้างอิงปลายน้ำ: [มาตรา XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (การรับรองเป็นระยะและความต่อเนื่องของเกณฑ์ขั้นต่ำด้านสิทธิ); [CS-4.350](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (รัฐธรรมนูญและการกำกับดูแลการย้ายระบบในช่วงเปลี่ยนผ่าน); [CI-4.275](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (การกำกับดูแลการเปลี่ยนผ่านและวิวัฒนาการของสถาบัน)
+- แหล่งอ้างอิงปลายน้ำ: [มาตรา XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (การรับรองเป็นระยะและความต่อเนื่องของเกณฑ์ขั้นต่ำด้านสิทธิ); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (รัฐธรรมนูญและการกำกับดูแลการย้ายระบบในช่วงเปลี่ยนผ่าน); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (การกำกับดูแลการเปลี่ยนผ่านและวิวัฒนาการของสถาบัน)
 - อ่านร่วมกับ:
-  - [การเริ่มใช้งาน](../../../../definitions/system_certification.md#defc-i18-go-live)
-  - [จุดผ่านการเปลี่ยนผ่านสู่การรับรอง](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
-  - [เกณฑ์จุดผ่านการเปลี่ยนผ่านสู่การรับรอง](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) และ
-  - [ความสามารถในการย้อนกลับ](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility)
+  - [การเริ่มใช้งาน](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live)
+  - [จุดผ่านการเปลี่ยนผ่านสู่การรับรอง](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
+  - [เกณฑ์จุดผ่านการเปลี่ยนผ่านสู่การรับรอง](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) และ
+  - [ความสามารถในการย้อนกลับ](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility)
 
 </details>
 
@@ -38,20 +38,20 @@
       - **อำนาจและการแก้ไข:**
         - อำนาจชั่วคราว ขอบเขต และการอนุมัติใหม่
         - ทางออกเมื่อเกิดความล้มเหลวและการกำหนดฐานใหม่ และ
-        - [การเยียวยาทรัพย์สิน](../../../../definitions/reopening_and_review.md#defc-i4-asset-remediation) ที่จำกัดอยู่ในช่วงเปลี่ยนผ่าน
+        - [การเยียวยาทรัพย์สิน](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation) ที่จำกัดอยู่ในช่วงเปลี่ยนผ่าน
     - **กฎ:** ติดตามการเปลี่ยนจากการดำเนินงานเดิมสู่การดำเนินงานตามรัฐธรรมนูญตั้งแต่วันที่เอกสารมีผลตาม [มาตรา XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (การกำกับดูแลการเปลี่ยนผ่านสู่การรับรอง ความต่อเนื่อง และการกำหนดฐานใหม่)
     - **ใช้เป็นข้อแก้ตัวไม่ได้:** การเปลี่ยนแปลงการดำเนินงานทั่วไปไม่ถือเป็นการเปลี่ยนผ่านสู่การรับรอง
   - **นอกขอบเขต:**
     - การยกระบบสู่ชั้นผลกระทบสูงกว่าตามมาตรา XXIII-C (การยกระดับสู่ระบอบที่มีภาระหน้าที่สูงขึ้น);
-    - การเริ่มใช้งานระบบใหม่หรือการขยายอย่างมีนัยสำคัญตาม [การเริ่มใช้งาน](../../../../definitions/system_certification.md#defc-i18-go-live);
+    - การเริ่มใช้งานระบบใหม่หรือการขยายอย่างมีนัยสำคัญตาม [การเริ่มใช้งาน](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live);
     - การเปลี่ยนรูปแบบหรือสถานะในการดำเนินงานด้านความต่อเนื่อง การย้ายตามปกติระหว่างผู้ให้บริการหรือรูปแบบ และการเปลี่ยนอำนาจระหว่างผู้ดำเนินงาน และ
     - การแทนที่แรงงานและการเปลี่ยนอาชีพรายบุคคล
     อยู่ภายใต้ข้อกำหนดของแต่ละเรื่อง
-  - **ขึ้นกับ:** [เกณฑ์จุดผ่านการเปลี่ยนผ่านสู่การรับรอง](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+  - **ขึ้นกับ:** [เกณฑ์จุดผ่านการเปลี่ยนผ่านสู่การรับรอง](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
   - กฎปฏิบัติอยู่ใน [มาตรา XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (การกำกับดูแลการเปลี่ยนผ่านสู่การรับรอง ความต่อเนื่อง และการกำหนดฐานใหม่) และมาตราย่อย รายการนี้ให้ความหมายเฉพาะบทที่สาม (นิยามพื้นฐาน) คำว่า “การเปลี่ยนผ่าน” เพียงลำพังมีความหมายทั่วไปในตัวบท และคำที่นิยามเขียนว่าการเปลี่ยนผ่านสู่การรับรองเสมอ
 <a id="adoption-transition-a"></a>
 - **วิธีวัดและประเมิน**
-  - **มาตรวัดหลัก:** [กลุ่มการวัดความต่อเนื่อง](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — สิ่งมีความรู้สึกและระบบสามารถดำรงอยู่ได้ในเชิงนิเวศ อย่างเชื่อถือได้ และผ่านความล้มเหลวหรือไม่
+  - **มาตรวัดหลัก:** [กลุ่มการวัดความต่อเนื่อง](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — สิ่งมีความรู้สึกและระบบสามารถดำรงอยู่ได้ในเชิงนิเวศ อย่างเชื่อถือได้ และผ่านความล้มเหลวหรือไม่
 
     **การประเมินหลัก:** ประเมินว่า
     1. การเปลี่ยนผ่านดำเนินตามแผนเป็นระยะที่เผยแพร่ จุดผ่านเปิดเมื่อเกณฑ์ที่เผยแพร่ได้รับการตอบสนองด้วยหลักฐานที่ตรวจสอบแล้ว มิใช่เพราะเวลาผ่านไป ความสะดวก หรือแรงกดดัน

@@ -12,11 +12,11 @@ Traducción asistida por IA, borrador sin revisar. Fuente inglesa `definitions/g
   - desde [Artículo XV-A](../../../../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Estructura de no captura*) hasta [Artículo XV-C](../../../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Remoción por causa y revalidación*);
   - desde [Artículo XVI-A](../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Límites al contacto de influencia y al cabildeo*) hasta [Artículo XVI-D](../../../../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Voces auténticas e influencia mediada por sistemas*); y
   - [Subnúcleo 4-B](../../../../subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*Activadores de integridad y cumplimiento*).
-- Componente del grupo: [Arquitectura de gobernanza, descentralización y concentración](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Componente del grupo: [Arquitectura de gobernanza, descentralización y concentración](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Leer junto con:
-  - [Parte interesada](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Independencia](../../../../definitions/governance_architecture.md#independence), y
-  - [Función principal](../../../../definitions/governance_architecture.md#defa-s35-primary-role).
+  - [Parte interesada](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Independencia](../../../../z_subcore_definitions/governance_architecture.md#independence), y
+  - [Función principal](../../../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role).
 - Capa: se aplica tanto en la **Capa del Contrato Constitucional (CCL)** como en la **Participación de las Partes Interesadas en el Sistema (SSP)** conforme al [Preámbulo §3.2](../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -34,7 +34,7 @@ Traducción asistida por IA, borrador sin revisar. Fuente inglesa `definitions/g
   - **Depende de:** [Interés material](../../../../core_00.000_preamble.md#material-stake), conforme al cual se escalan los requisitos aplicables a un órgano cubierto.
 <a id="covered-body-a"></a>
 - **Cómo medir y evaluar**
-  - **Medida principal:** [Familia de medición de rendición de cuentas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — se usa para comprobar si se identificó a cada órgano que ejerce autoridad decisoria, adjudicativa o interpretativa sobre otras personas y si se le aplicaron los mínimos de no captura y contra la influencia que corresponden a los órganos cubiertos.
+  - **Medida principal:** [Familia de medición de rendición de cuentas](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — se usa para comprobar si se identificó a cada órgano que ejerce autoridad decisoria, adjudicativa o interpretativa sobre otras personas y si se le aplicaron los mínimos de no captura y contra la influencia que corresponden a los órganos cubiertos.
 
     **Evaluación principal:** Evaluar si:
     1. se identificó como cubierto a cada órgano que decide, juzga o interpreta para otras personas, cualquiera que sea su nombre o forma jurídica; y

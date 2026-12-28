@@ -14,8 +14,8 @@
 
 - Upstream: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution outcomes*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*violation outcomes and locks*); [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*decision order*).
 - This file: Question 3 final standing effect, restoration and reassessment, and enforcement realism and remedy systems.
-- Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
-- Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+- Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*); [CI-18.210](z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
+- Worked examples (they add no rule): [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
 
 <br>
@@ -57,8 +57,8 @@ After the earlier steps, the results have to land somewhere concrete. If they be
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): every consequence is visible and has a stated way back;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): restoration follows a clear path, without a hidden, permanent mark;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every consequence is visible and has a stated way back;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): restoration follows a clear path, without a hidden, permanent mark;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): a sentient can always see what is open and closed to them;
     - [Continuity](core_00.000_preamble.md#continuity): restoring standing returns sentients to full part in shared life;
@@ -185,8 +185,8 @@ This subsection sets out what the subject must be told when an effect attaches:
   - the challenge route under **Article XVII-A** (*Reliability and Trustworthiness Baseline*); and
   - where a violation at slot 5 or higher is involved, that a public notice will be published under [§3.3 Public Notice of Violation Findings](#33-public-notice-of-violation-findings), what it will say, and when it comes down.
 - **Honest cost:** A standing lock closes real doors and an inspectable-action duty is a real burden on the steward who carries it. Adopters must state those costs plainly in the material that describes standing to affected sentients, alongside what standing is not. Describing only the limits of standing while omitting its weight is a [Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) defect.
-- **Felt-burden measure:** Adopters must measure, under the [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family), whether affected sentients experience standing effects as a general worth rank, reputation score, or permanent status rather than as bounded gated-pathway conditions. Material divergence between the legal category and the lived one is [Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation): it must be documented, escalated, and corrected through design, disclosure, or [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects) enforcement — not explained away.
-  - <a id="felt-burden-independent-verification"></a>**Independent verification:** The measure is run, or audited, by a verifying authority independent of the adopter and of any party that holds or uses its Standing Records, under the audit process in [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) (*Audit process home*), on a published cadence. The method and aggregate results are published; no result identifies a sentient. Any affected sentient may ask the verifying authority to review a divergence. Adopters too small to support their own verifying authority may share one, provided it stays independent of each of them.
+- **Felt-burden measure:** Adopters must measure, under the [Participation measurement family](z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family), whether affected sentients experience standing effects as a general worth rank, reputation score, or permanent status rather than as bounded gated-pathway conditions. Material divergence between the legal category and the lived one is [Proxy Divergence](z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation): it must be documented, escalated, and corrected through design, disclosure, or [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects) enforcement — not explained away.
+  - <a id="felt-burden-independent-verification"></a>**Independent verification:** The measure is run, or audited, by a verifying authority independent of the adopter and of any party that holds or uses its Standing Records, under the audit process in [CJS-3.115 §3](z_corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) (*Audit process home*), on a published cadence. The method and aggregate results are published; no result identifies a sentient. Any affected sentient may ask the verifying authority to review a divergence. Adopters too small to support their own verifying authority may share one, provided it stays independent of each of them.
 
 <a id="33-public-notice-of-violation-findings"></a>
 #### 3.3 Public Notice of Violation Findings
@@ -222,7 +222,7 @@ Sentients harmed, protected reporters and witnesses, and developing sentients ar
 
 - **Sentients harmed and others protected:** The notice does not identify the sentient harmed, or any protected reporter or witness, unless that sentient chooses to be identified.
   - The choice must be informed and free of pressure from the subject, the forum, or any party, and it may be withdrawn for later publication.
-  - Where the sentient harmed cannot decide, their independent representative decides in their best interest under the [Best-Interest Standard](definitions/development_family_care.md#defp31-best-interest-standard).
+  - Where the sentient harmed cannot decide, their independent representative decides in their best interest under the [Best-Interest Standard](z_subcore_definitions/development_family_care.md#defp31-best-interest-standard).
   - A sentient who chooses to be identified is named as the sentient harmed.
 - **Developing sentients:** A violation finding against a developing sentient is not published. The notice for the adult, institution, or system responsible is.
 
@@ -250,7 +250,7 @@ The full rules are in [Subcore 13-A — §3 Gatekeeper Checks Across Adopters](s
 Cross-adopter inquiries use the same narrow question as domestic ones and operate within four levels of trust:
 
 - **Same narrow question:** a gatekeeper at one adopter asks another adopter's record custodian, through the office-level contact in its Adoption Charter or Adoption Transition Record, the same narrow gatekeeper check it could ask at home.
-- **Four levels of trust, public by default:** each adopter decides the [Level of Trust](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) it extends to each other adopter (public, notice, query, or joint), and the default is the public level. A level of trust is one-way unless both agree otherwise.
+- **Four levels of trust, public by default:** each adopter decides the [Level of Trust](z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust) it extends to each other adopter (public, notice, query, or joint), and the default is the public level. A level of trust is one-way unless both agree otherwise.
 - <a id="34-lock-floor"></a>**Lock floor:** whatever the level of trust, every adopter answers a lock check from a gatekeeper at any adopter with a published Adoption Charter or Adoption Transition Record, with only whether a lock applies to that gated pathway, so a verified lock follows the sentient without the Standing Record behind it.
 - **What no level of trust does:** no level of trust widens what a gatekeeper check may answer, makes private data public, lets anyone require the subject to show a Standing Record, or ends a sentient's right to direct disclosure of their own Standing Record.
 
@@ -259,7 +259,7 @@ Cross-adopter inquiries use the same narrow question as domestic ones and operat
 
 Each adopter sets, lowers, and reviews its own levels of trust through published institutional procedures:
 
-- **Who decides, and how:** the adopter's Institutional Forum decides, separate from the record custodian seat, on published technical advice. A departure from that advice meets [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny), and the decision is published in the Adoption Charter.
+- **Who decides, and how:** the adopter's Institutional Forum decides, separate from the record custodian seat, on published technical advice. A departure from that advice meets [High Scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny), and the decision is published in the Adoption Charter.
 - **Lowering with notice:** a level of trust is lowered on published reasons and notice to the other adopter, at once if urgent and otherwise after the **lowering notice period** of fourteen calendar days, and lowering never ends a lock already in force.
 - **Own decision, own checks:** the other adopter cannot contest a level of trust, but a sentient under the deciding adopter's authority may challenge it in that adopter's own forums.
 
@@ -326,7 +326,7 @@ If the same harm or pattern is verified to repeat after the remedy was otherwise
 A lock is permanent only where the forum that sets it records, in the lock record and on the verified violation findings, one of two permanent-lock grounds:
 
 - **Pervasive anti-constitutional conduct:** a final [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), with a forum finding that the conduct runs through the subject's control, operation, or purpose, so that no part of the subject can be separated from it and trusted; or
-- **Unremedied Irreversible Harm:** verified [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) for which the remedy owed has not been delivered and cannot be delivered by restitution or lawful substitute restoration. Insolvency of the subject is not, by itself, a remedy that cannot be delivered, and this Unremedied Irreversible Harm ground is recorded or confirmed at the final accounting, when the outcome of the liquidation is known, and not at the order.
+- **Unremedied Irreversible Harm:** verified [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) for which the remedy owed has not been delivered and cannot be delivered by restitution or lawful substitute restoration. Insolvency of the subject is not, by itself, a remedy that cannot be delivered, and this Unremedied Irreversible Harm ground is recorded or confirmed at the final accounting, when the outcome of the liquidation is known, and not at the order.
 
 - **Which locks can be permanent:**
   - Only the Dissolution Reformation Lock is defined here as able to be permanent.
@@ -349,18 +349,18 @@ Contribution has a currentness half-life under [§3.1 Recency and Currentness](c
 
 A public notice under [§3.3 Public Notice of Violation Findings](#33-public-notice-of-violation-findings) comes down when its violation Standing Record is archived.
 
-Archival is not deletion. [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) continues; the archived record remains reachable to a forum on a documented showing that it bears on recurrence risk in a live matter; and archival is recorded in the version history under [Subcore 10-B §6.4 Versioning](subcore_10.020_standing_assessment.md#64-versioning). An archived record produces no gated-pathway effect, is not disclosed to gated-pathway gatekeepers, and is not an input to competency bars, except where a published bar for a specific high-sensitivity gated pathway states a longer look-back and that statement itself satisfies [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+Archival is not deletion. [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) continues; the archived record remains reachable to a forum on a documented showing that it bears on recurrence risk in a live matter; and archival is recorded in the version history under [Subcore 10-B §6.4 Versioning](subcore_10.020_standing_assessment.md#64-versioning). An archived record produces no gated-pathway effect, is not disclosed to gated-pathway gatekeepers, and is not an input to competency bars, except where a published bar for a specific high-sensitivity gated pathway states a longer look-back and that statement itself satisfies [Necessity](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 <a id="5-enforcement-realism-and-remedy-systems"></a>
 ### 5. Enforcement Realism and Remedy Systems
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Remedy Systems and Institutional Redress Capacity](z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity).
 
 *In plain terms: standing consequences and redress count only when real institutions can deliver them. This section applies the [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) principle to that machinery. Day-to-day staffing, funding, backlog, and succession rules live in the institutions layer.*
 
 Consequences under this chapter only count if real institutions can carry them out. This applies [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) to standing effects, including the redress that goes with them.
 
-- **What a Remedy System is:** a [Remedy System](definitions/accountability_and_redress.md#remedy-system) is lasting, working capacity, not a remedy that exists only on paper. It must be able to:
+- **What a Remedy System is:** a [Remedy System](z_subcore_definitions/accountability_and_redress.md#remedy-system) is lasting, working capacity, not a remedy that exists only on paper. It must be able to:
   - let sentients challenge a standing effect and receive their cases;
   - preserve records and evidence;
   - review cases;
@@ -408,7 +408,7 @@ The full rules are in [Subcore 13-A — §4 Remedy-System Durability and Parity]
 - **High-impact systems:** child protection, environmental enforcement, benefits administration, detention oversight, public-health response, and comparable systems have remedy systems able to take in, preserve, review, and enforce on time.
 - **Clear roles:** timing follows [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), Technical Forums set capacity and measurement standards without commanding remedy systems, and the primary-stakes forum family answers for performance.
 - **Hollow capacity is a violation:** designed backlog, inaccessible intake, chronic underfunding, dependence on one fragile office, chronic milestone failure, and under-appointment of the benches named in the subcore text violate this rule where they foreseeably nullify challenge or remedy.
-- **Public baseline and coordination office:** the [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) administers post-order remedy delivery, restitution escrow, reassessment intake and completion verification, and public parity reporting as the public baseline and fallback alongside domain-specific remedy systems — without adjudicating cases, lifting locks on its own, or exercising coercive force.
+- **Public baseline and coordination office:** the [Subcore 7-L Public Remedy and Restoration Office](z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) administers post-order remedy delivery, restitution escrow, reassessment intake and completion verification, and public parity reporting as the public baseline and fallback alongside domain-specific remedy systems — without adjudicating cases, lifting locks on its own, or exercising coercive force.
 - <a id="52-remedy-parity-funding-minimum"></a>**Remedy-parity funding minimum:** for each system class, capacity funded for remedy, restoration, and reassessment is no less than capacity funded for locks, enforcement, and safeguards on the same class; the ratio is published, a departure is reasoned and shown not to delay remedy, and a starting reserve is held when lock machinery is first stood up.
 
 <a id="53-cross-jurisdiction-continuity"></a>
@@ -430,7 +430,7 @@ Forums and implementation systems must be able to look through formal structure 
 <a id="55-timely-implementation"></a>
 #### 5.5 Timely Implementation
 
-Remedy commencement, correction milestones, lock review, and reassessment must satisfy [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Delay that compounds harm, conceals non-performance, or defeats review is a new verified fact for Question 3 and may justify escalated safeguards without changing the original Subcore 10-D slot.
+Remedy commencement, correction milestones, lock review, and reassessment must satisfy [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness-constitutional), [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Delay that compounds harm, conceals non-performance, or defeats review is a new verified fact for Question 3 and may justify escalated safeguards without changing the original Subcore 10-D slot.
 
 Rights and standing consequences are real only when sentients can invoke them, verify them, fund practical repair, obtain timely review, and enforce obligations against the actors functionally responsible.
 
@@ -438,7 +438,7 @@ Rights and standing consequences are real only when sentients can invoke them, v
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 
 **Previous file:** [subcore_12.030_consequence_orders_dissolution.md](subcore_12.030_consequence_orders_dissolution.md)
 

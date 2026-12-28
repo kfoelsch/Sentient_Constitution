@@ -12,15 +12,15 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 
 - Önceki dayanaklar: [İkinci Bölüm §3.1 Adalet](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — [İkinci Bölüm §3.1.3 Adil Muamele](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - Sonraki bağlantılar: [12. Anayasal Çatışma Çözüm Süreci](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) ve [İkinci Bölüm §12.1.5 Hak Çatışması Karar Testi](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) — Süreç, gerekçeler ve inceleme hak çatışmalarının çözüm bütünlüğünü korur.
-- Grup bileşeni: [bağımlı grup Maddi ve Usule İlişkin Adalet](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Grup bileşeni: [bağımlı grup Maddi ve Usule İlişkin Adalet](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Birlikte okuyun:
-  - [Hukuka Uygun Süreç](../../../../definitions/accountability_and_redress.md#defa-s18-due-process),
-  - [İtiraz Edilebilirlik](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Hesap Verebilirlik](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Denetlenebilirlik](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Karara Bağlama ve Uyuşmazlık Çözümü](../../../../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Giderim ve Düzeltme](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), ve
-  - [Maddi Adalet](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+  - [Hukuka Uygun Süreç](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process),
+  - [İtiraz Edilebilirlik](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Hesap Verebilirlik](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Denetlenebilirlik](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Karara Bağlama ve Uyuşmazlık Çözümü](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
+  - [Giderim ve Düzeltme](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), ve
+  - [Maddi Adalet](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness).
 
 </details>
 
@@ -35,21 +35,21 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
     - **Kural:** Bağlamda hakları önemli ölçüde etkileyen kararlara gerekli süreci uygulayın.
     - **Savunma değildir:** Gerekli güvenceler işlemezse biçimsel olarak belgelenmiş süreç adaleti kanıtlamaz.
   - **Kapsam dışında:**
-    - Yalnız sonuç karşılaştırması olarak [Maddi Adalet](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness); veya
+    - Yalnız sonuç karşılaştırması olarak [Maddi Adalet](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness); veya
     - hakları önemli ölçüde etkileyen karar dışındaki olağan nezaket iletişimi.
 
 <a id="procedural-fairness-constitutional-a"></a>
 
 - **Ana ölçü**
-  - **Katılım ölçüm ailesi:** [Katılım ölçüm ailesi](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Etkilenen duyarlı varlıklar ses, erişim, dürüst müzakere, öğrenme ve mahremiyet yoluyla adil katılabiliyor mu? Kararı anlayıp itiraz edebildiklerini ve inceleme alabildiklerini uygulamada sınayın.
+  - **Katılım ölçüm ailesi:** [Katılım ölçüm ailesi](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Etkilenen duyarlı varlıklar ses, erişim, dürüst müzakere, öğrenme ve mahremiyet yoluyla adil katılabiliyor mu? Kararı anlayıp itiraz edebildiklerini ve inceleme alabildiklerini uygulamada sınayın.
 
     **Ana değerlendirme:** Bu karar için yetilerin uygulamada bulunup bulunmadığını değerlendirin.
 
   - **İkincil ölçü:** Biçimsel adımlar olsa da bu etkenler adil süreci bozabilir.
-    - [Maddi Adalet](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)
-    - [İtiraz Edilebilirlik](../../../../definitions/accountability_and_redress.md#defa-s17-contestability)
-    - [Hukuka Uygun Süreç](../../../../definitions/accountability_and_redress.md#defa-s18-due-process)
-    - [Denetlenebilirlik](../../../../definitions/transparency_and_audit.md#defo11-auditability)
+    - [Maddi Adalet](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+    - [İtiraz Edilebilirlik](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)
+    - [Hukuka Uygun Süreç](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process)
+    - [Denetlenebilirlik](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability)
 
     **İkincil değerlendirme:** Süreci maddi etki, aciliyet, bağımlılık, risk ve geri çevrilebilirliğe göre ayarlayın. Acil durum veya uygulanabilirlik sınırları zamanı ya da biçimi yalnız haklı ölçüde değiştirebilir. Gerekli sonraki inceleme, gerekçeler ve eski hale getirmeyi koruyun.
 

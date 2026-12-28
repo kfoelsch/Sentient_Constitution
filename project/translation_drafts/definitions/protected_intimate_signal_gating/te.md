@@ -11,23 +11,23 @@
 
 <details>
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
-- యజమాని కనీస ప్రమాణాలు: [అధికరణం VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (పెద్దల సమ్మతితో వాణిజ్య లైంగిక సేవలు, లైంగిక దోపిడీ); [CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (హాని సంభవించగల వ్యక్తిగత సేవల మార్కెట్లు, సాధారణ నియంత్రణ, అధికరణం VII-E తో సంబంధం) ప్రస్తావించిన చోట దాటవేత నిరోధ మార్గాలను తెలుపుతుంది.
+- యజమాని కనీస ప్రమాణాలు: [అధికరణం VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (పెద్దల సమ్మతితో వాణిజ్య లైంగిక సేవలు, లైంగిక దోపిడీ); [CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (హాని సంభవించగల వ్యక్తిగత సేవల మార్కెట్లు, సాధారణ నియంత్రణ, అధికరణం VII-E తో సంబంధం) ప్రస్తావించిన చోట దాటవేత నిరోధ మార్గాలను తెలుపుతుంది.
 - ఎగువ సూత్రాలు: [రెండవ అధ్యాయం §3.1 న్యాయం](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), ముఖ్యంగా [రెండవ అధ్యాయం §3.1.3 న్యాయమైన ప్రవర్తన](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - దిగువ:
   - సూత్రాలు:
     - [అధికరణం VI-C: వివక్ష నిషేధం](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - సన్నిహిత అనుమానం శారీరక సమగ్రతకు సంబంధించినప్పుడు [అధికరణం VII-A: స్వశరీర యాజమాన్యం](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - సన్నిహిత సంకేతాల ప్రక్రియకు సంబంధించిన ఆధార, పరిశీలన మార్గాలకు [అధికరణం XVIII-A: తనిఖీ సామర్థ్యం, పరిశీలించగల ఆధారాలు](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).
-- సమూహ భాగం: [వివక్ష నిషేధం, రక్షిత లక్షణాలు, గౌరవం, సన్నిహిత సంకేతాల నియంత్రణ, అధికరణం VII-E స్థితి ఆధారిత సమూహం](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- సమూహ భాగం: [వివక్ష నిషేధం, రక్షిత లక్షణాలు, గౌరవం, సన్నిహిత సంకేతాల నియంత్రణ, అధికరణం VII-E స్థితి ఆధారిత సమూహం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - కలిపి చదవండి:
-  - [రక్షిత లక్షణాలు](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [రక్షిత లక్షణాలను ప్రత్యామ్నాయ సంకేతాలుగా వాడటం, అసమాన ప్రభావం](../../../../definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [సమ్మతి](../../../../definitions/agency_consent_expression.md#defp-s12-consent),
-  - [లైంగిక సమ్మతి](../../../../definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [బలవంతం, తారుమారు చేయడం](../../../../definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [గౌరవం, సమాన నైతిక స్థితి](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [సారభూత న్యాయం](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness), మరియు
-  - [రక్షిత అంతర్గత స్థితుల సరిహద్దు, రకం N దాటవేత నిషేధం](../../../../definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [రక్షిత లక్షణాలు](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
+  - [రక్షిత లక్షణాలను ప్రత్యామ్నాయ సంకేతాలుగా వాడటం, అసమాన ప్రభావం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [సమ్మతి](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
+  - [లైంగిక సమ్మతి](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
+  - [బలవంతం, తారుమారు చేయడం](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [గౌరవం, సమాన నైతిక స్థితి](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [సారభూత న్యాయం](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), మరియు
+  - [రక్షిత అంతర్గత స్థితుల సరిహద్దు, రకం N దాటవేత నిషేధం](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **ఎలా కొలవాలి, అంచనా వేయాలి**
-  - **ప్రధాన కొలత:** [భాగస్వామ్య కొలమానాల కుటుంబం](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — ప్రభావిత సంవేదనగల జీవులు స్వరం, ప్రవేశం, నిజాయితీ చర్చ, అభ్యాసం, గోప్యతతో న్యాయంగా పాల్గొనగలరా? అవసరమైన పరిమిత సమర్థన లేదా ముందస్తు షరతులు లేకుండా కిందివి జరుగుతున్నాయా చూడండి:
+  - **ప్రధాన కొలత:** [భాగస్వామ్య కొలమానాల కుటుంబం](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — ప్రభావిత సంవేదనగల జీవులు స్వరం, ప్రవేశం, నిజాయితీ చర్చ, అభ్యాసం, గోప్యతతో న్యాయంగా పాల్గొనగలరా? అవసరమైన పరిమిత సమర్థన లేదా ముందస్తు షరతులు లేకుండా కిందివి జరుగుతున్నాయా చూడండి:
     - సన్నిహిత మాధ్యమం, లైంగిక చరిత్ర సంకేతాలు, పోల్చదగిన అనుమానాలు లేదా వాణిజ్య లైంగిక సేవల వాస్తవ లేదా భావిత స్థితితో ప్రవేశాన్ని నియంత్రించడం:
       - ఉద్యోగం;
       - గృహం;
@@ -71,13 +71,13 @@
       - ఇలాంటి ప్రవేశం; లేదా
     - ప్రధానంగా అధికరణం VII-E రక్షించే ప్రవర్తనపై భారం మోపే “తటస్థ” నియమాలు.
 
-    **ప్రధాన అంచనా:** సన్నిహిత మాధ్యమం లేదా లైంగిక చరిత్ర సంకేతాలను సేకరించే, సూచిక చేసే, ఊహించే లేదా స్కోరు ఇచ్చే ప్రక్రియలను, ఉద్యోగం, స్థితి, ప్రతిష్ఠ లేదా ఇలాంటి నియంత్రణ కోసం వాడినా, వివక్ష, సమాచార దుర్వినియోగం వల్ల హాని అధికంగా ఉండే వినియోగాలుగా చూడండి. [అవసరం](../../../../definitions/harm_and_proportionality.md#defa-i6-necessity), [అనుపాతం](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) ప్రకారం పరిమిత సమర్థన అవసరం. ప్రక్రియలు వీటికి అనుగుణంగా ఉండాలి:
+    **ప్రధాన అంచనా:** సన్నిహిత మాధ్యమం లేదా లైంగిక చరిత్ర సంకేతాలను సేకరించే, సూచిక చేసే, ఊహించే లేదా స్కోరు ఇచ్చే ప్రక్రియలను, ఉద్యోగం, స్థితి, ప్రతిష్ఠ లేదా ఇలాంటి నియంత్రణ కోసం వాడినా, వివక్ష, సమాచార దుర్వినియోగం వల్ల హాని అధికంగా ఉండే వినియోగాలుగా చూడండి. [అవసరం](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity), [అనుపాతం](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) ప్రకారం పరిమిత సమర్థన అవసరం. ప్రక్రియలు వీటికి అనుగుణంగా ఉండాలి:
     - అధికరణం VII-A (స్వశరీర యాజమాన్యం);
     - అధికరణం XVIII-A (తనిఖీ సామర్థ్యం, పరిశీలించగల ఆధారాలు);
-    - [ఉపవిభాగం 4-A — డేటా రకాలు](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types), [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (సమాచార రకాలు, నిర్వహణ);
-    - [గౌరవం, సమాన నైతిక స్థితి](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [సవాలు చేయగల సామర్థ్యం](../../../../definitions/accountability_and_redress.md#defa-s17-contestability);
-    - [పారదర్శకత](../../../../definitions/transparency_and_audit.md#defo17-transparency); మరియు
+    - [ఉపవిభాగం 4-A — డేటా రకాలు](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types), [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (సమాచార రకాలు, నిర్వహణ);
+    - [గౌరవం, సమాన నైతిక స్థితి](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+    - [సవాలు చేయగల సామర్థ్యం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability);
+    - [పారదర్శకత](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency); మరియు
     - అధికరణం VI-C (వివక్ష నిషేధం).
 
     అధికరణం VII-E పరిధిలో వాణిజ్య లైంగిక సేవల పని వాస్తవ లేదా భావిత స్థితి కింది ప్రవేశాన్ని నిర్ణయిస్తే ప్రత్యేక శ్రద్ధ వహించండి:
@@ -95,7 +95,7 @@
     - మధ్యవర్తిత్వం; లేదా
     - స్వతంత్ర హాని.
 
-    ఈ ప్రమాదాలను అధికరణంలోని దాటవేత నిరోధ నియమాలు, [CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (హాని సంభవించగల వ్యక్తిగత సేవల మార్కెట్లు, సాధారణ నియంత్రణ, అధికరణం VII-E సంబంధం) ప్రకారం చదవండి.
+    ఈ ప్రమాదాలను అధికరణంలోని దాటవేత నిరోధ నియమాలు, [CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (హాని సంభవించగల వ్యక్తిగత సేవల మార్కెట్లు, సాధారణ నియంత్రణ, అధికరణం VII-E సంబంధం) ప్రకారం చదవండి.
 
     ముఖ్యంగా గమనించండి:
     - లైసెన్సులు;

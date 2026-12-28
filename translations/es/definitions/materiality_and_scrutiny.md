@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -163,7 +163,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Marco constitucional: [Tétrada Constitucional](../../../core_00.000_preamble.md#constitutional-tetrad) — supervisión, rendición de cuentas y oportunidad; [Dos Fines Constitucionales](../../../core_00.000_preamble.md#two-constitutional-aims); escala según el interés material.
-- Derivaciones: [Materialidad específica de cada ámbito](../../../definitions/materiality_and_scrutiny.md#domain-specific-materiality), Capítulo Siete §3, **CS-3** y [Parte Constituida](../../../core_05.040_band_continuity.md#chartered-party).
+- Derivaciones: [Materialidad específica de cada ámbito](../../../z_subcore_definitions/materiality_and_scrutiny.md#domain-specific-materiality), Capítulo Siete §3, **CS-3** y [Parte Constituida](../../../core_05.040_band_continuity.md#chartered-party).
 - Leer junto con Materialidad específica de cada ámbito, Parte Constituida, Sistema, Institución, Línea de Control Material, Gobernanza y Restricción de Integridad de la Materialidad.
 - Una Parte Operadora es aquella a la que se plantean las nueve preguntas de Materialidad específica de cada ámbito, antes de saber si es un Sistema, una Institución o un grupo menor. Es más amplia que Sistema, Institución y Parte Constituida. Toda Parte Constituida es una Parte Operadora; una Parte Operadora de Clase P que no haya publicado un Estatuto de Sistema o Institución no es Parte Constituida. La prueba, la regla de agregación y la vía de impugnación están en Materialidad específica de cada ámbito. El nombre no añade deber, clase ni barrera.
 
@@ -254,9 +254,9 @@ La implicación puede existir sin desalineación. La desalineación implica siem
       - **No material:** una caja común de miembros gastada en materiales propios del grupo y una lista de contactos, conocida por sus miembros, para los avisos del propio grupo.
       - **Responsables:** **Artículo II-E** (*Tratamiento de datos y dependencia de redes*), **Artículo IX** (*Imagen, datos experienciales y derechos de publicación*), **Artículo XVI** (*Auditoría, transparencia y verificación independiente*) y [Capítulo Diez §3.7 Custodia de registros y autoridad de apertura](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
     - <a id="domain-specific-materiality-information"></a>**Información y verdad.** *¿Confiarán otras personas en que lo que dice la Parte Operadora es cierto al decidir sobre seguridad, dinero, salud, derechos o posición jurídica?*
-      - **Material cuando:** la Parte Operadora afirma, publica, califica o certifica algo en lo que otras personas previsiblemente confiarán como cierto para esas decisiones, con un alcance que supera a quienes conocen la fuente; o gestiona infraestructura de la [Infoesfera](../../../definitions/privacy_and_information.md#info-sphere), como una plataforma, un índice o una clasificación que otras personas usan para encontrar o evaluar información.
+      - **Material cuando:** la Parte Operadora afirma, publica, califica o certifica algo en lo que otras personas previsiblemente confiarán como cierto para esas decisiones, con un alcance que supera a quienes conocen la fuente; o gestiona infraestructura de la [Infoesfera](../../../z_subcore_definitions/privacy_and_information.md#info-sphere), como una plataforma, un índice o una clasificación que otras personas usan para encontrar o evaluar información.
       - **No material:** opiniones, arte, relatos personales y correspondencia presentados como tales, y el intercambio veraz entre personas que conocen la fuente.
-      - **Responsables:** [Verdad (Restricción constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), **Artículo IX-C** (*Publicación veraz y límites a publicaciones de alto impacto*), **Artículo XIII-C** (*Prohibición de la falsa confianza y la dependencia engañosa*) y **Artículo XV** (*Integridad de la Infoesfera*).
+      - **Responsables:** [Verdad (Restricción constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), **Artículo IX-C** (*Publicación veraz y límites a publicaciones de alto impacto*), **Artículo XIII-C** (*Prohibición de la falsa confianza y la dependencia engañosa*) y **Artículo XV** (*Integridad de la Infoesfera*).
     - <a id="domain-specific-materiality-dependence"></a>**Dependencia y salida.** *¿Otras personas perderían algo real si abandonaran la Parte Operadora, lo sustituyeran o esta fallara?*
       - **Material cuando:** otras personas han llegado a depender de la Parte Operadora de modo que rechazarla, sustituirla o dejarla les costaría algo sustancial —acceso, datos, ingresos, comunidad o tiempo que no puedan recuperar fácilmente—; o cuando su fallo o retirada se propagaría a otras personas ([Dependencia](../../../core_05.040_band_continuity.md#dependency), [fallo en cascada](../../../core_05.040_band_continuity.md#cascading-failure)).
       - **No material:** una dependencia de la que otras personas pueden prescindir sin una pérdida sustancial.

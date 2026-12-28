@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_03.020_definition_integrity.md",
-  "source_file_sha256": "15a7e92382b88b6159715d30894d454a258aa980001d7db48cad7407bbd0a5e0",
+  "source_file_sha256": "fcc42d39f4f7eacf0087c3d622b54454d2600a9c0703bb1dbb6112baeddf89f4",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 79a0d8afb7cc1e579928b6cdf8399f7d54a11b7f (move 1747) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -546,7 +546,7 @@
     "5.5": {
       "source_title": "5.5 Finding Profiles",
       "source_anchor": "55-finding-profiles",
-      "source_section_sha256": "ad3844e1398b464ea8af6b7d704eb2e29aa69ed48e1efcabb57482affa4fdd77",
+      "source_section_sha256": "37c0c373fbc691b13a88c085178350eab625169f55c39c930d209cd20e3f5779",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

@@ -43,7 +43,7 @@ Yedinci Bölüm, **maddi açıdan bağlayıcı eylemler için işlevsel bağıms
 
 <br>
 
-*Sade bir ifadeyle: anayasal bir sürece veya önceden yetkilendirilmiş bir sistem, kurum ya da sınırlı karar alanındaki paydaş düzeyinde bir karara güvenilebilmesi için bu süreçteki görevler birbirinden ayrılmalıdır. Bu taban hem [Anayasal Sözleşme Katmanı](../../definitions/corpus_and_authority.md#constitutional-contract-layer) hem de [Paydaşların Sistem Katılımı](../../core_05_band_participation.md#stakeholder-status-and-weight) için geçerlidir. Bir sonuç elde etmeye çalışan algılayan, makam, yapay zekâ sistemi, paydaş organı veya temsilci; aynı zamanda bağımsız olduğu varsayılan denetimi yapamaz, bu denetimin resmî kaydını kontrol edemez veya denetime itirazı karara bağlayamaz.*
+*Sade bir ifadeyle: anayasal bir sürece veya önceden yetkilendirilmiş bir sistem, kurum ya da sınırlı karar alanındaki paydaş düzeyinde bir karara güvenilebilmesi için bu süreçteki görevler birbirinden ayrılmalıdır. Bu taban hem [Anayasal Sözleşme Katmanı](../../z_subcore_definitions/corpus_and_authority.md#constitutional-contract-layer) hem de [Paydaşların Sistem Katılımı](../../core_05_band_participation.md#stakeholder-status-and-weight) için geçerlidir. Bir sonuç elde etmeye çalışan algılayan, makam, yapay zekâ sistemi, paydaş organı veya temsilci; aynı zamanda bağımsız olduğu varsayılan denetimi yapamaz, bu denetimin resmî kaydını kontrol edemez veya denetime itirazı karara bağlayamaz.*
 
 Bu bölüm, Beşinci Bölüm’de tanımlandığı üzere her [Maddi Açıdan Bağlayıcı Eylem](../../core_05_band_accountability.md#materially-binding-act) için geçerlidir. Bunlara şunlar dahildir:
 
@@ -352,7 +352,7 @@ Kayıtlar kimin ne yaptığını gösterir; ancak eylemin geçerli olduğunu tek
 
 - Üst dayanaklar: [§1](#1-purpose-scope-and-owner-boundary) ila [§8](#8-act-records-and-attributable-handoffs).
 - Sonraki bölümler: [Sekizinci Bölüm](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Dokuzuncu Bölüm](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [On İkinci Bölüm](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [On Üçüncü Bölüm](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Birlikte okuyun: [Yetki Hiyerarşisi ve İç Düzen](../../definitions/corpus_and_authority.md#owner-non-relocation) ve [Önsöz’deki sorumlu kaydı](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- Birlikte okuyun: [Yetki Hiyerarşisi ve İç Düzen](../../z_subcore_definitions/corpus_and_authority.md#owner-non-relocation) ve [Önsöz’deki sorumlu kaydı](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

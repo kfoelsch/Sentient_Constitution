@@ -12,15 +12,15 @@
 - منابع پسین: اصول:
   - [منفعت مادی](../../../../core_00.000_preamble.md#material-stake) مقیاس بر پایه;
   - [دو هدف قانون اساسی](../../../../core_00.000_preamble.md#two-constitutional-aims) — **هدف تداوم** (از طریق [زیرمبنای 8-B §4 ارزیابی گواهی کل نظام](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) از طریق [زیرمبنای 8-B §6 ارزیابی‌های کف حقوق و حوزه](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)).
-- جزء گروه: [اثرات سیستمی و تسخیر](../../../../definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
+- جزء گروه: [اثرات سیستمی و تسخیر](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
 - همراه با:
-  - [سیستمی](../../../../definitions/capture_and_resistance.md#defc-s103-systemic),
-  - [اثر مادی](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact),
-  - [مادیت](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality),
-  - [مادیت ویژه حوزه](../../../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (حوزه آثار سیستمی و برگشت‌ناپذیر آن),
-  - [حکمرانی مقیاس‌بندی‌شده با طبقه‌بندی](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance),
-  - [وابستگی](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-  - [خطر](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk), [شکست آبشاری](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure).
+  - [سیستمی](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s103-systemic),
+  - [اثر مادی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact),
+  - [مادیت](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality),
+  - [مادیت ویژه حوزه](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (حوزه آثار سیستمی و برگشت‌ناپذیر آن),
+  - [حکمرانی مقیاس‌بندی‌شده با طبقه‌بندی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance),
+  - [وابستگی](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
+  - [خطر](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk), [شکست آبشاری](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure).
 
 </details>
 
@@ -30,8 +30,8 @@
 
 - **چیستی**
   - **در دامنه:**
-    - **[اثر مادی](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) را که به سبب تعامل از مجموع آثار فردی فراتر می‌رود شامل می‌شود، از جمله تقویت ناشی از:**
-      - انتشار در روابط [وابستگی](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - **[اثر مادی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) را که به سبب تعامل از مجموع آثار فردی فراتر می‌رود شامل می‌شود، از جمله تقویت ناشی از:**
+      - انتشار در روابط [وابستگی](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
       - چرخه‌های بازخورد میان اجزا;
       - عبور از آستانه فقط در ترکیب;
       - آثار هم‌زمان تقویت‌کننده یکدیگر.
@@ -40,18 +40,18 @@
   - بیرون دامنه: مواردی که جمع هر اثر کافی است، زیرا تعامل اثر مادی کل را از آن جمع بیشتر نمی‌کند.
 <a id="systemic-materiality-a"></a>
 - **ردیابی**
-  - **خانواده سنجش تداوم:** [خانواده سنجش تداوم](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *آیا موجودات و نظام‌ها می‌توانند از نظر بوم‌شناختی، قابل اعتماد و در میان شکست‌ها دوام آورند؟*
+  - **خانواده سنجش تداوم:** [خانواده سنجش تداوم](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *آیا موجودات و نظام‌ها می‌توانند از نظر بوم‌شناختی، قابل اعتماد و در میان شکست‌ها دوام آورند؟*
 
     **ارزیابی اصلی: انتشار و چرخه بازخورد را در مسیرهای زیر بگنجانید**
-    - [وابستگی](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) مسیرها;
-    - [خطر](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk) مسیرها;
-    - [شکست آبشاری](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) مسیرها.
+    - [وابستگی](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) مسیرها;
+    - [خطر](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk) مسیرها;
+    - [شکست آبشاری](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) مسیرها.
 
     وقتی اثر ترکیبی از حاصل اجزای جدا بیشتر است تعامل را مادی بدانید و مازاد را به عنوان تقویت ثبت کنید.
   - **سنجه ثانویه: سنجه‌های همراه که پس از اثبات تقویت، مقیاس تعهدات را تنظیم می‌کنند:**
-    - [مادیت](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-    - [حکمرانی مقیاس‌بندی‌شده با طبقه‌بندی](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance);
-    - [سیستمی](../../../../definitions/capture_and_resistance.md#defc-s103-systemic).
+    - [مادیت](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality);
+    - [حکمرانی مقیاس‌بندی‌شده با طبقه‌بندی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance);
+    - [سیستمی](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s103-systemic).
 
     ارزیابی ثانویه: در بررسی یافته‌های اصلی، اثر ترکیبی تقویت‌شده را در تعیین مادیت و مقیاس‌بندی طبقه لحاظ کنید. هر اثر را فقط با آستانه خودش نسنجید.
 <a id="systemic-materiality-c"></a>
@@ -59,10 +59,10 @@
   - شکست اصلی: لحاظ نکردن آثار سیستمی هنگامی که تعامل اثر مادی را فراتر از جمع اجزای جدا تقویت می‌کند، از جمله:
     - سنجش هر اثر فقط با آستانه خودش;
     - حذف مسیرهای بازخورد یا انتشار از اثر کل.
-  - شکست ثانویه: نامادی دانستن اثر تقویت‌شده هنگامی که [مادیت](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality) یا [حکمرانی مقیاس‌بندی‌شده با طبقه‌بندی](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) لحاظ آن را لازم می‌داند.
+  - شکست ثانویه: نامادی دانستن اثر تقویت‌شده هنگامی که [مادیت](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality) یا [حکمرانی مقیاس‌بندی‌شده با طبقه‌بندی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) لحاظ آن را لازم می‌داند.
 
 ---
 
-**پرونده پیشین:** [systems_institutions_charters.md](../../../../definitions/systems_institutions_charters.md).
+**پرونده پیشین:** [systems_institutions_charters.md](../../../../z_subcore_definitions/systems_institutions_charters.md).
 
-**پرونده بعدی:** [harm_and_proportionality.md](../../../../definitions/harm_and_proportionality.md)
+**پرونده بعدی:** [harm_and_proportionality.md](../../../../z_subcore_definitions/harm_and_proportionality.md)

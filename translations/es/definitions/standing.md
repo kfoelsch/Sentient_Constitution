@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/standing.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/standing.md)
 
 # Standing
 

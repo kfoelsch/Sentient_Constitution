@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_04.010_data_types.md",
-  "source_file_sha256": "01909d8dcbacf53950c9d24f4c3f46ab840e9417f6af3bac728fe467c1ec5c5a",
+  "source_file_sha256": "b60aaf7fa6acaa70aaa16f62ef6d7aa25e04196b060c5516cbc75a2898d56cff",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 45455f80785fcb0ece1321370ce06fdb12241898 (move 1998) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -237,7 +237,7 @@
     "3.2": {
       "source_title": "3.2 When It Is Unclear",
       "source_anchor": "32-when-it-is-unclear",
-      "source_section_sha256": "fbfd5c1594cc3baf6f7c1726ad3e68dc68d515b300bc0f54a67f1b416f87cd47",
+      "source_section_sha256": "9a0d23073d6cac4c1ccd04e55dabe11e7f2fe29fbf3021d4c5b9f38bd213bb74",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

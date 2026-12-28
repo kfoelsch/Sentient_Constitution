@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/harm_and_proportionality.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/harm_and_proportionality.md)
 
 # Harm And Proportionality
 

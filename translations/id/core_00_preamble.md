@@ -42,11 +42,11 @@ Sistem hanya lulus jika jawaban pertanyaan pertama ya dan jawaban pertanyaan ked
 
 **Pertanyaan pertama:** sistem gagal jika salah satu hal berikut tidak diberi imbalan atau justru dikenai hukuman, secara terbuka ataupun diam-diam:
 
-- melaporkan masalah dengan iktikad baik ([Pelaporan yang Dilindungi (Pengungkapan Pelanggaran)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
+- melaporkan masalah dengan iktikad baik ([Pelaporan yang Dilindungi (Pengungkapan Pelanggaran)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - menggugat suatu keputusan
 - menolak ikut serta dalam perbuatan salah ([Bab Satu §17.5 Kewajiban untuk Menolak](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-Hukumannya dapat berupa pengucilan, pembalasan ([Pembalasan atas Pelaporan yang Dilindungi dan Gangguan Akses](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)), atau pengikisan semangat.
+Hukumannya dapat berupa pengucilan, pembalasan ([Pembalasan atas Pelaporan yang Dilindungi dan Gangguan Akses](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)), atau pengikisan semangat.
 
 **Pertanyaan kedua:** sistem gagal jika salah satu hal berikut mendatangkan imbalan, secara terbuka ataupun diam-diam:
 
@@ -104,10 +104,10 @@ Tinjauan di bawah mendaftar **kategori** pengukuran yang dipetakan ke [Dua Tujua
 |---|---|---|
 | **[Berkembang](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | Apakah makhluk sadar benar-benar ditopang dalam hidup, keselamatan, dan akses ke hal pokok? | [Kesejahteraan](../../core_05.040_band_continuity.md#wellbeing) · [Keselamatan, bahaya, dan risiko](../../core_05.040_band_continuity.md#safety-constraint) · [Akses lantai kelangsungan hidup](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[Kesinambungan](definitions/apex_continuity_aim.md#continuity-measurement-family)** | Dapatkah makhluk sadar dan sistem bertahan — secara ekologis, andal, dan menembus kegagalan? | [Jejak ekologis dan prasyarat lingkungan](../../core_05.040_band_continuity.md#ecological-footprint) · [Ketahanan, kebalikan, dan risiko sistemik](../../core_05.040_band_continuity.md#reversibility-constitutional) · [Ketergantungan dan aliran sumber daya](../../core_05.040_band_continuity.md#dependency) · [Dukungan lintas sistem](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[Partisipasi](definitions/apex_participation_leg.md#participation-measurement-family)** | Dapatkah makhluk sadar yang terdampak ikut serta secara adil — suara, akses, belajar, dan privasi? | [Keadilan, akses, dan keagenan](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [Privasi dan pengelolaan data yang bertanggung jawab](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[Partisipasi](definitions/apex_participation_leg.md#participation-measurement-family)** | Dapatkah makhluk sadar yang terdampak ikut serta secara adil — suara, akses, belajar, dan privasi? | [Keadilan, akses, dan keagenan](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [Privasi dan pengelolaan data yang bertanggung jawab](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[Pengawasan](definitions/apex_oversight_leg.md#oversight-measurement-family)** | Dapatkah makhluk sadar melihat, memverifikasi, dan mengandalkan apa yang diwakili sistem? | [Kebenaran dan kejujuran fakta](definitions/truth_and_publication.md#truth-constitutional-constraint) · [Keterpercayaan](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[Pertanggungjawaban](definitions/apex_accountability_leg.md#accountability-measurement-family)** | Apakah struktur imbalan, kuasa pasar, dan kewajiban menjawab menjaga kewajiban tetap nyata? | [Keselarasan insentif dan kejujuran pengganti](definitions/markets_incentives_innovation.md#incentive-alignment) · [Struktur pasar dan dapat diperebutkan](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[Ketepatan waktu](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | Apakah sengketa, koreksi, dan perbaikan diselesaikan selagi pemulihan masih berarti? | [Penyelesaian tepat waktu](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [Disiplin anti-tunda dan jalur penyelesaian](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| **[Ketepatan waktu](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | Apakah sengketa, koreksi, dan perbaikan diselesaikan selagi pemulihan masih berarti? | [Penyelesaian tepat waktu](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [Disiplin anti-tunda dan jalur penyelesaian](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
 | **[Kinerja konstitusional](definitions/apex_constitutional_performance.md#performance-measurement-family)** | Apakah hasil konstitusional disampaikan secara efisien tanpa pemborosan sia-sia? | [Efisiensi konstitusional](../../core_05.040_band_continuity.md#constitutional-efficiency) · [Beban yang dapat dihindari](../../core_05.040_band_continuity.md#avoidable-burden) · [Kapasitas produktif](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 Kategori pengukuran ini menunjukkan apa yang penting — tetapi tidak, sendirian, menetapkan setiap angka, rumus dana, aturan antarmuka, daftar akomodasi, metrik teknis, atau rancangan penilaian. Mereka menjadi mengikat hanya ketika bab tertentu atau instrumen yang diadopsi secara tegas menuntutnya.
@@ -140,7 +140,7 @@ Di mana Bab Enam, [Bab Tujuh](core_09.000_system_alignment_certification_evaluat
 - **Catatan standing** ([Bab Sebelas](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — ketika tindakan atau bahaya penting secara konstitusional, masukkan fakta terverifikasi ke berkas perkara formal tentang kontribusi atau pelanggaran; rumor dan reputasi saja tidak cukup.
 - **Koreksi dan pemulihan** ([Bab Tiga Belas §5.1 (*Pemulihan dan koreksi*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — perbaiki kegagalan yang mendasari dan berikan pengakuan, perbaikan, pemulihan, atau kompensasi yang proporsional kepada mereka yang dirugikan.
 - **Peninjauan forum** ([Bab Lima Belas](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture))
-  - Sengketa biasa di dalam sistem yang sudah diizinkan memakai jalur gugatan terbitan [Partisipasi Sistemik Pihak Terdampak](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) lebih dulu
+  - Sengketa biasa di dalam sistem yang sudah diizinkan memakai jalur gugatan terbitan [Partisipasi Sistemik Pihak Terdampak](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) lebih dulu
   - Jika jalur itu masih disengketakan, hilang, dikuasai, atau tidak dapat memberi pemulihan, rute menurut taruhan primer melalui forum yang diawasi
   - Forum itu menopang bukti, pemindahan yang sah, dan batas waktu di bawah **Pasal XXVI-C** (*Penyelesaian tepat waktu dan lantai anti-tunda*)
 
@@ -152,13 +152,13 @@ Di mana Bab Enam, [Bab Tujuh](core_09.000_system_alignment_certification_evaluat
 Tata kelola untuk memenuhi [**Tetrad Konstitusional**](#constitutional-tetrad) di bawah Konstitusi kita punya dua lapisan yang terkait tetapi berbeda:
 
 - [**Lapisan Kontrak Konstitusional**](definitions/corpus_and_authority.md#constitutional-contract-layer) mengatur izin atas kewenangan memerintah itu sendiri — siapa boleh memerintah, dengan mekanisme keabsahan apa, dan di bawah cakupan serta syarat tahan apa.
-- [**Partisipasi Sistemik Pihak Terdampak**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) mengatur partisipasi, perwakilan, dapat-digugat, dan [proses yang semestinya](../../definitions/accountability_and_redress.md#due-process-constitutional) yang terutang kepada makhluk sadar yang terdampak secara material oleh sistem, lembaga, dan ranah keputusan terbatas yang sudah diizinkan.
+- [**Partisipasi Sistemik Pihak Terdampak**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) mengatur partisipasi, perwakilan, dapat-digugat, dan [proses yang semestinya](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) yang terutang kepada makhluk sadar yang terdampak secara material oleh sistem, lembaga, dan ranah keputusan terbatas yang sudah diizinkan.
 
 Lapisan ini boleh tumpang tindih dalam praktik. Tumpang tindih itu tidak meruntuhkan mereka menjadi satu. Partisipasi tingkat pihak terdampak dalam sistem yang sudah diizinkan bukan pengganti izin konstitusional. Jalur gugatan terbitan, suara partisipasi, atau skor kepercayaan tidak sendirian memutuskan siapa boleh memerintah.
 
 Kemampuan untuk menggugat pada lapisan partisipasi merupakan langkah pertama biasa untuk sengketa dalam sistem yang telah mendapat wewenang: sentient yang terdampak terlebih dahulu menggunakan jalur tantangan yang diterbitkan. [Peninjauan forum](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture) yang independen tidak menggantikan jalur tersebut, dan jalur tersebut juga tidak menggantikan peninjauan forum ketika tetap disengketakan, tidak tersedia atau telah dikuasai, atau tidak dapat memberikan pemulihan yang diperlukan. [Urutan penyelesaian sengketa](../../core_15.000_forum.md#dispute-sequencing) menurut Bab Lima Belas menetapkan kapan perutean ke forum mengambil alih.
 
-Izin konstitusional juga tidak menghapus kewajiban yang terutang di bawah lapisan [Partisipasi Sistemik Pihak Terdampak](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster). Kewajiban itu tetap mencakup partisipasi, perwakilan, [dapat-digugat](../../definitions/accountability_and_redress.md#contestability), dan [proses yang semestinya](../../definitions/accountability_and_redress.md#due-process-constitutional) bagi makhluk sadar yang terdampak secara material oleh sistem, lembaga, dan ranah keputusan terbatas yang sudah diizinkan.
+Izin konstitusional juga tidak menghapus kewajiban yang terutang di bawah lapisan [Partisipasi Sistemik Pihak Terdampak](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster). Kewajiban itu tetap mencakup partisipasi, perwakilan, [dapat-digugat](../../z_subcore_definitions/accountability_and_redress.md#contestability), dan [proses yang semestinya](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) bagi makhluk sadar yang terdampak secara material oleh sistem, lembaga, dan ranah keputusan terbatas yang sudah diizinkan.
 
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. Prinsip, definisi, dan hak
@@ -258,7 +258,7 @@ Setiap langkah di bawah menyatakan apa yang menjadi wilayah bab dan apa yang dih
   - Bagaimana urusan dipindah atau digabung
   - Bagaimana aturan anti-menilai-sendiri menjaga forum yang dikuasai agar tidak menjadi rumah akhir satu-satunya
   - Batas waktu di bawah **Pasal XXV-C** (*Penyelesaian tepat waktu dan lantai anti-tunda*) menjaga perkara agar tidak duduk tak terselesaikan begitu lama sampai pemulihan tidak lagi berarti
-- **Yang dihasilkannya:** **Temuan terverifikasi** yang dapat membuka atau memperbarui catatan jejak, plus perutean sah menuju pemulihan dan [penyelesaian tepat waktu](../../definitions/accountability_and_redress.md#timely-resolution-constitutional). Forum mengawasi rantai; mereka tidak menggantikan pengukuran jejak Bab Delapan.
+- **Yang dihasilkannya:** **Temuan terverifikasi** yang dapat membuka atau memperbarui catatan jejak, plus perutean sah menuju pemulihan dan [penyelesaian tepat waktu](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional). Forum mengawasi rantai; mereka tidak menggantikan pengukuran jejak Bab Delapan.
 
 <a id="51-how-the-full-chain-fits-together"></a>
 #### 5.1 Bagaimana rantai penuh saling pas
@@ -287,7 +287,7 @@ Setiap ringkasan menyatakan apa yang menjadi wilayah bab dan apa yang dihasilkan
 **Bab Dua Belas — Kontrak konstitusional, keabsahan, dan pengelolaan bertanggung jawab** ([`core_12_governance.md`](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
 - **Yang menjadi wilayahnya:** Memiliki [**Lapisan Kontrak Konstitusional**](definitions/corpus_and_authority.md#constitutional-contract-layer) — siapa boleh memerintah, dengan mekanisme keabsahan apa, di bawah cakupan dan syarat tahan apa, dan dengan watak pengelolaan bertanggung jawab apa yang harus dijaga.
-- **Yang dihasilkannya:** Persyaratan izin dan keabsahan yang berbeda dari [**Partisipasi Sistemik Pihak Terdampak**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) dalam sistem yang sudah diizinkan — aturan kewenangan memerintah itu sendiri, bukan hanya partisipasi di dalamnya.
+- **Yang dihasilkannya:** Persyaratan izin dan keabsahan yang berbeda dari [**Partisipasi Sistemik Pihak Terdampak**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) dalam sistem yang sudah diizinkan — aturan kewenangan memerintah itu sendiri, bukan hanya partisipasi di dalamnya.
 
 **Bab Tiga Belas — Non-regresi** ([`core_13_non_regression.md`](../../core_15_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity))
 

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - زیریں: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - Cross-leg note: integrative with **Accountability** where contest and correction are implicated.
 - باب یکم basis: باب یکم §8.2, §3.3, §4, §12.1, §12.2 (see [قطب نما](../core_05__definitions_home.md#باب-پنجم-قطب-نما-اور-تعریف-کا-نقشہ) map).
-- ساتھ پڑھیں: Apply [حسن نیت](../../../definitions/truth_and_publication.md#good-faith), [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین), [انحصار](../../../core_05.040_band_continuity.md#dependency), [شفافیت](transparency_and_audit.md#شفافیت), [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری), [تصدیق پذیری](transparency_and_audit.md#تصدیق-پذیری), [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability), [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint), [خطرہ](../../../core_05.040_band_continuity.md#risk), and باب دوم تا چہارم mechanics where مادی طور پر شامل.
+- ساتھ پڑھیں: Apply [حسن نیت](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین), [انحصار](../../../core_05.040_band_continuity.md#dependency), [شفافیت](transparency_and_audit.md#شفافیت), [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری), [تصدیق پذیری](transparency_and_audit.md#تصدیق-پذیری), [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint), [خطرہ](../../../core_05.040_band_continuity.md#risk), and باب دوم تا چہارم mechanics where مادی طور پر شامل.
 
 </details>
 
@@ -76,7 +76,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- ساتھ پڑھیں: Apply [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین), [جائزے کی تکمیل کی پابندی](transparency_and_audit.md#جائزے-کی-تکمیل-کی-پابندی), [مخالفانہ، پیمانہ شدہ، اور استحصالی شرائط](materiality_and_scrutiny.md#مخالفانہ-پیمانہ-شدہ-اور-استحصالی-شرائط), [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری), [تناسب](../../../definitions/harm_and_proportionality.md#proportionality), [نظام کی سرحدیں](../../../core_05.040_band_continuity.md#system-boundaries), and باب دوم تا چہارم mechanics where مادی طور پر شامل.
+- ساتھ پڑھیں: Apply [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین), [جائزے کی تکمیل کی پابندی](transparency_and_audit.md#جائزے-کی-تکمیل-کی-پابندی), [مخالفانہ، پیمانہ شدہ، اور استحصالی شرائط](materiality_and_scrutiny.md#مخالفانہ-پیمانہ-شدہ-اور-استحصالی-شرائط), [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری), [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [نظام کی سرحدیں](../../../core_05.040_band_continuity.md#system-boundaries), and باب دوم تا چہارم mechanics where مادی طور پر شامل.
 
 </details>
 
@@ -138,9 +138,9 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - prestige;
     - scale; or
     - complexity.
-  - **ثانوی پیمائش:** [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری), [تصدیق پذیری](transparency_and_audit.md#تصدیق-پذیری), [شفافیت](transparency_and_audit.md#شفافیت), and [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **ثانوی پیمائش:** [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری), [تصدیق پذیری](transparency_and_audit.md#تصدیق-پذیری), [شفافیت](transparency_and_audit.md#شفافیت), and [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **ثانوی جائزہ:** بنیادی پیمائش جانچتے ہوئے also check [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری), [تصدیق پذیری](transparency_and_audit.md#تصدیق-پذیری), and [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [پیش بینی کی مستعدی](truth_and_publication.md#پیش-بینی-کی-مستعدی).
+    **ثانوی جائزہ:** بنیادی پیمائش جانچتے ہوئے also check [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری), [تصدیق پذیری](transparency_and_audit.md#تصدیق-پذیری), and [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [پیش بینی کی مستعدی](truth_and_publication.md#پیش-بینی-کی-مستعدی).
   - **ثالثی پیمائش:** [متبادل اشاروں کا انحراف](materiality_and_scrutiny.md#متبادل-اشاروں-کا-انحراف) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **ثالثی جائزہ:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [متبادل اشاروں کا انحراف](materiality_and_scrutiny.md#متبادل-اشاروں-کا-انحراف) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 
 - **یہ کیا ہے**
   - **دائرے میں:** A standard of reasonable analysis sized to impact, covering:
-    - analysis depth that scales with [مادی اثر](materiality_and_scrutiny.md#مادی-اثر), [خطرہ](../../../core_05.040_band_continuity.md#risk), and [انحصار](../../../core_05.040_band_continuity.md#dependency) under [تناسب](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [مادی اثر](materiality_and_scrutiny.md#مادی-اثر), [خطرہ](../../../core_05.040_band_continuity.md#risk), and [انحصار](../../../core_05.040_band_continuity.md#dependency) under [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - required evaluation boundaries, including:
       - interactions;
       - dependency;
@@ -233,7 +233,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *سادہ الفاظ میں: even true publication can be constrained when it foreseeably enables targeted harm, coercion, large-scale harmful coordination, or cascading failure.*
 
 - **یہ کیا ہے**
-  - **دائرے میں:** Publication that goes out through channels that can broadly affect the shared information environment ([معلوماتی کرہ](../../../definitions/privacy_and_information.md#info-sphere)), cause [نقصان](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **دائرے میں:** Publication that goes out through channels that can broadly affect the shared information environment ([معلوماتی کرہ](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [نقصان](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **دائرے سے باہر:** Ordinary true reporting without a foreseeable systemic-harm or harmful-coordination pathway, or ordinary truthfulness disputes under the recklessness floor.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **کیسے ناپیں اور جانچیں**
@@ -243,12 +243,12 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - ہم آহنگی؛
     - [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint);
     - exploitation of vulnerabilities; and
-    - [معلوماتی کرہ](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [معلوماتی کرہ](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **کیا قائم رہنا چاہیے**
   - Even factually accurate publication is constrained where its primary or [معقول طور پر پیش بینی کے قابل](truth_and_publication.md#معقول-طور-پر-پیش-بینی-کے-قابل) effect is to enable:
     - targeted [نقصان](../../../core_05.035_band_accountability.md#harm);
-    - [جبر اور ہیرا پھیری](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [جبر اور ہیرا پھیری](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - large-scale harmful ہم آহنگی؛
     - [زنجیری ناکامی](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت).
@@ -266,7 +266,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *سادہ الفاظ میں: do not publish restricted data or expose another sentient's protected inner cognitive or emotional states.*
 
 - **یہ کیا ہے**
-  - **دائرے میں:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [معلوماتی کرہ](../../../definitions/privacy_and_information.md#info-sphere).
+  - **دائرے میں:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [معلوماتی کرہ](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **دائرے سے باہر:** Ordinary public facts, lawfully released information, or publication limited for systemic-harm reasons rather than for protected data or internal-state exposure.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **کیسے ناپیں اور جانچیں**
@@ -288,7 +288,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *سادہ الفاظ میں: if you publish something as fact, do not knowingly lie — and do not recklessly ignore accuracy, uncertainty, context, or material interpretive limits.*
 
 - **یہ کیا ہے**
-  - **دائرے میں:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [معلوماتی کرہ](../../../definitions/privacy_and_information.md#info-sphere).
+  - **دائرے میں:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [معلوماتی کرہ](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **دائرے سے باہر:**
     - opinion, commentary, or satire that is not presented as a factual assertion; and
     - good-faith error that is neither knowing falsity nor reckless disregard for accuracy, uncertainty, context, or material interpretive limits.
@@ -301,10 +301,10 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - uncertainty;
     - context; or
     - material interpretive limits,
-    from good-faith observation and bounded interpretation, under [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی) and [حسن نیت](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی) and [حسن نیت](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **کیا قائم رہنا چاہیے**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by باب یازدهم **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی), [حسن نیت](../../../definitions/truth_and_publication.md#good-faith), and [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت).
+  - Good-faith publication of observations, evidence, and bounded interpretations is governed by باب یازدهم **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی), [حسن نیت](../../../z_subcore_definitions/truth_and_publication.md#good-faith), and [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت).
   - **بنیادی ناکامی:** knowingly false publication, or publication made with reckless disregard for:
     - accuracy;
     - uncertainty;
@@ -407,5 +407,5 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - selective disclosure; or
     - structurally misleading presentation —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, and uncertain.
-  - **ثانوی ناکامی:** jargon, stacked complexity, or procedural opacity used to defeat [چیلنج پذیری](../../../definitions/accountability_and_redress.md#contestability) or [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) where materially relevant.
+  - **ثانوی ناکامی:** jargon, stacked complexity, or procedural opacity used to defeat [چیلنج پذیری](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [آڈٹ پذیری](transparency_and_audit.md#آڈٹ-پذیری) where materially relevant.
   - **ثالثی ناکامی:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where باب یکم forbids that substitution, or refusal of correction after [متبادل اشاروں کا انحراف](materiality_and_scrutiny.md#متبادل-اشاروں-کا-انحراف) is reasonably observable.

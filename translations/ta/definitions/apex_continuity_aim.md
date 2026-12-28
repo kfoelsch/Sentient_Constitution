@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -12,7 +12,7 @@
 
 > கீழே உள்ள உள்ளடக்கம் **வாசிப்பவருக்கான வழிகாட்டல் மட்டும்**. இது இந்தக் கோப்பிலோ பிற அத்தியாயங்களிலோ பிணைக்கும் கடமைகளைச் சேர்க்கவோ, குறைக்கவோ, சுருக்கவோ செய்யாது.
 >
-> இந்தக் கோப்பு [ஆங்கில அத்தியாயம் ஐந்து, தொடர்ச்சி அரசியலமைப்பு நோக்கத்தின்](../../../definitions/apex_continuity_aim.md) **வாசிப்பு-மொழி முன்னோடி**. இது உணர்வுள்ளோர் அரசியலமைப்பின் **பிணைக்கும் பகுதி அல்ல**. இது **இரண்டாவது அரசியலமைப்பு அல்ல**. இது **அனுப்பும் பதிப்பு அல்ல**. இது `SC-Corpus-2026.08.09`-இல் **பொருத்தப்பட்டுள்ளது**. இந்த மொழிபெயர்ப்பும் ஆங்கில மூலமும் முரண்படுவதாகத் தோன்றினால், எண்ணிடப்பட்ட [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) வெல்லும். வாசிப்பு வரிசையும் பதிப்பு மீத்தரவும் [README.md](../../../README.md)-இல் பேணப்படுகின்றன. முறையும் சொற்களஞ்சியமும்: [translations/ta/README.md](../README.md).
+> இந்தக் கோப்பு [ஆங்கில அத்தியாயம் ஐந்து, தொடர்ச்சி அரசியலமைப்பு நோக்கத்தின்](../../../z_subcore_definitions/apex_continuity_aim.md) **வாசிப்பு-மொழி முன்னோடி**. இது உணர்வுள்ளோர் அரசியலமைப்பின் **பிணைக்கும் பகுதி அல்ல**. இது **இரண்டாவது அரசியலமைப்பு அல்ல**. இது **அனுப்பும் பதிப்பு அல்ல**. இது `SC-Corpus-2026.08.09`-இல் **பொருத்தப்பட்டுள்ளது**. இந்த மொழிபெயர்ப்பும் ஆங்கில மூலமும் முரண்படுவதாகத் தோன்றினால், எண்ணிடப்பட்ட [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) வெல்லும். வாசிப்பு வரிசையும் பதிப்பு மீத்தரவும் [README.md](../../../README.md)-இல் பேணப்படுகின்றன. முறையும் சொற்களஞ்சியமும்: [translations/ta/README.md](../README.md).
 >
 > **முந்தையது (இந்த மொழியில்):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -26,7 +26,7 @@
 
 - மேல்வழி: [அத்தியாயம் ஐந்து திசைகாட்டி](../core_05__definitions_home.md#அததயயம-ஐநத-தசகடடயம-வரயற-வரபடமம); [இரண்டு அரசியலமைப்பு நோக்கங்கள்](../core_00_preamble.md#two-constitutional-aims); எளிய-மொழி நோக்கம் [முகவுரை §1](../core_00_preamble.md#continuity)-இல்.
 - கீழ்வழி: கோட்பாடுகள்: [அத்தியாயம் ஒன்று §4.1 மீள்திறனும் சுய-குணப்படுத்தல் வடிவமைப்பும்](../core_01_a_values_principles.md#10-resilience-and-self-healing-design); [§12 பகிர்ந்த-அமைப்புத் திறன்](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 அரசியலமைப்பு விளைவுக் கூற்றுக் கட்டுப்பாடு](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [அரசியலமைப்பு நோக்கச் சிதைவு](apex_continuity_aim.md#continuity-aim-decomposition); [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band)-இல் தொடர்ச்சித் தலைப்புத் தொகுதிகள்.
-- இதனுடன் படிக்க: [பொறுப்பான நிர்வாகம்](../../../core_05.040_band_continuity.md#stewardship), [பொறுப்பான நிர்வாகக் குறை](../../../core_05.040_band_continuity.md#stewardship-defect), [சூழலியல் முழுமை](../../../core_05.040_band_continuity.md#ecological-integrity), [சார்பு](../../../core_05.040_band_continuity.md#dependency), [பதிலீட்டு விலகல்](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [இருப்பு இடர்](../../../core_05.040_band_continuity.md#existential-risk), [தொடர் தோல்வி](../../../core_05.040_band_continuity.md#cascading-failure), [செழிப்பு](apex_flourishing_aim.md#flourishing-constitutional) (இணை நோக்கம் — எதையும் மற்றதன் செலவில் பின்தொடரக் கூடாது; குறுகிய கால ஆதாயங்களைப் பின்தொடர்ந்து **பங்கேற்பு**, **மேற்பார்வை**, **பொறுப்புக்கூறல்**, அல்லது **காலந்தவறாமையை** [பொருள் பங்கு](../core_00_preamble.md#material-stake) கேட்பதற்குக் கீழே காலி செய்வது **தொடர்ச்சியை** தோல்வியுறச் செய்கிறது, அண்மைக்கால வெளியீடுகள் உயர்ந்தாலும்), [அரசியலமைப்பு நான்மம்](../core_00_preamble.md#constitutional-tetrad) [பொருள் பங்கிற்கு](../core_00_preamble.md#material-stake) அளவிடப்பட்டது (தொடர்ச்சி எப்படி சட்டபூர்வமாக இருக்கிறது — ஐந்தாவது கட்டுமானத் துண்டு அல்ல), தொடர்ச்சி அளவீட்டுக் குடும்பம், மற்றும் [அத்தியாயம் ஐந்து அகரவரிசை அடைவு](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- இதனுடன் படிக்க: [பொறுப்பான நிர்வாகம்](../../../core_05.040_band_continuity.md#stewardship), [பொறுப்பான நிர்வாகக் குறை](../../../core_05.040_band_continuity.md#stewardship-defect), [சூழலியல் முழுமை](../../../core_05.040_band_continuity.md#ecological-integrity), [சார்பு](../../../core_05.040_band_continuity.md#dependency), [பதிலீட்டு விலகல்](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [இருப்பு இடர்](../../../core_05.040_band_continuity.md#existential-risk), [தொடர் தோல்வி](../../../core_05.040_band_continuity.md#cascading-failure), [செழிப்பு](apex_flourishing_aim.md#flourishing-constitutional) (இணை நோக்கம் — எதையும் மற்றதன் செலவில் பின்தொடரக் கூடாது; குறுகிய கால ஆதாயங்களைப் பின்தொடர்ந்து **பங்கேற்பு**, **மேற்பார்வை**, **பொறுப்புக்கூறல்**, அல்லது **காலந்தவறாமையை** [பொருள் பங்கு](../core_00_preamble.md#material-stake) கேட்பதற்குக் கீழே காலி செய்வது **தொடர்ச்சியை** தோல்வியுறச் செய்கிறது, அண்மைக்கால வெளியீடுகள் உயர்ந்தாலும்), [அரசியலமைப்பு நான்மம்](../core_00_preamble.md#constitutional-tetrad) [பொருள் பங்கிற்கு](../core_00_preamble.md#material-stake) அளவிடப்பட்டது (தொடர்ச்சி எப்படி சட்டபூர்வமாக இருக்கிறது — ஐந்தாவது கட்டுமானத் துண்டு அல்ல), தொடர்ச்சி அளவீட்டுக் குடும்பம், மற்றும் [அத்தியாயம் ஐந்து அகரவரிசை அடைவு](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -58,7 +58,7 @@
   - **முதன்மைத் தோல்வி:**
     - திருத்தங்களை என்றென்றும் தள்ளிப்போட **தொடர்ச்சியை** பயன்படுத்துதல்;
     - மறைந்த இடர் இறக்கிவிடல், மீளமுடியாத தீங்கு, அல்லது சூழலியல் சுமைகளைப் பிறர் மீது இடமாற்றுதல் ஆகியவற்றில் நிற்கும்போது «நிலைத்தன்மையை» இணக்கமாகக் கருதுதல்;
-    - சாதாரண «விளக்குகளை எரிய வை» பேச்சால் [சவால் செய்யக்கூடிய தன்மையை](../../../definitions/accountability_and_redress.md#contestability) அல்லது [காலந்தவறாத் தீர்வை](../../../definitions/accountability_and_redress.md#timely-resolution) தடுப்பது; அல்லது
+    - சாதாரண «விளக்குகளை எரிய வை» பேச்சால் [சவால் செய்யக்கூடிய தன்மையை](../../../z_subcore_definitions/accountability_and_redress.md#contestability) அல்லது [காலந்தவறாத் தீர்வை](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) தடுப்பது; அல்லது
     - [அத்தியாயம் ஒன்று §6](../core_01_b_interaction_interpretation.md) கீழ் தெளிவான அனுமதி இல்லாமல் [செழிப்பை](apex_flourishing_aim.md#flourishing-constitutional) பொருள்ரீதியாகத் தோற்கடிக்கும் விதத்தில் **தொடர்ச்சியை** பின்தொடர்தல்.
 
 ---
@@ -120,7 +120,7 @@
 
 *எளிய சொற்களில்: இந்தக் கேள்விகள் உணர்வுள்ளோரும் அவர்கள் சார்ந்திருக்கும் உயிருள்ள அமைப்புகளும் நீடிக்க முடியுமா என்று கேட்கின்றன — சூழலியலாகவும், நம்பகமாகவும், தோல்வி வழியாகவும். இது தொடர்ச்சி அளவீட்டுக் குடும்பத்துக்கான அத்தியாயம் ஐந்து இல்லம்; முகவுரை §2 எளிய-மொழி வகைக் கேள்வியை வைத்திருக்கிறது, குடும்ப அட்டவணையும் வரையறை வழிமாற்றமும் இங்கு வாழ்கின்றன.*
 
-*பொருண்மை* ([பொருண்மைத் தீர்மானம்](../../../definitions/materiality_and_scrutiny.md#materiality)) ஒருங்கிணைப்பு — தனி அளவீட்டு வகை அல்ல. [பொருள் பங்கின்](../core_00_preamble.md#material-stake) கீழ் இந்தக் குடும்பம் எவ்வளவு வலுவாகப் பொருந்துகிறது என்பதை அளவிடுகிறது.
+*பொருண்மை* ([பொருண்மைத் தீர்மானம்](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) ஒருங்கிணைப்பு — தனி அளவீட்டு வகை அல்ல. [பொருள் பங்கின்](../core_00_preamble.md#material-stake) கீழ் இந்தக் குடும்பம் எவ்வளவு வலுவாகப் பொருந்துகிறது என்பதை அளவிடுகிறது.
 
 | துணைக்குடும்பம் | எளிய கேள்வி | முதன்மை அரசியலமைப்புப் பயன்பாடு |
 |---|---|---|
@@ -137,4 +137,4 @@
 
 **அடுத்த கோப்பு (இந்த மொழியில்):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**பிணைக்கும் மூலம்:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**பிணைக்கும் மூலம்:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

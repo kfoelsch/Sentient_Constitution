@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -13,7 +13,7 @@
 
 - بالائی: [باب دوم §1 — مقصد اور کردار](../core_02_definition_structure.md#1-مقصد-اور-کردار)؛ [باب دوم §2 تعریف کی سالمیت کا تقاضا](../core_02_definition_structure.md#2-تعریف-کی-سالمیت-کا-تقاضا)؛ [باب سوم §2 — قابلِ مشاہدہ نظامی رویے سے عدمِ اطاعت](../core_03_definition_integrity.md#2-قابل-مشاہدہ-نظامی-رویے-سے-عدم-اطاعت)۔
 - زیریں: [باب چہارم §§1 اور 4 — خصوصی نفاذ اور بوجھ کی تقسیم؛ اطاعت ثبوت معیار](../core_04_burden_traceability_verification.md#1-خصوصی-نفاذ-اور-بوجھ-کی-تقسیم)؛ [باب ہشتم — شراکت، خلاف ورزی، اور کیفیت کا ماڈل](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)؛ [عدمِ اطاعت دریافت پروفائل](../../../core_05.035_band_accountability.md#non-compliance-finding-profile)۔
-- ساتھ پڑھیں: [باب یکم §11.3 عدمِ ہم آہنگی کی دریافت](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) اور [§11.4 عدمِ ہم آہنگی کی اصلاح اور قبضے کا جواب](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **آئینی عدمِ ہم آہنگی** ذمہ دارانہ انتظام اور محرکات کی پھٹن ہے؛ یہ **عدمِ اطاعت** کا متبادل لیبل نہیں؛ [بقایا خطرہ / عدمِ ہم آہنگی](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — تخفیف کے بعد محدود بقایا خطرہ؛ [نظام ہم آہنگی سرٹیفیکیشن](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — باب ہفتم کا سرٹیفیکیشن پل، عام عدمِ اطاعت فیصلہ نہیں۔
+- ساتھ پڑھیں: [باب یکم §11.3 عدمِ ہم آہنگی کی دریافت](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) اور [§11.4 عدمِ ہم آہنگی کی اصلاح اور قبضے کا جواب](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **آئینی عدمِ ہم آہنگی** ذمہ دارانہ انتظام اور محرکات کی پھٹن ہے؛ یہ **عدمِ اطاعت** کا متبادل لیبل نہیں؛ [بقایا خطرہ / عدمِ ہم آہنگی](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — تخفیف کے بعد محدود بقایا خطرہ؛ [نظام ہم آہنگی سرٹیفیکیشن](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — باب ہفتم کا سرٹیفیکیشن پل، عام عدمِ اطاعت فیصلہ نہیں۔
 
 </details>
 
@@ -30,7 +30,7 @@
     فراری رویہ جو کسی تعریف کا پورا معنی، جائزہ، یا حقیقی دنیا کے تقاضے تنگ کرے، [باب سوم](../core_03_definition_integrity.md#باب-سوم-تعریف-کی-سالمیت-فرار-اور-عدم-اطاعت) کے تحت عدمِ اطاعت گنا جاتا ہے۔ ایک برگ تعریف سے باہر آئینی فرائض پر وہی ضبط لاگو ہوتا ہے جہاں باب دوم تا چہارم تفسیر، ثبوت، اور سراغ پر حکمرانی کرتے ہیں۔
   - **دائرے سے باہر:**
     - ذمہ دارانہ انتظام اور محرکات کی تہہ پر **آئینی عدمِ ہم آہنگی** (باب یکم §11)؛
-    - تخفیف کے بعد محدود خطرے کی حالت کے طور پر [بقایا خطرہ / عدمِ ہم آہنگی](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment)؛
+    - تخفیف کے بعد محدود خطرے کی حالت کے طور پر [بقایا خطرہ / عدمِ ہم آہنگی](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment)؛
     - باب ہفتم کے تحت نظام ہم آہنگی سرٹیفیکیشن کی حیثیت؛ اور
     - باب ہشتم کے خلاف ورزی محور کے خانے کے لیبل (وہ تصدیق شدہ دریافتیں درجہ بند کرتے ہیں اور یہ دوبارہ نہیں بتاتے کہ تعریف پوری ہوئی یا نہیں)۔
 <a id="non-compliance-a"></a>

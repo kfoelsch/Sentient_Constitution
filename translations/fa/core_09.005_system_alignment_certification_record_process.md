@@ -33,7 +33,7 @@
   - [§10](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) (*سابقه، گواهی مجدد و پل جایگاه*)؛
   - [فصل دهم](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement) (10.000)؛
   - [فصل سیزدهم](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (13.000).
-- همراه با این موارد خوانده شود: **[CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*مسیریابی عملیات، انتقال، گواهی و رفتار نمایندگی*) و **[CF-13.425](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*حفاظت‌های یکپارچگی، عملیات ضدتسخیر و حمایت علیه داوری خود*).
+- همراه با این موارد خوانده شود: **[CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*مسیریابی عملیات، انتقال، گواهی و رفتار نمایندگی*) و **[CF-13.425](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*حفاظت‌های یکپارچگی، عملیات ضدتسخیر و حمایت علیه داوری خود*).
 
 </details>
 
@@ -144,7 +144,7 @@ flowchart TB
   - [فصل سیزده §4](core_11_forum.md#4-forum-family-definitions--accountability-through-adjudication) (*خانواده‌های فوروم، گواهی‌سازی هم‌راستایی با راهبری یکپارچگی، ارجاع مؤلفه و اعتبارسنجی*)؛
   - [فصل سیزده §3](core_11_forum.md#3-transfer-consolidation-and-coordination--continuity-and-anti-capture) (*هماهنگی هم‌راستایی با راهبری یکپارچگی و منع خودداوری*)؛ خانواده سنجش به‌موقع‌بودن (*حل‌وفصل به‌موقع و انضباط ضدتأخیر*)؛
   - [چهارگانه قانون اساسی](core_00_preamble.md#constitutional-tetrad): **مشارکت**، **نظارت**، **پاسخ‌گویی** و **به‌موقع‌بودن**؛
-  - [امکان اعتراض](../../definitions/accountability_and_redress.md#contestability).
+  - [امکان اعتراض](../../z_subcore_definitions/accountability_and_redress.md#contestability).
 - پیامدها:
   - [§7](#7-certification-outcomes) (*پیامدها و دروازه راه‌اندازی*)؛
   - [بخش C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (*محتوا و یکپارچگی سابقه*)؛
@@ -207,7 +207,7 @@ flowchart TB
 
 *به زبان ساده: گواهی‌کردن اینکه یک سامانه با هم‌راستایی قانون اساسی سازگار است، به بررسی مستقل شواهد و نگرانی‌های ذی‌نفعان نیاز دارد. انواع مختلف فوروم هرکدام بخش مشخصی از این کار را انجام می‌دهند. موجودات ذی‌شعور متأثر می‌توانند پیش از انتشار نتیجه، شواهد اضافه کنند و از مسیرهای اعتراض مؤلفه و یکپارچگی به بازبینی اعتراض کنند. هیچ تخصص واحدی نمی‌تواند کل فرایند را به‌تنهایی اداره کند، حتی بازبینی فنی یا هماهنگی یکپارچگی.*
 
-این بخش **نقش مؤلفه‌ای** را برای هر خانواده فوروم در گواهی‌سازی هم‌راستایی سامانه تعیین می‌کند. این نقش همه نوبت‌های گواهی‌سازی، اعتبارسنجی یا گواهی‌سازی مجدد را دربرمی‌گیرد، حتی نوبتی که به لغو یا عدم گواهی‌سازی ختم شود، و سوابق مرتبط طبق [بخش C §8 سابقه گواهی‌سازی سامانه](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record). این نقش‌ها مبنای ترتیب نظارت در [§6.2 ترتیب نظارت](#62-supervisory-sequence) هستند. تعریف‌های کامل فوروم‌ها و جزئیات مسیردهی در [فصل سیزده](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction)، [CF-13.405](../../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*تشکیل فوروم، نگاشت ساختار فوروم و ساختار شعب*) و [CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*مسیردهی عملیات، انتقال، گواهی‌سازی و رفتار نمایندگی*) می‌مانند. در اینجا هر خانواده فقط نقش محدود خود را در تهیه، نظارت یا اعتراض به سابقه گواهی‌سازی دارد و کاری را که به خانواده دیگری تعلق دارد تصاحب نمی‌کند.
+این بخش **نقش مؤلفه‌ای** را برای هر خانواده فوروم در گواهی‌سازی هم‌راستایی سامانه تعیین می‌کند. این نقش همه نوبت‌های گواهی‌سازی، اعتبارسنجی یا گواهی‌سازی مجدد را دربرمی‌گیرد، حتی نوبتی که به لغو یا عدم گواهی‌سازی ختم شود، و سوابق مرتبط طبق [بخش C §8 سابقه گواهی‌سازی سامانه](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record). این نقش‌ها مبنای ترتیب نظارت در [§6.2 ترتیب نظارت](#62-supervisory-sequence) هستند. تعریف‌های کامل فوروم‌ها و جزئیات مسیردهی در [فصل سیزده](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction)، [CF-13.405](../../z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*تشکیل فوروم، نگاشت ساختار فوروم و ساختار شعب*) و [CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*مسیردهی عملیات، انتقال، گواهی‌سازی و رفتار نمایندگی*) می‌مانند. در اینجا هر خانواده فقط نقش محدود خود را در تهیه، نظارت یا اعتراض به سابقه گواهی‌سازی دارد و کاری را که به خانواده دیگری تعلق دارد تصاحب نمی‌کند.
 
 <a id="611-four-seats-in-a-certification"></a>
 
@@ -382,10 +382,10 @@ flowchart TB
 
 هر ارسال در جریان بازبینی وارد **یک دفتر ثبت ارسال‌های بازبینی** می‌شود که دارنده کرسی سابقه آن را به‌عنوان بخشی از سابقه گواهی‌سازی سامانه نگه می‌دارد. دفتر چنین کار می‌کند:
 
-- **ارسال را کجا بفرستند:** برای دارنده کرسی سابقه یا هر فوروم تعیین‌شده. فورومی که ارسال را دریافت می‌کند، آن را در محدوده هدف دریافت طبقه متناظر با رده سامانه به دارنده کرسی سابقه می‌فرستد ([CF-13.445 §3.1](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*هدف‌های مرحله و کران‌های بیرونی*)).
+- **ارسال را کجا بفرستند:** برای دارنده کرسی سابقه یا هر فوروم تعیین‌شده. فورومی که ارسال را دریافت می‌کند، آن را در محدوده هدف دریافت طبقه متناظر با رده سامانه به دارنده کرسی سابقه می‌فرستد ([CF-13.445 §3.1](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*هدف‌های مرحله و کران‌های بیرونی*)).
 - **دارنده کرسی سابقه چه می‌کند:** ارسال را با تاریخ، منبع و فوروم مرتبط ثبت می‌کند؛ دریافت را به فرستنده اطلاع می‌دهد، آن را به فوروم می‌فرستد و بعداً کاری را که فوروم با آن کرده ثبت می‌کند.
 - **بدون دروازه‌بانی:** دارنده کرسی سابقه ارتباط یا وزن ارسال را قضاوت نمی‌کند و اجازه ردکردن، حذف یا تأخیر آن را ندارد.
-- **ارسال ناشناس و محرمانه:** فرستنده می‌تواند درخواست ناشناس‌ماندن یا محرمانگی کند. تا زمانی که فوروم راهبر تصمیم بگیرد، هویت فرستنده و هر بخشی از ارسال که آن را آشکار کند از همگان، از جمله گرداننده، پنهان می‌ماند. اگر فوروم راهبر محرمانگی را موجه بداند، همان‌طور که [گزارش‌دهی حفاظت‌شده (سوت‌زنی)](../../definitions/timing_and_urgency.md#tier-window) از گزارش‌دهنده حفاظت می‌کند، هویت مخفی می‌ماند و ارسال همچنان ثبت و فرستاده می‌شود. اگر محرمانگی را ناموجه بداند، پیش از هر افشا به فرستنده اطلاع می‌دهد تا فرستنده بتواند ارسال را پس بگیرد. تلافی‌جویی علیه فرستنده یا مداخله در ارسال، [تلافی گزارش‌دهی حفاظت‌شده و مداخله در دسترسی](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) است.
+- **ارسال ناشناس و محرمانه:** فرستنده می‌تواند درخواست ناشناس‌ماندن یا محرمانگی کند. تا زمانی که فوروم راهبر تصمیم بگیرد، هویت فرستنده و هر بخشی از ارسال که آن را آشکار کند از همگان، از جمله گرداننده، پنهان می‌ماند. اگر فوروم راهبر محرمانگی را موجه بداند، همان‌طور که [گزارش‌دهی حفاظت‌شده (سوت‌زنی)](../../z_subcore_definitions/timing_and_urgency.md#tier-window) از گزارش‌دهنده حفاظت می‌کند، هویت مخفی می‌ماند و ارسال همچنان ثبت و فرستاده می‌شود. اگر محرمانگی را ناموجه بداند، پیش از هر افشا به فرستنده اطلاع می‌دهد تا فرستنده بتواند ارسال را پس بگیرد. تلافی‌جویی علیه فرستنده یا مداخله در ارسال، [تلافی گزارش‌دهی حفاظت‌شده و مداخله در دسترسی](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) است.
 - **چه کسی دفتر را می‌بیند:** همه. دفتر با سابقهٔ گواهی سامانهٔ گواهی سامانه منتشر می‌شود و قواعد افشای [بخش C §8.2 شفافیت و حسابرسی‌پذیری سابقه](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) اعمال می‌شوند؛ پس فقط محدودیتی که ایمنی یا امنیت آن را توجیه کند می‌تواند موردی را از دید پنهان کند.
 
 <a id="63-contestability-chain"></a>
@@ -573,7 +573,7 @@ flowchart TB
 
 ##### ۷.۱.۲ پایلوت‌ها
 
-قاعده راه‌اندازی برای [پایلوت](../../definitions/system_certification.md#pilot) همانند استقرار کامل اعمال می‌شود. پایلوت طبق [بخش A §2.3 گواهی‌سازی پایلوت](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)، با سابقهٔ گواهی سامانهٔ گواهی سامانه خودش و متناسب با دامنه‌اش گواهی می‌شود. گواهی‌سازی آن تنها دامنه، جمعیت و مدتی را دربرمی‌گیرد که در سابقه آمده است. استقرار کامل به گواهی‌سازی جداگانه نیاز دارد؛ هرچند می‌تواند از سابقه پایلوت بهره بگیرد.
+قاعده راه‌اندازی برای [پایلوت](../../z_subcore_definitions/system_certification.md#pilot) همانند استقرار کامل اعمال می‌شود. پایلوت طبق [بخش A §2.3 گواهی‌سازی پایلوت](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)، با سابقهٔ گواهی سامانهٔ گواهی سامانه خودش و متناسب با دامنه‌اش گواهی می‌شود. گواهی‌سازی آن تنها دامنه، جمعیت و مدتی را دربرمی‌گیرد که در سابقه آمده است. استقرار کامل به گواهی‌سازی جداگانه نیاز دارد؛ هرچند می‌تواند از سابقه پایلوت بهره بگیرد.
 
 <a id="72-certification-defects-and-correction"></a>
 
@@ -702,7 +702,7 @@ flowchart TB
 
 ##### 7.4.1 رد و لغو چیست
 
-**رد** ([رد گواهی](../../definitions/system_certification.md#certification-denial)) نتیجهٔ گواهی‌نشدن ([§7 نتایج گواهی](#7-certification-outcomes)) است که با امتناع از صدور گواهی حاصل می‌شود. **لغو** ([لغو گواهی](../../definitions/system_certification.md#certification-revocation)) نتیجهٔ پس‌گرفتن است که با بازپس‌گیری گواهیِ از پیش صادرشده تحقق می‌یابد. این‌ها نام‌های سادهٔ نتیجه‌هایی هستند که از قبل در [§7 نتایج گواهی](#7-certification-outcomes) آمده‌اند.
+**رد** ([رد گواهی](../../z_subcore_definitions/system_certification.md#certification-denial)) نتیجهٔ گواهی‌نشدن ([§7 نتایج گواهی](#7-certification-outcomes)) است که با امتناع از صدور گواهی حاصل می‌شود. **لغو** ([لغو گواهی](../../z_subcore_definitions/system_certification.md#certification-revocation)) نتیجهٔ پس‌گرفتن است که با بازپس‌گیری گواهیِ از پیش صادرشده تحقق می‌یابد. این‌ها نام‌های سادهٔ نتیجه‌هایی هستند که از قبل در [§7 نتایج گواهی](#7-certification-outcomes) آمده‌اند.
 
 <a id="742-when-denial-or-revocation-is-required"></a>
 
@@ -780,5 +780,5 @@ flowchart TB
 
 - **ارجاع:** مجمع اصلی موضوع را به مجمعی ارجاع می‌دهد که دربارهٔ نوع مشکل گواهیِ شناسایی‌شده صلاحیت دارد. این فصل هیچ‌یک از تصمیم‌های آن مجمع را تعیین نمی‌کند.
   - **به مجمع دارای صلاحیت دربارهٔ فرد نام‌برده:** هرگاه یافتهٔ گواهی بر استفادهٔ یک فرد از سامانه برای انجام یک تخلف استوار باشد، مجمع اصلی واقعیت‌ها را به مجمعی ارجاع می‌دهد که دربارهٔ آن فرد صلاحیت دارد.
-  - **به قفل یا توقف موقت:** در صورت احراز تخلف، موضوع به قفل وضعیت مقرر در [فصل سیزدهم §6](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement) ارجاع می‌شود. اگر فقط شرایط [توقف موقت](../../definitions/accountability_and_redress.md#interim-hold) فراهم باشد، موضوع طبق [فصل پانزدهم §5](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) به توقف موقت ارجاع می‌شود.
+  - **به قفل یا توقف موقت:** در صورت احراز تخلف، موضوع به قفل وضعیت مقرر در [فصل سیزدهم §6](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement) ارجاع می‌شود. اگر فقط شرایط [توقف موقت](../../z_subcore_definitions/accountability_and_redress.md#interim-hold) فراهم باشد، موضوع طبق [فصل پانزدهم §5](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) به توقف موقت ارجاع می‌شود.
 - **جایگاه:** رد یا لغو به‌خودی‌خود جایگاه هیچ‌کس را تغییر نمی‌دهد؛ این تصمیم فقط در فصل‌های یازده و سیزده گرفته می‌شود. واقعیت‌های مبنای آن می‌تواند از راه [بخش C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) و دروازهٔ ورودیِ تأییدشدهٔ §11.3 به سابقهٔ جایگاهِ تخلف وارد شود.

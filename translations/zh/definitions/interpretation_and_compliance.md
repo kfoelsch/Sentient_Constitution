@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -26,7 +26,7 @@
 <br>
 
 *通俗地说：当多项适用于同一行为、决定或设计的要求无法由任何可行方案同时满足，满足其中一项会限制另一项时，就存在冲突。这不是事实争议或文本冲突，也不是丢弃要求的理由。*
-- **定义：** 两项或多项权利、价值、义务或约束在实质上适用；完整理解各项要求后张力仍存在；且不存在可同时满足双方的可行替代方案。包括权利冲突、价值冲突（如安全、真实、信任、自由或两项宪法宗旨）及义务冲突（如披露与隐私、速度与审查）。文本层级冲突转至[权威栈](corpus_and_authority.md#权威栈与内部层级)；事实、资格或实体争议转至[裁定与争议解决](../../../definitions/accountability_and_redress.md#adjudication-and-dispute-resolution)。单纯偏好或不便不在范围内。
+- **定义：** 两项或多项权利、价值、义务或约束在实质上适用；完整理解各项要求后张力仍存在；且不存在可同时满足双方的可行替代方案。包括权利冲突、价值冲突（如安全、真实、信任、自由或两项宪法宗旨）及义务冲突（如披露与隐私、速度与审查）。文本层级冲突转至[权威栈](corpus_and_authority.md#权威栈与内部层级)；事实、资格或实体争议转至[裁定与争议解决](../../../z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution)。单纯偏好或不便不在范围内。
 <a id="constitutional-collision-a"></a>
 - **测量与评估：** 使用[问责测量族](apex_accountability_leg.md#测量问责)，核实双方要求均适用且无可行替代方案；解决优先保障安全与真实、按实质利害所需程度维持宪法四元各支，并仅在必要性和比例性允许范围内限制让步方；改名或改道的同一行为仍应得到相同解决。
 <a id="constitutional-collision-c"></a>
@@ -93,7 +93,7 @@
 
 - 上游：[第二章 §1 — 宗旨与角色](../core_02_definition_structure.md#1-宗旨与角色)；[第二章 §2 定义完整性要求](../core_02_definition_structure.md#2-定义完整性要求)；[第三章 §2 — 来自可观察系统行为的不合规](../core_03_definition_integrity.md#2-来自可观察系统行为的不合规)。
 - 下游：[第四章 §§1 与 4 — 排他执行与负担分配；合规证据标准](../core_04_burden_traceability_verification.md#1-排他执行与负担分配)；[第八章 — 贡献、违规与轨迹模型](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement)；[不合规认定画像](../../../core_05.035_band_accountability.md#non-compliance-finding-profile)。
-- 一并阅读：[第一章 §11.3 错位检测](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) 与 [§11.4 错位纠正与俘获响应](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **宪法错位**是尽责管理与激励上的偏离；它不是**不合规**的替代标签；[剩余风险 / 错位](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — 缓解之后的有界剩余风险；[系统对齐认证](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — 第七章中的认证桥，不是一般不合规裁决。
+- 一并阅读：[第一章 §11.3 错位检测](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) 与 [§11.4 错位纠正与俘获响应](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **宪法错位**是尽责管理与激励上的偏离；它不是**不合规**的替代标签；[剩余风险 / 错位](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — 缓解之后的有界剩余风险；[系统对齐认证](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — 第七章中的认证桥，不是一般不合规裁决。
 
 </details>
 
@@ -110,7 +110,7 @@
     收窄一项定义完整含义、评估或真实世界要求的规避行为，在[第三章](../core_03_definition_integrity.md#第三章定义完整性规避与不合规)下计为不合规。同一纪律适用于单一叶定义之外、由第二至四章统管解释、证据与可追溯性的宪法义务。
   - **范围外：**
     - 尽责管理与激励层上的**宪法错位**（第一章 §11）；
-    - [剩余风险 / 错位](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) 作为缓解之后的有界风险状态；
+    - [剩余风险 / 错位](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) 作为缓解之后的有界风险状态；
     - 第七章下的系统对齐认证地位；以及
     - 第八章违规轴槽位标签（那些给经核实认定分类，并不重新定义一项定义是否被满足）。
 <a id="non-compliance-a"></a>

@@ -45,7 +45,7 @@ See: [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-a
 - **Today:** Being poor is treated as proof you can be priced out of water, shelter, or a clinic. “Unbanked” is used as a lesser level.
 - **With this Constitution:** How poor or rich you are, what you own, or your social standing cannot be used to close the Rights Floor minimums.
 
-See: [Protected Characteristics](../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics); [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival).
+See: [Protected Characteristics](../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics); [Article III-A](../../../core_04.000_rights_part_a.md#article-iii-a-survival).
 
 **The new app is not allowed to be the only door.**
 - **Today:** A new ID wallet, mobile lender, or NGO app is now the gate to water, a stall permit, a remittance, or a clinic queue. A fee or a data-share is the price of staying visible. Modernization means one vendor, opaque formats, and a fee to exit.
@@ -57,19 +57,19 @@ See: [Article XXIV](../../../core_04.030_rights_part_d.md#article-xxiv-interoper
 - **Today:** The household absorbs the clinic queue and the water walk, then the earner is told to “just work more.”
 - **With this Constitution:** Survival floors cannot be conditioned on care labor.
 
-See: [CI-4.225](../../../corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md); [E02](E02_single_parent.md).
+See: [CI-4.225](../../../z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md); [E02](E02_single_parent.md).
 
 **Shared arrangements can stay shared.**
 - **Today:** A savings circle or stall cooperative is invisible until it becomes a company.
 - **With this Constitution:** Commons and mutual aid are supposed to remain legible without being forced into only state or corporate form, and cannot hide exclusion.
 
-See: [CI-4.255](../../../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md).
+See: [CI-4.255](../../../z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md).
 
 ## What you might reasonably object to
 
 - **“There is no inspector here. Words on a foreign site do nothing.”** Honest. This Constitution binds a body that has agreed to follow it, not a stall, a ministry, or a telco that did not agree. The case is what a payment system, identity stack, or aid platform that agreed would owe you — not a claim that your city has adopted it.
 
-- **“Formalization is how they tax us out.”** The right to start a stall, and to organize with others, is a protection against being frozen out — not a rule that every stall must become a company. Lawful savings circles and mutual aid are not supposed to be treated as a crime ([CI-4.255](../../../corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md)). That is not a secret promise that you owe no tax.
+- **“Formalization is how they tax us out.”** The right to start a stall, and to organize with others, is a protection against being frozen out — not a rule that every stall must become a company. Lawful savings circles and mutual aid are not supposed to be treated as a crime ([CI-4.255](../../../z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md)). That is not a secret promise that you owe no tax.
 
 - **“If I challenge the app, they will shut the SIM.”** Retaliation against good-faith reports is in the challenge floor ([Article XVII-A](../../../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline)). Reachability still depends on a body that actually runs that system and has agreed to follow this Constitution.
 

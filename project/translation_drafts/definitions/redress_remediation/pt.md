@@ -7,12 +7,12 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- Componente do grupo: [Responsabilização, Contestabilidade e Vias de Reparação](../../../../definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- Componente do grupo: [Responsabilização, Contestabilidade e Vias de Reparação](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - Ler em conjunto com:
-  - [Responsabilização](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s16-contestability),
-  - [Justiça Processual](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), e
-  - [Proporcionalidade](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality).
+  - [Responsabilização](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Contestabilidade](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s16-contestability),
+  - [Justiça Processual](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness), e
+  - [Proporcionalidade](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality).
 
 </details>
 
@@ -23,9 +23,9 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
 - **O que é**
   - **Incluído no escopo:**
     - **Abrange:** Reconhecimento, vias de correção e reparações proporcionais para:
-      - [Dano](../../../../definitions/harm_and_proportionality.md#defa15-harm) material;
+      - [Dano](../../../../z_subcore_definitions/harm_and_proportionality.md#defa15-harm) material;
       - falhas que afetem direitos; ou
-      - conduta que degrade a [Confiabilidade](../../../../definitions/stewardship_and_trust.md#defc43-trustworthiness).
+      - conduta que degrade a [Confiabilidade](../../../../z_subcore_definitions/stewardship_and_trust.md#defc43-trustworthiness).
 
       Isso inclui dano:
       - tardio;
@@ -46,9 +46,9 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
   - **Fora do escopo:** pedido de desculpas comum, gesto de cortesia ou boa vontade informal fora do reconhecimento, das vias de correção e da reparação proporcional.
 <a id="redress-and-remediation-constitutional-a"></a>
 - **Como medir e avaliar**
-  - **Medida principal:** [Família de medição da responsabilização](../../../../definitions/apex_accountability_leg.md#measuring-accountability) e [família de medição da tempestividade](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness) — usadas junto com outras medidas pertinentes para avaliar a responsabilidade e se a ação ocorre sem demora prejudicial.
+  - **Medida principal:** [Família de medição da responsabilização](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) e [família de medição da tempestividade](../../../../z_subcore_definitions/apex_timeliness_leg.md#measuring-timeliness) — usadas junto com outras medidas pertinentes para avaliar a responsabilidade e se a ação ocorre sem demora prejudicial.
 
-    **Avaliação principal:** Aplicar [Responsabilização](../../../../definitions/apex_accountability_leg.md#accountability), [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s16-contestability), [Impacto Material](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) e [Proporcionalidade](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). Verificar se a remediação é:
+    **Avaliação principal:** Aplicar [Responsabilização](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [Contestabilidade](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s16-contestability), [Impacto Material](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) e [Proporcionalidade](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality). Verificar se a remediação é:
     - falsa;
     - inacessível;
     - subfinanciada;
@@ -57,6 +57,6 @@ Rascunho de tradução assistida por IA, não revisado. Fonte inglesa `definitio
 <a id="redress-and-remediation-constitutional-c"></a>
 - **O que deve ser cumprido**
   - **Falha principal:** É conduta não conforme negar reparação funcional quando exigida pelo Capítulo Quatro ou por normas vinculantes. Respostas simbólicas, resultados apenas punitivos, canais de reparação inacessíveis ou rótulos de reparação, remediação ou resolução que deixem o problema sem solução não substituem a remediação efetiva, especialmente quando frustram:
-    - [Responsabilização](../../../../definitions/apex_accountability_leg.md#accountability);
-    - [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s16-contestability); ou
-    - [Justiça Processual](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness).
+    - [Responsabilização](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability);
+    - [Contestabilidade](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s16-contestability); ou
+    - [Justiça Processual](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness).

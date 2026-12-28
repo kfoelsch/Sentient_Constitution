@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - Hilir: Prinsip: [Pembukaan §3.3 disiplin lapisan tata kelola](../core_00_preamble.md#33-governance-layers); [Bab Satu §7 Kebebasan](../core_01_a_values_principles.md#7-freedom-bounded-agency) (1.000 §7).
 - Lantai pemilik: [Bab Dua Belas: Kontrak Konstitusional, Keabsahan, Izin, dan Pengelolaan Bertanggung Jawab](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); [Pasal X-C: Partisipasi Tata Kelola dan Hak Suara](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Komponen klaster: [*Lapisan Kontrak Konstitusional dan Pilihan konstitusional fondasional*](corpus_and_authority.md#lapisan-kontrak-konstitusional)
-- Baca bersama: [Pilihan konstitusional fondasional](corpus_and_authority.md#pilihan-konstitusional-fondasional), [Pilihan mengikat pihak terdampak](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Status dan bobot pihak terdampak](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [Tata kelola](../../../core_05.035_band_accountability.md#governance).
+- Baca bersama: [Pilihan konstitusional fondasional](corpus_and_authority.md#pilihan-konstitusional-fondasional), [Pilihan mengikat pihak terdampak](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Status dan bobot pihak terdampak](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [Tata kelola](../../../core_05.035_band_accountability.md#governance).
 - Lapisan: **Lapisan Kontrak Konstitusional (CCL)** — siapa boleh memerintah, dengan mekanisme keabsahan apa, di bawah syarat tahan apa. Berbeda dari **Partisipasi Sistemik Pihak Terdampak (SSP)**.
 
 </details>
@@ -39,7 +39,7 @@
     - partisipasi operasional;
     - pemakaian sistem, merek, atau kehadiran pasar sebagai demikian;
     - tata kelola ranah biasa setelah struktur dan proses sudah diizinkan; dan
-    - [Bobot pihak terdampak](../../../definitions/collective_choice_and_association.md#stakeholder-weight) biasa — memberi lebih banyak suara kepada yang lebih terdampak — yang dipakai untuk menetapkan suara pendirian atau izin ulang ([Pembukaan §3.3 disiplin lapisan tata kelola](../core_00_preamble.md#33-lapisan-tata-kelola)).
+    - [Bobot pihak terdampak](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) biasa — memberi lebih banyak suara kepada yang lebih terdampak — yang dipakai untuk menetapkan suara pendirian atau izin ulang ([Pembukaan §3.3 disiplin lapisan tata kelola](../core_00_preamble.md#33-lapisan-tata-kelola)).
   - **Rumah operatif:** [Bab Dua Belas](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) menyatakan aturan izin, keabsahan, dan pengelolaan bertanggung jawab yang mengikat bagi lapisan ini.
   - **Lantai Hak:** [Pasal X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Partisipasi Tata Kelola dan Hak Suara*) menyatakan hak partisipasi setara yang tidak boleh dipersempit aturan Bab Dua Belas itu.
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **Kegagalan primer:**
     - memperlakukan konsultasi pihak terdampak, partisipasi operasional, pemakaian sistem, merek, kehadiran pasar, atau proses pihak terdampak berbobot-dampak sebagai pengganti izin konstitusional terdokumentasi;
     - memakai pemungutan suara pihak terdampak berbobot-dampak untuk membentuk atau merestrukturisasi secara tahan kewenangan memerintah di mana [Pilihan konstitusional fondasional](corpus_and_authority.md#pilihan-konstitusional-fondasional) menuntut lantai kesetaraan politik; atau
-    - memperlakukan izin konstitusional sebagai menghapus kewajiban partisipasi pihak terdampak, perwakilan, [Dapat digugat](../../../definitions/accountability_and_redress.md#contestability), atau [proses yang semestinya](../../../definitions/accountability_and_redress.md#due-process-constitutional) di dalam sistem yang sudah diizinkan atau ranah keputusan terbatas ([Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola)).
+    - memperlakukan izin konstitusional sebagai menghapus kewajiban partisipasi pihak terdampak, perwakilan, [Dapat digugat](../../../z_subcore_definitions/accountability_and_redress.md#contestability), atau [proses yang semestinya](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) di dalam sistem yang sudah diizinkan atau ranah keputusan terbatas ([Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola)).
 
 ---
 
@@ -72,7 +72,7 @@
 - Hilir: Prinsip: [Bab Satu §7 Kebebasan](../core_01_a_values_principles.md#7-freedom-bounded-agency) (1.000 §7); [13. Proses Penyelesaian Tabrakan Konstitusi](../core_01_b_interaction_interpretation.md#13-constitutional-collision-resolution-process).
 - Penunjuk lapisan hak: [Artikel X-B](../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Partisipasi Tata Kelola dan Hak Memilih*).
 - Komponen klaster: [*Lapisan Kontrak Konstitusional dan Pilihan konstitusional fondasional*](corpus_and_authority.md#lapisan-kontrak-konstitusional)
-- Baca bersama: [Lapisan Kontrak Konstitusional](corpus_and_authority.md#lapisan-kontrak-konstitusional), [Batas perwakilan dan bobot pihak terdampak (pilihan mengikat pihak terdampak)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [Pilihan mengikat pihak terdampak](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Keadilan prosedural](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional).
+- Baca bersama: [Lapisan Kontrak Konstitusional](corpus_and_authority.md#lapisan-kontrak-konstitusional), [Batas perwakilan dan bobot pihak terdampak (pilihan mengikat pihak terdampak)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [Pilihan mengikat pihak terdampak](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Keadilan prosedural](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional).
 - Lapisan: **Lapisan Kontrak Konstitusional (CCL)**. Berbeda dari **Partisipasi Sistemik Pihak Terdampak (SSP)** di dalam sistem yang sudah diizinkan.
 
 </details>
@@ -92,7 +92,7 @@
     - Penunjuk lapisan hak: [Pasal X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Partisipasi Tata Kelola dan Hak Suara*).
     - Berlaku di bawah [Non-pengecualian kesadaran](../../../core_05.055_band_participation.md#sentience-non-exclusion).
   - **Di luar cakupan:**
-    - keputusan pihak terdampak biasa yang berbobot-dampak setelah suatu ranah sudah punya struktur dan proses memerintah yang diizinkan — makhluk sadar yang terdampak mendapat suara yang diskalakan ke seberapa besar mereka terdampak lewat identifikasi [Pihak terdampak](../../../definitions/collective_choice_and_association.md#stakeholder) dan [Bobot pihak terdampak](../../../definitions/collective_choice_and_association.md#stakeholder-weight) (termasuk batasan **Pasal XII** (*Partisipasi Sistemik Pihak Terdampak, Perwakilan, dan Proses yang Semestinya*)), bukan lewat aturan hitung pendirian berbobot-setara; dan
+    - keputusan pihak terdampak biasa yang berbobot-dampak setelah suatu ranah sudah punya struktur dan proses memerintah yang diizinkan — makhluk sadar yang terdampak mendapat suara yang diskalakan ke seberapa besar mereka terdampak lewat identifikasi [Pihak terdampak](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) dan [Bobot pihak terdampak](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) (termasuk batasan **Pasal XII** (*Partisipasi Sistemik Pihak Terdampak, Perwakilan, dan Proses yang Semestinya*)), bukan lewat aturan hitung pendirian berbobot-setara; dan
     - pilihan operasional atau kebijakan rutin yang tidak mengizinkan atau merestrukturisasi secara tahan wewenang itu.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -105,7 +105,7 @@
     - Pertanyaan fondasional tidak dapat dialihkan-rute sebagai pilihan berbobot berdampak-tinggi di bawah [Batas perwakilan dan bobot pihak terdampak (pilihan mengikat pihak terdampak)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice).
     - Terapkan [Non-pengecualian kesadaran](../../../core_05.055_band_participation.md#sentience-non-exclusion).
     - Jangan memberi lebih banyak atau lebih sedikit suara pendirian berdasarkan kelas substrat (jenis biologis, sintetis, atau digital), usia kalender, atau silsilah (leluhur, spesies, atau turunan).
-    - Terapkan [Keadilan prosedural](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) pada setiap diskualifikasi yang diundang terhadap partisipasi.
+    - Terapkan [Keadilan prosedural](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) pada setiap diskualifikasi yang diundang terhadap partisipasi.
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **Apa yang harus berlaku**
@@ -130,7 +130,7 @@
 - Kerangka konstitusional: pita **Integratif**; tujuan **Berkembang** (primer); diskalakan dengan [taruhan material](../core_00_preamble.md#material-stake) lewat [Penentuan materialitas](materiality_and_scrutiny.md#materiality-determination).
 - Catatan silang-kaki: **Pengawasan**, **Pertanggungjawaban**, dan **Partisipasi** — tumpukan wewenang merentang semua kaki Tetrad.
 - Dasar Bab Satu: Bab Satu §8.1, §4, Bab Satu §6.2, §12.2, §10 (lihat peta [Kompas Bab Lima](../core_05__definitions_home.md#kompas-dan-peta-definisi-bab-lima)).
-- Baca bersama: Terapkan [Dapat diaudit](transparency_and_audit.md#keter-auditan), [Dapat digugat](../../../definitions/accountability_and_redress.md#contestability), [Kebenaran (batasan konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional), [Penentuan materialitas](materiality_and_scrutiny.md#materiality-determination), dan mekanika Bab Tiga Belas / Bab Lima Belas di mana terlibat secara material.
+- Baca bersama: Terapkan [Dapat diaudit](transparency_and_audit.md#keter-auditan), [Dapat digugat](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Kebenaran (batasan konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional), [Penentuan materialitas](materiality_and_scrutiny.md#materiality-determination), dan mekanika Bab Tiga Belas / Bab Lima Belas di mana terlibat secara material.
 
 </details>
 
@@ -153,7 +153,7 @@ Di mana cakupan penerimaan terpenuhi, klaster ini adalah tempat pertanyaan itu h
 - **teks mana yang dihitung sebagai Konstitusi resmi** — korpus yang diadopsi dan berversi, bukan draf, catatan, atau salinan tidak resmi;
 - **bagaimana wewenang berjenjang di dalam korpus itu** — bab dan lapisan mana yang mengendalikan ketika topik tumpang tindih, termasuk tidak-pindah pemilik dan akibat supremasi di bawah [Tumpukan wewenang dan hierarki internal](corpus_and_authority.md#authority-stack);
 - **sumber mana yang menang setelah adopsi sah** — kewajiban mengikat menang di dalam cakupan yang benar-benar diadopsi; dan
-- **apakah kewajiban yang diklaim dapat diperiksa dan ditegakkan dalam praktik** — lewat [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../definitions/accountability_and_redress.md#contestability), bukan diklaim di kertas semata.
+- **apakah kewajiban yang diklaim dapat diperiksa dan ditegakkan dalam praktik** — lewat [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../z_subcore_definitions/accountability_and_redress.md#contestability), bukan diklaim di kertas semata.
 
 Ketika salah satu pertanyaan itu dipertaruhkan, baca anggota klaster bersama alih-alih memperlakukan satu sebagai cukup sendirian.
 
@@ -162,7 +162,7 @@ Ketika salah satu pertanyaan itu dipertaruhkan, baca anggota klaster bersama ali
 - [Korpus](corpus_and_authority.md#korpus); dan
 - [Tumpukan wewenang dan hierarki internal](corpus_and_authority.md#authority-stack).
 
-[Batasan konstitusional](corpus_and_authority.md#batasan-konstitusional) hidup di bagian ini sebagai definisi penunjang yang dibaca bersama klaster; ia bukan anggota pemanggilan-bersama tambahan kecuali dituntut secara mandiri. Daftar pemilik positif bab mana yang memiliki ranah substantif mana hidup di [Pembukaan — daftar pemilik konstitusional](../core_00_preamble.md#4-prinsip-definisi-dan-hak) (bagian 4–7). Tidak-pindah pemilik dan akibat supremasi dinyatakan di bawah [Tumpukan wewenang dan hierarki internal](corpus_and_authority.md#authority-stack). Keberlakuan praktis klaim mengikat diarahkan di bawah [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../definitions/accountability_and_redress.md#contestability). Anti-substitusi lapisan tata kelola (Kontrak Konstitusional vs Partisipasi Sistemik Pihak Terdampak) hidup di bawah [Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola) dan [Lapisan Kontrak Konstitusional](corpus_and_authority.md#lapisan-kontrak-konstitusional).
+[Batasan konstitusional](corpus_and_authority.md#batasan-konstitusional) hidup di bagian ini sebagai definisi penunjang yang dibaca bersama klaster; ia bukan anggota pemanggilan-bersama tambahan kecuali dituntut secara mandiri. Daftar pemilik positif bab mana yang memiliki ranah substantif mana hidup di [Pembukaan — daftar pemilik konstitusional](../core_00_preamble.md#4-prinsip-definisi-dan-hak) (bagian 4–7). Tidak-pindah pemilik dan akibat supremasi dinyatakan di bawah [Tumpukan wewenang dan hierarki internal](corpus_and_authority.md#authority-stack). Keberlakuan praktis klaim mengikat diarahkan di bawah [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../z_subcore_definitions/accountability_and_redress.md#contestability). Anti-substitusi lapisan tata kelola (Kontrak Konstitusional vs Partisipasi Sistemik Pihak Terdampak) hidup di bawah [Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola) dan [Lapisan Kontrak Konstitusional](corpus_and_authority.md#lapisan-kontrak-konstitusional).
 
 **Anti-elusi.** Suatu perkara di dalam cakupan penerimaan tidak boleh disegmentasi menjadi pertanyaan terpisah tentang:
 
@@ -196,7 +196,7 @@ Lihat **Pemanggilan bersama dan pemenuhan**.
 - Hilir: Prinsip: [2. Tafsir Konstitusional](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation); [15. Penerapan Terpadu](../core_01_c_stewardship_capacity_principles.md#20-integrated-application) (Tumpukan wewenang vs Hierarki internal dibaca bersama Bab Satu).
 - Hilir: [Bab Satu — §8 Tafsir Konstitusional](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation) (bacaan terpadu dan hierarki jalan terakhir); [Bab Satu §8.4 Penyelesaian Konflik Makna Konstitusional](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution) (*prosedur konflik tunggal, termasuk lapisan inkorporasi*); [Bab Empat Belas — Hierarki internal bagi pihak yang mengadopsi](../../../core_18.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters); [Bab Enam Belas](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*jembatan inkorporasi — kustodi, edisi, adopsi; bukan rumah tumpukan kedua atau urutan-konflik*).
 - Hilir: [Bab Enam — Cakupan lapisan](../../../core_06.000_rights_part_a.md#12-layer-scope); [Bab Tiga Belas §4 Cakupan lapisan](../core_13_non_regression.md#4-layer-scope) dan [Bab Lima Belas §12 Cakupan lapisan](../../../core_19.000_amendment_ratification.md#12-layer-scope) (*tidak-pindah pemilik diterapkan secara lokal*); pernyataan pemilik pembuka bab lintas instrumen `core_*` bernomor.
-- Baca bersama: [Korpus](corpus_and_authority.md#korpus); [Pembukaan — daftar pemilik konstitusional](../core_00_preamble.md#4-prinsip-definisi-dan-hak) (*peta positif ranah→pemilik*, bagian 4–7); [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../definitions/accountability_and_redress.md#contestability) (*keberlakuan praktis klaim mengikat*); [Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola) dan [Lapisan Kontrak Konstitusional](corpus_and_authority.md#lapisan-kontrak-konstitusional) (*anti-substitusi lapisan tata kelola*); [Batasan konstitusional](corpus_and_authority.md#batasan-konstitusional); **CJS-0.1** (*perute topik implementasi*).
+- Baca bersama: [Korpus](corpus_and_authority.md#korpus); [Pembukaan — daftar pemilik konstitusional](../core_00_preamble.md#4-prinsip-definisi-dan-hak) (*peta positif ranah→pemilik*, bagian 4–7); [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (*keberlakuan praktis klaim mengikat*); [Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola) dan [Lapisan Kontrak Konstitusional](corpus_and_authority.md#lapisan-kontrak-konstitusional) (*anti-substitusi lapisan tata kelola*); [Batasan konstitusional](corpus_and_authority.md#batasan-konstitusional); **CJS-0.1** (*perute topik implementasi*).
 
 </details>
 
@@ -243,7 +243,7 @@ Lihat **Pemanggilan bersama dan pemenuhan**.
     <a id="supremacy-and-enforceability-c"></a>
     - **Supremasi:** Kewajiban korpus mengikat menang di dalam cakupan sumber, adopsi, dan lapisan tata kelola yang sah. Akibat supremasi itu adalah hasil menerapkan entri ini bersama [Korpus](corpus_and_authority.md#korpus) operatif dan instrumen adopsi atau inkorporasi yang berlaku — termasuk supremasi [Bab Empat Belas](../../../core_18.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms) relatif terhadap norma lain dan tidak-menggeser hukum luar yang berlaku di [Bab Empat Belas §5](../../../core_18.000_expansion_supremacy.md#5-relation-to-applicable-external-law). Implementasi, teks penunjang, tatanan privat, kerangka darurat, atau praktik operasional tidak boleh mempersempit kewajiban mengikat itu di dalam cakupan sahnya.
 
-    Keberlakuan praktis klaim mengikat — kepatuhan yang dapat diamati dan dapat digugat, bukan janji kertas — dinilai di bawah [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../definitions/accountability_and_redress.md#contestability). Anti-substitusi lapisan tata kelola (Kontrak Konstitusional vs Partisipasi Sistemik Pihak Terdampak) hidup di bawah [Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola) dan [Lapisan Kontrak Konstitusional](corpus_and_authority.md#lapisan-kontrak-konstitusional).
+    Keberlakuan praktis klaim mengikat — kepatuhan yang dapat diamati dan dapat digugat, bukan janji kertas — dinilai di bawah [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../z_subcore_definitions/accountability_and_redress.md#contestability). Anti-substitusi lapisan tata kelola (Kontrak Konstitusional vs Partisipasi Sistemik Pihak Terdampak) hidup di bawah [Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola) dan [Lapisan Kontrak Konstitusional](corpus_and_authority.md#lapisan-kontrak-konstitusional).
 
     Bagi pihak yang mengadopsi, [Hierarki internal bagi pihak yang mengadopsi](../../../core_18.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters) di **Bab Empat Belas** menerapkan aturan berpasangan yang sama pada garis antara Konstitusi yang mengikat dan teks implementasi yang diadopsi:
     - Konstitusi ini dan definisi terpadunya mengendalikan bagaimana teks dibaca dan apa yang dihitung sebagai kepatuhan; dan
@@ -262,7 +262,7 @@ Lihat **Pemanggilan bersama dan pemenuhan**.
     - Di mana sengketa adalah makna istilah, definisi kanonik Bab Lima mengatur pada setiap lapisan.
     - Bagi topik implementasi yang diarahkan lintas CS, CI, CF, dan CJS, terapkan **CJS-0.1** (Perute topik) setelah identifikasi pemilik.
     - Pastikan kewajiban mengikat menang di dalam cakupan adopsi dan lapisan tata kelola yang sah, dan bahwa kerangka implementasi, penunjang, privat, atau darurat tidak mempersempitnya.
-    - Bagi keberlakuan praktis klaim itu, terapkan [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../definitions/accountability_and_redress.md#contestability); bagi perutean Kontrak vs Pihak Terdampak, terapkan [Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola).
+    - Bagi keberlakuan praktis klaim itu, terapkan [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../z_subcore_definitions/accountability_and_redress.md#contestability); bagi perutean Kontrak vs Pihak Terdampak, terapkan [Pembukaan §3.3](../core_00_preamble.md#33-lapisan-tata-kelola).
     - Tolak tafsir yang:
       - membalik presedensi sumber;
       - mengaburkan status sumber;
@@ -311,7 +311,7 @@ Lihat **Pemanggilan bersama dan pemenuhan**.
 
     1. **Batasan prinsip yang tidak bisa ditawar** — [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constraint) dan [Kebenaran (batasan konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional) sebagai batas tidak-bisa-ditawar Bab Satu.
     2. **Batasan Lantai Hak** — minimum Bab Enam dan aturan tidak-kontraksi yang mencegah kerangka implementasi, proses, tata kelola, darurat, transisi, atau tatanan privat mempersempit hak yang dilindungi.
-    3. **Batasan pembatasan dan limitasi** — [Keperluan](../../../definitions/harm_and_proportionality.md#necessity), [Proporsionalitas](../../../definitions/harm_and_proportionality.md#proportionality), pemilihan efektif paling-tidak-membatasi, keberbatasan waktu, dapat-ditinjau, dan disiplin minimalisasi beban yang mengatur pembatasan yang memengaruhi hak.
+    3. **Batasan pembatasan dan limitasi** — [Keperluan](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Proporsionalitas](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), pemilihan efektif paling-tidak-membatasi, keberbatasan waktu, dapat-ditinjau, dan disiplin minimalisasi beban yang mengatur pembatasan yang memengaruhi hak.
     4. **Batasan epistemik dan pengungkapan** — [Kebenaran (batasan konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional), [Integritas epistemik](truth_and_publication.md#integritas-epistemik), batas pengungkapan, batas publikasi, batas data-dilindungi dan keadaan-internal, dan keseimbangan pengungkapan peka-keamanan.
     5. **Batasan penilaian** — [Batasan kelengkapan penilaian](transparency_and_audit.md#kendala-kelengkapan-evaluasi), [Batasan integritas materialitas](materiality_and_scrutiny.md#kendala-integritas-materialitas), konsistensi waktu, pembatalan divergensi indikator pengganti, dan persyaratan beban, ketelusuran, dan verifikasi Bab Empat.
     6. **Batasan operasional dan implementasi** — batas kapasitas, kelayakan, keamanan, kerahasiaan, waktu, teknis, atau sumber daya yang diakui hanya di dalam cakupan adopsi dan lapisan-sumber yang sah, dan hanya di mana mereka tidak mempersempit jenis lebih tinggi.
@@ -324,7 +324,7 @@ Lihat **Pemanggilan bersama dan pemenuhan**.
       - kustodi; dan
       - disiplin status sumber.
     - Kewajiban yang diklasifikasi tetap dimiliki rumah pemilik kanoniknya di bawah [Pembukaan — daftar pemilik konstitusional](../core_00_preamble.md#4-prinsip-definisi-dan-hak).
-    - Keberlakuan praktis klaim batasan mengikat diarahkan di bawah [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../definitions/accountability_and_redress.md#contestability).
+    - Keberlakuan praktis klaim batasan mengikat diarahkan di bawah [Dapat diaudit](transparency_and_audit.md#keter-auditan) dan [Dapat digugat](../../../z_subcore_definitions/accountability_and_redress.md#contestability).
   - **Di luar cakupan:** Panduan opsional, norma aspirasional, atau preferensi kebijakan yang tidak menentukan keabsahan suatu klaim konstitusional, tindakan sistem, atau tindakan tata kelola.
 <a id="constitutional-constraint-a"></a>
 - **Cara mengukur dan menilai**

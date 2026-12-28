@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_timeliness_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_timeliness_leg.md)
 
 <a id="timeliness-constitutional"></a>
 <a id="chapter-five-definitions-timeliness-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">کارپس میں مقام (غیرِ عملی): فائل کی ساخت اور پڑھنے کے قواعد</span></strong></summary>
 
-> یہ فائل [انگریزی باب پنجم، بروقت کارروائی چوکڑی کی ٹانگ](../../../definitions/apex_timeliness_leg.md) کا **قارئین کی زبان کا پائلٹ** ہے۔ یہ شعوری آئین کا **پابند حصہ نہیں**۔ یہ **دوسرا آئین نہیں**۔ یہ **ارسال ایڈیشن نہیں**۔ یہ `SC-Corpus-2026.08.09` پر **پن** ہے۔ اگر یہ ترجمہ اور انگریزی اصل میں اختلاف نظر آئے تو نمبر والی [`core_05_apex_timeliness_leg.md`](../../../definitions/apex_timeliness_leg.md) جیتتی ہے۔ پڑھنے کا ترتیب اور ایڈیشن میٹاڈیٹا [README.md](../../../README.md) میں رہتے ہیں۔ طریقہ اور لغت: [translations/ur/README.md](../README.md)۔
+> یہ فائل [انگریزی باب پنجم، بروقت کارروائی چوکڑی کی ٹانگ](../../../z_subcore_definitions/apex_timeliness_leg.md) کا **قارئین کی زبان کا پائلٹ** ہے۔ یہ شعوری آئین کا **پابند حصہ نہیں**۔ یہ **دوسرا آئین نہیں**۔ یہ **ارسال ایڈیشن نہیں**۔ یہ `SC-Corpus-2026.08.09` پر **پن** ہے۔ اگر یہ ترجمہ اور انگریزی اصل میں اختلاف نظر آئے تو نمبر والی [`core_05_apex_timeliness_leg.md`](../../../z_subcore_definitions/apex_timeliness_leg.md) جیتتی ہے۔ پڑھنے کا ترتیب اور ایڈیشن میٹاڈیٹا [README.md](../../../README.md) میں رہتے ہیں۔ طریقہ اور لغت: [translations/ur/README.md](../README.md)۔
 >
 > **پچھلا (اس زبان میں):** [core_05_apex_participation_leg.md](apex_participation_leg.md)
 >
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی: [باب پنجم قطب نما](../core_05__definitions_home.md#باب-پنجم-قطب-نما-اور-تعریف-کا-نقشہ)؛ [آئینی چوکڑی](../core_00_preamble.md#constitutional-tetrad) (بروقت کارروائی ٹانگ؛ [مادی داؤ](../core_00_preamble.md#material-stake) پیمانہ)؛ [دو آئینی مقاصد](../core_00_preamble.md#two-constitutional-aims)؛ بنیادی مقصد [شگفتگی](../core_00_preamble.md#flourishing)۔
-- زیریں: [بروقت حل](../../../definitions/accountability_and_redress.md#timely-resolution) (*حل کے راستوں کے لیے بروقت کارروائی ٹانگ کو عمل میں لاتی ہے*)؛ **دفعہ XXV-C** (*بروقت حل اور تاخیر مخالف تہہ*)؛ [README — Standing pipeline and forums](../../../README.md#standing-pipeline-and-forums)؛ [چوکڑی کی ٹانگ کی تحلیل](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition)؛ بروقت کارروائی کو عمل میں لانے والی برگ تعریفیں [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band) میں۔
-- ساتھ پڑھیں: [حل کے راستوں کا قبضہ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)، [جوابدہی](apex_accountability_leg.md#accountability)، [آئینی کارآمدگی](../../../core_05.040_band_continuity.md#constitutional-efficiency)، [قابلِ اجتناب بوجھ](../../../core_05.040_band_continuity.md#avoidable-burden)، [ذمہ دارانہ انتظام کا عیب](../../../core_05.040_band_continuity.md#stewardship-defect)، [جائزہ اور درستی کا فرض](../../../core_05.040_band_continuity.md#review-and-correction-duty)، اور [ذمہ دارانہ انتظام](../../../core_05.040_band_continuity.md#stewardship)۔
+- زیریں: [بروقت حل](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) (*حل کے راستوں کے لیے بروقت کارروائی ٹانگ کو عمل میں لاتی ہے*)؛ **دفعہ XXV-C** (*بروقت حل اور تاخیر مخالف تہہ*)؛ [README — Standing pipeline and forums](../../../README.md#standing-pipeline-and-forums)؛ [چوکڑی کی ٹانگ کی تحلیل](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition)؛ بروقت کارروائی کو عمل میں لانے والی برگ تعریفیں [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band) میں۔
+- ساتھ پڑھیں: [حل کے راستوں کا قبضہ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)، [جوابدہی](apex_accountability_leg.md#accountability)، [آئینی کارآمدگی](../../../core_05.040_band_continuity.md#constitutional-efficiency)، [قابلِ اجتناب بوجھ](../../../core_05.040_band_continuity.md#avoidable-burden)، [ذمہ دارانہ انتظام کا عیب](../../../core_05.040_band_continuity.md#stewardship-defect)، [جائزہ اور درستی کا فرض](../../../core_05.040_band_continuity.md#review-and-correction-duty)، اور [ذمہ دارانہ انتظام](../../../core_05.040_band_continuity.md#stewardship)۔
 
 </details>
 
@@ -43,11 +43,11 @@
     - ذمہ دارانہ انتظام کی درستی
     آئینی ہم آہنگی کے چکر میں۔
   - **منحصر ہے:** وہ شرائط اور چینل جن کی اس ٹانگ کو کام کرنے کے لیے ضرورت ہے۔ ہر اصطلاح کا تفصیلی دائرہ اور کیسے ناپنے کے قواعد اس کی اپنی تعریف پر رہتے ہیں؛ [چوکڑی کی ٹانگ کی تحلیل](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition) سے شروع کریں:
-    - [بروقت حل](../../../definitions/accountability_and_redress.md#timely-resolution)؛
-    - [حل کے راستوں کا قبضہ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛
+    - [بروقت حل](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)؛
+    - [حل کے راستوں کا قبضہ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛
     - [آئینی کارآمدگی](../../../core_05.040_band_continuity.md#constitutional-efficiency)؛ اور
     - [قابلِ اجتناب بوجھ](../../../core_05.040_band_continuity.md#avoidable-burden)۔
-  - **دائرے سے باہر:** برگ تعریف کی تفصیلات، پیمائش درجے، اور عمل درآمد میکانکس جن کے مالک [بروقت حل](../../../definitions/accountability_and_redress.md#timely-resolution)، بہن برگ، اور CJS ہیں۔
+  - **دائرے سے باہر:** برگ تعریف کی تفصیلات، پیمائش درجے، اور عمل درآمد میکانکس جن کے مالک [بروقت حل](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)، بہن برگ، اور CJS ہیں۔
 <a id="timeliness-constitutional-m"></a>
 - M: کیا مسائل حقیقتاً وقت پر چل رہے ہیں؟ یہ سطر صرف یہ نام لیتی ہے کہ کیا دیکھنا ہے؛ کیسے ناپنے کے قواعد ہر جڑی تعریف پر رہتے ہیں۔ موضوع نقشہ: [چوکڑی کی ٹانگ کی تحلیل](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition)۔
 <a id="timeliness-constitutional-a"></a>
@@ -55,8 +55,8 @@
   - [آئینی چوکڑی](../core_00_preamble.md#constitutional-tetrad) کے تحت جائزہ لیں، [مادی داؤ](../core_00_preamble.md#material-stake) کے مطابق پیمانہ۔
   - پوچھیں کہ بروقت کارروائی حقیقی ہے یا نہیں — حقوق بچانے والی رفتار، خام بہاؤ نہیں — صرف رسم نہیں۔
   - ساتھ پڑھیں:
-    - [بروقت حل](../../../definitions/accountability_and_redress.md#timely-resolution)؛
-    - [حل کے راستوں کا قبضہ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛
+    - [بروقت حل](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)؛
+    - [حل کے راستوں کا قبضہ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛
     - [آئینی کارآمدگی](../../../core_05.040_band_continuity.md#constitutional-efficiency)؛
     - [قابلِ اجتناب بوجھ](../../../core_05.040_band_continuity.md#avoidable-burden)؛
     - [ذمہ دارانہ انتظام کا عیب](../../../core_05.040_band_continuity.md#stewardship-defect)؛ اور
@@ -85,8 +85,8 @@
 
 **بروقت کارروائی پیمائش خاندان کی برگ** — عملی پیمائش درجے:
 
-- [بروقت حل](../../../definitions/accountability_and_redress.md#timely-resolution)
-- [حل کے راستوں کا قبضہ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)
+- [بروقت حل](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)
+- [حل کے راستوں کا قبضہ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)
 
 **عرضی۔** بروقت کارروائی شرکت، نگرانی اور جوابدہی سے گزرتی ہے؛ وہ ٹانگیں مفید ہونے کے لیے وقت پر ہونی چاہئیں۔
 
@@ -102,7 +102,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- زیریں: بروقت کارروائی پیمائش خاندان — صرف لنک رول اپ؛ فی اصطلاح درجے برگ تعریفوں پر رہتے ہیں — دیکھیں [بروقت حل](../../../definitions/accountability_and_redress.md#timely-resolution)، [حل کے راستوں کا قبضہ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) اور [بروقت کارروائی](apex_timeliness_leg.md#timeliness-constitutional) (صرف لنک ٹانگ سر رول اپ)۔
+- زیریں: بروقت کارروائی پیمائش خاندان — صرف لنک رول اپ؛ فی اصطلاح درجے برگ تعریفوں پر رہتے ہیں — دیکھیں [بروقت حل](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)، [حل کے راستوں کا قبضہ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) اور [بروقت کارروائی](apex_timeliness_leg.md#timeliness-constitutional) (صرف لنک ٹانگ سر رول اپ)۔
 - ساتھ پڑھیں: [شرکت](apex_participation_leg.md#participation-constitutional)، [نگرانی](apex_oversight_leg.md#oversight-constitutional) اور [جوابدہی](apex_accountability_leg.md#accountability) — بروقت کارروائی دیگر تین چوکڑی کی ٹانگوں سے بھی گزرتی ہے؛ وہ ٹانگیں مفید ہونے کے لیے وقت پر ہونی چاہئیں۔
 - ساتھ پڑھیں: [باب یازدهم §6](../core_11_forum.md#6-بروقت-حل-مادیت-درجات-اور-تاخیر-مخالف-ضبط)۔
 
@@ -112,12 +112,12 @@
 
 *سادہ الفاظ میں: یہ سوال پوچھتے ہیں کہ مسائل حقیقتاً وقت پر چلتے ہیں یا نہیں — یہ نہیں کہ کوئی ڈیش بورڈ بہاؤ دکھاتا ہے۔ یہ بروقت کارروائی پیمائش خاندان کا باب پنجم گھر ہے؛ تمہید §2 سادہ زبان کا زمرہ سوال رکھتی ہے، اور خاندانی جدول اور تعریف کی راہ بندی یہاں رہتے ہیں۔*
 
-*مادیت* ([مادیت کا تعین](../../../definitions/materiality_and_scrutiny.md#materiality)) انضمامی ہے — الگ پیمائش زمرہ نہیں؛ وہ پیمانہ کرتی ہے کہ یہ خاندان [مادی داؤ](../core_00_preamble.md#material-stake) کے تحت کتنی مضبوطی سے لاگو ہوتا ہے۔
+*مادیت* ([مادیت کا تعین](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) انضمامی ہے — الگ پیمائش زمرہ نہیں؛ وہ پیمانہ کرتی ہے کہ یہ خاندان [مادی داؤ](../core_00_preamble.md#material-stake) کے تحت کتنی مضبوطی سے لاگو ہوتا ہے۔
 
 | پیمائش خاندان | سادہ سوال | بنیادی آئینی استعمال |
 |---|---|---|
-| [بروقت حل](../../../definitions/accountability_and_redress.md#timely-resolution) | کیا تنازعات اس وقت حل ہوتے ہیں جب تدارک اب بھی معنی رکھتا ہے؟ | تاخیر کو حقوق کھوکھلا کرنے سے روکتی ہے |
-| تاخیر مخالف اور حل کے راستوں کی ضبط | کیا محرکات اور ڈھانچے بنائے گئے انبار، قبضے، اور کھوکھلی معیادوں سے بچتے ہیں؟ | تاخیر کے نظاموں اور [حل کے راستوں کا قبضہ](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) کا پتہ لگاتی ہے |
+| [بروقت حل](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) | کیا تنازعات اس وقت حل ہوتے ہیں جب تدارک اب بھی معنی رکھتا ہے؟ | تاخیر کو حقوق کھوکھلا کرنے سے روکتی ہے |
+| تاخیر مخالف اور حل کے راستوں کی ضبط | کیا محرکات اور ڈھانچے بنائے گئے انبار، قبضے، اور کھوکھلی معیادوں سے بچتے ہیں؟ | تاخیر کے نظاموں اور [حل کے راستوں کا قبضہ](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) کا پتہ لگاتی ہے |
 
 یہ پیمانے پوچھتے ہیں کہ عمل کی گھڑیاں، حل کے راستے، اور مرمت کی رفتار [آئینی چوکڑی](../core_00_preamble.md#constitutional-tetrad) کی **بروقت کارروائی** ٹانگ کو عمل میں حقیقی رکھتی ہیں یا نہیں — محض کاغذ پر موجود نہیں۔
 
@@ -128,4 +128,4 @@
 
 **اگلی فائل (ابھی انگریزی میں):** [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band)
 
-**پابند اصل:** [core_05_apex_timeliness_leg.md](../../../definitions/apex_timeliness_leg.md)
+**پابند اصل:** [core_05_apex_timeliness_leg.md](../../../z_subcore_definitions/apex_timeliness_leg.md)

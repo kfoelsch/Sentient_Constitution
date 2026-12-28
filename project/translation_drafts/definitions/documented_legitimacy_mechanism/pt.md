@@ -19,10 +19,10 @@
   - [Artigo X-B: Participação na governança e direito de voto](../../../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement);
   - [Artigo XIV-A: Participação e representação de partes interessadas em sistemas](../../../../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation).
 - Ler com:
-  - [Camada do contrato constitucional](../../../../definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer),
-  - [Escolha constitucional fundacional](../../../../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
-  - [Governança](../../../../definitions/governance_architecture.md#defa-s43-governance),
-  - [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s17-contestability).
+  - [Camada do contrato constitucional](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer),
+  - [Escolha constitucional fundacional](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
+  - [Governança](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance),
+  - [Contestabilidade](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
 - Camada: **Camada do contrato constitucional (CCL)**. Distingue-se da **Participação de partes interessadas em sistemas (SSP)** em sistemas já autorizados.
 
 </details>
@@ -44,27 +44,27 @@
     - **Sem defesa:** nada disto autoriza alguém a governar:
       - silêncio, mero uso de um sistema, presença no mercado ou alinhamento publicitário; ou
       - costume não escrito ou regra não publicada.
-  - **Fora do escopo:** decisões comuns das partes interessadas em sistemas já autorizados, que seguem a [Ponderação das partes interessadas](../../../../definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) sob o Artigo X-C (Papel e direitos de participação das partes interessadas) e o Artigo XIV (Participação, representação e devido processo de partes interessadas em sistemas).
+  - **Fora do escopo:** decisões comuns das partes interessadas em sistemas já autorizados, que seguem a [Ponderação das partes interessadas](../../../../z_subcore_definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) sob o Artigo X-C (Papel e direitos de participação das partes interessadas) e o Artigo XIV (Participação, representação e devido processo de partes interessadas em sistemas).
 <a id="documented-legitimacy-mechanism-a"></a>
 - **Como medir e avaliar**
-  - **Medida primária:** [Família de medição de responsabilização](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — As estruturas de recompensa, o poder de mercado e a obrigação de responder tornam os deveres efetivos? Use-a aqui para perguntar se uma alegação de governar remete a uma regra publicada e auditável que os governados podem verificar e contestar, e não ao tamanho, à popularidade ou ao controle.
+  - **Medida primária:** [Família de medição de responsabilização](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — As estruturas de recompensa, o poder de mercado e a obrigação de responder tornam os deveres efetivos? Use-a aqui para perguntar se uma alegação de governar remete a uma regra publicada e auditável que os governados podem verificar e contestar, e não ao tamanho, à popularidade ou ao controle.
 
     **Avaliação primária:**
     - **Existe um mecanismo válido?**
       - Verifique se existe um mecanismo, se foi escolhido deliberadamente e se está publicado onde os afetados podem encontrá-lo.
       - Verifique se pertence a uma família reconhecida em [Capítulo Dezenove §3.1 Famílias de mecanismos, auditabilidade e pluralismo](../../../../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism), ou se é híbrido e passa pelos requisitos de legitimidade do Artigo XIV-A (Participação e representação de partes interessadas em sistemas).
     - **Pode ser auditado e contestado?**
-      - Verifique a auditabilidade: os registros mostram o alcance da autoridade, a frequência de renovação ou reautorização e os limites materiais do poder delegado, em proporção à classificação do sistema e ao [Impacto material](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact).
-      - Verifique se existem vias de recurso [contestáveis](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) quando a autorização é disputada, se desvia ou é capturada e, quando viável, uma via de sucessão pacífica ou reautorização.
+      - Verifique a auditabilidade: os registros mostram o alcance da autoridade, a frequência de renovação ou reautorização e os limites materiais do poder delegado, em proporção à classificação do sistema e ao [Impacto material](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact).
+      - Verifique se existem vias de recurso [contestáveis](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) quando a autorização é disputada, se desvia ou é capturada e, quando viável, uma via de sucessão pacífica ou reautorização.
     - **Casos especiais:**
-      - Quando o mecanismo decide a [Escolha constitucional fundacional](../../../../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), verifique se concede a cada ser senciente habilitado um voto igual segundo o piso de igualdade política ([Capítulo Dezenove §6.1 Direito e elegibilidade](../../../../core_19.000_governance.md#61-entitlement-and-eligibility)).
+      - Quando o mecanismo decide a [Escolha constitucional fundacional](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), verifique se concede a cada ser senciente habilitado um voto igual segundo o piso de igualdade política ([Capítulo Dezenove §6.1 Direito e elegibilidade](../../../../core_19.000_governance.md#61-entitlement-and-eligibility)).
       - Quando usa sorteio, aplique o piso de integridade do sorteio do Capítulo Dezenove §3.1 (Famílias de mecanismos, auditabilidade e pluralismo).
 <a id="documented-legitimacy-mechanism-c"></a>
 - **O que deve ser mantido**
   - **Falha primária:** reivindicar ou exercer autoridade governante sem mecanismo de legitimidade documentado, ou tratar silêncio, uso, presença no mercado ou marca como tal mecanismo.
   - **Falha secundária:** mecanismo que não pode ser auditado ou contestado, com termos não publicados, sem vias de recurso ou com continuidade de poder sem revisão quando a reautorização era viável.
   - **Falha terciária:**
-    - incorporar ponderação por impacto para que o mecanismo escape ao piso de igualdade política da [Escolha constitucional fundacional](../../../../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice); ou
+    - incorporar ponderação por impacto para que o mecanismo escape ao piso de igualdade política da [Escolha constitucional fundacional](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice); ou
     - usar sorteio, assembleias ou outros formatos de participação como teatro de legitimidade enquanto uma autoridade interessada controla a agenda, as provas, a facilitação ou a resposta.
 
 ---

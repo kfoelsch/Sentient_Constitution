@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 18-E** under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement).
 >
 > **Upstream:** [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement).
-> **Downstream:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
+> **Downstream:** [CI-4.220](z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
 
 </details>
 
@@ -185,7 +185,7 @@ Each holder must protect the contents of a communication and the traces it leave
 
 Forums and enforcers must protect participation and preserve the opportunity to answer allegations.
 
-- **Safe participation modes:** Forums and enforcers must provide remote, written, or representative-assisted participation options and accommodations consistent with [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
+- **Safe participation modes:** Forums and enforcers must provide remote, written, or representative-assisted participation options and accommodations consistent with [CI-4.220](z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
 - **Assessing testimony:** freezing, delayed reporting, fragmented recall, emotional detachment, or differences in presentation cannot by themselves establish dishonesty. Assess the evidence in context and allow clarification.
 - **Protected disclosure:** provide a fair opportunity to answer allegations while withholding protected locations, contacts, and operational details.
 - **Evidence preservation:** Verified or preserved evidence of violence, stalking, threats, or coercion must be held under restricted custody and must not be erased through routine deletion requests by the party alleged to have caused harm. How long it is kept follows [Chapter Sixteen §5.5.5 Keeping the Evidence](core_16.000_forum_families_escalation_timeliness_support.md#555-keeping-the-evidence).

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.250_public_health_office.md",
-  "source_file_sha256": "966190a39b7ba0d13431020f1fe1d26315b22d896fa330f565357d81c1a8d6b3",
+  "source_file": "z_subcore_offices/subcore_07.250_public_health_office.md",
+  "source_file_sha256": "6808cbc852aaf0d51a93f56605bd6dda5933ceb562663767cf535bea4d3d746b",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 0c07b59dea3b750e7d24dd22bf6b7603d827d774 (move 2469) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -31,7 +31,7 @@
     "3": {
       "source_title": "3. Independence and Placement",
       "source_anchor": "3-independence-and-placement",
-      "source_section_sha256": "f778e40cfc3f521ef74ecea30307d92bc06b2b7f0c32bb41e1f9328d30e518d6",
+      "source_section_sha256": "063b4f56374834711374cc978c733821d2b34de33d0c58c389d9eaa7ecd57121",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -752,7 +752,7 @@
     "10": {
       "source_title": "10. Working with Other Bodies",
       "source_anchor": "10-working-with-other-bodies",
-      "source_section_sha256": "c59c8aa829fcbd51f9efa9cababa437ce71df67173dc3d5be0f111037f5ebb6c",
+      "source_section_sha256": "4d279510173a373a5a41c2bd999057db888a644ad7cfe7c113d5ba0baa0d82b8",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
