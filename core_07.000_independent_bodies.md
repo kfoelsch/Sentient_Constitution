@@ -341,7 +341,7 @@ The draw is a three-round blind draw under published rules, with a safeguard for
 <a id="43-when-candidates-are-scarce"></a>
 #### 4.3 When Candidates Are Scarce
 
-*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that.*
+*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent body pays for the move.*
 
 A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). These rules then apply:
 
@@ -349,7 +349,8 @@ A pool is thin where fewer candidates pass than a published minimum (by default,
   - **Wider call:** the Independent Body widens and reopens the call, including to the reserve corps of the [Subcore 7-M Public Backup Office](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
   - **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
     - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
-    - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool; and
+    - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool;
+    - **Moving costs paid:** the Independent Body pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
     - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
   - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Subcore 7-M §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.130_public_backup_office.md#54-thin-candidate-pools);
 - **While the pool is thin:**

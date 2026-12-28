@@ -3436,7 +3436,7 @@ this works more like a jury than an election. Anyone who passes the published te
 
 ##### 4.3 When Candidates Are Scarce
 
-when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that.
+when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent body pays for the move.
 
 [Source](../../core_07.000_independent_bodies.md#43-when-candidates-are-scarce)
 
