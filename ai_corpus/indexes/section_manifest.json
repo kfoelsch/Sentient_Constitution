@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T14:43:05+00:00",
+  "generated_at": "2026-12-28T14:44:10+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -5132,15 +5132,15 @@
       ]
     },
     "z_corpus_joint_structure/cjs_03.110_oversight_operations.md": {
-      "total_lines": 1156,
+      "total_lines": 1155,
       "sections": [
-        {"header":"CJS-3.110: Oversight Leg Operations (oDef.2–oDef.6)","level":1,"line_start":1,"line_end":1156,"anchor":null},
+        {"header":"CJS-3.110: Oversight Leg Operations (oDef.2–oDef.6)","level":1,"line_start":1,"line_end":1155,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":50,"anchor":null},
         {"header":"CJS-3.110 §2 Oversight: Reflexive Transparency and Accountability Terms","level":2,"line_start":51,"line_end":257,"anchor":null},
         {"header":"CJS-3.110 §3 Oversight: Auditability and Reconstructability Terms (Annex)","level":2,"line_start":258,"line_end":391,"anchor":"#transparency-audit-and-verification-integrity-duties-c"},
         {"header":"CJS-3.110 §4 Oversight: Transparency Levels and Audit-Access Terms","level":2,"line_start":392,"line_end":620,"anchor":"#operational-transparency-and-structured-logging-requirements-c"},
         {"header":"CJS-3.110 §5 Oversight: Independent Verification and Claim-Integrity Terms","level":2,"line_start":621,"line_end":785,"anchor":"#restriction-scope-and-justification-discipline-c"},
-        {"header":"CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations","level":2,"line_start":786,"line_end":1156,"anchor":"#structured-review-and-incentive-integrity-minimum-c"}
+        {"header":"CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations","level":2,"line_start":786,"line_end":1155,"anchor":"#structured-review-and-incentive-integrity-minimum-c"}
       ]
     },
     "z_corpus_joint_structure/cjs_03.115_audit_process.md": {
