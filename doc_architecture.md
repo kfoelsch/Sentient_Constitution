@@ -1759,9 +1759,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2821:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2821_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2821_ARCHIVED_2026-12-28.md) (base commit `558aa6c2`). Entries retain their original wording.
-
-**Two thousand eight hundred and twenty-second move (Reconcile citation titles in Chapters 5–21, custodian, asked in session, 2026-12-27).** Updated verified citation titles, link paths and navigation in Chapters 5, 12, 18, 19, 20 and 21 across 19 languages. Kept earlier pins for substantive changes and refreshed the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+**Historical moves 2813–2822:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2822_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2822_ARCHIVED_2026-12-28.md) (base commit `b7122ef3`). Entries retain their original wording.
 
 **Two thousand eight hundred and twenty-third move (Split the Def.P-S4 Scope paragraph into sub-bullets, custodian, asked in session, 2026-12-27; layout only).** In [definitions/development_family_care.md](z_subcore_definitions/development_family_care.md), the four subjects of the family group's **Scope** are now sub-bullets, and the sentences on ordinary pregnancy and childbirth and on developing sentients are now labeled sub-bullets under a new **Neighboring homes** bullet. No duty, scope, or citation changed. Committed.
 
@@ -1864,5 +1862,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **Matching edits:** Chapter Seven §3.3.2 (which replaces the wording of move 2868), Subcore 7-A §§1, 3.1, and 11.2.2, Subcore 19-D §§5.1 and 6.1, Subcore 10-B §9.2.2, Subcore 7-G §8, and Subcore 7-AL §7.2. Subcore 7-A was signed off before this move, so its new text awaits the custodian's review.
 
 **Two thousand eight hundred and seventy-first move (Name the two rounds of a public draw the randomizer draw and the selection draw, custodian, asked in the project thread, 2026-12-28; wording only).** The first round of the two-round blind draw, which picks the drawers, is now the **randomizer draw**. The second, which fills the seat, is the **selection draw**. Renamed in [Subcore 7-A](z_subcore_offices/subcore_07.010_electoral_office.md) §§8.2 to 8.4 (the heading of §8.2 changed with its links), Chapter Seven §3.3.2, and Subcore 10-B §9.2.2. No duty or scope changed.
+
+**Two thousand eight hundred and seventy-second move (State the drawing method before the two draws in Chapter Seven §3.3.2, custodian, asked in the project thread, 2026-12-28; wording only).** In [core_07.000_independent_bodies.md](core_07.000_independent_bodies.md) §3.3.2 *Running the Draw*, the way codes are given and drawn was stated only under the **Selection draw**, although the **Randomizer draw** before it works the same way. The **How it works** list now opens with **The method**, which includes the bar on contact, and each draw then says only what it picks. No duty or scope changed.
 
 **Next file:** [README.md](README.md)

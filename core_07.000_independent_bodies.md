@@ -208,10 +208,10 @@ Every candidate enters the sortition pool through an open, published competency 
 The draw is a two-round blind draw under published rules, with safeguards for stratification, thin pools, and rare fallback methods:
 
 - **The draw:** a two-round blind draw, set out in full in [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws):
-  - **How it works:**
-    - **Randomizer draw:** this first round picks two groups of drawers by lot just before the selection draw, so that no one knows in advance who will serve;
-    - **Selection draw:** this second round fills the seat. One group gives each candidate a code by chance, while the other group draws the winning code by chance from an identical set; and
-    - **No contact:** the groups have no contact with each other or with anyone outside until both results are sealed, and the results are opened together.
+  - **How it works:** two draws, one after the other, use the same method:
+    - **The method:** one side gives each entrant a code by chance, while the other side draws the winning codes by chance from an identical set. The two sides have no contact with each other or with anyone outside until both results are sealed, and the results are opened together;
+    - **Randomizer draw:** this first round picks the two groups who will do the drawing, just before the selection draw, so that no one knows in advance who will serve; and
+    - **Selection draw:** this second round fills the seat, with those two groups as the two sides and the candidates as the entrants.
   - **Authority and integrity:**
     - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, and may not change the pool. Another body takes its part where the seat is its own; and
     - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism).
