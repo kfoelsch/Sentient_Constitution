@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2847
+# Archived doc_architecture move history: moves 2813–2848
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -73,3 +73,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and forty-sixth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I1, Def.P-S2.1, Def.P-S2.2, Def.O1.7 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
 **Two thousand eight hundred and forty-seventh move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.O1.8, Def.O1.6 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
+
+**Two thousand eight hundred and forty-eighth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.O1.2, Def.P-S3.4 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.

@@ -212,7 +212,9 @@ Certification depth, record burden, certification interval, stakeholder review, 
 
 The process applies by impact class, as [Subcore 8-A §8.2 Evaluation Depth for Each System Class](subcore_08.010_system_classification.md#82-evaluation-depth-for-each-system-class), read with **CS-8.305** (*System classification machinery*), sets out:
 
-- **Class A, Class B, and Class C:** these systems carry the highest impact, dependency, and risk, and whole-system evaluation under [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation), [§5 Evaluations Where Implicated](#5-evaluations-where-implicated), and [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations), each as its own sub-phase applies, is mandatory at full depth;
+- **Class A, Class B, and Class C:** these systems carry the highest impact, dependency, and risk, and whole-system evaluation is mandatory at full depth (each as its own sub-phase applies):
+  - [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation) and [§5 Evaluations Where Implicated](#5-evaluations-where-implicated);
+  - [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations);
 - **Class L:** the same evaluation is mandatory but proportionate, with a longer default certification interval and simpler records where CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) permits; and
 - **Class P:** the process is encouraged while the system is validly Class P, and a Class P system may use it voluntarily. It becomes mandatory on reclassification to Class L or higher, or where the operator voluntarily asserts constitutional compliance for the system.
 
@@ -460,7 +462,7 @@ This subsection states what certification must verify about certification status
     - that the system is rechecked often enough, and retested deeply enough, to serve the **Continuity** aim in [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), so that essentials keep reaching sentients over time; and
     - that a certification that has gone stale, or was issued too soon, is never treated as proof that sentients are getting food, water, shelter, education, or safety today.
 - **Misclassification and defects:**
-  - certification defects under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes), not minor paperwork mistakes, include:
+  - certification defects under **CS-8.305** (*System classification machinery*) and [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes), not minor paperwork mistakes, include:
     - claiming a lower risk class than the system deserves;
     - breaking the system into pieces to dodge tougher rules; or
     - keeping an old system class label after conditions have changed, including failure to reassess under **[Subcore 8-A §8.1 When to Reassess a System's Class](subcore_08.010_system_classification.md#81-when-to-reassess-a-systems-class)**;
@@ -621,7 +623,9 @@ That assessment must also check that each of the following kinds of material rol
 - governance roles; and
 - accountability roles.
 
-This is scaled to system class and material impact under **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**. The system class also sets the schedule on which it is checked again ([§3 System Class Evaluation](#3-system-class-evaluation)).
+This is scaled to system class and material impact under **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*)** and **[Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
+
+The system class also sets the schedule on which it is checked again ([§3 System Class Evaluation](#3-system-class-evaluation)).
 
 To assess governance, incentives, and contestability, certification must apply the following:
 
@@ -854,7 +858,7 @@ Event-triggered retyping under Subcore 4-A (*Data Types*) does not replace this 
 <a id="445-system-class-scaled-infrastructure-assurance"></a>
 ##### 4.4.5 System-Class-Scaled Infrastructure Assurance
 
-Under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation) and CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*), higher-class systems require proportionately stronger evidence that handling, storage, processing, transmission, backup, recovery, and monitoring infrastructure can preserve the following under stress:
+Under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation) (with system classes set under **CS-8.305** (*System classification machinery*)), higher-class systems require proportionately stronger evidence that handling, storage, processing, transmission, backup, recovery, and monitoring infrastructure can preserve the following under stress:
 
 - classification integrity;
 - attribution; and
@@ -1027,7 +1031,8 @@ These principles govern how the privacy loci are read together:
 
 - *Joint assessment.* The matter may not be routed through one locus in a way that lets another be evaded ([§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)).
 - *No relaxation by read-across.* Each cluster member's locally stated standard controls within that member's scope and may not be loosened by importing a laxer standard from another member ([§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)).
-- *Type minimums preserved.* This factor does not narrow the handling of any **[Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) type that applies to data in scope. Each applicable type's access posture and handling duties under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) apply in full, together with the [Subcore 4-A — privacy homes](subcore_04.010_data_types.md#74-privacy-link) that type names.
+- *Type minimums preserved.* This factor does not narrow the handling of any data type under **[Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types)** and **[CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*):
+  - [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) and [Subcore 4-A — privacy homes](subcore_04.010_data_types.md#74-privacy-link): each applicable type's access posture, handling duties, and named privacy homes apply in full.
 - *Most protective type governs.* Where more than one type fits the same data, the most protective applicable handling governs under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification), and meeting one type's handling does not discharge another's.
 
 <a id="512-cluster-loci"></a>
@@ -1036,14 +1041,16 @@ These principles govern how the privacy loci are read together:
 Distributed privacy coverage lives across the following Articles, each with the data types it reaches:
 
 - **Body, mind, and security:**
-  - **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-D — **Type I**](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) (Subcore 4-D) for health, biometric, and substrate-linked records;
-  - **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-D — **Type N**](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data) (Subcore 4-D) for internal states, including their reconstruction or inference;
+  - **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-D §5 Type I: Personal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) for health, biometric, and substrate-linked records;
+  - **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-D §7 Type N: Neurocognitive and Internal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data) for internal states, including their reconstruction or inference;
   - **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-D — **Type S**](subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends;
 - **Likeness and agency:**
   - **Article IX** (*Likeness, Experiential Data, and Publication Rights*):
     - **Type I** for likeness and voice under [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
-    - [Subcore 4-D — **Type I**](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) (Subcore 4-D) for identifiable experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
-    - [Subcore 4-E — **Type Y**](subcore_04.050_data_types_creative_works_and_grants.md#3-type-y-yours) (Subcore 4-E) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into [Subcore 4-E — **Type W**](subcore_04.050_data_types_creative_works_and_grants.md#4-type-w-works-published), [Subcore 4-E — **Type U**](subcore_04.050_data_types_creative_works_and_grants.md#6-type-u-use-licensed), and [Subcore 4-E — **Type T**](subcore_04.050_data_types_creative_works_and_grants.md#7-type-t-transferred) together with the creator's [Subcore 4-E — reserved rights](subcore_04.050_data_types_creative_works_and_grants.md#83-reserved-rights);
+    - [Subcore 4-D §5 Type I: Personal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) for identifiable experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
+    - [Subcore 4-E §3 Type Y: Yours](subcore_04.050_data_types_creative_works_and_grants.md#3-type-y-yours) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into:
+      - [Subcore 4-E §4 Type W: Works Published](subcore_04.050_data_types_creative_works_and_grants.md#4-type-w-works-published) and [Subcore 4-E §6 Type U: Use-Licensed](subcore_04.050_data_types_creative_works_and_grants.md#6-type-u-use-licensed);
+      - [Subcore 4-E §7 Type T: Transferred](subcore_04.050_data_types_creative_works_and_grants.md#7-type-t-transferred) together with the creator's [Subcore 4-E §8.3 Reserved Rights](subcore_04.050_data_types_creative_works_and_grants.md#83-reserved-rights);
   - **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-D — **Type N**](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data) for internal states, including their reconstruction or inference.
 
 <a id="513-what-certification-must-show"></a>
