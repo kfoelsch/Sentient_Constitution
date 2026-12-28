@@ -359,7 +359,7 @@ This Article sets out when sexual, violent, and disturbing expression is protect
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Downstream:
-  - [Subcore 7-A §7.2 Access to Information](subcore_07.010_independent_body_requirements.md#72-access-to-information) (Subcore 7-A §7.2);
+  - [Subcore 7-A §7.2 Access to Information](subcore_07.010_independent_body_requirements.md#72-access-to-information);
   - [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock);
   - [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction);
   - [CF-15.420](z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*);
@@ -1058,7 +1058,7 @@ This Article sets out the right to form institutions and enterprises, the authen
   - [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2);
   - [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances) (S11-A §4.5) for when a license or clearance may be required, how it is earned and used, and its safeguards;
   - [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2) for the competence and the practice level; and
-  - [Public Risk Office §4.3 Practice License and Clearance Findings](z_subcore_offices/subcore_07.technical_risk.md#43-practice-license-and-clearance-findings) (Public Risk Office §4.3) for the risk finding.
+  - [Public Risk Office §4.3 Practice License and Clearance Findings](z_subcore_offices/subcore_07.technical_risk.md#43-practice-license-and-clearance-findings) for the risk finding.
 - Downstream: [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
 </details>
 
