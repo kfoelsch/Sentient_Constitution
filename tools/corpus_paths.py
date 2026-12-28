@@ -52,12 +52,12 @@ ADOPTED_IMPLEMENTATION_WRAPPERS = (
     "corpus_joint_structure.md",
 )
 
-FORUM_DIR = "corpus_forum"
-INSTITUTIONS_DIR = "corpus_institutions"
-JOINT_STRUCTURE_DIR = "corpus_joint_structure"
-SYSTEMS_DIR = "corpus_systems"
-DEFINITIONS_DIR = "definitions"
-OFFICES_DIR = "."
+FORUM_DIR = "z_corpus_forum"
+INSTITUTIONS_DIR = "z_corpus_institutions"
+JOINT_STRUCTURE_DIR = "z_corpus_joint_structure"
+SYSTEMS_DIR = "z_corpus_systems"
+DEFINITIONS_DIR = "z_subcore_definitions"
+OFFICES_DIR = "z_subcore_offices"
 
 ADOPTED_IMPLEMENTATION_SUBDIRS = (
     JOINT_STRUCTURE_DIR, SYSTEMS_DIR, INSTITUTIONS_DIR, FORUM_DIR,

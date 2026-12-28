@@ -44,14 +44,14 @@ This page is the non-operative navigation home for the Forums layer. The substan
 
 **Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 
-**Already know your topic?** Open the [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) first, then expand **Forums index** below. Identifier rules remain in the [forums registry](corpus_forum/cf_00.405_registry_and_reading_rules.md).
+**Already know your topic?** Open the [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) first, then expand **Forums index** below. Identifier rules remain in the [forums registry](z_corpus_forum/cf_00.405_registry_and_reading_rules.md).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Compatibility and authority (non-operative)</span></strong></summary>
 
 > *(Edition alignment: same labels as the core of the Sentient Constitution, `corpus_joint_structure.md`, `corpus_systems.md`, and `corpus_institutions.md`.)*
 >
-> **Compatibility entrypoint:** this root file is the stable navigation wrapper for the forum implementation file. Substantive CF text lives in the `corpus_forum/` subfiles. Broad references to `corpus_forum.md` continue to mean the forum implementation file as a whole.
+> **Compatibility entrypoint:** this root file is the stable navigation wrapper for the forum implementation file. Substantive CF text lives in the `z_corpus_forum/` subfiles. Broad references to `corpus_forum.md` continue to mean the forum implementation file as a whole.
 >
 > **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_forum.md` is incorporated under Sentient Constitution Chapter Twenty-Three (*Incorporation*). This wrapper is an index.
 
@@ -67,55 +67,55 @@ This page is the non-operative navigation home for the Forums layer. The substan
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CF-0.405: Registry and identifier rules | [cf_00.405_registry_and_reading_rules.md](corpus_forum/cf_00.405_registry_and_reading_rules.md) |
+| CF-0.405: Registry and identifier rules | [cf_00.405_registry_and_reading_rules.md](z_corpus_forum/cf_00.405_registry_and_reading_rules.md) |
 
 ### Boundary
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CF-0.410: Scope, Authority, and Boundary Rules | [cf_00.410_scope_authority_boundary_rules.md](corpus_forum/cf_00.410_scope_authority_boundary_rules.md) |
-| CF-2 (reserved) | Retired family ID. Domain routing formerly labeled CF-2 lives in the CF-0.405 registry annex. See [cf_00.405_registry_and_reading_rules.md](corpus_forum/cf_00.405_registry_and_reading_rules.md#forums-domain-routing-integrator-annex). |
+| CF-0.410: Scope, Authority, and Boundary Rules | [cf_00.410_scope_authority_boundary_rules.md](z_corpus_forum/cf_00.410_scope_authority_boundary_rules.md) |
+| CF-2 (reserved) | Retired family ID. Domain routing formerly labeled CF-2 lives in the CF-0.405 registry annex. See [cf_00.405_registry_and_reading_rules.md](z_corpus_forum/cf_00.405_registry_and_reading_rules.md#forums-domain-routing-integrator-annex). |
 
 ### Constitution and Panels
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CF-15.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure | [cf_15.405_forum_formation_chamber_structure.md](corpus_forum/cf_15.405_forum_formation_chamber_structure.md) |
-| CF-15.410: Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution | [cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md) |
+| CF-15.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure | [cf_15.405_forum_formation_chamber_structure.md](z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md) |
+| CF-15.410: Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution | [cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md](z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md) |
 
 ### Process
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CF-15.415: Routing Operations, Transfer, Questions for Ruling, and Representative Treatment | [cf_15.415_routing_operations_transfer_certification_representative_treatment.md](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md) |
-| CF-15.420: Appeal, Secondary Review, and Exhaustion Pathways | [cf_15.420_appeal_secondary_review_exhaustion_pathways.md](corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md) |
-| CF-15.425: Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support | [cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md) |
+| CF-15.415: Routing Operations, Transfer, Questions for Ruling, and Representative Treatment | [cf_15.415_routing_operations_transfer_certification_representative_treatment.md](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md) |
+| CF-15.420: Appeal, Secondary Review, and Exhaustion Pathways | [cf_15.420_appeal_secondary_review_exhaustion_pathways.md](z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md) |
+| CF-15.425: Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support | [cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md](z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md) |
 
 ### Specialist Support
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CF-15.430: Forum Forensic and Analytical Support | [cf_15.430_forum_forensic_analytical_support.md](corpus_forum/cf_15.430_forum_forensic_analytical_support.md) |
-| CF-15.435: Independent Investigative Service and Prosecution Interface | [cf_15.435_independent_investigative_service_prosecution_interface.md](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md) |
-| CF-15.440: Technical Specialist Forums and Specialist Chambers | [cf_15.440_technical_specialist_forums_specialist_chambers.md](corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md) |
+| CF-15.430: Forum Forensic and Analytical Support | [cf_15.430_forum_forensic_analytical_support.md](z_corpus_forum/cf_15.430_forum_forensic_analytical_support.md) |
+| CF-15.435: Independent Investigative Service and Prosecution Interface | [cf_15.435_independent_investigative_service_prosecution_interface.md](z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md) |
+| CF-15.440: Technical Specialist Forums and Specialist Chambers | [cf_15.440_technical_specialist_forums_specialist_chambers.md](z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md) |
 
 ### Continuity under Stress
 
 | Stable family | Authoritative subfile |
 |---|---|
-| CF-15.445: Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility | [cf_15.445_performance_backlog_publication_accessibility.md](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md) |
-| CF-15.450: Forum Continuity | [cf_15.450_forum_continuity.md](corpus_forum/cf_15.450_forum_continuity.md) |
-| CF-15.455: Fallback Operation | [cf_15.455_fallback_operation.md](corpus_forum/cf_15.455_fallback_operation.md) |
-| CF-15.460: Emergency Adjudication | [cf_15.460_emergency_adjudication.md](corpus_forum/cf_15.460_emergency_adjudication.md) |
-| CF-15.465: Standard Records, Forms, and Evidence Artifacts | [cf_15.465_standard_records_forms_evidence_artifacts.md](corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md) |
-| CF-15.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records | [cf_15.470_staffing_reserve_capacity_structural_records.md](corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md) |
+| CF-15.445: Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility | [cf_15.445_performance_backlog_publication_accessibility.md](z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md) |
+| CF-15.450: Forum Continuity | [cf_15.450_forum_continuity.md](z_corpus_forum/cf_15.450_forum_continuity.md) |
+| CF-15.455: Fallback Operation | [cf_15.455_fallback_operation.md](z_corpus_forum/cf_15.455_fallback_operation.md) |
+| CF-15.460: Emergency Adjudication | [cf_15.460_emergency_adjudication.md](z_corpus_forum/cf_15.460_emergency_adjudication.md) |
+| CF-15.465: Standard Records, Forms, and Evidence Artifacts | [cf_15.465_standard_records_forms_evidence_artifacts.md](z_corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md) |
+| CF-15.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records | [cf_15.470_staffing_reserve_capacity_structural_records.md](z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md) |
 <!-- END GENERATED FAMILY INDEX -->
 </details>
 
-**Dedicated record protocol (not a CF family):** the [Sentience-Status Adjudication Record](corpus_forum/cf_15.475_sentience_status_record.md) is the Chapter Twenty-Three (*Incorporation*)–enumerated status-file format. It implements, and does not narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*). It is not a substitute for **CF-15.465** (*Standard records, forms, and evidence artifacts*).
+**Dedicated record protocol (not a CF family):** the [Sentience-Status Adjudication Record](z_corpus_forum/cf_15.475_sentience_status_record.md) is the Chapter Twenty-Three (*Incorporation*)–enumerated status-file format. It implements, and does not narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*). It is not a substitute for **CF-15.465** (*Standard records, forms, and evidence artifacts*).
 
 **What to do now:** Continue to the next file. It states this layer’s boundary: what it owns here, and what remains in the Constitution or in the other implementation folders.
 
 ---
 
-**Next file:** [cf_00.410_scope_authority_boundary_rules.md](corpus_forum/cf_00.410_scope_authority_boundary_rules.md)
+**Next file:** [cf_00.410_scope_authority_boundary_rules.md](z_corpus_forum/cf_00.410_scope_authority_boundary_rules.md)

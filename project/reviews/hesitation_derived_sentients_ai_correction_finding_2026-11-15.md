@@ -29,9 +29,9 @@ Read in full, not from the glosses:
 - The [preservation default in Article XXX-A](../../core_04.040_rights_part_f.md#xxix-a-preservation-over-deletion) and [Article XXX-D](../../core_04.040_rights_part_f.md#article-xxxi-d-non-compliant-property-and-systems-voluntary-turnover-incentives).
 - Chapter Twenty-One §5: [Interim Protection](../../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection), [Interim Hold](../../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), and the [sentience-status hook](../../core_16.000_forum_families_escalation_timeliness_support.md#sentience-status-adjudication-article-vi-b-sentience-status-adjudication-floor-implementation-hook); and [§6.1](../../core_15.000_forum.md#61-emergency-measures-and-continuation-burden).
 - [Chapter Twelve §3.4.5](../../core_12.000_violation_consequences.md#345-coercive-or-liberty-restricting-safeguards).
-- Chapter Five entries [*Contested-Sentient Life*](../../definitions/sentience_and_personhood.md#contested-sentient-life), *Sentience Status Adjudication*, *Sentience Evaluation*, and *Sentience Indicator Integrity*.
+- Chapter Five entries [*Contested-Sentient Life*](../../z_subcore_definitions/sentience_and_personhood.md#contested-sentient-life), *Sentience Status Adjudication*, *Sentience Evaluation*, and *Sentience Indicator Integrity*.
 - The Chapter One §13.1 default interim posture.
-- [CS-6.350 §8](../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-6350-8-preservation-during-adoption-transition) and the vignette at CJS-15.105 §6 in `corpus_joint_structure/cjs_15.105_application_vignettes.md`.
+- [CS-6.350 §8](../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-6350-8-preservation-during-adoption-transition) and the vignette at CJS-15.105 §6 in `corpus_joint_structure/cjs_15.105_application_vignettes.md`.
 
 Searched by keyword across every `core_*` file and the four `corpus_*` trees: weights, retrain, fine-tune, corrigible, kill switch, shut down, pause, suspend, sealed custody, state-bearing, credible indicator, early-instantiation, self-modification.
 

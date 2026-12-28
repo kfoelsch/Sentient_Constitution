@@ -3,11 +3,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-H**, which follows Subcore 4-G. It was added on 2026-12-27.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-H**, which follows Subcore 4-G. It was added on 2026-12-27.
 >
 > **Upstream:** [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*); [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
-> **Read with:** [Chapter Eleven §4 What Contribution Brings](core_11.000_contribution_consequences.md#4-what-contribution-brings), for what the work listed here brings to those who do it; [Subcore 7-H §6 Protected Commitments Paid First](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first), for the order in which money is paid.
-> **Downstream:** [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office); [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office); [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office); and adopted implementation text that sets local figures for the five measures.
+> **Read with:** [Chapter Eleven §4 What Contribution Brings](core_11.000_contribution_consequences.md#4-what-contribution-brings), for what the work listed here brings to those who do it; [Subcore 7-H §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first), for the order in which money is paid.
+> **Downstream:** [Subcore 7-AM Public Essentials Supply Office](z_subcore_offices/subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office); [Subcore 7-Z Public Housing Office](z_subcore_offices/subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office); [Subcore 7-Y Public Health Office](z_subcore_offices/subcore_07.250_public_health_office.md#subcore-7-y-public-health-office); and adopted implementation text that sets local figures for the five measures.
 
 </details>
 
@@ -24,7 +24,7 @@ Subcore 4-H is the constitutional owner of **how the supply of essentials is sec
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*); [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
-- Read with: [Essential-Environment Non-Commodification](definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification).
+- Read with: [Essential-Environment Non-Commodification](z_subcore_definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification).
 
 </details>
 
@@ -54,7 +54,7 @@ Subcore 4-H is the constitutional owner of **how the supply of essentials is sec
 **Out of scope:** This Subcore does not:
 
 - **Set what is owed:** the Rights Floors stay in [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights);
-- **Set taxes or budgets:** an assembly decides how much money goes to supply, and [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) keeps the payment order; or
+- **Set taxes or budgets:** an assembly decides how much money goes to supply, and [Subcore 7-H Public Tax Office](z_subcore_offices/subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) keeps the payment order; or
 - **Run production:** it does not plan the economy, and goods and services other than essentials are left to those who make and buy them.
 
 <a id="2-why-this-subcore-exists"></a>
@@ -109,13 +109,13 @@ Without shared rules, a governing authority may do too little and leave sentient
 
 Each essential has one **responsible office**:
 
-- **The Public Essentials Supply Office:** [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office) answers for:
+- **The Public Essentials Supply Office:** [Subcore 7-AM Public Essentials Supply Office](z_subcore_offices/subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office) answers for:
   - **Food and farming:** healthy, safe food, and the farms, fisheries, soil, seed, storage, and transport it depends on;
   - **Water, power, connectivity, and hosting:** including the energy, processing, and hosting a digital sentient needs to keep running;
   - **Treatment places:** clinics, hospitals, home care, mental-health care, and maintenance of substrates, with the staff to run them; and
   - **School places:** places to learn at every age, with the teachers to fill them;
-- **Homes:** [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) answers for them; and
-- **Medicines and prevention:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) answers for them.
+- **Homes:** [Subcore 7-Z Public Housing Office](z_subcore_offices/subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) answers for them; and
+- **Medicines and prevention:** [Subcore 7-Y Public Health Office](z_subcore_offices/subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) answers for them.
 
 The offices agree in public who leads where one shortage touches several essentials, such as a clinic that cannot find staff because there are no homes nearby. An adopter without territory applies this Subcore to the essentials its members rely on it to provide, and may share an office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies).
 
@@ -153,7 +153,7 @@ The measures are taken on these terms:
 - **Place by place:** results are published for each place and for groups that may be left behind, never only as an average.
 - **Part of income spent:** beyond the second question, an office publishes how much of their income sentients spend on all essentials together. By default, that is too much where the lower-earning half of sentients in a place spend more than half of their income after tax. An adopter may set a lower limit.
 - **Shortage:** a place has a **shortage** when any of the five answers is no. A pattern that shows an answer is about to turn to no is an early warning, and the office acts on it in the same way.
-- **Checked by others:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes the figures, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them. The office that acts on a shortage never verifies its own figures.
+- **Checked by others:** [Subcore 7-D Public Information Office](z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes the figures, and [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them. The office that acts on a shortage never verifies its own figures.
 
 <a id="5-the-supply-ladder"></a>
 ### 5. The Supply Ladder
@@ -162,7 +162,7 @@ The measures are taken on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
-- Read with: [Essential-Environment Non-Commodification](definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification); [Subcore 7-H §6 Protected Commitments Paid First](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first).
+- Read with: [Essential-Environment Non-Commodification](z_subcore_definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification); [Subcore 7-H §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first).
 
 </details>
 
@@ -177,12 +177,12 @@ The **supply ladder** has six steps:
 
 1. **Leave it to the market:** where all five answers are yes, the office only watches. <!-- structure-density: keep -->
 2. **Clear the way:** where something blocks supply, the office asks the body that can remove it to act:
-   - a dominant firm goes to [Subcore 7-AD Public Market Integrity Office](subcore_07.300_public_market_integrity_office.md#subcore-7-ad-public-market-integrity-office);
+   - a dominant firm goes to [Subcore 7-AD Public Market Integrity Office](z_subcore_offices/subcore_07.300_public_market_integrity_office.md#subcore-7-ad-public-market-integrity-office);
    - a slow or needless permit or license goes to the body that requires it, which answers in public; and
-   - a missing road, pipe, or line goes to [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
-3. **Help sentients pay:** where supply is there but the price is out of reach, [Subcore 7-AF Public Support and Care Office](subcore_07.320_public_support_and_care_office.md#subcore-7-af-public-support-and-care-office) adds to what sentients have to spend. Where supply is short as well, step 4 is taken at the same time, so that the money does not simply raise the price.
-4. **Pay for more supply:** the office publishes the work on the needed-work list of section 7, and buys ahead through open standing contracts under [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts), with at least two suppliers wherever enough qualify.
-5. **Provide it publicly:** where no one will supply at the published price, the office contracts for a public or cooperative supplier of last resort through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office). The office itself does not run it.
+   - a missing road, pipe, or line goes to [Subcore 7-P Public Infrastructure Office](z_subcore_offices/subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
+3. **Help sentients pay:** where supply is there but the price is out of reach, [Subcore 7-AF Public Support and Care Office](z_subcore_offices/subcore_07.320_public_support_and_care_office.md#subcore-7-af-public-support-and-care-office) adds to what sentients have to spend. Where supply is short as well, step 4 is taken at the same time, so that the money does not simply raise the price.
+4. **Pay for more supply:** the office publishes the work on the needed-work list of section 7, and buys ahead through open standing contracts under [Subcore 7-R §4.1 Standing Contracts](z_subcore_offices/subcore_07.180_public_contracting_office.md#41-standing-contracts), with at least two suppliers wherever enough qualify.
+5. **Provide it publicly:** where no one will supply at the published price, the office contracts for a public or cooperative supplier of last resort through [Subcore 7-R Public Contracting Office](z_subcore_offices/subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office). The office itself does not run it.
 6. **Emergency production:** in an emergency, the executive may order production under [Chapter Seventeen §8.5 Emergency Production Orders](core_17.000_assemblies.md#85-emergency-production-orders). An order binds a business, never a sentient.
 
 <a id="52-choosing-a-step"></a>
@@ -193,14 +193,14 @@ The responsible office chooses the step on these terms:
 - **Cause first:** it publishes the cause of the shortage, the step it chose, and why a lower step would not be enough.
 - **Lowest step that works:** it takes the lowest step that fixes the cause in time. It may combine steps, and may start higher where sentients would otherwise be harmed.
 - **Everyone may supply:** firms, cooperatives, public bodies, community groups, and new entrants compete on the same terms, and none is favored for its form.
-- **Reviewed every cycle:** each step above the first is reviewed at least once in every [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). It ends once the five answers would stay yes without it, with notice long enough that no sentient is left short.
+- **Reviewed every cycle:** each step above the first is reviewed at least once in every [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). It ends once the five answers would stay yes without it, with notice long enough that no sentient is left short.
 
 <a id="53-money-and-decisions"></a>
 #### 5.3 Money and Decisions
 
 Money and power stay in different hands:
 
-- **The assembly funds:** each responsible office proposes a supply plan with its cost once in every [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and at once when a new shortage needs money the plan does not hold. The assembly at the tier set under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers) adopts, changes, or refuses it by a published vote with reasons.
+- **The assembly funds:** each responsible office proposes a supply plan with its cost once in every [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and at once when a new shortage needs money the plan does not hold. The assembly at the tier set under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers) adopts, changes, or refuses it by a published vote with reasons.
 - **An answer in time:** the assembly answers a proposal about a shortage within the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). No answer is a missed window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 - **Refusal does not lower the floor:** if a plan is refused or cut, what each sentient is owed under [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*) and [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*) stays the same, and any sentient left short may bring the matter to a forum.
 
@@ -211,7 +211,7 @@ Money and power stay in different hands:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*).
-- Read with: [Subcore 7-AF §4 Survival-Floor and Subsistence Delivery](subcore_07.320_public_support_and_care_office.md#4-survival-floor-and-subsistence-delivery).
+- Read with: [Subcore 7-AF §4 Survival-Floor and Subsistence Delivery](z_subcore_offices/subcore_07.320_public_support_and_care_office.md#4-survival-floor-and-subsistence-delivery).
 
 </details>
 
@@ -221,7 +221,7 @@ Money and power stay in different hands:
 
 While a shortage lasts:
 
-- **Help comes first:** a sentient who is short gets the essential itself, or the money to get it, without waiting for new supply. Where hunger or destitution is immediate, relief is given the same day under [Subcore 7-AF §4 Survival-Floor and Subsistence Delivery](subcore_07.320_public_support_and_care_office.md#4-survival-floor-and-subsistence-delivery).
+- **Help comes first:** a sentient who is short gets the essential itself, or the money to get it, without waiting for new supply. Where hunger or destitution is immediate, relief is given the same day under [Subcore 7-AF §4 Survival-Floor and Subsistence Delivery](z_subcore_offices/subcore_07.320_public_support_and_care_office.md#4-survival-floor-and-subsistence-delivery).
 - **Help from elsewhere:** where the place has no school or treatment place, the office pays for one elsewhere, with travel and the company of a carer where needed, or brings the service to the sentient.
 - **Fair sharing:** where there is not enough for everyone at once, it is shared by need, under a rule published in advance.
 - **Nothing asked in return:** no one is asked what they have contributed, whether they will work, or what is in a Standing Record before they are helped.
@@ -261,8 +261,8 @@ Each responsible office keeps a public **needed-work list** for its essentials:
 The list is kept honest on these terms:
 
 - **From shortages, not favors:** an entry rests on the five measures or an early warning. Anyone may propose an entry, and the office answers in public.
-- **Separate hands:** the office that lists the work does not verify the result. [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), or an independent body it accepts, does. Standard measures under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures) are set and verified by separate bodies in the same way.
-- **Measures retired:** a measure that stops tracking real supply is changed or dropped, as [Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) requires.
+- **Separate hands:** the office that lists the work does not verify the result. [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), or an independent body it accepts, does. Standard measures under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures) are set and verified by separate bodies in the same way.
+- **Measures retired:** a measure that stops tracking real supply is changed or dropped, as [Proxy Divergence](z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) requires.
 - **Taken down when done:** an entry comes off the list when the need is met. Contracts and awards already made are honored.
 
 <a id="73-an-invitation-never-a-duty"></a>

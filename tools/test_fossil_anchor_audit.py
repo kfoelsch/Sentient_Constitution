@@ -59,7 +59,7 @@ class FossilAnchorAuditTests(unittest.TestCase):
     def test_flags_legacy_anchor_redirect_stub(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            defs = root / "definitions"
+            defs = root / "z_subcore_definitions"
             defs.mkdir()
             (defs / "accountability_and_redress.md").write_text(
                 '<a id="old-term"></a>\n\nThis legacy anchor now points to [Other](other.md#other).\n',

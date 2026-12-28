@@ -23,11 +23,11 @@
   - This file (Subcore 10-F): Question 3 purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization.
 - **Continues and downstream:**
   - Continues in: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution consequences*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*remedy, correction, and locks*); [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect, restoration, and enforcement realism*).
-  - Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
+  - Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*); [CI-18.210](z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 - **Worked examples:**
-  - Worked examples (they add no rule), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes):
-    - [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns); and
-    - the Question 3 continuations of [CJS-14.105 §8 Riparian cooperative restoration](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) and [CJS-14.105 §9 Watershed steward negligence](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement).
+  - Worked examples (they add no rule), within the [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes):
+    - [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns); and
+    - the Question 3 continuations of [CJS-14.105 §8 Riparian cooperative restoration](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) and [CJS-14.105 §9 Watershed steward negligence](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement).
 
 </details>
 
@@ -53,7 +53,7 @@ Subcore 10-F, read with Chapters Eleven (*Contribution Consequences*) to Thirtee
 
 **Purpose:** Subcore 10-F answers Question 3 of the standing pipeline: what follows from verified Standing Records. [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) establishes what happened (Question 1). [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures how good or bad it was (Question 2). This file takes both as fixed. It converts the verified Standing Records into consequences, applying the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 
-A **[gated pathway](definitions/standing.md#defa35-gated-pathway)** is a specific role, privilege, or kind of access that a standing effect can open, limit, or close, such as voting on governance, holding authority in an institution, or serving in a forum. [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) lists the types.
+A **[gated pathway](z_subcore_definitions/standing.md#defa35-gated-pathway)** is a specific role, privilege, or kind of access that a standing effect can open, limit, or close, such as voting on governance, holding authority in an institution, or serving in a forum. [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) lists the types.
 
 **Role:** Where this file sits:
 
@@ -89,7 +89,7 @@ This file does not:
 - reduce the [Rights Floor](core_04.000_rights_part_a.md#chapter-four-foundational-rights), which does not depend on standing ([§3.6 The Rights Floor Is Not Reduced](#36-the-rights-floor-is-not-reduced)); or
 - make a [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation. It routes a qualifying Violation Axis slot 7–9 Standing Record there where anti-constitutional-misconduct designation (ACMD) is at issue ([§4.4 Processing Order](#44-processing-order)).
 
-Worked examples of Question 3 are kept with the other application vignettes in [CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (*Application vignettes*). They apply the rules in this file and add no rule or lock type.
+Worked examples of Question 3 are kept with the other application vignettes in [CJS-14.105](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (*Application vignettes*). They apply the rules in this file and add no rule or lock type.
 
 <a id="2-why-standing-integration-exists"></a>
 ### 2. Why Standing Integration Exists
@@ -112,8 +112,8 @@ Subcore 10-B and Subcore 10-D settle what happened and how much it mattered. Som
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): what follows from a measure is fair, ordered, and traceable to it;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): consequences follow in a set order, without open-ended delay;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): what follows from a measure is fair, ordered, and traceable to it;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): consequences follow in a set order, without open-ended delay;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): help and harm stay separate, so no one can hide harm behind credit;
     - [Continuity](core_00.000_preamble.md#continuity): a predictable order keeps standing from drifting over time;
@@ -424,7 +424,7 @@ Descriptors and attachments are limited in these ways:
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns) and the Question 3 continuations of [CJS-14.105 §8 Riparian cooperative restoration](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) and [CJS-14.105 §9 Watershed steward negligence](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns) and the Question 3 continuations of [CJS-14.105 §8 Riparian cooperative restoration](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) and [CJS-14.105 §9 Watershed steward negligence](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement).
 
 **Previous file:** [subcore_10.050_integration_record_processing_order.md](subcore_10.050_integration_record_processing_order.md)
 

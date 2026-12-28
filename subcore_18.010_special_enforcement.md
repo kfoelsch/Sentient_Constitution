@@ -29,7 +29,7 @@
 
 <br>
 
-Subcore 18-A is the constitutional owner of **special enforcement**: the added safeguards that apply when carrying out a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) means freezing or seizing money or assets, when force is used or could be, and when enforcement keeps failing in the same way.
+Subcore 18-A is the constitutional owner of **special enforcement**: the added safeguards that apply when carrying out a [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) means freezing or seizing money or assets, when force is used or could be, and when enforcement keeps failing in the same way.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -92,9 +92,9 @@ The same logic applies to failure. When the same kind of binding order repeatedl
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): freezing, seizing, or force is used only under strict, reviewable rules;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): these strong measures are watched closely because they are so strong;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): they are used only for as long as needed;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): freezing, seizing, or force is used only under strict, reviewable rules;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): these strong measures are watched closely because they are so strong;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): they are used only for as long as needed;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients are kept safe from someone still dangerous;
     - [Continuity](core_00.000_preamble.md#continuity): recovering what is owed lets harm be repaired;
@@ -137,7 +137,7 @@ No step is taken without an Enforcement Record, a named body, and a reason why n
 Every step under this file starts from an Enforcement Record.
 
 - **Who issues it:** the issuing forum issues it and enters it on the Forum Case Record of the matter.
-- **What it names:** the [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) being carried out, the Standing Record on which that binding order rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
+- **What it names:** the [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) being carried out, the Standing Record on which that binding order rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
 
 <a id="312-acting-on-the-enforcement-record-and-pausing-a-step"></a>
 ##### 3.1.2 Acting on the Enforcement Record and Pausing a Step
@@ -245,7 +245,7 @@ The Special Enforcement Office (SEO) must continually evaluate each kind of enfo
 
 The SEO evaluates both the intended results and any unintended harm.
 
-- **Who was affected:** assess known deaths from all causes, violence, injuries, repeat harm, retaliation, and [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing). Include those seeking enforcement, those subject to it, dependents, bystanders, and responders. Distinguish harm that followed contact from harm the intervention caused or worsened.
+- **Who was affected:** assess known deaths from all causes, violence, injuries, repeat harm, retaliation, and [Wellbeing](z_subcore_definitions/safety_resilience_emergency.md#defc-s69-wellbeing). Include those seeking enforcement, those subject to it, dependents, bystanders, and responders. Distinguish harm that followed contact from harm the intervention caused or worsened.
 - **Access and fairness:** measure delays in receiving help, carrying out orders, and correcting errors. Examine confidentiality failures, near misses, and unequal access or outcomes across groups and service areas.
 - **Effectiveness:** compare measures used in similar circumstances and at similar starting risks. Check whether each measure achieved its purpose, whether a gentler step worked as well, and whether harm recurred or shifted to others. State what the evidence cannot establish.
 - **Training:** apply [Subcore 18-B §5.2 Training Evaluation](subcore_18.020_special_enforcement_procedure.md#52-training-evaluation) to routine practice. Compare exercises and field performance before and after training and check whether improvements last.
@@ -262,7 +262,7 @@ The SEO examines the risks specific to each step it took.
 
 The SEO must apply the same rules for comparable measures, missing outcomes, control charts, and corrective action as [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction). Compare like activities, such as injuries per use of force and erroneous freezes per freeze, separately. It counts the security incidents of that section (*Security incidents*) for its own cases, and those of [Chapter Eighteen §9 Statistical Process Control in Enforcement](core_18.000_enforcement.md#9-statistical-process-control-in-enforcement) (*Security incidents*) for its own steps.
 
-The SEO must follow [Subcore 18-C §6.4 Safe Follow-Up and Independent Checks](subcore_18.030_domestic_violence_and_coercive_control.md#64-safe-follow-up-and-independent-checks) for its own cases. It sends its methods and non-identifying totals directly to the Public Safety Office and documents how it resolves discrepancies. In return it receives safety totals under [Subcore 7-F §6.4 Sharing with Enforcement Offices](subcore_07.060_public_safety_office.md#64-sharing-with-enforcement-offices), and uses them to prevent harm and improve training. Neither enforcement office gains access to the other's case files.
+The SEO must follow [Subcore 18-C §6.4 Safe Follow-Up and Independent Checks](subcore_18.030_domestic_violence_and_coercive_control.md#64-safe-follow-up-and-independent-checks) for its own cases. It sends its methods and non-identifying totals directly to the Public Safety Office and documents how it resolves discrepancies. In return it receives safety totals under [Subcore 7-F §6.4 Sharing with Enforcement Offices](z_subcore_offices/subcore_07.060_public_safety_office.md#64-sharing-with-enforcement-offices), and uses them to prevent harm and improve training. Neither enforcement office gains access to the other's case files.
 
 <a id="4-money-assets-and-seizure"></a>
 ### 4. Money, Assets, and Seizure
@@ -279,7 +279,7 @@ The SEO must follow [Subcore 18-C §6.4 Safe Follow-Up and Independent Checks](s
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
-Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 18-B §3 Money, Assets, and Seizure](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are set out in the subsections below.
+Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 18-B §3 Money, Assets, and Seizure](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are set out in the subsections below.
 
 <a id="41-freezes-and-limits"></a>
 #### 4.1 Freezes and Limits
@@ -351,7 +351,7 @@ This section governs any use or threat of physical force, and any carrying out o
 <a id="51-exceptional-powers-review-office"></a>
 #### 5.1 Exceptional Powers Review Office
 
-The independent review of force in enforcement is carried out by the **Exceptional Powers Review Office (ERO)**, an Independent Body under [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office), which reviews every exceptional-powers body under [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight). For enforcement:
+The independent review of force in enforcement is carried out by the **Exceptional Powers Review Office (ERO)**, an Independent Body under [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office), which reviews every exceptional-powers body under [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight). For enforcement:
 
 - **What it reviews:** every use or threat of force, every death during enforcement, any death or serious bodily injury caused by enforcement, complaints of mal-enforcement, excessive force, or violations of a Rights Floor during enforcement, and allegations under [Subcore 18-C §7 Enforcement Personnel as Subjects of Allegations](subcore_18.030_domestic_violence_and_coercive_control.md#7-enforcement-personnel-as-subjects-of-allegations), including conduct outside official duties;
 - **Forum duties kept:** the issuing forum keeps its own review duties under [§3.3 Checks and Care](#33-checks-and-care); and

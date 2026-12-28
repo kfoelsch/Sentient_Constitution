@@ -11,8 +11,8 @@ from pathlib import Path
 import implementation_widget_audit as iwa
 
 CORE = "core_14.000_demo.md"
-OWNER_A = "corpus_forum/cf_22.405_alpha.md"
-OWNER_B = "corpus_forum/cf_22.410_beta.md"
+OWNER_A = "z_corpus_forum/cf_22.405_alpha.md"
+OWNER_B = "z_corpus_forum/cf_22.410_beta.md"
 LINK_A = f"[Alpha rules]({OWNER_A}#cf-22405-alpha-rules)"
 LINK_B = f"[Beta rules]({OWNER_B}#cf-22410-beta-rules)"
 WIDGET_TOP = '<details>\n<summary><strong>Trace</strong></summary>\n\n- Upstream: x\n\n</details>\n\n<br>\n\n'
@@ -46,7 +46,7 @@ def run(core_text: str, owners: list[str], write: bool = False, why: str | None 
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         (root / "tools/architecture").mkdir(parents=True)
-        (root / "corpus_forum").mkdir()
+        (root / "z_corpus_forum").mkdir()
         chapters = {"chapters": [{"layer": "CORE", "core_home": "15", "destination_file": CORE}]}
         (root / "tools/architecture/chapter_numbers.json").write_text(json.dumps(chapters), encoding="utf-8")
         (root / OWNER_A).write_text(owner("CF-22.405", "Alpha rules"), encoding="utf-8")

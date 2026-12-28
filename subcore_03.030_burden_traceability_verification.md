@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
 >
 > **Upstream:** [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](subcore_03.010_definition_structure.md).
 > **Downstream:** [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
@@ -16,7 +16,7 @@
 > Where this lives (navigation):
 > - **Tetrad map:** Burden allocation, evidence, traceability, observability, and verification implement the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **oversight** and **accountability** legs established in [Preamble](core_00.000_preamble.md#preamble--foundational-requirements); **participation** where materially required through practical observability and independent challenge under sections **4** and **5**. Requirements scale with [material stake](core_00.000_preamble.md#material-stake).
 > - **Constitutional owner:** burden allocation, compliance evidence, definition traceability, observability, and security-constrained verification. **[Chapter Ten Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment)** owns Standing Records and the verified-input gate read with this Subcore.
-> - **Implementation owner:** deployment, data-handling, and assurance mechanics in designated implementation files must remain consistent with these rules and may be stricter where the corpus already provides a [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule.
+> - **Implementation owner:** deployment, data-handling, and assurance mechanics in designated implementation files must remain consistent with these rules and may be stricter where the corpus already provides a [Fullest Protective Effect](z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule.
 > - **Anti-relocation rule:** this Subcore governs burden, trace, observability, security limits, and evidence only. It does not restate Chapter Three (*Foundational Definitions*) definitions, **Subcore 10-D** contribution or standing measurement, or Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) anti-constitutional-misconduct criteria. Verified non-compliance routing to standing is governed by [Subcore 3-B §5 — Non-Compliance Findings, Violation Findings, and Standing](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing) and [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). **Section 3** states why System Alignment Certification and Institutional Alignment Certification do not lift the burden of proof.
 
 </details>
@@ -36,7 +36,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 - It takes as fixed:
   - the definition mechanics in Subcores 3-A and [3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance); and
   - the definitions themselves. [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of those definitions, and its apex and topic files hold them in full, listed in the [Chapter Three (*Foundational Definitions*) compass](core_03.000_definitions_home.md#6-compass-and-definition-map):
-    - one apex file for each aim and leg ([Subcore 3-D](definitions/apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I); and
+    - one apex file for each aim and leg ([Subcore 3-D](z_subcore_definitions/apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I); and
     - topic files for every other definition.
 - It hands those rules to Chapter Eight (*System Alignment Certification*) and Chapter Nine (*Institutional Alignment Certification*), where System Alignment Certification and Institutional Alignment Certification apply them, and to Subcore 10-B, where Standing Records rest on verified facts.
 - They apply whenever compliance is evaluated, with or without certification, and a current certification is not a way around them (**section 3**).
@@ -66,8 +66,8 @@ The sentient affected by a system usually knows least about how it works, and th
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): the one who claims to comply must show it;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): evidence must be open enough for others to verify;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): the one who claims to comply must show it;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): evidence must be open enough for others to verify;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): a sentient harmed by a system is not left to prove what went wrong;
     - [Continuity](core_00.000_preamble.md#continuity): verified compliance keeps shared systems trustworthy;
@@ -112,7 +112,7 @@ Three rules follow:
 
 - plain language does **not** change or reduce what Subcores 3-A to 3-C require;
 - if a plain-language version says something different from the definition or verification rules in Subcores 3-A to 3-C, those subcores' rules are the ones that apply, not the plain-language version; and
-- using jargon, stacked complexity, or opacity to block [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) or [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) access is non-compliant under this Subcore and **Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)**.
+- using jargon, stacked complexity, or opacity to block [Contestability](z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) or [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) access is non-compliant under this Subcore and **Chapter Two §5.2 Plain-Language Accessibility (Participation and Stewardship Duty)**.
 
 ### 4. Definition Traceability Requirement
 <details>
@@ -163,12 +163,12 @@ Failure to invoke or correctly apply any materially required **Chapter Three** (
   - [Subcore 3-C, section 6 — Security-Constrained Observability and Verification Rule](#6-security-constrained-observability-and-verification-rule)
   - [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard)
 - Read with:
-  - [Foreseeability and Reasonably Foreseeable](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
+  - [Foreseeability and Reasonably Foreseeable](z_subcore_definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — theoretical verifiability that is not practically achievable under reasonably foreseeable conditions is non-compliant, and design-driven opacity must be evaluated against reasonably foreseeable conditions, not best-case operation;
   - [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) — the published scope observability starts from.
 
 </details>
 
-<strong><span style="color: #2563eb;">Definition:</span></strong> [Foreseeability](definitions/truth_and_publication.md#defo22-foreseeability) · [O](definitions/truth_and_publication.md#defo22-foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">Definition:</span></strong> [Foreseeability](z_subcore_definitions/truth_and_publication.md#defo22-foreseeability) · [O](z_subcore_definitions/truth_and_publication.md#defo22-foreseeability) · [M](z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *In plain terms: section 4 requires a trace map — this section requires the system to expose enough of itself that authorized or affected parties can check the map in practice, not just in theory. The starting point is what the System Charter or Institutional Charter claims, but a narrowly written one does not shrink what must be open to checking. Opaque architecture, outside dependencies, and black-box components are not excused.*
 
@@ -216,24 +216,24 @@ Systems must not build in or rely on practical barriers to independent verificat
 
 - Upstream: [Subcore 3-C, section 5 — Observability of Traceability Requirement](#5-observability-of-traceability-requirement); [Chapter Two, section 12.2 — Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020).
 - Downstream: [Subcore 3-C, section 7 — Compliance Evidence Standard](#7-compliance-evidence-standard); [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) — information-type handling.
-- Read with: [Foreseeability and Reasonably Foreseeable](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) and [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
+- Read with: [Foreseeability and Reasonably Foreseeable](z_subcore_definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — design choices that predictably prevent verification under reasonably foreseeable conditions are non-compliant regardless of stated security rationale; [Truth (Constitutional Constraint)](z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) and [Safety (Constitutional Constraint)](z_subcore_definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) — cryptographic and information-type handling must not replace **sections 3**, **4**, or **6**; **Articles VII-A** (*Self-Ownership of Body*), **VII-B** (*Self-Ownership of Mind*), **XVIII-A** (*Auditability and Observable Evidence*), and **XIX-A** (*Lifecycle Governance and Environment Separation*) where environment-separation constraints are material.
 
 </details>
 
-<strong><span style="color: #2563eb;">Definition:</span></strong> [Foreseeability](definitions/truth_and_publication.md#defo22-foreseeability) · [O](definitions/truth_and_publication.md#defo22-foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">Definition:</span></strong> [Foreseeability](z_subcore_definitions/truth_and_publication.md#defo22-foreseeability) · [O](z_subcore_definitions/truth_and_publication.md#defo22-foreseeability) · [M](z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Information Types and Handling](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)
-- [System Requirements](corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements)
+- [Information Types and Handling](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)
+- [System Requirements](z_corpus_systems/cs_04.340_system_requirements.md#cs-4340-system-requirements)
 
 </details>
 <br>
 
 *In plain terms: security can narrow how, when, and to whom disclosure or audit happens — it cannot erase the duty to trace, verify, and allow independent checking.*
 
-Section 5 requires observability. **Security, misuse-prevention, and adversarial risk** may justify proportionate limits on disclosure, audit, or verification. Those limits do **not** remove the duties in **sections 4** and **5**, nor may they replace [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) or [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
+Section 5 requires observability. **Security, misuse-prevention, and adversarial risk** may justify proportionate limits on disclosure, audit, or verification. Those limits do **not** remove the duties in **sections 4** and **5**, nor may they replace [Truth (Constitutional Constraint)](z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) or [Safety (Constitutional Constraint)](z_subcore_definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
 
 <a id="61-permitted-limits-and-requirements"></a>
 #### 6.1 Permitted Limits and Requirements
@@ -266,9 +266,9 @@ Where a limit blocks meaningful independent validation, the associated complianc
 
 Cryptography and information-type handling:
 
-- must align with the Constitution and **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
+- must align with the Constitution and **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
 - must still permit full compliance verification under this Subcore, where materially relevant; and
-- must not replace [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) or [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), or the duties in **sections 4**, **5**, or **6**.
+- must not replace [Truth (Constitutional Constraint)](z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) or [Safety (Constitutional Constraint)](z_subcore_definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), or the duties in **sections 4**, **5**, or **6**.
 
 ### 7. Compliance Evidence Standard
 <details>
@@ -290,9 +290,9 @@ Cryptography and information-type handling:
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:
-    - [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
-    - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); and
-    - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity).
+    - [Safety (Constitutional Constraint)](z_subcore_definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
+    - [Truth (Constitutional Constraint)](z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); and
+    - [Epistemic Integrity](z_subcore_definitions/truth_and_publication.md#defo21-epistemic-integrity).
 
 </details>
 
@@ -348,4 +348,4 @@ Where uncertainty prevents definitive demonstration of compliance for materially
 
 **Previous file:** [subcore_03.020_definition_integrity.md](subcore_03.020_definition_integrity.md)
 
-**Next file:** [apex_accountability_leg.md](definitions/apex_accountability_leg.md)
+**Next file:** [apex_accountability_leg.md](z_subcore_definitions/apex_accountability_leg.md)

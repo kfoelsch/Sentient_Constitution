@@ -58,4 +58,4 @@ See: [Subcore 10-F](../../../subcore_10.060_standing_integration.md#subcore-10-f
 
 - Sibling guides: [`README.md`](README.md#process-guides)
 - Public door: [`../../../README.md`](../../../README.md)
-- Worked stories (not extra duties): [`../../../corpus_joint_structure/cjs_14.105_application_vignettes.md`](../../../corpus_joint_structure/cjs_14.105_application_vignettes.md)
+- Worked stories (not extra duties): [`../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md`](../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md)

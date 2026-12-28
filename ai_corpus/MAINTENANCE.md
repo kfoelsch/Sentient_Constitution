@@ -20,7 +20,7 @@ ai_corpus/
 ├── MAINTENANCE.md
 ├── AI_NAVIGATION_GUIDE.md
 ├── QUICK_REFERENCE.md
-├── definitions/                   # Retired pilots; not a lookup path
+├── z_subcore_definitions/                   # Retired pilots; not a lookup path
 ├── indexes/
 │   ├── id_resolver.json
 │   ├── section_manifest.json
@@ -88,7 +88,7 @@ JSON schemas in `ai_corpus/schemas/` define generated index shape. When adding f
 
 ## Retired artifacts
 
-- `ai_corpus/definitions/*.json` — pilot extracts; the definition registry and id_resolver are the lookup path
+- `ai_corpus/z_subcore_definitions/*.json` — pilot extracts; the definition registry and id_resolver are the lookup path
 - Do not restore per-definition JSON extracts as an authority path
 
 ## Contact

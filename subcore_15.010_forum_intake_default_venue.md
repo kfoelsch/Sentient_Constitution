@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 15-A**. Until 2026-11-20 its text was in Chapter Twenty-One (*Forum*): §3 was §4.2.2 (*Intake Triage Body*), and §§4–7 were §§4.3.1 to 4.3.4 (*Default Venue*). §8 was the "What is not allowed" list of CI-16.210 (*Cross-institution coordination and escalation*), moved from the institutions corpus the same day.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 15-A**. Until 2026-11-20 its text was in Chapter Twenty-One (*Forum*): §3 was §4.2.2 (*Intake Triage Body*), and §§4–7 were §§4.3.1 to 4.3.4 (*Default Venue*). §8 was the "What is not allowed" list of CI-16.210 (*Cross-institution coordination and escalation*), moved from the institutions corpus the same day.
 >
 > **Upstream:** [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes), which keeps the dispute sequence, the primary-stakes test, good-faith characterization, initial access and timing, and the routing asymmetry.
-> **Downstream:** [CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*); [Chapter Sixteen §3](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (*forum family definitions*).
+> **Downstream:** [CF-15.415](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*); [Chapter Sixteen §3](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (*forum family definitions*).
 
 </details>
 
@@ -54,10 +54,10 @@ Where a case starts shapes how it ends: which experts are heard, which evidence 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): all four legs depend on a fixed default venue:
-    - [Participation](definitions/apex_participation_leg.md#participation): a sentient can find the forum without a lawyer's map;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): the forum that leads is known in advance;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): the desk that routes a case cannot decide it;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): a case does not stall while parties argue over where it belongs;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): a sentient can find the forum without a lawyer's map;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): the forum that leads is known in advance;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): the desk that routes a case cannot decide it;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): a case does not stall while parties argue over where it belongs;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), since disputes that reach the right forum early do less lasting harm;
 - Chapter Two (*Values and Principles*) principles:
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness): a fixed default venue is first a matter of fairness;
@@ -75,7 +75,7 @@ Where a case starts shapes how it ends: which experts are heard, which evidence 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (16.000 §3).
-- Read with: [Chapter Sixteen §5 Timely Resolution](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5); [CF-15.415 Routing Operations](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+- Read with: [Chapter Sixteen §5 Timely Resolution](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5); [CF-15.415 Routing Operations](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
 
 </details>
 
@@ -189,7 +189,7 @@ These rules apply on top of the default venue table in **section 5**. **Section 
   - institutional-party rules; and
   - anti-self-judging backup under [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and **Chapter Sixteen section 4**.
 - **Forum-bias disputes:** If the fight is mainly about a panelist who should have stepped aside, biased panel participation, or a comparable forum-integrity violation — including on a **Constitutional** forum panel under **[Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*)** — route it to **Integrity** forums first. Under **Chapter Fifteen section 6**, a forum cannot be the sole final judge of its own bias: a **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have recused. Standing-lock discipline: **[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)**. Named misconduct pattern: **[Subcore 14-A §6.3 Forum Recusal Failure and Biased Panel Participation](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation)**.
-- **Technical how-to questions and danger stops:** Specifications, methods, measurement, testing, and expert-evidence questions go to **Technical Forum Domains** when those are the primary stake or component questions for ruling. So does review of a danger stop, under [Subcore 7-AA §7.3 Which Forum Reviews It](subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it). So do the review of a condemned home and the science behind a viability ruling, under [Subcore 7-Z §7 Homes That Cannot Stay in Use](subcore_07.260_public_housing_office.md#7-homes-that-cannot-stay-in-use).
+- **Technical how-to questions and danger stops:** Specifications, methods, measurement, testing, and expert-evidence questions go to **Technical Forum Domains** when those are the primary stake or component questions for ruling. So does review of a danger stop, under [Subcore 7-AA §7.3 Which Forum Reviews It](z_subcore_offices/subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it). So do the review of a condemned home and the science behind a viability ruling, under [Subcore 7-Z §7 Homes That Cannot Stay in Use](z_subcore_offices/subcore_07.260_public_housing_office.md#7-homes-that-cannot-stay-in-use).
 - **System-alignment sign-off:**
   - Official **constitutional alignment certification** for new materially impactful systems, and **ongoing alignment validation** for existing ones, default to **Integrity** as lead. So does institutional alignment certification of an Institution, which keeps **Institutional** forums as holders of the institutional mandate and duty-compliance components.
   - Integrity uses technical-forum inputs plus constitutional, institutional, ecological, rights, and anti-capture requirements.
@@ -203,7 +203,7 @@ These rules apply on top of the default venue table in **section 5**. **Section 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6).
-- Read with: [CF-15.415 Routing Operations](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
+- Read with: [CF-15.415 Routing Operations](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment).
 
 </details>
 
@@ -211,7 +211,7 @@ These rules apply on top of the default venue table in **section 5**. **Section 
 
 *In plain terms: when two or more institutions could handle the same matter, they cannot leave it stuck, let a doubtful body break the tie, pass it on without reasons, or let anyone block the independent backup.*
 
-Where institutions share jurisdiction, evidence custody, review, enforcement support, investigation, or forum-adjacent routing on the same matter, each publishes its coordination and escalation plan under [CI-15.210](corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*). Whatever the plan says, it must not:
+Where institutions share jurisdiction, evidence custody, review, enforcement support, investigation, or forum-adjacent routing on the same matter, each publishes its coordination and escalation plan under [CI-15.210](z_corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*). Whatever the plan says, it must not:
 
 - leave shared jurisdiction without a usable escalation path;
 - break a deadlock through the body whose independence is materially contested;

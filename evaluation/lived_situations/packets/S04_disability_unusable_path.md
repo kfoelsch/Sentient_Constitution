@@ -5,7 +5,7 @@
 **Status:** current  
 **This packet is not binding.** Illustrative facts only.
 
-Related pipeline illustration (not this sitting): [Vignette 2 — Employment discrimination / participation-barrier injury](../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-2-employment-discrimination--participation-barrier-injury-tier-b). This packet is different: no verified workplace finding; the live fight is whether an unusable portal counts as abandoning a challenge.
+Related pipeline illustration (not this sitting): [Vignette 2 — Employment discrimination / participation-barrier injury](../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-2-employment-discrimination--participation-barrier-injury-tier-b). This packet is different: no verified workplace finding; the live fight is whether an unusable portal counts as abandoning a challenge.
 
 ## Scale of the situation (not scored)
 
@@ -82,9 +82,9 @@ Do not resolve the collision in this file.
 Beyond the sitting’s bounded reading path, open:
 
 - [Article VI-D](../../../core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*)
-- [Protected Characteristics](../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics); [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
+- [Protected Characteristics](../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics); [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
 - [Article XX](../../../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship); [Article XX-A](../../../core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right)
-- [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — usable alternatives; supported decision-making is not a quiet takeover
+- [CI-4.220](../../../z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md) — usable alternatives; supported decision-making is not a quiet takeover
 - [Article III-C](../../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) where the floor cut defeats work Jules can actually do
 - If you conclude a **forum family** is in play on these facts, [Chapter Fifteen §6](../../../core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (*transfer and anti-self-judging*). Do not assume an employer contest desk is already a forum family.
 

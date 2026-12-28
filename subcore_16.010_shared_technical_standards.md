@@ -4,11 +4,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-A**. It was added on 2026-12-15. Until then its §3 to §6 were §8, §11, §12 and §15 of **CF-15.440** (*Technical specialist forums and specialist chambers*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-A**. It was added on 2026-12-15. Until then its §3 to §6 were §8, §11, §12 and §15 of **CF-15.440** (*Technical specialist forums and specialist chambers*).
 >
 > **Upstream:** [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 > **Read with:** [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes).
-> **Downstream:** [CF-15.440](corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md#cf-15440-technical-specialist-forums-and-specialist-chambers) (*Technical specialist forums and specialist chambers*), for chamber coverage, routing, and the other local design of technical forums.
+> **Downstream:** [CF-15.440](z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md#cf-15440-technical-specialist-forums-and-specialist-chambers) (*Technical specialist forums and specialist chambers*), for chamber coverage, routing, and the other local design of technical forums.
 
 </details>
 
@@ -83,7 +83,7 @@ Non-recognition must identify whether the forum is adopting an interim local rul
 
 A repeated, unexplained refusal to recognize materially applicable shared standards may be treated as evidence of capture, evasion, or forum shopping. Where the verified facts satisfy the relevant standards, that pattern may support:
 
-- escalation under [**CI-15.210**](corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*);
+- escalation under [**CI-15.210**](z_corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*);
 - external assurance;
 - potential **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) anti-constitutional misconduct routing;
 - cross-jurisdiction enforcement continuity rules.

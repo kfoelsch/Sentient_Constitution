@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-E**. Until 2026-11-21 its text was implementation text in the institutions corpus: §3 was **CI-19.205 §2** (*Role Criteria, Appointment Standards, and Removal Pathways*) and §4 was **CI-19.205 §4** (*Interpretive-Body Composition Controls*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-E**. Until 2026-11-21 its text was implementation text in the institutions corpus: §3 was **CI-19.205 §2** (*Role Criteria, Appointment Standards, and Removal Pathways*) and §4 was **CI-19.205 §4** (*Interpretive-Body Composition Controls*).
 >
 > **Upstream:** [Chapter Nineteen §3.2.5 Forum Appointment Independence Requirement](core_19.000_governance.md#325-forum-appointment-independence-requirement) and [Chapter Nineteen §7 Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution).
-> **Downstream:** [CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), which keeps the staffing minimum, periodic review, role maps, seat catalog, and practice license rules.
+> **Downstream:** [CI-19.205](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), which keeps the staffing minimum, periodic review, role maps, seat catalog, and practice license rules.
 
 </details>
 
@@ -21,7 +21,7 @@ Subcore 19-E is the constitutional owner of the **published rules for role holde
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §7 Authorized Roles, Competency Development, and Contribution](core_19.000_governance.md#7-authorized-roles-competency-development-and-contribution) (19.000 §7).
-- Read with: [CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+- Read with: [CI-19.205](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 
 </details>
 
@@ -36,7 +36,7 @@ Subcore 19-E is the constitutional owner of the **published rules for role holde
 - the seat catalog is in [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries); and
 - practice licenses are in [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
 
-Staffing depth, periodic review, and each institution's role map stay in [CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+Staffing depth, periodic review, and each institution's role map stay in [CI-19.205](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
 
 **Subcore scope:** This file covers role criteria, appointment standards, and removal paths, interpretive-body composition controls, and private primary roles.
 
@@ -59,9 +59,9 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): role holders can be removed through a published removal pathway with due process;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): no single appointing bloc controls an interpretive body across cycles;
-    - [Participation](definitions/apex_participation_leg.md#participation): anyone can see what a role requires and whether they qualify;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): role holders can be removed through a published removal pathway with due process;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): no single appointing bloc controls an interpretive body across cycles;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): anyone can see what a role requires and whether they qualify;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): roles are filled on published merit, not patronage;
     - [Continuity](core_00.000_preamble.md#continuity): succession coverage and rotation keep institutions working and uncaptured;
@@ -92,18 +92,18 @@ This section states institutional owner duties: each institution must publish ro
 
 A sentient who declines the oath is not appointed, with no other penalty. Enforcement roles, including roles held under delegated authority, take it before first using enforcement power, with the added promises that Article requires of enforcers. For each steward role that sub-Article names, the role criteria include the stewardship oath in the same way.
 
-**Interim hold in the removal pathway.** The removal pathway must say that, while a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+**Interim hold in the removal pathway.** The removal pathway must say that, while a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
 The institution's own governing authority, appointing authority, or control line may not hold its own role holder out on its own view; it refers the facts to the forum. The first rung is step-aside from one matter. The hold ends on its own bound, creates no standing effect, and may not be used to retaliate against a reporter or a refuser of an unlawful or unconstitutional instruction.
 
-**Post-service and prospective-role rules.** Where a role decides, reviews, audits, procures, or supports a decision on a matter in which an [interested party](definitions/governance_architecture.md#defa-s46-interested-party) has a material stake, the institution must publish:
+**Post-service and prospective-role rules.** Where a role decides, reviews, audits, procures, or supports a decision on a matter in which an [interested party](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) has a material stake, the institution must publish:
 
-- a duty to disclose, as a conflict under [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*), any discussion of a later role, employment, contract, or benefit with that party while the matter is open, with recusal until an independent seat clears it;
+- a duty to disclose, as a conflict under [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*), any discussion of a later role, employment, contract, or benefit with that party while the matter is open, with recusal until an independent seat clears it;
 - a cooling-off period before the role holder may accept a role or benefit from that party in connection with the matter they handled, which is five years by default from the end of the role holder's last involvement in the matter, may be longer, and may be shorter only where material stake is low and the institution publishes its reasons;
 - limits on using non-public information from the role after leaving it; and
 - a record of clearances and refusals.
 
-These rules implement the post-service conflicts in [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Sortition panels apply them through the sortition controls in [CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations).
+These rules implement the post-service conflicts in [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Sortition panels apply them through the sortition controls in [CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations).
 
 <a id="4-interpretive-body-composition-controls"></a>
 
@@ -150,7 +150,7 @@ Disclosure, recusal, and challenge duties preserve impartiality on interpretive 
 - Upstream:
   - [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
-- Read with: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Primary Role](definitions/governance_architecture.md#defa-s35-primary-role); [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
+- Read with: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role); [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

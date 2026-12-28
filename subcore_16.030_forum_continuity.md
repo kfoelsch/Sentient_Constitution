@@ -4,11 +4,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-15.450** (*Forum continuity*), its §6 to §8 were §3, §5 and §6 of **CF-15.455** (*Fallback operation*), its §9 to §12 were §3, §4, §5 and §7 of **CF-15.460** (*Emergency adjudication*), and its §13 was §4 of **CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 16-C**. It was added on 2026-12-15. Until then its §3 to §5 were §3, §5 and §6 of **CF-15.450** (*Forum continuity*), its §6 to §8 were §3, §5 and §6 of **CF-15.455** (*Fallback operation*), its §9 to §12 were §3, §4, §5 and §7 of **CF-15.460** (*Emergency adjudication*), and its §13 was §4 of **CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 >
 > **Upstream:** [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
 > **Read with:** [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
-> **Downstream:** [CF-15.450](corpus_forum/cf_15.450_forum_continuity.md#cf-15450-forum-continuity) (*Forum continuity*), for continuity modes, record custody, communication, coordination, and exercises.
+> **Downstream:** [CF-15.450](z_corpus_forum/cf_15.450_forum_continuity.md#cf-15450-forum-continuity) (*Forum continuity*), for continuity modes, record custody, communication, coordination, and exercises.
 
 </details>
 
@@ -79,7 +79,7 @@ Activation records must state:
 - who authorized activation;
 - when independent review will occur.
 
-Shared expiry, reauthorization, restoration, and closure-evidence requirements follow [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), where constitutional-system continuity is implicated. Forum activation records add the **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) routing and family-specific adjudication details listed here.
+Shared expiry, reauthorization, restoration, and closure-evidence requirements follow [**CS-4.345**](z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), where constitutional-system continuity is implicated. Forum activation records add the **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) routing and family-specific adjudication details listed here.
 
 ### 5. Continuity Minimum Functions
 
@@ -90,8 +90,8 @@ In any degraded or emergency mode, the system must preserve at minimum:
 
 - intake for urgent matters;
 - emergency interim-relief authority;
-- routing or triage sufficient to identify Rights-Floor, [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and safety-critical cases;
-- record preservation and chain of custody under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- routing or triage sufficient to identify Rights-Floor, [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), and safety-critical cases;
+- record preservation and chain of custody under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation);
 - a way to challenge emergency orders;
 - a path to restore ordinary forum review when feasible.
 
@@ -160,7 +160,7 @@ Restoration from family-capture continuity requires independent findings that th
 Where capacity is insufficient for normal operations, forums must prioritize:
 
 - matters involving imminent loss of life or irreversible harm;
-- [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) needs likely to become impossible if delayed;
+- [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) needs likely to become impossible if delayed;
 - [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*): detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window**;
 - inability-to-form and anti-self-judging cases that block lawful merits adjudication;
 - matters where delay would predictably extinguish practical remedy.
@@ -206,7 +206,7 @@ The following are presumptively non-compliant unless clearly justified and corre
 
 - indefinite emergency forum mode without reauthorization;
 - emergency quorum use that concentrates durable control;
-- loss of docket identity or chain of custody under [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- loss of docket identity or chain of custody under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation);
 - emergency orders with no later review path;
 - continuity activation used to bypass recusal, anti-self-judging, or publication obligations;
 - family-capture restoration controlled by the displaced or compromised family;
@@ -219,13 +219,13 @@ The following are presumptively non-compliant unless clearly justified and corre
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Adjudication and Dispute Resolution](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [O](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
-- [Governance](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
-- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](z_subcore_definitions/efficiency_capacity_dependency.md#dependency-a) · [A](z_subcore_definitions/efficiency_capacity_dependency.md#dependency-a) · [C](z_subcore_definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Adjudication and Dispute Resolution](z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](z_subcore_definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [O](z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) · [M](z_subcore_definitions/corpus_and_authority.md#authority-stack-a) · [A](z_subcore_definitions/corpus_and_authority.md#authority-stack-a) · [C](z_subcore_definitions/corpus_and_authority.md#authority-stack-c)
+- [Governance](z_subcore_definitions/governance_architecture.md#defa-s43-governance) · [O](z_subcore_definitions/governance_architecture.md#defa-s43-governance) · [M](z_subcore_definitions/governance_architecture.md#governance-a) · [A](z_subcore_definitions/governance_architecture.md#governance-a) · [C](z_subcore_definitions/governance_architecture.md#governance-c)
+- [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability) · [O](z_subcore_definitions/apex_accountability_leg.md#accountability) · [M](z_subcore_definitions/apex_accountability_leg.md#accountability-m) · [A](z_subcore_definitions/apex_accountability_leg.md#accountability-a) · [C](z_subcore_definitions/apex_accountability_leg.md#accountability-c)
+- [Procedural Fairness](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [System Capture](z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](z_subcore_definitions/capture_and_resistance.md#system-capture-a) · [A](z_subcore_definitions/capture_and_resistance.md#system-capture-a) · [C](z_subcore_definitions/capture_and_resistance.md#system-capture-c)
 
 </details>
 

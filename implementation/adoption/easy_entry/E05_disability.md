@@ -47,13 +47,13 @@ See: [Article VI-D](../../../core_04.010_rights_part_b.md#article-vi-d-accessibi
 - **Today:** A “neutral” rule does the same work as an explicit bar.
 - **With this Constitution:** Disability, health status, and variation in sensory, cognitive, or functional capability cannot be used, without adequate justification, as a basis for material disadvantage or exclusion.
 
-See: [Protected Characteristics](../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics); [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination).
+See: [Protected Characteristics](../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics); [Article VI-C](../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination).
 
 **Usable participation has an owner.**
 - **Today:** An accommodation exists on paper and fails in the room. Accommodations are favors.
 - **With this Constitution:** Where ordinary process would block participation, alternatives — timing, format, communication mode, sensory and cognitive access, supported decision-making, deadline restoration — have to be written down. Design that makes trauma worse is out of bounds.
 
-See: [CI-4.220](../../../corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md).
+See: [CI-4.220](../../../z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md).
 
 **You can challenge a path that only works on paper.**
 - **Today:** “You didn’t complete the form” is the end.

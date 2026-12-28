@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 18-D** under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) — binding constitutional safeguards for any sentient seeking protection from violence, at credible risk of violence, or surviving violence, including domestic abuse, stalking, targeted threats, violent crime, trafficking, and retaliation. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
 > **Upstream:** [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) and [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
-> **Downstream:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
+> **Downstream:** [CI-4.220](z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
 
 </details>
 
@@ -23,16 +23,16 @@
   - [Chapter Thirteen §§3.1–3.3](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*Anti-Aggregation, Plain Statement, and Public Notice*);
   - [Subcore 18-A Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement);
   - [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
-- Downstream: [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*) and [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
+- Downstream: [CI-4.220](z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*) and [CI-4.245](z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Harm](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
-- [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Harm](z_subcore_definitions/harm_and_proportionality.md#defa15-harm) · [O](z_subcore_definitions/harm_and_proportionality.md#defa15-harm) · [M](z_subcore_definitions/harm_and_proportionality.md#harm-a) · [A](z_subcore_definitions/harm_and_proportionality.md#harm-a) · [C](z_subcore_definitions/harm_and_proportionality.md#harm-c)
+- [Redress and Remediation](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Procedural Fairness](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 
@@ -140,7 +140,7 @@ Every holder must protect requests, contacts, locations, and safety plans under 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5).
-- Read with: [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*trauma-informed participation*).
+- Read with: [CI-4.220](z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*trauma-informed participation*).
 
 </details>
 
@@ -171,8 +171,8 @@ The rules below apply in every case about abuse, in any setting, whether or not 
 
 The two terms mean:
 
-- **Pattern of abuse:** [harassment or bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), stalking, threats, coercion, or violence that repeats or combines, including online or through others.
-- **Targeted attack:** harm done to a sentient because of who they are or are believed to be, such as for a [protected characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics). One act is enough. It protects every sentient alike, whatever group they or the attacker belong to.
+- **Pattern of abuse:** [harassment or bullying](z_subcore_definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), stalking, threats, coercion, or violence that repeats or combines, including online or through others.
+- **Targeted attack:** harm done to a sentient because of who they are or are believed to be, such as for a [protected characteristic](z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics). One act is enough. It protects every sentient alike, whatever group they or the attacker belong to.
 
 <a id="522-what-a-forum-must-do"></a>
 ##### 5.2.2 What a Forum Must Do
@@ -192,7 +192,7 @@ These limits protect everyone involved:
 - **The past is not proof:** each new act must be proven on its own evidence. An earlier violation may help show a link, a purpose, or a risk, but never by itself that the new act happened.
 - **Only final violation findings:** accusations, dropped cases, and overturned violation findings do not count as earlier violations. Older ones weigh less where the sentient has since repaired the harm.
 - **Reasons must be shown:** targeting is proven by evidence of why the sentient was chosen. It is not assumed because the two differ, and an opinion, belief, or disagreement alone is not abuse.
-- **Institutions that repeat it:** where a public body or institution defends a repeated pattern of its own acts as legitimate, a forum reviews that defense under [high scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). A proven pattern also lowers the bar for dissolving it, under [Subcore 12-C §9.2 A Lower Bar Where Abuse Is Proven](subcore_12.030_consequence_orders_dissolution.md#92-a-lower-bar-where-abuse-is-proven).
+- **Institutions that repeat it:** where a public body or institution defends a repeated pattern of its own acts as legitimate, a forum reviews that defense under [high scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). A proven pattern also lowers the bar for dissolving it, under [Subcore 12-C §9.2 A Lower Bar Where Abuse Is Proven](subcore_12.030_consequence_orders_dissolution.md#92-a-lower-bar-where-abuse-is-proven).
 
 <a id="6-statistical-process-control-in-protection-services"></a>
 ### 6. Statistical Process Control in Protection Services

@@ -27,10 +27,6 @@
       "snippet": "Chapters Fifteen | - **Forum supervision** supports review and correction under Chapters Fifteen and Sixteen."
     },
     {
-      "key": "core_01.000_constitutional_map.md::3d5a961fce09",
-      "snippet": "Chapter Three | Between the chapters and the adopted corpora sits the [**subcore**](definitions/corpus_and_authority.md#subcore): the fi"
-    },
-    {
       "key": "core_01.000_constitutional_map.md::46115f71b70e",
       "snippet": "Chapter Three | - **What it produces:** Precise constitutional vocabulary for interpretation, audit, and adjudication. It is the **defin"
     },
@@ -67,6 +63,10 @@
       "snippet": "Chapters Two | *In plain terms: Chapters Two through Four own the values, the dictionary (with the subcore rules on how definitions are"
     },
     {
+      "key": "core_01.000_constitutional_map.md::85a35d31f9ee",
+      "snippet": "Chapter Three | Between the chapters and the adopted corpora sits the [**subcore**](z_subcore_definitions/corpus_and_authority.md#subcor"
+    },
+    {
       "key": "core_01.000_constitutional_map.md::86ac03459e83",
       "snippet": "Chapter Fifteen | 6. **Route disputes and keep remedy timely** ([Chapter Fifteen](core_15.000_forum.md#1-purpose-role-and-scope) and [Chap"
     },
@@ -87,16 +87,16 @@
       "snippet": "Chapter Six | - **Functional independence and separation of duties** ([Chapter Six](core_06.000_functional_independence_separation_of_"
     },
     {
+      "key": "core_02.000_values_principles.md::32f88dd30da2",
+      "snippet": "Chapter Two | [**Flourishing**](z_subcore_definitions/apex_flourishing_aim.md#flourishing-constitutional) is **sentient wellbeing sust"
+    },
+    {
       "key": "core_02.000_values_principles.md::3ce12d3df565",
       "snippet": "Chapter Three | - **independent scrutiny** proportionate to stakes under **Subcore 3-C** and **Chapter Three** (*Epistemic Integrity*; *"
     },
     {
       "key": "core_02.000_values_principles.md::4574554e95f9",
       "snippet": "Chapter Three | Safety is a non-negotiable principle constraint on system design, operation, and governance — a named constituent of [**"
-    },
-    {
-      "key": "core_02.000_values_principles.md::6fea7086fecc",
-      "snippet": "Chapter Two | [**Flourishing**](definitions/apex_flourishing_aim.md#flourishing-constitutional) is **sentient wellbeing sustained thro"
     },
     {
       "key": "core_02.000_values_principles.md::79cc140dd218",
@@ -115,8 +115,8 @@
       "snippet": "Chapter Four | Where multiple options satisfy Safety, Truth, the Rights Floor in **Chapter Four**, [§12.1 Core Tradeoff Principles](#12"
     },
     {
-      "key": "core_02.030_constitutional_interpretation.md::3f68f7579cb1",
-      "snippet": "Chapters Twenty | - the **clearly adopted baseline** with the [Fullest Protective Effect](definitions/interpretation_and_compliance.md#def"
+      "key": "core_02.030_constitutional_interpretation.md::e714dd122631",
+      "snippet": "Chapters Twenty | - the **clearly adopted baseline** with the [Fullest Protective Effect](z_subcore_definitions/interpretation_and_complia"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::15160c4c2dc6",
@@ -131,8 +131,8 @@
       "snippet": "Chapter Three | - A narrow exception exists only where unavoidable under **Chapter Two** (*Values and Principles*) and **Chapter Three**"
     },
     {
-      "key": "core_02.050_governance_incentive_application.md::70a0e7395664",
-      "snippet": "Chapter Four | - **Instrumental measures:** Efficiency ratios and [Market Structure](definitions/markets_incentives_innovation.md#defa-"
+      "key": "core_02.050_governance_incentive_application.md::c7ebe0b052bd",
+      "snippet": "Chapter Four | - **Instrumental measures:** Efficiency ratios and [Market Structure](z_subcore_definitions/markets_incentives_innovatio"
     },
     {
       "key": "core_04.000_rights_part_a.md::1a68c2b5d1c5",
@@ -163,12 +163,12 @@
       "snippet": "Chapter Three | - Consent is required unless the use falls within **factual reporting** or proportionate documentary evidence. Such evid"
     },
     {
-      "key": "core_04.010_rights_part_b.md::898ceeba6746",
-      "snippet": "Chapter Three | - unjustified exclusion from decision-making in systems that materially affect them — including exclusion inconsistent w"
+      "key": "core_04.010_rights_part_b.md::53a82fa0586e",
+      "snippet": "Chapter Three | - Publication must be in good faith, as set out in the Chapter Three definition of [*Good Faith*](z_subcore_definitions/"
     },
     {
-      "key": "core_04.010_rights_part_b.md::aff4ece2956e",
-      "snippet": "Chapter Three | - Publication must be in good faith, as set out in the Chapter Three definition of [*Good Faith*](definitions/truth_and_"
+      "key": "core_04.010_rights_part_b.md::898ceeba6746",
+      "snippet": "Chapter Three | - unjustified exclusion from decision-making in systems that materially affect them — including exclusion inconsistent w"
     },
     {
       "key": "core_04.020_rights_part_c.md::06b8b1387aa9",
@@ -207,8 +207,8 @@
       "snippet": "Chapter Four | - The [Interpretive Boundaries](core_04.000_rights_part_a.md#interpretive-boundaries) at the opening of Chapter Four (*p"
     },
     {
-      "key": "core_05.000_charters.md::773f55b1acaa",
-      "snippet": "Chapter Five | - **Chapter Five (this chapter):** says what a [Chartered Party](definitions/systems_institutions_charters.md#defc-s93-c"
+      "key": "core_05.000_charters.md::e8fad87319ab",
+      "snippet": "Chapter Five | - **Chapter Five (this chapter):** says what a [Chartered Party](z_subcore_definitions/systems_institutions_charters.md#"
     },
     {
       "key": "core_11.000_contribution_consequences.md::31fc54aafb30",
@@ -283,10 +283,6 @@
       "snippet": "Chapters Twenty | - Read with: [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substa"
     },
     {
-      "key": "core_15.000_forum.md::3262c472ccab",
-      "snippet": "Chapters Two | 2. **Standing pipeline** (Chapters Ten–Fourteen, applying Chapters Two through Four and designated [corpus](definitions/"
-    },
-    {
       "key": "core_15.000_forum.md::418ce5f9c09e",
       "snippet": "Chapter Fifteen | > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as"
     },
@@ -297,6 +293,10 @@
     {
       "key": "core_15.000_forum.md::64c1c27dae49",
       "snippet": "Chapter Two | - carry a proactive governance role, in alignment with **Chapter Two** principles including **Safety**, **Truth**, **Wel"
+    },
+    {
+      "key": "core_15.000_forum.md::7f4240d8597e",
+      "snippet": "Chapters Two | 2. **Standing pipeline** (Chapters Ten–Fourteen, applying Chapters Two through Four and designated [corpus](z_subcore_de"
     },
     {
       "key": "core_15.000_forum.md::b7429959a011",
@@ -343,6 +343,10 @@
       "snippet": "Chapter Three | - **Stepped requirements:** designated implementation text may set requirements that step down as the term goes on, if t"
     },
     {
+      "key": "core_19.000_governance.md::23193292af4e",
+      "snippet": "Chapter Three | Auditability must be proportionate to the classification under [CS-8.305](z_corpus_systems/cs_08.305_system_classificati"
+    },
+    {
       "key": "core_19.000_governance.md::466cfc5cb98a",
       "snippet": "Chapter Four | - participation, due-process, and binding-adoption gates to Chapter Four (especially **Article XIV-A** (*Stakeholder Sys"
     },
@@ -363,32 +367,28 @@
       "snippet": "Chapter Two | - **Stepped requirements:** designated implementation text may set requirements that step down as the term goes on, if t"
     },
     {
-      "key": "core_19.000_governance.md::b974f7f6e1a3",
-      "snippet": "Chapter Three | Auditability must be proportionate to the classification under [CS-8.305](corpus_systems/cs_08.305_system_classification"
-    },
-    {
       "key": "core_19.000_governance.md::c9b5bdd049b4",
       "snippet": "Chapter Four | - the applicable **Chapter Four** requirements of the **Article XIV** (*Stakeholder System Participation, Representation"
     },
     {
-      "key": "core_19.000_governance.md::d0402a083d3c",
-      "snippet": "Chapter Three | - Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](definiti"
+      "key": "core_19.000_governance.md::f662699f268f",
+      "snippet": "Chapter Three | - Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](z_subcor"
     },
     {
       "key": "core_20.000_non_regression.md::a7ff8056e07b",
       "snippet": "Chapters Fifteen | - Read with: [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) no"
     },
     {
-      "key": "core_21.000_amendment_ratification.md::9e899a334bdb",
-      "snippet": "Chapter Three | - be consistent with **Corpus** in Chapter Three ([core_03.000_definitions_home.md](definitions/corpus_and_authority.md#"
+      "key": "core_21.000_amendment_ratification.md::322077ce7087",
+      "snippet": "Chapter Three | - be consistent with **Corpus** in Chapter Three ([core_03.000_definitions_home.md](z_subcore_definitions/corpus_and_aut"
     },
     {
-      "key": "core_21.000_amendment_ratification.md::d2f8c7db2c8c",
-      "snippet": "Chapter Twenty-Two | **Purpose:** This Constitution, including its [subcore](definitions/corpus_and_authority.md#subcore), and the implementa"
+      "key": "core_21.000_amendment_ratification.md::54ad78ceb63d",
+      "snippet": "Chapter Twenty-Two | **Purpose:** This Constitution, including its [subcore](z_subcore_definitions/corpus_and_authority.md#subcore), and the "
     },
     {
-      "key": "core_21.000_amendment_ratification.md::f8c1d57bc338",
-      "snippet": "Chapter Twenty | **Purpose:** This Constitution, including its [subcore](definitions/corpus_and_authority.md#subcore), and the implementa"
+      "key": "core_21.000_amendment_ratification.md::be4374191167",
+      "snippet": "Chapter Twenty | **Purpose:** This Constitution, including its [subcore](z_subcore_definitions/corpus_and_authority.md#subcore), and the "
     },
     {
       "key": "core_22.000_expansion_supremacy.md::085d5f5d33f8",
@@ -425,94 +425,6 @@
     {
       "key": "core_23.000_incorporation.md::ddb50efbb20b",
       "snippet": "Chapters Twenty | - [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amend"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.110_oversight_operations.md::2e6e04bccf5f",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §6, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.110_oversight_operations.md::4133d9725ef8",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.110_oversight_operations.md::d080d8a62427",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §5.1, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.110_oversight_operations.md::d112cedb9418",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §14.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.110_oversight_operations.md::d28c86f05978",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §17.2, §17, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.120_participation_operations.md::234b17623057",
-      "snippet": "Chapter Two | - Chapter Two basis: §5.2, §12.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.120_participation_operations.md::50e7cb002d12",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_term"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.120_participation_operations.md::9caafe597c10",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cj"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.120_participation_operations.md::e05ff86276a4",
-      "snippet": "Chapter Two | - Chapter Two basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#c"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.125_accountability_operations.md::2983512f7607",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §17, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.125_accountability_operations.md::55d21ac43f36",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §5.2, §17, §19.1, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_te"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.125_accountability_operations.md::730036683988",
-      "snippet": "Chapter Two | - Chapter Two basis: §17.1, §17.3, §17, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_t"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.125_accountability_operations.md::9ba3d072fe49",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §6, §12.2, §19.2, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.m"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.125_accountability_operations.md::b14b2df0980f",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §14.2, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_te"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.130_continuity_operations.md::439690e0c84e",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.130_continuity_operations.md::96b9e204a6e3",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-co"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.130_continuity_operations.md::b72345d67a69",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.130_continuity_operations.md::e1650149ab3d",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_term"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.130_continuity_operations.md::ec81a3ac25a7",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.130_continuity_operations.md::fd02a3d89276",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cj"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.135_integrative_operations.md::14d3ae73afcd",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §17.2, §17, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_t"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.135_integrative_operations.md::2983512f7607",
-      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §17, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
     },
     {
       "key": "subcore_03.010_definition_structure.md::5cba7b4f4f05",
@@ -557,6 +469,94 @@
     {
       "key": "subcore_04.070_adoption_transition_architecture.md::d9a83ac516d2",
       "snippet": "Chapter Seven | - forum panelists and Chapter Seven office staff;"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::2e6e04bccf5f",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §6, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::4133d9725ef8",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::d080d8a62427",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §5.1, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::d112cedb9418",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §14.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::d28c86f05978",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §17.2, §17, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.120_participation_operations.md::234b17623057",
+      "snippet": "Chapter Two | - Chapter Two basis: §5.2, §12.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.120_participation_operations.md::50e7cb002d12",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_term"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.120_participation_operations.md::9caafe597c10",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cj"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.120_participation_operations.md::e05ff86276a4",
+      "snippet": "Chapter Two | - Chapter Two basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#c"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::2983512f7607",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §17, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::55d21ac43f36",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §5.2, §17, §19.1, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_te"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::730036683988",
+      "snippet": "Chapter Two | - Chapter Two basis: §17.1, §17.3, §17, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_t"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::9ba3d072fe49",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §6, §12.2, §19.2, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.m"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::b14b2df0980f",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §14.2, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_te"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::439690e0c84e",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::96b9e204a6e3",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-co"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::b72345d67a69",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::e1650149ab3d",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_term"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::ec81a3ac25a7",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::fd02a3d89276",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cj"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.135_integrative_operations.md::14d3ae73afcd",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.2, §17.2, §17, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_t"
+    },
+    {
+      "key": "z_corpus_joint_structure/cjs_03.135_integrative_operations.md::2983512f7607",
+      "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §17, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
     }
   ]
 }

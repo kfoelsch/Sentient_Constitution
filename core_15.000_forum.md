@@ -50,12 +50,12 @@
 - Companion chapter: [Chapter Sixteen](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) (16.000)(*forum family definitions, escalation, timely resolution, and forum support*).
 - Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2).
 - Downstream:
-  - [CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*), [CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*), and [CF-15.420](corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*) for operational forum doctrine;
+  - [CF-15.405](z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*), [CF-15.415](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*), and [CF-15.420](z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*) for operational forum doctrine;
   - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000)where governance legitimacy interacts with adjudication role;
   - [Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000)(*incorporation discipline* for adopted procedure layers).
 - Read with: [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*standing-slot grammar*); [Subcore 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*cross-axis normalized Contribution Axis and Violation Axis descriptors*).
 - Read also with: [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization) (S10-F §5), together with its section 3 routing by primary stakes; [README.md](README.md) (*reading order and how the corpus is organized*); [doc_architecture.md](doc_architecture.md) (*editorial maps that do not bind unless adopted*).
-- Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): forum routing and tier windows run through every full vignette, for example [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a).
+- Worked examples (they add no rule): [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): forum routing and tier windows run through every full vignette, for example [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a).
 </details>
 
 <br>
@@ -93,7 +93,7 @@ Chapter Fifteen (*Standards, Routing, and Forum Cases*) is the constitutional ow
   - [§3.2](core_00.000_preamble.md#32-governance-layers) (*process paths and governance-layer discipline*);
   - [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process);
   - **CF-15.420 §4.2** (*Emergency, Exhaustion, and Timing Rules*);
-  - [CI-15.205](corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*) and [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) for contest, secondary review, and integrity monitoring, which does not replace assigned forum jurisdiction;
+  - [CI-15.205](z_corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review) (*Procedure integrity, contestability, and secondary review*) and [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) for contest, secondary review, and integrity monitoring, which does not replace assigned forum jurisdiction;
   - [Article XVII-A: Reliability and Trustworthiness Baseline](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) and
   - [Article XVII-B: Right to Redress and Remedy](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy);
   - [Article XXIX family](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*justice constraints referenced in the Corpus placement widget*).
@@ -141,10 +141,10 @@ A right that cannot be brought before someone independent is only a hope. Disput
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): all four legs meet in a forum:
-    - [Participation](definitions/apex_participation_leg.md#participation): the sentient affected must be heard;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): someone must answer for the decision;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): an independent body checks what was done;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): relief that comes too late is no relief;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): the sentient affected must be heard;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): someone must answer for the decision;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): an independent body checks what was done;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): relief that comes too late is no relief;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), since disputes left open wear down the shared systems sentients depend on;
 - Chapter Two (*Values and Principles*) principles:
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness): above all, a forum must be fair, or none of this holds;
@@ -176,7 +176,7 @@ A right that cannot be brought before someone independent is only a hope. Disput
 - Within §3: [§3.1](#31-what-forum-families-supervise) (*what forum families supervise*); [§3.2](#32-standards-every-forum-family-meets) (*independence, contestability, and tracing; incentives and non-substitution; relation to implementation files*).
 - Read with:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, and **timeliness** legs;
-  - **[CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*) and
+  - **[CF-15.415](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*) and
   - **CF-15.425 §4** (*Constitutional Alignment Certification and Review*);
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*justice objective and scope*).
 </details>
@@ -184,8 +184,8 @@ A right that cannot be brought before someone independent is only a hope. Disput
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Forum Formation, Forum-Structure Mapping, and Chamber Structure](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)
-- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
+- [Forum Formation, Forum-Structure Mapping, and Chamber Structure](z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)
+- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
 
 </details>
 <br>
@@ -211,7 +211,7 @@ It does **not** specify docket rules, staffing, budgets, granular procedure, or 
      - [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with component roles set in [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles).
    - A certification does **not** replace standing measurement ([Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)).
 
-2. **Standing pipeline** (Chapters Ten–Fourteen, applying Chapters Two through Four and designated [corpus](definitions/corpus_and_authority.md#defi13-corpus) implementation norms in disputes)
+2. **Standing pipeline** (Chapters Ten–Fourteen, applying Chapters Two through Four and designated [corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) implementation norms in disputes)
    - Primary-stakes routing, merits review where assigned, transfer, consolidation, certification coordination, and remedy sequencing for standing-related disputes.
    - Standing Records, effects, and anti-constitutional-misconduct designation (ACMD) stay under Chapters Ten and Fourteen. A filed case is not standing by itself, and forum narrative must not substitute for Chapter Ten (*Standing Assessment*) standing measurement ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 
@@ -256,7 +256,7 @@ Each **forum family** bears primary responsibility for incentive structures prim
 - reviewing cost, sanction, contest and reporting pathways; and
 - remediating sequencing hooks, and comparable adjudication-adjacent alignment.
 
-**System-wide** budgets, cross-cutting research funding, and governance-scale programs remain subject to [Chapter Nineteen — Governance](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*), and other supremacy rules where applicable. Payoffs, cost rules, and similar incentive tools must **not** take the place of:
+**System-wide** budgets, cross-cutting research funding, and governance-scale programs remain subject to [Chapter Nineteen — Governance](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), **[CS-4.335](z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*), and other supremacy rules where applicable. Payoffs, cost rules, and similar incentive tools must **not** take the place of:
 
 - proper forum routing;
 - a real merits decision by a lawfully constituted panel;
@@ -270,8 +270,8 @@ Each **forum family** bears primary responsibility for incentive structures prim
 
 The institutions files (the CI files in the implementation corpus) set out how sentients challenge an institution, how its decisions get a second look, and how it is watched for conflicts of interest, capture, and corruption. They work alongside this chapter. They include:
 
-- **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*) through **[CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)** (*Transparency, participation, and accessible challenge and service pathways*);
-- **[CI-15.210](corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation)** (*Cross-institution coordination and escalation*); and
+- **[CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*) through **[CI-4.205](z_corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)** (*Transparency, participation, and accessible challenge and service pathways*);
+- **[CI-15.210](z_corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation)** (*Cross-institution coordination and escalation*); and
 - contest-integrity expectations.
 
 Two limits keep that work in its place:
@@ -304,9 +304,9 @@ Two limits keep that work in its place:
   - [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*standing-slot grammar*);
   - [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*shared five-times LEQU bands and separate axis records*);
   - [Subcore 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §5.1) (*cross-axis normalized descriptors informing primary stake without moving the impact slot*);
-  - **[CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*) and
+  - **[CF-15.415](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*) and
   - **CF-15.425 §4** (*Constitutional Alignment Certification and Review*);
-  - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*), and **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*System alignment certification run sheet*) (*system classification, deployment, and recertification duties*);
+  - **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[CS-4.345](z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*), and **[CS-8.315](z_corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*System alignment certification run sheet*) (*system classification, deployment, and recertification duties*);
   - [Chapter Fourteen §6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (14.000 §6)(*anti-constitutional-misconduct designation for qualifying Chapter Ten (Standing Assessment) slots 7–9*);
   - [Chapter Fourteen §7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (14.000 §7)(*due process for the anti-constitutional-misconduct designation read with this chapter and **Article XXIX** (*Justice After Verified Violation*)*);
   - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*justice objective and scope*).
@@ -315,15 +315,15 @@ Two limits keep that work in its place:
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
-- [Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility](corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility)
+- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
+- [Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility](z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-forum-performance-backlog-requirements-publication-timeliness-and-accessibility)
 
 </details>
 <br>
 
 *In plain terms: each family's **first-touch desk** — the **intake triage body** — asks what the fight is really about, not what the caption says, then uses the default table to pick the lead forum. Technical Forums maintain the system-alignment specifications, methods, and evidence standards; **Integrity** forums make the official alignment-certification and ongoing-validation judgment unless a component question belongs elsewhere. Sorting does not substitute for lawfully constituted merits panels; mixed stakes and asymmetry are in the subsections below.*
 
-**Forum families** must state legal and regulatory boundaries for threshold placement, primary-stakes routing, and system-alignment review in a predictable, published way that follows **section 4** and [CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
+**Forum families** must state legal and regulatory boundaries for threshold placement, primary-stakes routing, and system-alignment review in a predictable, published way that follows **section 4** and [CF-15.415](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
 
 <a id="41-dispute-sequencing"></a>
 
@@ -332,7 +332,7 @@ Two limits keep that work in its place:
 <a id="dispute-sequencing"></a>
 Inside a system, institution, or decision area that is already authorized, an ordinary dispute goes in two steps:
 
-- It first uses the published [Stakeholder System Participation](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) path for challenges and due process.
+- It first uses the published [Stakeholder System Participation](z_subcore_definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) path for challenges and due process.
 - This chapter sends the matter to the forum that fits its primary stake, under **section 4**, when that path:
   - leaves the result still contested;
   - does not exist;
@@ -479,8 +479,8 @@ Three asymmetry rules keep routing available where the table assigns the stake:
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
-- [Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
+- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
+- [Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support](z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
 
 </details>
 <br>
@@ -491,12 +491,12 @@ Three asymmetry rules keep routing available where the table assigns the stake:
 
 #### 5.1 Intakes
 
-A case reaches a forum in one of four ways: as a **direct case** (a [Direct Case](definitions/forums_and_routing.md#defa23-direct-case)), or as a [Review Case](definitions/forums_and_routing.md#defa215-review-case) that contests a Certification Record, a Standing Record, or an Adoption Transition Record. The intake triage body records the intake kind on the [Forum Case Record](definitions/forums_and_routing.md#defa25-forum-case-record) at filing. What arrives, the first step, and how each kind is routed are in [Subcore 15-B §3 Intake Table](subcore_15.020_forum_case_seats_contest_routing.md#3-intake-table). Where delay would materially endanger rights, evidence, independence, or practical restoration, a review case has direct access to a forum.
+A case reaches a forum in one of four ways: as a **direct case** (a [Direct Case](z_subcore_definitions/forums_and_routing.md#defa23-direct-case)), or as a [Review Case](z_subcore_definitions/forums_and_routing.md#defa215-review-case) that contests a Certification Record, a Standing Record, or an Adoption Transition Record. The intake triage body records the intake kind on the [Forum Case Record](z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record) at filing. What arrives, the first step, and how each kind is routed are in [Subcore 15-B §3 Intake Table](subcore_15.020_forum_case_seats_contest_routing.md#3-intake-table). Where delay would materially endanger rights, evidence, independence, or practical restoration, a review case has direct access to a forum.
 
 These rules apply to every intake:
 
 - A claim is routed by what it contests in substance, not by how it is filed. A claim that in substance contests a Certification Record, a Standing Record, or an Adoption Transition Record is a review case.
-- A transfer, consolidation, or referral between forums continues the same case. The case keeps its intake kind and its [Forum Case Record](definitions/forums_and_routing.md#defa25-forum-case-record), and only the lead changes (**section 6**). A move that changes the lead is one automated step that updates the docket portal and sends alerts ([CF-15.415 §12 Transfer Procedure](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-12-transfer-procedure)).
+- A transfer, consolidation, or referral between forums continues the same case. The case keeps its intake kind and its [Forum Case Record](z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record), and only the lead changes (**section 6**). A move that changes the lead is one automated step that updates the docket portal and sends alerts ([CF-15.415 §12 Transfer Procedure](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-12-transfer-procedure)).
 - A direct case may end in a verified violation finding that opens or corrects a Standing Record. The forum then acts as record-opening authority on the terms in [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), and a contest of that Standing Record is a new review case heard by a forum that did not make the finding.
 
 <a id="52-seats-in-a-forum-case"></a>
@@ -517,7 +517,7 @@ The full seat table and the rules for each kind of party are in [Subcore 15-B §
 
 A forum works with four kinds of record, and none of them by itself changes anyone's standing:
 
-- A [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record) is the forum's file on the dispute before it. That Forum Case Record tracks:
+- A [**forum case record**](z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record) is the forum's file on the dispute before it. That Forum Case Record tracks:
   - the claims;
   - evidence;
   - routing choices;
@@ -525,7 +525,7 @@ A forum works with four kinds of record, and none of them by itself changes anyo
   - questions for ruling; and
   - final findings in that case.
 - A **System or Institutional Certification Record** states a certification outcome and its limits on reliance. It is kept under [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) and [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- A **Standing Record** is a Chapter Ten (*Standing Assessment*) **contribution Standing Record** or **violation Standing Record**, as required by [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (see [Standing Record](definitions/standing.md#defa312-standing-record)).
+- A **Standing Record** is a Chapter Ten (*Standing Assessment*) **contribution Standing Record** or **violation Standing Record**, as required by [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (see [Standing Record](z_subcore_definitions/standing.md#defa312-standing-record)).
 - An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its phase gates, Rights-Floor ledger, and interim authority. The adopter keeps it under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*). A forum reviews it only on a contest under **section 5.6**; the forum does not keep it.
 
 These two rules keep the kinds of record apart:
@@ -560,7 +560,7 @@ These rules cover how forum work reaches Standing Records:
 
 #### 5.4 Contests of Certification Records
 
-A certification contest is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). The paths and who takes each are in full in [Subcore 15-B §5 Certification Contest Paths](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Their guarantees are:
+A certification contest is a [Review Case](z_subcore_definitions/forums_and_routing.md#defa215-review-case). The paths and who takes each are in full in [Subcore 15-B §5 Certification Contest Paths](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Their guarantees are:
 
 - **Four paths into the forums:** the published record challenge path, the component forum path, the lead-integrity path, and the escalation path, which are routes into the forums and not a new forum. Internal operator review, vendor attestation, or technical sign-off is not the published path.
 - **The clock runs from receipt:** a challenge is logged on the Certification Record, and the tier windows under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) run from its receipt.
@@ -571,7 +571,7 @@ A certification contest is a [Review Case](definitions/forums_and_routing.md#def
 
 #### 5.5 Contests of Standing Records
 
-A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). The full rules are in [Subcore 15-B §6 Standing-Record Contests](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Their guarantees are:
+A Standing-Record contest is a [Review Case](z_subcore_definitions/forums_and_routing.md#defa215-review-case). The full rules are in [Subcore 15-B §6 Standing-Record Contests](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Their guarantees are:
 
 - **Any time, from receipt:** a Standing Record may be contested before or after any filing; the challenge is logged and the Standing Record set *under challenge*, and the tier windows run from receipt.
 - **Never back to its author:** a contest of a Standing Record opened by a Backup Record Authority goes to a forum with jurisdiction, never back to that authority.
@@ -584,7 +584,7 @@ A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#d
 
 #### 5.6 Contests of Adoption Transition Records
 
-A contest of an [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). The full rules are in [Subcore 15-B §7 Adoption Transition Record Contests](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Their guarantees are:
+A contest of an [Adoption Transition Record](z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is a [Review Case](z_subcore_definitions/forums_and_routing.md#defa215-review-case). The full rules are in [Subcore 15-B §7 Adoption Transition Record Contests](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Their guarantees are:
 
 - **What may be contested:** an affected sentient, institution, community, or oversight body may contest a phase-gate decision, an enforcement-readiness declaration, an unverifiable ledger entry, interim authority beyond its limits, or a provisional entry presented as settled.
 - **Independent hearing:** no office in the adopter's own line, no ledger owner, no Adoption Transition authority, and no party that made the contested decision holds a seat on the review.
@@ -596,14 +596,14 @@ A contest of an [Adoption Transition Record](definitions/adoption_and_transition
 
 #### 5.7 Keeping Forum Case Records
 
-<strong><span style="color: #2563eb;">Implementation:</span></strong> [Standard Records, Forms, and Evidence Artifacts](corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md#cf-15465-standard-records-forms-and-evidence-artifacts).
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Standard Records, Forms, and Evidence Artifacts](z_corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md#cf-15465-standard-records-forms-and-evidence-artifacts).
 
 Forum Case Records are kept where the sentients who need them can reach them and where no single failure can erase them.
 
-- The public part of a Forum Case Record is kept in the [Constitutional Library](definitions/forums_and_routing.md#defa22-constitutional-library). The restricted part is kept whole in the [Constitutional Archive](definitions/forums_and_routing.md#defa21-constitutional-archive), and every sealed item leaves a marker in the Library.
+- The public part of a Forum Case Record is kept in the [Constitutional Library](z_subcore_definitions/forums_and_routing.md#defa22-constitutional-library). The restricted part is kept whole in the [Constitutional Archive](z_subcore_definitions/forums_and_routing.md#defa21-constitutional-archive), and every sealed item leaves a marker in the Library.
 - A custodian independent of the forum that made the entries keeps the Library and the Archive.
 - When a matter closes, each non-routine entry gets a physical backup, held offline and apart from the forum's own systems. Routine entries do not need one, and doubt resolves as non-routine.
-- An [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) keeps its physical backup in at least three separate places in different regions. Standing Records at slot 5 and above are Essential Records ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
+- An [Essential Record](z_subcore_definitions/forums_and_routing.md#defa24-essential-record) keeps its physical backup in at least three separate places in different regions. Standing Records at slot 5 and above are Essential Records ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
 
 <a id="6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture"></a>
 
@@ -622,16 +622,16 @@ Forum Case Records are kept where the sentients who need them can reach them and
 - Read with:
   - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*);
-  - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support*), anti-self-judging and family-level capture.
+  - **[CF-15.425](z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support*), anti-self-judging and family-level capture.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Implementation (non-operative)</span></strong></summary>
 
-- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
-- [Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
-- [Forum Continuity](corpus_forum/cf_15.450_forum_continuity.md#cf-15450-forum-continuity)
-- [Fallback Operation](corpus_forum/cf_15.455_fallback_operation.md#cf-15455-fallback-operation)
+- [Routing Operations, Transfer, Questions for Ruling, and Representative Treatment](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)
+- [Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support](z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)
+- [Forum Continuity](z_corpus_forum/cf_15.450_forum_continuity.md#cf-15450-forum-continuity)
+- [Fallback Operation](z_corpus_forum/cf_15.455_fallback_operation.md#cf-15455-fallback-operation)
 
 </details>
 <br>
@@ -703,7 +703,7 @@ A claim that a forum family, remedy system, or standing-integration function is 
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): forum routing and tier windows run through every full vignette, for example [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): forum routing and tier windows run through every full vignette, for example [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a).
 
 **Previous file:** [Subcore 14-A — subcore_14.010_misconduct_pattern_applications.md](subcore_14.010_misconduct_pattern_applications.md)
 

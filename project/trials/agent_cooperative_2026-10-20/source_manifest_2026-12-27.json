@@ -48,7 +48,7 @@
     {
       "path": "subcore_08.010_system_classification.md",
       "sha256": "141413f9ef7eea5513be4ab965e90a1fa4d1afed1b734b0cc52cd014a68dca64",
-      "mapping_from_2026_10_20": "corpus_systems/cs_08.310_system_impact_classifications.md (promoted to subcore)"
+      "mapping_from_2026_10_20": "z_corpus_systems/cs_08.310_system_impact_classifications.md (promoted to subcore)"
     },
     {
       "path": "subcore_08.070_duties_by_system_class.md",
@@ -76,24 +76,24 @@
       "mapping_from_2026_10_20": "core_17.000_incorporation.md (renumbered to Chapter Twenty-Three)"
     },
     {
-      "path": "corpus_systems/cs_08.305_system_classification_machinery.md",
+      "path": "z_corpus_systems/cs_08.305_system_classification_machinery.md",
       "sha256": "88bc4ec51f675510fded353cf10cf459b74e468e378417f6f82feecb8df9a867",
-      "mapping_from_2026_10_20": "corpus_systems/cs_08.305_system_classification_machinery.md"
+      "mapping_from_2026_10_20": "z_corpus_systems/cs_08.305_system_classification_machinery.md"
     },
     {
-      "path": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md",
+      "path": "z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md",
       "sha256": "0a6e0632bd71d9fbfb22e1dbecc4b2088ad1079990f5be55d352827c4c465678",
-      "mapping_from_2026_10_20": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md"
+      "mapping_from_2026_10_20": "z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md"
     },
     {
-      "path": "corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md",
+      "path": "z_corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md",
       "sha256": "817a9b7245abef51a3d7a08f065be8b55d28d52b9745fff7e8c9c1d0cede3141",
-      "mapping_from_2026_10_20": "corpus_institutions/ci_12.205_procedure_integrity_contestability_secondary_review.md (renumbered)"
+      "mapping_from_2026_10_20": "z_corpus_institutions/ci_12.205_procedure_integrity_contestability_secondary_review.md (renumbered)"
     },
     {
-      "path": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md",
+      "path": "z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md",
       "sha256": "c4a08e08cf791a55da642f4f90955aaf88cdf54353db58e0a8fa4564be75fc27",
-      "mapping_from_2026_10_20": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md"
+      "mapping_from_2026_10_20": "z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md"
     },
     {
       "path": "implementation/adoption/FIRST_ADOPTER_KIT.md",

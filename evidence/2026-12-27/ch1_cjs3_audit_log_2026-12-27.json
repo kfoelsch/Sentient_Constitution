@@ -466,7 +466,7 @@
     {
       "cluster_id": "CJS-3.110 \u00a72",
       "title": "Oversight: Reflexive Transparency and Accountability Terms",
-      "file": "corpus_joint_structure/cjs_03.110_oversight_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
       "start_line": 51,
       "end_line": 257,
       "read_with": [],
@@ -598,7 +598,7 @@
     {
       "cluster_id": "CJS-3.110 \u00a73",
       "title": "Oversight: Auditability and Reconstructability Terms (Annex)",
-      "file": "corpus_joint_structure/cjs_03.110_oversight_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
       "start_line": 258,
       "end_line": 391,
       "read_with": [],
@@ -695,7 +695,7 @@
     {
       "cluster_id": "CJS-3.110 \u00a74",
       "title": "Oversight: Transparency Levels and Audit-Access Terms",
-      "file": "corpus_joint_structure/cjs_03.110_oversight_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
       "start_line": 392,
       "end_line": 616,
       "read_with": [],
@@ -841,7 +841,7 @@
     {
       "cluster_id": "CJS-3.110 \u00a75",
       "title": "Oversight: Independent Verification and Claim-Integrity Terms",
-      "file": "corpus_joint_structure/cjs_03.110_oversight_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
       "start_line": 617,
       "end_line": 779,
       "read_with": [],
@@ -952,7 +952,7 @@
     {
       "cluster_id": "CJS-3.110 \u00a76",
       "title": "Oversight: Integrity Assurance and Resilience Operations",
-      "file": "corpus_joint_structure/cjs_03.110_oversight_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
       "start_line": 780,
       "end_line": 1138,
       "read_with": [],
@@ -1185,7 +1185,7 @@
     {
       "cluster_id": "CJS-3.120 \u00a77",
       "title": "Participation: Quorum and Participatory Legitimacy Terms",
-      "file": "corpus_joint_structure/cjs_03.120_participation_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.120_participation_operations.md",
       "start_line": 48,
       "end_line": 303,
       "read_with": [],
@@ -1363,7 +1363,7 @@
     {
       "cluster_id": "CJS-3.120 \u00a78",
       "title": "Participation: Comprehensibility and Cognitive Accessibility Terms",
-      "file": "corpus_joint_structure/cjs_03.120_participation_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.120_participation_operations.md",
       "start_line": 304,
       "end_line": 521,
       "read_with": [],
@@ -1515,7 +1515,7 @@
     {
       "cluster_id": "CJS-3.120 \u00a79",
       "title": "Participation: Attention Integrity and Allocation Terms",
-      "file": "corpus_joint_structure/cjs_03.120_participation_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.120_participation_operations.md",
       "start_line": 522,
       "end_line": 731,
       "read_with": [],
@@ -1657,7 +1657,7 @@
     {
       "cluster_id": "CJS-3.120 \u00a710",
       "title": "Participation: Disclosure Sufficiency and Observability Terms",
-      "file": "corpus_joint_structure/cjs_03.120_participation_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.120_participation_operations.md",
       "start_line": 732,
       "end_line": 905,
       "read_with": [],
@@ -1769,7 +1769,7 @@
     {
       "cluster_id": "CJS-3.125 \u00a711",
       "title": "Accountability: Distributed and Proportional Authority Terms",
-      "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
       "start_line": 49,
       "end_line": 408,
       "read_with": [],
@@ -1949,7 +1949,7 @@
     {
       "cluster_id": "CJS-3.125 \u00a712",
       "title": "Accountability: Burden-of-Justification and Constraint Terms",
-      "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
       "start_line": 409,
       "end_line": 674,
       "read_with": [],
@@ -2118,7 +2118,7 @@
     {
       "cluster_id": "CJS-3.125 \u00a713",
       "title": "Accountability: Procedural Integrity and Adjudication Terms",
-      "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
       "start_line": 675,
       "end_line": 959,
       "read_with": [],
@@ -2296,7 +2296,7 @@
     {
       "cluster_id": "CJS-3.125 \u00a714",
       "title": "Accountability: Intervention Governance and Override-Authorization Terms",
-      "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
       "start_line": 960,
       "end_line": 1122,
       "read_with": [],
@@ -2404,7 +2404,7 @@
     {
       "cluster_id": "CJS-3.125 \u00a715",
       "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
-      "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
       "start_line": 1123,
       "end_line": 1335,
       "read_with": [],
@@ -2481,7 +2481,7 @@
           ]
         },
         {
-          "label": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).",
+          "label": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).",
           "line": 1229,
           "has_what_it_is": false,
           "has_how_to_measure": true,
@@ -2494,7 +2494,7 @@
           ]
         },
         {
-          "label": "Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive \u2014 including the [System Classification Record](../definitions/system_certification.md#defc-s83-system-classification-record), the [System Data Types Record](../definitions/system_certification.md#defc-s84-system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner file (**Subcore 4-A** (*Data Types*), **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and peers). How System Alignment Certification treats resulting defects lives under **[Subcore 8-D \u00a74 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)**.",
+          "label": "Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive \u2014 including the [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), the [System Data Types Record](../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner file (**Subcore 4-A** (*Data Types*), **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and peers). How System Alignment Certification treats resulting defects lives under **[Subcore 8-D \u00a74 Certification Outcomes](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes)**.",
           "line": 1245,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -2556,7 +2556,7 @@
     {
       "cluster_id": "CJS-3.130 \u00a716",
       "title": "Continuity: Dependency Integrity and Disclosure Terms",
-      "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
       "start_line": 50,
       "end_line": 263,
       "read_with": [],
@@ -2695,7 +2695,7 @@
     {
       "cluster_id": "CJS-3.130 \u00a717",
       "title": "Continuity: Interoperability, Portability, and Exit-Integrity Terms",
-      "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
       "start_line": 264,
       "end_line": 640,
       "read_with": [],
@@ -2950,7 +2950,7 @@
     {
       "cluster_id": "CJS-3.130 \u00a718",
       "title": "Continuity: Data-Retention and Lifecycle-Integrity Terms",
-      "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
       "start_line": 641,
       "end_line": 871,
       "read_with": [],
@@ -3102,7 +3102,7 @@
     {
       "cluster_id": "CJS-3.130 \u00a719",
       "title": "Continuity: Graceful Degradation and Failure-Mode Integrity Terms",
-      "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
       "start_line": 872,
       "end_line": 1100,
       "read_with": [],
@@ -3252,7 +3252,7 @@
     {
       "cluster_id": "CJS-3.130 \u00a720",
       "title": "Continuity: Reversibility and Containment Terms",
-      "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
       "start_line": 1101,
       "end_line": 1231,
       "read_with": [],
@@ -3338,7 +3338,7 @@
     {
       "cluster_id": "CJS-3.130 \u00a721",
       "title": "Continuity: Adversarial Robustness and Abuse-Resistance Terms",
-      "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
       "start_line": 1232,
       "end_line": 1503,
       "read_with": [],
@@ -3513,7 +3513,7 @@
     {
       "cluster_id": "CJS-3.135 \u00a722",
       "title": "Integrative: Constrained-Secrecy and Protected-Investigation Terms",
-      "file": "corpus_joint_structure/cjs_03.135_integrative_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.135_integrative_operations.md",
       "start_line": 45,
       "end_line": 194,
       "read_with": [],
@@ -3614,7 +3614,7 @@
     {
       "cluster_id": "CJS-3.135 \u00a723",
       "title": "Integrative: Intervention and Override Integrity Terms",
-      "file": "corpus_joint_structure/cjs_03.135_integrative_operations.md",
+      "file": "z_corpus_joint_structure/cjs_03.135_integrative_operations.md",
       "start_line": 195,
       "end_line": 414,
       "read_with": [],
@@ -3764,7 +3764,7 @@
       {
         "cluster_id": "CJS-3.125 \u00a715",
         "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
-        "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
+        "file": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
         "line": 1220,
         "rule": "Harm reports and corrective notices",
         "missing": [
@@ -3775,9 +3775,9 @@
       {
         "cluster_id": "CJS-3.125 \u00a715",
         "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
-        "file": "corpus_joint_structure/cjs_03.125_accountability_operations.md",
+        "file": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
         "line": 1229,
-        "rule": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).",
+        "rule": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).",
         "missing": [
           "What it is"
         ]
@@ -3785,7 +3785,7 @@
       {
         "cluster_id": "CJS-3.130 \u00a717",
         "title": "Continuity: Interoperability, Portability, and Exit-Integrity Terms",
-        "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
+        "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
         "line": 516,
         "rule": "Innovation-reward duration and reclassification controls",
         "missing": [
@@ -3796,7 +3796,7 @@
       {
         "cluster_id": "CJS-3.130 \u00a717",
         "title": "Continuity: Interoperability, Portability, and Exit-Integrity Terms",
-        "file": "corpus_joint_structure/cjs_03.130_continuity_operations.md",
+        "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
         "line": 526,
         "rule": "Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit.",
         "missing": [

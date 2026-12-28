@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 18-C** under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) — binding constitutional safeguards for domestic violence, intimate-partner abuse, household abuse, and relational coercive control. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
 > **Upstream:** [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) and [Article VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Family, Care, and Developing Sentients*).
-> **Downstream:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
+> **Downstream:** [CI-4.245](z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
 
 </details>
 
@@ -27,17 +27,17 @@
     - [Subcore 18-A Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement);
   - **Data:**
     - [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
-- Downstream: [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*) and [CJS-3.130 §17](corpus_joint_structure/cjs_03.130_continuity_operations.md#dependency-based-coercion-and-reputation-lock-pathway-integrity) (*Dependency-based coercion and reputation-lock pathway integrity*).
+- Downstream: [CI-4.245](z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*) and [CJS-3.130 §17](z_corpus_joint_structure/cjs_03.130_continuity_operations.md#dependency-based-coercion-and-reputation-lock-pathway-integrity) (*Dependency-based coercion and reputation-lock pathway integrity*).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [Meaningful Agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
-- [Standing Lock](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
-- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Coercion and Manipulation](z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [Meaningful Agency](z_subcore_definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](z_subcore_definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [A](z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [C](z_subcore_definitions/agency_consent_expression.md#meaningful-agency-c)
+- [Standing Lock](z_subcore_definitions/standing.md#defa311-standing-lock) · [O](z_subcore_definitions/standing.md#defa311-standing-lock) · [M](z_subcore_definitions/standing.md#standing-lock-a) · [A](z_subcore_definitions/standing.md#standing-lock-a) · [C](z_subcore_definitions/standing.md#standing-lock-c)
+- [Procedural Fairness](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 
@@ -68,9 +68,9 @@
   - **Article XXVIII-H** (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*);
 - separation locks under **Chapter Twelve §4.1** (*Definition and Attachment*);
 - general enforcement under **Chapter Eighteen** (*Enforcement*) and special enforcement under **Subcore 18-A** (*Special Enforcement*); and
-- institutional crisis routing under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
+- institutional crisis routing under [CI-4.245](z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
 
-**Subcore scope:** The right to request protection applies as soon as a sentient seeks help. This file covers threats, physical violence, and relational coercive control inside an intimate, family, household, care, or close-dependency relationship — regardless of whether the parties hold a formal marriage, tenancy, guardianship, or contract label, and regardless of substrate under [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+**Subcore scope:** The right to request protection applies as soon as a sentient seeks help. This file covers threats, physical violence, and relational coercive control inside an intimate, family, household, care, or close-dependency relationship — regardless of whether the parties hold a formal marriage, tenancy, guardianship, or contract label, and regardless of substrate under [Sentience Non-Exclusion](z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 ### 2. Why Domestic Violence and Coercive Control Need a Dedicated Floor
 <details>
@@ -193,9 +193,9 @@ Each adopter must provide a **Domestic Enforcement Office (DEO)** to respond to 
 
 Carrying out protective binding orders connects general enforcement, special enforcement, and institutional support:
 
-- **Timely enforcement without stalling:** Protective separation orders, emergency support directives, and dependency-unblocking orders are [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement). Refusal, selective non-enforcement, or stalling by an enforcer or institution is reviewable non-performance under **Chapter Eighteen §6** (*Refusal, Stalling, and Evasion*).
+- **Timely enforcement without stalling:** Protective separation orders, emergency support directives, and dependency-unblocking orders are [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement). Refusal, selective non-enforcement, or stalling by an enforcer or institution is reviewable non-performance under **Chapter Eighteen §6** (*Refusal, Stalling, and Evasion*).
 - **Routing foreseeable violence to special enforcement:** Any enforcement step where physical violence is reasonably foreseeable routes to [Subcore 18-A Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), applying de-escalation first, minimal trauma, and force only as a last resort.
-- **Coordinated institutional and survivor safeguards:** Institutional intake, crisis hotlines, shelter, and asymmetry review operate under [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*), and broader survivor privacy, safety, and trauma-informed participation floors apply in full under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+- **Coordinated institutional and survivor safeguards:** Institutional intake, crisis hotlines, shelter, and asymmetry review operate under [CI-4.245](z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*), and broader survivor privacy, safety, and trauma-informed participation floors apply in full under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
 
 ### 6. Ongoing Evaluation of Domestic Enforcement
 <details>
@@ -217,7 +217,7 @@ The Domestic Enforcement Office (DEO) must continually evaluate what happens to 
 The DEO examines outcomes for everyone it contacts, including sentients who sought help and those subject to protective orders.
 
 - **Deaths and violence:** count known deaths from all causes, injuries, threats, and violence during and after contact. Distinguish new, repeated, and escalating harm, including coercive control and retaliation for seeking help. Record uncertainty about causes. Timing alone does not establish that the DEO caused or prevented harm.
-- **Wellbeing:** assess [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) over time, including physical and psychological safety, control over daily decisions, stable housing, access to care and essentials, and the safety of dependents. Include what sentients voluntarily report about their own safety and ability to act.
+- **Wellbeing:** assess [Wellbeing](z_subcore_definitions/safety_resilience_emergency.md#defc-s69-wellbeing) over time, including physical and psychological safety, control over daily decisions, stable housing, access to care and essentials, and the safety of dependents. Include what sentients voluntarily report about their own safety and ability to act.
 - **Access and delay:** measure unanswered and abandoned requests, refusals, and time from request to safe contact, arrival of help, and actual protection. Identify where delays or failed transfers left a sentient exposed.
 - **Harm during intervention:** examine injuries, escalation, disrupted care, loss of housing, and other harms the response may have caused or worsened. Include confidentiality failures, unsafe messages, unauthorized access, and near misses, even when no physical injury followed.
 
@@ -241,8 +241,8 @@ The DEO compares results over time and checks whether changes address the causes
 #### 6.4 Safe Follow-Up and Independent Checks
 
 The DEO must follow [Subcore 18-E §10 Continuing Protection and Safe Follow-Up](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#10-continuing-protection-and-safe-follow-up) and [Subcore 18-E §11 Training, Evaluation, and Accountability](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#11-training-evaluation-and-accountability) throughout evaluation, including after services end.
-- **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them.
-- **Data in return:** the DEO receives safety totals from the Public Safety Office under [Subcore 7-F §6.4 Sharing with Enforcement Offices](subcore_07.060_public_safety_office.md#64-sharing-with-enforcement-offices), and uses them to prevent harm and improve training.
+- **Independent check:** the DEO provides the Public Safety Office with its methods and non-identifying totals. That office independently checks aggregate safety results and reports discrepancies under [Subcore 7-F §7 Safety Statistics](z_subcore_offices/subcore_07.060_public_safety_office.md#7-safety-statistics). The DEO documents how it resolves them.
+- **Data in return:** the DEO receives safety totals from the Public Safety Office under [Subcore 7-F §6.4 Sharing with Enforcement Offices](z_subcore_offices/subcore_07.060_public_safety_office.md#64-sharing-with-enforcement-offices), and uses them to prevent harm and improve training.
 - **Investigations stay separate:** the [Subcore 18-A §5.1 Exceptional Powers Review Office](subcore_18.010_special_enforcement.md#51-exceptional-powers-review-office) retains its independent investigative duties.
 
 ### 7. Enforcement Personnel as Subjects of Allegations

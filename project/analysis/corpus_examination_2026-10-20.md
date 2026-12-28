@@ -50,7 +50,7 @@ The Material Control Line definition asks who can actually direct, punish, remov
 
 For agent governance, this prevents four role prompts from being mistaken for four independent authorities.
 
-**Sources:** [Material Control Line](../../definitions/governance_architecture.md#material-control-line); [Chapter Eight §§2–3](../../core_06.000_functional_independence_segregation_of_duties.md#2-four-seat-constitutional-floor).
+**Sources:** [Material Control Line](../../z_subcore_definitions/governance_architecture.md#material-control-line); [Chapter Eight §§2–3](../../core_06.000_functional_independence_segregation_of_duties.md#2-four-seat-constitutional-floor).
 
 ### 5. Repair, restoration, and capacity are treated as real work
 
@@ -58,7 +58,7 @@ Subcore 10-D requires institutions capable of delivering remedy, with funding, s
 
 The strongest idea here is that restrictions do not themselves repair the injured party. Chapter Fifteen §5.1 says that explicitly, including for serious misconduct. I would protect this through any compression of the implementation text.
 
-**Sources:** [Subcore 10-F §§9–10](../../subcore_10.060_standing_integration.md#9-restoration-and-reassessment); [CI-11.205](../../corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md); [Chapter Fourteen §5.1](../../core_14.000_misconduct_designation.md#41-remedy-and-correction-anti-constitutional).
+**Sources:** [Subcore 10-F §§9–10](../../subcore_10.060_standing_integration.md#9-restoration-and-reassessment); [CI-11.205](../../z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md); [Chapter Fourteen §5.1](../../core_14.000_misconduct_designation.md#41-remedy-and-correction-anti-constitutional).
 
 ### 6. It distinguishes protection, competence, participation, and authority
 
@@ -80,7 +80,7 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 **Completion evidence:** A reader can reproduce formation and the first contested allocation without an unwritten exception. If the requirements cannot be satisfied, report the actual conflict to the steward; do not invent a cheaper constitutional tier or weaken independence in support text.
 
-**Sources:** [First-adopter kit §§1–2](../../implementation/adoption/FIRST_ADOPTER_KIT.md#1-three-substeps-do-not-collapse); [adopter profiles §6.3](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md#63-profile-3--adoption-document-plus-hosted-families); [CF-13.405 §1–3.4](../../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-23405-1-core-structural-rule); [Chapter Eleven §7.1](../../core_08.015_institutional_alignment_certification.md#131-four-seats-in-an-institutional-certification).
+**Sources:** [First-adopter kit §§1–2](../../implementation/adoption/FIRST_ADOPTER_KIT.md#1-three-substeps-do-not-collapse); [adopter profiles §6.3](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md#63-profile-3--adoption-document-plus-hosted-families); [CF-13.405 §1–3.4](../../z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-23405-1-core-structural-rule); [Chapter Eleven §7.1](../../core_08.015_institutional_alignment_certification.md#131-four-seats-in-an-institutional-certification).
 
 ### Priority 2 — Make the next action easier to find and execute
 
@@ -92,7 +92,7 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 **Completion evidence:** An unfamiliar reader completes a bounded task without author coaching; record time, failed searches, unresolved handoffs, and corrections. A simulation can test this before live participants are recruited.
 
-**Sources:** [first-adopter kit](../../implementation/adoption/FIRST_ADOPTER_KIT.md); [CS-6.350 §2–10.3](../../corpus_systems/cs_04.350_transition_constitution_migration_governance.md#cs-6350-2-phased-transition-structure); [Chapter One §5.2](../../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty).
+**Sources:** [first-adopter kit](../../implementation/adoption/FIRST_ADOPTER_KIT.md); [CS-6.350 §2–10.3](../../z_corpus_systems/cs_04.350_transition_constitution_migration_governance.md#cs-6350-2-phased-transition-structure); [Chapter One §5.2](../../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty).
 
 ### Priority 3 — Establish how reliably different evaluators measure the same facts
 
@@ -120,7 +120,7 @@ Those distinctions make the proposal more adaptable, although the explanation ne
 
 ### Priority 5 — Repair semantic drift between core and implementation
 
-**Confirmed example:** [Subcore 10-F §10.2](../../subcore_10.060_standing_integration.md#102-remedy-parity-funding-minimum) permits an adopter departing from budget parity to record reasons and demonstrate that remedy commencement and restoration review still meet their windows. [CI-11.205 §5](../../corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-26210-5-remedy-parity-and-capacity-failure-interface) repeats the parity requirement without carrying that qualification. The [sizing guide §2](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md#2-binding-minimums-that-drive-cost) likewise presents parity without it, and its profiles use unconditional parity shorthand.
+**Confirmed example:** [Subcore 10-F §10.2](../../subcore_10.060_standing_integration.md#102-remedy-parity-funding-minimum) permits an adopter departing from budget parity to record reasons and demonstrate that remedy commencement and restoration review still meet their windows. [CI-11.205 §5](../../z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-26210-5-remedy-parity-and-capacity-failure-interface) repeats the parity requirement without carrying that qualification. The [sizing guide §2](../../implementation/adoption/MINIMUM_VIABLE_ADOPTER.md#2-binding-minimums-that-drive-cost) likewise presents parity without it, and its profiles use unconditional parity shorthand.
 
 The core controls. The omission is still a practical defect because readers acting from the implementation layer may infer a stricter rule. CI-11.205's express pointer to the core helps but does not make the restatement complete. This is an alignment issue to fix, not a conclusion that core should remove or expand the exception.
 

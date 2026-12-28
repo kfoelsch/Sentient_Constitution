@@ -34,12 +34,12 @@ class DataTypeDescriptionTests(unittest.TestCase):
             root = Path(tmp)
             (root / 'core_01.000_constitutional_map.md').write_text('Type I: Identity and Attribution Data\n')
             (root / 'subcore_04.010_data_types.md').write_text('#### 12.1 Type I: Personal Data\n')
-            (root / 'corpus_systems').mkdir()
-            (root / 'corpus_systems' / 'cs_04.305_information_types_and_handling.md').write_text('Personal content is typed H, I, or N.\n')
+            (root / 'z_corpus_systems').mkdir()
+            (root / 'z_corpus_systems' / 'cs_04.305_information_types_and_handling.md').write_text('Personal content is typed H, I, or N.\n')
             result = subprocess.run([sys.executable, str(Path(__file__).with_name('data_type_description_audit.py')), '--root', str(root)], capture_output=True, text=True)
             self.assertEqual(result.returncode, 1)
             self.assertIn('core_01.000_constitutional_map.md:1:', result.stdout)
-            self.assertIn('corpus_systems/cs_04.305_information_types_and_handling.md:1:', result.stdout)
+            self.assertIn('z_corpus_systems/cs_04.305_information_types_and_handling.md:1:', result.stdout)
 
     def test_canonical_headings_and_declared_inventory(self):
         canonical = canonical_types('#### 12.1 Type E: Emergency\n#### 12.2 Type K: Key\n')

@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.2.4 (*Selection-Funding Boundaries*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.2.4 (*Selection-Funding Boundaries*).
 >
 > **Upstream:** [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries).
-> **Downstream:** [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations).
+> **Downstream:** [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations).
 
 </details>
 
@@ -62,9 +62,9 @@ A funding rule protects a selection only if it is hard to get around. If adopter
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): every gift is traceable to its real source;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): an independent seat decides protected-identity requests and reviews any higher cap;
-    - [Participation](definitions/apex_participation_leg.md#participation): the authorizing community, not outside money, decides who governs;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every gift is traceable to its real source;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): an independent seat decides protected-identity requests and reviews any higher cap;
+    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): the authorizing community, not outside money, decides who governs;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): those who govern answer to the sentients they serve, not to their funders;
     - [Continuity](core_00.000_preamble.md#continuity): outcome review catches new channels of influence before they entrench;
@@ -79,7 +79,7 @@ A funding rule protects a selection only if it is hard to get around. If adopter
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) (19.000 §3.2.4).
-- Read with: [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register).
+- Read with: [Subcore 7-A §7 Selection-Funding Register](z_subcore_offices/subcore_07.010_electoral_office.md#7-selection-funding-register).
 
 </details>
 
@@ -89,7 +89,7 @@ A funding rule protects a selection only if it is hard to get around. If adopter
 
 The disclosure duty in [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) is met as follows:
 
-- The disclosure must name the real source, not only the intermediary, and must be published in a public, searchable, machine-readable register, which the Electoral Office keeps under [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register).
+- The disclosure must name the real source, not only the intermediary, and must be published in a public, searchable, machine-readable register, which the Electoral Office keeps under [Subcore 7-A §7 Selection-Funding Register](z_subcore_offices/subcore_07.010_electoral_office.md#7-selection-funding-register).
 - A donor who shows a credible risk of retaliation may use a **protected-identity route**. The amount and the fact of the gift stay public.
   - **Credible risk:** The risk is credible if there is a reasonable likelihood, not a certainty, that disclosure would expose the donor, or those close to the donor, to harassment, threats, violence, or loss of work, housing, or benefits because of the gift. A pattern of retaliation against supporters of the recipient, the cause, or the group is enough, as is a specific threat. The donor need not prove past harm.
   - **Decision:** The Electoral Office's protected-identity panel, an independent seat under Subcore 7-A §7 *Selection-Funding Register*, decides, viewpoint-neutrally and on a recorded basis, in time for the gift to be disclosed before the selection is decided. A pending request never delays disclosure of the amount and the fact of the gift. A decision lasts for one selection cycle and can be renewed.
@@ -103,7 +103,7 @@ The disclosure duty in [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](c
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) (19.000 §3.2.4).
-- Read with: [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+- Read with: [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
 
 </details>
 
@@ -125,7 +125,7 @@ The eligible-source rules and the cap apply to gifts in every form:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) (19.000 §3.2.4).
-- Read with: [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register).
+- Read with: [Subcore 7-A §7 Selection-Funding Register](z_subcore_offices/subcore_07.010_electoral_office.md#7-selection-funding-register).
 
 </details>
 
@@ -184,7 +184,7 @@ An adopter may offset the loss of institutional money with matching funds, vouch
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*).
-- Read with: [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
+- Read with: [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
 
 </details>
 

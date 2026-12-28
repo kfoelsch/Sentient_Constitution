@@ -1,7 +1,7 @@
 # AI-Optimized Corpus Mirror
 
 **Status:** Derived locators. Not binding.
-**Source of Truth:** The numbered `core_*.md` files and incorporated adopted corpus files remain authoritative. The root `corpus_joint_structure.md` file is a compatibility wrapper whose substantive text is in `corpus_joint_structure/` subfiles.
+**Source of Truth:** The numbered `core_*.md` files and incorporated adopted corpus files remain authoritative. The root `corpus_joint_structure.md` file is a compatibility wrapper whose substantive text is in `z_corpus_joint_structure/` subfiles.
 
 ## Purpose
 
@@ -28,7 +28,7 @@ ai_corpus/
 ├── AI_NAVIGATION_GUIDE.md       # Reading patterns
 ├── QUICK_REFERENCE.md           # Lookup cheatsheet
 ├── MAINTENANCE.md               # Regeneration
-├── definitions/                 # Retired pilots (do not use)
+├── z_subcore_definitions/                 # Retired pilots (do not use)
 ├── indexes/                     # Navigation indexes
 │   ├── id_resolver.json        # Compact locator (CLI input; not duty text)
 │   ├── section_manifest.json   # Heading line ranges

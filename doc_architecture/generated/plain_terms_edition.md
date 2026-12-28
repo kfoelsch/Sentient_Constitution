@@ -6,18 +6,18 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **544** of **889** headings carry a gloss (61%).
+Coverage: **545** of **1008** headings carry a gloss (54%).
 
 ## Contents
 
 - [PREAMBLE / FOUNDATIONAL REQUIREMENTS](#preamble--foundational-requirements) — `core_00.000_preamble.md` (7/12 glossed)
 - [CHAPTER ONE: CONSTITUTIONAL MAP](#chapter-one-constitutional-map) — `core_01.000_constitutional_map.md` (10/21 glossed)
-- [CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM](#chapter-02-part-a-purpose-and-the-flourishing-aim) — `core_02.000_values_principles.md` (21/38 glossed)
-- [CHAPTER 02, PART B: THE CONTINUITY AIM](#chapter-02-part-b-the-continuity-aim) — `core_02.010_values_principles_continuity_aim.md` (17/18 glossed)
+- [CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM](#chapter-02-part-a-purpose-and-the-flourishing-aim) — `core_02.000_values_principles.md` (21/43 glossed)
+- [CHAPTER 02, PART B: THE CONTINUITY AIM](#chapter-02-part-b-the-continuity-aim) — `core_02.010_values_principles_continuity_aim.md` (17/23 glossed)
 - [CHAPTER 02, PART C: COLLISION RESOLUTION AND THE OVERRIDE LIMIT](#chapter-02-part-c-collision-resolution-and-the-override-limit) — `core_02.020_interaction_interpretation.md` (14/18 glossed)
 - [CHAPTER 02, PART D: CONSTITUTIONAL INTERPRETATION](#chapter-02-part-d-constitutional-interpretation) — `core_02.030_constitutional_interpretation.md` (5/12 glossed)
-- [CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE](#chapter-02-part-e-stewardship-and-the-steward-role) — `core_02.040_stewardship_capacity_principles.md` (19/20 glossed)
-- [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (23/30 glossed)
+- [CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE](#chapter-02-part-e-stewardship-and-the-steward-role) — `core_02.040_stewardship_capacity_principles.md` (19/50 glossed)
+- [CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION](#chapter-02-part-f-governance-incentive-alignment-and-integrated-application) — `core_02.050_governance_incentive_application.md` (23/39 glossed)
 - [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](#chapter-three-foundational-definitions) — `core_03.000_definitions_home.md` (18/28 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.000_rights_part_a.md` (31/38 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.010_rights_part_b.md` (33/35 glossed)
@@ -26,23 +26,23 @@ Coverage: **544** of **889** headings carry a gloss (61%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.040_rights_part_e.md` (20/22 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.050_rights_part_f.md` (21/23 glossed)
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
-- [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/65 glossed)
-- [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/22 glossed)
-- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (22/50 glossed)
+- [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/68 glossed)
+- [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/25 glossed)
+- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (22/61 glossed)
 - [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](#chapter-eight-system-alignment-certification) — `core_08.000_system_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
-- [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (5/6 glossed)
+- [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (6/15 glossed)
 - [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (46/54 glossed)
-- [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/18 glossed)
+- [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/31 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-fifteen-standards-routing-and-forum-cases) — `core_15.000_forum.md` (6/34 glossed)
-- [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) — `core_16.000_forum_families_escalation_timeliness_support.md` (9/48 glossed)
-- [CHAPTER SEVENTEEN: ASSEMBLIES](#chapter-seventeen-assemblies) — `core_17.000_assemblies.md` (12/28 glossed)
-- [CHAPTER EIGHTEEN: ENFORCEMENT](#chapter-eighteen-enforcement) — `core_18.000_enforcement.md` (9/13 glossed)
-- [CHAPTER NINETEEN: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_19.000_governance.md` (16/33 glossed)
+- [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) — `core_16.000_forum_families_escalation_timeliness_support.md` (9/51 glossed)
+- [CHAPTER SEVENTEEN: ASSEMBLIES](#chapter-seventeen-assemblies) — `core_17.000_assemblies.md` (12/38 glossed)
+- [CHAPTER EIGHTEEN: ENFORCEMENT](#chapter-eighteen-enforcement) — `core_18.000_enforcement.md` (9/22 glossed)
+- [CHAPTER NINETEEN: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_19.000_governance.md` (16/40 glossed)
 - [CHAPTER TWENTY: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](#chapter-twenty-non-regression-and-substantive-amendment-validity) — `core_20.000_non_regression.md` (7/8 glossed)
-- [CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](#chapter-twenty-one-amendment-ratification-and-procedural-validity) — `core_21.000_amendment_ratification.md` (23/34 glossed)
+- [CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](#chapter-twenty-one-amendment-ratification-and-procedural-validity) — `core_21.000_amendment_ratification.md` (23/36 glossed)
 - [CHAPTER TWENTY-TWO: EXPANSION, SUPREMACY, AND EXTERNAL LEGAL ORDERS](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) — `core_22.000_expansion_supremacy.md` (13/15 glossed)
 - [CHAPTER TWENTY-THREE: INCORPORATION BRIDGE](#chapter-twenty-three-incorporation-bridge) — `core_23.000_incorporation.md` (5/14 glossed)
 
@@ -242,11 +242,11 @@ four adopted corpora (joint structure, systems, institutions, and forum operatio
 
 ## CHAPTER 02, PART A: PURPOSE AND THE FLOURISHING AIM
 
-Source file: [`core_02.000_values_principles.md`](../../core_02.000_values_principles.md) · 21/38 headings glossed
+Source file: [`core_02.000_values_principles.md`](../../core_02.000_values_principles.md) · 21/43 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
-Chapter Two sets the values and constraints that govern every other chapter. Shared systems must pursue **Flourishing** and **Continuity** together — not one at the expense of the other — and no single value may be maximized at the expense of the others.
+Chapter Two (Values and Principles) sets the values and constraints that govern every other chapter. Shared systems must pursue **Flourishing** and **Continuity** together — not one at the expense of the other — and no single value may be maximized at the expense of the others.
 
 [Source](../../core_02.000_values_principles.md#1-purpose-role-and-scope)
 
@@ -370,6 +370,36 @@ risk is faced honestly and shared fairly. No one may put others at risk they did
 
 [Source](../../core_02.000_values_principles.md#41-engaging-risk)
 
+###### 4.1.1 How Risk Is Assessed
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.000_values_principles.md#411-how-risk-is-assessed)
+
+###### 4.1.2 Weighing Both Sides
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.000_values_principles.md#412-weighing-both-sides)
+
+###### 4.1.3 Who Carries the Burden
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.000_values_principles.md#413-who-carries-the-burden)
+
+###### 4.1.4 Risk a Sentient Accepts for Themselves
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.000_values_principles.md#414-risk-a-sentient-accepts-for-themselves)
+
+###### 4.1.5 Rewards
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.000_values_principles.md#415-rewards)
+
 #### 5. Truth (Epistemic Integrity Constraint)
 
 systems may not deceive, distort, suppress, or structure their output to mislead — and high-impact decisions must rest on honest evidence, stated methods, acknowledged uncertainty, and genuine openness to contrary findings.
@@ -468,13 +498,25 @@ you may say, write, publish, and design almost anything, including what offends,
 
 ## CHAPTER 02, PART B: THE CONTINUITY AIM
 
-Source file: [`core_02.010_values_principles_continuity_aim.md`](../../core_02.010_values_principles_continuity_aim.md) · 17/18 headings glossed
+Source file: [`core_02.010_values_principles_continuity_aim.md`](../../core_02.010_values_principles_continuity_aim.md) · 17/23 headings glossed
 
 #### 8. Continuity Aim: Introduction
 
 Continuity is the second of the two aims: making sure the good outcome lasts — across failures, across generations, and without a few powerful actors locking it up. It opens with Shared-System Capacity, which serves Flourishing and is also the substance of Continuity.
 
 [Source](../../core_02.010_values_principles_continuity_aim.md#8-continuity-aim-introduction)
+
+##### 8.1 How the Continuity Principles Work Together
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.010_values_principles_continuity_aim.md#81-how-the-continuity-principles-work-together)
+
+##### 8.2 Diagram: Continuity and Its Principles
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.010_values_principles_continuity_aim.md#82-diagram-continuity-and-its-principles)
 
 #### 9. Shared-System Capacity
 
@@ -514,7 +556,7 @@ sentients should be able to work, build, switch providers, and push back without
 
 ##### 11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)
 
-this section sets the requirements against harmful pile-ups of wealth, power, or control. It does not itself decide how bad the harm was, and it does not itself brand someone as a misconduct case. When concentration is used to undermine this Constitution, Chapter Fourteen judges that — and only after Subcore 10-D has already scored the verified harm as one of the three most serious. Adopters may tune the exact numerical triggers to their context, but they may not set them so high they never bite, pair them with unusable enforcement, or paper over concentration through federated or shell structures. How those triggers are set is [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](../../core_02.010_values_principles_continuity_aim.md#1111-concentration-threshold-triggers-adopter-tunable).
+this section sets the requirements against harmful pile-ups of wealth, power, or control. It does not itself decide how bad the harm was, and it does not itself brand someone as a misconduct case. When concentration is used to undermine this Constitution, Chapter Fourteen (Anti-Constitutional Misconduct Designation) judges that — and only after Subcore 10-D has already scored the verified harm as one of the three most serious. Adopters may tune the exact numerical triggers to their context, but they may not set them so high they never bite, pair them with unusable enforcement, or paper over concentration through federated or shell structures. How those triggers are set is [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](../../core_02.010_values_principles_continuity_aim.md#1111-concentration-threshold-triggers-adopter-tunable).
 
 [Source](../../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)
 
@@ -571,6 +613,24 @@ adopters must set evidence-based ceilings that trigger scrutiny before consolida
 shared infrastructure, such as networks, open tools, public services, data, and computing power, is where a few players can quietly end up controlling who gets resources, who has to depend on whom, and who pays to keep it running. Adopters must set clear limits for that kind of concentration and act when a limit is crossed or about to be. The limits can differ by context, but they cannot be set so loose that they never matter. [Article V](../../core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*) and its protections for sharing resources stay exactly as they are.
 
 [Source](../../core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable)
+
+###### 11.4.1 What Adopters Must Set
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.010_values_principles_continuity_aim.md#1141-what-adopters-must-set)
+
+###### 11.4.2 How Adopters Must Set Them
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.010_values_principles_continuity_aim.md#1142-how-adopters-must-set-them)
+
+###### 11.4.3 When a Threshold Is Crossed
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.010_values_principles_continuity_aim.md#1143-when-a-threshold-is-crossed)
 
 ## CHAPTER 02, PART C: COLLISION RESOLUTION AND THE OVERRIDE LIMIT
 
@@ -656,7 +716,7 @@ where trust and truth pull in different directions, truth wins. Trust cannot be 
 
 ###### 12.2.3 Privacy and Informational Self-Determination
 
-privacy is a constitutionally weighted interest — not merely the absence of disclosure. Systems may not collect, infer, aggregate, retain, or use personal and relational information beyond what necessity and proportionality justify. Where privacy collides with transparency, audit, safety, or accountability obligations, the Constitutional Collision is resolved under the [Constitutional Collision Record](../../definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) requirements, not by treating privacy as automatically subordinate. Surveillance that chills agency, association, or expression must satisfy the same necessity and least-restrictive discipline as any other rights restriction.
+privacy is a constitutionally weighted interest — not merely the absence of disclosure. Systems may not collect, infer, aggregate, retain, or use personal and relational information beyond what necessity and proportionality justify. Where privacy collides with transparency, audit, safety, or accountability obligations, the Constitutional Collision is resolved under the [Constitutional Collision Record](../../z_subcore_definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) requirements, not by treating privacy as automatically subordinate. Surveillance that chills agency, association, or expression must satisfy the same necessity and least-restrictive discipline as any other rights restriction.
 
 [Source](../../core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination)
 
@@ -684,7 +744,7 @@ Source file: [`core_02.030_constitutional_interpretation.md`](../../core_02.030_
 
 #### 14. Constitutional Interpretation
 
-read this Constitution as one whole. Chapter Two states values and limits, but those words only count when read with the definition and evidence rules in Chapter Three, including its subcore. If a passage could be read more than one way, choose the reading that best protects sentients and the Constitution as a whole — favoring minimized irreversible harm, truthful understanding, meaningful agency, and stability — not the reading that is merely the most restrictive on paper ([Abstract Strictness](../../definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness)). Rights in Chapter Four may not be narrowed unless this Constitution clearly allows it.
+read this Constitution as one whole. Chapter Two (Values and Principles) states values and limits, but those words only count when read with the definition and evidence rules in Chapter Three (Foundational Definitions), including its subcore. If a passage could be read more than one way, choose the reading that best protects sentients and the Constitution as a whole — favoring minimized irreversible harm, truthful understanding, meaningful agency, and stability — not the reading that is merely the most restrictive on paper ([Abstract Strictness](../../z_subcore_definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness)). Rights in Chapter Four (Foundational Rights) may not be narrowed unless this Constitution clearly allows it.
 
 [Source](../../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)
 
@@ -750,7 +810,7 @@ when one situation touches more than one incorporated how-to file — or when yo
 
 ## CHAPTER 02, PART E: STEWARDSHIP AND THE STEWARD ROLE
 
-Source file: [`core_02.040_stewardship_capacity_principles.md`](../../core_02.040_stewardship_capacity_principles.md) · 19/20 headings glossed
+Source file: [`core_02.040_stewardship_capacity_principles.md`](../../core_02.040_stewardship_capacity_principles.md) · 19/50 headings glossed
 
 #### 15. Stewardship in Depth
 
@@ -770,6 +830,24 @@ institutions have to actually learn — not just upgrade software while those in
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#152-institutional-development)
 
+###### 15.2.1 Organizational Learning
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1521-organizational-learning)
+
+###### 15.2.2 Monitoring and Correction
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1522-monitoring-and-correction)
+
+###### 15.2.3 Root-Cause Analysis
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1523-root-cause-analysis)
+
 ##### 15.3 Openness Aspiration
 
 when safety, truth, and legitimate confidentiality allow, shared systems should default toward openness — inspectable tech, transparent processes, and designs you can verify, repair, or leave — instead of opaque lock-in. That supports **Continuity**: systems sentients can still understand, fix, and exit over time, not just use today. What matters should be explained in language sentients can actually use to participate and push back. Openness never outranks safety, honesty, or justified secrets, and it does not replace the deeper understanding owed where dependence is high.
@@ -781,6 +859,36 @@ when safety, truth, and legitimate confidentiality allow, shared systems should 
 when something that matters is done, the Act Record should be made by the doing, at that moment, and by the system itself wherever it can be. No one writes it up later from memory. What is not lawfully restricted should be visible straight away. What is restricted should still leave a visible mark that something was done, and a way to learn more later. The system does the recording, so the steward carries no extra work.
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#154-document-at-action)
+
+###### 15.4.1 The Act Makes the Act Record
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1541-the-act-makes-the-act-record)
+
+###### 15.4.2 What Is Not Restricted Is Available at Once
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1542-what-is-not-restricted-is-available-at-once)
+
+###### 15.4.3 What Is Restricted Still Leaves a Trace
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1543-what-is-restricted-still-leaves-a-trace)
+
+###### 15.4.4 Automation Carries the Burden, Not the Steward
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1544-automation-carries-the-burden-not-the-steward)
+
+###### 15.4.5 What This Principle Does Not Do
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1545-what-this-principle-does-not-do)
 
 ##### 15.5 Automation
 
@@ -806,17 +914,95 @@ every step this Constitution asks anyone to take has a clock. If the rule that a
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#156-default-window)
 
+###### 15.6.1 Every Required Step Has a Window
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1561-every-required-step-has-a-window)
+
+###### 15.6.2 What the Default Is and What Overrides It
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1562-what-the-default-is-and-what-overrides-it)
+
+###### 15.6.3 Scaling and What This Principle Does Not Do
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1563-scaling-and-what-this-principle-does-not-do)
+
 ##### 15.7 Missed Windows Escalate
 
 a missed deadline never settles anything by itself. When a body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing. A sentient waiting for a go-ahead waits through that first escalation; if the backup misses too, the sentient may go ahead, the matter escalates again, and those who failed twice answer more heavily.
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)
 
+###### 15.7.1 What a Missed Window Never Does
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1571-what-a-missed-window-never-does)
+
+###### 15.7.2 Escalation and Backup Capacity
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1572-escalation-and-backup-capacity)
+
+###### 15.7.3 Publication, Protection, and Accountability
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1573-publication-protection-and-accountability)
+
+###### 15.7.4 When a Sentient Waits for a Go-Ahead
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1574-when-a-sentient-waits-for-a-go-ahead)
+
+###### 15.7.5 Windows That Protect a Sentient
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1575-windows-that-protect-a-sentient)
+
+###### 15.7.6 What This Principle Does Not Do
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1576-what-this-principle-does-not-do)
+
 ##### 15.8 Emergency Reserve Roster
 
 when an institution is overwhelmed, the quickest help is often those who used to do the work. So institutions keep a list of former members in good standing who have agreed to be called in an emergency. Joining the list and answering a call are always voluntary, and those who come back are paid fairly and must still be fit for the work.
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster)
+
+###### 15.8.1 Who Keeps a Roster and Who May Be Listed
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1581-who-keeps-a-roster-and-who-may-be-listed)
+
+###### 15.8.2 When a Member Is Called In
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1582-when-a-member-is-called-in)
+
+###### 15.8.3 Keeping the Roster
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1583-keeping-the-roster)
+
+###### 15.8.4 What This Principle Does Not Do
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1584-what-this-principle-does-not-do)
 
 #### 16. Consequential Stewardship: The Steward Role
 
@@ -826,7 +1012,7 @@ a steward is anyone doing real, hands-on work on a system that materially affect
 
 ##### 16.1 Shared Stewardship Standard
 
-human and AI stewards owe the same Chapter Two duties. [§16.5 Duty to Resist](../../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) binds both to refuse unlawful or unconstitutional instructions. Adopted implementation text may add logging, attribution, and capability limits. It may not swap in a softer internal code, skip standing measurement, or close contest pathways. This is not a new morals stack — it is the anti-special-pleading rule. The bonus, the deadline, and cover-instruction tests live in [§16.2 Alignment under Pressure](../../core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure).
+human and AI stewards owe the same Chapter Two (Values and Principles) duties. [§16.5 Duty to Resist](../../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) binds both to refuse unlawful or unconstitutional instructions. Adopted implementation text may add logging, attribution, and capability limits. It may not swap in a softer internal code, skip standing measurement, or close contest pathways. This is not a new morals stack — it is the anti-special-pleading rule. The bonus, the deadline, and cover-instruction tests live in [§16.2 Alignment under Pressure](../../core_02.040_stewardship_capacity_principles.md#162-alignment-under-pressure).
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)
 
@@ -842,11 +1028,65 @@ audit follows the work of the role, not the steward as an individual. You are to
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#163-logging-the-role-not-the-steward)
 
+###### 16.3.1 Scope Follows the Role
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1631-scope-follows-the-role)
+
+###### 16.3.2 Internals Stay Protected Until One Specific Action Requires Them
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1632-internals-stay-protected-until-one-specific-action-requires-them)
+
+###### 16.3.3 A Log Is a Trail, Not a Verdict
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1633-a-log-is-a-trail-not-a-verdict)
+
 ##### 16.4 Aligned Self-Organization
 
 no incumbent owns the right to begin useful constitutional work. A sentient or community may notice a problem, gather others, investigate, test, preserve evidence, build a response, or create a public-serving system. When that work makes a credible, materially relevant showing, the responsible institutions must not ignore it because its authors lack status, sponsorship, or conventional credentials. They must give it a real procedural path. This does not give the community authority over others or the power to make the final decision.
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization)
+
+###### 16.4.1 Scope and Open Initiation
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1641-scope-and-open-initiation)
+
+###### 16.4.2 Procedural Constitutional Effect
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1642-procedural-constitutional-effect)
+
+###### 16.4.3 Wrongdoing Found in the Course of Contribution
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1643-wrongdoing-found-in-the-course-of-contribution)
+
+###### 16.4.4 Evidence and Claims Discipline
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1644-evidence-and-claims-discipline)
+
+###### 16.4.5 No Self-Appointment or Self-Certification
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1645-no-self-appointment-or-self-certification)
+
+###### 16.4.6 Safety Limits
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.040_stewardship_capacity_principles.md#1646-safety-limits)
 
 ##### 16.5 Duty to Resist
 
@@ -868,7 +1108,7 @@ a steward holds the role for the sake of the sentients the system touches, not f
 
 ## CHAPTER 02, PART F: GOVERNANCE, INCENTIVE ALIGNMENT, AND INTEGRATED APPLICATION
 
-Source file: [`core_02.050_governance_incentive_application.md`](../../core_02.050_governance_incentive_application.md) · 23/30 headings glossed
+Source file: [`core_02.050_governance_incentive_application.md`](../../core_02.050_governance_incentive_application.md) · 23/39 headings glossed
 
 #### 17. Governance under Stewardship Discipline
 
@@ -890,7 +1130,7 @@ public authority under this Constitution belongs to no religion or worldview. It
 
 ##### 17.3 Separation of Duties
 
-the one who acts cannot provide the independent check on that act. Chapter Six sets out the four-seat structure for materially binding acts.
+the one who acts cannot provide the independent check on that act. Chapter Six (Functional Independence and Separation of Duties) sets out the four-seat structure for materially binding acts.
 
 [Source](../../core_02.050_governance_incentive_application.md#173-separation-of-duties)
 
@@ -924,15 +1164,69 @@ one sentient may hold a seat with real power over others in only one public inst
 
 [Source](../../core_02.050_governance_incentive_application.md#178-one-public-primary-role)
 
+###### 17.8.1 What Is Not Limited
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.050_governance_incentive_application.md#1781-what-is-not-limited)
+
+###### 17.8.2 Never Together
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.050_governance_incentive_application.md#1782-never-together)
+
+###### 17.8.3 Exceptions
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.050_governance_incentive_application.md#1783-exceptions)
+
+###### 17.8.4 Taking a Second Role and Transition
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.050_governance_incentive_application.md#1784-taking-a-second-role-and-transition)
+
 ##### 17.9 Private Primary Roles
 
 in large private institutions, one sentient may not hold seats with real power in two rivals, in a firm and in whoever checks it, or in more than four such institutions at once, only one of them as an executive. Someone holding a public seat with real power may not hold such a seat in any large private institution, paid or unpaid. After leaving the public seat, they wait out the private seat cooling-off period of five years from the day they left before taking one. Owning shares, working, volunteering, and sitting on the boards of smaller institutions are not limited.
 
 [Source](../../core_02.050_governance_incentive_application.md#179-private-primary-roles)
 
+###### 17.9.1 Scope and What Is Not Limited
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.050_governance_incentive_application.md#1791-scope-and-what-is-not-limited)
+
+###### 17.9.2 The Rules
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.050_governance_incentive_application.md#1792-the-rules)
+
+###### 17.9.3 Rivals and Market Structure
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.050_governance_incentive_application.md#1793-rivals-and-market-structure)
+
+###### 17.9.4 Why This Limit Is Allowed
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.050_governance_incentive_application.md#1794-why-this-limit-is-allowed)
+
+###### 17.9.5 Taking a Seat and Transition
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_02.050_governance_incentive_application.md#1795-taking-a-seat-and-transition)
+
 #### 18. Systemic Evaluation Requirement
 
-this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](../../definitions/transparency_and_audit.md#defo11-auditability)).
+this principle is a pointer. Whole-system evaluation must look beyond immediate and local effects, but the operative system-certification factors, record duties, class-scaled depth, cadence, and certification consequences live in **Chapter Eight** and **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), not here. Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability)).
 
 [Source](../../core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement)
 
@@ -992,7 +1286,7 @@ no one gets to be the only sentient who can spot, check, or challenge when gover
 
 ###### 19.3.1 Capture Escalation Triggers
 
-spotting capture is not treating it as ordinary operations. Once it shows up, it is an escalation trigger — prove it under Chapter Three, including its subcore, and if the system cannot fix it in place, send it to the correction and standing homes named below.
+spotting capture is not treating it as ordinary operations. Once it shows up, it is an escalation trigger — prove it under Chapter Three (Foundational Definitions), including its subcore, and if the system cannot fix it in place, send it to the correction and standing homes named below.
 
 [Source](../../core_02.050_governance_incentive_application.md#1931-capture-escalation-triggers)
 
@@ -1128,7 +1422,7 @@ a word in this Constitution has to mean something you can check, nobody can win 
 
 #### 6. Compass and Definition Map
 
-Chapter Three is sorted by the two aims and the four Tetrad legs. The first table lists the apex files, one for each aim and leg; the second lists the topic files, where the definitions themselves live; and the alphabetical directory lists every definition by name.
+Chapter Three (Foundational Definitions) is sorted by the two aims and the four Tetrad legs. The first table lists the apex files, one for each aim and leg; the second lists the topic files, where the definitions themselves live; and the alphabetical directory lists every definition by name.
 
 [Source](../../core_03.000_definitions_home.md#6-compass-and-definition-map)
 
@@ -1216,7 +1510,7 @@ Source file: [`core_04.000_rights_part_a.md`](../../core_04.000_rights_part_a.md
 
 #### 1. Purpose, Role, and Scope
 
-Chapter Four states the basic Rights Floors no sentient may be pushed below. Those Rights Floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake). Other chapters help implement, measure, certify, and enforce those Rights Floors, but they do not get to shrink them.
+Chapter Four (Foundational Rights) states the basic Rights Floors no sentient may be pushed below. Those Rights Floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake). Other chapters help implement, measure, certify, and enforce those Rights Floors, but they do not get to shrink them.
 
 [Source](../../core_04.000_rights_part_a.md#1-purpose-role-and-scope)
 
@@ -1252,7 +1546,7 @@ Chapter Four states the basic Rights Floors no sentient may be pushed below. Tho
 
 ##### 2.2 Owner Non-Relocation
 
-Chapter Four states what sentients are entitled to at the Rights-Floor level. Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters — this chapter may point there but must not restate them. Which chapter owns what: see the [Chapter One — constitutional owner register](../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights). Rules that keep duties from being moved to the wrong place: [Authority Stack and Internal Hierarchy](../../definitions/corpus_and_authority.md#owner-non-relocation).
+Chapter Four (Foundational Rights) states what sentients are entitled to at the Rights-Floor level. Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters — this chapter may point there but must not restate them. Which chapter owns what: see the [Chapter One (Constitutional Map) — constitutional owner register](../../core_01.000_constitutional_map.md#6-principles-definitions-and-rights). Rules that keep duties from being moved to the wrong place: [Authority Stack and Internal Hierarchy](../../z_subcore_definitions/corpus_and_authority.md#owner-non-relocation).
 
 [Source](../../core_04.000_rights_part_a.md#22-owner-non-relocation)
 
@@ -1276,7 +1570,7 @@ a verified violation can lead to a lock that closes a specific gated pathway tie
 
 ##### Article I-A: Environmental Preconditions and Ecological Integrity
 
-the planet's life-support systems must be protected as a matter of their own survival, not only because sentients need them. Animals get a basic cruelty and welfare floor. Creatures that show strong communication or cognition get stronger habitat and health protections. And when it is unclear whether something counts as sentient, it gets the benefit of the doubt — full Chapter Four protection while the question is fairly resolved.
+the planet's life-support systems must be protected as a matter of their own survival, not only because sentients need them. Animals get a basic cruelty and welfare floor. Creatures that show strong communication or cognition get stronger habitat and health protections. And when it is unclear whether something counts as sentient, it gets the benefit of the doubt — full Chapter Four (Foundational Rights) protection while the question is fairly resolved.
 
 [Source](../../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity)
 
@@ -1432,7 +1726,7 @@ systems must keep an honest, up-to-date picture of what they rely on, who relies
 
 ##### Article V-B: Cross-System Fairness and Sustainability
 
-systems that lean heavily on shared foundations must put enough back to keep them running, in real and traceable resources, not gestures. Shared money and capacity should be split with attention to who is truly dependent, who has real alternatives, environmental burden, and whether use can last, not mainly to whoever wins in the short run. [System Alignment Certification](../../definitions/system_certification.md#defc-s81-system-alignment-certification) is where this is checked: certification compares what a system takes from shared infrastructure with what it gives back, using the maps and flow records that **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) requires. Where arrangements concentrate wealth, power, control, or opportunity in ways that harm others, Chapter Two non-concentration rules add further scrutiny on top.
+systems that lean heavily on shared foundations must put enough back to keep them running, in real and traceable resources, not gestures. Shared money and capacity should be split with attention to who is truly dependent, who has real alternatives, environmental burden, and whether use can last, not mainly to whoever wins in the short run. [System Alignment Certification](../../z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) is where this is checked: certification compares what a system takes from shared infrastructure with what it gives back, using the maps and flow records that **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) requires. Where arrangements concentrate wealth, power, control, or opportunity in ways that harm others, Chapter Two (Values and Principles) non-concentration rules add further scrutiny on top.
 
 [Source](../../core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability)
 
@@ -1894,7 +2188,7 @@ when something goes wrong, a system must notice it, stop the damage from spreadi
 
 #### Article XVIII: Audit, Transparency, and Independent Verification
 
-when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](../../definitions/system_certification.md#defc-s81-system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence. Institutions and systems may be inspected at their workplaces, but never in anyone's home.
+when a system has a real effect on your life, you have the right to see enough of what it does for an outsider to check it. More than one independent reviewer must be able to look for problems and get them fixed. An audit cannot be a rubber stamp, a private club, or a maze of cost and delay that keeps challenges out. Checking systems is part of oversight. [System Alignment Certification](../../z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) is one large, high-stakes kind of audit, but it is not the only one. Records must be kept and handed over, required disclosures made, and testimony given where the law requires it, always with the protections of the right of silence. Institutions and systems may be inspected at their workplaces, but never in anyone's home.
 
 [Source](../../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)
 
@@ -2286,7 +2580,7 @@ this is how gated pathways close. Only a **verified violation finding** — neve
 
 ##### Article XXVIII-G: Voting and Special Locks
 
-some locks carry extra rules on top of [Article XXVIII-F](../../core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks exist for constitutional integrity and high-trust roles over others — where leaving a lock discretionary or letting apology, repayment, or indispensability lift it would invite capture or repeat harm. Only the closed list of ten special locks in **Chapter Twelve** carries those mandatory rules.
+some locks carry extra rules on top of [Article XXVIII-F](../../core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** (Anti-Constitutional Misconduct Designation) finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks exist for constitutional integrity and high-trust roles over others — where leaving a lock discretionary or letting apology, repayment, or indispensability lift it would invite capture or repeat harm. Only the closed list of ten special locks in **Chapter Twelve** (Violation Consequences) carries those mandatory rules.
 
 [Source](../../core_04.050_rights_part_f.md#article-xxviii-g-voting-and-special-locks)
 
@@ -2340,7 +2634,7 @@ killing or irreversibly terminating a sentient is never permitted as a penalty, 
 
 #### Article XXX: Timely Retrospective Review and Restorative Alignment
 
-**Article XXX** (*Timely Retrospective Review and Restorative Alignment*) is the conflict-resolution and review Rights Floor, and the companion to **Article XXIX** (*Justice After Verified Violation*). When sentients, systems, or institutions collide over constitutional Rights Floors, the answer is a fair, usable, contestable process — not indefinite delay or a permanent emergency. After emergencies or serious rights conflicts, systems must look back honestly, disclose what can be disclosed, resolve rights collisions on the Constitutional Collision Record, and keep restoration tied to real protection — on clocks that match what's at stake. [Timeliness](../../definitions/apex_timeliness_leg.md#timeliness-constitutional) binds each step: without it, the other duties hollow out while harm sits unresolved.
+**Article XXX** (*Timely Retrospective Review and Restorative Alignment*) is the conflict-resolution and review Rights Floor, and the companion to **Article XXIX** (*Justice After Verified Violation*). When sentients, systems, or institutions collide over constitutional Rights Floors, the answer is a fair, usable, contestable process — not indefinite delay or a permanent emergency. After emergencies or serious rights conflicts, systems must look back honestly, disclose what can be disclosed, resolve rights collisions on the Constitutional Collision Record, and keep restoration tied to real protection — on clocks that match what's at stake. [Timeliness](../../z_subcore_definitions/apex_timeliness_leg.md#timeliness-constitutional) binds each step: without it, the other duties hollow out while harm sits unresolved.
 
 [Source](../../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment)
 
@@ -2482,7 +2776,7 @@ owning property, funds, or systems never shields them when they are actually bei
 
 ## CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS
 
-Source file: [`core_05.000_charters.md`](../../core_05.000_charters.md) · 9/65 headings glossed
+Source file: [`core_05.000_charters.md`](../../core_05.000_charters.md) · 9/68 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -2498,7 +2792,7 @@ no one can tell whether a system or institution stayed within its limits unless 
 
 #### 3. When System and Institutional Charters Are Required
 
-before anyone can judge whether a system or institution stayed within its limits, the limits have to be written down where everyone can read them. A system that is material to others in any of the nine areas of [Domain-Specific Materiality](../../definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) needs a published System Charter. An institution publishes the one that fits the systems it runs. Class P is voluntary: a quilting circle that gives quilts to refugees is the pattern.
+before anyone can judge whether a system or institution stayed within its limits, the limits have to be written down where everyone can read them. A system that is material to others in any of the nine areas of [Domain-Specific Materiality](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) needs a published System Charter. An institution publishes the one that fits the systems it runs. Class P is voluntary: a quilting circle that gives quilts to refugees is the pattern.
 
 [Source](../../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)
 
@@ -2630,7 +2924,7 @@ a System Charter has to be specific enough to test. It says what the system is f
 
 #### 6. The Charter Role Map and Standing-Record Custody
 
-the System Charter or Institutional Charter is where the seats get names. It carries a published list of who may hold each seat for the acts it covers, so a party can't pick its own checker. The rules for what counts as a valid seat placement stay in Chapter Six. Keeping the Standing Records safe isn't a separate list: it's the same map.
+the System Charter or Institutional Charter is where the seats get names. It carries a published list of who may hold each seat for the acts it covers, so a party can't pick its own checker. The rules for what counts as a valid seat placement stay in Chapter Six (Functional Independence and Separation of Duties). Keeping the Standing Records safe isn't a separate list: it's the same map.
 
 [Source](../../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)
 
@@ -2850,6 +3144,24 @@ scope can change, but not quietly. A change to what the Chartered Party may do i
 
 [Source](../../core_05.000_charters.md#93-regular-review)
 
+###### 9.3.1 When a Review Runs
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_05.000_charters.md#931-when-a-review-runs)
+
+###### 9.3.2 What Every Review Checks
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_05.000_charters.md#932-what-every-review-checks)
+
+###### 9.3.3 Extra Checks for Institutional Charters and Formation Checks
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_05.000_charters.md#933-extra-checks-for-institutional-charters-and-formation-checks)
+
 ##### 9.4 Adding, Retiring, or Merging Systems
 
 *(no plain-terms gloss in source)*
@@ -2870,11 +3182,11 @@ scope can change, but not quietly. A change to what the Chartered Party may do i
 
 ## CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES
 
-Source file: [`core_06.000_functional_independence_separation_of_duties.md`](../../core_06.000_functional_independence_separation_of_duties.md) · 11/22 headings glossed
+Source file: [`core_06.000_functional_independence_separation_of_duties.md`](../../core_06.000_functional_independence_separation_of_duties.md) · 11/25 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
-before a constitutional process—or a stakeholder-level decision inside an already-authorized system, institution, or bounded decision domain—can be trusted, the jobs inside it must be separated. This requirement applies both to the [Constitutional Contract Layer](../../definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) and to [Stakeholder System Participation](../../definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). A sentient, office, AI system, stakeholder body, or representative seeking an outcome cannot also supply the supposedly independent check, control its official record, or decide the challenge to it.
+before a constitutional process—or a stakeholder-level decision inside an already-authorized system, institution, or bounded decision domain—can be trusted, the jobs inside it must be separated. This requirement applies both to the [Constitutional Contract Layer](../../z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) and to [Stakeholder System Participation](../../z_subcore_definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). A sentient, office, AI system, stakeholder body, or representative seeking an outcome cannot also supply the supposedly independent check, control its official record, or decide the challenge to it.
 
 [Source](../../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope)
 
@@ -2962,6 +3274,24 @@ small and informal groups do not need four large departments. They do need a rea
 
 [Source](../../core_06.000_functional_independence_separation_of_duties.md#73-seats-held-in-common)
 
+###### 7.3.1 Independence of the Group
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_06.000_functional_independence_separation_of_duties.md#731-independence-of-the-group)
+
+###### 7.3.2 Joining
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_06.000_functional_independence_separation_of_duties.md#732-joining)
+
+###### 7.3.3 Cost, Leaving, and Data
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_06.000_functional_independence_separation_of_duties.md#733-cost-leaving-and-data)
+
 ##### 7.4 Joint Professional Practice
 
 *(no plain-terms gloss in source)*
@@ -3000,7 +3330,7 @@ later chapters tell each process what to evaluate, record, decide, and remedy. T
 
 ## CHAPTER SEVEN: INDEPENDENT BODIES
 
-Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 22/50 headings glossed
+Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 22/61 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3037,6 +3367,24 @@ no one outside the body can direct it, and punishing it for an unwelcome result 
 members are drawn by lot from everyone who passes a published competency test, so no one who wants to steer the body can choose who sits on it.
 
 [Source](../../core_07.000_independent_bodies.md#33-appointment-by-sortition)
+
+###### 3.3.1 Entering the Pool
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#331-entering-the-pool)
+
+###### 3.3.2 Running the Draw
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#332-running-the-draw)
+
+###### 3.3.3 Once Drawn
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#333-once-drawn)
 
 ##### 3.4 Removal, Seats, and Dual Roles
 
@@ -3104,6 +3452,36 @@ whoever pays a body could steer it, so its funding floor is set by a published f
 
 [Source](../../core_07.000_independent_bodies.md#42-the-reserve)
 
+###### 4.2.1 How Much
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#421-how-much)
+
+###### 4.2.2 Building and Restoring the Reserve
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#422-building-and-restoring-the-reserve)
+
+###### 4.2.3 Keeping the Reserve Safe
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#423-keeping-the-reserve-safe)
+
+###### 4.2.4 What the Reserve May Pay For
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#424-what-the-reserve-may-pay-for)
+
+###### 4.2.5 Misuse and Withheld Contributions
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#425-misuse-and-withheld-contributions)
+
 ##### 4.3 Shortfalls
 
 *(no plain-terms gloss in source)*
@@ -3121,6 +3499,24 @@ every body publishes how much work it can carry. When an emergency or a sudden r
 every body says in public how much work it can carry, measured the same way each time, so that lent staff, surge money, or a handover start by rule when it is overwhelmed, not when someone decides it is.
 
 [Source](../../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds)
+
+###### 5.1.1 What It Publishes
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#511-what-it-publishes)
+
+###### 5.1.2 How Thresholds Are Set
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#512-how-thresholds-are-set)
+
+###### 5.1.3 What They Start
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#513-what-they-start)
 
 ##### 5.2 Starting and Ending a Surge
 
@@ -3400,11 +3796,11 @@ Source file: [`core_10.000_standing_assessment.md`](../../core_10.000_standing_a
 
 ## CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES
 
-Source file: [`core_11.000_contribution_consequences.md`](../../core_11.000_contribution_consequences.md) · 5/6 headings glossed
+Source file: [`core_11.000_contribution_consequences.md`](../../core_11.000_contribution_consequences.md) · 6/15 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
-this chapter asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway.
+this chapter asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway. It also says what good work brings: pay, a share of lasting gains, training, and help to start.
 
 [Source](../../core_11.000_contribution_consequences.md#1-purpose-role-and-scope)
 
@@ -3422,7 +3818,7 @@ this section asks what verified contribution may do. It may support recognition 
 
 ##### 3.1 Recency and Currentness
 
-how much does an older verified contribution still say about present competence and reliability? The system answers that automatically for Question 3 readiness. No one has to re-weigh ordinary contributions by hand. Manual review starts only when a contribution is contested. Recency does not rewrite Chapter Ten measurement, and time alone does not settle an unresolved violation.
+how much does an older verified contribution still say about present competence and reliability? The system answers that automatically for Question 3 readiness. No one has to re-weigh ordinary contributions by hand. Manual review starts only when a contribution is contested. Recency does not rewrite Chapter Ten (Standing Assessment) measurement, and time alone does not settle an unresolved violation.
 
 [Source](../../core_11.000_contribution_consequences.md#31-recency-and-currentness)
 
@@ -3431,6 +3827,60 @@ how much does an older verified contribution still say about present competence 
 a competency bar is the published standard for a gated pathway. Competency clearance is the standing-effect result that says verified readiness meets that bar. Once clearance is in force and the gated pathway is open, it stays open by default. Some roles need periodic retesting; technical forums decide which ones. A real change in role-relevant capacity — for example after a stroke or a mental-health condition that impairs needed judgment — can trigger reassessment. Clearance never opens a gated pathway that a standing lock still blocks.
 
 [Source](../../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)
+
+###### 3.2.1 What a Bar May Ask
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#321-what-a-bar-may-ask)
+
+###### 3.2.2 Roles That Could Do Lasting Harm
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#322-roles-that-could-do-lasting-harm)
+
+###### 3.2.3 How Clearance Lasts and Reads
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#323-how-clearance-lasts-and-reads)
+
+#### 4. What Contribution Brings
+
+good work should make a real difference to the sentient who did it: fair pay, a share of what it saves, training, help to start, and proof they can carry anywhere. What no one ever has to earn is food, a home, treatment, schooling, a vote, or a fair hearing.
+
+[Source](../../core_11.000_contribution_consequences.md#4-what-contribution-brings)
+
+##### 4.1 Which Work Brings Benefits
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#41-which-work-brings-benefits)
+
+##### 4.2 The Benefits
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#42-the-benefits)
+
+##### 4.3 A Share of a Lasting Gain
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#43-a-share-of-a-lasting-gain)
+
+##### 4.4 What Contribution Never Brings
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#44-what-contribution-never-brings)
+
+##### 4.5 Openness and Challenge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#45-openness-and-challenge)
 
 ## CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS
 
@@ -3450,7 +3900,7 @@ when harm is verified, the first job is to repair it and stop it happening again
 
 #### 3. Violation, Correction, and Prevention
 
-Something bad happened. How do we create a durable fix? This section answers in order — **remedy and correction**, then **prevention** locks, then **voluntary public accountability expression** where a restorative pathway uses it, and finally the **remedy-parity** rule that keeps the cheap half of this section from outrunning the expensive half. Once Chapter Ten has verified a violation, remedy and correction come from that Standing Record alone — fix what was broken, and change what caused it — then prevention locks hold sensitive gated pathways closed until those conditions are met. Public acknowledgment or apology, if used, is supplementary and never substitutes for repair or locks. Past contribution does not soften the duty, cancel a lock, or substitute for verified repair. Forums supervise implementation and challenge; they do not invent a different consequence from the verified Standing Record.
+Something bad happened. How do we create a durable fix? This section answers in order — **remedy and correction**, then **prevention** locks, then **voluntary public accountability expression** where a restorative pathway uses it, and finally the **remedy-parity** rule that keeps the cheap half of this section from outrunning the expensive half. Once Chapter Ten (Standing Assessment) has verified a violation, remedy and correction come from that Standing Record alone — fix what was broken, and change what caused it — then prevention locks hold sensitive gated pathways closed until those conditions are met. Public acknowledgment or apology, if used, is supplementary and never substitutes for repair or locks. Past contribution does not soften the duty, cancel a lock, or substitute for verified repair. Forums supervise implementation and challenge; they do not invent a different consequence from the verified Standing Record.
 
 [Source](../../core_12.000_violation_consequences.md#3-violation-correction-and-prevention)
 
@@ -3558,7 +4008,7 @@ a widening gap between locks issued and remedies delivered is a warning sign, no
 
 #### 4. Lock Design and Enforcement
 
-once a lock is needed under [§3.2 Prevention — General Standing Locks](../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks), this section says how to design and enforce it—how to specify the lock, calibrate it, keep it visible and reviewable, which special locks are mandatory, and which special violation rules change scope or process. It does not reopen Chapter Ten measurement, and it does not let contribution offset a lock.
+once a lock is needed under [§3.2 Prevention — General Standing Locks](../../core_12.000_violation_consequences.md#32-prevention--general-standing-locks), this section says how to design and enforce it—how to specify the lock, calibrate it, keep it visible and reviewable, which special locks are mandatory, and which special violation rules change scope or process. It does not reopen Chapter Ten (Standing Assessment) measurement, and it does not let contribution offset a lock.
 
 [Source](../../core_12.000_violation_consequences.md#4-lock-design-and-enforcement)
 
@@ -3756,7 +4206,7 @@ a hold is what a forum may do on specific verified facts while the full facts ar
 
 ## CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT
 
-Source file: [`core_13.000_final_effect_restoration_enforcement.md`](../../core_13.000_final_effect_restoration_enforcement.md) · 12/18 headings glossed
+Source file: [`core_13.000_final_effect_restoration_enforcement.md`](../../core_13.000_final_effect_restoration_enforcement.md) · 12/31 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3782,6 +4232,24 @@ this chapter says what standing is not. This subsection stops anyone from buildi
 
 [Source](../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)
 
+###### 3.1.1 Who May Ask and What They Learn
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#311-who-may-ask-and-what-they-learn)
+
+###### 3.1.2 What No One May Do
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#312-what-no-one-may-do)
+
+###### 3.1.3 Exceptions and Public Display
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#313-exceptions-and-public-display)
+
 ##### 3.2 Plain Statement of Effect and Burden
 
 no one should learn what a standing effect does to them from its consequences. The integration record must tell the subject, in plain language, exactly which gated pathways are affected, what they must do, how long it lasts, and where to contest it — and the adopter must measure whether sentients are experiencing standing as a score, because the rule that it is not one is worthless if that is how it lands.
@@ -3794,11 +4262,47 @@ a verified violation at slot 5 or higher is published as a notice about the even
 
 [Source](../../core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings)
 
+###### 3.3.1 What Is Published and When
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#331-what-is-published-and-when)
+
+###### 3.3.2 Who Is Protected
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#332-who-is-protected)
+
+###### 3.3.3 Limits on Use and Accuracy
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#333-limits-on-use-and-accuracy)
+
 ##### 3.4 Gatekeeper Checks Across Adopters and Levels of Trust
 
 a gatekeeper at one adopter may send the same narrow question to another adopter's record custodian that it could send at home, and gets an answer as far as the answering adopter trusts the asker. The level of trust changes who may ask and what kind of answer is given. It never changes how much of a Standing Record is disclosed. Each adopter decides the level of trust it extends for itself, and the adopter on the other side cannot contest that decision. Each adopter keeps its own Standing Records and its own keys, and the door stays open for adopters to merge later.
 
 [Source](../../core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)
+
+###### 3.4.1 The Question and the Levels of Trust
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#341-the-question-and-the-levels-of-trust)
+
+###### 3.4.2 How a Level of Trust Is Set
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#342-how-a-level-of-trust-is-set)
+
+###### 3.4.3 Keys and Escape
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#343-keys-and-escape)
 
 #### 4. Restoration and Reassessment
 
@@ -3811,6 +4315,30 @@ a lock that is not permanent must have a real way back. Restoration is not autom
 reassessment asks whether the repair was really delivered and the risk really went down. Restoration can be partial, and it is not forgiveness or erasure of the violation record.
 
 [Source](../../core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes)
+
+###### 4.1.1 Delivery
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#411-delivery)
+
+###### 4.1.2 Risk and Readiness
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#412-risk-and-readiness)
+
+###### 4.1.3 Continued Restriction and Renewed Access
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#413-continued-restriction-and-renewed-access)
+
+###### 4.1.4 Scope of Restoration and Recurrence-Persistence Locks
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_13.000_final_effect_restoration_enforcement.md#414-scope-of-restoration-and-recurrence-persistence-locks)
 
 ##### 4.2 Permanent Locks
 
@@ -3866,7 +4394,7 @@ Source file: [`core_14.000_misconduct_designation.md`](../../core_14.000_miscond
 
 #### 1. Purpose, Role, and Scope
 
-this chapter is the last and narrowest gate in the standing pipeline. It opens only for a violation that Chapter Ten has already placed in Violation Axis slot 7, 8, or 9, and it asks one more question: did the same conduct also capture or hollow out constitutional duties at scale? It never re-finds the facts and never changes the slot. Because anti-constitutional misconduct is a heightened risk to sentients, a final anti-constitutional-misconduct designation brings extra steps, and they are add-ons to the ordinary violation process, not changes to it.
+this chapter is the last and narrowest gate in the standing pipeline. It opens only for a violation that Chapter Ten (Standing Assessment) has already placed in Violation Axis slot 7, 8, or 9, and it asks one more question: did the same conduct also capture or hollow out constitutional duties at scale? It never re-finds the facts and never changes the slot. Because anti-constitutional misconduct is a heightened risk to sentients, a final anti-constitutional-misconduct designation brings extra steps, and they are add-ons to the ordinary violation process, not changes to it.
 
 [Source](../../core_14.000_misconduct_designation.md#1-purpose-role-and-scope)
 
@@ -3878,7 +4406,7 @@ some of the gravest harm is not to one sentient but to the protections everyone 
 
 #### 3. How Designation Decisions Work — Continuity and Tetrad-Capture Frame
 
-this chapter looks for one thing, tetrad capture, and only in a violation that Chapter Ten has already placed in slot 7, 8, or 9. The facts and the slot stay as they were found, only this chapter can decide whether a final ACMD attaches, and the order of work is in section 4.
+this chapter looks for one thing, tetrad capture, and only in a violation that Chapter Ten (Standing Assessment) has already placed in slot 7, 8, or 9. The facts and the slot stay as they were found, only this chapter can decide whether a final ACMD attaches, and the order of work is in section 4.
 
 [Source](../../core_14.000_misconduct_designation.md#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame)
 
@@ -3896,13 +4424,13 @@ this chapter looks for one thing, tetrad capture, and only in a violation that C
 
 #### 4. Decision Sequence
 
-this chapter works in one sequence. First confirm the verified Standing Record from Chapter Ten and the Chapter Ten impact slot, then define the incident, apply the anti-constitutional-misconduct designation criteria, and apply process safeguards. The named patterns later in the chapter are applications of that sequence, not separate routes around it.
+this chapter works in one sequence. First confirm the verified Standing Record from Chapter Ten (Standing Assessment) and the Chapter Ten (Standing Assessment) impact slot, then define the incident, apply the anti-constitutional-misconduct designation criteria, and apply process safeguards. The named patterns later in the chapter are applications of that sequence, not separate routes around it.
 
 [Source](../../core_14.000_misconduct_designation.md#4-decision-sequence)
 
 #### 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale
 
-evaluators first accept the Chapter Ten impact slot, then build one coherent picture of what happened: one episode, one sustained campaign, or another unified incident. They use six checks—intent, records, rollback, real-world blockage, forcible takeover, and practical nullification of remedies—to decide whether the anti-constitutional designation applies. A genuine drafting mistake that is fixed promptly may defeat designation in some change or record cases, but it does not excuse a real coup path. When only the rollback or real-world-blockage check is met, honest failure is not enough: the Standing Record must also show purpose, knowledge, reckless disregard, or a refusal to correct when correction was possible. Dissent, protest, journalism, and whistleblowing are not anti-constitutional misconduct. They may not split one scheme to game the anti-constitutional-misconduct designation.
+evaluators first accept the Chapter Ten (Standing Assessment) impact slot, then build one coherent picture of what happened: one episode, one sustained campaign, or another unified incident. They use six checks—intent, records, rollback, real-world blockage, forcible takeover, and practical nullification of remedies—to decide whether the anti-constitutional designation applies. A genuine drafting mistake that is fixed promptly may defeat designation in some change or record cases, but it does not excuse a real coup path. When only the rollback or real-world-blockage check is met, honest failure is not enough: the Standing Record must also show purpose, knowledge, reckless disregard, or a refusal to correct when correction was possible. Dissent, protest, journalism, and whistleblowing are not anti-constitutional misconduct. They may not split one scheme to game the anti-constitutional-misconduct designation.
 
 [Source](../../core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale)
 
@@ -3938,7 +4466,7 @@ evaluators first accept the Chapter Ten impact slot, then build one coherent pic
 
 #### 6. Violation Axis Slot 7–9 Anti-Constitutional Designation
 
-Chapter Ten has already scored how serious the harm is. This section only asks a further question: did the same incident also attack the Constitution’s validity, day-to-day operation, Rights Floors, or the Tetrad badly enough to count as anti-constitutional misconduct?
+Chapter Ten (Standing Assessment) has already scored how serious the harm is. This section only asks a further question: did the same incident also attack the Constitution’s validity, day-to-day operation, Rights Floors, or the Tetrad badly enough to count as anti-constitutional misconduct?
 
 [Source](../../core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation)
 
@@ -3956,7 +4484,7 @@ a final anti-constitutional misconduct finding must not end with a label, a pris
 
 ##### 7.2 Prevention — Anti-Constitutional Locks
 
-after final anti-constitutional-misconduct designation, the Anti-Constitutional Trust Lock in Chapter Twelve §4.5 Special Locks closes capture-linked gated pathways, and imprisonment applies when liberty restriction is necessary to stop further constitutional harm — especially for insurgency-like actors who refuse rehabilitation or keep repeating the conduct. This section does not rewrite the Trust Lock; it requires the Chapter Twelve lock format and states the ACM imprisonment specialization.
+after final anti-constitutional-misconduct designation, the Anti-Constitutional Trust Lock in Chapter Twelve §4.5 Special Locks closes capture-linked gated pathways, and imprisonment applies when liberty restriction is necessary to stop further constitutional harm — especially for insurgency-like actors who refuse rehabilitation or keep repeating the conduct. This section does not rewrite the Trust Lock; it requires the Chapter Twelve (Violation Consequences) lock format and states the ACM imprisonment specialization.
 
 [Source](../../core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks)
 
@@ -3972,7 +4500,7 @@ Source file: [`core_15.000_forum.md`](../../core_15.000_forum.md) · 6/34 headin
 
 #### 1. Purpose, Role, and Scope
 
-this section assigns constitutional **participation** and **oversight** through forum families that **supervise** two tracks — **System Alignment Certification** (Chapter Eight certification and review) and the **standing pipeline** (Chapters Ten–Fourteen disputes and record effects) — then states accountability requirements for published threshold placement. Ordinary disputes inside already-authorized systems use the published Stakeholder System Participation challenge path first; this chapter takes over when that path is still contested, missing, captured, or cannot grant relief. Detailed hearing rules live elsewhere and may not quietly shrink what this chapter guarantees.
+this section assigns constitutional **participation** and **oversight** through forum families that **supervise** two tracks — **System Alignment Certification** (Chapter Eight (System Alignment Certification) certification and review) and the **standing pipeline** (Chapters Ten–Fourteen disputes and record effects) — then states accountability requirements for published threshold placement. Ordinary disputes inside already-authorized systems use the published Stakeholder System Participation challenge path first; this chapter takes over when that path is still contested, missing, captured, or cannot grant relief. Detailed hearing rules live elsewhere and may not quietly shrink what this chapter guarantees.
 
 [Source](../../core_15.000_forum.md#1-purpose-role-and-scope)
 
@@ -4170,11 +4698,11 @@ when many **affected** **parties** share the same underlying harm pattern, forum
 
 ## CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT
 
-Source file: [`core_16.000_forum_families_escalation_timeliness_support.md`](../../core_16.000_forum_families_escalation_timeliness_support.md) · 9/48 headings glossed
+Source file: [`core_16.000_forum_families_escalation_timeliness_support.md`](../../core_16.000_forum_families_escalation_timeliness_support.md) · 9/51 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
-Chapter Fifteen says how a dispute is supervised, placed, opened, and moved. This chapter says who the forums are, how a matter climbs from one forum to another, how fast it must be resolved, and what support the forums get.
+Chapter Fifteen (Standards, Routing, and Forum Cases) says how a dispute is supervised, placed, opened, and moved. This chapter says who the forums are, how a matter climbs from one forum to another, how fast it must be resolved, and what support the forums get.
 
 [Source](../../core_16.000_forum_families_escalation_timeliness_support.md#1-purpose-role-and-scope)
 
@@ -4412,6 +4940,24 @@ when a body misses its window, the matter moves along a chain of backups, publis
 
 [Source](../../core_16.000_forum_families_escalation_timeliness_support.md#73-starting-and-ending-a-capacity-emergency)
 
+###### 7.3.1 What Starts It
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_16.000_forum_families_escalation_timeliness_support.md#731-what-starts-it)
+
+###### 7.3.2 What Ends It
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_16.000_forum_families_escalation_timeliness_support.md#732-what-ends-it)
+
+###### 7.3.3 What Keeps It Honest
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_16.000_forum_families_escalation_timeliness_support.md#733-what-keeps-it-honest)
+
 ##### 7.4 Emergency Panels
 
 *(no plain-terms gloss in source)*
@@ -4456,7 +5002,7 @@ forums need help before a case exists, while deciding, and after — inspectors 
 
 ## CHAPTER SEVENTEEN: ASSEMBLIES
 
-Source file: [`core_17.000_assemblies.md`](../../core_17.000_assemblies.md) · 12/28 headings glossed
+Source file: [`core_17.000_assemblies.md`](../../core_17.000_assemblies.md) · 12/38 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4536,11 +5082,53 @@ an emergency must be one of the named types, and each type unlocks only its own 
 
 [Source](../../core_17.000_assemblies.md#85-emergency-production-orders)
 
+###### 8.5.1 When an Order May Issue
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#851-when-an-order-may-issue)
+
+###### 8.5.2 What an Order May Do
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#852-what-an-order-may-do)
+
+###### 8.5.3 Fair Terms for the Maker
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#853-fair-terms-for-the-maker)
+
+###### 8.5.4 Limits on Every Order
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#854-limits-on-every-order)
+
 ##### 8.6 Unlocking Reserve Funding
 
 *(no plain-terms gloss in source)*
 
 [Source](../../core_17.000_assemblies.md#86-unlocking-reserve-funding)
+
+###### 8.6.1 Building the Reserve
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#861-building-the-reserve)
+
+###### 8.6.2 Unlocking It
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#862-unlocking-it)
+
+###### 8.6.3 Spending It and When It Runs Out
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#863-spending-it-and-when-it-runs-out)
 
 ##### 8.7 What Is Never Allowed
 
@@ -4620,9 +5208,27 @@ each assembly tracks over time whether it does what this Constitution requires o
 
 [Source](../../core_17.000_assemblies.md#12-statistical-process-control-in-assemblies)
 
+##### 12.1 Processes It Watches
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#121-processes-it-watches)
+
+##### 12.2 Security Incidents
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#122-security-incidents)
+
+##### 12.3 Learning from Patterns
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#123-learning-from-patterns)
+
 ## CHAPTER EIGHTEEN: ENFORCEMENT
 
-Source file: [`core_18.000_enforcement.md`](../../core_18.000_enforcement.md) · 9/13 headings glossed
+Source file: [`core_18.000_enforcement.md`](../../core_18.000_enforcement.md) · 9/22 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4678,6 +5284,18 @@ you cannot escape a binding order by refusing, stalling, going broke, moving, or
 
 [Source](../../core_18.000_enforcement.md#6-refusal-stalling-and-evasion)
 
+##### 6.1 Refusal and Stalling
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_enforcement.md#61-refusal-and-stalling)
+
+##### 6.2 Evasion and Capacity
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_enforcement.md#62-evasion-and-capacity)
+
 #### 7. Delivered as Found, and No Further
 
 a binding order is carried out exactly as decided. Carrying it out harder, wider, or longer than decided is itself a wrong that can be challenged and repaired.
@@ -4690,15 +5308,57 @@ freezing or seizing money or property, anything that could turn violent, domesti
 
 [Source](../../core_18.000_enforcement.md#8-routing-to-special-enforcement)
 
+##### 8.1 What Special Enforcement Covers
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_enforcement.md#81-what-special-enforcement-covers)
+
+##### 8.2 Routing
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_enforcement.md#82-routing)
+
+##### 8.3 Special-Enforcement Rules
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_enforcement.md#83-special-enforcement-rules)
+
 #### 9. Statistical Process Control in Enforcement
 
 every body that carries out binding orders tracks over time how quickly and how safely it does so. Special enforcement adds rules of its own.
 
 [Source](../../core_18.000_enforcement.md#9-statistical-process-control-in-enforcement)
 
+##### 9.1 Processes It Watches
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_enforcement.md#91-processes-it-watches)
+
+##### 9.2 Special Enforcement and Protection Services
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_enforcement.md#92-special-enforcement-and-protection-services)
+
+##### 9.3 Security Incidents
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_enforcement.md#93-security-incidents)
+
+##### 9.4 Learning from Patterns
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_18.000_enforcement.md#94-learning-from-patterns)
+
 ## CHAPTER NINETEEN: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP
 
-Source file: [`core_19.000_governance.md`](../../core_19.000_governance.md) · 16/33 headings glossed
+Source file: [`core_19.000_governance.md`](../../core_19.000_governance.md) · 16/40 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4892,6 +5552,48 @@ a public function never stops because the body that holds it cannot do its work.
 
 [Source](../../core_19.000_governance.md#8-continuity-of-public-functions-and-handover)
 
+##### 8.1 Funding Cycle
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_governance.md#81-funding-cycle)
+
+##### 8.2 When a Handover Happens
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_governance.md#82-when-a-handover-happens)
+
+##### 8.3 Before Anything Goes Wrong
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_governance.md#83-before-anything-goes-wrong)
+
+##### 8.4 Starting a Handover
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_governance.md#84-starting-a-handover)
+
+##### 8.5 During a Handover
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_governance.md#85-during-a-handover)
+
+##### 8.6 After a Handover
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_governance.md#86-after-a-handover)
+
+##### 8.7 What This Section Does Not Change
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_19.000_governance.md#87-what-this-section-does-not-change)
+
 ## CHAPTER TWENTY: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY
 
 Source file: [`core_20.000_non_regression.md`](../../core_20.000_non_regression.md) · 7/8 headings glossed
@@ -4910,13 +5612,13 @@ a protection that can be quietly removed is not a protection. This chapter exist
 
 #### 3. Non-Regression Floor
 
-weakening **Safety (Constitutional Constraint)**, **Truth (Constitutional Constraint)**, **Epistemic Integrity**, **Dignity and Equal Moral Standing**, **Meaningful Agency**, or other Chapter Four protections — including by tightening definitions, raising impossible proof bars, or carving emergencies so they eat the rule — counts as invalid even if the words "amendment" or "interpretation" are on the label. Where a change helps one group and costs another, the minority is favored by default, and no group may be pushed below the minimum.
+weakening **Safety (Constitutional Constraint)**, **Truth (Constitutional Constraint)**, **Epistemic Integrity**, **Dignity and Equal Moral Standing**, **Meaningful Agency**, or other Chapter Four (Foundational Rights) protections — including by tightening definitions, raising impossible proof bars, or carving emergencies so they eat the rule — counts as invalid even if the words "amendment" or "interpretation" are on the label. Where a change helps one group and costs another, the minority is favored by default, and no group may be pushed below the minimum.
 
 [Source](../../core_20.000_non_regression.md#3-non-regression-floor)
 
 #### 4. Substantive Test 1 — Substantive Non-Regression Validity
 
-Substantive Test 1 is the checklist — if a proposal would gut Chapter Two constraints, Subcores 3-A to 3-C integrity, Chapter Four Rights Floors, or Chapter Nineteen legitimacy, it fails, including when the damage is done through procedure, evidence rules, or re-tagging rather than a single blunt deletion. The Constitutional Forum decides whether a proposal fails it, in public, with reasons, after everyone has had time to respond. A change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening. Replacing an office or body is not a weakening if the protection it served stays at least as strong.
+Substantive Test 1 is the checklist — if a proposal would gut Chapter Two (Values and Principles) constraints, Subcores 3-A to 3-C integrity, Chapter Four Rights Floors, or Chapter Nineteen (Governance and Legitimacy) legitimacy, it fails, including when the damage is done through procedure, evidence rules, or re-tagging rather than a single blunt deletion. The Constitutional Forum decides whether a proposal fails it, in public, with reasons, after everyone has had time to respond. A change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening. Replacing an office or body is not a weakening if the protection it served stays at least as strong.
 
 [Source](../../core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)
 
@@ -4940,7 +5642,7 @@ this chapter does not sort offenses, score standing, or set sanctions; those bel
 
 ## CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY
 
-Source file: [`core_21.000_amendment_ratification.md`](../../core_21.000_amendment_ratification.md) · 23/34 headings glossed
+Source file: [`core_21.000_amendment_ratification.md`](../../core_21.000_amendment_ratification.md) · 23/36 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -5056,6 +5758,18 @@ certain topics automatically deserve the harder review path — rights, foundati
 
 [Source](../../core_21.000_amendment_ratification.md#9-review-triggers)
 
+##### 9.1 Rights, Interpretation, and Standing
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_21.000_amendment_ratification.md#91-rights-interpretation-and-standing)
+
+##### 9.2 Emergency and Cross-Jurisdiction Powers
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_21.000_amendment_ratification.md#92-emergency-and-cross-jurisdiction-powers)
+
 #### 10. Provisional Effect Rule
 
 high-stakes amendments must not freeze into irreversible facts on the ground before review windows and real contest routes have run — narrow, short emergency carve-outs are allowed only to stop imminent harm and should unwind when the danger passes.
@@ -5158,7 +5872,7 @@ this Constitution must be able to grow, and it must sit alongside other law with
 
 #### 3. Additive Expansion Permitted
 
-forward is fine — new rights, stronger safeguards, and broader inclusion are welcome when they genuinely increase protection and stay consistent with the rest of this **Constitution**; the guardrail is Chapter Twenty, not a ban on improvement.
+forward is fine — new rights, stronger safeguards, and broader inclusion are welcome when they genuinely increase protection and stay consistent with the rest of this **Constitution**; the guardrail is Chapter Twenty (Non-Regression), not a ban on improvement.
 
 [Source](../../core_22.000_expansion_supremacy.md#3-additive-expansion-permitted)
 
@@ -5176,7 +5890,7 @@ For adopters, this Constitution and its definitions take precedence over ordinar
 
 ##### 5.1 Internal Hierarchy for Adopters
 
-the binding corpus and its definitions control how compliance is read for adopters, alongside adopted implementation in its lane — but nothing in that stack can be used to walk back Chapter Twenty floors or Chapter Three supremacy rules.
+the binding corpus and its definitions control how compliance is read for adopters, alongside adopted implementation in its lane — but nothing in that stack can be used to walk back Chapter Twenty (Non-Regression) floors or Chapter Three (Foundational Definitions) supremacy rules.
 
 [Source](../../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters)
 
@@ -5212,7 +5926,7 @@ if an outside process cannot deliver timely, real protection, the constitution's
 
 #### 7. Relation to Applicable External Law
 
-this Constitution is not a secret override of city, national, or international law. Publishing it, reading it, or using it as a guide does not make it supreme. A body can bind itself only by adopting through Chapter Twenty-One, and only as far as that body already has lawful authority to bind itself. If you use it inside someone else’s legal order, the processes here have to be runnable without violating that order — and you may not use “the other law is weaker” or “the other law forbids this” as a way to hollow out floors this Constitution still requires.
+this Constitution is not a secret override of city, national, or international law. Publishing it, reading it, or using it as a guide does not make it supreme. A body can bind itself only by adopting through Chapter Twenty-One (Amendment and Ratification), and only as far as that body already has lawful authority to bind itself. If you use it inside someone else’s legal order, the processes here have to be runnable without violating that order — and you may not use “the other law is weaker” or “the other law forbids this” as a way to hollow out floors this Constitution still requires.
 
 [Source](../../core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law)
 
@@ -5234,7 +5948,7 @@ Source file: [`core_23.000_incorporation.md`](../../core_23.000_incorporation.md
 
 #### 1. Purpose, Role, and Scope
 
-this section names the bridge: which implementation files can bind, how adoption makes them operative, and which exact edition and custody trail count. Later edits do not silently rewrite what was adopted; a newer draft changes obligations only once it passes amendment under Chapter Twenty-One and takes effect in the adopter's adoption chain. Pointing here, or to an incorporated file, invokes only the obligations inside the recorded adoption scope.
+this section names the bridge: which implementation files can bind, how adoption makes them operative, and which exact edition and custody trail count. Later edits do not silently rewrite what was adopted; a newer draft changes obligations only once it passes amendment under Chapter Twenty-One (Amendment and Ratification) and takes effect in the adopter's adoption chain. Pointing here, or to an incorporated file, invokes only the obligations inside the recorded adoption scope.
 
 [Source](../../core_23.000_incorporation.md#1-purpose-role-and-scope)
 
@@ -5276,7 +5990,7 @@ treat designated **implementation text** files like versioned law libraries — 
 
 #### 4. Safeguards
 
-quietly swapping in a newer draft — or relabeling a real change as “just a clarification” — does not change what was adopted. Later revisions stay process-layer notes until they pass amendment under Chapter Twenty-One and take effect in the adopter's adoption chain.
+quietly swapping in a newer draft — or relabeling a real change as “just a clarification” — does not change what was adopted. Later revisions stay process-layer notes until they pass amendment under Chapter Twenty-One (Amendment and Ratification) and take effect in the adopter's adoption chain.
 
 [Source](../../core_23.000_incorporation.md#4-safeguards)
 

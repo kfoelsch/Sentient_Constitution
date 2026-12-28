@@ -14,7 +14,7 @@ import corpus_lookup
 ROOT = Path(__file__).resolve().parents[1]
 # The README edition table is the source of truth; `make edition-bump` moves it.
 EDITION, EFFECTIVE = corpus_lookup.read_edition(ROOT)
-CF10 = "corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md"
+CF10 = "z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md"
 CF10_ANCHOR = "#cf-15440-technical-specialist-forums-and-specialist-chambers"
 GLOSS_NEEDLE = "unaccountable parallel judiciary"
 
@@ -43,7 +43,7 @@ class CorpusLookupTests(unittest.TestCase):
         code, payload = run_cli("resolve", "Def.P1")
         self.assertEqual(code, 0)
         result = payload["result"]
-        self.assertEqual(result["file"], "definitions/sentience_and_personhood.md")
+        self.assertEqual(result["file"], "z_subcore_definitions/sentience_and_personhood.md")
         self.assertEqual(result["id"], "Def.P1")
         self.assertNotIn("gloss", result)
 
@@ -56,7 +56,7 @@ class CorpusLookupTests(unittest.TestCase):
         expected = {
             "machine_id": "CI-13210.4",
             "display_id": "CI-18.210 §4",
-            "source_file": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md",
+            "source_file": "z_corpus_institutions/ci_12.210_institutional_failure_dissolution.md",
         }
         for payload in (dotted, machine):
             result = payload["result"]
@@ -80,11 +80,11 @@ class CorpusLookupTests(unittest.TestCase):
     def test_hydrate_def_p1_cluster_hits_file_via_definition_term(self) -> None:
         code, resolved = run_cli("resolve", "Def.P1")
         self.assertEqual(code, 0)
-        self.assertEqual(resolved["result"]["file"], "definitions/sentience_and_personhood.md")
+        self.assertEqual(resolved["result"]["file"], "z_subcore_definitions/sentience_and_personhood.md")
         code, hydrated = run_cli("hydrate", "Animal Life")
         self.assertEqual(code, 0)
         result = hydrated["result"]
-        self.assertEqual(result["file"], "definitions/sentience_and_personhood.md")
+        self.assertEqual(result["file"], "z_subcore_definitions/sentience_and_personhood.md")
         self.assertIn("Animal Life", result["text"])
         self.assertLessEqual(
             result["line_end"] - result["line_start"] + 1,

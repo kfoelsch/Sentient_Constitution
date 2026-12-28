@@ -103,7 +103,7 @@ class BaselineTests(unittest.TestCase):
     def test_binding_implementation_and_definitions_are_checked(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            for rel in ("definitions/example.md", "corpus_forum/example.md"):
+            for rel in ("z_subcore_definitions/example.md", "z_corpus_forum/example.md"):
                 path = root / rel
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(section("**A:**\n\n- x\n\n**B:**\n\n- y\n"), encoding="utf-8")
