@@ -46,7 +46,7 @@ Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-tr
   - helps institutions keep their handover lines ready (§6 *Readiness Support*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office supplies help. It does not:
@@ -86,7 +86,7 @@ Every institution could keep its own spare staff, but most would keep too few, a
     - [Timeliness](../z_subcore_definitions/apex_timeliness_leg.md#timeliness): capacity is ready before it is needed;
     - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): competence outside each institution makes capture harder;
     - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): any sentient may train in the work of public institutions;
-  - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
+  - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because public functions survive the failure of the institutions that hold them;
 - Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§15.8 Emergency Reserve Roster](../core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
@@ -141,7 +141,7 @@ The corps supports public institutions in four ways:
 
 - **Lending staff:** the office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed, and to an institution that is over capacity or in handover, to work inside that institution under its rules.
 - **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its reserve pool, under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition). Membership in the corps gives no seat by itself.
-- **Moving to permanent staff:** where a surge persists under [Chapter Seven §6.5 Persistent Surge](../core_07.000_independent_bodies.md#65-persistent-surge), a member lent to that body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
+- **Moving to permanent staff:** where a surge persists under [Chapter Seven §6.5 Persistent Surge](../core_07.000_independent_bodies.md#65-persistent-surge), a member lent to that Independent Body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
 - **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](../subcore_19.070_public_function_handover.md#8-the-receiving-body).
 
 <a id="42-what-it-never-takes-on"></a>
@@ -200,8 +200,8 @@ A trainee may join the reserve corps on these terms:
 
 When an Independent Body runs short of candidates, the office trains more:
 
-- **Seen without waiting:** the office learns that an Independent Body's candidate pool has fallen below its published minimum under [Chapter Seven §4.3 When Candidates Are Scarce](../core_07.000_independent_bodies.md#43-when-candidates-are-scarce) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the body, and publishes that the pool is thin.
-- **Training directed to the gap:** the office at once directs training resources to the competency domains of that body's competency gate, under a published plan with a target date, so that more sentients can prepare to meet it.
+- **Seen without waiting:** the office learns that an Independent Body's candidate pool has fallen below its published minimum under [Chapter Seven §4.3 When Candidates Are Scarce](../core_07.000_independent_bodies.md#43-when-candidates-are-scarce) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the Independent Body, and publishes that the pool is thin.
+- **Training directed to the gap:** the office at once directs training resources to the competency domains of that Independent Body's competency gate, under a published plan with a target date, so that more sentients can prepare to meet it.
 - **No shortcut to a seat:** the training prepares sentients to meet the competency gate and never lowers it. Finishing a course gives no place in the pool and no seat by itself: a trainee enters the pool by applying and passing the competency gate, and is seated only if drawn by lot.
 - **Results reported:** each yearly report lists every thin pool it found, the training given, and how many trainees then passed the competency gate.
 
@@ -266,7 +266,7 @@ Once handovers happen, the office tracks them in public:
 
 *In plain terms: the office works for every public institution and is under none of them.*
 
-The office works with other bodies as follows:
+The office works with other institutions as follows:
 
 - **The institutions it helps:** they pay for the help they receive, under [Subcore 19-G §7 Resources Follow the Work](../subcore_19.070_public_function_handover.md#7-resources-follow-the-work). The payment never buys direction.
 - **The Public Audit Office:** the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's cost figures and capacity figures where they are disputed.

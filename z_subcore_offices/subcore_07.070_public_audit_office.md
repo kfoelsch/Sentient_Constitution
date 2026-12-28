@@ -7,7 +7,7 @@
 >
 > **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Audit Office*); [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 > **Read with:** [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
-> **Downstream:** adopted implementation text that sets the audit methods, the list of verified figures for each body, and the publication calendar.
+> **Downstream:** adopted implementation text that sets the audit methods, the list of verified figures for each institution, and the publication calendar.
 
 </details>
 
@@ -30,11 +30,11 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 
 *In plain terms: many rules in this Constitution switch on when a number crosses a line: a backlog, a reserve, a missed deadline. Whoever reports a number that triggers something has a reason to bend it. An independent office checks those numbers before they count, and audits where no one else can. It cannot order, sanction, or decide anything.*
 
-**Purpose:** The Public Audit Office makes sure that the figures this Constitution attaches consequences to are true, so that no body can start, stop, or avoid a duty by misstating its own numbers.
+**Purpose:** The Public Audit Office makes sure that the figures this Constitution attaches consequences to are true, so that no institution can start, stop, or avoid a duty by misstating its own numbers.
 
 **Role:** Where it sits:
 
-- **Verifying, not measuring:** each body still measures and publishes its own figures. This office checks the ones that trigger consequences. The [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) measures constitutional results across society.
+- **Verifying, not measuring:** each institution still measures and publishes its own figures. This office checks the ones that trigger consequences. The [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) measures constitutional results across society.
 - **The auditor of last resort:** where a rule calls for an independent audit and no other qualified auditor is available, or every other one is conflicted or captured, this office audits.
 - **One check among several:** it does not replace the other auditors and reviewers that [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) requires, and no single auditor controls review.
 
@@ -60,13 +60,13 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- no body can start, end, or avoid a duty, or gain funds, promotions, or powers, on a figure the office has not verified or has flagged;
+- no institution can start, end, or avoid a duty, or gain funds, promotions, or powers, on a figure the office has not verified or has flagged;
 - a figure that cannot be verified is read in the way that better protects those whose matters depend on it;
 - a required audit happens even where every other qualified auditor is conflicted or captured;
 - the disclosures of members and panelists, and the integrity control maps and integrity trigger logs of institutions, are audited at random and on a stated basis, and an Integrity Forum decides what follows;
 - no one who works for the office may hold or trade a financial interest in what it audits;
 - the office is itself audited by an auditor it does not choose; and
-- the office cannot order, sanction, or decide anything, and it is paid by none of the bodies whose figures it checks.
+- the office cannot order, sanction, or decide anything, and it is paid by none of the institutions whose figures it checks.
 
 <a id="2-why-the-public-audit-office-exists"></a>
 ### 2. Why the Public Audit Office Exists
@@ -83,10 +83,10 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 
 *In plain terms: when a number decides what happens, the one who reports it has every reason to shade it. Someone with no stake in the result has to check it.*
 
-The escalation chain, capacity emergencies, emergency reserves, and missed-window consequences all turn on figures. Without a body that checks those figures:
+The escalation chain, capacity emergencies, emergency reserves, and missed-window consequences all turn on figures. Without an institution that checks those figures:
 
-- **A body can skip its duties:** a body that overstates its capacity keeps matters it cannot handle, and one that understates it pushes work away;
-- **Emergencies can be bought:** a body that pads its backlog can start or prolong a capacity emergency for its funds, promotions, or powers;
+- **An institution can skip its duties:** an institution that overstates its capacity keeps matters it cannot handle, and one that understates it pushes work away;
+- **Emergencies can be bought:** an institution that pads its backlog can start or prolong a capacity emergency for its funds, promotions, or powers;
 - **Reserves can be hollowed:** a reserve reported as full may not be; and
 - **No one audits the hardest cases:** where every qualified auditor is conflicted or captured, a required audit simply does not happen.
 
@@ -102,8 +102,8 @@ The office that verifies figures must have no stake in what they show. The Publi
 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): figures that trigger consequences are checked outside the body that reports them;
-    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): a body that misstates its figures answers for it;
+    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): figures that trigger consequences are checked outside the institution that reports them;
+    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): an institution that misstates its figures answers for it;
     - [Timeliness](../z_subcore_definitions/apex_timeliness_leg.md#timeliness): verification keeps pace with the windows it serves;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because the system's safeguards switch on when they should, and [Flourishing](../core_00.000_preamble.md#flourishing), because no one's matter waits on a false number;
 - Chapter Two (*Values and Principles*) principles:
@@ -125,7 +125,7 @@ The office that verifies figures must have no stake in what they show. The Publi
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body. Its members hold no stake in the bodies whose figures they check, and it is not paid by them.*
+*In plain terms: the office meets every test for an Independent Body. Its members hold no stake in the institutions whose figures they check, and it is not paid by them.*
 
 The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
@@ -184,7 +184,7 @@ The office verifies operational capacity figures and emergency reserve balances:
 The office verifies protected funding floors, missed-window logs, and fiscal figures with constitutional consequences:
 
 - **Funding floors:** whether the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*) are paid;
-- **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
+- **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where an institution disputes it or a pattern is alleged;
 - **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;
 
 <a id="413-pay"></a>
@@ -252,7 +252,7 @@ The office verifies as follows:
 
 *In plain terms: where an audit is required and no one else can do it honestly, this office does it.*
 
-Where this Constitution or adopted implementation requires an independent audit and no other qualified auditor is available, or every other one is conflicted, captured, or outside the reach of the body audited, the office carries out the audit:
+Where this Constitution or adopted implementation requires an independent audit and no other qualified auditor is available, or every other one is conflicted, captured, or outside the reach of the institution audited, the office carries out the audit:
 
 - **On request:** any forum, Independent Body, or affected sentient may ask it to, and it answers in public.
 - **Same standard:** it audits to the standard the governing rule sets, under [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
@@ -277,8 +277,8 @@ Where this Constitution or adopted implementation requires an independent audit 
 Where the office cannot verify a figure, because records are missing, refused, or unreliable, it flags the figure in public, and these rules apply until it is verified:
 
 - **Protective reading:** the figure is read in the way that better protects the sentients whose matters depend on it. A backup whose capacity cannot be verified is treated as having none, a capacity emergency does not end on figures that cannot be verified, and a reserve that cannot be verified is treated as spent.
-- **The body answers:** a body that cannot show its figures has failed a duty, and the gap is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*).
-- **No gain from a gap:** a body never gains funds, promotions, or powers on a figure the office has flagged.
+- **The institution answers:** an institution that cannot show its figures has failed a duty, and the gap is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*).
+- **No gain from a gap:** an institution never gains funds, promotions, or powers on a figure the office has flagged.
 
 <a id="7-publication-and-referral"></a>
 ### 7. Publication and Referral
@@ -298,7 +298,7 @@ Where the office cannot verify a figure, because records are missing, refused, o
 The office publishes and refers as follows:
 
 - **Published:** each verified figure, each correction, and each flag is published with its method and how sure the office is.
-- **Before naming:** before it publishes a finding that a body misstated a figure, it gives the body the draft and a chance to answer within a published time, and publishes the answer with the finding.
+- **Before naming:** before it publishes a finding that an institution misstated a figure, it gives the institution the draft and a chance to answer within a published time, and publishes the answer with the finding.
 - **Referral:** where it finds a figure was misstated to start, prolong, or avoid a duty, or to gain funds, promotions, or powers, it refers the matter to a forum with jurisdiction, which decides whether a violation or misconduct took place.
 
 <a id="8-working-with-the-other-offices"></a>
@@ -316,14 +316,14 @@ The office publishes and refers as follows:
 
 *In plain terms: the other offices produce figures; this office checks the ones that trigger consequences. None is under another.*
 
-The office works with the other bodies as follows:
+The office works with the other institutions as follows:
 
 - **Offices it verifies:**
   - **The Public Information Office, the Public Risk Office, and the Public Safety Office:** this office may verify their figures where a consequence turns on them. It does not direct their methods.
   - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), and funding floors, where a consequence turns on them, and publishes what it finds.
   - **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §10 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#10-records-audit-and-challenge).
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
-- **The Electoral Office:** it takes another body's part in a public draw that would fill that body's own seat, under [Subcore 7-A §8.7 Who Takes Part, and When a Draw Fails](subcore_07.010_electoral_office.md#87-who-takes-part-and-when-a-draw-fails). It also sends the auditors who certify each drawing facility before and after a draw, under [Subcore 7-A §8.6 Certifying the Facility](subcore_07.010_electoral_office.md#86-certifying-the-facility).
+- **The Electoral Office:** it takes another institution's part in a public draw that would fill that institution's own seat, under [Subcore 7-A §8.7 Who Takes Part, and When a Draw Fails](subcore_07.010_electoral_office.md#87-who-takes-part-and-when-a-draw-fails). It also sends the auditors who certify each drawing facility before and after a draw, under [Subcore 7-A §8.6 Certifying the Facility](subcore_07.010_electoral_office.md#86-certifying-the-facility).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
@@ -353,8 +353,8 @@ For this office:
 - **Audit of the auditor:** within each method-review interval, the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its own decision-makers and staff are audited by a panel drawn by lot from every sentient who holds a [competency clearance](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The office does not choose its auditors. These sentients are left out of the draw:
   - anyone with a conflict of interest in the office or its findings;
   - the office's decision-makers and staff, during their term and the cooling-off period of [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
-  - anyone who works for, or holds a material stake in, a body whose figures the office has verified or audited within the interval, or is verifying or auditing now.
-- **Challenge:** any body named in a finding, and any sentient affected by a verified figure or a flag, may challenge it.
+  - anyone who works for, or holds a material stake in, an institution whose figures the office has verified or audited within the interval, or is verifying or auditing now.
+- **Challenge:** any institution named in a finding, and any sentient affected by a verified figure or a flag, may challenge it.
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control

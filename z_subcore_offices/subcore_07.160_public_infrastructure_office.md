@@ -52,7 +52,7 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
   - carries out assembly-approved priorities through open, anti-capture procurement (§6 *Assembly Priorities and Anti-Capture Procurement*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office runs the readiness shelf and the countercyclical throttle. It does not:
@@ -232,7 +232,7 @@ The office separates democratic priority-setting from execution integrity:
 
 *In plain terms: the office relies on independent statistics, audits, policy evaluations, and debt ceilings rather than grading its own homework.*
 
-The office works with other bodies as follows.
+The office works with other institutions as follows.
 
 <a id="71-information-audit-tax-and-planning"></a>
 

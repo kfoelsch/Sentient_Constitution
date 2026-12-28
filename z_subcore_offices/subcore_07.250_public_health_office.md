@@ -52,7 +52,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
   - offers every sentient mental health education (§9 *Mental Health Education*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§10 *Working with Other Bodies*); and
+  - works with other institutions (§10 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§11 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office watches, certifies, buys, prices, funds, teaches, and advises. It does not:
@@ -64,7 +64,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
     - [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*, *Public-health requirements*); and
     - [Article VII-C](../core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*);
 - **Command others:**
-  - **Punish:** fine, license, or sanction anyone. It refers suspected wrongdoing to the forums and the bodies that can act;
+  - **Punish:** fine, license, or sanction anyone. It refers suspected wrongdoing to the forums and the institutions that can act;
   - **Order production:** order a maker to produce anything. It certifies the need, and the executive may then order (§7.4 *Emergency Production*); or
   - **Spend reserve money on its own word:** draw on emergency reserves except as §5.5 (*Unlocking Reserve Funding*) allows; or
 - **Take on another role:**
@@ -431,7 +431,7 @@ The office puts prevention first, and treats mental health as part of health, un
 The office gives prevention priority on these terms:
 
 - **Priority in planning:** in its plans and budget requests it gives priority to preventive care for the body and the mind alike, wherever published evidence shows that it prevents more harm for its cost than later treatment:
-  - **For the body:** such as vaccination, screening, early detection, and support for healthy living;
+  - **For physical health:** such as vaccination, screening, early detection, and support for healthy living;
   - **For the mind:** such as screening for traumatic stress, anxiety, depression, and other common conditions, counseling before a problem becomes a crisis, and early support after assault, loss, or disaster; and
   - **Education is preventive care:** teaching sentients to care for body and mind, including mental health education under §9 (*Mental Health Education*), has the same priority and is on the preventive services list;
 - **Everyday health guidance:** it tells everyone what it knows about staying healthy, for body and mind, and how sure it is:
@@ -460,7 +460,7 @@ The office deploys community health programs, for body and mind alike, on the te
 
 Community programs address physical health, mental wellbeing, and addiction-informed care:
 
-- **For the body:** areas such as nutrition, physical activity, and maternal and child health;
+- **For physical health:** areas such as nutrition, physical activity, and maternal and child health;
 - **For the mind:** areas such as recovery from trauma, support in grief, relief from isolation and heavy stress, and healthy relationships and parenting; and
 - **For substance use and addiction:** programs, and the office's guidance, favor care, stabilization, and harm reduction over punishment, as [CI-4.235](../z_corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires;
 
@@ -556,7 +556,7 @@ Trauma changes how a mind and body answer the world, and knowing how makes it ea
 - **Responses that no longer fit:** a sound, a smell, a tone of voice, or a small conflict can set off a whole group of linked responses at once, such as panic, rage, going blank, fleeing, or rushing to please. They fit the old danger and not the present one, and one trigger can spread to others like it;
 - **After assault and sexual assault:** these are ordinary reactions, not proof that nothing happened. Having few of them, or none, proves nothing either. The fault is never with the sentient who was harmed:
   - **In the moment and in memory:** freezing during the assault, broken or missing memories, and telling no one for a long time;
-  - **In feeling and body:** shame, fear, numbness, anger, pain, and trouble sleeping; and
+  - **In feelings and physical signs:** shame, fear, numbness, anger, pain, and trouble sleeping; and
   - **In closeness and sexuality:** trouble with trust or touch, loss of sexual interest, or hypersexuality, which is a strong rise in sexual thoughts or behavior that can feel out of the sentient's control. It is a response to harm, not a flaw of character and not consent to anything; and
 - **Healing is possible:** trauma does not have to rule the rest of a life. Recovery takes learning and support, and it does not move in a straight line:
   - **What a sentient can learn:** it can learn to notice its triggers, which are the things that set off an old response. It can learn to tell a present danger from a reminder of a past one. It can also learn to see the possibilities between all and nothing, such as trusting someone in some things and not in others;
@@ -570,7 +570,7 @@ Trauma changes how a mind and body answer the world, and knowing how makes it ea
 Every sentient can learn to tell what helps from what harms, and what to do about it:
 
 - **Relationships:** what marks a healthy one, such as respect, honesty, consent, and room to disagree, and what marks an unhealthy one, such as control, isolation, manipulation, fear, and violence;
-- **Boundaries:** a boundary is a limit a sentient sets on what it will accept or take part in, such as with its body, time, feelings, privacy, or belongings. Every sentient can learn and practice:
+- **Boundaries:** a boundary is a limit a sentient sets on what it will accept or take part in, such as with its physical body, time, feelings, privacy, or belongings. Every sentient can learn and practice:
   - **Knowing and setting them:** noticing what feels wrong, tiring, or unsafe, and then saying no, or saying what is and is not all right, plainly and without having to justify it;
   - **Enforcing them:** acting when a limit is ignored, such as by repeating it, leaving, ending contact, or getting help. A boundary governs what one accepts and does, and is never a tool to control someone else. Where enforcing it could bring danger, safety comes first, and being unable to enforce it is never consent or fault;
   - **Feeling good about it:** setting and enforcing a limit is self-respect, not selfishness or cruelty. Guilt or fear may come at first, above all where saying no was once punished. With safety, practice, and support, it can come to feel right, and even a source of pride; and
@@ -619,12 +619,12 @@ The teaching helps and never harms, judges, or silences anyone:
 
 *In plain terms: the office draws on other offices for data, standards, evidence, and buying, and supplies its warnings to those who plan for risk.*
 
-The office works with other bodies under the two subsections below.
+The office works with other institutions under the two subsections below.
 
 <a id="101-who-it-draws-on"></a>
 #### 10.1 Who It Draws On
 
-The office draws on these bodies:
+The office draws on these institutions:
 
 - **For data and evidence:**
   - **Safety data:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) shares adverse-event and incident data;

@@ -49,7 +49,7 @@ Subcore 7-AA is the constitutional owner of **safety inspections** and **danger 
   - [§6 Findings and Follow-Up](#6-findings-and-follow-up): publishes findings and follows them up; and
   - [§7 Danger Stops](#7-danger-stops): stops an immediate danger until it is made safe; and
 - **Its bounds:**
-  - [§8 Working with the Other Offices](#8-working-with-the-other-offices): works with other bodies; and
+  - [§8 Working with the Other Offices](#8-working-with-the-other-offices): works with other institutions; and
   - [§9 Records, Audit, and Challenge](#9-records-audit-and-challenge): keeps a public trail and can be audited and challenged.
 
 **Out of scope:** The office inspects for safety. It does not:
@@ -169,7 +169,7 @@ The two offices plan the program together, on these terms:
 The office also inspects outside the program:
 
 - **After a report:** a report of an immediate danger is answered first. It arrives by the automatic handoff of [§8.1 The Automatic Handoff](#81-the-automatic-handoff).
-- **After a warning from another body:** the office weighs any warning from an enforcement office, a certifier, or another office by the danger it shows.
+- **After a warning from elsewhere:** the office weighs any warning from an enforcement office, a certifier, or another office by the danger it shows.
 - **After an earlier finding:** a place with an uncorrected danger is inspected again.
 
 <a id="44-keeping-the-choice-fair"></a>
@@ -243,7 +243,7 @@ An inspection ends in a published finding, which informs and does not order:
 
 - **Finding:** it states what was inspected, what was safe, what was not, and how sure the inspector is. The party responsible for the place receives the draft and a chance to answer within a published time, and the answer is published with the finding. A finding identifies no individual sentient, other than by naming the place and the party responsible for it.
 - **Told at once:** those in danger, and the party who can remove the danger, are told of it before the inspector leaves.
-- **Referral:** where a danger is not corrected, the office refers it to a forum, which may order correction. The office also tells the body that certifies the system or Institution.
+- **Referral:** where a danger is not corrected, the office refers it to a forum, which may order correction. The office also tells the certifier of the system or Institution.
 
 <a id="7-danger-stops"></a>
 ### 7. Danger Stops
@@ -276,8 +276,8 @@ A danger stop is allowed only within these limits:
 - **What it covers:** only the machine, area, activity, or product that is dangerous. A whole workplace is stopped only where all of it is dangerous.
 - **What it never does:**
   - fine, seize, arrest, or detain, or restrict a sentient's standing;
-  - halt a sentient, including one whose body is a digital system;
-  - halt an enforcement, defense, or emergency response operation, which the office reports to the [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) or the body in command; or
+  - halt a sentient, including one embodied in a digital system;
+  - halt an enforcement, defense, or emergency response operation, which the office reports to the [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) or whoever is in command; or
   - cut off food, water, care, shelter, or another survival essential without a safe replacement in place, unless using it is the greater danger.
 
 <a id="72-review-and-ending"></a>
@@ -310,7 +310,7 @@ A forum looks at every stop, and looks again while it lasts:
 A wrong stop ends, and a right one is enforced:
 
 - **Challenge:** anyone affected may challenge the stop from the moment it takes effect. Where the forum finds that it was wrong or is no longer needed, it ends the stop, and the office may not issue a new one for the same danger on the same facts.
-- **Remedy:** a sentient or body harmed by a wrong stop is owed a remedy under [Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+- **Remedy:** a sentient or institution harmed by a wrong stop is owed a remedy under [Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 - **Ignored:** the office asks the forum for an emergency order, which an enforcement body carries out under [Chapter Eighteen Enforcement](../core_18.000_enforcement.md#chapter-eighteen-enforcement). Inspectors use no force.
 
 <a id="73-which-forum-reviews-it"></a>
@@ -372,7 +372,7 @@ These two offices help it look in the right places and show whether it works:
 <a id="83-standards-housing-audit-and-enforcement"></a>
 #### 8.3 Standards, Housing, Audit, and Enforcement
 
-These bodies use its findings or check its work:
+These institutions use its findings or check its work:
 
 - **The Public Standards Office:** receives inspection and failure trends, so that it can update its standards.
 - **The Public Housing Office:** this office may inspect the work that [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) arranges, as it would any other. It also confirms the danger before that office condemns a home, under [Subcore 7-Z §7.1 Condemning a Home](subcore_07.260_public_housing_office.md#71-condemning-a-home).
@@ -405,7 +405,7 @@ For this office:
 
 - **Public trail:** its program, draw method and results, findings and answers, danger stops, referrals, and reasons for material decisions.
 - **Yearly report:** the inspections planned, made, and missed, what they found, each danger stop and how it ended, handoffs that failed, and referrals and their outcomes.
-- **Challenge:** a body named in an inspection finding, and any sentient affected by an inspection or a danger stop, may challenge it.
+- **Challenge:** an institution named in an inspection finding, and any sentient affected by an inspection or a danger stop, may challenge it.
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control

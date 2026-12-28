@@ -52,7 +52,7 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
   - verifies real ecological survival outcomes and upholds fair-pay, voluntary conservation work (§6 *Ecological Integrity, Local Consultation, and Fair Work*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office measures ecosystems and runs public restoration. It does not:
@@ -231,11 +231,11 @@ Every restoration project meets three substantive integrity floors:
 
 *In plain terms: the office coordinates with the Infrastructure Office on countercyclical timing, feeds ecological data to the Stewardship and Risk offices, and relies on independent audits and scientific evaluation.*
 
-The office works with other bodies in the two groups below.
+The office works with other institutions in the two groups below.
 
 #### 8.1 Risk and Restoration Work
 
-These bodies share its measurements and its restoration work:
+These institutions share its measurements and its restoration work:
 
 - **The Public Risk Office:** sends its field measurements to [Subcore 7-E §4.5 Environmental Stress](subcore_07.050_public_risk_office.md#45-environmental-stress), which adds up the stress from all sources and warns when it is too much. Neither office directs the other.
 - **The Public Stewardship Office:** shares ecological baseline data with [Subcore 7-C Public Stewardship Office — Looking Ahead for Those Not yet Here](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) and draws on its Long-Term Risk Register to prioritize restoration, while leaving century-scale outlooks, basic research grants, and innovation prizes with Subcore 7-C.
@@ -244,7 +244,7 @@ These bodies share its measurements and its restoration work:
 
 #### 8.2 Standards, Checks, and Funding
 
-These bodies set its measuring standards, check its results, and route its funds:
+These institutions set its measuring standards, check its results, and route its funds:
 
 - **The Public Standards Office:** draws on ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 - **The Public Research Evaluation Office and Public Audit Office:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) reviews ecological-restoration outcome claims where contested, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies throttle triggers, harm-tax reserve inflows, and restoration survival audits.

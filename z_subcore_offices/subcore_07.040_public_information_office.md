@@ -34,7 +34,7 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
 **Role:** The Public Information Office is the Constitution’s **primary public measurer of constitutional results**. It maps evidence of real-world outcomes to the principles they serve and to the measurement categories in the [Preamble §2 Measurements Overview](../core_00.000_preamble.md#2-measurements-overview). Where it sits:
 
 - **Rules it applies:**
-  - [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance) assigns shared technical standards to Technical Forum Domains and case decisions to the responsible forum. The office applies those standards where required. Its public measurement does not decide a case or replace another body’s specific measurement duties.
+  - [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance) assigns shared technical standards to Technical Forum Domains and case decisions to the responsible forum. The office applies those standards where required. Its public measurement does not decide a case or replace another institution’s specific measurement duties.
   - [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) protects the office from direction and sets its funding, privacy, and review safeguards.
 - **Offices that use its figures:**
   - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates policies, and the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks ahead. Both may use this office's published statistics.
@@ -177,7 +177,7 @@ The office maintains and publishes a constitutional measurement program. It meas
     - **Open to challenge:** publishes the evidence and its interpretation so others can inspect and challenge them;
     - **Not a forum decision:** a mapping does not itself decide whether a right was violated, confer or remove standing, or replace a forum decision; and
     - **No trading rights away:** the office does not reduce the Rights Floor or trade a right away through an aggregate score.
-  - **Uses shared standards:** applies the standards Technical Forum Domains develop and maintain where the Constitution requires concrete measurement rules, under [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance). Other bodies retain the measurement and decision duties their own governing text assigns them.
+  - **Uses shared standards:** applies the standards Technical Forum Domains develop and maintain where the Constitution requires concrete measurement rules, under [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance). Other institutions retain the measurement and decision duties their own governing text assigns them.
 
 The office includes the program's results, material gaps, and changes in its yearly report under §8 (*Records, Audit, and Challenge*), with links to the evidence and methods. It updates the mapping when evidence, methods, or constitutional text change, and preserves the history under §4 (*Public Statistics and Methods*).
 

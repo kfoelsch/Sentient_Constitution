@@ -52,7 +52,7 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
   - sets standard outcome-based performance incentive templates and change-order discipline (§6 *Performance Incentives and Change-Order Discipline*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office runs fair bidding and tracks contractor performance. It does not:
@@ -222,7 +222,7 @@ The office publishes standard outcome-based contract templates that public bodie
 
 *In plain terms: every public buyer uses this office's bidding and performance ledger, while disclosure, audit, and compensation offices keep influence, costs, and incentives aligned.*
 
-The office works with other bodies as follows:
+The office works with other institutions as follows:
 
 - **The Public Infrastructure Office and Public Ecology Office:** runs open bidding, tracks contractor cost-and-quality history, and supplies standard incentive templates for projects funded by [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) and [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 - **The Public Housing Office:** runs the bidding for homes and home-hazard treatment arranged by [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office), sets up its standing contracts, and records how well each contractor performed.

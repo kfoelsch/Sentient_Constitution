@@ -38,7 +38,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
   - **Evaluates, never gatekeeps:** it evaluates external claims and commissions replications. Under [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), anyone remains free to publish without prior approval, and competing independent evaluations are encouraged.
   - **Uses the shared confidence ladder:** it rates external scientific and empirical claims using the nine-rung confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder) and [§5.2 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder), keeping one shared evidentiary scale across the Constitution.
 - **Whom it stands apart from:**
-  - **Kept apart from research funding:** the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) funds basic research through its Stewardship Fund. This office is kept apart from it so that no body grades its own grants.
+  - **Kept apart from research funding:** the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) funds basic research through its Stewardship Fund. This office is kept apart from it so that no institution grades its own grants.
   - **Feeds public decision-makers without commanding them:**
     - **Who relies on it:** the Public Policy Office, Public Information Office, Public Risk Office, public bodies, and forums may rely on this office's published evaluations and registry (§7 *Working with the Other Offices*).
     - **Who directs it:** none of them directs its findings.
@@ -93,7 +93,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) requires institutional reliance to track evidence quality, replication, and correction rather than prestige. Without an independent public office carrying out evaluation and replication:
 
 - **Replication goes unfunded:** private sponsors and prestige journals rarely pay for independent replication, adversarial review, or null-result publication;
-- **Funders grade their own grants:** if the same body that funds research evaluates whether its funded claims hold up, capture and confirmation bias follow;
+- **Funders grade their own grants:** if the same institution that funds research evaluates whether its funded claims hold up, capture and confirmation bias follow;
 - **Corrections and failed replications vanish:** institutions can continue relying on a widely cited claim long after independent teams failed to replicate it or material errors were found; and
 - **Single-gatekeeper monopolies form:** without a transparent, non-gatekeeping public benchmark, closed prestige networks or commercial ranking platforms become the de facto arbiters of credibility.
 
@@ -125,7 +125,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, is kept apart from bodies that fund research or make policy, and cannot be leaned on by authors, sponsors, journals, or officials.*
+*In plain terms: the office meets every test for an Independent Body, is kept apart from institutions that fund research or make policy, and cannot be leaned on by authors, sponsors, journals, or officials.*
 
 The Public Research Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 

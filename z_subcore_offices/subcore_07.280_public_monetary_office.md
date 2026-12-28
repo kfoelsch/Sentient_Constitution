@@ -48,7 +48,7 @@ Subcore 7-AB is the constitutional owner of **monetary stability**, **public pay
   - [§5 Public Payment Rails and Settlement](#5-public-payment-rails-and-settlement): operates open, non-discriminatory public settlement and payment rails; and
   - [§6 Lender of Last Resort and Fiscal Separation](#6-lender-of-last-resort-and-fiscal-separation): provides bounded emergency liquidity to solvent institutions while barring monetary financing of government deficits; and
 - **Its bounds:**
-  - [§7 Working with the Other Offices](#7-working-with-the-other-offices): coordinates with other bodies while keeping policy, statistics, tax, and supervision apart;
+  - [§7 Working with the Other Offices](#7-working-with-the-other-offices): coordinates with other institutions while keeping policy, statistics, tax, and supervision apart;
   - [§8 Records, Audit, and Challenge](#8-records-audit-and-challenge): keeps an open trail, undergoes independent audit, and answers challenges; and
   - [§9 Statistical Process Control](#9-statistical-process-control): watches its own operations and capacity under Subcore 2-A.
 
@@ -191,7 +191,7 @@ The office operates or guarantees a public settlement and retail payment infrast
 Public payment infrastructure protects everyday privacy and stays usable in an outage:
 
 - **Privacy-preserving baseline:** the office maintains a privacy-preserving payment option for ordinary everyday transactions — whether physical cash, privacy-preserving digital cash, or both — typed and protected under [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy).
-- **No general surveillance:** payment logs are never mined to profile sentients or passed to other bodies except under a lawful warrant under [Article VII-G](../core_04.010_rights_part_b.md#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*).
+- **No general surveillance:** payment logs are never mined to profile sentients or passed to other institutions except under a lawful warrant under [Article VII-G](../core_04.010_rights_part_b.md#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*).
 - **Outage resilience:** the office maintains offline-capable payment continuity so that a power, network, or private-vendor failure does not cut sentients off from essential goods.
 
 <a id="6-lender-of-last-resort-and-fiscal-separation"></a>
@@ -250,7 +250,7 @@ These offices supply official statistics or coordinate open fiscal and reserve r
 
 - **Public Information Office:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) supplies the official price, inflation, output, and labor statistics that this office uses and is measured against.
 - **Public Tax Office and Public Policy Office:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) and [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) share published fiscal forecasts and receive this office's published macroeconomic projections so fiscal and monetary outlooks use transparent, consistent assumptions without compromising independence.
-- **Public Reserve Office:** [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) may hold safe settlement accounts on this office's rails on neutral terms, with zero discretion by this office over any body's reserve draws.
+- **Public Reserve Office:** [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) may hold safe settlement accounts on this office's rails on neutral terms, with zero discretion by this office over any Independent Body's reserve draws.
 
 <a id="72-risk-standards-and-audit-offices"></a>
 #### 7.2 Risk, Standards, and Audit Offices

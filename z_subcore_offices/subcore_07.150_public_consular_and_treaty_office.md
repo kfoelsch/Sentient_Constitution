@@ -52,7 +52,7 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
   - publishes neutral compliance reports and maintains cross-adopter liaison (§6 *Compliance Reporting and Cross-Adopter Liaison*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Who it covers:** every national-tier polity adopter maintains a Public Consular and Treaty Office (or shares one under Chapter Seven §3 *Scaling*). Non-national or non-polity adopters that do not issue travel credentials apply §5 (*Public Treaty and External-Obligations Register*) and §6 (*Compliance Reporting and Cross-Adopter Liaison*) through a shared office or designated neutral register meeting Chapter Seven §3 (*What Makes a Body Independent*).
@@ -204,7 +204,7 @@ The office supports transparency across borders without setting political policy
 
 *In plain terms: the office coordinates with the executive on practical logistics abroad while staying independent, and feeds its public records to the policy, disclosure, and audit offices.*
 
-The office works with other bodies as follows:
+The office works with other institutions as follows:
 
 - **National executive and diplomatic service:** coordinates on physical security, host-state diplomatic accreditation, and logistics for consular staff abroad, while keeping credential decisions, case files, and treaty registration independent.
 - **The Public Policy Office:** links every pre-ratification evaluation and post-adoption review of a treaty by [Subcore 7-B Public Policy Office — Predicting What a Policy Will Do](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) directly to the treaty's entry in the register.

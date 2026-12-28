@@ -30,6 +30,7 @@ class BodyQualifiedTests(unittest.TestCase):
     def test_accepts_other_senses(self) -> None:
         self.assertEqual(phrases("A body of law is not a body weight."), [])
         self.assertEqual(phrases("Each sentient decides about their body."), [])
+        self.assertEqual(phrases("Care for body and mind, and how the mind and the body react."), [])
 
     def test_ignores_code_link_targets_and_headings(self) -> None:
         self.assertEqual(phrases("See `the body` and [the rule](core_the_body.md)."), [])
@@ -39,6 +40,7 @@ class BodyQualifiedTests(unittest.TestCase):
         name = "core_07.000_independent_bodies.md"
         self.assertEqual(scan_text(name, "See [What Makes a Body Independent](#3-what).\n"), [])
         text = "```\nThe body pays.\n```\nThe body pays.\n"
+        self.assertEqual(scan_text(name, "It works with others (§7 *Working with Other Bodies*).\n"), [])
         self.assertEqual([f.line for f in scan_text(name, text)], [4])
         self.assertEqual(scan_text("doc_architecture.md", "The body pays.\n"), [])
 

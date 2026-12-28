@@ -38,7 +38,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 
 - **The rights:** Articles IV through IV-C set what education every sentient is owed. This office serves those rights and does not narrow them.
 - **The providers:** schools, teachers, training programs, workplaces, platforms, and community groups provide education. The office guides and tests; it does not provide schooling or replace them.
-- **Competency bars:** a body that sets a competency bar under [Subcore 11-A §4 Competency Bars and Clearances in Detail](../subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail) decides the bar. The office may supply a test that measures it, and does not set the bar.
+- **Competency bars:** an institution that sets a competency bar under [Subcore 11-A §4 Competency Bars and Clearances in Detail](../subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail) decides the bar. The office may supply a test that measures it, and does not set the bar.
 
 **Subcore scope:** The office:
 
@@ -48,7 +48,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
   - keeps each learner's record of competencies shown, under the learner's control (§6 *The Learner's Record*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office offers guidance and tests. It does not:
@@ -57,7 +57,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 - **Compel:**
   - **Learners and providers:** require any sentient to study, attend, or sit a test, or order or sanction any school, teacher, provider, or learner; or
   - **Guidance:** require anyone to adopt its guidance, which binds no one. An assembly or provider may adopt it, in whole or in part, by its own act;
-- **Set gates:** set a competency bar, grant a practice license or practice clearance, or decide who may hold a role. Where a body accepts the office's test for a competency bar, it must also accept other routes that meet the bar under [Subcore 11-A §4.2 Guarding against Gatekeeping](../subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping); or
+- **Set gates:** set a competency bar, grant a practice license or practice clearance, or decide who may hold a role. Where an institution accepts the office's test for a competency bar, it must also accept other routes that meet the bar under [Subcore 11-A §4.2 Guarding against Gatekeeping](../subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping); or
 - **Judge:**
   - **Disputes:** decide any dispute about a learner, teacher, or provider, which belongs to a forum; or
   - **Beliefs:** address a learner's beliefs or loyalties. Its guidance and tests address competencies only.
@@ -89,7 +89,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 
 A right to education means little if the guidance is locked behind fees, and if what a sentient learns on its own counts for nothing because no one will test it. Credentials tied to a place of study reward access and prestige as much as ability, and shut out those who learn at work, at home, or at their own pace.
 
-Where the bodies that teach also certify, they have reason to lower the bar or to protect their own route. Experience with open curricula, public examinations open to private candidates, and recognition of prior learning shows that one fair test, open to every path and kept apart from those who teach, widens access and keeps standards honest.
+Where the institutions that teach also certify, they have reason to lower the bar or to protect their own route. Experience with open curricula, public examinations open to private candidates, and recognition of prior learning shows that one fair test, open to every path and kept apart from those who teach, widens access and keeps standards honest.
 
 **Grounded in:**
 
@@ -131,7 +131,7 @@ These rules are special to this office:
 
 - **Not paid by results:** no decision-maker or staff member is paid or ranked by pass rates, test volume, or the uptake of its guidance.
 - **No fees:** the office's costs are paid from its protected funding floor, never from fees charged to learners or providers.
-- **Kept apart:** the office shares no budget or decision-makers with any body that runs schools or training, or that sets a competency bar its tests serve.
+- **Kept apart:** the office shares no budget or decision-makers with any institution that runs schools or training, or that sets a competency bar its tests serve.
 
 <a id="4-learning-guidance"></a>
 ### 4. Learning Guidance
@@ -243,7 +243,7 @@ The office keeps each learner's record on these terms:
 
 - **What it says:** the record of competencies lists each competency shown, the test or verified work that showed it, and the date. It never says where or how the learner learned;
 - **The learner's own:** the learner may see, share, or withhold its record of competencies, and the office shows it to no one else without the learner's consent, except as a published rule for a stated purpose allows;
-- **Portable:** the record of competencies is in an open format that any employer, school, or body may check without a fee; and
+- **Portable:** the record of competencies is in an open format that any employer, school, or institution may check without a fee; and
 - **No use against the learner:** a failed attempt is shown only to the learner and is never used to rank, exclude, or penalize it.
 
 <a id="7-working-with-other-bodies"></a>
@@ -261,12 +261,12 @@ The office keeps each learner's record on these terms:
 
 *In plain terms: the office draws on other offices for evidence and standards, and lends its tests and guidance to those who train and measure.*
 
-The office works with other bodies under the two subsections below.
+The office works with other institutions under the two subsections below.
 
 <a id="71-evidence-health-and-standards"></a>
 #### 7.1 Evidence, Health, and Standards
 
-For methods, health frameworks, accessibility, and school places, the office works with these bodies:
+For methods, health frameworks, accessibility, and school places, the office works with these institutions:
 
 - **Evidence on methods:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) rates the evidence for the teaching and testing methods the office relies on.
 - **Mental health:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) supplies the health evidence for the mental-health framework and funds its teaching.
@@ -276,7 +276,7 @@ For methods, health frameworks, accessibility, and school places, the office wor
 <a id="72-statistics-stewardship-training-and-other-adopters"></a>
 #### 7.2 Statistics, Stewardship, Training, and Other Adopters
 
-For outcome data, long-term skills, public training, and shared testing, the office works with these bodies:
+For outcome data, long-term skills, public training, and shared testing, the office works with these institutions:
 
 - **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes learning-outcome statistics from the office's combined results.
 - **The long term:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may publish its education on the long term through the office's open library, and the office takes account of the skills the Long-Term Outlook says will be needed.

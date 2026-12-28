@@ -65,7 +65,7 @@ Subcore 7-AE is the constitutional owner of **data-protection oversight**, **una
   - any public or private operator that suffers an unauthorized disclosure of protected personal data must notify the office and affected sentients within the published notification window; and
   - any sentient can report unlawful data collection, refused deletion, or covert profiling through a free, accessible intake route; and
 - **Non-accessible boundaries stay absolute:**
-  - **Type N** mental and internal-state data is never accessed by this office or any other body, and technical attempts to extract it are referred immediately to forums for emergency halt orders; and
+  - **Type N** mental and internal-state data is never accessed by this office or any other institution, and technical attempts to extract it are referred immediately to forums for emergency halt orders; and
   - public institutions are audited by the same rules as private operators, with zero exemption for governing authorities.
 
 <a id="2-why-the-public-data-protection-office-exists"></a>
@@ -86,7 +86,7 @@ Subcore 7-AE is the constitutional owner of **data-protection oversight**, **una
 Personal, experiential, and derived data are invisible once copied. Placing data-protection oversight in an Independent Body addresses three structural gaps:
 
 - **Invisible extraction:** ordinary sentients rarely know when their data has been quietly aggregated, sold to brokers, scraped for training, or shared across public agencies without lawful authority.
-- **Public-sector self-policing:** governing authorities and enforcement agencies face constant temptation to widen data-sharing pipelines; only a body outside their Material Control Line can check those pipelines honestly.
+- **Public-sector self-policing:** governing authorities and enforcement agencies face constant temptation to widen data-sharing pipelines; only an institution outside their Material Control Line can check those pipelines honestly.
 - **Absolute Type N enforcement:** protecting self-ownership of mind requires independent technical verification that systems cannot harvest internal-state data, without ever collecting that data itself.
 
 **Grounded in:**

@@ -214,7 +214,7 @@ These offices shape durable formats, verify privacy redactions, or supply histor
 <a id="72-stewardship-and-all-originating-bodies"></a>
 #### 7.2 Stewardship and All Originating Bodies
 
-These bodies rely on or feed the permanent historical record:
+These institutions rely on or feed the permanent historical record:
 
 - **Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) uses the multi-decade archive to evaluate long-term outcomes and keep institutional memory alive for future generations.
 - **All public bodies and forums:** every Independent Body, assembly, executive body, and forum family deposits its official public acts automatically, and [Subcore 16-D Forum Record Retention and Custody](../subcore_16.040_forum_record_retention_custody.md#subcore-16-d-forum-record-retention-and-custody) governs the handoff of permanent Forum Case Records.

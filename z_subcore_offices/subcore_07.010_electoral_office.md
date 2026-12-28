@@ -68,7 +68,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 - the roll counts residence and subjects by one published rule for every kind of sentient;
 - every result can be checked by anyone, and every vote is followed by a public audit;
 - who funds a selection is published in a searchable register; and
-- no assembly, executive, or candidate chooses who is drawn by lot, and no one body or group can decide a draw alone.
+- no assembly, executive, or candidate chooses who is drawn by lot, and no one institution or group can decide a draw alone.
 
 <a id="2-why-the-electoral-office-exists"></a>
 
@@ -340,7 +340,7 @@ The three-round blind draw fills every seat that this Constitution fills by lot,
 
 - **Assemblies:** the seats of upper assemblies drawn from the elected members of smaller ones, under [Subcore 19-D §6 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool);
 - **Independent Bodies:** the decision seats of every Independent Body, including the forum families, under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition); and
-- **Other seats:** any other seat filled by lot, even where a designating text names another body to run the draw.
+- **Other seats:** any other seat filled by lot, even where a designating text names another institution to run the draw.
 
 A draw that does not fill a seat, such as one that picks a sample for audit or assigns one matter, follows the rules of the text that calls for it.
 
@@ -351,7 +351,7 @@ A draw that does not fill a seat, such as one that picks a sample for audit or a
 
 Each draw has two sides that work at the same time and apart. One side gives each entry number a code, by chance. The other side draws codes, by chance, from an identical set. An entry is chosen only when the two results are put together. No one who takes part knows what the numbers stand for:
 
-- **Entry numbers, not names:** the body that certifies a pool gives each entrant a private entry number and publishes the list of numbers, without names, before the draw. No one who takes part in the draw is told whose number is whose; and
+- **Entry numbers, not names:** the institution that certifies a pool gives each entrant a private entry number and publishes the list of numbers, without names, before the draw. No one who takes part in the draw is told whose number is whose; and
 - **Seat not named:** no drawer or observer is told which seat is being filled until both results are opened. Their stakes are screened from what they disclosed when they joined the pool, so the screening does not name the seat.
 
 <a id="83-the-three-draws"></a>
@@ -362,7 +362,7 @@ Each draw has two sides that work at the same time and apart. One side gives eac
 Every seat is filled by three draws, one after the other. Each uses the method of [§8.2 How Each Draw Works](#82-how-each-draw-works), and each has its own crew, picked by the draw before it:
 
 - **One pool:**
-  - **Who is in it:** drawers and observers come from one pool of sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body;
+  - **Who is in it:** drawers and observers come from one pool of sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one institution;
   - **Size:** the pool has a published minimum size, large enough that no one could realistically reach its members in advance; and
   - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
 - **One crew for each draw:**
@@ -471,21 +471,21 @@ The team certifies the facility both before and after each draw:
 <a id="87-who-takes-part-and-when-a-draw-fails"></a>
 #### 8.7 Who Takes Part, and When a Draw Fails
 
-*In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing crews, drawers and observers cannot be rewarded afterward, and a draw that goes wrong is held again from the start.*
+*In plain terms: no institution helps to fill its own seats, the most sensitive seats get their own drawing crews, drawers and observers cannot be rewarded afterward, and a draw that goes wrong is held again from the start.*
 
-These rules cover the bodies and groups that take part, and a draw that goes wrong:
+These rules cover the institutions and groups that take part, and a draw that goes wrong:
 
 - **Who takes part:**
   - **Oath first:** everyone who takes part in a draw first swears or affirms the oath of office under [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*). No one who has not sworn may take part, and a sentient who declines is left out with no other penalty:
-    - **Who swears:** the drawers, the observers, the on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility), and the staff of the Electoral Office, the Public Archives Office, or any body that takes their part;
+    - **Who swears:** the drawers, the observers, the on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility), and the staff of the Electoral Office, the Public Archives Office, or any institution that takes their part;
     - **When:** drawers and observers swear when they join the pool, and everyone else before their first work on a draw;
     - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
     - **Candidates:** they swear before they enter the pool, under [Chapter Seven §4.1 Entering the Pool](../core_07.000_independent_bodies.md#41-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
-  - **No one runs its own draw:** where a seat to be filled is in the Electoral Office or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
+  - **No one runs its own draw:** where a seat to be filled is in the Electoral Office or the Public Archives Office, the Public Audit Office takes that office's part in the draw;
   - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
   - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw; and
 - **Afterward:**
-  - **No reward:** for a published period after the draw, no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new body;
+  - **No reward:** for a published period after the draw, no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution;
   - **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
   - **Void draw:** a void draw is held again from the location draw, with new crews, and the reason is published. A draw is void where:
     - **A safeguard fails:** a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, or all three recorders in a room fail;
@@ -517,7 +517,7 @@ The office publishes enough for anyone to confirm the result:
 - **After the draw:** the facility certificates, the recordings, the code given to each entry number, the codes drawn, the facility used, the pool size, and the names of those drawn; and
 - **For each candidate:** a candidate can confirm that their own entry number was given a code. The names of candidates who were not drawn are not published.
 
-Each body keeps its own competency gate and conflict screen. The office does not change the pool that the body certifies. A draw may be challenged under [§9 Records, Audit, and Challenge](#9-records-audit-and-challenge).
+Each Independent Body keeps its own competency gate and conflict screen. The office does not change the pool that the Independent Body certifies. A draw may be challenged under [§9 Records, Audit, and Challenge](#9-records-audit-and-challenge).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

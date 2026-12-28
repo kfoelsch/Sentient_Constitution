@@ -52,7 +52,7 @@ Subcore 7-AM is the constitutional owner of the **Public Essentials Supply Offic
 - **Its action:** plans, buys ahead, backs those who take up needed work, and arranges a supplier of last resort (§9 *Acting on a Shortage*); and
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§10 *Working with Other Bodies*); and
+  - works with other institutions (§10 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§11 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office measures, funds, arranges, and advises. It does not:
@@ -91,7 +91,7 @@ Rights and payments are not enough by themselves:
 
 - **Money without supply:** paying sentients helps only where there is something to buy. Where there is not, prices rise and the shortage stays.
 - **Gaps between offices:** other offices set standards, test learners, inspect, and pay support. None of them would answer for an empty shelf, a closed clinic, or a school with no teachers.
-- **Kept apart from testing and guidance:** the body that funds schools must not also test their learners, so school places cannot belong to [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) under [Subcore 7-V §3.2 Also for This Office](subcore_07.220_public_education_office.md#32-also-for-this-office). The body that writes health guidance gives freer advice when it does not depend on the clinics it advises.
+- **Kept apart from testing and guidance:** the institution that funds schools must not also test their learners, so school places cannot belong to [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) under [Subcore 7-V §3.2 Also for This Office](subcore_07.220_public_education_office.md#32-also-for-this-office). The institution that writes health guidance gives freer advice when it does not depend on the clinics it advises.
 - **Shared causes:** remote places often lack food, treatment, and teachers for the same reasons, so one office can fix the cause once.
 
 **Grounded in:**
@@ -330,7 +330,7 @@ Where no one will supply at the published price:
 
 *In plain terms: other offices supply figures, build works, run bidding, and check results. None is under another.*
 
-The office works with other bodies under the three subsections below.
+The office works with other institutions under the three subsections below.
 
 <a id="101-supply-support-and-building"></a>
 #### 10.1 Supply, Support, and Building

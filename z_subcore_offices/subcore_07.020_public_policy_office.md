@@ -102,7 +102,7 @@ Once a policy is in force, there is rarely a set moment to ask whether it did wh
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
     - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): a policy's promised effects are written down and checked against what happened;
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): evaluation is done outside the body that proposes and decides;
+    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): evaluation is done outside the institution that proposes and decides;
     - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): affected sentients can read the evaluation before the decision;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](../core_00.000_preamble.md#flourishing): policies are judged by what they do for wellbeing, not by what they claim;
@@ -373,7 +373,7 @@ The measure may start first, and the evidence must catch up before it continues:
     - the absence of a less-restrictive feasible alternative;
   - **What else it covers:** the measure's likely effects and costs;
   - **When time is short:** a short-form evaluation comes first, and the full evaluation follows within the **emergency full-evaluation period**, which is 90 days after the measure took effect.
-- **An input, not the review:** the evaluation is evidence for the independent reviewer and for the body deciding continuation. It does not take the place of the independent review, and it never delays the protective steps or the restore-challenge window.
+- **An input, not the review:** the evaluation is evidence for the independent reviewer and for whoever decides continuation. It does not take the place of the independent review, and it never delays the protective steps or the restore-challenge window.
 
 <a id="52-after-it-ends"></a>
 #### 5.2 After It Ends

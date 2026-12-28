@@ -233,7 +233,7 @@ The office pays revenue into the governing authority's accounts under the enacte
 1. **Survival and essential treatment:** payments that keep sentients at the [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and payments for the essential treatment that [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) guarantees. <!-- structure-density: keep -->
 2. **Protected floors and basic education:** payments that keep basic education under [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) open and free to every learner, the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding), and the funding of forums.
 3. **Emergency capacity:** these three commitments:
-   - the surge funding that [Chapter Seven §6 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#6-emergency-capacity-and-surge) calls for once a body's reserve is at its minimum;
+   - the surge funding that [Chapter Seven §6 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#6-emergency-capacity-and-surge) calls for once an Independent Body's reserve is at its minimum;
    - the reserves of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and
    - the scheduled contributions to and refills of each tier's emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding).
 4. **Debt service:** interest and repayment due on public debt.
@@ -248,10 +248,10 @@ The office pays revenue into the governing authority's accounts under the enacte
 
 Where a shortfall in the protected floors or reserve contributions of line 2 is not covered by measures the assembly enacts within the Tier A outer bound, the office acts without discretion:
 
-- **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
-- **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The bodies' reserves keep their floors paid until then, under [Chapter Seven §5.3 Shortfalls](../core_07.000_independent_bodies.md#53-shortfalls).
+- **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the Independent Bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
+- **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The Independent Bodies' reserves keep their floors paid until then, under [Chapter Seven §5.3 Shortfalls](../core_07.000_independent_bodies.md#53-shortfalls).
 - **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the economic gauges allow.
-- **No more than needed:** the office collects for a body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Chapter Seven §5.2 The Reserve](../core_07.000_independent_bodies.md#52-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
+- **No more than needed:** the office collects for an Independent Body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Chapter Seven §5.2 The Reserve](../core_07.000_independent_bodies.md#52-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
 - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
 
 <a id="7-the-debt-ceiling-and-the-fiscal-brake"></a>
@@ -421,7 +421,7 @@ While the brake is paused or below full strength:
 
 *In plain terms: the Public Audit Office checks this office's figures, and the Public Stewardship Office watches what debt leaves for the future. None is under another.*
 
-The office works with the other bodies as follows:
+The office works with the other institutions as follows:
 
 - **The Public Audit Office:** verifies the office's certified figures and its payments in order under [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 - **The Public Stewardship Office:** the office's debt path feeds the long-term outlook of [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) on obligations to the future.

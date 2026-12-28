@@ -52,7 +52,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
   - closes homes that are too dangerous, and rules with a technical forum on whether homes in a place can last (§7 *Homes That Cannot Stay in Use*); and
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§8 *Working with Other Bodies*); and
+  - works with other institutions (§8 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
 
 **Out of scope:** Apart from the two powers in §7 (*Homes That Cannot Stay in Use*), the office measures, funds, arranges, and advises. It does not:
@@ -94,7 +94,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
 
 Without an office like this, four things tend to go wrong:
 
-- **No one owns the shortage:** many bodies touch housing, but none has to say how many homes are missing or see that they get built.
+- **No one owns the shortage:** many institutions touch housing, but none has to say how many homes are missing or see that they get built.
 - **Help comes after the loss:** it usually costs less, and hurts less, to keep a sentient in a home than to find them another.
 - **One household cannot fix a shared problem:** bedbugs treated in one apartment return from the next, and the household pays again each time.
 - **Hidden hazards stay hidden:** radon and stale air have no obvious sign, and a resident may fear that reporting a problem will raise the rent or cost them the home.
@@ -477,7 +477,7 @@ These powers protect sentients, and may never be used to clear them out:
 
 *In plain terms: one office writes the standards, one inspects, one watches health, and this one funds homes and arranges treatment. None is under another.*
 
-The office works with other bodies under the two subsections below.
+The office works with other institutions under the two subsections below.
 
 <a id="81-standards-safety-and-health"></a>
 #### 8.1 Standards, Safety, and Health
@@ -491,7 +491,7 @@ These four offices help keep homes safe and healthy:
 <a id="82-building-buying-figures-and-emergencies"></a>
 #### 8.2 Building, Buying, Figures, and Emergencies
 
-These bodies help it build, buy, plan, measure, and respond:
+These institutions help it build, buy, plan, measure, and respond:
 
 - **Contracting:** [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) runs its bidding, sets up its standing contracts under [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts), and keeps the record of how well each contractor performed;
 - **Infrastructure and other essentials:** [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) plans public works so that new homes have water, power, and transport, and does not plan new ones for homes where a place is not viable, and [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office) joins a shared plan where a place lacks homes along with food, treatment, or school places;

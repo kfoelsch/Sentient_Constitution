@@ -52,7 +52,7 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
   - lets adopters open additional technical divisions under the same constitutional safeguards without amendment (§6 *Extensible Technical Divisions*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office writes open technical standards and verifies technical data. It does not:
@@ -246,12 +246,12 @@ An adopter's assembly (or the office on a published risk-backed proposal approve
 
 *In plain terms: this office supplies open standards and design checks to the infrastructure, ecology, and contracting offices, and shares safety, research, and risk data across the oversight ecosystem.*
 
-The office works with other bodies under the two subsections below.
+The office works with other institutions under the two subsections below.
 
 <a id="71-what-gets-built-and-bought"></a>
 #### 7.1 What Gets Built and Bought
 
-For homes and public works, the office works with these bodies:
+For homes and public works, the office works with these institutions:
 
 - **The Public Infrastructure Office and Public Contracting Office:** verifies shelf project designs for [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) and supplies post-build durability inspections to the performance ledger of [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
 - **The Public Housing Office:** writes the healthy-home standards that the program of [Subcore 7-Z §6 The Healthy Homes Program](subcore_07.260_public_housing_office.md#6-the-healthy-homes-program) must meet, and receives its results so that the standards can improve. It does not fund, choose, or run that work.
@@ -259,7 +259,7 @@ For homes and public works, the office works with these bodies:
 <a id="72-safety-ecology-and-evidence"></a>
 #### 7.2 Safety, Ecology, and Evidence
 
-For hazards and the evidence behind them, the office works with these bodies:
+For hazards and the evidence behind them, the office works with these institutions:
 
 - **The Public Ecology Office:** shares ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry with [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 - **The Public Risk Office and Public Safety Office:** receives real-world incident and failure trends from [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) to update standards, and refers uncovered systemic hazards to [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).

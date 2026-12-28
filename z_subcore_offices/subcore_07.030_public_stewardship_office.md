@@ -66,8 +66,8 @@ Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewards
 **Out of scope:** The office does not:
 
 - **Plans:**
-  - write any body's plan for it;
-  - direct how any other body carries out its plan (the office runs only its own plan and programs); or
+  - write any planning body's plan for it;
+  - direct how any other planning body carries out its plan (the office runs only its own plan and programs); or
   - require a Class L or Class P body to plan;
 - **Power:**
   - allocate resources beyond its own Stewardship Fund;
@@ -105,7 +105,7 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
     - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): the governing authority must answer for how its strategy meets long-term risks;
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): long-term risks are assessed outside the body that would rather not see them;
+    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): long-term risks are assessed outside the institution that would rather not see them;
     - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): future generations gain a voice in decisions that affect them;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](../core_00.000_preamble.md#flourishing): wellbeing is pursued for those who come later as well as those here now;
@@ -146,7 +146,7 @@ These rules govern who may hold a seat on the office, for how long, and what its
 - **Competency gate:** the competency gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems. The members cover these fields together.
 - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Seats and terms:** members serve one **stewardship term**, which is eight years, not renewable, staggered so that no single selection cycle replaces a majority. Members of the Public Risk Office serve the same term.
-- **Named parties:** every body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
+- **Named parties:** every planning body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
 - **Separate fund:** the office's running costs come under [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding). The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
 
 <a id="32-rewarded-for-accuracy"></a>
@@ -377,7 +377,7 @@ The governing authority answers the guidance, and the office follows up on it:
 
 *In plain terms: those who run systems and institutions that matter to many sentients are already bound to act for those sentients. Acting for someone means planning for their future. So every public body, and every system or institution of Class C or higher, public or private, writes a plan that answers the outlook and reports on how it is doing. The biggest bodies do the most: Class A plans and reports in full every year, while Class C writes a short plan and reports every second year. Plans follow a yearly cascade: the office reports in April, public bodies plan in response by July, and everyone else plans in response to both by October. The office checks and publishes the plans and reports; it never writes them.*
 
-Stewards already owe a duty to the sentients their system or institution affects under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](../core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests). Representing someone's interests includes planning for their future, and planning serves both [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because risks seen and planned for early can be survived, and [Flourishing](../core_00.000_preamble.md#flourishing), because wellbeing over time depends on choices made well ahead. The duty to plan therefore follows the size of a body's effect on sentients, not whether it is public or private. Those who hold authority keep the choice of what to do.
+Stewards already owe a duty to the sentients their system or institution affects under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](../core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests). Representing someone's interests includes planning for their future, and planning serves both [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because risks seen and planned for early can be survived, and [Flourishing](../core_00.000_preamble.md#flourishing), because wellbeing over time depends on choices made well ahead. The duty to plan therefore follows the size of an institution's effect on sentients, not whether it is public or private. Those who hold authority keep the choice of what to do.
 
 The subsections below cover:
 
@@ -394,7 +394,7 @@ How each plan is rated, and what a low rating opens to challenge, is in [§8 Ali
 
 #### 7.1 Who Must Plan
 
-The duty to plan falls on every public body and on every system or institution large enough to be Class C or higher.
+The duty to plan falls on every public body and on every system or institution large enough to be Class C or higher. Each one that must plan is called a **planning body** here.
 
 - **Who must submit a stewardship plan:**
     - **Public bodies:**
@@ -408,12 +408,12 @@ The duty to plan falls on every public body and on every system or institution l
 
 #### 7.2 What a Stewardship Plan Contains
 
-Each stewardship plan answers the outlook for the body's own area and the sentients it affects. So that a plan steers rather than lists everything, each one focuses on a small number of material risks. It sets out:
+Each stewardship plan answers the outlook for the planning body's own area and the sentients it affects. So that a plan steers rather than lists everything, each one focuses on a small number of material risks. It sets out:
 
-- **What the body will do:**
-  - **the focus risks:** the register risks and priorities that the outlook marks as material for bodies of its kind and class, at most a published number (by default, five), together with any others the body chooses to add;
-  - what the body will do about each, by when, and with what resources, or why it will not act, in concrete steps for the first and second outlook horizons and as a stated direction for the third, fourth, and fifth outlook horizons;
-  - any other planning the body judges important to the sentients it represents;
+- **What the planning body will do:**
+  - **the focus risks:** the register risks and priorities that the outlook marks as material for bodies of its kind and class, at most a published number (by default, five), together with any others the planning body chooses to add;
+  - what the planning body will do about each, by when, and with what resources, or why it will not act, in concrete steps for the first and second outlook horizons and as a stated direction for the third, fourth, and fifth outlook horizons;
+  - any other planning that it judges important to the sentients it represents;
 - **How the plan is checked:**
   - how the stakeholders it represents were heard in making the plan, through the routes [Article XIV-A](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires;
   - the indicators by which progress will be judged; and
@@ -437,7 +437,7 @@ The yearly planning cycle runs on three sequential default dates:
 <a id="732-proportional-by-class"></a>
 ##### 7.3.2 Proportional by Class
 
-The planning burden rises with a body's effect on sentients, so it falls most on Class A and least on Class C:
+The planning burden rises with a planning body's effect on sentients, so it falls most on Class A and least on Class C:
 
 - **Class A:**
     - **Plan:** a full plan covering all five horizons after each full Long-Term Outlook;
@@ -448,7 +448,7 @@ The planning burden rises with a body's effect on sentients, so it falls most on
     - **Every year:** a progress report, with an update only where something material has changed; and
     - **Rating:** rated every year;
 - **Class C:**
-    - **Plan:** a short-form plan in the published template after each full Long-Term Outlook, giving concrete steps for the first and second outlook horizons and a stated direction only where the body chooses;
+    - **Plan:** a short-form plan in the published template after each full Long-Term Outlook, giving concrete steps for the first and second outlook horizons and a stated direction only where the planning body chooses;
     - **Every second planning cycle:** a short progress report, with an update only where something material has changed; and
     - **Rating:** rated on each plan and report it files;
 - **Public bodies:** the governing authority and each Independent Body follow the Class A tier. Any other public body follows the tier of its own class, or the Class B tier where it has none.
@@ -460,20 +460,20 @@ Initial onboarding, adopter date adjustments, and newcomer transitions follow fi
 
 - **Phased start:** in the first full cycle after the office's first Long-Term Outlook, public bodies and Class A and Class B systems and institutions plan. Class C systems and institutions join from the second full cycle.
 - **Setting the dates:** the dates above are defaults. An adopter may move them, but must keep the order and at least one **planning-step interval**, which is three months, between steps.
-- **Newcomers and changes:** a body that becomes required to plan, by reaching Class C or otherwise, publishes its first plan on its next due date that falls after its **first-plan lead time**, which is six months. A body whose responsibilities change materially updates its plan on its next due date.
+- **Newcomers and changes:** an institution that becomes required to plan, by reaching Class C or otherwise, publishes its first plan on its next due date that falls after its **first-plan lead time**, which is six months. A planning body whose responsibilities change materially updates its plan on its next due date.
 
 <a id="74-review-and-limits"></a>
 
 #### 7.4 Review and Limits
 
-The office reviews and publishes what it receives, but the plan stays the body's own:
+The office reviews and publishes what it receives, but the plan stays the planning body's own:
 
 - **Review:** the office reads every plan and report it receives and writes a short public review of each:
-    - **Evaluates plans:** checking whether each plan deals with the risks and priorities in the outlook that bear on the body, and whether its steps, timing, and resources could actually deliver what it promises;
-    - **Evaluates progress reports:** checking whether the body has moved forward on the indicators its own plan set, not merely been busy;
+    - **Evaluates plans:** checking whether each plan deals with the risks and priorities in the outlook that bear on the planning body, and whether its steps, timing, and resources could actually deliver what it promises;
+    - **Evaluates progress reports:** checking whether the planning body has moved forward on the indicators its own plan set, not merely been busy;
     - **When:** the reviews of each cycle's plans and reports appear in the next Yearly Stewardship Report under §4 (*Long-Term Outlook*).
 - **Publication:** plans, reports, and reviews are published as **Type O** data under [Subcore 4-C §5 Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), following the standard data-type rules of [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
-    - **Typing first:** the body that writes a plan or report types its content under [Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification). Where more than one type fits, the most protective one governs;
+    - **Typing first:** the planning body that writes a plan or report types its content under [Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification). Where more than one type fits, the most protective one governs;
     - **What is withheld:** content of a type that is restricted or non-accessible by default is never published raw. Such content includes:
         - **About sentients:**
             - personal, relational, or identity data (Type I); and
@@ -489,8 +489,8 @@ The office reviews and publishes what it receives, but the plan stays the body's
 - **Limits:**
     - the office may say that a plan falls short and why;
     - it may not rewrite a plan, approve or veto one, allocate resources, or impose a penalty. Its alignment rating under §8 (*Alignment Rating and Forum Contest*) is a published assessment, and any consequence of a low rating is decided by a forum, not by the office;
-    - a plan is the body's own: the office may not use a plan or report to direct a body's lawful activity; and
-    - an Independent Body's plan never overrides that body's independent judgment within its own domain.
+    - a plan is the planning body's own: the office may not use a plan or report to direct a planning body's lawful activity; and
+    - an Independent Body's plan never overrides that Independent Body's independent judgment within its own domain.
 - **Use in the progress assessment:** plans and reports are the main evidence for the progress assessment in §6 (*Stewardship Guidance and the Governing Authority's Response*).
 
 <a id="75-failure-to-submit"></a>
@@ -500,7 +500,7 @@ The office reviews and publishes what it receives, but the plan stays the body's
 A missing plan or report is never hidden. The office publishes every missing or late plan or report as such and rates it 1 under §8 (*Alignment Rating and Forum Contest*), and it has a further consequence:
 
 - **For a public body:** it is a procedural failure that may be challenged under [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](../core_19.000_governance.md#314-contestation-correction-and-pluralism).
-- **For any other body:** it is a missing item in its System Charter or Institutional Charter under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](../core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
+- **For any other planning body:** it is a missing item in its System Charter or Institutional Charter under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](../core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing).
 
 <a id="76-carried-in-the-system-charter-or-institutional-charter"></a>
 
@@ -508,7 +508,7 @@ A missing plan or report is never hidden. The office publishes every missing or 
 
 Planning and evaluation in response to stewardship guidance is a standing item in each System Charter and Institutional Charter under [Chapter Five §5 What System and Institutional Charters Must State](../core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), so that it is part of how every chartered body describes itself, not a separate exercise:
 
-- **A body that must plan** points, by Charter Pointer, to its current stewardship plan and its latest progress report, and names who in the body is responsible for them;
+- **Each planning body** points, by Charter Pointer, to its current stewardship plan and its latest progress report, and names who in the planning body is responsible for them;
 - **A Class L or Class P body** states whether it plans against the outlook, and if it does, points to that plan. Saying it does not is a complete answer;
 - **Upkeep:** a dead or out-of-date pointer to a required plan or report is a missing item under [Chapter Five §5.2 Charter Pointers](../core_05.000_charters.md#52-charter-pointers), handled like any other missing item.
 
@@ -526,9 +526,9 @@ Planning and evaluation in response to stewardship guidance is a standing item i
 
 <br>
 
-*In plain terms: every plan the office reviews gets a score from 1 to 5. An outside auditor checks the scoring, a body can challenge its own score, and a score below 3 lets those the body affects take it to a forum, which can order a better plan but never write it.*
+*In plain terms: every plan the office reviews gets a score from 1 to 5. An outside auditor checks the scoring, a planning body can challenge its own score, and a score below 3 lets those the planning body affects take it to a forum, which can order a better plan but never write it.*
 
-Each review under §7.4 (*Review and Limits*) ends with an **alignment rating** on a five-point ladder, so that readers can see at a glance how well a body is planning for the sentients it affects, and so that a poor plan has a consequence that someone other than the office decides.
+Each review under §7.4 (*Review and Limits*) ends with an **alignment rating** on a five-point ladder, so that readers can see at a glance how well a planning body plans for the sentients it affects, and so that a poor plan has a consequence that someone other than the office decides.
 
 <a id="81-the-rating"></a>
 
@@ -536,7 +536,7 @@ Each review under §7.4 (*Review and Limits*) ends with an **alignment rating** 
 
 The rating works as follows:
 
-- **What the rating measures:** how well the plan and progress report answer the outlook and guidance, not whether the body agrees with them. A body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](../core_19.000_governance.md#314-contestation-correction-and-pluralism).
+- **What the rating measures:** how well the plan and progress report answer the outlook and guidance, not whether the planning body agrees with them. A planning body that departs from the guidance with credible, published reasons can still rate well, so the ladder never limits the pluralism protected by [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](../core_19.000_governance.md#314-contestation-correction-and-pluralism).
 - **The ladder:**
   - **Aligned:**
     - **5, fully aligned:** deals with every relevant risk and priority, with realistic steps, resources, and indicators, and progress is on track;
@@ -554,7 +554,7 @@ The rating works as follows:
 
 The office's ratings are checked from outside:
 
-- the office publishes detailed criteria for each step of the ladder, with sample plans showing what earns each rating, and applies the same criteria to every body;
+- the office publishes detailed criteria for each step of the ladder, with sample plans showing what earns each rating, and applies the same criteria to every planning body;
 - each year an outside auditor rates a random sample of plans and reports on its own and compares its ratings with the office's;
 - the auditor publishes where the two differ, and the office explains or corrects each material difference in its next Yearly Stewardship Report.
 
@@ -562,18 +562,18 @@ The office's ratings are checked from outside:
 
 #### 8.3 Contesting the Rating
 
-A body may ask the office to reconsider its rating within a published period after the report, and may then contest it before a forum under [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
+A planning body may ask the office to reconsider its rating within a published period after the report, and may then contest it before a forum under [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
 
 <a id="84-forum-contest-below-3"></a>
 
 #### 8.4 Forum Contest Below 3
 
-A rating below 3 opens the body to forum contest:
+A rating below 3 opens the planning body to forum contest:
 
-- **Who may bring it:** any sentient the body represents or materially affects, or the office itself. For a public body, any sentient may bring it;
-- **What the forum decides:** whether the body has failed its duty to plan for those it represents under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](../core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
-- **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
-- **What the forum may not order:** the content of the plan, or any step that directs the body's lawful activity beyond planning properly.
+- **Who may bring it:** any sentient the planning body represents or materially affects, or the office itself. For a public body, any sentient may bring it;
+- **What the forum decides:** whether the planning body has failed its duty to plan for those it represents under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](../core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
+- **What the forum may order:** a revised plan by a set date, a renewed hearing of the planning body's stakeholders under [Article XIV-A](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the planning body's Standing Records under [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
+- **What the forum may not order:** the content of the plan, or any step that directs the planning body's lawful activity beyond planning properly.
 
 <a id="9-stewardship-fund-improvement-incentives-public-education-and-basic-research"></a>
 
@@ -683,7 +683,7 @@ All awards are published and recusal applies to any personal, family, financial,
 So that the fund cannot become a channel for one favored recipient, no single recipient may receive more than a set proportion of the fund in any outlook cycle:
 
 - **The cap:** the adopter publishes the share of the fund in advance. By default it is one-twentieth (5 percent) of the fund for the cycle;
-- **Counted together:** awards to a recipient and to any body it controls, or that controls it, count toward the same cap;
+- **Counted together:** awards to a recipient and to any institution it controls, or that controls it, count toward the same cap;
 - **Prizes:** a prize won in open competition is paid in full even if it takes the winner over the cap, because its terms were published before anyone competed.
 
 <a id="944-reporting"></a>
@@ -873,7 +873,7 @@ The office speaks for future generations without power to command:
 
 *In plain terms: the office makes sure everyone with public responsibility has a plan and reports on it, but it never writes those plans or tells anyone what to produce, buy, or do.*
 
-The office coordinates with other bodies but directs none of them, under the two subsections below.
+The office coordinates with other institutions but directs none of them, under the two subsections below.
 
 <a id="131-its-powers"></a>
 #### 13.1 Its Powers

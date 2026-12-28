@@ -16,7 +16,7 @@ A qualified form is accepted: *Independent Body*, *public body*, *enforcement bo
 *governing body*, *covered body*, *triage body*.
 
 Not matched: "body of ..." (a body of law or evidence); the physical body ("their
-body", "body weight"); section headings and link text, which must match a title;
+body", "body weight"); section headings, link text, and cited titles, which must match a heading;
 inline code, link targets, fenced code, and `doc_architecture.md` (its dated move
 log keeps the wording each move used).
 
@@ -72,6 +72,15 @@ _BARE_PRECEDERS = frozenset(
 _OTHER_SENSE = re.compile(r"\s+(?:of|weight|mass|temperature|parts?|heat|fluids?|text)\b", re.IGNORECASE)
 _HEADING = re.compile(r"^\s*(?:<a [^>]*></a>\s*)?#{1,6}\s")
 _LINK_TEXT = re.compile(r"\[[^\]]*\](?=\()")
+_CITED_TITLE = re.compile(r"§+\s?[\d.]+[*]*\s+\(?\*[^*]+\*")  # §7 (*Working with Other Bodies*)
+# The physical body, as in "body and mind", "minds and bodies", "a mind and body".
+_PHYSICAL = re.compile(
+    r"\b(?:body\s+(?:and|or)\s+(?:the\s+)?minds?|minds?\s+(?:and|or)\s+(?:the\s+)?bod(?:y|ies))\b", re.IGNORECASE
+)
+
+
+def _blank(match: re.Match[str]) -> str:
+    return "x" * len(match.group(0))
 
 ADVICE = (
     "bare 'body': say which kind (Independent Body, enforcement body, governing body, ...) "
@@ -91,6 +100,7 @@ def bare_body_phrases(check_line: str) -> list[str]:
     """Return the bare 'body' phrases on one masked line (empty when the line passes)."""
     if _HEADING.match(check_line):
         return []
+    check_line = _PHYSICAL.sub(_blank, check_line)
     phrases: list[str] = []
     for match in _BODY_WORD.finditer(check_line):
         word = _pathway_preceding_word(check_line, match.start())
@@ -112,7 +122,7 @@ def scan_text(rel_path: str, text: str) -> list[Finding]:
         if in_fence:
             continue
         # Link text goes first: it must match the title it points to.
-        check_line = _mask_inline_code_and_link_targets(_LINK_TEXT.sub(lambda m: " " * len(m.group(0)), raw))
+        check_line = _mask_inline_code_and_link_targets(_CITED_TITLE.sub(_blank, _LINK_TEXT.sub(_blank, raw)))
         phrases = bare_body_phrases(check_line)
         if phrases:
             findings.append(Finding(file=rel_path, line=idx, phrase=phrases[0], text=raw.strip()))

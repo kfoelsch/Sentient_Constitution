@@ -289,7 +289,7 @@ Domain-specific remedy systems remain decentralized while sharing backup infrast
 
 *In plain terms: this office links forums, enforcement, audit, and domain remedy bodies together cleanly while staying independent of every one of them.*
 
-The office works with these bodies as follows:
+The office works with these institutions as follows:
 
 - **Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
 - **Enforcement and safety data:**

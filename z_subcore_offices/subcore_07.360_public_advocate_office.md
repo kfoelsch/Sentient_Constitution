@@ -190,7 +190,7 @@ The office provides specialized advocacy where vulnerability is highest:
 
 Beyond individual help, the office acts as an independent public ombudsman:
 
-- **Pattern detection:** when complaints show recurring delay, misrouting, inaccessible procedures, or non-compliance by any public institution or major Operating Party, the office conducts a systemic maladministration inquiry, gives the named body a reply window under [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections), and publishes its report and recommendations.
+- **Pattern detection:** when complaints show recurring delay, misrouting, inaccessible procedures, or non-compliance by any public institution or major Operating Party, the office conducts a systemic maladministration inquiry, gives the named institution a reply window under [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections), and publishes its report and recommendations.
 - **Escalation:** if a public body ignores published recommendations for systemic maladministration, the office refers the pattern to an Integrity Forum and the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office).
 
 <a id="7-working-with-the-other-offices"></a>

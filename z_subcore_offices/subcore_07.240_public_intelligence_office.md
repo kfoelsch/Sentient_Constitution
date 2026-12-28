@@ -38,7 +38,7 @@ Subcore 7-X is the constitutional owner of **open-source intelligence assessment
 
 - **The limits:** [Article XXVII](../core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) (*Security, Intelligence, Covert Power, and Counter-Espionage*) sets the limits on intelligence and security work. The office works well inside them: it uses no covert measures.
 - **Oversight:** its protective-security work makes it an exceptional-powers body for that work, and [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) applies to it. For its assessments, the oversight panel takes the place of a commanding authority.
-- **Investigations:** suspected espionage is investigated by a body with a counter-espionage function under [Article XXVII-B](../core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*), never by this office.
+- **Investigations:** suspected espionage is investigated by an institution with a counter-espionage function under [Article XXVII-B](../core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*), never by this office.
 
 **Subcore scope:** The office:
 
@@ -48,14 +48,14 @@ Subcore 7-X is the constitutional owner of **open-source intelligence assessment
   - protects the adopter's own sentients from its own reach (§6 *Protecting Sentients from Its Reach*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office informs and advises. It does not:
 
 - **Collect in secret:** intercept, infiltrate, run sources, or use any other covert measure. No designating text may give it a covert power, and a grant that tries to is void;
 - **Act against anyone:**
-  - **Investigate or enforce:** investigate suspected espionage, arrest, detain, search, or sanction anyone, or order any body to act; or
+  - **Investigate or enforce:** investigate suspected espionage, arrest, detain, search, or sanction anyone, or order any institution to act; or
   - **Authorize others to act:** let an assessment by itself authorize force, a covert measure, or a sanction against anyone. Those follow only the procedures of Subcore 18-F (*Exceptional Powers Oversight*) and **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*);
 - **Set policy:** decide foreign or defense policy, or recommend a political choice; or
 - **Watch the adopter's own sentients:** assess the lawful activity of the adopter's own sentients.
@@ -206,7 +206,7 @@ Protective advice and referrals follow these rules:
 
 - **Security advice:** it advises public bodies on protecting their staff, systems, and premises against espionage, and publishes general advice for anyone to use;
 - **Insider-risk programs:** it sets standards for programs that help bodies notice and reduce insider risk without watching lawful private life; and
-- **Suspicion passed on:** where it learns of facts that may show espionage, it records them and passes them to the body with the counter-espionage function and to the oversight panel, and takes no further step itself.
+- **Suspicion passed on:** where it learns of facts that may show espionage, it records them and passes them to the institution with the counter-espionage function and to the oversight panel, and takes no further step itself.
 
 <a id="6-protecting-sentients-from-its-reach"></a>
 ### 6. Protecting Sentients from Its Reach
@@ -225,9 +225,9 @@ Protective advice and referrals follow these rules:
 
 The office keeps its work away from the adopter's own sentients:
 
-- **No profiles:** gathering open information about one of the adopter's own sentients and linking it into a profile is a covert measure. The office may not do it, and no other body may do it through the office;
+- **No profiles:** gathering open information about one of the adopter's own sentients and linking it into a profile is a covert measure. The office may not do it, and no other institution may do it through the office;
 - **Protected activity:** the office never assesses lawful belief, dissent, journalism, association, or political activity, wherever it takes place;
-- **Incidental information:** information about one of the adopter's own sentients that the office meets by chance is not kept, searched, or shared, unless it shows an imminent threat to life, in which case it goes at once to the body that can act and is recorded; and
+- **Incidental information:** information about one of the adopter's own sentients that the office meets by chance is not kept, searched, or shared, unless it shows an imminent threat to life, in which case it goes at once to the institution that can act and is recorded; and
 - **No population analysis:** the office does not run pattern analysis over the adopter's population, under the ban on generalized surveillance in [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 
 <a id="7-working-with-other-bodies"></a>
@@ -245,12 +245,12 @@ The office keeps its work away from the adopter's own sentients:
 
 *In plain terms: the office supplies assessments to those who plan defense, foreign policy, and risk, and helps protect public bodies.*
 
-The office works with other bodies under the two subsections below.
+The office works with other institutions under the two subsections below.
 
 <a id="71-defense-risk-and-foreign-affairs"></a>
 #### 7.1 Defense, Risk, and Foreign Affairs
 
-For defense readiness, risk tracking, and sentients abroad, the office works with these bodies:
+For defense readiness, risk tracking, and sentients abroad, the office works with these institutions:
 
 - **Defense:** the defense forces plan their size and readiness against its assessments under [Subcore 18-G §6 Readiness and Procurement](../subcore_18.070_defense.md#6-readiness-and-procurement).
 - **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its assessments into the Public Risk Register.
@@ -259,7 +259,7 @@ For defense readiness, risk tracking, and sentients abroad, the office works wit
 <a id="72-disclosure-review-and-other-adopters"></a>
 #### 7.2 Disclosure, Review, and Other Adopters
 
-For foreign influence, oversight of protective security, and shared offices, the office works with these bodies:
+For foreign influence, oversight of protective security, and shared offices, the office works with these institutions:
 
 - **Influence:** [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) receives its assessments of foreign influence campaigns, and shares its register with the office.
 - **Review:** [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews its protective-security work.
@@ -293,7 +293,7 @@ For this office:
   - withheld details and their release dates;
   - vetting standards and outcomes by kind; and
   - every recorded request to reach a particular finding.
-- **Challenge:** a sentient refused clearance, a body, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+- **Challenge:** a sentient refused clearance, an institution, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control
