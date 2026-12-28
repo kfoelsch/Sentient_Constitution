@@ -954,7 +954,7 @@
       "title": "Oversight: Integrity Assurance and Resilience Operations",
       "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
       "start_line": 786,
-      "end_line": 1154,
+      "end_line": 1156,
       "read_with": [],
       "direct_ch1_refs": [
         "14.1",
@@ -1156,8 +1156,8 @@
           "missing": []
         },
         {
-          "label": "Sortition and civic-lottery integrity controls",
-          "line": 1111,
+          "label": "The rules for sortition are set only in [Subcore 19-D Sortition Integrity](../subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity). This entry says how to check that a draw kept them, and sets no rules of its own for filling a seat.",
+          "line": 1115,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1168,7 +1168,7 @@
         },
         {
           "label": "Three-lines assurance model",
-          "line": 1130,
+          "line": 1132,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,

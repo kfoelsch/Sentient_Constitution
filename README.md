@@ -245,7 +245,7 @@ Operative enforcement within any adopter depends on valid adoption under Chapter
 - What every institution's governance report must contain: [Subcore 19-A](subcore_19.010_governance_disclosure.md)
 - The disclosure register, default caps and limits, and outcome-review measures for selection funding: [Subcore 19-B](subcore_19.020_selection_funding.md)
 - How the voting residence period is counted, the political-equality floor, and restoring a withheld vote: [Subcore 19-C](subcore_19.030_voting_entitlement.md)
-- What a sortition (lottery) mechanism must publish and protect: [Subcore 19-D](subcore_19.040_sortition_integrity.md)
+- All the rules for sortition (lottery): who may enter, how a public draw is held, how those drawn serve, and what must be published: [Subcore 19-D](subcore_19.040_sortition_integrity.md)
 - Who may hold an institution's roles, how they are removed, post-service limits, and how interpretive bodies are composed: [Subcore 19-E](subcore_19.050_role_holders_interpretive_bodies.md)
 - What must be published before a binding vote, how results are checked, and the process for binding stakeholder choices: [Subcore 19-F](subcore_19.060_binding_collective_choice.md)
 - Which forum hears a case first (intake desk and default venue table): [Subcore 15-A](subcore_15.010_forum_intake_default_venue.md)

@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **547** of **1011** headings carry a gloss (54%).
+Coverage: **546** of **1007** headings carry a gloss (54%).
 
 ## Contents
 
@@ -28,7 +28,7 @@ Coverage: **547** of **1011** headings carry a gloss (54%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/68 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/25 glossed)
-- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (24/64 glossed)
+- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (23/60 glossed)
 - [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](#chapter-eight-system-alignment-certification) — `core_08.000_system_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
@@ -3330,7 +3330,7 @@ later chapters tell each process what to evaluate, record, decide, and remedy. T
 
 ## CHAPTER SEVEN: INDEPENDENT BODIES
 
-Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 24/64 headings glossed
+Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 23/60 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3421,30 +3421,6 @@ a small community may share or borrow such an independent body, but none of thes
 this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.
 
 [Source](../../core_07.000_independent_bodies.md#4-appointment-by-sortition)
-
-##### 4.1 Entering the Pool
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#41-entering-the-pool)
-
-##### 4.2 Running the Draw
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#42-running-the-draw)
-
-##### 4.3 When Candidates Are Scarce
-
-when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent body pays for the move.
-
-[Source](../../core_07.000_independent_bodies.md#43-when-candidates-are-scarce)
-
-##### 4.4 Once Drawn
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#44-once-drawn)
 
 #### 5. Protected Funding
 

@@ -1112,6 +1112,8 @@ Sortition and civic-lottery integrity controls
 
 *In plain terms: where sortition or another randomized selection materially shapes governing, oversight, review, procurement, audit, agenda-setting, or constitutional-deliberation authority, the process must protect the draw, eligibility, independence, participants, and routes to contest selection failure or manipulation.*
 
+The rules for sortition are set only in [Subcore 19-D Sortition Integrity](../subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity). This entry says how to check that a draw kept them, and sets no rules of its own for filling a seat.
+
 - **What it is**
   - **In scope:** Where sortition, civic lottery, representative draw, or comparable randomized participation materially shapes governing, oversight, review, procurement, audit, agenda-setting, or constitutional-deliberation authority, the civic-lottery route must protect:
     - randomization integrity, eligibility and exclusion rules, replacement and rotation rules, participant access supports, briefing-source independence, and facilitator and staff separation;

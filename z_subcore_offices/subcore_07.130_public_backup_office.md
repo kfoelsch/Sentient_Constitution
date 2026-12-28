@@ -140,7 +140,7 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 The corps supports public institutions in four ways:
 
 - **Lending staff:** the office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed, and to an institution that is over capacity or in handover, to work inside that institution under its rules.
-- **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its reserve pool, under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition). Membership in the corps gives no seat by itself.
+- **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its candidate pool, like any other candidate, under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition). Membership in the corps gives no seat by itself.
 - **Moving to permanent staff:** where a surge persists under [Chapter Seven §6.5 Persistent Surge](../core_07.000_independent_bodies.md#65-persistent-surge), a member lent to that Independent Body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
 - **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](../subcore_19.070_public_function_handover.md#8-the-receiving-body).
 
@@ -200,7 +200,7 @@ A trainee may join the reserve corps on these terms:
 
 When an Independent Body runs short of candidates, the office trains more:
 
-- **Seen without waiting:** the office learns that an Independent Body's candidate pool has fallen below its published minimum under [Chapter Seven §4.3 When Candidates Are Scarce](../core_07.000_independent_bodies.md#43-when-candidates-are-scarce) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the Independent Body, and publishes that the pool is thin.
+- **Seen without waiting:** the office learns that an Independent Body's candidate pool has fallen below its published minimum under [Subcore 19-D §7.3 When Candidates Are Scarce](../subcore_19.040_sortition_integrity.md#73-when-candidates-are-scarce) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the Independent Body, and publishes that the pool is thin.
 - **Training directed to the gap:** the office at once directs training resources to the competency domains of that Independent Body's competency gate, under a published plan with a target date, so that more sentients can prepare to meet it.
 - **No shortcut to a seat:** the training prepares sentients to meet the competency gate and never lowers it. Finishing a course gives no place in the pool and no seat by itself: a trainee enters the pool by applying and passing the competency gate, and is seated only if drawn by lot.
 - **Results reported:** each yearly report lists every thin pool it found, the training given, and how many trainees then passed the competency gate.

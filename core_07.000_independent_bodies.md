@@ -84,7 +84,7 @@ Chapter Seven (*Independent Bodies*) is the constitutional owner of **the standa
 
 - why independent bodies exist (**section 2**);
 - what makes an institution independent: naming, the standard requirements, independence from control, separation, removal and dual roles, monitoring, forum families, and scaling (**section 3**);
-- appointment by sortition: who enters the pool, how the draw runs, and the terms of those drawn (**section 4**);
+- appointment by sortition, under the one set of rules in Subcore 19-D (**section 4**);
 - protected funding and the reserve (**section 5**);
 - capacity figures, emergency capacity, and surge (**section 6**);
 - information, openness, and accountability (**section 7**); and
@@ -265,7 +265,7 @@ A merged or shared body keeps its seats apart and its members drawn by lot:
 
 - **Verify-or-authorize seat:** the verify-or-authorize seat for the Independent Body's binding acts stays outside the Independent Body;
 - **Decision-makers:** its decision-makers stay separate from the institutions it serves, funds, checks, or measures, and from any Independent Body that funds, checks, or measures it; and
-- **Sortition:** [§4 Appointment by Sortition](#4-appointment-by-sortition) applies. Where the adopter's own pool is too thin, it draws from a pool shared with other adopters, or opens its pool to candidates from outside who pass the same competency gate, before it may use *Other methods* under [§4.3 When Candidates Are Scarce](#43-when-candidates-are-scarce).
+- **Sortition:** [§4 Appointment by Sortition](#4-appointment-by-sortition) applies. Where the adopter's own pool is too thin, it draws from a pool shared with other adopters, or opens its pool to candidates from outside who pass the same competency gate, before it may use *Other methods* under [Subcore 19-D §7.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#73-when-candidates-are-scarce).
 
 <a id="383-protections-in-full"></a>
 ##### 3.8.3 Protections in Full
@@ -298,75 +298,12 @@ These protections apply without reduction:
 
 An Independent Body's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the Independent Body can pick who sits on it.
 
-<a id="41-entering-the-pool"></a>
-#### 4.1 Entering the Pool
+[Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds the one set of rules for this. Neither this chapter nor an Independent Body's own subcore adds to them or changes them, except to name the fields its competency gate covers:
 
-Every candidate enters the sortition pool through an open, published competency gate, an oath, and a conflict screen:
-
-- **Competency gate:** for each decision seat, the Independent Body publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
-  - **Passing the competency gate:** a candidate passes by meeting the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) bar for that seat, applied after the standing-lock check that the same subsection requires;
-  - **Readiness only:** the competency gate tests readiness only, and may not screen out by sponsorship, prestige, or anything else that [Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) bars; and
-  - **Office-specific domains:** each Independent Body subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
-- **Open entry:** any sentient who passes the competency gate enters the pool by applying and taking the oath below. No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge;
-- **Oath before entry:** before entering the pool, each candidate swears or affirms the oath of office under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): to uphold this Constitution and, if drawn, to carry out the duties of the seat faithfully. It takes effect as the oath of that seat when they are seated. A sentient who declines does not enter the pool, with no other penalty; and
-- **Conflict screen:** before the draw, a candidate is set aside for a published reason if they:
-  - **Conflicts:** have a conflict with the work or the seat, because they:
-    - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the Independent Body's work;
-    - **Barred seat:** hold a seat that *No dual roles* in [§3.5 Removal, Seats, and Dual Roles](#35-removal-seats-and-dual-roles) bars; or
-    - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); or
-  - **Locks and holds:** are kept out of the seat for now, because they:
-    - **Standing lock:** are under a [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock), general or special, that closes the gated pathway to that seat, under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks); or
-    - **Interim Hold:** are under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to that seat, for as long as the hold lasts, under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
-  The conflict screen is open to challenge.
-
-<a id="42-running-the-draw"></a>
-#### 4.2 Running the Draw
-
-The draw is a three-round blind draw under published rules, with a safeguard for stratification:
-
-- **The draw:** a three-round blind draw, set out in full in [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws):
-  - **How it works:** three draws, one after the other, use the same method. One side gives each entrant a code by chance, while the other side draws the winning codes by chance from an identical set. The two sides have no contact with each other or with anyone outside until both results are sealed, and the results are opened together:
-    - **Location draw:** this first round picks the regional facility where the other two are held, which auditors and technical staff on site certify before and after, so that no one can prepare a place in advance;
-    - **Randomizer draw:** this second round picks the crew for the selection draw just before it starts, so that no one knows in advance who will serve; and
-    - **Selection draw:** this third round fills the seat, with the candidates as the entrants.
-  - **Authority and integrity:**
-    - **Who runs it:** the Electoral Office runs the draw from the pool the Independent Body certifies, and may not change the pool. Another Independent Body takes its part where the seat is its own; and
-    - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism). Everyone who takes part first swears the oath of office, and knowingly tampering with a draw is anti-constitutional misconduct under [Subcore 14-A §5.3 Tampering with a Public Draw](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw).
-  - **Openness and publication:**
-    - **Published first:** the method, and a list of the candidates by number and not by name, are published before the draw;
-    - **Watched and recorded:** each draw also picks, by lot from one pool, the crew of drawers and observers for the next draw. The observers watch both sides, and the recordings are released once both results are opened; and
-    - **Result published:** the codes given, the codes drawn, the pool size, and the names of those drawn are published together, so that anyone can confirm the result.
-- **Balance:** the draw may be stratified so that the Independent Body reflects the fields or places it serves, but only by criteria published before the pool opens.
-
-<a id="43-when-candidates-are-scarce"></a>
-#### 4.3 When Candidates Are Scarce
-
-*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent body pays for the move.*
-
-A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). These rules then apply:
-
-- **Finding more candidates:**
-  - **Wider call:** the Independent Body widens and reopens the call, including to the reserve corps of the [Subcore 7-M Public Backup Office](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
-  - **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
-    - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
-    - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool;
-    - **Moving costs paid:** the Independent Body pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
-    - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
-  - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Subcore 7-M §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.130_public_backup_office.md#54-thin-candidate-pools);
-- **While the pool is thin:**
-  - **No shortcut:** the Independent Body may not lower the competency gate or appoint someone directly; and
-  - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution); and
-- **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool still too small after candidates from farther away have joined it, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
-
-<a id="44-once-drawn"></a>
-#### 4.4 Once Drawn
-
-Drawn members serve fixed, non-renewable terms without external veto:
-
-- **Terms:** terms are fixed, staggered so that only part of the Independent Body changes at once, and not renewable. A former holder may re-enter the pool only after one full term has passed;
-- **Vacancy:** a seat that falls vacant is filled by a fresh draw from the current pool, never by appointment;
-- **No veto:** neither the governing authority nor any institution or party the Independent Body serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
-- **Leadership:** where the Independent Body has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
+- **Who may be drawn:** open entry, the competency gate, the oath, and the conflict screen, under [Subcore 19-D §7.1 Entering the Pool](subcore_19.040_sortition_integrity.md#71-entering-the-pool);
+- **How they are drawn:** the three-round blind draw that fills every public seat filled by lot, under [Subcore 19-D §8 Public Draws](subcore_19.040_sortition_integrity.md#8-public-draws);
+- **When too few come forward:** the wider search and the narrow case for another method, under [Subcore 19-D §7.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#73-when-candidates-are-scarce); and
+- **How they serve:** fixed terms that cannot be renewed, with no veto over who was drawn, under [Subcore 19-D §7.4 Once Drawn](subcore_19.040_sortition_integrity.md#74-once-drawn).
 
 <a id="5-protected-funding"></a>
 ### 5. Protected Funding
