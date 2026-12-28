@@ -33,7 +33,9 @@ Coverage (implementation files in no unit) is reported, not gated, while the rol
 
 from __future__ import annotations
 
-from corpus_paths import numbered_subcore_paths
+
+
+from corpus_paths import numbered_subcore_paths, discover_corpus_paths, ADOPTED_IMPLEMENTATION_SUBDIRS
 
 import argparse
 import glob
@@ -67,7 +69,7 @@ def owner_info(root: Path, ident: str) -> dict | None:
     if not match:
         return None
     prefix, chapter, section, part = match.group(1).lower(), int(match.group(2)), match.group(3), match.group(4)
-    found = sorted(glob.glob(str(root / f"corpus_*/{prefix}_{chapter:02d}.{section}_*.md")))
+    found = sorted(str(path) for directory in ADOPTED_IMPLEMENTATION_SUBDIRS for path in (root / directory).glob(f"{prefix}_{chapter:02d}.{section}_*.md"))
     if len(found) != 1:
         return None
     path = Path(found[0])
@@ -132,13 +134,7 @@ def opening_stack(lines: list[str], heading_index: int) -> tuple[list[tuple[int,
 
 
 def corpus_files(root: Path) -> list[Path]:
-    return sorted(
-        list(root.glob("core_*.md"))
-        + numbered_subcore_paths(root)
-        + list(root.glob("definitions/*.md"))
-        + list(root.glob("corpus_*.md"))
-        + list(root.glob("corpus_*/*.md"))
-    )
+    return sorted(discover_corpus_paths(root))
 
 
 PROSE_LABEL_RE = re.compile(r"^(\s*)(?:- )?(?:\*\*|\*)?Implementation\b[^:\n]{0,40}:")
@@ -313,7 +309,7 @@ def audit(root: Path, registry: dict, write: bool = False) -> tuple[list[str], d
         listed[(unit["file"], unit["heading"])] = {o.split(" ", 1)[0] for o in unit["owners"]}
     for path in corpus_files(root):
         rel = path.relative_to(root).as_posix()
-        if not (rel.startswith("core_") or rel.startswith("subcore_")):
+        if not (rel.startswith("core_") or path.name.startswith("subcore_")):
             continue
         lines = path.read_text(encoding="utf-8").split("\n")
         for index, ids in prose_items(lines):

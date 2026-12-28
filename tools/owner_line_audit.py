@@ -61,6 +61,8 @@ Two implementation files state their role another way and are listed in
 
 from __future__ import annotations
 
+from corpus_paths import (DEFINITIONS_DIR, FORUM_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, SYSTEMS_DIR, is_numbered_subcore, numbered_subcore_paths)
+
 import argparse
 import audit_baseline
 import json
@@ -84,10 +86,10 @@ CORE_NON_OWNER: set[str] = set()
 CORE_PART_OPTIONAL = {"core_04.000_rights_part_a.md"}
 
 LAYERS = {
-    "corpus_forum": ("forum", "CF"),
-    "corpus_institutions": ("institutional", "CI"),
-    "corpus_systems": ("systems", "CS"),
-    "corpus_joint_structure": ("joint-structure", "CJS"),
+    FORUM_DIR: ("forum", "CF"),
+    INSTITUTIONS_DIR: ("institutional", "CI"),
+    SYSTEMS_DIR: ("systems", "CS"),
+    JOINT_STRUCTURE_DIR: ("joint-structure", "CJS"),
 }
 
 # path -> (regex a visible line must match, why the standard sentence is not used)
@@ -346,7 +348,7 @@ def check_pre_s1(rel: str, text: str) -> list[str]:
 
 def chapter_files(root: Path) -> list[str]:
     return sorted(
-        p.relative_to(root).as_posix() for pat in ("core_*.md", "subcore_*.md", "definitions/*.md") for p in root.glob(pat)
+        p.relative_to(root).as_posix() for p in [*root.glob("core_*.md"), *numbered_subcore_paths(root), *(root / DEFINITIONS_DIR).glob("*.md")]
         if p.is_file() and not re.search(r" \d+\.md$", p.name)
     )
 
@@ -428,7 +430,7 @@ def impl_files(root: Path) -> list[str]:
 
 
 def definition_files(root: Path) -> list[str]:
-    base = root / "definitions"
+    base = root / DEFINITIONS_DIR
     if not base.is_dir():
         return []
     return [
@@ -500,10 +502,10 @@ def audit(root: Path, *, shrink: bool = False) -> list[str]:
     for rel in chapter_files(root):
         text = (root / rel).read_text(encoding="utf-8")
         findings += check_pre_s1(rel, text)
-        if not rel.startswith(("core_", "subcore_")):
+        if not (rel.startswith("core_") or is_numbered_subcore(rel)):
             continue
-        subcore = rel.startswith("subcore_")
-        institution = bool(INSTITUTION_RE.match(rel))
+        subcore = is_numbered_subcore(rel)
+        institution = bool(INSTITUTION_RE.match(Path(rel).name))
         for message in check_core(rel, text, ids.get(rel)):
             if subcore and not institution and MISSING_CLAIM in message:
                 signature = re.sub(r"\(line \d+\)", "", message.split("OWNER-OPENING-01: ")[-1])

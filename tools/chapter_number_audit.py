@@ -6,7 +6,9 @@ enforce all registry, file, and home invariants, including historical findings.
 """
 from __future__ import annotations
 
-from corpus_paths import numbered_subcore_paths
+
+
+from corpus_paths import numbered_subcore_paths, DEFINITIONS_DIR, FORUM_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, SYSTEMS_DIR
 
 import argparse
 import audit_baseline
@@ -16,7 +18,7 @@ import sys
 from pathlib import Path
 
 REGISTRY = Path("tools/architecture/chapter_numbers.json")
-PREFIX_DIR = {"CJS": "corpus_joint_structure", "CI": "corpus_institutions", "CS": "corpus_systems", "CF": "corpus_forum"}
+PREFIX_DIR = {"CJS": JOINT_STRUCTURE_DIR, "CI": INSTITUTIONS_DIR, "CS": SYSTEMS_DIR, "CF": FORUM_DIR}
 TRACE_RE = re.compile(r'<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>\s*\n(.*?)\n</details>', re.S)
 LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 CORE_FILE_RE = re.compile(r"core_\d{2}\.\d{3}_[^/]+\.md$")
@@ -74,7 +76,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
     from collections import defaultdict
     by_band = defaultdict(set)
     apex_homes = {}
-    for path in sorted((root / "definitions").glob("*.md")):
+    for path in sorted((root / DEFINITIONS_DIR).glob("*.md")):
         rel = path.relative_to(root).as_posix()
         content = path.read_text(encoding="utf-8")
         for ident in re.findall(r"^#+ (Def\.[A-Z]\^) ", content, re.M):
@@ -168,7 +170,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
     # chapter number in the link label or its adjacent dotted citation survived
     # the 2026 consolidation in ordinary prose, outside the original Trace-only
     # check, so inspect all local Markdown links in the binding corpus.
-    candidates = list(root.glob("core_*.md")) + numbered_subcore_paths(root) + list(root.glob("definitions/*.md"))
+    candidates = list(root.glob("core_*.md")) + numbered_subcore_paths(root) + list((root / DEFINITIONS_DIR).glob("*.md"))
     for folder in PREFIX_DIR.values():
         candidates.extend((root / folder).glob("*.md"))
     for path in candidates:
@@ -219,7 +221,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
     )
     range_candidates: list[Path] = (
         list(root.glob("core_*.md"))
-        + numbered_subcore_paths(root) + list(root.glob("definitions/*.md"))
+        + numbered_subcore_paths(root) + list((root / DEFINITIONS_DIR).glob("*.md"))
         + list(root.glob("corpus_*.md"))
     )
     for folder in PREFIX_DIR.values():
@@ -285,7 +287,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
     trace_errors = audit_baseline.check_messages(root, "chapter_trace", trace_findings, rule="CHAPTER-NUMBER-01", shrink=shrink)
     problems.extend(message for _, _, message in trace_findings)
     problems.extend(error for error in trace_errors if error.startswith("chapter_trace:"))
-    disk = {path.relative_to(root).as_posix() for path in (root / "definitions").glob("*.md")}
+    disk = {path.relative_to(root).as_posix() for path in (root / DEFINITIONS_DIR).glob("*.md")}
     if disk != registered:
         problems.append(f"Definition registry paths disagree with disk: {sorted(disk ^ registered)}")
     core_homes = {int(row["core_home"]) for row in rows if row.get("layer") == "CORE" and row.get("status") == "active"}

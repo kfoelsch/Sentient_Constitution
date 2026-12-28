@@ -19,7 +19,9 @@ and the ``corpus_*`` subfiles.
 
 from __future__ import annotations
 
-from corpus_paths import numbered_subcore_paths
+
+
+from corpus_paths import discover_corpus_paths, numbered_subcore_paths
 
 import argparse
 import json
@@ -131,7 +133,7 @@ def anchors_of(path: Path) -> set[str]:
 
 
 def corpus_files(root: Path) -> list[Path]:
-    paths = list(root.glob("definitions/*.md")) + numbered_subcore_paths(root) + list(root.glob("core_*.md")) + list(root.glob("corpus_*.md")) + list(root.glob("corpus_*/*.md"))
+    paths = discover_corpus_paths(root)
     return sorted(paths)
 
 

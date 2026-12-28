@@ -21,7 +21,9 @@ is not expected to link them. The exit status is always 0.
 
 from __future__ import annotations
 
-from corpus_paths import numbered_subcore_paths
+
+
+from corpus_paths import numbered_subcore_paths, adopted_implementation_subfiles
 
 import argparse
 import json
@@ -112,7 +114,7 @@ def build(root: Path) -> dict:
         all_core[path.name] = {"links": links_in(lines), "text": "\n".join(lines)}
     rows = []
     annexes = []
-    for path in sorted(root.glob("corpus_*/*.md")):
+    for path in [root / rel for rel in adopted_implementation_subfiles(root)]:
         rel = path.relative_to(root).as_posix()
         text = path.read_text(encoding="utf-8")
         home_match = HOME_RE.search(text)

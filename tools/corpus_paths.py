@@ -98,6 +98,22 @@ def numbered_subcore_paths(root: Path) -> list[Path]:
     return sorted(p for p in paths if p.is_file())
 
 
+def is_numbered_subcore(rel: str) -> bool:
+    """Identify numbered subcore paths without confusing similarly named files."""
+    path = Path(rel)
+    return (path.parent.as_posix() in {".", OFFICES_DIR}
+            and path.name.startswith("subcore_") and path.name.endswith(".md"))
+
+
+def discover_corpus_paths(root: Path) -> list[Path]:
+    """Discover corpus files, including synthetic files used by audit tests."""
+    paths = [*root.glob("core_*.md"), *numbered_subcore_paths(root),
+             *(root / DEFINITIONS_DIR).glob("*.md"), *root.glob("corpus_*.md")]
+    for folder in ADOPTED_IMPLEMENTATION_SUBDIRS:
+        paths.extend((root / folder).glob("*.md"))
+    return sorted({p for p in paths if p.is_file()})
+
+
 def subcore_files(root: Path) -> list[str]:
     """Binding subcore files (TIER-PLACE-01): same force as the core, kept at the root."""
     return [path.relative_to(root).as_posix() for path in numbered_subcore_paths(root)] + [path.relative_to(root).as_posix() for path in sorted((root / DEFINITIONS_DIR).glob("*.md")) if path.is_file()]

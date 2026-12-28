@@ -56,6 +56,8 @@ Exits 0 on PASS, non-zero on any violation.
 
 from __future__ import annotations
 
+from corpus_paths import DEFINITIONS_DIR
+
 import argparse
 import re
 import sys
@@ -432,7 +434,7 @@ def audit_chapter_five(ch5_path: Path) -> list[str]:
         # Independent terms and semi-independent members were H4 in the band layout.
         # Dependent components may still carry only a partial set of bullets.
         m = (re.match(r"^#{3,4} Def\.[A-Z]-(?:I\d+|S\d+\.\d+) ", line)
-             if ch5_path.parent.name == "definitions" else H4_RE.match(line))
+             if ch5_path.parent.name == DEFINITIONS_DIR else H4_RE.match(line))
         if not m:
             continue
         slug = resolve_entry_slug(lines, idx)

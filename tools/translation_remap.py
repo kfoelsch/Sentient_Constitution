@@ -6,6 +6,8 @@ and changed text require review. Output is JSON Lines on stdout.
 """
 from __future__ import annotations
 
+from corpus_paths import numbered_subcore_paths
+
 import argparse
 from collections import Counter, defaultdict
 from dataclasses import asdict, dataclass
@@ -156,8 +158,8 @@ def main() -> int:
                 parser.error("Sources absent from base: " + ", ".join(sorted(missing)))
             paths = [p for p in paths if p in args.source]
         current = []
-        for path in sorted([*ROOT.glob("core_*.md"), *ROOT.glob("subcore_*.md")]):
-            current.extend(sections(path.name, path.read_text(encoding="utf-8")))
+        for path in sorted([*ROOT.glob("core_*.md"), *numbered_subcore_paths(ROOT)]):
+            current.extend(sections(path.relative_to(ROOT).as_posix(), path.read_text(encoding="utf-8")))
         if args.draft_dir:
             directory = (ROOT / args.draft_dir).resolve()
             if not directory.is_relative_to(ROOT) or not directory.is_dir():

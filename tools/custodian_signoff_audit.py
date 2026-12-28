@@ -3,7 +3,9 @@
 
 from __future__ import annotations
 
-from corpus_paths import numbered_subcore_paths
+
+
+from corpus_paths import numbered_subcore_paths, DEFINITIONS_DIR, ADOPTED_IMPLEMENTATION_SUBDIRS
 
 import argparse
 import json
@@ -14,12 +16,7 @@ from pathlib import Path
 LEDGER_REL = Path("tools/architecture/custodian_signoff.json")
 INVENTORY_REL = Path("doc_architecture/generated/support_documents_inventory.md")
 
-CORPUS_DIRS = (
-    "corpus_joint_structure",
-    "corpus_systems",
-    "corpus_institutions",
-    "corpus_forum",
-)
+CORPUS_DIRS = ADOPTED_IMPLEMENTATION_SUBDIRS
 CORPUS_HUBS = (
     "corpus_joint_structure.md",
     "corpus_systems.md",
@@ -75,7 +72,7 @@ def collect_support_groups(root: Path) -> list[tuple[str, list[Path]]]:
 
 def collect_layers(root: Path) -> dict[str, list[Path]]:
     core = sorted(root.glob("core_*.md"))
-    defs_dir = root / "definitions"
+    defs_dir = root / DEFINITIONS_DIR
     definitions = sorted(defs_dir.glob("*.md")) if defs_dir.is_dir() else []
     subcore = numbered_subcore_paths(root)
     corpus: list[Path] = []

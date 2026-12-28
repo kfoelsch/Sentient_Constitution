@@ -47,6 +47,8 @@ class SubcoreScopeTest(unittest.TestCase):
             with mock.patch.object(corpus_paths, "OFFICES_DIR", "offices"):
                 self.assertEqual(set(corpus_paths.subcore_files(root)), {
                     "offices/subcore_07.010_sample.md", "subcore_08.010_sample.md"})
+                self.assertTrue(corpus_paths.is_numbered_subcore("offices/subcore_07.010_sample.md"))
+                self.assertFalse(corpus_paths.is_numbered_subcore("other/subcore_07.010_sample.md"))
 
 
 if __name__ == "__main__":
