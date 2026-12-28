@@ -1088,6 +1088,16 @@
       "run": "auto",
       "writes": false
     },
+    "body-qualified-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false
+    },
+    "body-qualified-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "ground-qualified-audit": {
       "category": "vocab",
       "run": "auto",

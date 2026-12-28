@@ -171,7 +171,9 @@ This file is the constitutional owner of definitions on **harm and proportionali
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A limitation on constitutional values must match the size and likelihood of the [Harm](harm_and_proportionality.md#defa15-harm) or system-wide impact it legitimately addresses. Governance must meet at least the level required by the system's highest materially applicable classification. Greater authorized power, a more consequential role, or greater institutional influence increases — and must never reduce — the required strength of [Accountability](apex_accountability_leg.md#accountability) and [Oversight](apex_oversight_leg.md#oversight-constitutional) under [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and Chapter Two (*Values and Principles*) [§17.1 Governance as Authorized Structure](../core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure).
+    - **Covers:** A limitation on constitutional values must match the size and likelihood of the [Harm](harm_and_proportionality.md#defa15-harm) or system-wide impact it legitimately addresses, and governance must meet at least the level required by the system's highest materially applicable classification:
+      - Greater authorized power, a more consequential role, or greater institutional influence increases — and must never reduce — the required strength of [Accountability](apex_accountability_leg.md#accountability) and [Oversight](apex_oversight_leg.md#oversight-constitutional).
+      - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and Chapter Two (*Values and Principles*) [§17.1 Governance as Authorized Structure](../core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure): governing basis.
     - **Rule:** Match limitations to the size and likelihood of the legitimate harm or system impact, and meet the required governance level.
     - **Not a defense:** A stated aim does not justify a disproportionate limitation.
   - **Out of scope:** ordinary sizing judgments outside rights-affecting limitations or classification-scaled governance.
@@ -366,7 +368,9 @@ The following limits also apply:
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](privacy_and_information.md#defp-i5-info-sphere) under **Article XXII** (*Info-Sphere Integrity*). **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
+    - **Covers:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests (**Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) states this limit):
+      - ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and wellbeing-related resources under **Article III-A** (*Survival*);
+      - the [Info-Sphere](privacy_and_information.md#defp-i5-info-sphere) under **Article XXII** (*Info-Sphere Integrity*).
     - **Rule:** Freedom of action must yield where it causes verifiable harm to protected interests under the stated conditions.
     - **Not a defense:** A claim of collective freedom does not override the protected interests.
   - **Out of scope:** Offense or preference alone, without a [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact) pathway, is not collective harm.

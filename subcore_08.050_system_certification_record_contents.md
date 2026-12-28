@@ -108,7 +108,7 @@ The System Certification Record must identify, at minimum:
 
 The System Certification Record must identify, at minimum:
 
-- **System Classification Record:** the [System Classification Record](z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), or its required contents under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*), reflecting the evaluation under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation), stating:
+- **System Classification Record:** the [System Classification Record](z_subcore_definitions/system_certification.md#defc-s83-system-classification-record) (or its required contents under **CS-8.305** (*System classification machinery*)), reflecting the evaluation under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation), stating:
   - **System class and reasons:**
     - the assigned system class;
     - the classification rationale;
@@ -120,7 +120,7 @@ The System Certification Record must identify, at minimum:
     - uncertainty;
     - the certification interval scaled to system class, stated for each certification status; and
     - where classification is uncertain or contested, the precautionary system class relied on and any certification conditions pending resolution;
-- **Whole-system evaluation findings:** the material findings under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) and [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated), including findings on systemic scope, privacy joint-invocation, exit, assembly and dissent, time-consistency, governance, incentive, and contestability where implicated. Where systemic risk is in scope under [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors), these findings must include:
+- **Whole-system evaluation findings:** the material findings under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) and [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated), including findings on systemic scope, privacy joint-invocation, exit, assembly and dissent, time-consistency, governance, incentive, and contestability where implicated (where systemic risk is in scope, these findings must include):
   - [Risk Evaluation](z_subcore_definitions/safety_resilience_emergency.md#defc-s66-risk-evaluation) findings and the assumptions relied on;
   - [Risk Disclosure](z_subcore_definitions/transparency_and_audit.md#defo16-risk-disclosure) posture: who the disclosure is meant for or how it is routed, its timing relative to material decisions, and any justified hold-backs paired with usable substitutes; and
   - defects or certification conditions where evaluation or disclosure remains incomplete.
@@ -257,7 +257,9 @@ The System Certification Record must identify, at minimum:
   - the four seats required by [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (initiating, verify-or-authorize, record, and contest), including each holder and authority, and the [Charter Role Map](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) version in force when each seat was held;
   - every recusal, delegation, substitute, permitted merger, or emergency departure; and
   - enough control-line information to show that the operator or proponent did not verify its own certification claim or control the challenge to it;
-- **Challenge paths:** the named [Subcore 8-F — contestability paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) under [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) and the contestability chain under [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain), showing how affected parties can challenge at each step.
+- **Challenge paths:** showing how affected parties can challenge at each step:
+  - [Subcore 8-F — contestability paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) under [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification);
+  - [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain): the contestability chain.
 
 <a id="37-concerns-cause-and-remediation-readiness"></a>
 
@@ -265,7 +267,7 @@ The System Certification Record must identify, at minimum:
 
 The System Certification Record must identify, at minimum:
 
-- **Concerns raised in review and decision:** every objection, dissent, concern, and challenge raised during forum review or in reaching the outcome. It does not matter whether it came from a forum component, a member of the deciding body, a steward or operator, or an affected party, whether through a challenge path or a review submission under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review). For each, the System Certification Record states:
+- **Concerns raised in review and decision:** every objection, dissent, concern, and challenge raised during forum review or in reaching the outcome — from any forum component, deciding-body member, steward, operator, or affected party, via a challenge route or a review submission under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review). For each, the System Certification Record states:
   - who raised it (or that the submitter is anonymous or confidential) and what was raised;
   - how it was resolved, or why it remains open; and
   - any certification condition, reliance limit, or reopening trigger it produced;

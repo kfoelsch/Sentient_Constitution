@@ -53,13 +53,13 @@ Subcore 18-B is the constitutional owner of the **full procedure of special enfo
 
 *In plain terms: when money is taken or force is used, the details decide whether someone is hurt. Those details cannot be left for each adopter to loosen.*
 
-The guarantees in Subcore 18-A hold only if the steps that carry them out hold too. An adopter free to reorder the force ladder, shorten a freeze's end date, or let the body that used force review itself could empty each guarantee while keeping its words. Fixing the sequence, the limits, and the reviews in the Constitution means a sentient facing a freeze or force is protected the same way wherever they are, and anyone can tell when a step went beyond what was allowed.
+The guarantees in Subcore 18-A hold only if the steps that carry them out hold too. An adopter free to reorder the force ladder, shorten a freeze's end date, or let the enforcement body that used force review itself could empty each guarantee while keeping its words. Fixing the sequence, the limits, and the reviews in the Constitution means a sentient facing a freeze or force is protected the same way wherever they are, and anyone can tell when a step went beyond what was allowed.
 
 **Grounded in:**
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every freeze, seizure, and use of force is recorded and answers to a named body;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every freeze, seizure, and use of force is recorded and answers to a named enforcement body;
     - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): every use of force and every death goes to independent review;
     - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): freezes end, standoffs are reviewed at every prompt-review interval, and evaluation plans carry deadlines;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
@@ -159,7 +159,7 @@ Responders must apply [Subcore 18-E — Trauma-Informed Participation, Safe Cont
 
 Only enforcement bodies authorized and trained for it may use force, and Subcore 18-A's floors bind every one of them. Where the authority comes from depends on the adopter:
 
-- **An adopter under another sovereign's law:** where the adopting body is subject to the law of a nation, state, or other external jurisdiction, force is used only by enforcement bodies that already hold that authority under that law. The issuing forum asks them to act, and the adopter arranges in advance how such requests will be made and met. Nothing in Subcore 18-A gives the adopter or its bodies a power to use force that the external law does not give.
+- **An adopter under another sovereign's law:** where the adopting body is subject to the law of a nation, state, or other external jurisdiction, force is used only by enforcement bodies that already hold that authority under that law. The issuing forum asks them to act, and the adopter arranges in advance how such requests will be made and met. Nothing in Subcore 18-A gives the adopter or its institutions a power to use force that the external law does not give.
 - **A sovereign adopter:** where the adopting body is not subject to an external jurisdiction, it may name and train its own enforcement body under Subcore 18-A, with the separation of duties in [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), published rules on its use of force, and independent oversight of every use.
 
 How this Constitution relates to external law is set out in [Chapter Twenty-Two §7 Relation to Applicable External Law](core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
@@ -194,7 +194,7 @@ Some uses of force are never allowed:
 <a id="44-the-force-ladder"></a>
 #### 4.4 The Force Ladder
 
-Non-lethal force is preferred to force that risks injury, and indirect force is preferred to force applied directly to the body. There is one ladder for every situation; what changes is how fast it is climbed ([§4.5 Pace: Active Attack and Standoff](#45-pace-active-attack-and-standoff)). Force moves up a force level only when the force level below has failed or plainly cannot work:
+Non-lethal force is preferred to force that risks injury, and indirect force is preferred to force applied directly to the sentient's physical body. There is one ladder for every situation; what changes is how fast it is climbed ([§4.5 Pace: Active Attack and Standoff](#45-pace-active-attack-and-standoff)). Force moves up a force level only when the force level below has failed or plainly cannot work:
 
 1. **Presence and containment:** a visible, trained presence, a perimeter, time, and distance, so the sentient cannot leave or harm others while talking continues. In a standoff, this force level also includes:
    - **Info-Sphere access:** the sentient's [Info-Sphere](z_subcore_definitions/privacy_and_information.md#defp-i5-info-sphere) access is limited to emergency services and the enforcement contact for the matter, so that they cannot use it to plan or coordinate violence.
@@ -203,7 +203,7 @@ Non-lethal force is preferred to force that risks injury, and indirect force is 
      - **Private transportation** ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)): during a standoff authorized under [§4.5 Pace: Active Attack and Standoff](#standoff), the enforcement body may disable private transportation under the sentient's control at force level 1 only when it can do so safely and without affecting anyone else.
    - **Trusted voices continue:** contact with trusted helpers under [§4.2 Before Force](#trusted-voices) (*Trusted voices*) goes on through the same enforcement channel, alongside the demand to surrender.
    - **Demand to surrender:** through that enforcement channel, the sentient is told clearly to turn themselves in, that they must come unarmed, how to do so safely, and every step that will follow if they do not. Any talks about surrender go through the same channel.
-2. **Indirect means:** steps that act on the surroundings rather than the body, such as barriers, nets, disabling a car, drone, or other device, light and sound, and remotely stopping the systems the sentient is using. The limited permission for private transportation at force level 1 applies only during an authorized standoff. No system may be stopped that keeps anyone alive, such as medical equipment, without the same care as force that risks injury. In a standoff, this force level also includes, in this order:
+2. **Indirect means:** steps that act on the surroundings rather than the sentient's physical body, such as barriers, nets, disabling a car, drone, or other device, light and sound, and remotely stopping the systems the sentient is using. The limited permission for private transportation at force level 1 applies only during an authorized standoff. No system may be stopped that keeps anyone alive, such as medical equipment, without the same care as force that risks injury. In a standoff, this force level also includes, in this order:
    - **Freeze above the protected minimum and power cut:** all access to resources is frozen except the protected minimum, and power to where the sentient is staying is cut.
    - **Full freeze and water cut:** the protected amount is frozen too, and water to where the sentient is staying is cut.
 3. **Non-lethal direct means:** restraint and incapacitation that carry a low risk of injury, such as tranquilizer darts and similar agents, used with medical support on hand to manage dose and reaction.
@@ -305,15 +305,15 @@ The Exceptional Powers Review Office (ERO) under [Subcore 18-A §5.1 Exceptional
 The evaluator must apply [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) to each enforcement evaluation. These additional triggers and safeguards apply even when the general procedure alone would not require an evaluation.
 
 - **Opening an evaluation:**
-  - **Triggers:** a root-cause evaluation opens when a forum refers a pattern under [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement): the same kind of binding order repeatedly missing its time limits, or refusals, stalling, or mal-enforcement recurring at the same body or across the same class of systems or institutions. Any affected party or protected reporter may ask a forum to refer.
+  - **Triggers:** a root-cause evaluation opens when a forum refers a pattern under [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement): the same kind of binding order repeatedly missing its time limits, or refusals, stalling, or mal-enforcement recurring at the same institution or across the same class of systems or institutions. Any affected party or protected reporter may ask a forum to refer.
   - **Automatic triggers:** an evaluation also opens without a referral when:
-    - the same body misses time limits, or has refusals, stalling, or mal-enforcement findings, in more than a published share of its cases over a review period. Each adopter publishes that share of cases and the period, and the threshold may not be set so high that a recurring failure escapes evaluation; or
+    - the same institution misses time limits, or has refusals, stalling, or mal-enforcement findings, in more than a published share of its cases over a review period. Each adopter publishes that share of cases and the period, and the threshold may not be set so high that a recurring failure escapes evaluation; or
     - any step of enforcement causes a death or serious bodily injury.
 
-    The published share may be no higher than one in ten cases of the same kind at one body, over a period no longer than the **root-cause review period** of one year; an adopter may set it lower.
+    The published share may be no higher than one in ten cases of the same kind at one institution, over a period no longer than the **root-cause review period** of one year; an adopter may set it lower.
 - **Conducting the evaluation:**
   - **Lead evaluator:** the ERO under [Subcore 18-A §5.1 Exceptional Powers Review Office](subcore_18.010_special_enforcement.md#51-exceptional-powers-review-office) leads each evaluation and brings its own case findings and evidence to it. Where the ERO's own reviews are among the failures being evaluated, or the ERO is otherwise implicated or conflicted, an independent substitute leads under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
-  - **Independence:** the lead evaluator must be independent of the body being evaluated, as required by [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
+  - **Independence:** the lead evaluator must be independent of the institution being evaluated, as required by [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
   - **Methods:** apply both [§5.1 Statistical Process Control](#51-statistical-process-control) and [§5.2 Training Evaluation](#52-training-evaluation) in every evaluation.
 - **Findings and follow-up:**
   - **Findings and plan:** findings are published, with personal information protected. Where they show a cause, the evaluator recommends a corrective plan, and the forum that referred the pattern orders the plan with deadlines.

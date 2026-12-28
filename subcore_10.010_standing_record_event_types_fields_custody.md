@@ -308,7 +308,8 @@ For Standing Records, this section adds:
   - **Declines the seat:** Having the access or technical ability to enter the Standing Record gives them no authority to enter it.
   - **Names the request and the gap:** They name both in the log.
   - **Sends the Standing Record on:** They send it by the route in *Where the Standing Record goes* above.
-  - **Keeps their other duties:** The duties they already have under [Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody) (*Stewards inside the subject*) continue: they halt what they control, log the reconstructable set, preserve the evidence they hold, notify, and escalate. None of those acts verifies the facts or enters the Standing Record. The log and the preserved evidence go with the Standing Record as inputs for the authority that verifies it; they are not an entry, and they do not decide the facts.
+  - **Keeps their other duties:** The duties they already have under [Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody) (*Stewards inside the subject*) continue: they halt what they control, log the reconstructable set, preserve the evidence they hold, notify, and escalate:
+    - None of those acts verifies the facts or enters the Standing Record; the log and preserved evidence go with the Standing Record as inputs for the verifying authority and do not decide the facts.
 
 <a id="6-informal-and-small-scope-records"></a>
 ### 6. Informal and Small-Scope Records
@@ -332,7 +333,7 @@ Separation of duties scales with material stake, not with formality, as [Subcore
     - **Mutual aid and care:** neighbors sharing food and tools (mutual aid), and looking after a sick or aging neighbor (care);
     - **Stewardship, repair, and teaching:** keeping a shared garden or creek in good shape (maintenance and community stewardship), fixing a neighbor's pipes (repair), and tutoring or showing someone a skill (teaching).
 - **Who fills the verify seat:** For that work, the verify seat is satisfied by **any independent body with published authority to rely on the Standing Record**, which then acts as the verifying authority.
-  - **Who that usually is:** Often the body that will rely on the Standing Record: a local group such as a watershed council, an organization that funds the work or keeps it going, the **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*) records-recognition authority (a body that recognizes records of community work like this), or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
+  - **Who that usually is:** Often the relying body, the one that will use on the Standing Record: a local group such as a watershed council, an organization that funds the work or keeps it going, the **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*) records-recognition authority (an institution that recognizes records of community work like this), or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
 - **What does not count:** The verify seat is not satisfied by the formality of the verifying authority.
 
 <a id="61-who-may-ask"></a>
@@ -371,7 +372,7 @@ Verification materials and seat separation apply on the same independent terms a
   - **The group's own log:** The sentient who kept it is the recorder and a witness under [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
 - the relying body's record custodian enters and holds what a separate verifying authority has verified:
   - **Who may not hold either seat:** Neither the record custodian nor the verifying authority may be a claimant or in a claimant's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
-  - **One body, two seats:** The same relying body may host both seats under a published Charter Role Map with auditable, contestable independence safeguards.
+  - **One relying body, two seats:** The same relying body may host both seats under a published Charter Role Map with auditable, contestable independence safeguards.
   - **Never the same one:** No authority, custodian, or sentient may perform both duties on the same Standing Record.
 
 <a id="63-groups-and-violations"></a>

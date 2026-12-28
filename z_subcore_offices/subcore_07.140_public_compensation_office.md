@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-N**. It was added on 2026-12-13.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Compensation Office*); [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Compensation Office*); [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 > **Read with:** [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), [Chapter Twelve §4.4.2 Misaligned Rewards](../core_12.000_violation_consequences.md#442-misaligned-rewards), and [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay).
 > **Downstream:** adopted implementation text that sets the pay schedule forms, the outcome measure templates, the scoring rule catalog, and the deferred reward account rules.
 
@@ -21,14 +21,14 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (2.050 §19.1.1).
 
 </details>
 
 <br>
 
-*In plain terms: pay shapes what sentients do. An independent office sets the pay of public roles by published formula, ties part of it to long-term results where those can be measured honestly, holds the deferred part until the results are known, and checks that no measure is being gamed. No public body sets its own pay, and no one can use pay to lean on a body for what it finds.*
+*In plain terms: pay shapes what sentients do. An independent office sets the pay of public roles by published formula, ties part of it to long-term results where those can be measured honestly, holds the deferred part until the results are known, and checks that no measure is being gamed. No public body sets its own pay, and no one can use pay to lean on a public institution for what it finds.*
 
 **Purpose:** The Public Compensation Office sets the pay and rewards of public roles by published formula, so that they follow long-term outcomes and performance as [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*) requires, and so that pay can never be used to steer what a public institution finds or decides.
 
@@ -49,7 +49,7 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
   - holds deferred rewards until outcomes are known (§6 *Deferred Rewards*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Who it covers:** every decision seat and staff role of a public institution, as [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution, including members of the Public Backup Office's reserve corps when they answer a call.
@@ -57,16 +57,16 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
 **Out of scope:** The office sets pay by published formula and holds deferred rewards. It does not:
 
 - **Single anyone out:** decide the pay of a named sentient. It sets pay only by published formula and schedule;
-- **Set others' money:** set private pay, or any body's funding floor. It may publish model incentive designs, which bind no one and which private bodies are free to adopt or ignore;
+- **Set others' money:** set private pay, or any Independent Body's funding floor. It may publish model incentive designs, which bind no one and which private bodies are free to adopt or ignore;
 - **Judge:** decide any case, find a violation, order forfeiture, or assess individual conduct outside the published measures; or
 - **Direct:** direct any institution's work, findings, or decisions. No measure it designs may require a particular finding.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - every public role is paid on one published schedule, by the kind of work, the competency it needs, and the responsibility it carries, and base pay alone meets the Fair Compensation standard of **Article III-C** (*Labor and Economic Floor*);
-- no public body sets its own pay, and pay changes only from the next funding cycle and never single out a body for what it found or decided;
+- no public body sets its own pay, and pay changes only from the next funding cycle and never single out a public institution for what it found or decided;
 - outcome rewards rest on published measures scored so that honesty pays best, never on the volume of acts against others, how a case is decided, or whether a finding is welcome, and measures that stop tracking their outcomes are retired; and
-- it sets no private pay, judges no one's conduct, orders no forfeiture, and directs no body's work.
+- it sets no private pay, judges no one's conduct, orders no forfeiture, and directs no public institution's work.
 
 <a id="2-why-the-public-compensation-office-exists"></a>
 ### 2. Why the Public Compensation Office Exists
@@ -81,9 +81,9 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
 
 <br>
 
-*In plain terms: when each body sets its own pay, it pays itself too much; when those who fund it set the pay, they can punish it for unwelcome findings. Pay tied to the wrong measure gets the wrong work. One independent office, working by published formula, avoids all three.*
+*In plain terms: when each public institution sets its own pay, it pays itself too much; when those who fund it set the pay, they can punish it for unwelcome findings. Pay tied to the wrong measure gets the wrong work. One independent office, working by published formula, avoids all three.*
 
-Pay set by each public body for itself invites self-dealing. Pay set by whoever funds a body becomes a quiet lever over what the body finds, which defeats the independence that [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) protects. Pay tied to activity rewards activity: counting warnings rewards crying wolf, and counting fines rewards fining. Long-term rewards need measures that cannot be gamed, scoring that makes honesty pay, and someone to hold deferred pay for years after a term ends. Each of these needs skill, a public method, and distance from those who are paid.
+Pay set by each public body for itself invites self-dealing. Pay set by whoever funds a public institution becomes a quiet lever over what the public institution finds, which defeats the independence that [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) protects. Pay tied to activity rewards activity: counting warnings rewards crying wolf, and counting fines rewards fining. Long-term rewards need measures that cannot be gamed, scoring that makes honesty pay, and someone to hold deferred pay for years after a term ends. Each of these needs skill, a public method, and distance from those who are paid.
 
 **Grounded in:**
 
@@ -135,17 +135,17 @@ The Public Compensation Office is an Independent Body and meets [Chapter Seven �
 
 The office publishes one **public pay schedule** for its adopter, by formula:
 
-- **Pay categories:** the schedule has a small number of published pay categories. Each public role is placed in one category by the kind of work, the competency gate it requires, and the responsibility it carries, so that comparable work in different bodies gets comparable pay.
+- **Pay categories:** the schedule has a small number of published pay categories. Each public role is placed in one category by the kind of work, the competency gate it requires, and the responsibility it carries, so that comparable work in different public institutions gets comparable pay.
 - **Never below the floor:** base pay alone meets the Fair Compensation standard, before any outcome reward.
 - **Open method:** the formula, its inputs, and its reasons are published, and any sentient may comment on a draft before it takes effect.
 
-**Protection of pay:** pay may not be used to pressure any body:
+**Protection of pay:** pay may not be used to pressure any public institution:
 
 - **Cycle protection:** a change to the schedule takes effect only from the start of the next [funding cycle](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and no one's base pay is cut during a term except by a change that applies to every comparable role alike.
-- **No body sets its own:** no public institution, and no governing authority for its own seats, sets or changes its own pay.
-- **No pay for findings:** no change to the schedule may single out a body, or a role in one body, because of what that body found, decided, or published.
-- **No indirect pressure (burden on the office):** the office may not punish or pressure a body indirectly — such as by recategorizing its roles, rewriting formula weights, or cutting its outcome-reward share — after an unwelcome finding, decision, or publication:
-  - where a schedule or reward change follows an unwelcome finding, decision, or publication and disproportionately reduces pay for that body or its roles, the Public Compensation Office carries the burden of proving that the change rests on independent, neutral criteria verified under [Subcore 3-C — Burden of Proof, Traceability, and Verification](../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification); and
+- **No one sets its own:** no public institution, and no governing authority for its own seats, sets or changes its own pay.
+- **No pay for findings:** no change to the schedule may single out a public institution, or a role in one public institution, because of what that public institution found, decided, or published.
+- **No indirect pressure (burden on the office):** the office may not punish or pressure a public institution indirectly — such as by recategorizing its roles, rewriting formula weights, or cutting its outcome-reward share — after an unwelcome finding, decision, or publication:
+  - where a schedule or reward change follows an unwelcome finding, decision, or publication and disproportionately reduces pay for that public institution or its roles, the Public Compensation Office carries the burden of proving that the change rests on independent, neutral criteria verified under [Subcore 3-C — Burden of Proof, Traceability, and Verification](../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification); and
   - the affected body or role holder does not have to prove retaliatory intent.
 
 <a id="5-outcome-rewards"></a>
@@ -210,7 +210,7 @@ The office reviews each outcome measure for gaming and for proxy divergence:
 
 Outcome rewards are deferred and held as follows:
 
-- **Own account:** each role holder's deferred rewards are held in an account in their name, apart from the budget of the body they serve, so that no budget cut can reach them.
+- **Own account:** each role holder's deferred rewards are held in an account in their name, apart from the budget of the public institution they serve, so that no budget cut can reach them.
 - **Paid as outcomes resolve:** a reward is paid when the outcome it rests on is known, including after the role holder's term or service ends. On death it passes to their heirs on the same terms.
 - **Adjusted by rule:** where an outcome turns out worse than first measured, the unpaid reward is reduced by the published rule for that measure. Nothing already paid is taken back by this office.
 - **Misconduct stays with forums:** forfeiture or clawback for misconduct is ordered only by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](../core_12.000_violation_consequences.md#442-misaligned-rewards), and the office carries out that order.
@@ -221,7 +221,7 @@ Outcome rewards are deferred and held as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -230,7 +230,7 @@ Outcome rewards are deferred and held as follows:
 
 *In plain terms: the office relies on others for the outcome data and for verifying its work, and other offices use its scoring.*
 
-The office works with other bodies as follows:
+The office works with other institutions as follows:
 
 - **Outcome data:** the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)) publishes the outcome data that rewards are scored against. Where no such data exists, the office says so.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the schedule's inputs, the scores, and the deferred reward accounts.
@@ -254,15 +254,15 @@ The office works with other bodies as follows:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
 - **Public trail:** the public pay schedule and its formula, every outcome measure and scoring rule, its proxy reviews, and totals of deferred rewards held and paid. Each role holder may see their own account in full.
 - **Yearly report:** the current public pay schedule, every outcome measure added, reviewed, or retired for proxy divergence, and totals of deferred rewards held, adjusted, and paid.
-- **Challenge:** a role holder, a body, or any sentient affected by a schedule, measure, or score may challenge it.
+- **Challenge:** a role holder, a public institution, or any sentient affected by a schedule, measure, or score may challenge it.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control
@@ -294,7 +294,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

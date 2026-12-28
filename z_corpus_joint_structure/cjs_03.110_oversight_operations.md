@@ -24,9 +24,11 @@
 
 Core home: 03
 
-This file is the joint-structure implementation home for **Oversight leg (CJS-3.110 §2 (*Oversight: Reflexive Transparency and Accountability Terms*)–CJS-3.110 §6 (*Oversight: Integrity Assurance and Resilience Operations*) / oDef.2–oDef.6)**. It holds the **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*) annex; the related **CJS-3.115 §3** (*Audit process home*) is in [cjs_03.115_audit_process.md](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3).
+This file is the joint-structure implementation home for **Oversight leg (CJS-3.110 §2 (*Oversight: Reflexive Transparency and Accountability Terms*)–CJS-3.110 §6 (*Oversight: Integrity Assurance and Resilience Operations*) / oDef.2–oDef.6)**.
 
 *In plain terms: These clusters carry the **Oversight** leg into working terms: making a system explain itself, keeping enough record to reconstruct what happened, scaling who may see what, verifying claims independently, and keeping assurance itself resilient. They must be read together, because one strong control cannot rescue a weak link elsewhere.*
+
+It holds the **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*) annex; the related **CJS-3.115 §3** (*Audit process home*) is in [cjs_03.115_audit_process.md](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3).
 
 ## Purpose, Role, and Scope
 
@@ -298,7 +300,7 @@ Transparency, audit, and verification-integrity duties
 
 <br>
 
-*In plain terms: this is the machine-facing auditability checklist for **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit Process Home (oDef.3)*). Start at the **[CJS-3.115 §3 audit process home](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** for what / why / how / when.*
+*In plain terms: this is the machine-facing auditability checklist for **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*). Start at the **[CJS-3.115 §3 audit process home](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** for what / why / how / when.*
 
 The guidepost **oDef** rules below are the compliance checklist for the process home. They do not replace the what / why / how / when guide. Access levels and audit-output disclosure continue in **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); independent claim verification continues in **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
 
@@ -531,7 +533,9 @@ Class A/B/C public-interest visibility
 *In plain terms: for Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must give a usable public view of the system's purpose, class, dependencies, status, material risks, performance, failures, governance, audit outcomes, effects, and constitutional compliance.*
 
 - **What it is**
-  - **In scope:** For Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must cover the system purpose, classification, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance — including, at public-baseline fidelity, a usable public view of the governing System Charter, [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), [System Data Types Record](../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record), and [System Certification Record](../z_subcore_definitions/system_certification.md#defc-s82-system-certification-record) — subject to [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data handling. **Type O** is the publication posture for that floor; **Type E** and **Type G** are source domains, not substitutes for it.
+  - **In scope:** For Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must cover the system purpose, classification, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance:
+    - That includes, at public-baseline fidelity, a usable public view of the governing System Charter, [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), [System Data Types Record](../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record), and [System Certification Record](../z_subcore_definitions/system_certification.md#defc-s82-system-certification-record).
+    - Publication is subject to [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data handling; **Type O** is the publication posture for that floor, and **Type E** and **Type G** are source domains, not substitutes for it.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in class A/B/C public-interest visibility.
 <a id="class-a-b-c-public-interest-visibility-a"></a>
 - **How to measure and assess**
@@ -601,7 +605,9 @@ Restriction scope and justification discipline
 *In plain terms: access restrictions include limits on public visibility, affected-party notice, qualified audit access, forensic reconstruction, evidence review, participation records, or challenge materials.*
 
 - **What it is**
-  - **In scope:** Access restrictions include limits on public visibility, affected-party notice, qualified audit access, forensic reconstruction, evidence review, participation records, or challenge materials. They must be narrow, justified, tied to time or review points, and open to audit. A dispute about access to or the scope of restricted information goes first to the restricted information authority under [CF-15.415 §10](../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-10-restricted-information-authority) (*Restricted Information Authority*), with appeal in the related forum. Other restrictions that materially affect rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues must retain the applicable independent or secondary review route under [CF-15.420](../z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*).
+  - **In scope:** Access restrictions include limits on public visibility, affected-party notice, qualified audit access, forensic reconstruction, evidence review, participation records, or challenge materials; they must be narrow, justified, tied to time or review points, and open to audit:
+    - A dispute about access to or the scope of restricted information goes first to the restricted information authority under [CF-15.415 §10](../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-10-restricted-information-authority) (*Restricted Information Authority*), with appeal in the related forum.
+    - Other restrictions that materially affect rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues must retain the applicable independent or secondary review route under [CF-15.420](../z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in restriction scope and justification discipline.
 <a id="restriction-scope-and-justification-discipline-a"></a>
 - **How to measure and assess**
@@ -709,7 +715,9 @@ Material-claim verification scope
 *In plain terms: material claims about behavior, compliance, impact, safety, reliability, environmental effects, information integrity, governance, or algorithms must be independently verifiable where feasible.*
 
 - **What it is**
-  - **In scope:** Material claims about behavior, compliance, impact, safety, reliability, environmental effects, information integrity, governance, or algorithms must be independently verifiable where feasible. The required form and degree of reproducibility, including replication where the standard calls for it, are set in published expert-evidence standards by Technical Forums under [Chapter Sixteen §3.2 (*Technical Forum Domains*)](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [CF-15.440 (*Technical specialist forums and specialist chambers*), §§3 and 7–10](../z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md#cf-15440-4-core-functions). The lead forum applies the standard to the case; a stricter application remains available where the Constitution or materially distinct facts require it.
+  - **In scope:** Material claims about behavior, compliance, impact, safety, reliability, environmental effects, information integrity, governance, or algorithms must be independently verifiable where feasible:
+    - The required form and degree of reproducibility, including replication where the standard calls for it, are set in published expert-evidence standards by Technical Forums under [Chapter Sixteen §3.2 (*Technical Forum Domains*)](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [CF-15.440 (*Technical specialist forums and specialist chambers*), §§3 and 7–10](../z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md#cf-15440-4-core-functions).
+    - The lead forum applies the standard to the case; a stricter application remains available where the Constitution or materially distinct facts require it.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in material-claim verification scope.
 <a id="material-claim-verification-scope-a"></a>
 - **How to measure and assess**
@@ -955,7 +963,7 @@ Cross-institution coordination and escalation chain
     **Primary assessment:** Evaluation must verify conflict-order handling, deadlock-breaker path, evidence-sharing boundaries, accountability assignment, external-review triggers for persistent internal deadlock, independent-investigative-service backup routing under [**CF-15.435**](../z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent investigative service and prosecution interface*), cross-forum anti-self-judging routing under `core_15.000_forum.md` **Chapter Fifteen** (*Standards, Routing, and Forum Cases*), and records sufficient to review transfer, recusal, unavailability, backup designation, and lawful-panel formation.
 <a id="cross-institution-coordination-and-escalation-chain-c"></a>
 - **What must hold**
-  - **Primary failure:** Leave shared jurisdiction without a usable escalation path, to resolve deadlock through the body whose independence is materially contested, to transfer matters without a reasoned record, or to let emergency incapacity, concentration, capture indicators, local enforcement involvement, security-service involvement, private-contractor involvement, or parallel-body involvement defeat independent backup routing.
+  - **Primary failure:** Leave shared jurisdiction without a usable escalation path, to resolve deadlock through the institution whose independence is materially contested, to transfer matters without a reasoned record, or to let emergency incapacity, concentration, capture indicators, local enforcement involvement, security-service involvement, private-contractor involvement, or parallel-body involvement defeat independent backup routing.
 
 <a id="external-assurance-trigger-minimum"></a>
 External assurance trigger minimum
@@ -1014,16 +1022,21 @@ Influence-contact and lobbying boundaries
 *In plain terms: where an interested party could materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a decision participant, staff member, facilitator, briefing source, or appointing authority, the owner text must set contact and disclosure rules while preserving lawful advocacy.*
 
 - **What it is**
-  - **In scope:** Where an [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) could materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a member, panelist, staff member, facilitator, briefing source, or appointing authority, the owner text must maintain published contact rules, an independent contact record, disclosure of material contacts in the matter record, routing of offers and pressure as integrity triggers, post-service and prospective-role conflict rules, rules for contact made by, through, or at the scale of a system (including approach aimed at systems the body uses), and a lawful-advocacy carve-out.
+  - **In scope:** Where an [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) could materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a member, panelist, staff member, facilitator, briefing source, or appointing authority, the owner text must maintain:
+    - published contact rules, an independent contact record, disclosure of material contacts in the matter record, and routing of offers and pressure as integrity triggers;
+    - post-service and prospective-role conflict rules, rules for contact made by, through, or at the scale of a system (including approach aimed at systems the covered body uses), and a lawful-advocacy carve-out.
   - **Out of scope:** open advocacy, petition, and public comment made on the matter record; ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in influence-contact and lobbying boundaries.
 <a id="influence-contact-and-lobbying-boundaries-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** published contact rules by body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available
+  - **Primary measure:** published contact rules by covered body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available
 
-    **Primary assessment:** Evaluation must verify the published contact rules by body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available, and that a sample of decisions can be reconstructed against the contact record.
+    **Primary assessment:** Evaluation must verify the published contact rules by covered body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available, and that a sample of decisions can be reconstructed against the contact record.
 <a id="influence-contact-and-lobbying-boundaries-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat influence-contact boundaries as satisfied when the contact record is kept by the member or staff member contacted without an independence safeguard, when material contacts surface only after the decision, when an offer of benefit or a threat is handled as ordinary correspondence, when a decision relies on evidence or argument that arrived only through private contact, when volume is counted as support, when submitted material is treated as instructions, when system-to-system contact goes unrecorded, or when the rules are used to keep affected sentients away from a body that must hear them.
+  - **Primary failure:** Treat influence-contact boundaries as satisfied when:
+    - the contact record is kept by the member or staff member contacted without an independence safeguard, material contacts surface only after the decision, or an offer of benefit or a threat is handled as ordinary correspondence;
+    - a decision relies on evidence or argument that arrived only through private contact, volume is counted as support, or submitted material is treated as instructions;
+    - system-to-system contact goes unrecorded, or the rules are used to keep affected sentients away from a covered body that must hear them.
 
 <a id="integrity-trigger-routing-chain"></a>
 Integrity-trigger routing chain
@@ -1031,7 +1044,8 @@ Integrity-trigger routing chain
 *In plain terms: when a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain rather than separate owner-file silos.*
 
 - **What it is**
-  - **In scope:** When a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo. The chain carries out the floors of [Subcore 4-F §4 What a Trigger Sets Off](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-F §5 When a Trigger Becomes Misconduct](../subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) and does not narrow them.
+  - **In scope:** When a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo:
+    - The chain carries out the floors of [Subcore 4-F §4 What a Trigger Sets Off](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-F §5 When a Trigger Becomes Misconduct](../subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) and does not narrow them.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in integrity-trigger routing chain.
 <a id="integrity-trigger-routing-chain-a"></a>
 - **How to measure and assess**
@@ -1074,7 +1088,9 @@ Selection-funding integrity controls
     **Primary assessment:** Evaluation must verify the share of selection funds by source type and from the largest donors, the donor cap and third-party limit against their defaults with published reasons for any departure, time from gift to public register entry, aggregation of related donors, protected-identity requests and their verification, audit, clawback, and disqualification outcomes, and the outcome review, including any shift of funding into channels the rules do not cover.
 <a id="selection-funding-integrity-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat selection funding as controlled when the register names only intermediaries, when institutional or outside money enters through owners, employees, loans, in-kind support, or third parties, when the audit body answers to the candidates or appointers it audits, when a protected-identity route hides the amount or the fact of a gift, when a cap or limit departs from its default without published reasons, or when the outcome review checks compliance only and never looks for leaks.
+  - **Primary failure:** Treat selection funding as controlled when:
+    - the register names only intermediaries, institutional or outside money enters through owners, employees, loans, in-kind support, or third parties, or the audit body answers to the candidates or appointers it audits;
+    - a protected-identity route hides the amount or the fact of a gift, a cap or limit departs from its default without published reasons, or the outcome review checks compliance only and never looks for leaks.
 
 <a id="shared-anti-capture-control-stack"></a>
 Shared anti-capture control stack
@@ -1099,7 +1115,10 @@ Sortition and civic-lottery integrity controls
 *In plain terms: where sortition or another randomized selection materially shapes governing, oversight, review, procurement, audit, agenda-setting, or constitutional-deliberation authority, the process must protect the draw, eligibility, independence, participants, and routes to contest selection failure or manipulation.*
 
 - **What it is**
-  - **In scope:** Where sortition, civic lottery, representative draw, or comparable randomized participation materially shapes governing, oversight, review, procurement, audit, agenda-setting, or constitutional-deliberation authority, the civic-lottery pathway must protect randomization integrity, eligibility and exclusion rules, replacement and rotation rules, participant access supports, briefing-source independence, facilitator and staff separation, contact and lobbying boundaries (the strictest level of Influence-contact and lobbying boundaries), intimidation safeguards, post-service benefit controls, and contest routes for selection failure, manipulation, capture, or procedural distortion.
+  - **Whose rules:** The rules for sortition are set only in [Subcore 19-D Sortition Integrity](../subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity). This entry says how to check that a draw kept them, and sets no rules of its own for filling a seat.
+  - **In scope:** Where sortition, civic lottery, representative draw, or comparable randomized participation materially shapes governing, oversight, review, procurement, audit, agenda-setting, or constitutional-deliberation authority, the civic-lottery route must protect:
+    - randomization integrity, eligibility and exclusion rules, replacement and rotation rules, participant access supports, briefing-source independence, and facilitator and staff separation;
+    - contact and lobbying boundaries (the strictest level of Influence-contact and lobbying boundaries), intimidation safeguards, post-service benefit controls, and contest routes for selection failure, manipulation, capture, or procedural distortion.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in sortition and civic-lottery integrity.
 <a id="sortition-and-civic-lottery-integrity-controls-a"></a>
 - **How to measure and assess**
@@ -1108,7 +1127,7 @@ Sortition and civic-lottery integrity controls
     **Primary assessment:** Evaluation must verify the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, compensation and accommodation design, conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 <a id="sortition-and-civic-lottery-integrity-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** A sortition or civic-lottery pathway fails if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, intimidated, or used to launder a predetermined outcome where the body exercises or materially shapes governing authority.
+  - **Primary failure:** A sortition or civic-lottery pathway fails if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, intimidated, or used to launder a predetermined outcome where the sortition body exercises or materially shapes governing authority.
 
 <a id="three-lines-assurance-model"></a>
 Three-lines assurance model

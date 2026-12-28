@@ -30,7 +30,9 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 
 - **Joint invocation:** where ecological integrity, recovery capacity, footprint, sustainability, or intergenerational responsibility is material.
 - **Scope:** where joint invocation is met, environmental stewardship and intergenerational duty.
-- **Owner floor:** implements [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*), [Article I-B](../core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*), [Article I-C](../core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*), and [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
+- **Owner floor:** implements:
+  - [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) and [Article I-B](../core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*);
+  - [Article I-C](../core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*) and [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
 - **Additional owner floor:** [Article XVIII-C](../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Verification Accessibility*) applies to verification access for ecological-footprint disclosure.
 
 **Topic group members.** This group comprises:

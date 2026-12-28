@@ -727,7 +727,7 @@ This Article sets out the core limits on security, intelligence, and covert powe
   - an ideological-enforcement organ;
   - a hidden political-security authority.
 
-  No body may use covert monitoring, infiltration, threat scoring, or secret record accumulation to suppress:
+  No institution may use covert monitoring, infiltration, threat scoring, or secret record accumulation to suppress:
   - lawful dissent;
   - protected reporting;
   - journalism;
@@ -886,7 +886,7 @@ Being suspected of espionage never reduces anyone's rights — every counter-esp
   - **A real chance to answer:** Parts of a hearing may be closed for security reasons, but no decision against a sentient may rest on evidence that neither that sentient nor an independent advocate cleared to see it could challenge.
 - **Others and transfers:**
   - **No punishing those around a suspect:** A suspect's family, community, colleagues, organization, or national or other group may not be punished, watched, or pressured because of what the suspect is thought to have done.
-  - **No handing off:** No institution may transfer a suspect to any other body, or share information about them with it, where it is reasonably foreseeable that the other body will do to them what this Article forbids. The *No anti-bypass evasion* rule in **Article XXVII-E** (*Safeguards on Covert Measures*) also applies.
+  - **No handing off:** No institution may transfer a suspect to any other institution, or share information about them with it, where it is reasonably foreseeable that the other institution will do to them what this Article forbids. The *No anti-bypass evasion* rule in **Article XXVII-E** (*Safeguards on Covert Measures*) also applies.
 
 **Systems, deception, and double agents:**
 

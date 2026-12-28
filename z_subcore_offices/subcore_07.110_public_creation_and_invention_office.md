@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-K**. It was added on 2026-12-08.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
 > **Read with:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), and [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
 > **Downstream:** adopted implementation text that sets filing formats, prior-art search standards, and open-licensing fee tables; institutional local duties sit in [CI-4.265](../z_corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md#ci-4265-innovation-reward-disclosure-and-anti-enclosure) (*Innovation reward, disclosure, and anti-enclosure*).
 
@@ -21,7 +21,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
 
 </details>
@@ -261,7 +261,7 @@ To administer [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 
 </details>
@@ -270,7 +270,7 @@ To administer [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-
 
 *In plain terms: this office coordinates with the stewardship, research evaluation, audit, and system-certification bodies where their work meets, while staying independent of all of them.*
 
-The office works with these bodies, and with the Independent Bodies among them on the terms of [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies):
+The office works with these institutions, and with the Independent Bodies among them on the terms of [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies):
 
 - **The Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may fund prizes, direct rewards, pooled access, or public buyouts for survival-critical, standards-like, or foundational domains under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
   - **Recorded here:** this office records any resulting public-access conversion in the registry.
@@ -295,8 +295,8 @@ The office works with these bodies, and with the Independent Bodies among them o
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -343,7 +343,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

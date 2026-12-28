@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-AK**, which follows Subcore 7-AJ. It was added on 2026-12-26.
 >
-> **Upstream:** [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Public Registry and Licensing Office*); [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*); [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*).
+> **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Registry and Licensing Office*); [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*); [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*).
 > **Read with:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office), and [Subcore 11-A §4.2 Guarding against Gatekeeping](../subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
 > **Downstream:** adopted implementation text that sets entity-registration processing periods, beneficial-ownership verification rules, practice-license examination schedules, and renewal-review intervals.
 
@@ -23,7 +23,7 @@ Subcore 7-AK is the constitutional owner of **neutral institutional and business
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 - Read with: [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*); [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*).
 
 </details>
@@ -109,7 +109,7 @@ Neutral registration and fair licensing protect both economic opportunity and pu
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+- Read with: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
 
 </details>
 
@@ -121,7 +121,7 @@ The Public Registry and Licensing Office is an Independent Body and meets [Chapt
 
 - **Competency gate:** the competency gate covers corporate and cooperative registry administration, beneficial-ownership verification, psychometrics and fair competency assessment, occupational risk analysis, and administrative law.
 - **Named parties:** trade associations, professional guilds, accredited training schools, corporate-formation intermediaries, and dominant incumbents in licensed fields.
-- **No guild control:** no decision seat may be reserved for or nominated by a trade association or incumbent guild, and licensing fees never fund the office's operating budget under [Chapter Seven §4.1 Setting the Floor](../core_07.000_independent_bodies.md#41-setting-the-floor).
+- **No guild control:** no decision seat may be reserved for or nominated by a trade association or incumbent guild, and licensing fees never fund the office's operating budget under [Subcore 7-AN §5.1 Setting the Floor](../subcore_07.400_independent_body_requirements.md#51-setting-the-floor).
 - **Standing-lock check:** registration and licensing verify active standing locks under [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) automatically without inventing extra moral or prestige screens.
 
 <a id="4-neutral-entity-and-business-registration"></a>
@@ -162,7 +162,7 @@ The office operates the single neutral public registry for all legal entities:
 The office maintains one open, machine-readable Beneficial-Ownership Register covering every registered entity:
 
 - **Real controllers named:** every registered entity discloses every sentient who directly or indirectly holds a material ownership or control stake, updated within a published change period set in adopted implementation text.
-- **Verification and safety:** the office verifies declarations against tax, contracting, and standing-lock records, while protecting home addresses and personal safety details of vulnerable sentients under [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy).
+- **Verification and safety:** the office verifies declarations against tax, contracting, and standing-lock records, while protecting home addresses and personal safety details of vulnerable sentients under [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy).
 
 <a id="6-anti-gatekeeping-practice-licensing"></a>
 ### 6. Anti-Gatekeeping Practice Licensing
@@ -191,8 +191,8 @@ The office administers statutory practice licenses and clearances on strict anti
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
-- Read with: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
+- Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
 
@@ -224,7 +224,7 @@ These offices rely on verified beneficial ownership to prevent capture, shell bi
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3); [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Upstream: [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) (S7-AN §7.3); [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -235,9 +235,9 @@ These offices rely on verified beneficial ownership to prevent capture, shell bi
 
 These apply in full:
 
-- [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections), including its *Track record*;
-- [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) and [Chapter Seven §6.5 Open Decisions](../core_07.000_independent_bodies.md#65-open-decisions);
-- [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
+- [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) and [Subcore 7-AN §7.5 Open Decisions](../subcore_07.400_independent_body_requirements.md#75-open-decisions);
+- [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -275,7 +275,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

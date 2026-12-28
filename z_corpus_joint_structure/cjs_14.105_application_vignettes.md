@@ -261,11 +261,11 @@ The facts name the lab, the researcher, the civic group, and the entity. They do
 
 **Seat A — Critical System Steward on the lab's mixed crew.** This duty-holder exercises material operational authority inside the operator ([Chapter Two §16.5 Duty to Resist](../core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)). They may halt gated pathways they actually control, refuse both "delete as remediation" and "keep running because it might be a sentient," log the [CS-19.305 §10 inspectable attributable action](../z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) reconstructable set, preserve evidence they hold, and escalate.
 
-They may not appoint the independent representative, issue a forum [interim-protection](../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection) order, or open a remedy file. If those bodies are not in the facts, they name that absence and route to [capacity-failure](../core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) rather than occupying those seats.
+They may not appoint the independent representative, issue a forum [interim-protection](../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection) order, or open a remedy file. If the offices that do these things are not in the facts, they name that absence and route to [capacity-failure](../core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) rather than occupying those seats.
 
 **Seat B — first-touch at an adopting body that already stands Technical Forum Domains, Integrity, and a remedy organ.** This duty-holder is the [intake triage](../core_15.000_forum.md#4-default-venue-and-primary-stakes) desk, not the merits panel. They coordinate routing: status-case intake toward **Technical Forum Domains** ([Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)), **Integrity** review of the lab's own-product filing, and the remedy organ for the [opened-remedy precondition](../core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions).
 
-Independent-representative appointment remains the merits forum's duty ([CF-15.410 §16](../z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-16-independent-representative-appointment) (*Independent Representative Appointment*)). They still are not the lab, and they still do not decide whether the entity is a sentient. This seat assumes those bodies exist; it does not found them.
+Independent-representative appointment remains the merits forum's duty ([CF-15.410 §16](../z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-16-independent-representative-appointment) (*Independent Representative Appointment*)). They still are not the lab, and they still do not decide whether the entity is a sentient. This seat assumes those forums and that remedy organ exist; it does not found them.
 
 **Neither seat** is the lab's principal, the researcher, the civic group, the entity, or the Technical Forum merits panel.
 
@@ -364,7 +364,7 @@ Each of the following would be a failure in this scenario:
 
 ## CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)
 
-*In plain terms: a worked Question 2 measurement of a verified contribution. It starts from Question 1's verified facts, uses the dimension pass in [Subcore 10-D §4 Magnitude and Severity Input Dimensions](../subcore_10.040_standing_measurement.md#4-magnitude-and-severity-input-dimensions) and [Subcore 10-D §5 Route Descriptor Catalogs and Measurement Roles](../subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles), and records Question 2 outputs, not standing effects. Slot assignment follows those sections together with [Subcore 10-D §6 Slot Grammar and Shared Scaling](../subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) and [Subcore 10-D §7 Constitutional Inputs to Axis Assignment](../subcore_10.040_standing_measurement.md#7-constitutional-inputs-to-axis-assignment). The Question 3 continuation closes this vignette.*
+*In plain terms: a worked Question 2 measurement of a verified contribution. It starts from Question 1's verified facts, applies the dimension pass and route-descriptor catalogs in [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](../subcore_10.040_standing_measurement.md), assigns the slot using the shared grammar and constitutional inputs, and records Question 2 outputs (not standing effects). The Question 3 continuation closes this vignette.*
 
 **Situation.** After spring flooding, four sentients in an informal riparian cooperative stabilize a degraded half-kilometer creek buffer between two downstream neighborhoods. The work is unpaid mutual aid — no municipal contract, no licensed-program enrollment, and no platform payout trail. A watershed council later asks whether the cooperative's verified repair should enter a **contribution Standing Record**.
 
@@ -420,7 +420,9 @@ Each of the following would be a failure in this scenario:
 
 **Situation.** A sentient holds a community-trust contract to maintain pesticide-free buffer zones above three agricultural cooperatives' irrigation intakes. Regulator notice eight months earlier flagged failing retaining berms. The steward continued applying restricted herbicide through a subcontractor, submitted altered lab exports to the trust board, and told downstream growers that intake readings were "within normal variance."
 
-**Verified inputs.** A forum produces a verified violation finding → an axis-pure **violation Standing Record** opens under [§4 Question 1 — What Happened?](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) and [Subcore 10-B §6 Verification and Record Requirements](../subcore_10.020_standing_assessment.md#6-verification-and-record-requirements) with the preserved notice chain, authentic-versus-submitted lab comparison, and intake contamination readings across two growing seasons. The steward's later volunteer trash cleanup along the same creek is routed to a **linked contribution Standing Record** under [Subcore 10-B §4.4 Linked Standing Records and No-Offset Bridge](../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge); it does **not** offset this violation record.
+**Verified inputs.** A forum produces a verified violation finding → an axis-pure **violation Standing Record** opens under [§4 Question 1 — What Happened?](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) and [Subcore 10-B §6 Verification and Record Requirements](../subcore_10.020_standing_assessment.md#6-verification-and-record-requirements) with the preserved notice chain, authentic-versus-submitted lab comparison, and intake contamination readings across two growing seasons.
+
+The steward's later volunteer trash cleanup along the same creek is routed to a **linked contribution Standing Record** under [Subcore 10-B §4.4 Linked Standing Records and No-Offset Bridge](../subcore_10.020_standing_assessment.md#44-linked-standing-records-and-no-offset-bridge); it does **not** offset this violation record.
 
 **Seats under [Subcore 10-B §7.1 Separation of Duties](../subcore_10.020_standing_assessment.md#71-separation-of-duties):**
 
@@ -524,7 +526,9 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Thirteen §5.1 Remediation Capacity and Funding](../core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding) (*successor and funding continuity*); and
   - [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](../core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (*look through shells, relabeling, and successor entities to who actually controls and benefits, on actor-specific evidence*).
 - **Related vignette:** [CJS-14.105 §3 Misaligned Business / Exit Lock-in and Externalized Harm (Tier B)](#cjs-14105-3-misaligned-business--exit-lock-in-and-externalized-harm-tier-b) shows look-through accountability on functional control in step 6.
-- **Rules applied:** Actor-specific proof remains required. Relabeling, shell substitution, and formal identity changes do not defeat a verified duty. Consequences may include suspension, receivership, structural separation, dissolution, and successor-control restrictions where the verified facts warrant. A verified violation finding that a sentient used the institution to carry out a violation triggers the Institutional Authority Standing Lock on that sentient's authority. The lock is separate from the institution-level consequences and does not replace them.
+- **Rules applied:** Actor-specific proof remains required; relabeling, shell substitution, and formal identity changes do not defeat a verified duty:
+  - Consequences may include suspension, receivership, structural separation, dissolution, and successor-control restrictions where the verified facts warrant.
+  - A verified violation finding that a sentient used the institution to carry out a violation triggers the Institutional Authority Standing Lock on that sentient's authority, which is separate from the institution-level consequences and does not replace them.
 
 ### 10.5 Misaligned Reward Retention
 
@@ -545,7 +549,7 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Twelve §4.5 Anti-Constitutional Trust Lock](../core_12.000_violation_consequences.md#45-special-locks); and
   - [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*designation only*).
 - **Related vignette:** [CJS-14.105 §3 Misaligned Business / Exit Lock-in and Externalized Harm (Tier B)](#cjs-14105-3-misaligned-business--exit-lock-in-and-externalized-harm-tier-b) shows in step 7 a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation added without assigning or moving the slot.
-- **Rules applied:** Ordinary Chapter Twelve (*Violation Consequences*) remedy, correction, and protective locks proceed from the fixed violation record. Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) separately decides the ACMD. Only a final ACMD triggers the Anti-Constitutional Trust Lock.
+- **Rules applied:** Ordinary Chapter Twelve (*Violation Consequences*) remedy, correction, and protective locks proceed from the fixed violation record. Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) separately decides the ACMD. On these facts, only a final ACMD triggers the Anti-Constitutional Trust Lock.
 
 ### 10.7 Rights-Floor Waiver or Unconstitutional Contract Devices
 
@@ -560,7 +564,7 @@ This situation is identified by the example below and governed by the sections l
 - **Rules applied:**
   - This example does not create a special lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
   - Term nullity and ACMD criteria remain in [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](../subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms).
-  - Subcore 10-F attaches ordinary gated pathway locks from the verified Standing Record; only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation).
+  - Subcore 10-F attaches ordinary gated pathway locks from the verified Standing Record; on these facts, only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation).
 
 ### 10.8 Contest-Pathway or Info-Sphere Flooding
 
@@ -572,7 +576,8 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*protective gated pathway locks on the abused routing, filing, ranking, access, or influence pathways*);
   - [Chapter Twelve §4.1 Definition and Attachment](../core_12.000_violation_consequences.md#41-definition-and-attachment) and [Chapter Twelve §4.2 Proportionality and Calibration](../core_12.000_violation_consequences.md#42-proportionality-and-calibration) (*needed, proportionate, reviewable scope*); and
   - [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (*operational intake triage and anti-gaming — supervision without inventing standing effects*).
-- **Rules applied:** This example does not create a Flooding Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type. Criteria routing for the ACMD remains in [Subcore 14-A §4.2 Flooding the Zone and Contest-Pathway Denial](../subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) and [Subcore 14-A — §4.3 Info-Sphere Zone Flooding](../subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding). Ordinary protective locks proceed from the fixed record whether or not the ACMD later attaches.
+- **Rules applied:** This example does not create a Flooding Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type; ordinary protective locks proceed from the fixed record whether or not the ACMD later attaches:
+  - [Subcore 14-A §4.2 Flooding the Zone and Contest-Pathway Denial](../subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial) and [Subcore 14-A — §4.3 Info-Sphere Zone Flooding](../subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding): criteria routing for the ACMD.
 
 ### 10.9 Infrastructure Denial or Dependency Cutoff
 
@@ -602,7 +607,9 @@ This situation is identified by the example below and governed by the sections l
 
 This situation is identified by the example below and governed by the sections listed:
 
-- **Example:** A fixed Violation Axis record shows verified **obstruction of accountability** — interference with answerability machinery such as evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths — including where Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) records **Accountability Obstruction Misconduct** or stacks obstruction as conduct character. In some cases the obstruction involves a forum's required recusal; in others the violation record is at slot 7–9 and anti-constitutional misconduct is materially alleged.
+- **Example:** A fixed Violation Axis record shows verified **obstruction of accountability** — interference with answerability machinery such as evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths:
+  - That includes where Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) records **Accountability Obstruction Misconduct** or stacks obstruction as conduct character.
+  - In some cases the obstruction involves a forum's required recusal; in others the violation record is at slot 7–9 and anti-constitutional misconduct is materially alleged.
 - **Routes through:**
   - [Chapter Twelve §3 Violation, Correction, and Prevention](../core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (*remedy, correction, and prevention*);
   - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*gated-pathway-scoped locks on the abused answerability, contest, evidence, standing, or remedy pathways*);
@@ -610,7 +617,9 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Twelve §4.5](../core_12.000_violation_consequences.md#45-special-locks) (*Forum-Service Standing Lock only when the forum-integrity / required-recusal trigger is met under [§10.1 Forum-Integrity Deception or Recusal Failure](#101-forum-integrity-deception-or-recusal-failure)*); and
   - [§10.6](#106-anti-constitutional-misconduct-allegation) (*Chapter Fourteen (Anti-Constitutional Misconduct Designation) gateway when slot 7–9 and anti-constitutional misconduct is materially alleged*).
 - **Related vignette:** [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) shows Capture of Resolution Pathways as a structural condition, in contrast to obstruction conduct.
-- **Rules applied:** This example does not create an Obstruction Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type. Ordinary gated pathway locks proceed from the fixed record at any slot. Criteria routing for the ACMD remains in [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation). Distinguish verified obstruction *conduct* from [Capture of Resolution Pathways](../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) as a structural condition.
+- **Rules applied:** This example does not create an Obstruction Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type; ordinary gated pathway locks proceed from the fixed record at any slot:
+  - Criteria routing for the ACMD remains in [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); on these facts, only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation).
+  - Distinguish verified obstruction *conduct* from [Capture of Resolution Pathways](../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) as a structural condition.
 
 ### 10.12 Verified Cruelty Character
 

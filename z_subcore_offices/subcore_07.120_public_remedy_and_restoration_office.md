@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-L**. It was added on 2026-12-09.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Remedy and Restoration Office*); [Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*); [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*); [Chapter Thirteen §4 Restoration and Reassessment](../core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment); [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Remedy and Restoration Office*); [Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*); [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*); [Chapter Thirteen §4 Restoration and Reassessment](../core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment); [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems).
 > **Read with:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](../core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions), and [Subcore 13-A Remedy-System Durability and Parity](../subcore_13.010_cross_adopter_checks_remedy_durability.md#4-remedy-system-durability-and-parity).
 > **Downstream:** institutional capacity, backlog, and parity duties sit in [CI-18.210](../z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*); adopted implementation text sets disbursement procedures, insolvency-bridge accounting, and supervised re-entry logistics.
 
@@ -21,7 +21,7 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 13-A §4 Remedy-System Durability and Parity](../subcore_13.010_cross_adopter_checks_remedy_durability.md#4-remedy-system-durability-and-parity).
 
 </details>
@@ -280,7 +280,7 @@ Domain-specific remedy systems remain decentralized while sharing backup infrast
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -289,7 +289,7 @@ Domain-specific remedy systems remain decentralized while sharing backup infrast
 
 *In plain terms: this office links forums, enforcement, audit, and domain remedy bodies together cleanly while staying independent of every one of them.*
 
-The office works with these bodies as follows:
+The office works with these institutions as follows:
 
 - **Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
 - **Enforcement and safety data:**
@@ -315,8 +315,8 @@ The office works with these bodies as follows:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -359,7 +359,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

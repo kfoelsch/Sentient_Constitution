@@ -144,7 +144,7 @@ This section says who carries a binding order out and how that seat stays separa
 Before first using enforcement power, each sentient who carries out binding orders for an enforcement body (including under delegated authority) must take the oath of office under [**Article XV-D**](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*):
 
 - **Promises:** to respect the rights of every sentient they act on and to use the least force and restriction that will do the job;
-- **No power before the oath:** an enforcement act taken before the oath is not an act of the body, and its effects are undone at once; and
+- **No power before the oath:** an enforcement act taken before the oath is not an act of the enforcement body, and its effects are undone at once; and
 - **Systems:** where a system carries out an enforcement act, the sentient who directs it and the Operating Party that deploys it must each have taken the oath and answer for it.
 
 <a id="42-naming-who-acts"></a>
@@ -160,7 +160,7 @@ This subsection sets how the responsible enforcement body is named for each bind
 
 This subsection keeps enforcement separate from adjudication, states how public offices take part, and says how binding orders are served.
 
-- **Separate seats:** the enforcement body that carries a binding order out acts within that order. It is not the body that decided it, and it does not judge a challenge to its own performance ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
+- **Separate seats:** the enforcement body that carries a binding order out acts within that order. It is not the institution that decided it, and it does not judge a challenge to its own performance ([Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)).
   - **Entry, search, and seizure:** an enforcement body enters a home, searches, or takes anything only as [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) allows. It carries out a forum's order for an inspection an institution has refused under [Article XVIII-E](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
 - **Public offices:**
   - [Subcore 7-L — Public Remedy and Restoration Office](z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) administers post-order remedy delivery and refers defaults to enforcement without holding coercive powers; and
@@ -176,7 +176,7 @@ This subsection keeps enforcement separate from adjudication, states how public 
 This section says which clocks apply to carrying a binding order out and what follows when one is missed.
 
 - **The clocks:** remedy commencement, correction milestones, lock review, and reassessment follow [Chapter Thirteen §5.5 Timely Implementation](core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation), the tier windows of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). This chapter adds no clock table.
-- **A missed time limit is non-performance:** any sentient affected by the binding order, or the body that verifies it, may bring the missed limit to the forum that issued the order. The forum may:
+- **A missed time limit is non-performance:** any sentient affected by the binding order, or the institution that verifies it, may bring the missed limit to the forum that issued the order. The forum may:
   - order completion by a new date;
   - [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding): order another enforcement body to carry the binding order out, at the cost of the actor bound by it where that actor can lawfully bear it; and
   - issue a verified violation finding directly on the non-performance (after notice and a fair chance to respond, where the forum has jurisdiction) or refer the failure to a forum with jurisdiction — and, where an authority refuses or suppresses enforcement, refer it under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct).
@@ -246,7 +246,7 @@ Special enforcement covers these steps:
 Steps route to special enforcement on these terms:
 
 - A step that carrying out a binding order requires is routed to special enforcement when it involves money or assets, or force, as listed above. The rest of the binding order stays under this chapter.
-- Where the same kind of binding order keeps missing its time limits, or refusals or stalling recur at the same body or across the same class of systems or institutions, the forum that sees the pattern refers it for root-cause evaluation. Individual cases continue under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines) meanwhile.
+- Where the same kind of binding order keeps missing its time limits, or refusals or stalling recur at the same institution or across the same class of systems or institutions, the forum that sees the pattern refers it for root-cause evaluation. Individual cases continue under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines) meanwhile.
 - Where it is unclear whether a step belongs to special enforcement, it is treated as belonging there.
 - A routed step starts from an [Enforcement Record](subcore_18.010_special_enforcement.md#enforcement-record) that the issuing forum issues under [Subcore 18-A §3.1 Whether to Act](subcore_18.010_special_enforcement.md#31-whether-to-act).
 
@@ -274,14 +274,14 @@ Routed steps follow these subcores:
 
 <br>
 
-*In plain terms: every body that carries out binding orders tracks over time how quickly and how safely it does so. Special enforcement adds rules of its own.*
+*In plain terms: every enforcement body that carries out binding orders tracks over time how quickly and how safely it does so. Special enforcement adds rules of its own.*
 
-Every body named to carry out binding orders under §4 (*Who Carries Out Binding Orders*) applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+Every enforcement body named to carry out binding orders under §4 (*Who Carries Out Binding Orders*) applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
 
 <a id="91-processes-it-watches"></a>
 #### 9.1 Processes It Watches
 
-Each body watches at least these processes:
+Each enforcement body watches at least these processes:
 
 - **Completion:** time from a binding order taking effect to its completion, against the clocks of §5 (*Time Limits and Missed Deadlines*), and orders not carried out;
 - **Delivered as found:** steps that went beyond the order under §7 (*Delivered as Found, and No Further*), and steps taken against the wrong party or asset; and
@@ -303,7 +303,7 @@ Additional monitoring rules apply to specialized enforcement and protection serv
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents
 
-Each such body also watches these incidents, counting near misses beside incidents:
+Each such enforcement body also watches these incidents, counting near misses beside incidents:
 
 - **Orders:** steps taken on a forged, altered, or expired binding order;
 - **Systems and plans:** access to enforcement systems and records outside an assigned task, and plans for a step disclosed before it is taken; and

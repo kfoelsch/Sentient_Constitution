@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-E**. It was added on 2026-12-04.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Risk Office*); [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Risk Office*); [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk).
 > **Read with:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office), and [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
 > **Downstream:** adopted implementation text that sets the register fields, the warning and response templates, and the referral forms.
 
@@ -21,7 +21,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7); and
+  - [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8); and
   - [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
 - Downstream: [§3 Independence and Placement](#3-independence-and-placement) through [§9 Statistical Process Control](#9-statistical-process-control).
 - Read with:
@@ -32,9 +32,9 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 
 <br>
 
-*In plain terms: the Constitution says no one may put others at risk they did not accept. An independent office watches for such risks across every field, says in public what it finds and how sure it is, warns early, and sends what it finds to the bodies that can act. It cannot stop anyone or punish anyone. It is kept apart from the office that produces the official statistics, so that warnings never bend the numbers and the numbers are never used to single anyone out.*
+*In plain terms: the Constitution says no one may put others at risk they did not accept. An independent office watches for such risks across every field, says in public what it finds and how sure it is, warns early, and sends what it finds to the institutions that can act. It cannot stop anyone or punish anyone. It is kept apart from the office that produces the official statistics, so that warnings never bend the numbers and the numbers are never used to single anyone out.*
 
-**Purpose:** The Public Risk Office makes sure that material risks to others are seen, assessed honestly, and brought before the bodies that can act on them early enough to matter, as [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) requires. Monitoring environmental stress is one of its primary responsibilities.
+**Purpose:** The Public Risk Office makes sure that material risks to others are seen, assessed honestly, and brought before the institutions that can act on them early enough to matter, as [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) requires. Monitoring environmental stress is one of its primary responsibilities.
 
 **Role:** Where it sits:
 
@@ -52,7 +52,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
   - watches and assesses material risks to others across every field ([§4 Watching and Assessing Risk](#4-watching-and-assessing-risk)), including the risk finding on which a practice license or practice clearance may be required;
   - [§4.5 Environmental Stress](#45-environmental-stress): monitors environmental stress at all times, as a primary responsibility;
   - [§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings): keeps the Public Risk Register and issues warnings; and
-  - [§6 Referral](#6-referral): refers risks to the forums and other bodies that can act on them.
+  - [§6 Referral](#6-referral): refers risks to the forums and other institutions that can act on them.
 - **Its bounds:**
   - [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives): works within firm limits on its power and accuracy-based incentives;
   - [§7 Working with the Other Offices](#7-working-with-the-other-offices): works with the other offices; and
@@ -67,12 +67,12 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - **Openness and honesty:**
-  - [Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](../subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections): every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors;
+  - [Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](../subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections): every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors;
   - each risk assessment maps root causes and interdependent risk factors and compares candidate mitigation strategies — including the risks of restricting, delaying, or not acting; and
   - the office says just as plainly when a feared risk is small.
 - **Protection and limits:**
   - any sentient may report a risk, and is protected for doing so;
-  - no body may require a practice license or practice clearance unless this office has published a risk finding supporting it, and never beyond what that finding supports — though a risk finding by itself creates no requirement; and
+  - no institution may require a practice license or practice clearance unless this office has published a risk finding supporting it, and never beyond what that finding supports — though a risk finding by itself creates no requirement; and
   - the office cannot lock, halt, license, or punish anyone.
 
 <a id="2-why-the-public-risk-office-exists"></a>
@@ -82,15 +82,15 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 
 [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) puts risk to others at the center of the Constitution: exposing others to risk they did not accept is a wrong even when no harm follows, and restricting others in risk's name needs a shown danger. Both rules depend on someone seeing the risk in time.
 
-Without an independent watcher, the main sources of that information are those who carry the risk, who gain by understating it, and those who would restrict others, who may gain by overstating it. Forums and locks act after a filing or a violation finding. The Public Stewardship Office looks decades ahead. No body watches present risk to others across every field, in public, with no stake in the answer.
+Without an independent watcher, the main sources of that information are those who carry the risk, who gain by understating it, and those who would restrict others, who may gain by overstating it. Forums and locks act after a filing or a violation finding. The Public Stewardship Office looks decades ahead. No institution watches present risk to others across every field, in public, with no stake in the answer.
 
 <a id="21-why-apart-from-the-public-information-office"></a>
 #### 2.1 Why Apart from the Public Information Office
 
 Keeping risk assessment separate from official statistics protects both functions from pressure and capture:
 
-- **Different work:** the Public Information Office measures what has happened and must be trusted by everyone, whatever its numbers show. Risk work looks ahead, names the bodies that carry a risk, and leads to warnings that others may act on. Pressure on a warning would become pressure on the official statistics if one office held both.
-- **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of [Chapter Seven §6.1.3 One-Way Statistics](../core_07.000_independent_bodies.md#613-one-way-statistics), data held for statistics is never used against anyone it identifies. An office that watches named bodies for risk must not hold that data. Keeping the two offices apart keeps that line firm.
+- **Different work:** the Public Information Office measures what has happened and must be trusted by everyone, whatever its numbers show. Risk work looks ahead, names the institutions that carry a risk, and leads to warnings that others may act on. Pressure on a warning would become pressure on the official statistics if one office held both.
+- **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of [Subcore 7-AN §7.1.3 One-Way Statistics](../subcore_07.400_independent_body_requirements.md#713-one-way-statistics), data held for statistics is never used against anyone it identifies. An office that watches named institutions for risk must not hold that data. Keeping the two offices apart keeps that line firm.
 - **Each tests the other:** the Public Information Office publishes the outcome data against which this office's past warnings are scored, and this office may question whether a statistic captures a risk. Neither can do that to itself.
 - **No single office of official truth:** one office holding both the official numbers and the official warnings would be the most valuable target for capture in the Constitution.
 
@@ -102,7 +102,7 @@ Keeping risk assessment separate from official statistics protects both function
 - Preamble:
   - [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions): a system fails when surfacing or reducing a risk to others goes unrewarded or is penalized, and when exposing others to risk they did not accept pays;
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): risks are assessed outside the bodies that carry them;
+    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): risks are assessed outside the institutions that carry them;
     - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): those named in a warning answer for the risk in public;
     - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): sentients can see the risks they are exposed to and report risks they see;
     - [Timeliness](../z_subcore_definitions/apex_timeliness_leg.md#timeliness): risks are seen and brought before those who can act early enough to matter;
@@ -124,15 +124,15 @@ Keeping risk assessment separate from official statistics protects both function
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with:
-  - [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5);
-  - [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8); and
+  - [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4);
+  - [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) (S7-AN §3.8); and
   - [Subcore 7-F §3 Independence and Placement](subcore_07.060_public_safety_office.md#3-independence-and-placement).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body. It shares no decision-makers, money, or data about individuals with the Public Information Office, and its members hold no stake in the bodies they watch.*
+*In plain terms: the office meets every test for an Independent Body. It shares no decision-makers, money, or data about individuals with the Public Information Office, and its members hold no stake in the institutions they watch.*
 
 The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the three subsections below.
 
@@ -155,8 +155,8 @@ The competency gate, youth seat, and terms are set for risk assessment:
 
 The office adds these safeguards for warnings and separation from the statistics offices:
 
-- **Market-moving information:** [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies in full, because a warning can move prices.
-- **Kept apart:** under [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies), its decision-makers stay separate from those of the Public Information Office and the Public Safety Office, whose outcome data scores its warnings, even where [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) applies.
+- **Market-moving information:** [Subcore 7-AN §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.400_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) applies in full, because a warning can move prices.
+- **Kept apart:** under [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies), its decision-makers stay separate from those of the Public Information Office and the Public Safety Office, whose outcome data scores its warnings, even where [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) applies.
 
 <a id="33-limits-on-power-and-accuracy-incentives"></a>
 #### 3.3 Limits on Power and Accuracy Incentives
@@ -166,9 +166,9 @@ The office informs and refers; it holds no coercive or adjudicative power, and i
 - **Non-binding and non-coercive:**
   - **No binding force or violation finding:** a warning or register entry binds no one and is not a violation finding. Whether acting against a warning counts as notice or failure under [Subcore 12-A §3.9 Risk Authority Standing Lock](../subcore_12.010_special_locks.md#39-risk-authority-standing-lock) is solely for the forum hearing the case.
   - **No veto:** the office cannot block a proposal, a certification, or an individual license. The one narrow exception is creating a licensing requirement: under [§4.3 Practice License and Clearance Findings](#43-practice-license-and-clearance-findings), no governing body may require a practice license or practice clearance for an activity if this office finds that the risk is small or that a lighter measure protects those at risk.
-- **No restriction through others:** the office may not ask any body to restrict anyone without the assessment that [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (*Restricting in risk's name*) requires:
-  - **Evidence, not reasons:** its finding is evidence for that body, never a substitute for that body's own reasons; and
-  - **Outer bound:** for practice licenses and clearances, the finding is the outer bound of what the adopting body may require, and that body still gives its own reasons and carries the burden of justifying the requirement.
+- **No restriction through others:** the office may not ask any institution to restrict anyone without the assessment that [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (*Restricting in risk's name*) requires:
+  - **Evidence, not reasons:** its finding is evidence for that institution, never a substitute for that institution's own reasons; and
+  - **Outer bound:** for practice licenses and clearances, the finding is the outer bound of what the adopting institution may require, and that institution still gives its own reasons and carries the burden of justifying the requirement.
 - **Rewarded for accuracy, not volume:** under [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*):
   - **Accuracy:** members and staff may be rewarded for the accuracy of the forecasts they sign, scored by a proper scoring rule — where stating one's honest probability always scores best — against the outcome data of [§7 Working with the Other Offices](#7-working-with-the-other-offices). Correctly finding a risk small earns credit, and a missed risk counts against.
   - **Deferred:** rewards are paid as forecasts resolve, including after the term ends. The Public Compensation Office scores them and holds them until then, under [Subcore 7-N §6 Deferred Rewards](subcore_07.140_public_compensation_office.md#6-deferred-rewards).
@@ -207,12 +207,12 @@ This section has five parts:
 <a id="41-what-it-watches"></a>
 #### 4.1 What It Watches
 
-*In plain terms: the office watches risks that fall on others, especially risks that build across many bodies, and looks first at public bodies and the largest systems and Institutions. Certification already plans for risk; the office adds an outside view.*
+*In plain terms: the office watches risks that fall on others, especially risks that build across many institutions, and looks first at public bodies and the largest systems and Institutions. Certification already plans for risk; the office adds an outside view.*
 
 The office watches these risks:
 
 - **Material risks to others:** risks that are material under [Domain-Specific Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and fall on sentients who did not accept them, in any field.
-- **Risks across bodies:** risks that build across many bodies at once, such as [environmental stress](#45-environmental-stress), shared dependencies, concentration, and harms that spread from one system to another, which no single body's own assessment would show.
+- **Risks across institutions:** risks that build across many institutions at once, such as [environmental stress](#45-environmental-stress), shared dependencies, concentration, and harms that spread from one system to another, which no single body's own assessment would show.
 - **Where it looks first:** public bodies, and systems and Institutions of Class C or higher, are watched as a matter of course. Others are assessed only on a credible signal, such as a protected report, a published incident, or a referral.
   - **Certification plans for risk:** risk planning is already part of certification:
     - **Systems:** certification checks that a system's systemic risk was evaluated, under [Subcore 8-B §4.2.1 Risk Evaluation and Disclosure Bridge](../subcore_08.020_system_alignment_certification_evaluation.md#421-risk-evaluation-and-disclosure-bridge).
@@ -271,7 +271,7 @@ The office makes the risk finding on which a practice license or practice cleara
 
 The office's information comes from three sources:
 
-- **Its own access:** it may obtain the information its duties need under [Chapter Seven §6.2 Access to Information](../core_07.000_independent_bodies.md#62-access-to-information), from public bodies and from any body whose risk to others it is assessing.
+- **Its own access:** it may obtain the information its duties need under [Subcore 7-AN §7.2 Access to Information](../subcore_07.400_independent_body_requirements.md#72-access-to-information), from public bodies and from any institution whose risk to others it is assessing.
 - **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.
 - **Public statistics:** it uses the Public Information Office's published statistics and may question in public whether a statistic captures a risk.
 
@@ -316,10 +316,10 @@ The office coordinates with the Public Ecology Office and long-term risk trackin
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy) (7.000 §6.1); and
+  - [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy) (S7-AN §7.1); and
   - [Article XVIII-D](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*).
 - Read with:
-  - [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) (7.000 §6.6); and
+  - [Subcore 7-AN §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.400_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) (S7-AN §7.6); and
   - [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -332,7 +332,7 @@ The office coordinates with the Public Ecology Office and long-term risk trackin
 
 The office keeps a public **Public Risk Register** of the material risks to others it is watching. Each entry states:
 
-- **Risk and parties:** the risk, who would bear it, and the body or bodies that carry it;
+- **Risk and parties:** the risk, who would bear it, and the institution or institutions that carry it;
 - **Risk profile:** its likelihood, speed, severity, and reversibility, together with its confidence rung;
 - **Action and history:** what has been done about the risk and its history over time; and
 - **Updates and closure:** the register is updated as findings change, and an entry is closed with published reasons when the risk is answered or found not material.
@@ -347,10 +347,10 @@ The office publishes a **warning** where it finds a credible, material risk to o
   - **Mitigation strategies and scenarios:** the assessed mitigation strategies and scenarios under [§4.2 How It Assesses Risk](#42-how-it-assesses-risk), including the risks of restricting, delaying, or not acting, and the lightest effective option;
 - **Names what carries it:** the systems, Institutions, Operating Parties, and public bodies that carry the risk:
   - **No individual sentient:** it does not name an individual sentient, except one who alone runs the activity that carries a material risk at scale to others.
-  - **A published exception:** naming that sentient is a published lawful exception under [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy); and
-- **Is released to everyone at once:** no recipient sees it early, and the quiet period under [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) never delays an urgent warning.
+  - **A published exception:** naming that sentient is a published lawful exception under [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy); and
+- **Is released to everyone at once:** no recipient sees it early, and the quiet period under [Subcore 7-AN §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.400_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) never delays an urgent warning.
 
-**Before naming anyone:** the office gives each body it names the draft finding and a chance to answer within a published time, and publishes the answer with the warning. For an urgent warning, the office may publish first and invite the answer at the same time.
+**Before naming anyone:** the office gives each institution it names the draft finding and a chance to answer within a published time, and publishes the answer with the warning. For an urgent warning, the office may publish first and invite the answer at the same time.
 
 #### 5.3 Response Windows
 
@@ -365,7 +365,7 @@ Bodies named in a warning must answer in public within a fixed window:
 The office treats overstated and understated risk symmetrically and separates good-faith disagreement from potential Violations referred to a forum:
 
 - **Symmetric register findings:** where a risk that is publicly claimed or used to justify a restriction is unsupported or smaller than claimed, the office says so in public as readily as it warns, publishing that finding in the register alongside findings that a risk is materially understated.
-- **Reassessing the office's own warnings:** when a body or sentient asks the office to downgrade or retract an earlier warning this office issued, the reassessment is assigned to analysts who did not author the original warning, with escalation to a Technical Forum Domain or Integrity Forum if contested.
+- **Reassessing the office's own warnings:** when an institution or sentient asks the office to downgrade or retract an earlier warning this office issued, the reassessment is assigned to analysts who did not author the original warning, with escalation to a Technical Forum Domain or Integrity Forum if contested.
 - **Good-faith error is not a violation:** uncertainty, reasonable methodological disagreement, or an honest estimate that later proves too high or too low is handled openly in the register — and through Technical Forum Domains where a method is disputed — not as a violation.
 - **When distortion is referred to a forum:** the office refers credible evidence to an Integrity Forum or the primary-stakes forum under [§6.1 Referrals to Forums](#61-referrals-to-forums) — and never decides violation itself ([§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives)) — whenever evidence indicates:
   - **Understatement or concealment:** knowingly concealing, suppressing, or materially understating a known risk to others, falsifying safety evidence, refusing to answer a warning under **Article XVIII-D** (*Duties to Give Facts*), or continuing to expose unconsenting sentients after notice (which a forum may find triggers [Subcore 12-A §3.9 Risk Authority Standing Lock](../subcore_12.010_special_locks.md#39-risk-authority-standing-lock)); or
@@ -396,9 +396,9 @@ Information held or published by the office follows [Subcore 4-A §7 Data Classi
 
 <br>
 
-*In plain terms: the office cannot act on a risk itself, so it sends what it finds to the bodies that can. Each referral, and the answer, is public.*
+*In plain terms: the office cannot act on a risk itself, so it sends what it finds to the institutions that can. Each referral, and the answer, is public.*
 
-The office refers a risk to the body whose duty it is to act on it.
+The office refers a risk to the institution whose duty it is to act on it.
 
 #### 6.1 Referrals to Forums
 
@@ -417,7 +417,7 @@ The office refers matters to forums in three situations:
 
 The office also refers findings to non-forum bodies whose duties cover the risk:
 
-- **Certification:** to the body that certifies the system or Institution that carries the risk, so that the risk is weighed at its next certification or reclassification;
+- **Certification:** to the certifier of the system or Institution that carries the risk, so that the risk is weighed at its next certification or reclassification;
 - **Licensing:** to the issuer of a practice license or practice clearance, including an issuer of last resort, where a risk bears on a license it has issued; and
 - **The long term:** to the Public Stewardship Office, for entry in the Long-Term Risk Register, where a risk lies mainly beyond the first outlook horizon of [Subcore 7-C §4 Long-Term Outlook](subcore_07.030_public_stewardship_office.md#4-long-term-outlook).
 
@@ -435,7 +435,7 @@ A referral sends the office's finding and evidence to the receiving body on thes
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with:
   - [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office);
   - [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here);
@@ -480,7 +480,7 @@ These four offices exchange proposal inputs, scientific evaluations, health warn
 These four offices handle standards gaps, recurring root causes, audit verification, and deferred forecast rewards:
 
 - **The Public Standards Office:** where a risk assessment surfaces a missing or outdated technical standard, this office notifies [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office). That office sets baseline standards while this office issues cross-domain risk warnings and practice-license risk findings.
-- **The Public Root-Cause Evaluation Office:** [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) sends this office root causes that point to recurring or systemic risk across bodies, and this office shares recurring risk patterns for root-cause evaluation.
+- **The Public Root-Cause Evaluation Office:** [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) sends this office root causes that point to recurring or systemic risk across institutions, and this office shares recurring risk patterns for root-cause evaluation.
 - **The Public Audit Office:** the Public Audit Office ([Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) verifies this office's forecast scoring and methods under [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives).
 - **The Public Compensation Office:** the Public Compensation Office ([Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office)) scores and holds deferred forecast rewards under [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives).
 
@@ -490,9 +490,9 @@ These four offices handle standards gaps, recurring root causes, audit verificat
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3);
-  - [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4); and
-  - [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
+  - [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) (S7-AN §7.3);
+  - [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4); and
+  - [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) (S7-AN §3.8).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -503,8 +503,8 @@ These four offices handle standards gaps, recurring root causes, audit verificat
 
 These apply in full:
 
-- [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections) and [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge);
-- [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) and [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge);
+- [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -512,7 +512,7 @@ For this office:
 - **Public trail:** its register, methods, warnings, referrals, responses, and reasons for material decisions.
 - **Yearly report:** the register, warnings, referrals and their outcomes, and responses and failures to respond.
 - **Track record:** it scores its past warnings and register entries against what happened, including material risks it missed. A missed risk is reported once it is known.
-- **Challenge:** a body named in a warning or a register entry, and any sentient affected by one, may challenge it.
+- **Challenge:** an institution named in a warning or a register entry, and any sentient affected by one, may challenge it.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control
@@ -543,7 +543,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

@@ -496,7 +496,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** aim (decisions made on the merits);
   - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture).
 - Downstream:
-  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), which applies this principle to the bodies it covers;
+  - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), which applies this principle to the covered bodies;
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [Subcore 4-F §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing) and [§8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits);
   - [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
@@ -510,9 +510,9 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 - **Ongoing disclosure:** they disclose their material affiliations, dependencies, and conflicts, and keep the disclosure current.
 - **Recusal:** recusal is available, and is used, where their impartiality is materially compromised.
-- **Disclosures audited:** disclosures are checked by random audit and by pinpointed audit on a published trigger. For the bodies covered by [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), the Public Audit Office carries out the audits under Subcore 4-F §8 (*Disclosure Audits*), and an **Integrity** forum decides recusal and its consequences. For every other role, the institution's own independent auditor checks disclosures; where none exists, or the usual auditor is conflicted, the Public Audit Office audits as auditor of last resort.
+- **Disclosures audited:** disclosures are checked by random audit and by pinpointed audit on a published trigger. For the covered bodies of [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), the Public Audit Office carries out the audits under Subcore 4-F §8 (*Disclosure Audits*), and an **Integrity** forum decides recusal and its consequences. For every other role, the institution's own independent auditor checks disclosures; where none exists, or the usual auditor is conflicted, the Public Audit Office audits as auditor of last resort.
 - **Apparent conflicts, gifts, and approach:** where a fair-minded observer would doubt impartiality, the same discipline applies, and gifts and approach by interested parties are limited, under the conflict, gift, and influence-contact sub-Articles named in the Trace above.
-- **No self-judging:** no body is the only final judge of whether its own member should have stepped aside.
+- **No self-judging:** no institution is the only final judge of whether its own member should have stepped aside.
 - **Recusal failures:** a verified failure to recuse while impartiality was materially compromised may be alleged as **anti-constitutional misconduct** under Subcore 4-F §5 (*When a Trigger Becomes Misconduct*), and is routed to **Integrity** forums first under Subcore 4-F §7 (*Recusal Failures and Review Routing*).
 
 **Scaling.** The depth of disclosure and audit scales with [material stake](core_00.000_preamble.md#material-stake). Lower-stake roles follow the principle as far as is proportionate.
@@ -552,7 +552,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 <a id="1781-what-is-not-limited"></a>
 ##### 17.8.1 What Is Not Limited
 
-Ordinary employment, volunteer work, and one-off service drawn by lot for a single matter, such as a panel that audits the Public Audit Office or the fieldwork of a disclosure audit, are not Primary Roles. A sentient never serves by lot on a matter of a body in which they hold a Primary Role.
+Ordinary employment, volunteer work, and one-off service drawn by lot for a single matter, such as a panel that audits the Public Audit Office or the fieldwork of a disclosure audit, are not Primary Roles. A sentient never serves by lot on a matter of an institution in which they hold a Primary Role.
 
 <a id="1782-never-together"></a>
 ##### 17.8.2 Never Together
@@ -628,7 +628,7 @@ Private Primary Roles are bounded by overlap prohibitions, seat caps, proxy attr
   - **No checking pairs:** no sentient holds Primary Roles at the same time in an institution and in one that checks it or that it materially depends on:
     - its auditor, certifier, or rater;
     - a lender, funder, or supplier on which it materially depends; or
-    - a body that regulates it.
+    - an institution that regulates it.
   - **Public and private:** a sentient who holds a public Primary Role under §17.8 (*One Public Primary Role*) holds no Primary Role, paid or unpaid, in any Institution of Class C or higher.
   - **Cooling-off after public service:** a sentient who leaves a public Primary Role takes no Primary Role, paid or unpaid, in an Institution of Class C or higher until the **private seat cooling-off period** has passed (five years from the day they left; an adopter may set a longer period, never a shorter one):
     - The cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) still applies to any role with an interested party in a matter they handled, and where both apply, the longer governs.

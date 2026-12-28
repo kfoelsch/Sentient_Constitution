@@ -187,7 +187,7 @@ Each adopter must provide a **Domestic Enforcement Office (DEO)** to respond to 
 
 - **Direct access:** publish confidential ways to reach the DEO and its external backup at all times, including without contacting ordinary enforcement. Follow [§4.4 Data Safety During and After Protection](#44-data-safety-during-and-after-protection) before contacting the sentient.
 - **Independent operation:** the DEO controls its own dispatch and case information under [Subcore 6-A §8.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#83-separation-of-enforcement-offices). A qualified regional DEO may serve several adopters under the same safeguards.
-- **Authority:** the DEO retains responsibility for domestic cases even when special enforcement rules apply. Only bodies lawfully authorized and trained to use force may do so under [Subcore 18-B §4.1 Who May Use Force](subcore_18.020_special_enforcement_procedure.md#41-who-may-use-force). Where outside assistance is needed, arrange it through an unconflicted body.
+- **Authority:** the DEO retains responsibility for domestic cases even when special enforcement rules apply. Only institutions lawfully authorized and trained to use force may do so under [Subcore 18-B §4.1 Who May Use Force](subcore_18.020_special_enforcement_procedure.md#41-who-may-use-force). Where outside assistance is needed, arrange it through an unconflicted body.
 
 #### 5.2 Carrying Out Protective Orders
 

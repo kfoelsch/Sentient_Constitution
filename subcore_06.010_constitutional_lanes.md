@@ -23,7 +23,7 @@ Subcore 6-A is the constitutional owner of **institutional seat placement and fu
   - who may act when governance bodies are compromised;
   - the nine process-role seat types and their operational boundaries;
   - the separate roles in an investigation; and
-  - the rule that no body investigates itself.
+  - the rule that no institution investigates itself.
 
 ---
 
@@ -39,7 +39,7 @@ Subcore 6-A is the constitutional owner of **institutional seat placement and fu
 
 <br>
 
-*In plain terms: [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) requires four separate seats on every binding act; this Subcore sets out how every institution places and staffs those seats on its Charter Role Map, what each seat type may and may not do, how bodies stay independent during emergencies, and why no body may investigate itself.*
+*In plain terms: [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) requires four separate seats on every binding act; this Subcore sets out how every institution places and staffs those seats on its Charter Role Map, what each seat type may and may not do, how institutions stay independent during emergencies, and why no institution may investigate itself.*
 
 **Purpose:** This Subcore defines the seat placement every institution must publish on its Charter Role Map, the staffing and composition floors that keep those seats real, the operational boundaries of each seat type, and the separation rules that protect investigations and governance continuity.
 
@@ -189,7 +189,7 @@ Staffing must be real, not just numerical: responsibility may not be spread so t
 </details>
 <br>
 
-*In plain terms: a group that takes materially binding acts cannot be all long-serving insiders or all newcomers. It must mix stable "home" members with rotating members, and home members must usually be the minority when the group decides together. This rule governs who sits on the body; the four-seat rule still governs each binding act the body takes.*
+*In plain terms: a group that takes materially binding acts cannot be all long-serving insiders or all newcomers. It must mix stable "home" members with rotating members, and home members must usually be the minority when the group decides together. This rule governs who sits on the covered body; the four-seat rule still governs each binding act the covered body takes.*
 
 #### 4.1 Who This Covers and How It Relates to Materially Binding Acts
 
@@ -200,9 +200,9 @@ This section covers bodies that take [materially binding acts](z_subcore_definit
 
 **Boundary between delegated binding bodies and materially binding acts:**
 
-- **What triggers coverage:** A body below a parent institution is a delegated binding body because it takes [materially binding acts](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) — including outputs labeled advisory, provisional, or automated that take effect without a separate adopting act.
-- **What stays outside:** Purely advisory committees, drafting groups, and working groups whose outputs bind no one until another body adopts them are not delegated binding bodies; the body that adopts or gives effect to the output takes the materially binding act. Likewise, deliberation, drafts, evidence gathering, and clerical steps inside a covered body are not separate materially binding acts.
-- **Hybrid composition does not replace the four seats:** This section governs how a covered body is composed for the seat it holds (such as the Verify-or-Authorize seat or the Contest seat). It never lets that body hold the other seats on the same materially binding act or skip an [Act Record](z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record) under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [§9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs).
+- **What triggers coverage:** An organized body below a parent institution is a delegated binding body because it takes [materially binding acts](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) — including outputs labeled advisory, provisional, or automated that take effect without a separate adopting act.
+- **What stays outside:** Purely advisory committees, drafting groups, and working groups whose outputs bind no one until another binding body adopts them are not delegated binding bodies; the binding body that adopts or gives effect to the output takes the materially binding act. Likewise, deliberation, drafts, evidence gathering, and clerical steps inside a covered body are not separate materially binding acts.
+- **Hybrid composition does not replace the four seats:** This section governs how a covered body is composed for the seat it holds (such as the Verify-or-Authorize seat or the Contest seat). It never lets that covered body hold the other seats on the same materially binding act or skip an [Act Record](z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record) under [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [§9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs).
 - **Four seats do not replace hybrid composition:** Keeping the four seats separate on each materially binding act never lets a covered body operate with an entirely home-based or entirely rotating membership.
 
 #### 4.2 The Hybrid Mix
@@ -215,18 +215,18 @@ Every covered body must use a **hybrid design** that includes both:
 - **When a group decides together:** home-based members must be a **minority** of the deciding group, unless the rules use an equivalent published alternative across stages, such as staged roles, mandatory review, or a second review step before the act binds.
 - **Alternative designs:** a different balance or staged design must keep both home-based and rotating authority across the ordinary workflow for materially binding acts. It never authorizes ordinary materially binding acts by an entirely home-based or entirely rotating workflow.
 - **When one member may decide alone:** if the rules lawfully allow a single member or sole officer to take a materially binding act, the workflow leading to that act must still include both continuity and rotation.
-- **Youth Seat:** including at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat) is **recommended** for every covered body — and is the default representation pathway under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) whenever the body's acts materially affect [developing sentients](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) or bind future generations under [Intergenerational Responsibility](z_subcore_definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), unless the decision record shows another pathway gives them an equal voice. Reserved Youth Seats make up less than half of the body's seats, and never close any other seat to young or developing sentients.
+- **Youth Seat:** including at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat) is **recommended** for every covered body — and is the default representation pathway under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) whenever the covered body's acts materially affect [developing sentients](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) or bind future generations under [Intergenerational Responsibility](z_subcore_definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), unless the decision record shows another pathway gives them an equal voice. Reserved Youth Seats make up less than half of the covered body's seats, and never close any other seat to young or developing sentients.
 - **Publication:** the rules must publish a bounded formula for rotating service that members can understand before they serve, with no undefined discretion over its length, and the term, renewal, or stagger rules for home-based members. Those lengths are never changed in secret.
 
 #### 4.3 When Institution, Public-Institution, and Forum Rules Overlap
 
-Where institution rules, public-institution rules (including [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and its attached subcores), and forum rules speak to the same body, the clearly adopted rule with the [Fullest Protective Effect](z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs.
+Where institution rules, public-institution rules (including [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and its attached subcores), and forum rules speak to the same binding body, the clearly adopted rule with the [Fullest Protective Effect](z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs.
 
 
 <a id="44-bounds-every-adopter-keeps"></a>
 #### 4.4 Bounds Every Adopter Keeps
 
-*In plain terms: rotation limits apply to voting and deciding members rather than support staff; every forum chamber and public institution is treated as at least Class C; and in a Class A body a rotating member ordinarily serves no more than a year at a time unless someone outside approves a longer limit.*
+*In plain terms: rotation limits apply to voting and deciding members rather than support staff; every forum chamber and public institution is treated as at least Class C; and in a Class A covered body a rotating member ordinarily serves no more than a year at a time unless someone outside approves a longer limit.*
 
 These bounds apply to every covered body, whatever the adopter publishes.
 
@@ -234,8 +234,8 @@ These bounds apply to every covered body, whatever the adopter publishes.
 
 The rotating-service bounds below distinguish deciding authority from support work:
 
-- **Covered:** members who hold voting, deciding, verifying, or authorizing authority over the body's [materially binding acts](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act), including panel or chamber members and any sole officer authorized to decide under [§4.2 The Hybrid Mix](#42-the-hybrid-mix).
-- **Not covered** ([Chapter Six §6.4 Delegation](core_06.000_functional_independence_separation_of_duties.md#64-delegation)): support, clerical, administrative, technical, research, or advisory staff who assist the body without deciding.
+- **Covered:** members who hold voting, deciding, verifying, or authorizing authority over the covered body's [materially binding acts](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act), including panel or chamber members and any sole officer authorized to decide under [§4.2 The Hybrid Mix](#42-the-hybrid-mix).
+- **Not covered** ([Chapter Six §6.4 Delegation](core_06.000_functional_independence_separation_of_duties.md#64-delegation)): support, clerical, administrative, technical, research, or advisory staff who assist the covered body without deciding.
 - **No label evasion:** a role labeled support or advisory is still covered if it exercises practical deciding, gatekeeping, or veto power over those acts.
 
 ##### 4.4.2 Minimum Class Floors
@@ -250,7 +250,7 @@ Forum chambers and public institutions carry a Class C floor regardless of how o
 Each covered body publishes bounded rotating attachment spells under these limits:
 
 - **Forum chambers:** for a forum chamber, **one calendar year** is treated as the ordinary **maximum** for a single rotating attachment spell unless the chamber-creation document publishes a longer ceiling and a brief justification.
-- **Class A bodies:** the ordinary **maximum** of **one calendar year** for a single rotating attachment spell is **expected**; any **longer** published ceiling requires **independent external assurance** or **documented external participation** in the approval record under **CI-6.215 §2** (*External Assurance Triggers*).
+- **Class A covered bodies:** the ordinary **maximum** of **one calendar year** for a single rotating attachment spell is **expected**; any **longer** published ceiling requires **independent external assurance** or **documented external participation** in the approval record under **CI-6.215 §2** (*External Assurance Triggers*).
 - **Class B and Class C institutions:** attachment rules are published under **CI-8.210 §3.3** (*Rotating Authority: Attachment Bounds*).
 
 ---
@@ -268,7 +268,7 @@ Each covered body publishes bounded rotating attachment spells under these limit
 
 <br>
 
-*In plain terms: in a real emergency a body may work for a while without its usual mix of members, but only under strict limits. Being short of staff or up against a deadline is not an emergency.*
+*In plain terms: in a real emergency a covered body may work for a while without its usual mix of members, but only under strict limits. Being short of staff or up against a deadline is not an emergency.*
 
 An entirely home-based or entirely rotating workflow fails [§4 Composition of Delegated Binding Bodies](#4-composition-of-delegated-binding-bodies) for ordinary materially binding acts. A temporary departure is permitted only when authorized by the owner's continuity rules and consistent with:
 
@@ -307,7 +307,7 @@ Every temporary departure must meet these limits:
   - [Temporary Continuity Authority](z_subcore_definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [System Capture](z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture);
   - [Emergency and Contingency](z_subcore_definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency); and
-  - [§5 Emergencies](#5-emergencies) (*temporary hybrid-workflow departures when the body itself is uncompromised*).
+  - [§5 Emergencies](#5-emergencies) (*temporary hybrid-workflow departures when the covered body itself is uncompromised*).
 
 </details>
 
@@ -530,9 +530,9 @@ These four recurring special-authority seats cover operational authorities that 
 **Held by, for example:**
 
 - the Chartered Party that adopts a System Charter or Institutional Charter;
-- the body that publishes the Charter Role Map;
+- the institution that publishes the Charter Role Map;
 - the authority that sets a standard contribution measure under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures); or
-- the body that adopts an attach pack.
+- the institution that adopts an attach pack.
 
 **Operational boundaries:**
 
@@ -639,7 +639,7 @@ These four recurring special-authority seats cover operational authorities that 
 
 <br>
 
-*In plain terms: Several bodies may contribute to one matter, but each stays in its lane — investigating, charging, and deciding must not collapse into a single hand.*
+*In plain terms: Several institutions may contribute to one matter, but each stays in its lane — investigating, charging, and deciding must not collapse into a single hand.*
 
 Different actors may help the investigation, but each must remain within its assigned role.
 
@@ -729,11 +729,11 @@ Each of the following offices must remain outside the other two offices' Materia
 
 <br>
 
-*In plain terms: No body keeps sole control of an inquiry into its own misconduct. Where the allegations reach the usual investigators, the matter must go elsewhere.*
+*In plain terms: No institution keeps sole control of an inquiry into its own misconduct. Where the allegations reach the usual investigators, the matter must go elsewhere.*
 
 #### 9.1 Core Prohibition and Mandatory Backup Activation
 
-No body may keep sole control over an investigation into its own misconduct, capture, concealment, retaliation, corruption, recusal failure, evidence tampering, or comparable integrity violation.
+No institution may keep sole control over an investigation into its own misconduct, capture, concealment, retaliation, corruption, recusal failure, evidence tampering, or comparable integrity violation.
 
 **When backup activation is mandatory:** a published backup mechanism must activate whenever allegations materially involve any of the following:
 

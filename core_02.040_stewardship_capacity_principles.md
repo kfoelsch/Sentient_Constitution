@@ -747,9 +747,9 @@ This principle does not:
 
 <br>
 
-*In plain terms: a missed deadline never settles anything by itself. When a body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing. A sentient waiting for a go-ahead waits through that first escalation; if the backup misses too, the sentient may go ahead, the matter escalates again, and those who failed twice answer more heavily.*
+*In plain terms: a missed deadline never settles anything by itself. When a responsible body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing. A sentient waiting for a go-ahead waits through that first escalation; if the backup misses too, the sentient may go ahead, the matter escalates again, and those who failed twice answer more heavily.*
 
-**Missed windows escalate** is the rule that a body's failure to act on time is a failure to be corrected, never a decision. It binds every body this Constitution or adopted implementation gives a window to review, find, renew, or decide: forums, Independent Bodies, certifiers, governing authorities, and the Institutions and Systems that run them.
+**Missed windows escalate** is the rule that a responsible body's failure to act on time is a failure to be corrected, never a decision. It binds every responsible body this Constitution or adopted implementation gives a window to review, find, renew, or decide: forums, Independent Bodies, certifiers, governing authorities, and the Institutions and Systems that run them.
 
 <a id="1571-what-a-missed-window-never-does"></a>
 ##### 15.7.1 What a Missed Window Never Does
@@ -768,14 +768,14 @@ A missed window keeps existing protections in place and moves the work at once t
   - **What stands keeps standing:** the requirement, protection, or duty stays as it was until the review, finding, or decision is made, unless the backup below decides otherwise.
   - **Escalated at once:** the work moves on without delay:
     - **Public institutions:** where the late body is a public institution, the work moves automatically down its handover line under [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover), at its own cost and with no order needed.
-    - **Others:** the matter goes to the backup that the governing rule names, or, where it names none, to the backup forum under [Chapter Sixteen §5 Backup Routing under the Anti-Self-Judging Rule](core_16.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). The backup may order the late body to finish by a new date, or have the work done by another body that holds that power, at the late body's cost.
+    - **Others:** the matter goes to the backup that the governing rule names, or, where it names none, to the backup forum under [Chapter Sixteen §5 Backup Routing under the Anti-Self-Judging Rule](core_16.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). The backup may order the late body to finish by a new date, or have the work done by another institution that holds that power, at the late body's cost.
   - **Until a final ruling:** escalation never stops at a miss. If a backup misses too, the matter goes on to the next backup in the published chain of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and so on until a final ruling is made:
     - Each backup begins within the Tier A intake target and rules within the Tier A outer bound, unless the governing rule sets a window for it.
 - **Backup capacity and succession:**
   - **Only to a backup that can take it:** a backup that is over capacity by its published measure is skipped, and the matter goes to the next backup in the chain that has capacity, never to a lower or less independent one. No party chooses:
     - Where no backup has capacity, an emergency is declared automatically to restore it, under the same chain.
     - Its emergency panel gives only preliminary rulings, only on matters as urgent as the emergency's tier or less, and the ordinary body gives the final ruling when capacity returns.
-  - **Someone can always rule:** every body that decides matters publishes, in advance, a line of successors for each deciding seat, for use in an emergency, under the same chain.
+  - **Someone can always rule:** every responsible body that decides matters publishes, in advance, a line of successors for each deciding seat, for use in an emergency, under the same chain.
 
 <a id="1573-publication-protection-and-accountability"></a>
 ##### 15.7.3 Publication, Protection, and Accountability
@@ -783,21 +783,21 @@ A missed window keeps existing protections in place and moves the work at once t
 Every missed window is published, never counted against an affected sentient, and reviewed for accountability and recurring patterns:
 
 - **Initiation, publication, and protection:**
-  - **Anyone affected may start it:** escalation does not wait for a complaint, but any affected sentient, and any body that oversees the late one, may send the matter to the backup.
-  - **Published:** each missed window is logged as a defect of the body that missed it, with its reasons, and published. Where the log or the figures behind it are disputed, the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
+  - **Anyone affected may start it:** escalation does not wait for a complaint, but any affected sentient, and any institution that oversees the late one, may send the matter to the backup.
+  - **Published:** each missed window is logged as a defect of the responsible body that missed it, with its reasons, and published. Where the log or the figures behind it are disputed, the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
   - **Never carried by the sentient affected:** the delay never counts against a sentient whose matter waits, and never shortens a window that sentient has.
 - **Accountability and patterns:**
-  - **Answered for:** each miss is reviewed for its cause. Where a forum finds neglect, deliberate delay, or other misconduct, standing consequences follow for the body and for the role holders responsible for the miss:
+  - **Answered for:** each miss is reviewed for its cause. Where a forum finds neglect, deliberate delay, or other misconduct, standing consequences follow for the responsible body and for the role holders responsible for the miss:
     - the violation is assessed on their standing under [Chapter Ten Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment), with neglect treated as a real duty failure under [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect);
     - a lock may follow under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks);
     - where an oversight or enforcement authority misses a window knowingly, recklessly, corruptly, or by pretext, it may be anti-constitutional misconduct under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct); and
     - a miss despite reasonable care is an honest error, and is not a violation by the role holder.
-  - **Patterns:** repeated misses at the same body are referred for root-cause review, as [Chapter Eighteen §5 Time Limits and Missed Deadlines](core_18.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
+  - **Patterns:** repeated misses at the same responsible body are referred for root-cause review, as [Chapter Eighteen §5 Time Limits and Missed Deadlines](core_18.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
 
 <a id="1574-when-a-sentient-waits-for-a-go-ahead"></a>
 ##### 15.7.4 When a Sentient Waits for a Go-Ahead
 
-Where a sentient may not act until a body gives an approval, permission, evaluation, clearance, or other go-ahead, delay must not become a refusal. The waiting runs in two stages:
+Where a sentient may not act until an institution gives an approval, permission, evaluation, clearance, or other go-ahead, delay must not become a refusal. The waiting runs in two stages:
 
 - **Two-stage escalation and capacity emergencies:**
   - **First miss, the sentient waits:** the matter escalates as above, and the sentient may not go ahead until the backup has decided or its window has ended.
@@ -806,16 +806,16 @@ Where a sentient may not act until a body gives an approval, permission, evaluat
     - The go-ahead is given by default only if the panel also misses its window.
     - A matter credibly shown to risk Irreversible Harm or catastrophic harm always waits for a ruling.
 - **Integrity Forum review, consequences, and grave risk:**
-  - **Second escalation:** a second miss sends the matter at once to an Integrity Forum under [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), outside both the body and the backup, and the chain continues from there until a final ruling. The ruling may confirm, condition, narrow, or reverse the go-ahead from then on. Reversing it does not make what the sentient did in good faith meanwhile a violation.
-  - **Heavier consequences:** a second miss on the same matter is presumed to be neglect by the body and by the backup, each of which must show it took reasonable care:
-    - Where neglect or other misconduct is found, it weighs more heavily on the standing of the bodies and role holders responsible than a first miss does.
+  - **Second escalation:** a second miss sends the matter at once to an Integrity Forum under [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), outside both the responsible body and the backup, and the chain continues from there until a final ruling. The ruling may confirm, condition, narrow, or reverse the go-ahead from then on. Reversing it does not make what the sentient did in good faith meanwhile a violation.
+  - **Heavier consequences:** a second miss on the same matter is presumed to be neglect by the responsible body and by the backup, each of which must show it took reasonable care:
+    - Where neglect or other misconduct is found, it weighs more heavily on the standing of the responsible bodies and role holders than a first miss does.
     - It may support a lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), including on the role holder's authority to decide such matters.
   - **Grave risk never clears by default:** where the matter is credibly shown to risk [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, a second miss does not give the go-ahead. It escalates again, to the Integrity Forum, and the sentient waits for its decision.
 
 <a id="1575-windows-that-protect-a-sentient"></a>
 ##### 15.7.5 Windows That Protect a Sentient
 
-Some windows exist so that delay cannot be used against a sentient. These keep their effect when a body misses them, and the miss is still escalated, published, and answered for as above:
+Some windows exist so that delay cannot be used against a sentient. These keep their effect when a responsible body misses them, and the miss is still escalated, published, and answered for as above:
 
 - **Measures against a named sentient:** an Interim Hold, an emergency measure, or another restriction placed on a named sentient before a decision about them ends when its window ends, as its governing rule provides.
 - **Extraordinary powers:** an emergency declaration, an emergency substitution, or another power that lapses unless confirmed or renewed lapses on time, because silence never approves. A capacity emergency is the exception: it is declared automatically, needs no confirmation, and ends when capacity is restored.
@@ -826,7 +826,7 @@ Some windows exist so that delay cannot be used against a sentient. These keep t
 This principle does not:
 
 - **Freeze a restriction for good:** a requirement that stays in force after a missed review is still bound by [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle). The escalated review decides it, and any sentient bound by it may challenge it meanwhile.
-- **Lengthen a window:** it adds no time to any window, and a body that misses one gains nothing by it.
+- **Lengthen a window:** it adds no time to any window, and a responsible body that misses one gains nothing by it.
 
 <a id="158-emergency-reserve-roster"></a>
 #### 15.8 Emergency Reserve Roster

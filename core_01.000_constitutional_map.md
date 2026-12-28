@@ -204,7 +204,7 @@ Chapter Four (*Foundational Rights*) owns and produces the following:
 
 *In plain terms: a system or institution of real impact publishes a System Charter or Institutional Charter that says what it may do and who holds each seat. Then, before a materially binding act moves, separate who starts it, who checks or authorizes it, who holds the official record, and who reviews a challenge. The roles may scale to the setting, but the same actor and its control line cannot quietly hold the seats that check its own act.*
 
-This section summarizes the requirements for System Charters, Institutional Charters, and separation of duties, and the chapter on bodies that must stand apart from those they check. It also explains what each produces.
+This section summarizes the requirements for System Charters, Institutional Charters, and separation of duties, and the chapter on institutions that must stand apart from those they check. It also explains what each produces.
 
 **[Chapter Five — System and Institutional Charters](core_05.000_charters.md#chapter-five-system-and-institutional-charters)**
 
@@ -234,8 +234,8 @@ This section summarizes the requirements for System Charters, Institutional Char
 
 **[Chapter Seven — Independent Bodies](core_07.000_independent_bodies.md)**
 
-- **What it owns:** What makes a body independent, the rule for naming a body as an Independent Body, and the list of Independent Bodies every adopter must have, each with its guarantees to sentients in one line.
-- **What it produces:** One standard that every Independent Body meets, so a body's independence is checked the same way wherever it sits. Each listed body's full operating rules sit in its own subcore file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
+- **What it owns:** What makes an institution independent, the rule for naming an institution as an Independent Body, and the list of Independent Bodies every adopter must have, each with its guarantees to sentients in one line.
+- **What it produces:** One standard that every Independent Body meets, so an Independent Body's independence is checked the same way wherever it sits. Each listed Independent Body's full operating rules sit in its own subcore file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
 #### 7.1 Four-Seat Separation Map
 
@@ -440,7 +440,7 @@ Each step below states what the chapter owns and what it produces, filling in th
 **[Chapter Fourteen — Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)**
 
 - **What it owns:** Handles only the most serious verified violations — conduct that may have captured or hollowed out constitutional duties at scale. When Chapter Ten (*Standing Assessment*) has already measured a highest-impact violation finding, and anti-constitutional misconduct is materially alleged, this chapter runs designation review as a gateway track in parallel with ordinary Chapter Ten (*Standing Assessment*) standing effects.
-- **What it produces:** A final ACMD — or rejection — for that existing highest-impact finding, but only after the required criteria and due-process safeguards are met. Chapter Ten (*Standing Assessment*) still measures how serious the harm was. Only a final ACMD triggers the Chapter Ten **Anti-Constitutional Trust Lock**.
+- **What it produces:** A final ACMD — or rejection — for that existing highest-impact finding, but only after the required criteria and due-process safeguards are met. Chapter Ten (*Standing Assessment*) still measures how serious the harm was. A final ACMD triggers the **Anti-Constitutional Trust Lock**. The only other trigger is a verified violation finding of knowingly tampering with a public draw.
 
 **[Chapter Fifteen — Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)**
 

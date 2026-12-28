@@ -83,14 +83,14 @@ Where a case starts shapes how it ends: which experts are heard, which evidence 
 
 *In plain terms: each forum family has a desk that sorts new cases by what they are really about. It routes cases; it never decides them. Filing costs the claimant nothing.*
 
-Each required forum family must maintain an **intake triage body**, or a functionally equivalent arrangement within that family, as the family's **first-touch desk** at filing. That body:
+Each required forum family must maintain an **intake triage body**, or a functionally equivalent arrangement within that family, as the family's **first-touch desk** at filing. That triage body:
 
 - **applies** primary-stakes routing under [Chapter Fifteen §4.2.1 The Primary-Stakes Test](core_15.000_forum.md#421-the-primary-stakes-test);
 - **sorts** incoming matters for **published** intake treatment consistent with **primary stakes**;
 - **flags** preservation, **Rights-Floor**, **cross-family routing**, and **backup-forum** needs (see [Ways a Matter Moves Between Forums](core_16.000_forum_families_escalation_timeliness_support.md#ways-a-matter-moves-between-forums)); and
 - **administers** initial access so that transfer, consolidation, certification, and backup discipline under [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and **Chapter Sixteen section 4** can take effect inside the **intake target** of the matching tier ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)).
 
-That body also stays within three limits. It:
+That triage body also stays within three limits. It:
 
 - is **not** a separate constitutional forum family;
 - **must not** substitute for a lawfully constituted merits panel on **substantive outcomes** or **collapse** **family** boundaries; and
@@ -188,7 +188,9 @@ These rules apply on top of the default venue table in **section 5**. **Section 
   - **Constitutional** certification where needed;
   - institutional-party rules; and
   - anti-self-judging backup under [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and **Chapter Sixteen section 4**.
-- **Forum-bias disputes:** If the fight is mainly about a panelist who should have stepped aside, biased panel participation, or a comparable forum-integrity violation — including on a **Constitutional** forum panel under **[Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*)** — route it to **Integrity** forums first. Under **Chapter Fifteen section 6**, a forum cannot be the sole final judge of its own bias: a **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have recused. Standing-lock discipline: **[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)**. Named misconduct pattern: **[Subcore 14-A §6.3 Forum Recusal Failure and Biased Panel Participation](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation)**.
+- **Forum-bias disputes:** If the fight is mainly about a panelist who should have stepped aside, biased panel participation, or a comparable forum-integrity violation — including on a **Constitutional** forum panel under **[Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*)** — route it to **Integrity** forums first:
+  - Under **Chapter Fifteen section 6**, a forum cannot be the sole final judge of its own bias: a **Constitutional** forum cannot be the only final forum deciding whether its own panelist should have recused.
+  - **[Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks):** standing-lock discipline; **[Subcore 14-A §6.3 Forum Recusal Failure and Biased Panel Participation](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation):** named misconduct pattern.
 - **Technical how-to questions and danger stops:** Specifications, methods, measurement, testing, and expert-evidence questions go to **Technical Forum Domains** when those are the primary stake or component questions for ruling. So does review of a danger stop, under [Subcore 7-AA §7.3 Which Forum Reviews It](z_subcore_offices/subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it). So do the review of a condemned home and the science behind a viability ruling, under [Subcore 7-Z §7 Homes That Cannot Stay in Use](z_subcore_offices/subcore_07.260_public_housing_office.md#7-homes-that-cannot-stay-in-use).
 - **System-alignment sign-off:**
   - Official **constitutional alignment certification** for new materially impactful systems, and **ongoing alignment validation** for existing ones, default to **Integrity** as lead. So does institutional alignment certification of an Institution, which keeps **Institutional** forums as holders of the institutional mandate and duty-compliance components.
@@ -214,7 +216,7 @@ These rules apply on top of the default venue table in **section 5**. **Section 
 Where institutions share jurisdiction, evidence custody, review, enforcement support, investigation, or forum-adjacent routing on the same matter, each publishes its coordination and escalation plan under [CI-15.210](z_corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*). Whatever the plan says, it must not:
 
 - leave shared jurisdiction without a usable escalation path;
-- break a deadlock through the body whose independence is materially contested;
+- break a deadlock through the institution whose independence is materially contested;
 - transfer a matter without a reasoned record; or
 - let emergency incapacity, concentration, capture indicators, local enforcement involvement, security-service involvement, private-contractor involvement, or parallel-body involvement defeat independent backup routing under [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
 

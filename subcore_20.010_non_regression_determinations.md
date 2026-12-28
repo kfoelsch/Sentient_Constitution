@@ -54,13 +54,13 @@ Subcore 20-A is the constitutional owner of **how a non-regression determination
 
 *In plain terms: a protection is only as safe as the rule for deciding whether it was weakened, so that question goes to an independent forum and never to the side that gains.*
 
-Protections are lost as easily through who decides as through what is written. If the body whose power is at issue, or the proposer of a change, could settle by its own say-so whether the change weakens a protection, the floor in Chapter Twenty (*Non-Regression*) would hold only as long as they wished. This file puts that question before an independent forum, on published rules, with the minority favored where classes are traded against each other, so that a label can never stand in for the effect.
+Protections are lost as easily through who decides as through what is written. If the institution whose power is at issue, or the proposer of a change, could settle by its own say-so whether the change weakens a protection, the floor in Chapter Twenty (*Non-Regression*) would hold only as long as they wished. This file puts that question before an independent forum, on published rules, with the minority favored where classes are traded against each other, so that a label can never stand in for the effect.
 
 **Grounded in:**
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): whether a change weakens a protection is decided outside the body that proposes it or would lose by it;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): whether a change weakens a protection is decided outside the institution that proposes it or would lose by it;
     - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): each determination is published with its reasons and open to review;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](core_00.000_preamble.md#flourishing): protections sentients rely on are not traded away against the weaker class;
@@ -127,9 +127,9 @@ Whether a change fails Substantive Test 1 is decided in public, by a forum, and 
 
 <br>
 
-*In plain terms: replacing an office or body is not a weakening if the protection it served stays at least as strong.*
+*In plain terms: replacing an office or institution is not a weakening if the protection it served stays at least as strong.*
 
-Replacing a mechanism, office, or body is not a weakening where the protection it served is carried at least as strongly by the replacement or by another mechanism. The affected body's own claim that its replacement weakens a protection is an input to the determination, not the determination.
+Replacing a mechanism, office, or institution is not a weakening where the protection it served is carried at least as strongly by the replacement or by another mechanism. The affected body's own claim that its replacement weakens a protection is an input to the determination, not the determination.
 
 <a id="6-corrections"></a>
 

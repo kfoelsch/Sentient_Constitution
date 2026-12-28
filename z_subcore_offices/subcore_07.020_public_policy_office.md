@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-B**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Policy Office*); [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](../core_19.000_governance.md#53-public-institutions-supporting-stewardship).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Policy Office*); [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](../core_19.000_governance.md#53-public-institutions-supporting-stewardship).
 > **Read with:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), which prepares the long-horizon section of an evaluation; [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), which this office's evaluation of a proposed amendment serves (§4.6 *Proposed Amendments*).
 > **Downstream:** adopted implementation text that sets the evaluation template, the materiality threshold, the fee schedule for evaluation at cost, and the intake forms; the template and forms are in [CI-7.205](../z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md) (*Public Policy Office templates and forms*).
 
@@ -25,7 +25,7 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](../core_19.000_governance.md#53-public-institutions-supporting-stewardship) (19.000 §5.3).
 
 </details>
@@ -41,7 +41,7 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 - [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](../core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) keeps the power to decide. This office advises and publishes. It decides nothing.
 - Official statistics come from the [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office). This office relies on them but does not produce official statistics.
 - The [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks decades ahead across all policy. This office looks at one proposal at a time. For a proposal with long-horizon or irreversible effects, the two publish one combined evaluation (§6.1 *Contents*).
-- The governing authority pays for the office under [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding) and does not direct it.
+- The governing authority pays for the office under [Subcore 7-AN §5 Protected Funding](../subcore_07.400_independent_body_requirements.md#5-protected-funding) and does not direct it.
 
 **Subcore scope:** The office:
 
@@ -102,7 +102,7 @@ Once a policy is in force, there is rarely a set moment to ask whether it did wh
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
     - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): a policy's promised effects are written down and checked against what happened;
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): evaluation is done outside the body that proposes and decides;
+    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): evaluation is done outside the institution that proposes and decides;
     - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): affected sentients can read the evaluation before the decision;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](../core_00.000_preamble.md#flourishing): policies are judged by what they do for wellbeing, not by what they claim;
@@ -145,7 +145,7 @@ The office adds these rules for its seats, staff cooling-off, and evaluation fee
 <a id="32-access-to-information"></a>
 #### 3.2 Access to Information
 
-The office has the right of access in *Access to information* in [Chapter Seven §6.2 Access to Information](../core_07.000_independent_bodies.md#62-access-to-information), and for this office:
+The office has the right of access in *Access to information* in [Subcore 7-AN §7.2 Access to Information](../subcore_07.400_independent_body_requirements.md#72-access-to-information), and for this office:
 
 - **What it asks for:**
   - **From whom:** any public body, and the sponsor of any proposal the office is evaluating, whether or not the sponsor is a public body;
@@ -373,7 +373,7 @@ The measure may start first, and the evidence must catch up before it continues:
     - the absence of a less-restrictive feasible alternative;
   - **What else it covers:** the measure's likely effects and costs;
   - **When time is short:** a short-form evaluation comes first, and the full evaluation follows within the **emergency full-evaluation period**, which is 90 days after the measure took effect.
-- **An input, not the review:** the evaluation is evidence for the independent reviewer and for the body deciding continuation. It does not take the place of the independent review, and it never delays the protective steps or the restore-challenge window.
+- **An input, not the review:** the evaluation is evidence for the independent reviewer and for whoever decides continuation. It does not take the place of the independent review, and it never delays the protective steps or the restore-challenge window.
 
 <a id="52-after-it-ends"></a>
 #### 5.2 After It Ends
@@ -603,7 +603,7 @@ Wherever it can, the office evaluates a proposal without its evaluators knowing 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -691,8 +691,8 @@ A model's output informs an evaluation but never binds a decision, and the evalu
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -757,7 +757,7 @@ The office watches at least these processes:
 <a id="132-capacity"></a>
 #### 13.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="133-security-incidents"></a>
 #### 13.3 Security Incidents

@@ -57,7 +57,7 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
     - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): each lock attaches only to a verified violation finding and names what would lift it;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): every lock is reviewed outside the body whose integrity it protects;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): every lock is reviewed outside the institution whose integrity it protects;
     - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): no lock cuts off speaking, being heard, or the challenge and remedy pathways;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): dependents, stakeholders, and the public are protected from the same harm happening again;
@@ -282,7 +282,7 @@ Lifting or narrowing the lock requires structural change, verified authenticity,
       - an independent finding that recurrence risk has been materially reduced.
   - Founder status, capital contributed, indispensability to the institution, prior contribution, reputation, or apology cannot lift the lock by itself.
 - **Review route and reassessment:**
-  - **Who reviews:** an independent review, run outside the institution or enterprise concerned and outside any body whose authority the lock limits.
+  - **Who reviews:** an independent review, run outside the institution or enterprise concerned and outside any institution whose authority the lock limits.
   - **When the lock can change:** when the independent restoration finding above is made.
   - **Closer scrutiny:** use of an institution to carry out a violation gets a closer look when it was intentional, concealed, repeated, retaliatory, or changed the outcome of a matter.
   - **Risk qualifiers** ([Chapter Twelve §4.1.3 Risk Qualifiers](core_12.000_violation_consequences.md#413-risk-qualifiers)): if it is unclear whether the same use will happen again, that doubt counts as risk, and the lock may need to keep the sentient away from nominee, shell, and proxy networks that would recreate the risk.
@@ -295,8 +295,8 @@ The lock operates strictly within its gated pathway and never triggers on honest
 
 - **Gate effect:** While the lock is outstanding, the outstanding-lock gate in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the gated pathway and no further.
   - The institution or enterprise is not stopped. It must fill the authority again with another lawful holder.
-  - A body that knowingly seats the subject in the gated pathway, directly or through a nominee, or anyone who knowingly forms a successor for the subject (before the lock, knowing of the case that leads to it, included), commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
-  - A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+  - An institution that knowingly seats the subject in the gated pathway, directly or through a nominee, or anyone who knowingly forms a successor for the subject (before the lock, knowing of the case that leads to it, included), commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
+  - An institution filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
   - Where only the grounds for an Interim Hold are met, no lock attaches and the Interim Hold that **Article XIII-A** (*Locks and Holds on Institutional Authority*) provides applies instead ([Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks)).
 - **Honest error:** A statement that is wrong without the subject's knowledge is a defect to log and correct under [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check). It is not a trigger. Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from the falsity alone.
 
@@ -387,13 +387,16 @@ Lifting the lock requires correction, corroboration, and an independent restorat
 
 #### 3.5 Anti-Constitutional Trust Lock
 
-*In plain terms: after a final anti-constitutional misconduct designation, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
+*In plain terms: after a final anti-constitutional misconduct designation, or a verified violation finding that a sentient knowingly tampered with a public draw, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
 
 <a id="351-trigger-and-what-the-lock-closes"></a>
 
 ##### 3.5.1 Trigger and What the Lock Closes
 
-This lock is triggered by a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation for the responsible sentient, group, institution, successor entity, controlled entity, or materially coordinated proxy.
+This lock is triggered by either of the following, for the responsible sentient, group, institution, successor entity, controlled entity, or materially coordinated proxy:
+
+- **Final ACMD:** a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation; or
+- **Tampering with a public draw:** a verified violation finding of knowing conduct covered by [Subcore 14-A §5.3 Tampering with a Public Draw](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw), at any slot. An attempt that failed counts. The lock attaches without waiting for an ACMD, and whether or not one follows. This trigger is not itself an ACMD and brings no other consequence of one.
 
 It closes influence over covered systems, forums, and oversight pathways, including look-through control:
 
@@ -405,6 +408,7 @@ It closes influence over covered systems, forums, and oversight pathways, includ
     - Critical-system stewardship.
   - **Oversight and control roles:**
     - Audit, evidence, safety, access-continuity, investigation, enforcement, restitution, and protected-reporting pathways.
+    - Public draws, meaning any part in running, watching, or certifying one, and every seat filled by one.
     - Appointment, budget, ownership, voting, procurement, standards, ranking, access-allocation, model-governance, or policy authority affecting those functions.
   - **Look-through and protections:**
     - Look-through coverage also reaches:
@@ -420,7 +424,7 @@ It closes influence over covered systems, forums, and oversight pathways, includ
 
 The lock prevents renewed anti-constitutional influence and protects covered systems and accountability pathways:
 
-- **Risk:** renewed anti-constitutional influence, capture, or proxy control while ACMD consequences remain unresolved.
+- **Risk:** renewed anti-constitutional influence, capture, or proxy control while the consequences of the ACMD or of the tampering remain unresolved.
 - **Protected subjects or interests:** constitutional order, covered systems, the sentients who depend on those systems, forums, accountability pathways, and parties who would be exposed to renewed influence.
 
 <a id="353-correction-and-review"></a>
@@ -517,7 +521,7 @@ Both the permanent and restorable forms stay open to independent review and neve
     - Where the order records neither permanent-lock ground, the lock ends on a published finding of independent review that the cause the order found is resolved, the remedy owed is delivered, the safeguards that would stop a repeat are in place, and a return is safer than continued exclusion for the protected interests.
     - Apology, prior contribution, capital, or a change of name or form cannot satisfy that finding of independent review by itself.
 - **Review route and reassessment:**
-  - **Who reviews:** an independent review, run outside the dissolved Chartered Party, outside the issuing panel, and outside any body whose authority the lock limits.
+  - **Who reviews:** an independent review, run outside the dissolved Chartered Party, outside the issuing panel, and outside any institution whose authority the lock limits.
   - **When the lock can change:**
     - for the permanent form, a set-aside of the order, or material new verified facts that bear on the violation finding the order rested on;
     - for the restorable form, the restoration finding above, or either of those same two events; and
@@ -563,7 +567,9 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 It closes care authority and unsupervised access without barring safe supervised contact or bodily reproduction:
 
 - **Gated pathway:**
-  - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*), **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*), and **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*);
+  - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient under:
+    - **Article VIII-A** (*Family and Care Relationships*) and **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*);
+    - **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - roles that carry unsupervised access to developing or dependent sentients; and
   - consenting on a new sentient's behalf under the Chapter Three (*Foundational Definitions*) definition of [*Instantiation Consent*](z_subcore_definitions/development_family_care.md#defp-s43-instantiation-consent).
 - **Does not by itself restrict:**
@@ -668,12 +674,12 @@ Lifting the lock requires verified accounting and closed control gaps, and hones
       - an independent finding that recurrence risk has been materially reduced; and
       - restoration proceeds in stages, beginning with supervised authority or a set spending limit.
   - **Debt and means:** Repayment alone does not lift the lock. Inability to repay alone does not keep it in place. Founder status, capital contributed, indispensability, prior contribution, reputation, or apology cannot lift it by itself.
-  - **Review route:** independent review, run outside the institution or enterprise concerned and outside any body whose authority the lock limits.
+  - **Review route:** independent review, run outside the institution or enterprise concerned and outside any institution whose authority the lock limits.
   - **Reassessment point:** at the intervals stated on the integration record, and on new verified evidence. The lock does not lift on time alone.
 - **Effect and limits:**
   - **Gate effect:**
     - While the lock is outstanding, the gated pathway is closed to the subject and no further. The institution or enterprise is not stopped; it must fill the authority again with another lawful holder.
-    - A body that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+    - An institution that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). An institution filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
   - **Honest error:** A statement or account that is wrong without the subject's knowledge is a defect to log and correct. It is not a trigger. Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from a shortfall alone.
 
 <a id="39-risk-authority-standing-lock"></a>
@@ -768,12 +774,12 @@ Restoration requires verified correction and staged return, and the lock lands o
     - a verified period of sound risk handling at the reduced scale; and
     - an independent finding that recurrence risk has been materially reduced.
   - **In steps, and by field:** restoration proceeds in stages, beginning with a limited position or a limited scale under watch. The lock may be lifted in one field and kept in another where the evidence supports it.
-  - **Review route:** independent review, run outside the Operating Party concerned and outside any body whose authority the lock limits. The party that seeks or keeps the lock bears the burden.
+  - **Review route:** independent review, run outside the Operating Party concerned and outside any institution whose authority the lock limits. The party that seeks or keeps the lock bears the burden.
   - **Reassessment point:** at each interval stated on the integration record, at the end of the term, and on new verified evidence.
 - **Effect and limits:**
   - **Gate effect:** while the lock is outstanding, the authority gates in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) apply to the gated pathway and no further:
     - knowingly seating the subject in the gated pathway (directly or through a nominee) is evasion under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority);
-    - a body filling the gated pathway may ask whether the lock applies under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+    - an institution filling the gated pathway may ask whether the lock applies under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
   - **Conduct toward others only:** the lock rests on what the subject did to others' safety. It never rests on temperament, belief, wealth, inexperience, or a willingness to innovate. A risk that was disclosed, consented to by those who bore it, and managed with care is not a failure because it turned out badly.
   - **Honest error and withheld capacity:** [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect) applies: a mistake made with reasonable care is not a failure, conditions are examined first, and capacity that was withheld is not the sentient's failing.
   - **Those who decided:** the lock lands on those who made, drove, or approved the choice. It does not land on those who only carried it out without the authority or capacity to refuse, or on anyone who raised the risk.

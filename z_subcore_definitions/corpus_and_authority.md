@@ -68,7 +68,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - stakeholder consultation;
       - operational participation; and
       - system use, branding, or market presence as such;
-    - the day-to-day decisions and rule-making of a body that already holds governing authority, made within the limits and terms on which that authority was granted; and
+    - the day-to-day decisions and rule-making of an institution that already holds governing authority, made within the limits and terms on which that authority was granted; and
     - ordinary [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight) — giving more say to those more affected — used to set founding or reauthorization votes ([Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers)).
   - **Operative home:** [Chapter Nineteen Governance and Legitimacy](../core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) states the binding authorization, legitimacy, and stewardship rules for this layer.
   - **Rights Floor:** [Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) states the equal-participation entitlement those Chapter Nineteen (*Governance and Legitimacy*) rules must not narrow.
@@ -470,7 +470,7 @@ See **Anti-Segmentation Principle**.
   - **In scope:**
     - **Covers:** a binding limit, condition, or discipline imposed by this Constitution that determines whether a constitutional claim, system action, governance act, limitation, disclosure practice, evaluation, implementation practice, or source-layer claim is valid.
     - **Rule:**
-      - **binds everyone:** Constitutional Constraints bind every system, institution, and other body, at every system class and institution class and in every context, including Class P and sandboxed use;
+      - **binds everyone:** Constitutional Constraints bind every system, institution, and other organized body, at every system class and institution class and in every context, including Class P and sandboxed use;
       - **class sets the form, never whether a constraint applies:** a system's class under [Subcore 8-A — System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification), or an institution's class under [Subcore 9-A — Institution Class and Evaluation Items](../subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items), never decides whether a constraint applies. It only scales how intensely the constraint is carried out, and in what form, such as:
         - how deep the evaluation goes;
         - what form its official records take;

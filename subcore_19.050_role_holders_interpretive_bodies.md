@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 19-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for bodies that interpret the Constitution**, and of the **registers, default thresholds, and vacating rule for private Primary Roles** ([§5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](#5-private-primary-roles-registers-thresholds-and-vacating-a-seat)).
+Subcore 19-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for interpretive bodies**, and of the **registers, default thresholds, and vacating rule for private Primary Roles** ([§5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](#5-private-primary-roles-registers-thresholds-and-vacating-a-seat)).
 
 ---
 
@@ -27,7 +27,7 @@ Subcore 19-E is the constitutional owner of the **published rules for role holde
 
 <br>
 
-*In plain terms: every institution, everywhere, has to say in public who can hold its important jobs and how they can be removed, and the bodies that interpret the Constitution must not be stacked by one group.*
+*In plain terms: every institution, everywhere, has to say in public who can hold its important jobs and how they can be removed, and the interpretive bodies must not be stacked by one group.*
 
 **Purpose:** Subcore 19-E establishes public role criteria, appointment and removal standards, interpretive-body safeguards, and private primary-role registers.
 
@@ -51,9 +51,9 @@ Staffing depth, periodic review, and each institution's role map stay in [CI-19.
 
 <br>
 
-*In plain terms: if an adopter could keep its qualifications secret or let one bloc fill an interpretive body, it could quietly take over the bodies meant to check it.*
+*In plain terms: if an adopter could keep its qualifications secret or let one bloc fill an interpretive body, it could quietly take over the institutions meant to check it.*
 
-Who holds a role decides how power is used. If role criteria, removal pathways, and post-service limits were optional, an institution could appoint loyalists, remove critics without due process, and reward decision-makers afterward with jobs from the parties they favored. A body that interprets the Constitution is the most valuable to capture of all. Rules that every adopter shares keep these routes closed everywhere.
+Who holds a role decides how power is used. If role criteria, removal pathways, and post-service limits were optional, an institution could appoint loyalists, remove critics without due process, and reward decision-makers afterward with jobs from the parties they favored. An interpretive body is the most valuable to capture of all. Rules that every adopter shares keep these routes closed everywhere.
 
 **Grounded in:**
 
@@ -84,9 +84,13 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
 
 *In plain terms: every institution must publish clear, public rules for who can hold each role — what qualifies someone, what disqualifies them, who steps in if they leave, when they must rotate off for independence, and how they can be removed with fair process. Gatekeeping cannot be arbitrary or hidden.*
 
-This section states institutional owner duties: each institution must publish role criteria, qualification and disqualification standards, succession coverage, rotation or cooling-off rules where needed for independence, and a removal pathway with due process. Role assignment must not rely on arbitrary gatekeeping. Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency bar and clearance only after checking for a controlling general or special standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [§4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
+This section states institutional owner duties: each institution must publish role criteria, qualification and disqualification standards, succession coverage, rotation or cooling-off rules where needed for independence, and a removal pathway with due process. Role assignment must not rely on arbitrary gatekeeping.
 
-**Independent Bodies.** For a decision seat in an Independent Body, the role criteria and qualification standards published under this section are the competency gate for the draw under *Appointment by sortition* in [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Everyone who passes the competency gate and clears the conflict screen enters the pool, and the seat is filled by lot, not by choice among them.
+Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency bar and clearance only after checking for a controlling general or special standing lock:
+
+- [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
+
+**Independent Bodies.** For a decision seat in an Independent Body, the role criteria and qualification standards published under this section are the competency gate for the draw under [Chapter Seven §4 Appointment by Sortition](core_07.000_independent_bodies.md#4-appointment-by-sortition). Everyone who passes the competency gate and clears the conflict screen enters the pool, and the seat is filled by lot, not by choice among them.
 
 **Oath of office.** For each public office, the role criteria include the oath of office under [**Article XV-D**](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): the holder swears or affirms, before using any power of the office, to uphold this Constitution and faithfully carry out its duties. No one holds the office before the oath, so nothing done before it is done in the office, as that Article states.
 
@@ -118,9 +122,9 @@ These rules implement the post-service conflicts in [**Article XVI-B**](core_04.
 
 <br>
 
-*In plain terms: bodies that interpret the constitution face extra rules. Terms must be fixed and public, members must rotate, no single appointing bloc may control back-to-back cycles, conflicts must be disclosed, and members who hide bias, abuse recusal, or carry capture risk can be challenged and removed.*
+*In plain terms: interpretive bodies face extra rules. Terms must be fixed and public, members must rotate, no single appointing bloc may control back-to-back cycles, conflicts must be disclosed, and members who hide bias, abuse recusal, or carry capture risk can be challenged and removed.*
 
-The composition controls in the subsections below apply to bodies that interpret the Constitution under **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+The composition controls in the subsections below apply to interpretive bodies under **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 
 <a id="41-terms-and-appointment"></a>
 

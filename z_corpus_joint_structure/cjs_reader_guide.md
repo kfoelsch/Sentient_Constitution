@@ -41,7 +41,10 @@ You do **not** need to read this folder front to back. Most readers open a cited
 
 Binding purpose of this layer: [CJS-0.110 §0](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-0-purpose-role-and-scope) (*Purpose, Role, and Scope*). What the layer owns and does not own: the lists on [CJS-0.110](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-scope-purpose-and-boundary-interface) (*Scope, purpose, and boundary interface*).
 
-Domain doors: [CS-0.310](../z_corpus_systems/cs_00.310_scope_purpose_identifier_rules.md#cs-0310-scope-purpose-and-boundary-interface) (*Scope, purpose, and boundary interface*), [CI-0.210](../z_corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md#ci-0210-scope-purpose-and-legitimacy-interface) (*Scope, purpose, and legitimacy interface*), [CF-0.410](../z_corpus_forum/cf_00.410_scope_authority_boundary_rules.md#cf-0410-scope-authority-and-boundary-rules) (*Scope, authority, and boundary rules*).
+Domain doors:
+
+- [CS-0.310](../z_corpus_systems/cs_00.310_scope_purpose_identifier_rules.md#cs-0310-scope-purpose-and-boundary-interface) (*Scope, purpose, and boundary interface*) and [CI-0.210](../z_corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md#ci-0210-scope-purpose-and-legitimacy-interface) (*Scope, purpose, and legitimacy interface*);
+- [CF-0.410](../z_corpus_forum/cf_00.410_scope_authority_boundary_rules.md#cf-0410-scope-authority-and-boundary-rules) (*Scope, authority, and boundary rules*).
 
 ## How Labels Work
 
@@ -111,7 +114,12 @@ Come back to a CJS family file when a citation sends you there, when you need to
 
 ## Editors and Auditors
 
-Seam and non-duplication contracts: [CJS-23.105 §7](cjs_23.105_drafting_contracts.md#cjs-23105-7-intentional-overlap-non-duplication-discipline) (*Intentional Overlap (Non-Duplication Discipline)*), [CJS-23.105 §8](cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*), and [CJS-23.105 §8.1](cjs_23.105_drafting_contracts.md#cjs-23105-81-implementation-boundary-primary-owner-to-cjs-seam) (*Implementation boundary (primary owner to CJS seam)*). Maintainer drafting notes: [CJS-0.105 §3 Stable Identifiers, Edition Alignment, and Drafting Notes](cjs_00.105_registry_and_reading_rules.md#cjs-0105-3-stable-identifiers-edition-alignment-and-drafting-notes). The authoritative router table in [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) (*Cross-File Routing*) is maintainer-only detail — not a reader door.
+Seam and non-duplication contracts:
+
+- [CJS-23.105 §7](cjs_23.105_drafting_contracts.md#cjs-23105-7-intentional-overlap-non-duplication-discipline) (*Intentional Overlap (Non-Duplication Discipline)*);
+- [CJS-23.105 §8](cjs_23.105_drafting_contracts.md#cjs-23105-8-two-layer-definition-contract-binding-abstraction--owner-detail) (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*) and [CJS-23.105 §8.1](cjs_23.105_drafting_contracts.md#cjs-23105-81-implementation-boundary-primary-owner-to-cjs-seam) (*Implementation boundary (primary owner to CJS seam)*).
+
+Maintainer drafting notes: [CJS-0.105 §3 Stable Identifiers, Edition Alignment, and Drafting Notes](cjs_00.105_registry_and_reading_rules.md#cjs-0105-3-stable-identifiers-edition-alignment-and-drafting-notes). The authoritative router table in [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) (*Cross-File Routing*) is maintainer-only detail — not a reader door.
 
 ---
 

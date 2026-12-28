@@ -230,7 +230,11 @@ See **Anti-Segmentation Principle**.
     - **Covers:** the constitutional line between permissible observation, measurement, security logging, or evidence gathering and surveillance that materially chills, coerces, manipulates, exposes, reconstructs, or controls sentient agency, association, privacy, internal state, or Rights-Floor access.
     - **Rule:** blanket, covert, indefinite, or dependency-backed monitoring that materially impairs privacy, internal-state protection, consent, expression, association, or meaningful agency must satisfy necessity, proportionality, minimization, and contestability requirements.
     - **Not a defense:** security or productivity framing does not authorize reconstruction of protected internal states contrary to [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary).
-  - **Data types:** Logs, measurements, and monitoring information are [**Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) (Subcore 4-D) where they concern an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](../subcore_04.040_data_types_restricted_and_non_accessible.md#4-type-h-non-personal-system-and-operational-history); monitoring that infers or reconstructs internal states is [**Type N**](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data). Security monitoring and investigation material is [**Type S**](../subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data) while restricted, and its personal components keep their **I** or **N** type, and non-personal system history keeps its **H** type, when that restriction ends. Ordinary logging outside this boundary still produces typed data and stays under its type's handling rules.
+  - **Data types:**
+    - **Type I** ([Subcore 4-D §5 Type I: Personal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)): logs, measurements, and monitoring information where they concern an identified or reasonably identifiable sentient.
+    - **Type H** ([Subcore 4-D §4 Type H: Non-Personal System and Operational History](../subcore_04.040_data_types_restricted_and_non_accessible.md#4-type-h-non-personal-system-and-operational-history)): non-personal system history.
+    - **Type N** ([Subcore 4-D §7 Type N: Neurocognitive and Internal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)) and **Type S** ([Subcore 4-D §8 Type S: Safety, Security, and Restricted Investigation Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data)): monitoring that infers or reconstructs internal states is **Type N**; security monitoring and investigation material is **Type S** while restricted, and its personal components keep their **I** or **N** type (and non-personal system history keeps its **H** type) when that restriction ends.
+    - Ordinary logging outside this boundary still produces typed data and stays under its type's handling rules.
   - **Out of scope:**
     - ordinary measurement, security logging, or evidence gathering that does not chill, coerce, manipulate, expose, reconstruct, or control agency, privacy, or internal state; and
     - ordinary operational aggregates not traced to specific sentients, such as:
@@ -408,7 +412,7 @@ See **Anti-Segmentation Principle**.
   - **In scope:**
     - **Covers:** a written decision of an independent forum, made before the act, that allows one named search or seizure under [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
     - **Rule:** a decision is a warrant only when all of these hold:
-      - **independent:** the forum is separate from the body that asks and gains nothing from the result;
+      - **independent:** the forum is separate from the institution that asks and gains nothing from the result;
       - **reasoned:** it states the verified facts it rests on, and why less intrusive means would not work; and
       - **limited:** it names the place, who or what may be looked for or taken, who may act, and when it expires.
     - **Judged by what it does:** a decision that meets this test is a warrant whatever it is called, and one that fails it is not a warrant even if it is called one.
@@ -428,7 +432,7 @@ See **Anti-Segmentation Principle**.
 <a id="warrant-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
-    - a warrant is given after the act, or by the body that asked for it;
+    - a warrant is given after the act, or by the institution that asked for it;
     - it rests on a rumor, a risk score, a group the sentient belongs to, or protected activity;
     - it is open-ended, or covers a whole group or area; or
     - those who act under it go beyond what it names, or act after it expires.

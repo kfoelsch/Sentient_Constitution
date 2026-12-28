@@ -109,7 +109,9 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The sealed collection of [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) entries and evidence artifacts tagged restricted or sealed under [Subcore 16-D §3 Access Classes](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) because of lawful secrecy, safety, privacy, protected internal state, or evidence integrity. Each item is kept whole and hashed, and only the sentients its published terms or a lawful order name can reach it, under **CF-15.415 §10** (*Restricted Information Authority*). The audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as [Subcore 16-D §3 Access Classes](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) allows. A custodian independent of the forum family that made the entries keeps it. It holds the physical backup of the restricted non-routine entries, and every item leaves a marker in the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library).
+    - **Covers:** The sealed collection of [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) entries and evidence artifacts tagged restricted or sealed under [Subcore 16-D §3 Access Classes](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) because of lawful secrecy, safety, privacy, protected internal state, or evidence integrity:
+      - Each item is kept whole and hashed, and only the sentients its published terms or a lawful order name can reach it under **CF-15.415 §10** (*Restricted Information Authority*); audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as [Subcore 16-D §3 Access Classes](../subcore_16.040_forum_record_retention_custody.md#3-access-classes) allows.
+      - A custodian independent of the forum family that made the entries keeps it; it holds the physical backup of restricted non-routine entries, and every item leaves a marker in the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library).
     - **Rule:** Keep the restricted case materials in the sealed collection under the rules listed here.
     - **Not a defense:** The public library does not substitute for restricted handling.
   - **Out of scope:**
@@ -750,7 +752,8 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The published route, named on a Certification Record, by which a sentient contests the certification: who receives a challenge, how it is filed, and the windows. It is one of the **contestability paths** of [Subcore 8-F §5.2 Contestability Paths](../subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), and the routes matched to where a dispute arises are the **contestability chain** of [Subcore 8-D §3.3 Contestability Chain](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). It opens with the first outcome and stays open while the System has stakeholders.
+    - **Covers:** The published route, named on a Certification Record, by which a sentient contests the certification — who receives a challenge, how it is filed, and the windows — opening with the first outcome and staying open while the System has stakeholders:
+      - It is one of the **contestability paths** of [Subcore 8-F §5.2 Contestability Paths](../subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), and the routes matched to where a dispute arises are the **contestability chain** of [Subcore 8-D §3.3 Contestability Chain](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain).
     - **Rule:** Name the published challenge route on the Certification Record, including recipient and filing method.
     - **Not a defense:** An informal contact does not establish the published challenge route.
   - **Out of scope:**

@@ -667,7 +667,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a Formation Check verifies that covered office-holders meet the published standing requirements and hold office in their own right for the Chartered Party's stated purpose. It is a verification, not a license to form or operate a body.*
+*In plain terms: a Formation Check verifies that covered office-holders meet the published standing requirements and hold office in their own right for the Chartered Party's stated purpose. It is a verification, not a license to form or operate an institution.*
 
 - **What it is**
   - **In scope:**
@@ -726,7 +726,7 @@ This file is the constitutional owner of definitions on **accountability and red
       - hold a component question for later referral; or
       - postpone a certification or similar final outcome.
 
-      A Freeze targets a process or outcome and controls timing or sequence until its named condition is met (unlike an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which targets a sentient's role or authority on a hard lapse clock). Its underlying review remains subject to **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) so a condition cannot stall indefinitely. A Freeze never decides the main issue; any binding decision on the main issue must be issued separately as a [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) by a sentient or body with lawful authority to make it.
+      A Freeze targets a process or outcome and controls timing or sequence until its named condition is met (unlike an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which targets a sentient's role or authority on a hard lapse clock). Its underlying review remains subject to **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) so a condition cannot stall indefinitely. A Freeze never decides the main issue; any binding decision on the main issue must be issued separately as a [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) by a sentient or institution with lawful authority to make it.
     - **Rule:** Use a documented, condition-bound order naming the review, referral, or required finding that ends it to pause or limit a specific process, action, reliance, or outcome.
     - **Not a defense:** Silence or an ordinary calendar pause does not constitute a Freeze.
   - **Out of scope:**
@@ -814,14 +814,14 @@ This file is the constitutional owner of definitions on **accountability and red
     - A [Standing Lock](standing.md#defa311-standing-lock), which attaches only to a verified violation finding.
     - A [Freeze](accountability_and_redress.md#defa-s112-freeze), which is condition-bound and pauses a process, action, reliance, or outcome until a named review or finding finishes rather than limiting a sentient's role or authority on a hard clock.
     - An emergency measure under Chapter Twenty-One §5.1 Emergency measures and continuation burden, taken by a containment seat.
-    - Liberty restriction, separation of a protected care relationship, a limit on governance voting, speech, assembly, dissent, protected reporting, survival access, or the Rights Floor, suspension of a whole body, and seizure of general property.
+    - Liberty restriction, separation of a protected care relationship, a limit on governance voting, speech, assembly, dissent, protected reporting, survival access, or the Rights Floor, suspension of a whole institution, and seizure of general property.
 <a id="interim-hold-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
     **Primary assessment:** Identify:
     - the named sentient and the one role, authority, gated pathway, or matter limited;
-    - the issuing forum, and whether it is independent of the subject (outside the subject's [Material Control Line](governance_architecture.md#defa-s48-material-control-line), so the subject's own body, appointing authority, or leadership cannot issue or control the hold);
+    - the issuing forum, and whether it is independent of the subject (outside the subject's [Material Control Line](governance_architecture.md#defa-s48-material-control-line), so the subject's own institution, appointing authority, or leadership cannot issue or control the hold);
     - the showing for the Interim Hold and the evidence level relied on;
     - the risk, and why it could not wait for verification;
     - the lightest measure used and why a lighter one would not do; and
@@ -834,7 +834,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Grounds and authority:**
       - issue a hold without meeting the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), or on mere belief, identity, membership of a group, dissent that does not call for harm or discriminatory treatment of others, or protected reporting (see [Chapter Two §7.5 Expression and the Harm Line](../core_02.000_values_principles.md#75-expression-and-the-harm-line));
       - issue a hold in a situation that no provision of this Constitution or an incorporated text names; or
-      - have the subject's own body, appointing authority, or [Material Control Line](governance_architecture.md#defa-s48-material-control-line) issue it.
+      - have the subject's own institution, appointing authority, or [Material Control Line](governance_architecture.md#defa-s48-material-control-line) issue it.
     - **Scope, clock, and misuse:**
       - reach beyond the one named role, authority, gated pathway, or matter, or into an excluded pathway;
       - continue it past its lapse date or past the single permitted extension;
@@ -899,7 +899,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - preserves the current position; or
     - coordinates review.
 
-    A [Freeze](accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) from a sentient or body with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
+    A [Freeze](accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) from a sentient or institution with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
 <a id="merits-determination-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -1306,7 +1306,7 @@ This file is the constitutional owner of definitions on **accountability and red
       - **Case intake and review:** intake, evidence preservation, and review;
       - **Repair and recovery:** repair, compensation, trauma resolution, and physical trauma recovery;
       - **Ongoing enforcement and prevention:** monitoring, safeguard enforcement, lock review, and prevention of repeat harm;
-      - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-sensitive administrative systems, and the [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) ([Subcore 7-L — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) — serving as the public baseline and fallback coordinator alongside domain-specific remedy systems, administering post-order remedy delivery, restoration verification, and parity reporting without adjudicating cases or holding a monopoly) when those bodies must make redress real — the machinery that makes [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) executable; and
+      - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-sensitive administrative systems, and the [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) ([Subcore 7-L — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) — serving as the public baseline and fallback coordinator alongside domain-specific remedy systems, administering post-order remedy delivery, restoration verification, and parity reporting without adjudicating cases or holding a monopoly) when those institutions must make redress real — the machinery that makes [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) executable; and
       - **What it is not:** a dignity rank, a reputation score, a forum family, or a replacement for primary-stakes jurisdiction.
     - **Rule:** Maintain the lasting capacity for practical challenge and remedy described here.
     - **Not a defense:** An isolated remedy does not by itself establish lasting capacity.

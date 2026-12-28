@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-J**. It was added on 2026-12-08.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Research Evaluation Office*); [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Research Evaluation Office*); [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
 > **Read with:** [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), and [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 > **Downstream:** adopted implementation text that sets the evaluation intake procedures, replication-call formats, and public registry schema; institutional local duties sit in [CI-4.270](../z_corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-scientific-publication-peer-review-replication-and-evidence-stewardship) (*Scientific publication, peer review, replication, and evidence stewardship*).
 
@@ -21,7 +21,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
 
 </details>
@@ -38,7 +38,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
   - **Evaluates, never gatekeeps:** it evaluates external claims and commissions replications. Under [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), anyone remains free to publish without prior approval, and competing independent evaluations are encouraged.
   - **Uses the shared confidence ladder:** it rates external scientific and empirical claims using the nine-rung confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder) and [§5.2 Applying the Confidence Ladder](subcore_07.040_public_information_office.md#52-applying-the-confidence-ladder), keeping one shared evidentiary scale across the Constitution.
 - **Whom it stands apart from:**
-  - **Kept apart from research funding:** the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) funds basic research through its Stewardship Fund. This office is kept apart from it so that no body grades its own grants.
+  - **Kept apart from research funding:** the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) funds basic research through its Stewardship Fund. This office is kept apart from it so that no institution grades its own grants.
   - **Feeds public decision-makers without commanding them:**
     - **Who relies on it:** the Public Policy Office, Public Information Office, Public Risk Office, public bodies, and forums may rely on this office's published evaluations and registry (§7 *Working with the Other Offices*).
     - **Who directs it:** none of them directs its findings.
@@ -93,7 +93,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*) requires institutional reliance to track evidence quality, replication, and correction rather than prestige. Without an independent public office carrying out evaluation and replication:
 
 - **Replication goes unfunded:** private sponsors and prestige journals rarely pay for independent replication, adversarial review, or null-result publication;
-- **Funders grade their own grants:** if the same body that funds research evaluates whether its funded claims hold up, capture and confirmation bias follow;
+- **Funders grade their own grants:** if the same institution that funds research evaluates whether its funded claims hold up, capture and confirmation bias follow;
 - **Corrections and failed replications vanish:** institutions can continue relying on a widely cited claim long after independent teams failed to replicate it or material errors were found; and
 - **Single-gatekeeper monopolies form:** without a transparent, non-gatekeeping public benchmark, closed prestige networks or commercial ranking platforms become the de facto arbiters of credibility.
 
@@ -125,7 +125,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, is kept apart from bodies that fund research or make policy, and cannot be leaned on by authors, sponsors, journals, or officials.*
+*In plain terms: the office meets every test for an Independent Body, is kept apart from institutions that fund research or make policy, and cannot be leaned on by authors, sponsors, journals, or officials.*
 
 The Public Research Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
@@ -261,7 +261,7 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 - **What the registry holds:** links between original claims and independent replications, adversarial reviews, null results, reanalyses, author corrections, expressions of concern, supersessions, and retractions, together with any office confidence rating.
 - **Open submission without prestige gates:** any sentient or institution may submit a good-faith replication, null result, reanalysis, or correction request without journal-brand or affiliation barriers. The registry clearly distinguishes office-evaluated findings from unrated external submissions, as [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder) requires.
 - **Permanent correction trail:** earlier versions, ratings, and claims remain visible beside later corrections, amendments, and supersessions so the scientific record cannot be quietly altered or erased.
-- **Privacy and safety limits:** the registry respects [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy) and the narrow privacy, biosafety, and security limits of **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*).
+- **Privacy and safety limits:** the registry respects [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy) and the narrow privacy, biosafety, and security limits of **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*).
 
 **Open questions:** the registry lists every research request under [Subcore 2-A §9 Turning Patterns into Research](../subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research), joins similar ones, and links each to the studies that take it up and to their results.
 
@@ -271,7 +271,7 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
 
 </details>
@@ -280,7 +280,7 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 
 *In plain terms: this office shares the confidence ladder with the Public Information Office, stays strictly apart from the Stewardship Office that funds basic research, and supplies evaluated evidence to policy and risk offices without taking orders from any of them.*
 
-The office works with these offices, on the terms of [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies):
+The office works with these offices, on the terms of [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies):
 
 - **The Public Information Office:**
   - **Shared ladder:** this office uses the nine-rung confidence ladder maintained by [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), so evidentiary ratings stay consistent across official statistics and external scientific claims.
@@ -305,8 +305,8 @@ The office works with these offices, on the terms of [Chapter Seven §3.5 Equal 
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -348,7 +348,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

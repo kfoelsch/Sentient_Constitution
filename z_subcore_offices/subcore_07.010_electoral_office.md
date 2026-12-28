@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
 > **Downstream:** [Subcore 19-B §3 Disclosure Register and Protected-Identity Route](../subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 19-D §6 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
 
 </details>
@@ -24,7 +24,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 19-C Voting Entitlement](../subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement).
 
 </details>
@@ -49,7 +49,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
   - [§6 Emergencies](#6-emergencies): certifies when an emergency makes a fair election impossible in an area, and sets the new date;
 - **Money and lots:**
   - [§7 Selection-Funding Register](#7-selection-funding-register): keeps the selection-funding disclosure register and compares each gift with the caps;
-  - [§8 Public Draws](#8-public-draws): runs the public draws that fill seats by lot; and
+  - [§8 Public Draws](#8-public-draws): runs the public draws that fill seats by lot, by a three-round blind draw; and
 - **Its own accuracy** ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)): reports each year on turnout, access, errors found, and how each was corrected.
 
 **Out of scope:** The office does not:
@@ -68,7 +68,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 - the roll counts residence and subjects by one published rule for every kind of sentient;
 - every result can be checked by anyone, and every vote is followed by a public audit;
 - who funds a selection is published in a searchable register; and
-- no assembly, executive, or candidate chooses who is drawn by lot.
+- no assembly, executive, or candidate chooses who is drawn by lot, and no one institution or group can decide a draw alone.
 
 <a id="2-why-the-electoral-office-exists"></a>
 
@@ -135,7 +135,7 @@ The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Ma
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** this competency gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
-- **Seats and terms:** the office does not run its own draw. An Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](../subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [Subcore 19-D §8.7 Who Takes Part, and When a Draw Fails](../subcore_19.040_sortition_integrity.md#87-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](../core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
 
@@ -145,7 +145,7 @@ These rules cover who may sit, and whom they must stay independent of:
 These rules are special to this office:
 
 - **Funding through an election:** its floor covers a full electoral cycle and may not be cut between the call of a vote and the certification of its result.
-- **Access to information:** under *Access to information* in [Chapter Seven §6.2 Access to Information](../core_07.000_independent_bodies.md#62-access-to-information), the office may obtain the registry entries it needs to keep the roll from any public body that registers:
+- **Access to information:** under *Access to information* in [Subcore 7-AN §7.2 Access to Information](../subcore_07.400_independent_body_requirements.md#72-access-to-information), the office may obtain the registry entries it needs to keep the roll from any public body that registers:
   - births, creations, arrivals, and departures;
   - branches, merges, and deaths; and
   - sentience-status decisions and standing locks.
@@ -320,21 +320,16 @@ The office's duties under the register are:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules).
+- Upstream: [Subcore 19-D §8 Public Draws](../subcore_19.040_sortition_integrity.md#8-public-draws) (S19-D §8).
+- Read with: [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition) (7.000 §4).
 
 </details>
 
 <br>
 
-*In plain terms: when a public seat is filled by lottery, the office runs the lottery, so no assembly or executive can choose who wins it.*
+*In plain terms: this office runs the lotteries that fill public seats. The rules for them are all in one place, Subcore 19-D, and this office cannot change them.*
 
-The office runs, by the published method of [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules):
-
-- the draws that fill the seats of upper assemblies from the elected members of smaller ones, under [Subcore 19-D §6 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); and
-- the appointment draws of every Independent Body under *Appointment by sortition* in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including the forum families, except its own draw (§3 Independence and Placement) and where a designating text names another body.
-
-Each body keeps its own competency gate and conflict screen; the office runs the draw from the pool the body certifies, publishes the pool size and the result together, and does not change the pool.
+The office runs every public draw that fills a seat, under [Subcore 19-D §8 Public Draws](../subcore_19.040_sortition_integrity.md#8-public-draws). That section is the only set of rules for a public draw, and the office may not add to it or depart from it. The office takes no part in a draw for its own seats, where the Public Audit Office takes its place.
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
@@ -353,8 +348,8 @@ Each body keeps its own competency gate and conflict screen; the office runs the
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -380,7 +375,7 @@ For this office:
 
 *In plain terms: a small community can share an electoral office or borrow one, but every voter keeps the same protections.*
 
-*Scaling* in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies. A small adopter may share an electoral office with other adopters, or use another adopter's office, by published agreement. Even then, each roll is kept separately for each adopter's electorate, every sentient keeps its access to its own entry and its routes to contest, and the post-vote audit is never skipped.
+*Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) applies. A small adopter may share an electoral office with other adopters, or use another adopter's office, by published agreement. Even then, each roll is kept separately for each adopter's electorate, every sentient keeps its access to its own entry and its routes to contest, and the post-vote audit is never skipped.
 
 <a id="11-statistical-process-control"></a>
 ### 11. Statistical Process Control
@@ -409,7 +404,7 @@ The office watches at least these processes:
 
 A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](../subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](../subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why sentients in some places or groups vote less, and which ballot designs lead to the fewest mistakes.
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="112-security-incidents-that-could-compromise-the-vote"></a>
 #### 11.2 Security Incidents That Could Compromise the Vote
@@ -433,7 +428,7 @@ The office also monitors electorate-roll integrity, voter protections, and publi
 - **The roll:** access to the roll outside an assigned task, changes to entries that rest on no fact about that sentient and no forum decision, and unexplained clusters of new entries, removals, or changes, under [§4 The Electorate Roll](#4-the-electorate-roll);
 - **Double and false votes:** the same subject voting more than once, and votes cast in the name of a sentient who did not cast them;
 - **Secrecy and free choice:** lapses in the secrecy of a vote, and reports of coercion, intimidation, or payment for votes, under [§5.1 Before and During the Vote](#51-before-and-during-the-vote); and
-- **Draws:** a random source, seed, or pool for a public draw that was altered, predicted in advance, or not published, under [§8 Public Draws](#8-public-draws).
+- **Draws:** a pool, set of codes, or seal for a public draw that was altered, a drawing method that favors some codes, contact with a drawing group before the results were sealed, and drawers who are picked more often than chance explains, under [§8 Public Draws](#8-public-draws).
 
 <a id="1123-incident-review-security-details-and-reporting"></a>
 ##### 11.2.3 Incident Review, Security Details, and Reporting

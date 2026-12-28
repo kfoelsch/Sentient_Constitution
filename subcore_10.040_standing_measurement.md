@@ -385,7 +385,12 @@ The descriptors, one table for each of the five domains (*Bodily Safety, Relatio
 
 #### 5.2 Violation Route Descriptor Catalog and Measurement Roles
 
-These are the harm-route descriptors and what each one measures in Question 2 (how bad was it?). They are sorted into the same five domains in the same order as [§5.1 Contribution Route Descriptor Catalog and Measurement Roles](#51-contribution-route-descriptor-catalog-and-measurement-roles). For Question 3, the integration and attachment rules are in [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization), and prevention and lock design are in [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement).
+These are the harm-route descriptors and what each one measures in Question 2 (how bad was it?). They are sorted into the same five domains in the same order as [§5.1 Contribution Route Descriptor Catalog and Measurement Roles](#51-contribution-route-descriptor-catalog-and-measurement-roles).
+
+For Question 3, see:
+
+- [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization): integration and attachment rules;
+- [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement): prevention and lock design.
 
 **Catalog completeness.** If an implementation shows several descriptors in one row or under one label, that row or label must map back to every descriptor that applies. This catalog sets only the descriptor names and what each one measures in Question 2. The Question 3 rules (attachment, remedies, locks, clearances, and other standing effects) are found only in [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
@@ -514,6 +519,30 @@ Consent, honest error, attribution, calibration, and non-coercion limit how LEQU
 - **Attribution:** [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) applies. It is recorded against those who made, drove, or approved the choice, never against one who had no power to refuse it or who raised the risk, and the party that asserts it bears the burden.
 - **Calibration:** adopted implementation may publish a risk calibration (a method for converting risk into LEQU) that anyone can inspect. It may refine the estimate, and it may not exclude what this rule counts.
 - **No force from a number:** LEQU at risk sets the Standing Record, and a process's yearly LEQU at risk sets the class floor of the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line) and the monitoring duties of [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control). Neither authorizes any restraint, and the limit on coercive use in this subcore stands.
+
+<a id="625-gaming-a-constitutional-process"></a>
+
+##### 6.2.5 Gaming a Constitutional Process
+
+*In plain terms: rigging a draw, a vote, or a ruling may leave no one visibly hurt, yet it takes fair government away from everyone that power reaches. The size of that harm is how many sentients it reaches, for how long, how much control was taken, and how deeply that power touches their lives.*
+
+Knowingly gaming a constitutional process puts others at risk by turning public power away from the fair process that protects them. It is measured as [LEQU at risk](#lequ-at-risk). The processes include public draws, elections and votes, forum rulings, certifications, audits, appointments, and amendments:
+
+- **The measure:** multiply these four, then convert the result to LEQU at one full lifespan per LEQU:
+  - **Reach:** the sentients whose lives the institution or decision governs;
+  - **Time:** the years the gaming would have controlled, counting the whole term or period at stake and any lasting effect, even if it was caught early;
+  - **Share of control:** the part of the institution's power it would have controlled. This is at least the share of the seats or votes gamed, and all of it where the gaming would decide the majority; and
+  - **Depth:** the part of a sentient's rights-consistent wellbeing that the institution's power puts at stake, from none to all.
+- **Rules for the estimate:**
+  - **Attempts:** a knowing attempt is measured as if it had succeeded, so that strong safeguards or early discovery do not make the violation look smaller. This replaces the likelihood step of [§6.2.2 How LEQU at Risk Is Measured](#622-how-lequ-at-risk-is-measured) for knowing gaming only;
+  - **Depth set in advance:** each adopter publishes a depth value for each kind of institution, with reasons, open to challenge, and no institution sets its own. The value in force when the conduct took place applies. Where none was published, the assessment states the value it uses and why; and
+  - **One decision only:** where the gaming aimed at a single ruling, certificate, or other decision, reach, time, and depth are those of that decision and not of the whole institution.
+- **Limits:**
+  - **Never added to harm done:** where the gaming also caused verified loss, the slot follows the larger of the two under [§6.2.3 How LEQU at Risk Counts](#623-how-lequ-at-risk-counts);
+  - **What is not gaming:** an honest error, dissent, lawful campaigning, or a good-faith challenge; and
+  - **A small number excuses nothing:** a small community gives a small number. That does not make the conduct lawful, and it does not prevent a lock that attaches at any slot.
+
+A reference method, worked examples, and reference depth values are in [LEQU_CALIBRATION_REFERENCE.md §6.5](implementation/LEQU_CALIBRATION_REFERENCE.md#65-gaming-a-constitutional-process) (*process support; cannot assign a live record*).
 
 ### 7. Constitutional Inputs to Axis Assignment
 
@@ -826,7 +855,7 @@ Some facts are related but answer different questions. Record them separately:
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) measures a verified contribution and [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) a verified violation (see [§10 Measurement Illustrations](#10-measurement-illustrations)), within the [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 Measurement Illustrations](#10-measurement-illustrations), including the riparian cooperative restoration contribution measurement and watershed-steward negligence violation measurement vignettes).
 
 **Previous file:** [subcore_10.030_route_descriptor_constitutional_input_tables.md](subcore_10.030_route_descriptor_constitutional_input_tables.md)
 

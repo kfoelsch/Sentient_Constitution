@@ -58,7 +58,7 @@ Chapter Twenty-Two (*Expansion and Supremacy*) is the constitutional owner of **
 **Role:** The chapter works with its two neighbors on change and adoption:
 
 - The guardrail on expansion is Chapter Twenty (*Non-Regression*).
-- A body can bind itself only by adopting through Chapter Twenty-One (*Amendment and Ratification*), and only as far as it already has lawful authority to bind itself.
+- A community or institution can bind itself only by adopting through Chapter Twenty-One (*Amendment and Ratification*), and only as far as it already has lawful authority to bind itself.
 - **Chapter Twenty-Three section 5** applies where partial adoption could shrink duties an entity already bears.
 
 **Chapter scope:** The chapter covers:
@@ -252,7 +252,7 @@ Constitutional interpretation, appeal, and review pathways under **Article XXIX-
 
 <br>
 
-*In plain terms: this Constitution is not a secret override of city, national, or international law. Publishing it, reading it, or using it as a guide does not make it supreme. A body can bind itself only by adopting through Chapter Twenty-One (Amendment and Ratification), and only as far as that body already has lawful authority to bind itself. If you use it inside someone else’s legal order, the processes here have to be runnable without violating that order — and you may not use “the other law is weaker” or “the other law forbids this” as a way to hollow out floors this Constitution still requires.*
+*In plain terms: this Constitution is not a secret override of city, national, or international law. Publishing it, reading it, or using it as a guide does not make it supreme. A community or institution can bind itself only by adopting through Chapter Twenty-One (Amendment and Ratification), and only as far as it already has lawful authority to bind itself. If you use it inside someone else’s legal order, the processes here have to be runnable without violating that order — and you may not use “the other law is weaker” or “the other law forbids this” as a way to hollow out floors this Constitution still requires.*
 
 #### 7.1 Non-Displacement and Limited Binding Effect
 <details>
@@ -265,11 +265,11 @@ Constitutional interpretation, appeal, and review pathways under **Article XXIX-
 
 <br>
 
-*In plain terms: the document does not repeal other law just by existing. Adoption makes it binding for the adopting body, inside that body’s lawful reach and the recorded scope — not a claim that every other legal order has been replaced.*
+*In plain terms: the document does not repeal other law just by existing. Adoption makes it binding for the adopting body, inside its lawful reach and the recorded scope — not a claim that every other legal order has been replaced.*
 
 This Constitution does not, of its own force, repeal, displace, override, or render inoperative applicable local, national, or international law, including treaty and other international obligations where they apply to the entity.
 
-Publication, distribution, citation, forking, operations-guide use, or any statement that a body “follows” this Constitution is not adoption and does not create supremacy over applicable external law.
+Publication, distribution, citation, forking, operations-guide use, or any statement that a community or institution “follows” this Constitution is not adoption and does not create supremacy over applicable external law.
 
 This Constitution becomes binding for a particular entity only upon valid adoption under **Chapter Twenty-One §12** (*Ratification and Adoption*) and **Chapter Twenty-Three §5** (*Adoption Framing and Scope of Authority*). Binding effect is limited to:
 
@@ -295,7 +295,7 @@ Within that limited binding effect, [§5.1](#51-internal-hierarchy-for-adopters)
 
 <br>
 
-*In plain terms: if you are using this Constitution inside a company, university, protocol, city, or other body that already lives under other law, the certification, standing, contest, and participation processes here have to be ones you can actually run without violating that law — and you still may not use the outside rulebook as cover to skip floors this Constitution requires where they can be honored together.*
+*In plain terms: if you are using this Constitution inside a company, university, protocol, city, or other organization that already lives under other law, the certification, standing, contest, and participation processes here have to be ones you can actually run without violating that law — and you still may not use the outside rulebook as cover to skip floors this Constitution requires where they can be honored together.*
 
 Where this Constitution is used, invoked, or applied inside an external legal framework — including operations-guide use, incorporation into policy or contract, or adoption by an entity that remains subject to that framework — processes, participation, records, forums, and remedies under this Constitution must be capable of being carried out consistently with applicable requirements of that framework.
 

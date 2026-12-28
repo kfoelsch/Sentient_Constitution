@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-D**.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Information Office*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Information Office*).
 > **Read with:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) and [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
 
 </details>
@@ -20,7 +20,7 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Preamble §2 Measurements Overview](../core_00.000_preamble.md#2-measurements-overview).
 
 </details>
@@ -34,14 +34,14 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
 **Role:** The Public Information Office is the Constitution’s **primary public measurer of constitutional results**. It maps evidence of real-world outcomes to the principles they serve and to the measurement categories in the [Preamble §2 Measurements Overview](../core_00.000_preamble.md#2-measurements-overview). Where it sits:
 
 - **Rules it applies:**
-  - [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance) assigns shared technical standards to Technical Forum Domains and case decisions to the responsible forum. The office applies those standards where required. Its public measurement does not decide a case or replace another body’s specific measurement duties.
+  - [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance) assigns shared technical standards to Technical Forum Domains and case decisions to the responsible forum. The office applies those standards where required. Its public measurement does not decide a case or replace another institution’s specific measurement duties.
   - [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) protects the office from direction and sets its funding, privacy, and review safeguards.
 - **Offices that use its figures:**
   - The [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates policies, and the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks ahead. Both may use this office's published statistics.
   - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may use its published statistics, and its past warnings are scored against this office's outcome data.
   - The [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates external scientific and empirical claims on this office's nine-rung confidence ladder ([§5 The Confidence Ladder](#5-the-confidence-ladder)).
 - **Figures it uses:** it may use the published safety statistics of the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
-- **Kept apart:** each of these offices is a separate Independent Body, kept apart from this one under [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies).
+- **Kept apart:** each of these offices is a separate Independent Body, kept apart from this one under [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies).
 
 **Subcore scope:** The office:
 
@@ -76,7 +76,7 @@ The census is not a condition of rights or standing.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -135,7 +135,7 @@ The Public Information Office is an Independent Body and meets [Chapter Seven §
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance).
 
 </details>
@@ -156,7 +156,7 @@ The office produces and publishes its statistics under these rules:
 - **Figures the Constitution assigns to it:** the office produces and publishes every statistic that another part of the Constitution assigns to it, on the schedule that part needs. These include:
   - **Wage and income benchmarks for assembly pay:** for each area an assembly serves, the wage at the sixty-sixth percentile of wage earners and real median income, which set the cash part and the outcome part of a member's pay under [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay); and
   - **Risk scoring:** the outcome data against which the Public Risk Office's past warnings are scored, under [Subcore 7-E §7 Working with the Other Offices](subcore_07.050_public_risk_office.md#7-working-with-the-other-offices).
-- **Fixing and checking:** figures, revisions, and corrections follow *Open work and corrections* in [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections), with §6 (*Information Handling and Privacy*) governing what supporting data can be public.
+- **Fixing and checking:** figures, revisions, and corrections follow *Open work and corrections* in [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections), with §6 (*Information Handling and Privacy*) governing what supporting data can be public.
 
 <a id="41-measuring-constitutional-results"></a>
 #### 4.1 Measuring Constitutional Results
@@ -177,7 +177,7 @@ The office maintains and publishes a constitutional measurement program. It meas
     - **Open to challenge:** publishes the evidence and its interpretation so others can inspect and challenge them;
     - **Not a forum decision:** a mapping does not itself decide whether a right was violated, confer or remove standing, or replace a forum decision; and
     - **No trading rights away:** the office does not reduce the Rights Floor or trade a right away through an aggregate score.
-  - **Uses shared standards:** applies the standards Technical Forum Domains develop and maintain where the Constitution requires concrete measurement rules, under [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance). Other bodies retain the measurement and decision duties their own governing text assigns them.
+  - **Uses shared standards:** applies the standards Technical Forum Domains develop and maintain where the Constitution requires concrete measurement rules, under [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance). Other institutions retain the measurement and decision duties their own governing text assigns them.
 
 The office includes the program's results, material gaps, and changes in its yearly report under §8 (*Records, Audit, and Challenge*), with links to the evidence and methods. It updates the mapping when evidence, methods, or constitutional text change, and preserves the history under §4 (*Public Statistics and Methods*).
 
@@ -187,7 +187,7 @@ The office includes the program's results, material gaps, and changes in its yea
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*); [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office).
 
 </details>
@@ -292,7 +292,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 
 *In plain terms: every Independent Body privacy and One-Way Statistics safeguard applies to the census as well as the office's other work, and census answers are never used to change anyone's entry on the electorate roll.*
 
-[Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy) (including [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) applies in full to the census as well as the office's other work. In addition:
+[Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy) (including [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) applies in full to the census as well as the office's other work. In addition:
 
 - **Not the electorate roll:** the census is not the electorate roll, and census responses are not used to make or amend a roll entry.
 
@@ -302,7 +302,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-A §4 The Electorate Roll](subcore_07.010_electoral_office.md#4-the-electorate-roll).
 
 </details>
@@ -336,8 +336,8 @@ The Office of the Census plans and conducts the adopter's census on a published 
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -375,7 +375,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

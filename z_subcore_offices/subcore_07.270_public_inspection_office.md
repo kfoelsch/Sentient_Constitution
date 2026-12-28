@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-AA**, which follows Subcore 7-Z. It was added on 2026-12-26. Until then its §4 to §7 were §8 of Subcore 7-F.
 >
-> **Upstream:** [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Public Inspection Office*); [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
+> **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Inspection Office*); [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
 > **Read with:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) and [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 > **Downstream:** adopted implementation text that sets the yearly inspection program, the draw method, the finding format, and the danger-stop notice.
 
@@ -23,7 +23,7 @@ Subcore 7-AA is the constitutional owner of **safety inspections** and **danger 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 - Read with: [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
 
 </details>
@@ -49,7 +49,7 @@ Subcore 7-AA is the constitutional owner of **safety inspections** and **danger 
   - [§6 Findings and Follow-Up](#6-findings-and-follow-up): publishes findings and follows them up; and
   - [§7 Danger Stops](#7-danger-stops): stops an immediate danger until it is made safe; and
 - **Its bounds:**
-  - [§8 Working with the Other Offices](#8-working-with-the-other-offices): works with other bodies; and
+  - [§8 Working with the Other Offices](#8-working-with-the-other-offices): works with other institutions; and
   - [§9 Records, Audit, and Challenge](#9-records-audit-and-challenge): keeps a public trail and can be audited and challenged.
 
 **Out of scope:** The office inspects for safety. It does not:
@@ -111,7 +111,7 @@ Without inspections, a danger is found only once someone is hurt or speaks up. T
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+- Read with: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
 
 </details>
 
@@ -122,7 +122,7 @@ Without inspections, a danger is found only once someone is hurt or speaks up. T
 The Public Inspection Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
 - **Competency gate:** the competency gate covers safety engineering, safety inspection, fire and building safety, occupational and public health, product safety, and the law of entry and search.
-- **Apart from the count:** its decision-makers and staff do not collect, rate, or publish safety statistics. This holds even for a small adopter that uses merged hosting under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies).
+- **Apart from the count:** its decision-makers and staff do not collect, rate, or publish safety statistics. This holds even for a small adopter that uses merged hosting under [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies).
 - **No stake:** no inspector inspects a place where they, their family, or a recent employer has an interest.
 - **No reward from outcomes:** no decision-maker or staff member is paid or ranked by the number of inspections, danger stops, or referrals.
 
@@ -169,7 +169,7 @@ The two offices plan the program together, on these terms:
 The office also inspects outside the program:
 
 - **After a report:** a report of an immediate danger is answered first. It arrives by the automatic handoff of [§8.1 The Automatic Handoff](#81-the-automatic-handoff).
-- **After a warning from another body:** the office weighs any warning from an enforcement office, a certifier, or another office by the danger it shows.
+- **After a warning from elsewhere:** the office weighs any warning from an enforcement office, a certifier, or another office by the danger it shows.
 - **After an earlier finding:** a place with an uncorrected danger is inspected again.
 
 <a id="44-keeping-the-choice-fair"></a>
@@ -231,7 +231,7 @@ An inspection leaves these protections whole:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
-- Read with: [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3).
+- Read with: [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) (S7-AN §7.3).
 
 </details>
 
@@ -243,7 +243,7 @@ An inspection ends in a published finding, which informs and does not order:
 
 - **Finding:** it states what was inspected, what was safe, what was not, and how sure the inspector is. The party responsible for the place receives the draft and a chance to answer within a published time, and the answer is published with the finding. A finding identifies no individual sentient, other than by naming the place and the party responsible for it.
 - **Told at once:** those in danger, and the party who can remove the danger, are told of it before the inspector leaves.
-- **Referral:** where a danger is not corrected, the office refers it to a forum, which may order correction. The office also tells the body that certifies the system or Institution.
+- **Referral:** where a danger is not corrected, the office refers it to a forum, which may order correction. The office also tells the certifier of the system or Institution.
 
 <a id="7-danger-stops"></a>
 ### 7. Danger Stops
@@ -276,8 +276,8 @@ A danger stop is allowed only within these limits:
 - **What it covers:** only the machine, area, activity, or product that is dangerous. A whole workplace is stopped only where all of it is dangerous.
 - **What it never does:**
   - fine, seize, arrest, or detain, or restrict a sentient's standing;
-  - halt a sentient, including one whose body is a digital system;
-  - halt an enforcement, defense, or emergency response operation, which the office reports to the [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) or the body in command; or
+  - halt a sentient, including one embodied in a digital system;
+  - halt an enforcement, defense, or emergency response operation, which the office reports to the [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) or whoever is in command; or
   - cut off food, water, care, shelter, or another survival essential without a safe replacement in place, unless using it is the greater danger.
 
 <a id="72-review-and-ending"></a>
@@ -310,7 +310,7 @@ A forum looks at every stop, and looks again while it lasts:
 A wrong stop ends, and a right one is enforced:
 
 - **Challenge:** anyone affected may challenge the stop from the moment it takes effect. Where the forum finds that it was wrong or is no longer needed, it ends the stop, and the office may not issue a new one for the same danger on the same facts.
-- **Remedy:** a sentient or body harmed by a wrong stop is owed a remedy under [Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+- **Remedy:** a sentient or institution harmed by a wrong stop is owed a remedy under [Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 - **Ignored:** the office asks the forum for an emergency order, which an enforcement body carries out under [Chapter Eighteen Enforcement](../core_18.000_enforcement.md#chapter-eighteen-enforcement). Inspectors use no force.
 
 <a id="73-which-forum-reviews-it"></a>
@@ -334,8 +334,8 @@ The kind of danger decides which forum reviews a stop, and the size of the dange
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
-- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+- Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
+- Read with: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
 
 </details>
 
@@ -372,7 +372,7 @@ These two offices help it look in the right places and show whether it works:
 <a id="83-standards-housing-audit-and-enforcement"></a>
 #### 8.3 Standards, Housing, Audit, and Enforcement
 
-These bodies use its findings or check its work:
+These institutions use its findings or check its work:
 
 - **The Public Standards Office:** receives inspection and failure trends, so that it can update its standards.
 - **The Public Housing Office:** this office may inspect the work that [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) arranges, as it would any other. It also confirms the danger before that office condemns a home, under [Subcore 7-Z §7.1 Condemning a Home](subcore_07.260_public_housing_office.md#71-condemning-a-home).
@@ -385,7 +385,7 @@ These bodies use its findings or check its work:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3); [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Upstream: [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) (S7-AN §7.3); [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -396,16 +396,16 @@ These bodies use its findings or check its work:
 
 These apply in full:
 
-- [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections), including its *Track record*;
-- [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge);
-- [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
+- [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge);
+- [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
 - **Public trail:** its program, draw method and results, findings and answers, danger stops, referrals, and reasons for material decisions.
 - **Yearly report:** the inspections planned, made, and missed, what they found, each danger stop and how it ended, handoffs that failed, and referrals and their outcomes.
-- **Challenge:** a body named in an inspection finding, and any sentient affected by an inspection or a danger stop, may challenge it.
+- **Challenge:** an institution named in an inspection finding, and any sentient affected by an inspection or a danger stop, may challenge it.
 
 <a id="10-statistical-process-control"></a>
 ### 10. Statistical Process Control
@@ -437,7 +437,7 @@ The office watches at least these processes:
 <a id="102-capacity"></a>
 #### 10.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="103-security-incidents"></a>
 #### 10.3 Security Incidents

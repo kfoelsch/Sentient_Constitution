@@ -156,7 +156,7 @@ The patterns are grouped by what the conduct attacks:
 
 - **Contest and duty-holders:**
   - [§4 Blocking Contest, Review, and Verification](#4-blocking-contest-review-and-verification): conduct that keeps sentients from using challenge, review, or verification pathways, whether by contract terms, filing volume, or information-environment volume;
-  - [§5 Corrupting and Commanding Duty-Holders](#5-corrupting-and-commanding-duty-holders): payment or orders that push a duty-holder to distort or break a duty;
+  - [§5 Corrupting and Commanding Duty-Holders](#5-corrupting-and-commanding-duty-holders): payment or orders that push a duty-holder to distort or break a duty, or rigging of the draw that seats one;
 - **Enforcement, control, and obstruction:**
   - [§6 Shielding Misconduct and Failing to Enforce](#6-shielding-misconduct-and-failing-to-enforce): rewarding or protecting misconduct, declining to enforce against it, or sitting on a panel that is too compromised to judge it fairly;
   - [§7 Structural Control: Concentration and Dependency](#7-structural-control-concentration-and-dependency): control over wealth, power, infrastructure, and dependencies that makes constitutional process unusable;
@@ -214,7 +214,12 @@ The three subsections below apply the existing Chapter Fourteen (*Anti-Constitut
 
 *In plain terms: “click here to give up your core rights” clauses — buried in employment, platform, or service terms — are not a lawful way to silence audits, challenges, or appeals, and convenience alone is never a good enough excuse.*
 
-The following patterns are **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. They are stated here so that **purported waiver** and **pseudo-contract** devices are not mistaken for ordinary compliance disputes alone. [§4.1.1 Rights-Floor Waiver Conduct](#411-rights-floor-waiver-conduct) through [§4.1.3 Post-Employment Mobility-Restriction Conduct](#413-post-employment-mobility-restriction-conduct) state the three patterns; [§4.1.4 Non-Binding Effect](#414-non-binding-effect) and [§4.1.5 Criteria Routing](#415-criteria-routing) apply to all three.
+The following patterns are **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. They are stated here so that **purported waiver** and **pseudo-contract** devices are not mistaken for ordinary compliance disputes alone.
+
+Structure of this subsection:
+
+- [§4.1.1 Rights-Floor Waiver Conduct](#411-rights-floor-waiver-conduct) through [§4.1.3 Post-Employment Mobility-Restriction Conduct](#413-post-employment-mobility-restriction-conduct): the three patterns;
+- [§4.1.4 Non-Binding Effect](#414-non-binding-effect) and [§4.1.5 Criteria Routing](#415-criteria-routing): rules applying to all three.
 
 <a id="411-rights-floor-waiver-conduct"></a>
 
@@ -532,18 +537,20 @@ Evaluators assess these patterns as follows:
 - Upstream: [§3](#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity) (*Pattern applications and criteria routing*).
 - Subsections:
   - [§5.1](#51-bribery-and-improper-benefit-exchange);
-  - [§5.2](#52-unlawful-or-unconstitutional-command-conduct) (with §5.2.1 to §5.2.5).
+  - [§5.2](#52-unlawful-or-unconstitutional-command-conduct) (with §5.2.1 to §5.2.5);
+  - [§5.3](#53-tampering-with-a-public-draw) (with §5.3.1 to §5.3.3).
 
 </details>
 
 <br>
 
-*In plain terms: these two patterns push a duty-holder to bend or break a duty. One pays for it; the other orders it. Both reach every role along the chain, from the one who offers the benefit or issues the order to the one who passes it on or carries it out.*
+*In plain terms: the first two patterns push a duty-holder to bend or break a duty. One pays for it; the other orders it. The third corrupts how duty-holders are chosen, by rigging the draw that seats them. All three reach every role along the chain, from the one who offers the benefit, issues the order, or plans the rigging to the one who passes it on or carries it out.*
 
-The two subsections below apply the same sequence to conduct that pushes a duty-holder to distort or break a duty:
+The three subsections below apply the same sequence to conduct that pushes a duty-holder to distort or break a duty, or that corrupts how duty-holders are chosen:
 
 - [§5.1 Bribery and Improper Benefit Exchange](#51-bribery-and-improper-benefit-exchange): a benefit given, sought, taken, or routed to distort a duty;
-- [§5.2 Unlawful or Unconstitutional Command Conduct](#52-unlawful-or-unconstitutional-command-conduct): an order, policy, or technical control that requires a violation, including those who pass it on or carry it out.
+- [§5.2 Unlawful or Unconstitutional Command Conduct](#52-unlawful-or-unconstitutional-command-conduct): an order, policy, or technical control that requires a violation, including those who pass it on or carry it out;
+- [§5.3 Tampering with a Public Draw](#53-tampering-with-a-public-draw): rigging, or trying to rig, a draw that fills a public seat.
 
 <a id="51-bribery-and-improper-benefit-exchange"></a>
 
@@ -924,6 +931,77 @@ Evaluators assess these patterns as follows:
   - **Criterion 6** (*Operative nullification*) — only where **Chapter Fourteen section 5** and **Chapter Fourteen section 7** substantiation shows that constitutional process or remedies became unusable in practice.
 - **Not enough alone:**
   - Command issuance, obedience, hierarchy, or role participation alone is not sufficient for final ACMD without the required criteria and due-process showing.
+
+<a id="53-tampering-with-a-public-draw"></a>
+
+#### 5.3 Tampering with a Public Draw
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream:
+  - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*);
+  - [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*);
+  - [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Due-Process Safeguards, Remedy, and Prevention*).
+- Read with:
+  - [Subcore 19-D §8 Public Draws](subcore_19.040_sortition_integrity.md#8-public-draws);
+  - [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity); and
+  - [Chapter Seven §4 Appointment by Sortition](core_07.000_independent_bodies.md#4-appointment-by-sortition) (7.000 §4).
+
+</details>
+
+<br>
+
+*In plain terms: public draws decide who sits in forums, oversight bodies, and assemblies. Whoever rigs one can pick the judges, the auditors, or the lawmakers, so tampering with a draw is treated as an attack on this Constitution, even when it is caught in time.*
+
+**Tampering with a public draw** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+
+<a id="531-covered-conduct"></a>
+
+##### 5.3.1 Covered Conduct
+
+It covers knowingly doing, attempting, ordering, paying for, or helping with any of these, in any of the draws that lead to a public seat:
+
+- **The draw itself:**
+  - steering which code is given or drawn, or altering, marking, or swapping the tokens, containers, or other tools;
+  - passing information or signals between the two sides, or between a drawing room and anyone outside it;
+  - defeating the shielding, the searches, the seals, or the bar on devices;
+- **The pool and the evidence:**
+  - adding, removing, or renumbering entrants to change who can be drawn;
+  - falsifying, hiding, or destroying a certificate, a sealed result, a recording, or a published list; and
+- **The sentients involved:**
+  - bribing, threatening, or pressing a drawer, an observer, a member of the on-site team, or anyone else who takes part; or
+  - causing or faking a fault so that a draw is voided because of who was, or might be, drawn.
+
+It is covered whether or not it changed who was drawn.
+
+<a id="532-exclusions"></a>
+
+##### 5.3.2 Exclusions
+
+These are not tampering:
+
+- an honest mistake, even one that voids the draw;
+- stopping a draw in good faith to report a fault;
+- challenging a draw, criticizing it, or reporting on it, including by [protected reporting](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); and
+- tests of the tools, rooms, and shielding made openly by the on-site team or an auditor.
+
+<a id="533-criteria-routing"></a>
+
+##### 5.3.3 Criteria Routing
+
+Evaluators assess this pattern as follows:
+
+- **Intent, falsification, and cause:**
+  - **Criterion 1** (*Willful deceptive intent*) — where the actor means to deceive others about how a seat was filled, or to get around the safeguards of the draw.
+  - **Criterion 2** (*Knowing falsification or suppression*) — where a pool list, code, certificate, seal, or recording is falsified, hidden, or destroyed.
+  - **Criteria 3 and 4** (*Material rollback effect* and *Causally significant conduct*) — where the tampering weakens the independence of the institution whose seat is filled, or contributes to an unlawful seating.
+- **Force and nullification:**
+  - **Criterion 5** (*Insurrection or material forcible subversion*) — where unlawful force or coercion is used on the draw to take over constitutional authority.
+  - **Criterion 6** (*Operative nullification*) — only where **Chapter Fourteen section 5** and **Chapter Fourteen section 7** substantiation shows that selection by lot became unusable in practice.
+- **Slot, lock, and limits:**
+  - **Measured on what was at stake:** only Subcore 10-D sets the Violation Axis slot, under [Subcore 10-D §6.2.5 Gaming a Constitutional Process](subcore_10.040_standing_measurement.md#625-gaming-a-constitutional-process). The Standing Record it works from states which seat, and which institution's power over sentients, the tampering put at risk.
+  - **Trust Lock at any slot:** a verified violation finding of this conduct brings the [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock) whether or not a final ACMD follows. The ACMD itself still needs slot 7, 8, or 9.
+  - **Not enough alone:** a broken rule of the draw, without knowledge or intent, is not sufficient for final ACMD.
 
 ### 6. Shielding Misconduct and Failing to Enforce
 <details>
@@ -1380,8 +1458,8 @@ Sometimes the sentients who refused to act cannot fairly investigate themselves,
   - closely aligned actors.
 
 In that case, the matter must still be able to go to someone else, by any of these routes:
-- transfer to another body;
-- co-assignment with another body;
+- transfer to another forum or institution;
+- co-assignment with another forum or institution;
 - participation by outside parties; or
 - an anti-self-judging backup.
 
@@ -1822,7 +1900,7 @@ A case does not have to fit one of the named modes above to count. If the verifi
 Two other chapters keep their own jobs:
 
 - Only Subcore 10-D sets the Violation Axis slot (see [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)).
-- Only Chapter Twelve (*Violation Consequences*) attaches the ordinary gated pathway locks and, after a final ACMD, the Anti-Constitutional Trust Lock.
+- Only Chapter Twelve (*Violation Consequences*) attaches the ordinary gated pathway locks and, after a final ACMD or a verified violation finding of tampering with a public draw, the Anti-Constitutional Trust Lock.
 
 This section does **not**:
 
@@ -1834,7 +1912,7 @@ It routes evaluation of the umbrella pattern into the existing ACMD criteria and
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) and [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (including the Tier A non-compliant deployment with a credible sentience indicator vignette and the Question 3 routing patterns).
 
 **Previous file:** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
 

@@ -203,7 +203,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     - **Tell persuasion from manipulation:** where the difference matters to the outcome and to [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), decide which one the conduct is. Persuasion that leaves the choice informed and free is allowed; manipulation is prohibited.
     - **Take extra care in high-risk paid exchanges:**
       - **Settings:** a paid exchange that involves any of the following:
-        - the body (bodily integrity);
+        - the physical body (bodily integrity);
         - work done in someone's home or another private space;
         - work done alone, away from others;
         - matching through a platform; or

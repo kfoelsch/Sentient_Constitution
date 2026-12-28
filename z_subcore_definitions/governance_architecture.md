@@ -29,7 +29,7 @@ This file is the constitutional owner of definitions on **governance architectur
   - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state, and that others must follow or may rely on as settled.
   - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act; short form: **Act Record**.
 - **Covered bodies, influence, and integrity:**
-  - [Covered Body](governance_architecture.md#defa-s41-covered-body) — a body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
+  - [Covered Body](governance_architecture.md#defa-s41-covered-body) — an organized body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
   - [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-F has occurred in or around a covered body; it starts an independent investigation and is not a finding.
   - [Interested Party](governance_architecture.md#defa-s46-interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
   - [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Subcore 7-I; its major-influencer record is an Essential Record.
@@ -214,7 +214,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An attributable act, taken or given effect under constitutional, adopted, or delegated authority, that creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state of a sentient, system, institution, or shared resource, where that effect is [Material](materiality_and_scrutiny.md#defo-s12-material) in at least one domain under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and others must follow it or may rely on it as settled until it is corrected, superseded, or overturned. Covered acts include those listed in [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope):
+    - **Covers:** An attributable act, taken or given effect under constitutional, adopted, or delegated authority, that creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state of a sentient, system, institution, or shared resource:
+      - **Effect and reliance:** the effect is [Material](materiality_and_scrutiny.md#defo-s12-material) in at least one domain under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and others must follow it or may rely on it as settled until it is corrected, superseded, or overturned. Covered acts include those listed in [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope):
       - **Decisions and records:**
         - a decision, authorization, or certification;
         - a finding;
@@ -225,7 +226,9 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
         - a disposition of a challenge.
     - **Rule:** Identify attributable acts under authority that create, change, confirm, suspend, or end the listed rights or states.
     - **Not a defense:** A proposal that binds no one does not itself constitute a materially binding act.
-  - How strong the duties on a qualifying act are still follows [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). An act is materially binding because of what it does, not what it is called or who performs it. The same test applies whether a sentient, an office, an AI system, or an automated process takes the act, and whether it is taken under ordinary or emergency procedure. An output labeled advisory, provisional, or automated is a materially binding act when it is given effect without a separate adopting act, or when others must, or in practice do, act on it as settled.
+  - How strong the duties on a qualifying act are still follows [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and an act is materially binding because of what it does, not what it is called or who performs it:
+    - The same test applies whether a sentient, an office, an AI system, or an automated process takes the act, and whether it is taken under ordinary or emergency procedure.
+    - An output labeled advisory, provisional, or automated is a materially binding act when it is given effect without a separate adopting act, or when others must, or in practice do, act on it as settled.
   - Where one process step produces several materially binding acts, each is a separate act for seat placement and [Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) purposes. Where several steps together make one act, the act is the step that fixes its effect.
   - **Out of scope:**
     - deliberation, drafts, proposals, recommendations, analyses, and advisory opinions that bind no one until separately adopted (the adopting act is the materially binding act);
@@ -291,7 +294,9 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - **Covers:** The attributable, versioned official record for a particular [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act), maintained under the authority and responsibility of the [Record Seat](governance_architecture.md#defa-s37-record-seat). It identifies and preserves the act, governing authority, required seats, determination, material handoffs and departures, clocks, challenge route and status, and the links needed to reconstruct the act under [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs).
     - **Rule:** Maintain the attributable, versioned official record under the authority of the Record Seat.
     - **Not a defense:** Raw telemetry or an unverified claim alone does not establish an Act Record.
-  - An Act Record may be embodied in one applicable process-specific official record or in an attributable, integrity-preserving linked set of official records. A System Certification Record, Standing Record, Forum Case Record, or another named process record may satisfy or extend the Act Record requirements for the act it records. No duplicative standalone artifact is required where the required elements remain identifiable, linked, versioned, preserved, and accessible through the official record path.
+  - An Act Record may be embodied in one applicable process-specific official record or in an attributable, integrity-preserving linked set of official records:
+    - A System Certification Record, Standing Record, Forum Case Record, or another named process record may satisfy or extend the Act Record requirements for the act it records.
+    - No duplicative standalone artifact is required where the required elements remain identifiable, linked, versioned, preserved, and accessible through the official record path.
   - **Out of scope:** Raw telemetry, a self-generated log, signature, checklist, model trace, attestation, clerical copy, unverified claim, or evidence bundle alone is not an Act Record. Those materials may be inputs or links. An Act Record does not become a [Standing Record](standing.md#defa312-standing-record), merits determination, certification, or forum record unless the applicable process independently makes it one.
 <a id="materially-binding-act-record-a"></a>
 - **How to measure and assess**
@@ -400,17 +405,17 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 
 <br>
 
-*In plain terms: the Record Custodian is the body that enters, keeps, and amends a Standing Record after an authority has authorized it. It keeps what was verified. It does not verify, and it does not hear a challenge. It cannot be the official record's subject, a claimant, a challenger, or anyone who controls or is controlled by them.*
+*In plain terms: the Record Custodian is the office or institution that enters, keeps, and amends a Standing Record after an authority has authorized it. It keeps what was verified. It does not verify, and it does not hear a challenge. It cannot be the official record's subject, a claimant, a challenger, or anyone who controls or is controlled by them.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The body that holds the [Record Seat](governance_architecture.md#defa-s37-record-seat) for a [Standing Record](standing.md#defa312-standing-record): it enters each authorized version, holds it, controls versioning, publishes the challenge path, and answers for the official record's continuity. It may be placed by a [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](../subcore_10.020_standing_assessment.md#94-backup-record-custodian)).
-    - **Rule:** Assign the body responsible for the Record Seat for the Standing Record.
+    - **Covers:** The office or institution that holds the [Record Seat](governance_architecture.md#defa-s37-record-seat) for a [Standing Record](standing.md#defa312-standing-record): it enters each authorized version, holds it, controls versioning, publishes the challenge path, and answers for the official record's continuity. It may be placed by a [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](../subcore_10.020_standing_assessment.md#94-backup-record-custodian)).
+    - **Rule:** Assign the office or institution responsible for the Record Seat for the Standing Record.
     - **Not a defense:** A copy holder or registrar does not by itself hold the Record Seat.
   - **Out of scope:** The [Record-Opening Authority](governance_architecture.md#defa-s38-record-opening-authority) that verifies and authorizes. The Contest Seat. A registrar that files and receipts. Incidental storage or a copy held without authority over the official record.
 <a id="record-custodian-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether each Standing Record is held by a named body that is independent of its subject, claimants, and challengers, with the full audit trail.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether each Standing Record is held by a named office or institution that is independent of its subject, claimants, and challengers, with the full audit trail.
 
     **Primary assessment:** Identify who holds each official record and each version. Check that the custodian was named before it acted, sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, claimant, and challenger, is not the authority for the same official record, and keeps version history and the published challenge path.
   - **Secondary measure:** [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures for integrity, reconstruction, and correction.
@@ -509,21 +514,21 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 
 <br>
 
-*In plain terms: the Record-Opening Authority is the body that checks the facts and decides whether a Standing Record may be opened, corrected, ended, or replaced. It holds the Verify-or-Authorize Seat for that official record. It does not keep the official record, which is the Record Custodian's job, and it does not hear a challenge to the official record, which is the Contest Seat's job. It cannot be the official record's subject, the party claiming or accusing, the challenger, or anyone who controls or is controlled by them. If a Chartered Party's own map names none, or cannot fill the seat, the Backup Record Authority does the job, so nobody's record waits on the Chartered Party.*
+*In plain terms: the Record-Opening Authority is the office, forum, or institution that checks the facts and decides whether a Standing Record may be opened, corrected, ended, or replaced. It holds the Verify-or-Authorize Seat for that official record. It does not keep the official record, which is the Record Custodian's job, and it does not hear a challenge to the official record, which is the Contest Seat's job. It cannot be the official record's subject, the party claiming or accusing, the challenger, or anyone who controls or is controlled by them. If a Chartered Party's own map names none, or cannot fill the seat, the Backup Record Authority does the job, so nobody's record waits on the Chartered Party.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The body that holds the [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat) for a [Standing Record](standing.md#defa312-standing-record). It is named and its authority published before it acts. It verifies the factual basis of an opening, correction, expiry, or supersession and authorizes it, and it names itself on the official record with its reason. It may be any of these:
+    - **Covers:** The office, forum, or institution that holds the [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat) for a [Standing Record](standing.md#defa312-standing-record). It is named and its authority published before it acts. It verifies the factual basis of an opening, correction, expiry, or supersession and authorizes it, and it names itself on the official record with its reason. It may be any of these:
       - an office or role placed by a [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map);
       - a forum acting as a record-opening authority;
-      - a body that relies on the official record but has no stake in how it comes out and no dealing with the subject, a claimant, or a challenger that gives them practical power over it; or
+      - a relying body that uses the official record but has no stake in how it comes out and no dealing with the subject, a claimant, or a challenger that gives them practical power over it; or
       - the Backup Record Authority ([Subcore 10-B §9.3 Backup Record Authority](../subcore_10.020_standing_assessment.md#93-backup-record-authority)), which is the default where a System Charter or Institutional Charter names none or has a gap.
-    - **Rule:** Name and publish the body holding the Verify-or-Authorize Seat for the Standing Record before opening it.
+    - **Rule:** Name and publish the office, forum, or institution holding the Verify-or-Authorize Seat for the Standing Record before opening it.
     - **Not a defense:** A registrar or evidence supplier alone does not authorize opening.
-  - **Out of scope:** The Record Custodian that enters and holds the official record. The Contest Seat that hears a challenge. A registrar that files and receipts. A body that only supplies inputs such as a recorder's statement, a log, or a photograph. A forum's merits decision. Any body that only requests the official record.
+  - **Out of scope:** The Record Custodian that enters and holds the official record. The Contest Seat that hears a challenge. A registrar that files and receipts. An institution that only supplies inputs such as a recorder's statement, a log, or a photograph. A forum's merits decision. Any institution that only requests the official record.
 <a id="record-opening-authority-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used together to test whether each change to a Standing Record was authorized by a named body that is independent of the official record's subject, claimant, and challenger.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used together to test whether each change to a Standing Record was authorized by a named office or institution that is independent of the official record's subject, claimant, and challenger.
 
     **Primary assessment:** Identify who authorized each opening, correction, expiry, or supersession. Check that the authority was named before it acted, that it sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, the claimant, and the challenger, that the facts were verified to the standard the governing process sets, and that it gave reasons.
   - **Secondary measure:** [Auditability](transparency_and_audit.md#defo11-auditability), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation) — co-measures for traceability and correction.
@@ -623,7 +628,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), whose Scope names the bodies covered.
+- Upstream: [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*), whose Scope names the covered bodies.
 - Downstream:
   - [Article XV-A](../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) through [Article XV-C](../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*);
   - [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) through [Article XVI-D](../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*); and
@@ -639,28 +644,28 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 <br>
 
-*In plain terms: a covered body is any body that decides, judges, or interprets for others: every forum, every body through which stakeholders take part in governing a system, and the bodies that choose, seat, and remove their members. All of them are held to the same rules. **Article XV** (*Non-Capture and Integrity of Office*) protects these bodies from being captured from within, and **Article XVI** (*Influence and Anti-Corruption Safeguards*) from being steered from outside.*
+*In plain terms: a covered body is any organized body that decides, judges, or interprets for others: every forum, every group through which stakeholders take part in governing a system, and the institutions that choose, seat, and remove their members. All of them are held to the same rules. **Article XV** (*Non-Capture and Integrity of Office*) protects these covered bodies from being captured from within, and **Article XVI** (*Influence and Anti-Corruption Safeguards*) from being steered from outside.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers, together with its members, panelists, officers, and staff:
+    - **Covers:** An organized body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers, together with its members, panelists, officers, and staff:
       - every forum family under **Chapter Fifteen** (*Standards, Routing, and Forum Cases*);
       - every **Stakeholder System Participation** body; and
-      - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those bodies.
-    - **Rule:** Apply [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) to bodies exercising the covered decision, adjudicative, or interpretive authority.
-    - **Not a defense:** A public office outside such a body remains subject to the applicable separate duties.
+      - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those covered bodies.
+    - **Rule:** Apply [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) to every organized body exercising the covered decision, adjudicative, or interpretive authority.
+    - **Not a defense:** A public office outside a covered body remains subject to the applicable separate duties.
   - **Out of scope:** A sentient who holds a public office or enforcement power outside a covered body is reached by [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and Chapter Two (*Values and Principles*), not by this term.
   - **Depends on:** [Material stake](../core_00.000_preamble.md#material-stake), by which requirements on a covered body scale.
 <a id="covered-body-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether every body exercising decision, adjudicative, or interpretive authority over others was identified and held to the non-capture and anti-influence floors that apply to covered bodies.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether every organized body exercising decision, adjudicative, or interpretive authority over others was identified and held to the non-capture and anti-influence floors that apply to covered bodies.
 
     **Primary assessment:** Evaluate whether:
-    1. each body that decides, judges, or interprets for others was identified as covered, whatever its name or legal form; and
+    1. each organized body that decides, judges, or interprets for others was identified as covered, whatever its name or legal form; and
     2. its members, panelists, and staff were held to the non-capture and anti-influence floors, scaled to material stake.
 <a id="covered-body-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat a body that decides, judges, or interprets for others as outside the non-capture and anti-influence floors because of its name, legal form, size, or the label on its authority.
+  - **Primary failure:** Treat an organized body that decides, judges, or interprets for others as outside the non-capture and anti-influence floors because of its name, legal form, size, or the label on its authority.
 
 ---
 
@@ -886,7 +891,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **In scope:**
     - **Covers:** A report or sign, stating its basis, that one of these has occurred. Anyone may raise one:
       - **In or around a covered body:** a category named in [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories), for example corruption, fraud, self-dealing, capture of a procurement or an assurance, pretextual removal, suppression of a report, a threat, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices; or
-      - **In any body:** an act that another provision of this Constitution expressly names as an integrity trigger.
+      - **In any institution:** an act that another provision of this Constitution expressly names as an integrity trigger.
     - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-F trigger category or an expressly named trigger.
     - **Not a defense:** A trigger is not a verified violation finding or misconduct designation.
   - **Out of scope:** A trigger is not a verified violation finding, a violation Standing Record, or an anti-constitutional-misconduct designation. A disagreement with a decision, a complaint without a stated basis, or volume of complaint is not by itself a trigger.
@@ -903,8 +908,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
     3. nothing beyond recusal from the specific matter was imposed before a verified violation finding.
 <a id="integrity-trigger-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat a trigger as a finding, or impose consequences on a trigger alone; or leave a trigger with the body or member it concerns as the only one to decide it.
-  - **Secondary failure:** Ignore, reclassify, or delay a trigger to protect the body or member it concerns, or open one without a stated basis or to retaliate.
+  - **Primary failure:** Treat a trigger as a finding, or impose consequences on a trigger alone; or leave a trigger with the institution or member it concerns as the only one to decide it.
+  - **Secondary failure:** Ignore, reclassify, or delay a trigger to protect the institution or member it concerns, or open one without a stated basis or to retaliate.
 
 ---
 
@@ -945,22 +950,25 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** For a particular matter, a sentient, institution, or system that has a [material stake](../core_00.000_preamble.md#material-stake) in the outcome, together with anyone, or any system, acting for it or inside its [Material Control Line](governance_architecture.md#defa-s48-material-control-line). A matter is any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge. A material stake exists where the outcome could materially change the party's rights, duties, status, standing, resources, or position, whether directly or through ownership, funding, employment, contract, or comparable [dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Depending on the matter, interested parties include:
-      - the initiator, requester, claimant, subject, or challenger;
-      - a bidder, counterparty, funder, or beneficiary; and
-      - an affected sentient whose rights or position the outcome materially changes.
+    - **Covers:** For a particular matter (any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge), a sentient, institution, or system that has a [material stake](../core_00.000_preamble.md#material-stake) in the outcome, together with anyone, or any system, acting for it or inside its [Material Control Line](governance_architecture.md#defa-s48-material-control-line):
+      - **When a material stake exists:** where the outcome could materially change the party's rights, duties, status, standing, resources, or position, whether directly or through ownership, funding, employment, contract, or comparable [dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Depending on the matter, interested parties include:
+        - the initiator, requester, claimant, subject, or challenger;
+        - a bidder, counterparty, funder, or beneficiary; and
+        - an affected sentient whose rights or position the outcome materially changes.
 
       Interested-party status is decided matter by matter. A sentient can be interested in one matter and not in another.
     - **Rule:** Identify material stake in the particular outcome, including those acting for or within the party’s Material Control Line.
     - **Not a defense:** General public interest or expertise alone does not establish a material stake.
-  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter. Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold. Those rules are stated in [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party; the stake must be material to the particular matter:
+    - Interested-party status never removes a right to participate, be heard, or contest; it governs how the party may contact the sentients deciding the matter and which seats it may hold.
+    - Those rules are stated in [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three (*Foundational Definitions*) meaning only.
   - **Depends on:**
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
     - [Material Control Line](governance_architecture.md#defa-s48-material-control-line)
 <a id="interested-party-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether a body identified who has a material stake in a matter and kept those parties out of the checking seats.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether an institution identified who has a material stake in a matter and kept those parties out of the checking seats.
 
     **Primary assessment:** Evaluate whether:
     1. the interested parties were identified for the matter from the actual stake, and not from titles, legal entities, intermediaries, or who happened to appear;
@@ -996,11 +1004,13 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 <br>
 
-*In plain terms: a major influencer is a party that spends heavily, or keeps a team at work, to influence the bodies that decide for others. Its full record is kept as an Essential Record, so that no one can make it disappear.*
+*In plain terms: a major influencer is a party that spends heavily, or keeps a team at work, to influence the institutions that decide for others. Its full record is kept as an Essential Record, so that no one can make it disappear.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An [interested party](governance_architecture.md#defa-s46-interested-party) that, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries, spends more than the major-influencer spending threshold to influence [covered bodies](governance_architecture.md#defa-s41-covered-body), or uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact. The thresholds and their defaults are in Subcore 7-I §7.1 (*Who Is a Major Influencer*); an adopter may lower them and never raise them.
+    - **Covers:** An [interested party](governance_architecture.md#defa-s46-interested-party) that, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries:
+      - spends more than the major-influencer spending threshold to influence [covered bodies](governance_architecture.md#defa-s41-covered-body), or uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact;
+      - the thresholds and their defaults are in Subcore 7-I §7.1 (*Who Is a Major Influencer*); an adopter may lower them and never raise them.
     - **Rule:** Aggregate spending by parties acting together or through intermediaries across the gift-aggregation period against the stated thresholds.
     - **Not a defense:** Unpaid advocacy for one’s own stake alone does not establish major-influencer status.
   - **Out of scope:** A sentient who speaks only for their own stake, unpaid and for no one else. A party below every threshold for a full gift-aggregation period is no longer current, though its major-influencer record is kept.
@@ -1101,7 +1111,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 <br>
 
-*In plain terms: a public figure is someone whose name alone carries weight with those who decide: anyone who holds or has held public office, and anyone widely known to the public, such as a celebrity. When they approach a body that decides for others, the public may see it, even when they speak only for themselves.*
+*In plain terms: a public figure is someone whose name alone carries weight with those who decide: anyone who holds or has held public office, and anyone widely known to the public, such as a celebrity. When they approach an institution that decides for others, the public may see it, even when they speak only for themselves.*
 
 - **What it is**
   - **In scope:**

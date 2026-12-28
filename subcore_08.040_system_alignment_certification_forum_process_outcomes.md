@@ -48,7 +48,10 @@ Subcore 8-D is the constitutional owner of these parts of system alignment certi
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 8-B §1 Purpose, Role, and Scope](subcore_08.020_system_alignment_certification_evaluation.md#1-purpose-role-and-scope); [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3).
-- Read with: [Subcore 8-C Certification Seats, Forum Roles, and Default Sequence](subcore_08.030_certification_seats_forum_roles_sequence.md#subcore-8-c-certification-seats-forum-roles-and-default-sequence); [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record).
+- Read with:
+  - [Subcore 8-C Certification Seats, Forum Roles, and Default Sequence](subcore_08.030_certification_seats_forum_roles_sequence.md#subcore-8-c-certification-seats-forum-roles-and-default-sequence);
+  - [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record);
+  - **CJS-3.110** (*Oversight Leg Operations (oDef.2–oDef.6)*) and **CJS-3.115** (*Audit Process Home (oDef.3)*).
 
 </details>
 
@@ -77,7 +80,7 @@ The file leaves:
 
 - evaluation mechanics to Subcore 8-B and canonical definitions to Chapter Three (*Foundational Definitions*);
 - standing measurement to [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) and standing effects to [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
-- ownership of auditing to **Article XVIII** (*Audit, Transparency, and Independent Verification*), Def.O1, and CJS-3.110 (*Oversight Leg Operations (oDef.2–oDef.6)*) and CJS-3.115 (*Audit Process Home (oDef.3)*).
+- ownership of auditing to **Article XVIII** (*Audit, Transparency, and Independent Verification*) and Def.O1.
 
 The standing bridge is **Subcore 8-F section 6**.
 
@@ -331,7 +334,9 @@ Every submission made during review goes into one **review submissions log**, ke
   - **What the record seat holder does:** it logs the submission with its date, its source, and the forum it bears on. It tells the submitter it was received, sends it to that forum, and later enters what the forum did with it.
 - **Fair handling:**
   - **No gatekeeping:** the record seat holder does not judge a submission's relevance or weight, and may not refuse, drop, or delay it.
-  - **Anonymous and confidential submissions:** a submitter may ask to stay anonymous or confidential. Until the lead forum decides, the submitter's identity, and anything in the submission that would reveal it, is withheld from everyone, the operator included. If the lead forum finds confidentiality warranted, in the way [Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) protects a reporter, the identity stays withheld and the submission is still logged and sent on. If it finds confidentiality not warranted, it tells the submitter before anything is disclosed, and the submitter may withdraw the submission. Retaliation against a submitter, or interference with submitting, is [Protected Reporting Retaliation and Access Interference](z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - **Anonymous and confidential submissions:** a submitter may ask to stay anonymous or confidential; until the lead forum decides, the submitter's identity and anything in the submission that would reveal it are withheld from everyone, the operator included:
+    - If the lead forum finds confidentiality warranted, in the way [Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) protects a reporter, the identity stays withheld and the submission is still logged and sent on; if not warranted, it tells the submitter before anything is disclosed, and the submitter may withdraw the submission.
+    - Retaliation against a submitter, or interference with submitting, is [Protected Reporting Retaliation and Access Interference](z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 - **Publication:**
   - **Who can see the log:** anyone. The log is published with the System Certification Record, and the disclosure rules in [Subcore 8-F §3.2 Transparency and Auditability of the System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) apply, so only a limit justified by safety or security may keep an entry from view.
 

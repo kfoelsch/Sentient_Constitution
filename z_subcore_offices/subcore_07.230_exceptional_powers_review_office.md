@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-W**. It was added on 2026-12-21, and takes over and widens the duties of the Enforcement Review Office that [Subcore 18-A §5.1 Enforcement Review Office](../subcore_18.010_special_enforcement.md#51-exceptional-powers-review-office) first set.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Exceptional Powers Review Office*); [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Exceptional Powers Review Office*); [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight).
 > **Read with:** [Subcore 6-A §9 No Self-Investigation](../subcore_06.010_constitutional_lanes.md#9-no-self-investigation) and [CF-15.435](../z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent Investigative Service and Prosecution Interface*).
 > **Downstream:** adopted implementation text that sets the complaint routes, the sampling plan for covert measures, and the investigators' assignment rules.
 
@@ -13,7 +13,7 @@
 
 <br>
 
-Subcore 7-W is the constitutional owner of the **independent review of how every exceptional-powers body uses force, detention, and covert measures**, and of the **investigation of deaths, serious injuries, and complaints of abuse** by those bodies.
+Subcore 7-W is the constitutional owner of the **independent review of how every exceptional-powers body uses force, detention, and covert measures**, and of the **investigation of deaths, serious injuries, and complaints of abuse** by those exceptional-powers bodies.
 
 ---
 
@@ -23,7 +23,7 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 18-F §7 Independent Review](../subcore_18.060_exceptional_powers_oversight.md#7-independent-review).
 
 </details>
@@ -32,11 +32,11 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
 
 *In plain terms: one independent office looks into how police, special enforcement, defense forces, and security services use their powers. It reviews every use of force, investigates every death and serious injury, checks a sample of secret operations, and hears complaints. It reports what it finds to the forums and the public, and it cannot punish anyone.*
 
-**Purpose:** The Exceptional Powers Review Office (ERO) makes sure that every use of force, detention, or covert measure by an exceptional-powers body is reviewed by someone that body does not control, and that every death, serious injury, and complaint of abuse is investigated independently.
+**Purpose:** The Exceptional Powers Review Office (ERO) makes sure that every use of force, detention, or covert measure by an exceptional-powers body is reviewed by someone it does not control, and that every death, serious injury, and complaint of abuse is investigated independently.
 
 **Role:** Where it sits:
 
-- **The standard:** [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) sets which bodies are covered and how they are commanded and overseen. This office carries out the independent review that Subcore 18-F §7 (*Independent Review*) requires.
+- **The standard:** [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) sets which exceptional-powers bodies are covered and how they are commanded and overseen. This office carries out the independent review that Subcore 18-F §7 (*Independent Review*) requires.
 - **The procedure:** [Subcore 18-B §4.8 When Someone Dies](../subcore_18.020_special_enforcement_procedure.md#48-when-someone-dies) and §4.9 (*Record, Review, and Care*) of that Subcore set the steps after a death or a use of force in enforcement. The office applies them, and their equivalents in each covered body's subcore.
 - **The forums:** forums decide whether a violation took place and what follows. The office investigates and reports, and does not decide.
 
@@ -48,7 +48,7 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
   - reports findings, refers them, and publishes them (§6 *Findings and Referral*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office finds facts. It does not:
@@ -81,9 +81,9 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
 
 <br>
 
-*In plain terms: a body that investigates its own use of force rarely finds itself at fault. One office, outside every such body, applying one standard to all of them, does.*
+*In plain terms: an exceptional-powers body that investigates its own use of force rarely finds itself at fault. One office, outside every such exceptional-powers body, applying one standard to all of them, does.*
 
-Bodies that use force or secret powers have every reason to clear themselves, and colleagues are slow to find against colleagues. Separate review offices for police, the military, and security services apply different standards and leave gaps where work moves between them. Experience with independent police complaints bodies, inspectors-general for intelligence services, and death-in-custody investigations shows that review works when the reviewer is outside the body, has full access, starts without waiting to be asked, and publishes what it finds.
+Bodies that use force or secret powers have every reason to clear themselves, and colleagues are slow to find against colleagues. Separate review offices for police, the military, and security services apply different standards and leave gaps where work moves between them. Experience with independent police complaints bodies, inspectors-general for intelligence services, and death-in-custody investigations shows that review works when the reviewer is outside the institution under review, has full access, starts without waiting to be asked, and publishes what it finds.
 
 **Grounded in:**
 
@@ -106,7 +106,7 @@ Bodies that use force or secret powers have every reason to clear themselves, an
 
 <br>
 
-*In plain terms: no one who works for the office came from, or is going to, a body it reviews within a cooling-off period, and the office answers to no commander.*
+*In plain terms: no one who works for the office came from, or is going to, an exceptional-powers body it reviews within a cooling-off period, and the office answers to no commander.*
 
 The Exceptional Powers Review Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
@@ -118,7 +118,7 @@ These rules cover who may sit, and whom they must stay independent of:
 - **Competency gate:** the competency gate covers investigation, forensic evidence, the law of force and covert power, the care of bereaved families and survivors, and statistics including statistical process control.
 - **Named parties:** police, special enforcement bodies, defense forces, detention and custodial operators, security services, and contractors supplying force or covert tools to covered bodies.
 - **Mixed backgrounds:** some investigators bring experience of the kinds of work they review, and at least half of the decision-makers have never served in a covered body.
-- **Cooling-off:** no decision-maker or investigator may have served in, or may join, a covered body within the cooling-off period of [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and no investigator works on a case involving a body it served in.
+- **Cooling-off:** no decision-maker or investigator may have served in, or may join, a covered body within the cooling-off period of [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and no investigator works on a case involving one it served in.
 
 <a id="32-also-for-this-office"></a>
 #### 3.2 Also for This Office
@@ -207,7 +207,7 @@ The office investigates on these terms:
 
 <br>
 
-*In plain terms: the office sends what it finds to the bodies that can act on it, publishes it, and makes sure repeated failures are traced to their causes.*
+*In plain terms: the office sends what it finds to the institutions that can act on it, publishes it, and makes sure repeated failures are traced to their causes.*
 
 The office reports its findings on these terms:
 
@@ -222,8 +222,8 @@ The office reports its findings on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Read with: [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) (S7-AN §3.8).
 
 </details>
 
@@ -231,12 +231,12 @@ The office reports its findings on these terms:
 
 *In plain terms: the office works beside the oversight panel, the auditors, the remedy office, and the root-cause office, and small adopters may share one.*
 
-The office works with other bodies under the two subsections below.
+The office works with other institutions under the two subsections below.
 
 <a id="71-oversight-and-audit"></a>
 #### 7.1 Oversight and Audit
 
-For panel oversight and financial verification, the office works with these bodies:
+For panel oversight and financial verification, the office works with these institutions:
 
 - **The oversight panel:** it shares its findings with the Exceptional Powers Oversight Panel of [Subcore 18-F §5 The Oversight Panel](../subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), which also oversees the office.
 - **Audit:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits the covered bodies' figures and the office's own.
@@ -244,11 +244,11 @@ For panel oversight and financial verification, the office works with these bodi
 <a id="72-remedy-lessons-and-shared-offices"></a>
 #### 7.2 Remedy, Lessons, and Shared Offices
 
-For remedies, recurring failures, and shared arrangements, the office works with these bodies:
+For remedies, recurring failures, and shared arrangements, the office works with these institutions:
 
 - **Remedy:** [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) tracks remedies ordered on the office's findings.
 - **Lessons:** [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) leads the analysis of recurring failures the office refers.
-- **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and it meets the same safeguards for each of them.
+- **Other adopters:** adopters may share one office under [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies), and it meets the same safeguards for each of them.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge
@@ -257,7 +257,7 @@ For remedies, recurring failures, and shared arrangements, the office works with
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Read with: [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 
 </details>
 
@@ -267,8 +267,8 @@ For remedies, recurring failures, and shared arrangements, the office works with
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -309,7 +309,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

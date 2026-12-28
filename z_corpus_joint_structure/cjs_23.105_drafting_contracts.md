@@ -25,9 +25,12 @@
 
 Core home: 23
 
-This file is the joint-structure implementation home for **CJS-23.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*), **CJS-23.105 §8** (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*), and **CJS-23.105 §8.1** (*Implementation boundary (primary owner to CJS seam)*).
-
 *In plain terms: these sections are for editors and auditors. They say how to split a topic across files without writing two competing rulebooks, and how to keep **CJS** as a connector where another file owns the topic, while leaving CJS-owned rules with CJS.*
+
+This file is the joint-structure implementation home for **CJS-23.105** (*Drafting contracts*), covering:
+
+- **CJS-23.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*);
+- **CJS-23.105 §8** (*Two-Layer Definition Contract (Binding Abstraction + Owner Detail)*) and **CJS-23.105 §8.1** (*Implementation boundary (primary owner to CJS seam)*).
 
 ## Purpose, Role, and Scope
 
@@ -53,7 +56,10 @@ Some topics are **deliberately** split across implementation files — for examp
 
 - the **primary owner** states the **full operative** rules for the scope that row assigns to it;
 - **CJS** text for the same topic adds **joint satisfaction conditions**, **read-with pointers**, and **interface requirements** only when **CJS** is not the **primary owner** for that row;
-- do **not** restate **oDef** / **CJS-3.105** (*operational cluster library (oDef)*) clusters and their leg files, **Subcore 4-A** (*Data Types*)/**CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) tables, or **CF-** / **CI-** checklists except in brief **quote** or **summary pointer** form when needed for coherence.
+- do **not** restate the following except in brief **quote** or **summary pointer** form when needed for coherence:
+  - **oDef** / **CJS-3.105** (*operational cluster library (oDef)*) clusters and their leg files, or **CF-** / **CI-** checklists;
+  - **Subcore 4-A** (*Data Types*) tables;
+  - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) tables.
 
 Domain-layer overlap discipline: apply [Institutions Overlap Discipline](../z_corpus_institutions/ci_00.205_registry_and_reading_rules.md#institutions-overlap-discipline), [Forums Overlap Discipline](../z_corpus_forum/cf_00.405_registry_and_reading_rules.md#forums-overlap-discipline), and [Systems Overlap Discipline](../z_corpus_systems/cs_00.305_registry_and_reading_rules.md#systems-overlap-discipline) in the respective registry annexes.
 
@@ -119,15 +125,19 @@ Domain-layer read-with contracts: apply [Institutions Read-with Pointers](../z_c
 
 <br>
 
-*In plain terms: **CJS** connects files without taking over another owner’s rules. When editors revise joint-structure text, keep the full rule in the **primary owner** file (**CS**, **CI**, or **CF** where one of those owns the topic), keep **CJS** pointers short, and keep [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) cluster citations traceable under **CJS-0.105 §3** (*Stable Identifiers, Edition Alignment, and Drafting Notes*).*
+*In plain terms: **CJS** connects files without taking over another owner’s rules. When editors revise joint-structure text, keep the full rule in the **primary owner** file (**CS**, **CI**, or **CF** where one of those owns the topic), keep **CJS** pointers short, and keep operational-cluster citations traceable under **CJS-0.105 §3** (*Stable Identifiers, Edition Alignment, and Drafting Notes*).*
 
-Under the identifier and definition-home rules in **CJS-0.110 §1** (*Section Identifiers and Article References*), the **CJS-3.105** (*operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*) files remain the operative home for **oDef** clusters.
+Under the identifier and definition-home rules in **CJS-0.110 §1** (*Section Identifiers and Article References*), the operational-cluster files remain the operative home for **oDef** clusters:
+
+- **CJS-3.105** (*operational cluster library (oDef)*) through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*).
 
 When revising **CJS** joint-structure text:
 
 - keep **CS**, **CI**, or **CF** **primary owner** requirements in those files;
 - keep read-with restatements short; and
-- preserve **oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) citations so references remain traceable under [CJS-0.105 §3](cjs_00.105_registry_and_reading_rules.md#cjs-0105-3-stable-identifiers-edition-alignment-and-drafting-notes) (*Stable Identifiers, Edition Alignment, and Drafting Notes*); the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule remains [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
+- preserve **oDef** cluster citations ([CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23)) so references remain traceable:
+  - [CJS-0.105 §3](cjs_00.105_registry_and_reading_rules.md#cjs-0105-3-stable-identifiers-edition-alignment-and-drafting-notes) (*Stable Identifiers, Edition Alignment, and Drafting Notes*): traceability rules;
+  - [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer): the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule.
 
 ---
 

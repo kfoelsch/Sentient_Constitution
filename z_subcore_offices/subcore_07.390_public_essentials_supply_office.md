@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-AM**, which follows Subcore 7-AL. It was added on 2026-12-27.
 >
-> **Upstream:** [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Public Essentials Supply Office*); [Article III](../core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*); [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
+> **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Essentials Supply Office*); [Article III](../core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*); [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
 > **Read with:** [Subcore 4-H Securing Essentials](../subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials), for the five measures, the supply ladder, and the needed-work list; [Chapter Eleven §4 What Contribution Brings](../core_11.000_contribution_consequences.md#4-what-contribution-brings), for what listed work brings to those who do it.
 > **Downstream:** adopted implementation text that sets local distances, waiting times, stock levels, and shares of supply.
 
@@ -23,7 +23,7 @@ Subcore 7-AM is the constitutional owner of the **Public Essentials Supply Offic
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 - Read with: [Subcore 4-H Securing Essentials](../subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials).
 
 </details>
@@ -52,7 +52,7 @@ Subcore 7-AM is the constitutional owner of the **Public Essentials Supply Offic
 - **Its action:** plans, buys ahead, backs those who take up needed work, and arranges a supplier of last resort (§9 *Acting on a Shortage*); and
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§10 *Working with Other Bodies*); and
+  - works with other institutions (§10 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§11 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office measures, funds, arranges, and advises. It does not:
@@ -91,7 +91,7 @@ Rights and payments are not enough by themselves:
 
 - **Money without supply:** paying sentients helps only where there is something to buy. Where there is not, prices rise and the shortage stays.
 - **Gaps between offices:** other offices set standards, test learners, inspect, and pay support. None of them would answer for an empty shelf, a closed clinic, or a school with no teachers.
-- **Kept apart from testing and guidance:** the body that funds schools must not also test their learners, so school places cannot belong to [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) under [Subcore 7-V §3.2 Also for This Office](subcore_07.220_public_education_office.md#32-also-for-this-office). The body that writes health guidance gives freer advice when it does not depend on the clinics it advises.
+- **Kept apart from testing and guidance:** the institution that funds schools must not also test their learners, so school places cannot belong to [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) under [Subcore 7-V §3.2 Also for This Office](subcore_07.220_public_education_office.md#32-also-for-this-office). The institution that writes health guidance gives freer advice when it does not depend on the clinics it advises.
 - **Shared causes:** remote places often lack food, treatment, and teachers for the same reasons, so one office can fix the cause once.
 
 **Grounded in:**
@@ -114,7 +114,7 @@ Rights and payments are not enough by themselves:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+- Read with: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
 
 </details>
 
@@ -294,7 +294,7 @@ The office works from a supply plan that the assembly adopts under [Subcore 4-H 
 
 - **What it holds:** each shortage, its cause, the step chosen, the cost, and the test that will show it can stop.
 - **Shared causes:** where one place is short of several essentials for the same reason, it fixes the cause once, with the other offices concerned.
-- **Money ready:** its reserve under [Chapter Seven §4.2 The Reserve](../core_07.000_independent_bodies.md#42-the-reserve) also covers help owed at once under [Subcore 4-H §6 No One Waits for Supply](../subcore_04.080_securing_essentials.md#6-no-one-waits-for-supply).
+- **Money ready:** its reserve under [Subcore 7-AN §5.2 The Reserve](../subcore_07.400_independent_body_requirements.md#52-the-reserve) also covers help owed at once under [Subcore 4-H §6 No One Waits for Supply](../subcore_04.080_securing_essentials.md#6-no-one-waits-for-supply).
 
 <a id="92-buying-ahead-and-backing-contributors"></a>
 #### 9.2 Buying Ahead and Backing Contributors
@@ -321,8 +321,8 @@ Where no one will supply at the published price:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
-- Read with: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
+- Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
 
@@ -330,7 +330,7 @@ Where no one will supply at the published price:
 
 *In plain terms: other offices supply figures, build works, run bidding, and check results. None is under another.*
 
-The office works with other bodies under the three subsections below.
+The office works with other institutions under the three subsections below.
 
 <a id="101-supply-support-and-building"></a>
 #### 10.1 Supply, Support, and Building
@@ -377,7 +377,7 @@ These offices help it find skills and stay honest:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Read with: [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 
 </details>
 
@@ -387,8 +387,8 @@ These offices help it find skills and stay honest:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies);
 - the publication and challenge rules of [Subcore 4-H §8 Records, Audit, and Challenge](../subcore_04.080_securing_essentials.md#8-records-audit-and-challenge); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -428,7 +428,7 @@ The office watches at least these processes:
 <a id="122-capacity"></a>
 #### 12.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="123-security-incidents"></a>
 #### 12.3 Security Incidents
@@ -450,4 +450,4 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 
 **Previous file:** [subcore_07.380_public_archives_office.md](subcore_07.380_public_archives_office.md)
 
-**Next file:** [core_08.000_system_alignment_certification_evaluation.md](../core_08.000_system_alignment_certification_evaluation.md)
+**Next file:** [subcore_07.400_independent_body_requirements.md](../subcore_07.400_independent_body_requirements.md)

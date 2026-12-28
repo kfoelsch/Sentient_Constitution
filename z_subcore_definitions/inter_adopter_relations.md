@@ -28,7 +28,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 ### Def.C-S11 Inter-Adopter Relations
 
-*In plain terms: when more than one body adopts this Constitution, each one keeps its own forums, its own Standing Records, and its own keys. These terms say how two adopters deal with each other: how far one trusts the other, the one narrow question a gatekeeper may ask across the boundary, which of the adopter's own forums decides about trust, and what standards adopters may agree among themselves. Nothing in this group creates a forum above or between adopters.*
+*In plain terms: when more than one institution adopts this Constitution, each one keeps its own forums, its own Standing Records, and its own keys. These terms say how two adopters deal with each other: how far one trusts the other, the one narrow question a gatekeeper may ask across the boundary, which of the adopter's own forums decides about trust, and what standards adopters may agree among themselves. Nothing in this group creates a forum above or between adopters.*
 
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
@@ -192,7 +192,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
   - [Standardization](governance_architecture.md#defa-s410-standardization),
   - [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust), and
   - [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter).
-- Distinguish: an inter-adopter standard binds only the adopters that agree to it. It is not an amendment of this Constitution, not a body or forum, and not a transfer of any adopter's authority to another.
+- Distinguish: an inter-adopter standard binds only the adopters that agree to it. It is not an amendment of this Constitution, not an institution or forum, and not a transfer of any adopter's authority to another.
 
 </details>
 
@@ -205,7 +205,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
     - **Covers:** A published standard, agreed by two or more adopters and listed in each one's [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), that sets common terms for their dealings with each other, such as custody practice, key handling, audit, or the conditions for a level of trust.
     - **Rule:** Where adopters follow an inter-adopter standard, the levels of trust between them may follow it. Each adopter still decides its own level of trust through its own [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment).
   - **Out of scope:**
-    - any body, forum, or authority above or between adopters;
+    - any institution, forum, or authority above or between adopters;
     - any term that widens what a gatekeeper check may answer, makes private data public, or narrows a right in this Constitution; and
     - a standard an adopter has not agreed to.
   - This entry gives the Chapter Three (*Foundational Definitions*) meaning only. It creates no duty to agree a standard.
@@ -219,7 +219,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
     3. its terms stay inside the limits of [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) and do not take the decision on a level of trust away from each adopter's own forums.
 <a id="inter-adopter-standard-c"></a>
 - **What must hold**
-  - **Primary failure:** using an inter-adopter standard to widen disclosure, to bind an adopter that did not agree, or to hand the decision on a level of trust to a body outside the adopter.
+  - **Primary failure:** using an inter-adopter standard to widen disclosure, to bind an adopter that did not agree, or to hand the decision on a level of trust to an institution outside the adopter.
   - **Secondary failure:** an inter-adopter standard followed but not published, or not listed in an Adoption Charter.
 
 ---

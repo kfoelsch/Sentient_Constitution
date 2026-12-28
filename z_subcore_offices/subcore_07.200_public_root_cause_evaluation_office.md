@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-T**. It was added on 2026-12-18.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 > **Read with:** [Article XXI](../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §9 No Self-Investigation](../subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
 > **Downstream:** adopted implementation text that sets the roster's competency gate, the published rates, and the request forms.
 
@@ -23,16 +23,16 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 2-B — Root-Cause Analysis and Corrective Action](../subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action).
 
 </details>
 
 <br>
 
-*In plain terms: when something goes badly wrong, the body that failed is the last one that should decide why. An independent office keeps trained evaluators ready, assigns them by lot so that no body picks its own judge, leads the hardest inquiries itself, and shares what it learns with everyone doing similar work. It blames no one and punishes no one.*
+*In plain terms: when something goes badly wrong, the institution that failed is the last one that should decide why. An independent office keeps trained evaluators ready, assigns them by lot so that no institution picks its own judge, leads the hardest inquiries itself, and shares what it learns with everyone doing similar work. It blames no one and punishes no one.*
 
-**Purpose:** The Public Root-Cause Evaluation Office makes sure that every root-cause analysis that [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest) requires to have an independent lead gets one, chosen so that the body under review cannot shape the result, and that lessons from each analysis reach those who can prevent the same harm elsewhere.
+**Purpose:** The Public Root-Cause Evaluation Office makes sure that every root-cause analysis that [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest) requires to have an independent lead gets one, chosen so that the institution under review cannot shape the result, and that lessons from each analysis reach those who can prevent the same harm elsewhere.
 
 **Role:** Where it sits:
 
@@ -48,7 +48,7 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
   - keeps the public lessons register and makes recommendations (§6 *Lessons Across Bodies*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office finds causes and says what would help. It does not:
@@ -59,19 +59,19 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 - **Order or sanction:** order any correction, or impose any penalty, lock, or restriction. A recommendation binds no one:
   - **Who orders corrections:** those with authority under Subcore 2-B §8 (*Corrective and Preventive Action*), and forums, which may act on the evidence the office publishes; and
   - **An auditor's verdict:** it has only the effect that Subcore 2-B §8 (*Corrective and Preventive Action*) gives it, and may be challenged there;
-- **Compel beyond access:** use any power to compel other than the access to information that [Chapter Seven §6.2 Access to Information](../core_07.000_independent_bodies.md#62-access-to-information) gives an Independent Body; or
+- **Compel beyond access:** use any power to compel other than the access to information that [Subcore 7-AN §7.2 Access to Information](../subcore_07.400_independent_body_requirements.md#72-access-to-information) gives an Independent Body; or
 - **Turn accounts against those who give them:** let an account given to it in good faith be used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, under [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - **Independent assignment and findings:**
-  - no body chooses who leads the independent analysis of its own failure, and every lead names their conflicts before work starts;
+  - no institution chooses who leads the independent analysis of its own failure, and every lead names their conflicts before work starts;
   - any sentient affected by a failure may ask the office for an independent lead, and gets a public answer with reasons; and
-  - the lead controls the findings, which the body may answer in public but may not edit or delay;
+  - the lead controls the findings, which the institution may answer in public but may not edit or delay;
 - **Verified fixes, shared lessons, and limits:**
-  - a correction that meets the audit bar is declared fixed only by an independent auditor, never by the body that made it;
-  - lessons from one body's failure are published where every other body can learn from them, and each body says in public how it responds; and
-  - the office punishes no one, decides no misconduct case, and orders no correction itself: it finds causes and hands what it finds to the bodies and forums that can act.
+  - a correction that meets the audit bar is declared fixed only by an independent auditor, never by the institution that made it;
+  - lessons from one institution's failure are published where every other institution can learn from them, and each institution says in public how it responds; and
+  - the office punishes no one, decides no misconduct case, and orders no correction itself: it finds causes and hands what it finds to the institutions and forums that can act.
 
 <a id="2-why-the-public-root-cause-evaluation-office-exists"></a>
 ### 2. Why the Public Root-Cause Evaluation Office Exists
@@ -86,9 +86,9 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 
 <br>
 
-*In plain terms: a rule that says "get an independent evaluator" means little if no one supplies one and the body under review gets to pick. Inquiries that look for causes rather than blame also find more, because those involved can speak freely.*
+*In plain terms: a rule that says "get an independent evaluator" means little if no one supplies one and the institution under review gets to pick. Inquiries that look for causes rather than blame also find more, because those involved can speak freely.*
 
-A body that failed has every reason to find that the cause was bad luck or one careless worker. Requiring an independent lead helps only if one is available, qualified, and not chosen by the body under review. Experience with independent accident investigation shows that an inquiry with no power to punish, led from outside, and published in full, finds causes in design, staffing, and incentives that an internal review misses, and that its recommendations, answered in public, prevent the same harm in other places.
+An institution that failed has every reason to find that the cause was bad luck or one careless worker. Requiring an independent lead helps only if one is available, qualified, and not chosen by the institution under review. Experience with independent accident investigation shows that an inquiry with no power to punish, led from outside, and published in full, finds causes in design, staffing, and incentives that an internal review misses, and that its recommendations, answered in public, prevent the same harm in other places.
 
 **Grounded in:**
 
@@ -109,7 +109,7 @@ A body that failed has every reason to find that the cause was bad luck or one c
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, and its evaluators take no orders about their findings from it, from the body under review, or from whoever pays.*
+*In plain terms: the office meets every test for an Independent Body, and its evaluators take no orders about their findings from it, from the institution under review, or from whoever pays.*
 
 The Public Root-Cause Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
 
@@ -119,15 +119,15 @@ The Public Root-Cause Evaluation Office is an Independent Body and meets [Chapte
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** the competency gate covers root-cause methods, human factors, systems safety, statistics including statistical process control, evidence handling, and trauma-informed interviewing.
-- **Named parties:** every body whose failure the office analyzes. *No stake* also binds every staff member, and both *No stake* and *After leaving* bind every evaluator.
+- **Named parties:** every institution whose failure the office analyzes. *No stake* also binds every staff member, and both *No stake* and *After leaving* bind every evaluator.
 
 <a id="32-also-for-this-office"></a>
 #### 3.2 Also for This Office
 
 These rules are special to this office:
 
-- **No direction:** no one, including the office, the body under review, or whoever pays, directs an evaluator's findings.
-- **No reward from failure:** the office's funding floor does not grow with the number of analyses, and no decision-maker, staff member, or evaluator is paid or ranked by the causes found or the bodies named.
+- **No direction:** no one, including the office, the institution under review, or whoever pays, directs an evaluator's findings.
+- **No reward from failure:** the office's funding floor does not grow with the number of analyses, and no decision-maker, staff member, or evaluator is paid or ranked by the causes found or the institutions named.
 - **Kept apart:** the office shares no budget or decision-makers with any forum, enforcement office, or investigative service.
 - **Its own failures:** an analysis of a failure in this office is led by another adopter's office or by an independent backup named in advance, never by this office.
 
@@ -138,13 +138,13 @@ These rules are special to this office:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
-- Read with: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*Appointment by sortition*).
+- Read with: [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition) (7.000 §4).
 
 </details>
 
 <br>
 
-*In plain terms: the office keeps a public list of trained evaluators, screens each one for conflicts, and assigns one by lot when a body needs an independent lead.*
+*In plain terms: the office keeps a public list of trained evaluators, screens each one for conflicts, and assigns one by lot when an institution needs an independent lead.*
 
 The office keeps the roster under the four subsections below.
 
@@ -164,7 +164,7 @@ Independent leads are assigned on these terms:
 - **Requests and selection:**
   - **On request:** an Operating Party, a forum, or the office itself may ask for an independent lead under [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest). An affected sentient or protected reporter may ask too, where the Operating Party has not;
   - **Screened, then drawn:** the office screens qualified evaluators in the right field for the conflicts that Subcore 2-B §7 (*Independence and Conflicts of Interest*) lists, then draws one by lot, publishes the draw, and names a drawn alternate; and
-  - **No repeat dependence:** no evaluator leads more than a published share of the analyses of any one Operating Party, so that no evaluator comes to depend on one body's work;
+  - **No repeat dependence:** no evaluator leads more than a published share of the analyses of any one Operating Party, so that no evaluator comes to depend on one institution's work;
 - **Sampling and capacity:**
   - **Spot checks of analyses:** it draws by lot, and publishes, a sample of at least one in ten of the other Class P and L analyses opened per year, from the notices that Operating Parties give it under Subcore 2-B §7 (*Independence and Conflicts of Interest*), and assigns an independent lead to each one drawn; and
   - **Sized to demand:** because every analysis at a Class C or higher System or Institution needs an independent lead, the office keeps the roster large enough in each field to assign one without delay, and publishes any shortage with its plan to close it.
@@ -203,7 +203,7 @@ The office supports assigned leads without steering them:
 
 The office leads an analysis itself, with a team drawn from its staff and roster, where any of these holds:
 
-- **Failure across bodies:** a failure involves several Operating Parties and no one of them can see the whole;
+- **Failure across institutions:** a failure involves several Operating Parties and no one of them can see the whole;
 - **No unconflicted lead:** no qualified roster evaluator is free of conflict;
 - **Catastrophe:** a death, or a realistic irreversible or catastrophic outcome narrowly avoided, at a Class A or Class B System or Institution, where the office decides to lead it; or
 - **Forum order:** an Integrity Forum or a Technical Forum directs the office to lead an analysis.
@@ -223,13 +223,13 @@ Where it leads, the office follows [Subcore 2-B Root-Cause Analysis and Correcti
 
 <br>
 
-*In plain terms: when one body learns why something failed, others doing the same work deserve to learn it without paying the same price. The office collects the lessons, sends recommendations to those who can act, and publishes their answers.*
+*In plain terms: when one institution learns why something failed, others doing the same work deserve to learn it without paying the same price. The office collects the lessons, sends recommendations to those who can act, and publishes their answers.*
 
 The office shares what analyses find on these terms:
 
 - **Lessons register:** it keeps a public register of the causes found in independent analyses and in the published summaries under Subcore 2-B §11 (*Publication, Institutional Learning, and Recurrence*), grouped by kind of cause and kind of work, without identifying any sentient.
-- **Recommendations:** where a cause is likely to exist elsewhere, it sends a recommendation to each body that can act on it, including a governing authority or an assembly where the cause lies in rules or funding.
-- **Public answer:** each body that receives a recommendation publishes, within the time the office states, whether it accepts it, what it will do, and if it declines, why. The office publishes each answer and tracks whether accepted recommendations were carried out.
+- **Recommendations:** where a cause is likely to exist elsewhere, it sends a recommendation to each institution that can act on it, including a governing authority or an assembly where the cause lies in rules or funding.
+- **Public answer:** each institution that receives a recommendation publishes, within the time the office states, whether it accepts it, what it will do, and if it declines, why. The office publishes each answer and tracks whether accepted recommendations were carried out.
 - **Feedback to the text:** where a cause lies in this Constitution's own text, the office sends it to the amendment process under [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) as a proposal for change.
 
 <a id="7-working-with-other-bodies"></a>
@@ -238,18 +238,18 @@ The office shares what analyses find on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 
 </details>
 
 <br>
 
-*In plain terms: the office works for every body that needs an independent inquiry and is under none of them.*
+*In plain terms: the office works for every institution that needs an independent inquiry and is under none of them.*
 
 Every public institution sends the office signals whose cause it cannot find, or that return, under [Subcore 2-A §6 Reading the Measures](../subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures).
 
-The office works with other bodies as follows:
+The office works with other institutions as follows:
 
 - **The Public Safety Office:** [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) gives it the incident and near-miss data its analyses need, in totals unless more is allowed, and the office sends back causes that bear on safety statistics.
 - **The Public Risk Office:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) receives causes that point to a risk to others, and may ask the office for an analysis.
@@ -273,8 +273,8 @@ The office works with other bodies as follows:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -311,7 +311,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

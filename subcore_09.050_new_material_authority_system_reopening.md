@@ -106,7 +106,9 @@ It includes:
   - a new domain, resource, or shared system that the Institution controls;
 - **Combined reach and pilots:**
   - a reach that is material only when counted together with Operating Parties under common control or with others on the same shared system ([Materiality Integrity Constraint](z_subcore_definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint); [Systemic Materiality](z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality)); and
-  - a pilot or trial of any of the above that is itself material, judged under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) on its actual scope, population, and duration. Such a pilot exercises the authority, so it waits for the recertification like the full authority, as [Subcore 8-B §3.3 Pilot Certification](subcore_08.020_system_alignment_certification_evaluation.md#33-pilot-certification) treats a System pilot as a go-live. The recertification is scaled to the pilot's actual scope, population, and duration. A pilot that is not material on those terms is not new material authority.
+  - a pilot or trial of any of the above that is itself material, judged under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) on its actual scope, population, and duration:
+    - Such a pilot exercises the authority, so it waits for recertification like the full authority, scaled to its actual scope, population, and duration (as [Subcore 8-B §3.3 Pilot Certification](subcore_08.020_system_alignment_certification_evaluation.md#33-pilot-certification) treats a System pilot as a go-live).
+    - A pilot that is not material on those terms is not new material authority.
 
 It does not include:
 
@@ -292,7 +294,9 @@ The plan is judged against the risks of that authority, and not against what lar
 Silence does not clear authority that is credibly shown to risk [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm.
 
 - **Who may show it:** an affected sentient, an auditor, a forum, or the [Subcore 7-E Public Risk Office](z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) may file the evidence before the authority is cleared. An assertion alone is not enough.
-- **Who decides:** the request goes at once to another forum in the same family. Inside the Tier A intake target, a sentient reviewer there decides whether the risk is credibly shown. If it is not, the authority is cleared for the time being. If it is, that forum decides the request inside the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), whatever the Institution's class.
+- **Who decides:** the request goes at once to another forum in the same family:
+  - Inside the Tier A intake target, a sentient reviewer there decides whether the risk is credibly shown; if it is not, the authority is cleared for the time being.
+  - If it is, that forum decides the request inside the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), whatever the Institution's class.
 - **If that forum is silent too:** the request goes to the next forum in the family on the same clocks, and each missed clock is a forum defect. The wait continues until a forum decides.
 
 <a id="343-unorthodox-risk-plans"></a>
@@ -454,7 +458,9 @@ When an Institution has a **governance violation**, review of each System in its
     - office-holder standing and authenticity (item 7); or
     - the Institution's own institutional duties (item 8).
 
-  It also covers a defect in the Institution's own conduct under an evaluation in [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), or under the systemic-risk or data types and handling parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) that apply to the Institution.
+  It also covers a defect in the Institution's own conduct under an evaluation in [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
+
+  It likewise covers a defect under the systemic-risk or data types and handling parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) that apply to the Institution.
 
   The determination may be made in the Institution's certification pass, in a recertification or reopened review, or in a forum case. Where it is made in a certification evaluation it counts even if the result is only that the Institution is not yet aligned, which is not a violation for standing ([Subcore 8-F §6.2 Every Certification Outcome](subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome)).
 - **A denial or revocation of the Institution** on a denial or revocation ground that lies in the matters above, or in the conduct of its governing authority (the denial or revocation grounds that are that conduct are the ones in the *Both* provision of [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution)).

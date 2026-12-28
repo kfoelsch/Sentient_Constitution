@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-V**. It was added on 2026-12-21.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Education Office*); [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Education Office*); [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
 > **Read with:** [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*) and [Subcore 11-A §4 Competency Bars and Clearances in Detail](../subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail).
 > **Downstream:** adopted implementation text that sets the learning frameworks, the test catalog, the testing sites and windows, and the format of each record of competencies.
 
@@ -23,7 +23,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*).
 
 </details>
@@ -38,7 +38,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 
 - **The rights:** Articles IV through IV-C set what education every sentient is owed. This office serves those rights and does not narrow them.
 - **The providers:** schools, teachers, training programs, workplaces, platforms, and community groups provide education. The office guides and tests; it does not provide schooling or replace them.
-- **Competency bars:** a body that sets a competency bar under [Subcore 11-A §4 Competency Bars and Clearances in Detail](../subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail) decides the bar. The office may supply a test that measures it, and does not set the bar.
+- **Competency bars:** an institution that sets a competency bar under [Subcore 11-A §4 Competency Bars and Clearances in Detail](../subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail) decides the bar. The office may supply a test that measures it, and does not set the bar.
 
 **Subcore scope:** The office:
 
@@ -48,7 +48,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
   - keeps each learner's record of competencies shown, under the learner's control (§6 *The Learner's Record*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office offers guidance and tests. It does not:
@@ -57,7 +57,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 - **Compel:**
   - **Learners and providers:** require any sentient to study, attend, or sit a test, or order or sanction any school, teacher, provider, or learner; or
   - **Guidance:** require anyone to adopt its guidance, which binds no one. An assembly or provider may adopt it, in whole or in part, by its own act;
-- **Set gates:** set a competency bar, grant a practice license or practice clearance, or decide who may hold a role. Where a body accepts the office's test for a competency bar, it must also accept other routes that meet the bar under [Subcore 11-A §4.2 Guarding against Gatekeeping](../subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping); or
+- **Set gates:** set a competency bar, grant a practice license or practice clearance, or decide who may hold a role. Where an institution accepts the office's test for a competency bar, it must also accept other routes that meet the bar under [Subcore 11-A §4.2 Guarding against Gatekeeping](../subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping); or
 - **Judge:**
   - **Disputes:** decide any dispute about a learner, teacher, or provider, which belongs to a forum; or
   - **Beliefs:** address a learner's beliefs or loyalties. Its guidance and tests address competencies only.
@@ -89,7 +89,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 
 A right to education means little if the guidance is locked behind fees, and if what a sentient learns on its own counts for nothing because no one will test it. Credentials tied to a place of study reward access and prestige as much as ability, and shut out those who learn at work, at home, or at their own pace.
 
-Where the bodies that teach also certify, they have reason to lower the bar or to protect their own route. Experience with open curricula, public examinations open to private candidates, and recognition of prior learning shows that one fair test, open to every path and kept apart from those who teach, widens access and keeps standards honest.
+Where the institutions that teach also certify, they have reason to lower the bar or to protect their own route. Experience with open curricula, public examinations open to private candidates, and recognition of prior learning shows that one fair test, open to every path and kept apart from those who teach, widens access and keeps standards honest.
 
 **Grounded in:**
 
@@ -131,7 +131,7 @@ These rules are special to this office:
 
 - **Not paid by results:** no decision-maker or staff member is paid or ranked by pass rates, test volume, or the uptake of its guidance.
 - **No fees:** the office's costs are paid from its protected funding floor, never from fees charged to learners or providers.
-- **Kept apart:** the office shares no budget or decision-makers with any body that runs schools or training, or that sets a competency bar its tests serve.
+- **Kept apart:** the office shares no budget or decision-makers with any institution that runs schools or training, or that sets a competency bar its tests serve.
 
 <a id="4-learning-guidance"></a>
 ### 4. Learning Guidance
@@ -243,7 +243,7 @@ The office keeps each learner's record on these terms:
 
 - **What it says:** the record of competencies lists each competency shown, the test or verified work that showed it, and the date. It never says where or how the learner learned;
 - **The learner's own:** the learner may see, share, or withhold its record of competencies, and the office shows it to no one else without the learner's consent, except as a published rule for a stated purpose allows;
-- **Portable:** the record of competencies is in an open format that any employer, school, or body may check without a fee; and
+- **Portable:** the record of competencies is in an open format that any employer, school, or institution may check without a fee; and
 - **No use against the learner:** a failed attempt is shown only to the learner and is never used to rank, exclude, or penalize it.
 
 <a id="7-working-with-other-bodies"></a>
@@ -252,8 +252,8 @@ The office keeps each learner's record on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Read with: [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) (S7-AN §3.8).
 
 </details>
 
@@ -261,12 +261,12 @@ The office keeps each learner's record on these terms:
 
 *In plain terms: the office draws on other offices for evidence and standards, and lends its tests and guidance to those who train and measure.*
 
-The office works with other bodies under the two subsections below.
+The office works with other institutions under the two subsections below.
 
 <a id="71-evidence-health-and-standards"></a>
 #### 7.1 Evidence, Health, and Standards
 
-For methods, health frameworks, accessibility, and school places, the office works with these bodies:
+For methods, health frameworks, accessibility, and school places, the office works with these institutions:
 
 - **Evidence on methods:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) rates the evidence for the teaching and testing methods the office relies on.
 - **Mental health:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) supplies the health evidence for the mental-health framework and funds its teaching.
@@ -276,12 +276,12 @@ For methods, health frameworks, accessibility, and school places, the office wor
 <a id="72-statistics-stewardship-training-and-other-adopters"></a>
 #### 7.2 Statistics, Stewardship, Training, and Other Adopters
 
-For outcome data, long-term skills, public training, and shared testing, the office works with these bodies:
+For outcome data, long-term skills, public training, and shared testing, the office works with these institutions:
 
 - **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes learning-outcome statistics from the office's combined results.
 - **The long term:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may publish its education on the long term through the office's open library, and the office takes account of the skills the Long-Term Outlook says will be needed.
 - **Training for public roles:** [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) may use the office's frameworks and tests in its cross-training where they measure its entry bar.
-- **Other adopters:** adopters may share one Public Education Office under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may recognize one another's tests where they meet the same standard.
+- **Other adopters:** adopters may share one Public Education Office under [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies), and offices may recognize one another's tests where they meet the same standard.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge
@@ -290,7 +290,7 @@ For outcome data, long-term skills, public training, and shared testing, the off
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Read with: [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 
 </details>
 
@@ -300,8 +300,8 @@ For outcome data, long-term skills, public training, and shared testing, the off
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -343,7 +343,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

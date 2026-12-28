@@ -31,9 +31,13 @@
 
 Core home: 03
 
-This file is the joint-structure implementation home for **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*) and **CJS-3.105 §1** (*Library: Constitutional Compass and Cluster Map*). It is also the hub of the operational cluster library, from [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23). The **oDef** clusters themselves are in the operations files that **CJS-3.105 §1** (*Library: Constitutional Compass and Cluster Map*) maps. Each **oDef** number identifies a cluster listed in the map (see [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-1-section-identifiers-and-article-references) (*Section Identifiers and Article References*)).
-
 *In plain terms: [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) is the shared vocabulary shelf. Rather than each implementation layer inventing its own wording for the same operational idea, the clusters here state a term once so that **CJS**, **CS**, **CI**, and **CF** can be checked against the same standard. They add to the owner-file rules; they do not replace them.*
+
+This file is the joint-structure implementation home for **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*) and **CJS-3.105 §1** (*Library: Constitutional Compass and Cluster Map*).
+
+It is also the hub of the operational cluster library, from [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
+
+The **oDef** clusters themselves are in the operations files that **CJS-3.105 §1** (*Library: Constitutional Compass and Cluster Map*) maps; each **oDef** number identifies a cluster listed in the map (see [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-1-section-identifiers-and-article-references) (*Section Identifiers and Article References*)).
 
 ## Purpose, Role, and Scope
 
@@ -91,7 +95,8 @@ Competency bar, clearance, and standing interface
 *In plain terms: before taking a trust-sensitive role, delegated authority, oversight eligibility, enhanced recognition, or consequential stewardship, a sentient must meet the applicable Chapter Eleven (Contribution Consequences) competency clearance and Chapter Twelve (Violation Consequences) standing-lock requirements.*
 
 - **What it is**
-  - **In scope:** Access to trust-sensitive roles, delegated authority, oversight eligibility, enhanced recognition, or more consequential stewardship must hold any applicable [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency clearance against the published competency bar, subject first to any controlling [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) standing lock.
+  - **In scope:** Access to trust-sensitive roles, delegated authority, oversight eligibility, enhanced recognition, or more consequential stewardship must hold any applicable [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency clearance against the published competency bar:
+    - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks): subject first to any controlling standing lock.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in competency bar, clearance, and standing.
 <a id="competency-bar-clearance-and-standing-interface-a"></a>
 - **How to measure and assess**
@@ -131,9 +136,9 @@ Accountable role
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in accountable role.
 <a id="accountable-role-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** responsibility can be traced to a named role or body with power to act and a route for contest, correction, or replacement
+  - **Primary measure:** responsibility can be traced to a named role or institution with power to act and a route for contest, correction, or replacement
 
-    **Primary assessment:** Reviewers must verify that responsibility can be traced to a named role or body with power to act and a route for contest, correction, or replacement.
+    **Primary assessment:** Reviewers must verify that responsibility can be traced to a named role or institution with power to act and a route for contest, correction, or replacement.
 <a id="accountable-role-c"></a>
 - **What must hold**
   - **Primary failure:** Diffuse responsibility, unowned duties, or accountability without practical authority.
@@ -195,7 +200,9 @@ Critical system steward
 *In plain terms: a critical system steward is a load-bearing stewardship role: an organization a classified critical system — or a material dependency of one — cannot run, recover, or be governed without, and that has no substitute in time.*
 
 - **What it is**
-  - **In scope:** A critical system steward is a [Stewardship role](#stewardship-role) held by an organization whose operation, governance, or continuity is a **non-substitutable or operationally required** dependency for the **operation, recovery, or governance** of a classified critical system, or of a material dependency of one. The organization is an organizational dependency for functioning, maintenance, recovery, or oversight. **Failure, withdrawal, capture, or degradation** would **materially impair** those systems within required operational or recovery timeframes. Systems-layer admission tests remain in [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward).
+  - **In scope:** A critical system steward is a [Stewardship role](#stewardship-role) held by an organization whose operation, governance, or continuity is a **non-substitutable or operationally required** dependency for the **operation, recovery, or governance** of a classified critical system, or of a material dependency of one:
+    - The organization is an organizational dependency for functioning, maintenance, recovery, or oversight whose **failure, withdrawal, capture, or degradation** would **materially impair** those systems within required operational or recovery timeframes.
+    - Systems-layer admission tests remain in [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in critical system steward; [Stewardship](../z_subcore_definitions/stewardship_and_trust.md#defc36-stewardship) as the principle-layer orientation; [Stewardship role](#stewardship-role) as the generic joint role without that load-bearing dependency.
 <a id="critical-system-steward-a"></a>
 - **How to measure and assess**
@@ -311,10 +318,10 @@ Oversight or support role
 <a id="role-holder"></a>
 Role holder
 
-*In plain terms: a role holder is the sentient, group, office, or body presently exercising an authorized role within its lawful scope.*
+*In plain terms: a role holder is the sentient, group, office, or institution presently exercising an authorized role within its lawful scope.*
 
 - **What it is**
-  - **In scope:** A role holder is the sentient, group, office, or body presently exercising an authorized role within its lawful scope.
+  - **In scope:** A role holder is the sentient, group, office, or institution presently exercising an authorized role within its lawful scope.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in role holder.
 <a id="role-holder-a"></a>
 - **How to measure and assess**
@@ -363,7 +370,11 @@ Stewardship role
 
 *In plain terms: The index to the **oDef** library: which operational definition covers what, and which constitutional principle each one carries into practice.*
 
-Use this compass before applying any **oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) cluster. Each **oDef** number identifies a cluster in the operations files mapped below. [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) operationalizes Chapter Three **Def.*** meanings and owner-file rules across **CJS**, **CS**, **CI**, and **CF**; it does not replace the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), or [material stake](../core_00.000_preamble.md#material-stake) scaling required by [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*). Identifier rule: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-1-section-identifiers-and-article-references) (*Section Identifiers and Article References*).
+Use this compass before applying any **oDef** cluster from [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23). Each **oDef** number identifies a cluster in the operations files mapped below.
+
+Those clusters operationalize Chapter Three **Def.*** meanings and owner-file rules across **CJS**, **CS**, **CI**, and **CF**; they do not replace the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), or [material stake](../core_00.000_preamble.md#material-stake) scaling required by [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*).
+
+Identifier rule: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-1-section-identifiers-and-article-references) (*Section Identifiers and Article References*).
 
 **Reading order**
 

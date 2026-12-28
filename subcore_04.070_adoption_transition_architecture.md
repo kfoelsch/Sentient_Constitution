@@ -675,7 +675,7 @@ These rules govern how an enforceability scope is declared enforceable.
 A floor is declared enforceable on set criteria, by an independent party, and on time:
 
 - **Criteria set in advance:** For each domain and scope, the plan states before results are known the measurable readiness criteria for institutions, capability, and culture, and the verification level that applies.
-- **Independent declaration:** When the verified criteria are met, the independent verifying authority, or a body independent of the ledger owner, declares the floor enforceable for that enforceability scope and publishes its reasons.
+- **Independent declaration:** When the verified criteria are met, the independent verifying authority, or an institution independent of the ledger owner, declares the floor enforceable for that enforceability scope and publishes its reasons.
 - **Clock:**
   - **When it starts:** The declaration clock runs from the day the data show the verified criteria are met.
   - **No delay:** The ledger owner cannot delay the clock by delaying verification.

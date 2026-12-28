@@ -37,7 +37,7 @@
 >
 > Read **section 1** for what this chapter is for, then **sections 3 to 6** in order. **Section 4** (Decision Sequence) gives the order of work, including the **section 7** safeguards that come before any ACMD is final and the **sections 7.1 to 7.3** additions that follow it. Use **Subcore 14-A section 3** only to route named patterns into the same framework; named patterns are applications of that sequence, not separate shortcuts.
 >
-> **After final ACMD:** apply **sections 7.1 to 7.3**, then hand the ACMD to Chapter Ten (*Standing Assessment*) for standing-lock and final-standing-effect rules, including the **Anti-Constitutional Trust Lock** only on a **final** ACMD.
+> **After final ACMD:** apply **sections 7.1 to 7.3**, then hand the ACMD to Chapter Ten (*Standing Assessment*) for standing-lock and final-standing-effect rules, including the **Anti-Constitutional Trust Lock**, which an ACMD triggers only once it is **final**.
 >
 > Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together).
 
@@ -239,6 +239,7 @@ Steps 3 and 4 list the **section 7** parts in the order they are presented. Once
   - [Subcore 14-A — §5](subcore_14.010_misconduct_pattern_applications.md#5-corrupting-and-commanding-duty-holders), including
   - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange);
   - [Subcore 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct);
+  - [Subcore 14-A — §5.3](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw);
   - [Subcore 14-A — §6](subcore_14.010_misconduct_pattern_applications.md#6-shielding-misconduct-and-failing-to-enforce), including
   - [Subcore 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct);
   - [Subcore 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct);
@@ -342,6 +343,7 @@ Dissent, advocacy for amendment or replacement of authority by lawful means, pea
   - [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding);
   - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange);
   - [Subcore 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct);
+  - [Subcore 14-A — §5.3](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw);
   - [Subcore 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct);
   - [Subcore 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct);
   - [Subcore 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation);
@@ -408,6 +410,7 @@ because the underlying impact is already slot 9, not because character somehow r
   - [Subcore 14-A — §4.3](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) (*Info-Sphere Zone Flooding*);
   - [Subcore 14-A — §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) (*Bribery and Improper Benefit Exchange*);
   - [Subcore 14-A — §5.2](subcore_14.010_misconduct_pattern_applications.md#52-unlawful-or-unconstitutional-command-conduct) (*Unlawful or Unconstitutional Command Conduct*);
+  - [Subcore 14-A — §5.3](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw) (*Tampering with a Public Draw*);
   - [Subcore 14-A — §6.1](subcore_14.010_misconduct_pattern_applications.md#61-reward-protection-or-normalization-of-anti-constitutional-conduct) (*Reward, Protection, or Normalization of Anti-Constitutional Conduct*);
   - [Subcore 14-A — §6.2](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct) (*Enforcement Refusal, Suppression, or Non-Prosecution Conduct*);
   - [Subcore 14-A — §6.3](subcore_14.010_misconduct_pattern_applications.md#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure and Biased Panel Participation*);

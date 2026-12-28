@@ -841,7 +841,7 @@ Product and service health and safety information
 *In plain terms: when a system sells, ships, lists, recommends, or answers questions about products and services that can affect health or safety, what it says about safety, health, nutrition, ingredients, and allergens must be true, backed up, kept current, and usable by the sentients who need it.*
 
 - **What it is**
-  - **In scope:** Where a system sells, ships, lists, recommends, or answers questions about products and services that can affect health or safety, the safety warnings, health claims, nutrition facts, ingredients, and allergen information it gives, on a label, listing, app, voice answer, or recommendation, must be accurate and complete enough to act on. It must say plainly when something is unknown, untested, or possibly present through shared production, instead of leaving a gap that reads as safe.
+  - **In scope:** Where a system sells, ships, lists, recommends, or answers about products or services affecting health or safety, its safety warnings, health claims, nutrition facts, ingredients, and allergen information (on labels, listings, apps, voice answers, or recommendations) must be accurate and actionable, stating plainly when anything is unknown, untested, or possibly present from shared production rather than leaving a gap reading as safe.
     - Health, nutrition, and "free-from" claims must be backed by evidence.
     - Supplier and other third-party claims must be checked before they are passed on when health or safety depends on them.
     - The information must stay current when ingredients, suppliers, or processes change, and must be usable in forms that sentients with different sensory, cognitive, and language needs can use at the point of decision (**Article VI-D** (*Accessibility*)).
@@ -870,7 +870,9 @@ Ratings, rankings, and paid promotion
 *In plain terms: reviews, ratings, rankings, and recommendations must be genuine, and paid or incentive-driven placement must be disclosed, so that sentients are not steered toward a product by what the system earns.*
 
 - **What it is**
-  - **In scope:** Reviews, ratings, and endorsements the system shows must be real and must not be written, bought, or filtered to look better than the experience behind them. Paid placement and commercial relationships must be disclosed to the sentients relying on the result. Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option is available (**Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVII-D** (*Incentive-Alignment Constraint*)). This is part of the information floor in **Article III-F** (*Safe Products and Health Information*).
+  - **In scope:** Reviews, ratings, and endorsements the system shows must be real and must not be written, bought, or filtered to look better than the experience behind them; paid placement and commercial relationships must be disclosed to the sentients relying on the result:
+    - Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option is available (**Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVII-D** (*Incentive-Alignment Constraint*)).
+    - This is part of the information floor in **Article III-F** (*Safe Products and Health Information*).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in ratings, rankings, and paid promotion.
 <a id="ratings-rankings-and-paid-promotion-a"></a>
 - **How to measure and assess**

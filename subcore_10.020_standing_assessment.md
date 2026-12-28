@@ -346,7 +346,9 @@ When a Standing Record about a subject is opened, the subject must be told, as *
 
 #### 4.3 Protected Dissent Is Not a Trigger
 
-Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) is not a verified trigger. Nor are press and journalistic activity under [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), as in [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out).
+Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) is not a verified trigger.
+
+Nor are press and journalistic activity under [**Article XI-E**](core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*) and [protected reporting (whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), as in [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out).
 - It does not open, extend, or aggravate a violation Standing Record, it is not a severity input under [Subcore 10-D §4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions](subcore_10.040_standing_measurement.md#42-contribution-magnitude-input-and-violation-severity-input-dimensions), and repeating it does not make it a pattern.
 - Separable conduct that independently violates a constitutional floor is recorded on its own terms, without aggravation for the viewpoint, cause, or target of the protest, reporting, or disclosure.
 
@@ -817,13 +819,14 @@ Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling 
 
 #### 7.2 Named Record-Opening Authority
 
-Every opening, correction, expiry, or supersession of a Standing Record is authorized by a [**record-opening authority**](z_subcore_definitions/governance_architecture.md#defa-s38-record-opening-authority): a role, office, forum, or body whose authority to verify the factual basis under Subcores 3-A to 3-C and authorize the change is published before it acts.
+Every opening, correction, expiry, or supersession of a Standing Record is authorized by a [**record-opening authority**](z_subcore_definitions/governance_architecture.md#defa-s38-record-opening-authority): a role, office, forum, or institution whose authority to verify the factual basis under Subcores 3-A to 3-C and authorize the change is published before it acts.
 
-- **Named in the System Charter or Institutional Charter:** Where the Standing Record concerns a system, institution, or business that holds a [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter), that System Charter or Institutional Charter names the record-opening authority and record custodian for Standing Records concerning its chartered scope, or points to the published document that names them ([Chapter Five §6.6 Standing-Record Custody](core_05.000_charters.md#66-standing-record-custody); **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*)).
+- **Named in the System Charter or Institutional Charter:** Where the Standing Record concerns a system, institution, or business that holds a [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter):
+  - [Chapter Five §6.6 Standing-Record Custody](core_05.000_charters.md#66-standing-record-custody) and **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*): that System Charter or Institutional Charter names the record-opening authority and record custodian for Standing Records concerning its chartered scope, or points to the published document that names them.
 - **Forums:** Forums act as record-opening authorities on the terms in **section 4.7**; a forum that verified a Standing Record does not hear the contest of that Standing Record, which goes to secondary review under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and **CF-15.420** (*Appeal, secondary review, and exhaustion pathways*).
 - **No authority named:**
   - Where a System Charter or Institutional Charter reaches the Standing Record but leaves a required seat unnamed, [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed) applies.
-  - Where neither a System Charter, an Institutional Charter, nor a forum designation reaches the Standing Record, [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) applies, and the adopting document under [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](core_21.000_amendment_ratification.md) or the published rules of the body that operates the standing pipeline must then name one.
+  - Where neither a System Charter, an Institutional Charter, nor a forum designation reaches the Standing Record, [§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record) applies, and the adopting document under [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](core_21.000_amendment_ratification.md) or the published rules of the institution that operates the standing pipeline must then name one.
 - **Provisional entries:** An entry made without a named authority is marked **provisional**: it preserves evidence and notice under **section 4.2**, but it supplies no verified input under **section 4.5** and no Subcore 10-F effect until a named authority confirms it, corrects it, or sets it aside.
 
 <a id="73-record-custodian"></a>
@@ -833,7 +836,8 @@ Every opening, correction, expiry, or supersession of a Standing Record is autho
 Every Standing Record has a named [**record custodian**](z_subcore_definitions/governance_architecture.md#defa-s36-record-custodian) that holds the Standing Record, controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record's continuity. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
 
 - **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody transfers with the full audit trail under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
-- **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds the Standing Record or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat). The subject, a claimant, or a challenger may take a Standing Record to that forum at once, and a forum that holds a Standing Record or designates its holder does not hear a contest of that Standing Record.
+- **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds the Standing Record or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat):
+  - The subject, a claimant, or a challenger may take a Standing Record to that forum at once, and a forum that holds a Standing Record or designates its holder does not hear a contest of that Standing Record.
 - **One Standing Record or the whole store:** Where only one Standing Record is in conflict, only that Standing Record moves (see *Conflicted custodian on a single Standing Record* below); where the custodian itself ends or cannot continue, all the Standing Records it held move with their trail.
 
 <a id="74-no-self-custody"></a>
@@ -848,7 +852,8 @@ The following may not act as record-opening authority or record custodian for a 
 
 Beyond that exclusion:
 
-- **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, works within the party, chartered scope, or system the Standing Record is about) and who exercises Critical System Stewardship or material operational authority retains every duty under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) and [CS-19.305 §10 inspectable attributable action](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) — halt what they control, log the reconstructable set, preserve evidence they hold, notify, and escalate — and none of those acts is verification of the facts or entry of the Standing Record.
+- **Stewards inside the subject:** A steward who is part of the Standing Record's subject (works within the party, chartered scope, or system the Standing Record is about) and exercises Critical System Stewardship or material operational authority retains every duty under [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) and [CS-19.305 §10 inspectable attributable action](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action):
+  - **Retained operational acts:** halt what they control, log the reconstructable set, preserve evidence they hold, notify, and escalate — none of which is verification of the facts or entry of the Standing Record.
   - **Independent verification:** Where the ordinary record-opening authority is itself the subject or sits in that line, the Standing Record routes to independent verification: a forum under **section 4.7**, the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), or a pre-designated backup body with published authority, whichever the System Charter, Institutional Charter, or backup designation names first.
 - **Defaults:** Where none is named, the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) is the default record-opening authority and the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)) is the default custodian.
 - **No named route:** Absence of any such named route is a gap the steward must name in the log, not a reason to enter the Standing Record themselves.
@@ -902,7 +907,7 @@ Where a Standing Record goes when the ordinary named route is unavailable depend
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how to read the chart</span></strong></summary>
 
-> In plain terms: a Standing Record is handled by the offices the System Charter or Institutional Charter names. If the System Charter or Institutional Charter leaves a seat unnamed, it is invalid until the gap is fixed, and the Standing Record goes to the Backup Record Authority and Backup Record Custodian, or to a forum. If no System Charter or Institutional Charter reaches the Standing Record at all, the institution's published seat placement decides, and where there is none the Standing Record goes to independent verification or, for informal and small-scope work, to the body that relies on it.
+> In plain terms: a Standing Record is handled by the offices the System Charter or Institutional Charter names. If the System Charter or Institutional Charter leaves a seat unnamed, it is invalid until the gap is fixed, and the Standing Record goes to the Backup Record Authority and Backup Record Custodian, or to a forum. If no System Charter or Institutional Charter reaches the Standing Record at all, the institution's published seat placement decides, and where there is none the Standing Record goes to independent verification or, for informal and small-scope work, to the relying body.
 >
 > Every path ends at the same box: one office verifies the facts and a separate one enters and holds the Standing Record, and [§8 Handling a Standing Record](#8-handling-a-standing-record) then governs what the holders do with it. Solid arrows are the main path. Dotted arrows are hand-offs, labeled with the section that makes them. The boxes with double side bars belong to another chapter, and the last one is where effects on standing are drawn, from the Standing Record, without rewriting it. The chart adds no duty, seat, or field.
 
@@ -960,7 +965,7 @@ The rules for Standing Records under such a System Charter or Institutional Char
 
 #### 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record
 
-Where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns, as with a body below the Class L line that has published none, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
+Where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns, as with an institution below the Class L line that has published none, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
 
 - **Published seat placement:**
   - **Record-opening authority:** The office named to hold the Verify-or-Authorize seat for the system, institution, or business the Standing Record concerns. That office verifies the factual basis and authorizes the entry ([§7.2 Named Record-Opening Authority](#72-named-record-opening-authority)); it does not enter or hold the Standing Record.
@@ -968,7 +973,9 @@ Where no System Charter or Institutional Charter covers the system, institution,
   - **Initiating seat excluded:** Neither may be the office holding the Initiating seat for the system concerned.
 - **Gaps:**
   - **No published seat placement either:** The Standing Record routes to independent verification under *No self-custody* above, or, for informal and small-scope records, to the relying body under *Informal and small-scope records* next.
-  - **Stewards:** A steward who is asked to fill a seat that the published seat placement does not give them follows the *Stewards* rule in [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed): they decline the seat, name the request and the gap in the log, and keep their other duties. They send the Standing Record to the office the published seat placement names or, where it names none, by the route in *No published seat placement either* above.
+  - **Stewards:** A steward who is asked to fill a seat that the published seat placement does not give them follows the *Stewards* rule in [§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed):
+    - They decline the seat, name the request and the gap in the log, and keep their other duties.
+    - They send the Standing Record to the office the published seat placement names or, where it names none, by the route in *No published seat placement either* above.
 
 <a id="79-informal-and-small-scope-records"></a>
 
@@ -985,7 +992,7 @@ The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Smal
 Informal work is recognized on equal standards and verified by any independent relying body:
 
 - **Informal work counts:** unpaid, peer-organized, mutual-aid, care, maintenance, repair, teaching, and community-stewardship work is recognized on equal standards.
-- **Any independent relying body may verify:** the verify seat is satisfied by any independent body with published authority to rely on the Standing Record, not by how formal it is; where no such body is available, the Standing Record goes to a forum under [§4.7 Forum Boundary](#47-forum-boundary).
+- **Any independent relying body may verify:** the verify seat is satisfied by any independent body with published authority to rely on the Standing Record, not by how formal it is; where no such relying body is available, the Standing Record goes to a forum under [§4.7 Forum Boundary](#47-forum-boundary).
 - **No group needed:** a sentient acting alone may seek a Standing Record of their own contribution, and a group without a System Charter or Institutional Charter, or one that is not an Institution, does not block its members.
 
 <a id="792-inputs-and-seats"></a>
@@ -1021,17 +1028,22 @@ These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody]
   - a host, cooperative, or association that holds seats in common for the scope under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), where it has no power over the subject, a claimant, or a challenger beyond membership; or
   - a records service paid under published terms by a fund the Chartered Party does not control, and over which neither the subject, a claimant, nor a challenger has practical power through its contributions, the choice of trustees, or otherwise.
 
-  The list is not closed. A body of another kind may be named if it passes every test. The first time a System Charter or Institutional Charter names a kind of body that this list does not, that is an amendment under the System Charter's or Institutional Charter's amendment authority (**CI-6.205 §6.3** (*Minimum Fields (Formation Template)*) field 7), with notice and a contest path. Naming a further body of a kind the System Charter or Institutional Charter already uses is a holder change. The tests decide.
+  The list is not closed. A seat holder of another kind may be named if it passes every test. The first time a System Charter or Institutional Charter names a kind of seat holder that this list does not, that is an amendment under the System Charter's or Institutional Charter's amendment authority (**CI-6.205 §6.3** (*Minimum Fields (Formation Template)*) field 7), with notice and a contest path. Naming a further seat holder of a kind the System Charter or Institutional Charter already uses is a holder change. The tests decide.
 - **The tests for each seat holder:** These apply to the record custodian and its substitute holder, and to the record-opening authority and the contest seat, except the tests that speak only of custody.
-  - **Outside the line:** It sits outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of the subject, each claimant, and each challenger. Appointment, funding, discipline, a shared governing body, and common control count where they give one of those parties practical power over the body for that Standing Record; membership alone does not. A body that can admit, discipline, or expel the subject or a claimant over the conduct the Standing Record concerns, or is funded by one, fails. A professional association therefore cannot hold a Standing Record about its own member's conduct where it holds that power. This narrows only these Standing-Record seats: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Joint Professional Practice*) still governs the seats for the acts themselves.
-  - **Separate seats:** No body holds two of the three seats for the same Standing Record. No body both verifies and enters.
+  - **Outside the line:** It sits outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of the subject, each claimant, and each challenger:
+    - Appointment, funding, discipline, a shared governing body, and common control count where they give one of those parties practical power over the seat holder for that Standing Record; membership alone does not.
+    - An organized body that can admit, discipline, or expel the subject or a claimant over the conduct the Standing Record concerns, or is funded by one, fails — so a professional association cannot hold a Standing Record about its own member's conduct where it holds that power.
+    - This narrows only these Standing-Record seats: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Joint Professional Practice*) still governs the seats for the acts themselves.
+  - **Separate seats:** No seat holder has two of the three seats for the same Standing Record. No seat holder both verifies and enters.
   - **No reciprocal or circular hosting:** Two adopters may not hold each other's records, as a closed pair at once or in turn within the same scheduled review of the System Charter or Institutional Charter, and a ring of three or more that returns control to the subject fails for the same reason.
   - **Continuity:** It publishes how long it keeps records, preserves the audit trail under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), and transfers custody with the full trail if it ends, leaves, or is replaced.
   - **Challenge path:** It publishes the challenge path and routes a challenge to the contest seat on the day it is received.
   - **No fee:** It charges the subject and any claimant nothing for a Standing Record.
   - **Disclosure:** Before it acts, it publishes who funds it, who governs it, and any dealing it has with the Chartered Party, a claimant, or a challenger, so that outsiders can test the other tests.
   - **Named in advance:** It is named in the Charter Role Map before it acts, and a change of holder is a new dated version of the map that takes effect under [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders).
-  - **Checked before it acts:** Except for the Backup Record Authority and the Backup Record Custodian, named by reference, the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) or a forum confirms that a holder passes these tests before the holder first acts, and the confirmation is published with the map version. The Chartered Party carries the burden of showing that each test is met. A later determination that a holder fails stops it acting at once, and its Standing Records move with their full trail to the Backup Record Custodian.
+  - **Checked before it acts:** Except for the Backup Record Authority and the Backup Record Custodian (named by reference), the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) or a forum confirms that a holder passes these tests before the holder first acts, and the confirmation is published with the map version:
+    - The Chartered Party carries the burden of showing that each test is met.
+    - A later determination that a holder fails stops it acting at once, and its Standing Records move with their full trail to the Backup Record Custodian.
 
 
 <a id="8-handling-a-standing-record"></a>
@@ -1089,7 +1101,9 @@ What a prior recorder says after the fact is weighed on these terms:
 - **Good faith and accuracy:** The verifying authority reads a recorder statement as offered in [Good Faith](z_subcore_definitions/truth_and_publication.md#defa-i4-good-faith) absent contrary indication, but good faith goes to candour, not to accuracy; accuracy is established by corroboration under [Subcore 3-C §7 Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 - **Corroborated statements:** A statement that agrees with contemporaneous logs, prior versions, audits, or independent validation carries the weight of those materials.
 - **Statements that stand alone:** A statement that stands alone is an attestation and does not by itself carry the burden. A statement from a claimant, subject, challenger, or an office in their control line is self-attestation for that purpose.
-- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was — as when a prior recorder says an item was omitted because it had not been verified — it is evidence of the Standing Record's state at that time and of what was unverified then; it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
+- **Statements explaining an omission:** Where the statement explains *why* the Standing Record was left as it was (as when a prior recorder says an item was omitted because it had not been verified):
+  - it is evidence of the Standing Record's state at that time and of what was unverified then;
+  - it does not decide whether the omitted fact has since been verified, which the verify seat answers on the present materials.
 
 <a id="82-attributed-entry"></a>
 
@@ -1183,9 +1197,10 @@ A Standing Record outlasts the system that first held it, and the sentient it is
   - **The copy and its cost:**
     - **What it is:** A true copy of the current version on paper or other durable physical media, with its version, date, and hash, certified by the record custodian as a true copy.
     - **At cost:** The record custodian may charge no more than the actual cost of making, certifying, and delivering the copy, and nothing else. Cost may not be used to discourage or delay the request, or to make it depend on anything else.
-    - **Waiver:** The record custodian waives the cost for any sentient who says they cannot pay. The sentient's statement is enough: no proof of means, no hearing, and no repayment term. The body that keeps the Standing Record bears the cost and may not recover it from the sentient.
+    - **Waiver:** The record custodian waives the cost for any sentient who says they cannot pay. The sentient's statement is enough: no proof of means, no hearing, and no repayment term. The institution that keeps the Standing Record bears the cost and may not recover it from the sentient.
   - **Speed, content, and effect:**
-    - **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window)). The record custodian answers, decides any waiver, and starts the copy within the Tier C intake target, and sends the copy within the Tier C outer bound ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
+    - **How fast:** A copy request is not a System or Institution step and states no window of its own, so the default window applies ([Chapter Two §15.6 Default Window](core_02.040_stewardship_capacity_principles.md#156-default-window)):
+      - The record custodian answers, decides any waiver, and starts the copy within the Tier C intake target, and sends the copy within the Tier C outer bound ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
     - **What it may leave out:** Other sentients' data and restricted information are withheld or redacted on the terms of [Article XXIV](core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) and **CF-15.415 §10** (*Restricted Information Authority*). The copy says where a part is withheld and on what basis, wherever that statement does not itself create material risk.
     - **Not a challenge:** A request for a copy is not a challenge, pauses nothing, and needs no stated reason.
 - **Refusal is misuse:** A record custodian that refuses, stalls, or overcharges a certified-copy request misuses custody under [§8.4 Custody Is Not Delay, and Custody Is Not Ownership](#84-custody-is-not-delay-and-custody-is-not-ownership).
@@ -1195,16 +1210,18 @@ A Standing Record outlasts the system that first held it, and the sentient it is
 <a id="9-registrars-and-backup-record-bodies"></a>
 ### 9. Registrars and Backup Record Bodies
 
-*In plain terms: four bodies outside a Chartered Party keep its filings and Standing Records honest. Registrars take in System Charters, Institutional Charters, and audit results and give a dated receipt. The Backup Record Authority verifies a Standing Record when the Chartered Party's own offices cannot, and the Backup Record Custodian holds it. None of them is a gate on forming or operating.*
+*In plain terms: four offices outside a Chartered Party keep its filings and Standing Records honest. Registrars take in System Charters, Institutional Charters, and audit results and give a dated receipt. The Backup Record Authority verifies a Standing Record when the Chartered Party's own offices cannot, and the Backup Record Custodian holds it. None of them is a gate on forming or operating.*
 
-Every adopter keeps these bodies. They implement [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) and [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority).
+Every adopter keeps these four offices. They implement [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) and [§7 Record Custody and Opening Authority](#7-record-custody-and-opening-authority).
 
 <a id="91-institutional-and-local-registrars"></a>
 #### 9.1 Institutional and Local Registrars
 
 *In plain terms: a System Charter or Institutional Charter is only useful if someone outside the Chartered Party can say it was filed, whole, and on what date. A registrar is a clerk and not a judge. It takes the filing in, checks that nothing required is missing, gives a receipt, and keeps a public register. It never gives permission and never rules on what the filing says.*
 
-This subsection implements, and must not narrow, [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) and [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). A registrar does routine administration, which [Chapter Fifteen §3 Forum Family Supervision and Standards](core_15.000_forum.md#3-forum-family-supervision-and-standards) keeps apart from adjudication.
+This subsection implements, and must not narrow, [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) and [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+
+A registrar does routine administration, which [Chapter Fifteen §3 Forum Family Supervision and Standards](core_15.000_forum.md#3-forum-family-supervision-and-standards) keeps apart from adjudication.
 
 <a id="911-where-a-registrar-sits"></a>
 
@@ -1239,7 +1256,7 @@ A registrar holds no permissioning, adjudicative, or verification authority:
 
 - **No operational gate or merits ruling:**
   - It does not grant or withhold permission to form or operate.
-  - It does not rule on class, on whether a body is below a line, or on what a filing claims.
+  - It does not rule on class, on whether an institution is below a line, or on what a filing claims.
 - **No verification, formation checks, or fees:**
   - It does not verify or authorize a Standing Record. That belongs to the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)), a separate authority.
   - It does not run or judge the formation check in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity).
@@ -1266,7 +1283,9 @@ Clear filing clocks, fallback publication, and administrative safeguards prevent
 
 *In plain terms: an audit of money or shared resources only protects anyone if the result reaches a place that is outside the audited party, logs it, and cannot be quietly shelved. The **Integrity registrar** is the clerk for that. It takes in the result, checks that it is whole, gives a receipt, keeps the register, and sends anything that looks like a problem on to intake. It does not grade the audit or the audited party.*
 
-This subsection implements, and must not narrow, [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) and [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*). It does routine administration, as [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars) does, and does not adjudicate.
+This subsection implements, and must not narrow, [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) and [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
+
+It does routine administration, as [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars) does, and does not adjudicate.
 
 <a id="921-where-it-sits-and-what-it-receives"></a>
 
@@ -1339,7 +1358,11 @@ Administrative safeguards prevent shelving, operational gating, steering, and se
 
 *In plain terms: when a Chartered Party's own offices can't verify a Standing Record, because its System Charter or Institutional Charter has a gap, someone outside it has to. The **Backup Record Authority** is that authority. It checks the facts and authorizes the Standing Record, so nobody's record waits on the Chartered Party's repair. It is not a clerk, not a forum, and not part of the intake desk. It checks facts. It does not rule on what the Chartered Party is or may do, and it does not measure how good or bad the Standing Record is. If it is slow, the Standing Record goes to a forum.*
 
-This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*No self-custody*; *A System Charter or Institutional Charter that does not name them*) and [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). It stays outside the intake triage body (**CF-15.415 §4** (*Intake Triage Body*)) and the registrars ([§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars), [§9.2 Integrity Registrar](#92-integrity-registrar)), which do routine administration, and outside the merits panels, which [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) keeps for substantive outcomes.
+This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*No self-custody*; *A System Charter or Institutional Charter that does not name them*) and [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). It stays outside:
+
+- **CF-15.415 §4** (*Intake Triage Body*): the intake triage body;
+- [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars) and [§9.2 Integrity Registrar](#92-integrity-registrar): the registrars, which do routine administration;
+- [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes): the merits panels kept for substantive outcomes.
 
 <a id="931-where-it-sits-and-when-it-acts"></a>
 
@@ -1406,11 +1429,13 @@ Class-matched clocks and fallback routing ensure that delay, surge, conflict, or
   - **Answer:** It authorizes, refuses, or refers the Standing Record within the **intake target** of the Tier that matches the Chartered Party's class (Class A, B, C, L, or P takes Tier A, B, C, L, or P), counted from the day the request is logged.
     - This is the same window as the response window in [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check), and it runs inside the matter's tier window, never on top of it.
   - **Silence:** If it has not answered by then, the Standing Record goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), and the subject, a claimant, or a challenger may take it there at once. A missed target is recorded and published as the authority's own failure under **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*).
-  - **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) at once. A continuing shortfall is a capacity-failure matter under **CF-15.415 §6** (*Capacity-Failure Routing*), and **CI-18.210** (*Remedy systems and institutional redress capacity*) holds the funding minimum.
+  - **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) at once:
+    - A continuing shortfall is a capacity-failure matter under **CF-15.415 §6** (*Capacity-Failure Routing*), and **CI-18.210** (*Remedy systems and institutional redress capacity*) holds the funding minimum.
 - **Unavailability, conflict, and capture:**
-  - **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-15.415 §6** (*Capacity-Failure Routing*), the Standing Record goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) or to the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
+  - **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-15.415 §6** (*Capacity-Failure Routing*), the Standing Record goes to:
+    - [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) (a forum) or [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) (the independent investigative service).
   - **Conflict of its own:** If it has an interest in the Standing Record, it declines the seat, logs the conflict, and routes the Standing Record to a forum.
-  - **Family capture:** If **CF-15.425 §5.8** (*Family-Level Capture Activation*) displaces the family that keeps it, that family does not appoint, staff, fund, or instruct it. The body the continuity record names for activation oversight ([Subcore 16-C §8 Family-Capture Fallback Operation](subcore_16.030_forum_continuity.md#8-family-capture-fallback-operation)) names the keeper until restoration, and the authority keeps answering.
+  - **Family capture:** If **CF-15.425 §5.8** (*Family-Level Capture Activation*) displaces the family that keeps it, that family does not appoint, staff, fund, or instruct it. The institution the continuity record names for activation oversight ([Subcore 16-C §8 Family-Capture Fallback Operation](subcore_16.030_forum_continuity.md#8-family-capture-fallback-operation)) names the keeper until restoration, and the authority keeps answering.
 
 <a id="936-safeguards"></a>
 
@@ -1432,7 +1457,12 @@ Independence, non-gating, and oversight safeguards protect every verification:
 
 *In plain terms: when a Chartered Party has no custodian that can hold a Standing Record without a conflict, someone outside it has to keep the Standing Record. The **Backup Record Custodian** is that custodian. It enters and holds a Standing Record that an authority has authorized, and nothing else. It does not check the facts (that is the Backup Record Authority or another record-opening authority) and it does not hear a challenge. If it is slow, the Standing Record goes to a forum, which holds it or names a holder.*
 
-This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Record custodian*; *Conflicted custodian on a single Standing Record*; *No self-custody*) and [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). It is modeled on [§9.3 Backup Record Authority](#93-backup-record-authority). It stays outside the intake triage body (**CF-15.415 §4** (*Intake Triage Body*)), the registrars ([§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars), [§9.2 Integrity Registrar](#92-integrity-registrar)), which file and receipt and do not hold records, the merits panels, and the Backup Record Authority.
+This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Record custodian*; *Conflicted custodian on a single Standing Record*; *No self-custody*) and [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody).
+
+It is modeled on [§9.3 Backup Record Authority](#93-backup-record-authority) and stays outside the merits panels, the Backup Record Authority, and:
+
+- **CF-15.415 §4** (*Intake Triage Body*): the intake triage body;
+- [§9.1 Institutional and Local Registrars](#91-institutional-and-local-registrars) and [§9.2 Integrity Registrar](#92-integrity-registrar): the registrars, which file and receipt and do not hold records.
 
 <a id="941-where-it-sits-and-when-it-acts"></a>
 
@@ -1440,19 +1470,19 @@ This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custod
 
 The **Institutional** forum family, or the local forum where the Chartered Party acts and the sentients it affects live, keeps one Backup Record Custodian, or a functionally equivalent arrangement, with the same independence and contest expectations as an intake triage body.
 
-It is a separate body from the Backup Record Authority. Staff of one do not staff the other, and nobody supervises both on the same Standing Record, because no body may both verify and enter a Standing Record. It is bound by the recusal and anti-self-judging rules of **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and publishes its reasons.
+It is a separate office from the Backup Record Authority. Staff of one do not staff the other, and nobody supervises both on the same Standing Record, because no office may both verify and enter a Standing Record. It is bound by the recusal and anti-self-judging rules of **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and publishes its reasons.
 
 It acts and takes custody in these four situations:
 
 - **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, it enters and holds each version that a record-opening authority authorizes for a Standing Record it holds. Each Standing Record stays whole with one custodian.
   - **Transfer and read-only hold:**
     - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) moves to it with its full audit trail, because those offices are already excluded from every operator Standing Record.
-    - Until the move, that office holds the Standing Record read-only: it enters no version and gives this body a complete copy with its full audit trail at once.
+    - Until the move, that office holds the Standing Record read-only: it enters no version and gives the Backup Record Custodian a complete copy with its full audit trail at once.
     - A custodian outside the line keeps the Standing Record and, during the gap, enters each version that the Backup Record Authority or a forum authorizes.
-    - If a forum finds that the custodian is inside the line, the Standing Record moves to this body with its full audit trail, as for an office inside the line.
+    - If a forum finds that the custodian is inside the line, the Standing Record moves to the Backup Record Custodian with its full audit trail, as for an office inside the line.
   - **Logging and ending the gap:**
     - Anyone may log a gap, without standing, by notice to a forum, a registrar, or the Backup Record Authority.
-    - This body acts until the Chartered Party lodges a version that names every required seat, the Backup Record Authority or a forum confirms that the named holders pass the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat), the notice and chance to contest in [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders) have run, and the named custodian takes custody by a logged transfer.
+    - It acts until the Chartered Party lodges a version that names every required seat, the Backup Record Authority or a forum confirms that the named holders pass the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat), the notice and chance to contest in [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders) have run, and the named custodian takes custody by a logged transfer.
 - **An excluded custodian with no substitute:** Where the named custodian is excluded for one Standing Record under *Conflicted custodian on a single Standing Record* and the System Charter, Institutional Charter, or Charter Role Map names no substitute holder, it holds that Standing Record and no other.
 - **A custodian that cannot continue:** Where a forum finds that the named custodian is dissolved, captured, or unable to hold records, and no successor is named, it takes the Standing Records that custodian held, with the full audit trail, so custody does not lapse.
 - **No route named:** It is the default custodian where *No self-custody* sends a Standing Record to independent verification and the System Charter or Institutional Charter or backup designation names none. A forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) stays available.
@@ -1479,7 +1509,7 @@ The Backup Record Custodian holds no verification, contest, effect-application, 
 
 - **No verification, contests, or wholesale takeover:**
   - It does not verify or authorize a Standing Record, and it does not hear a contest of a Standing Record it holds.
-    - A contest goes to the contest seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) and **CF-15.420** (*Appeal, secondary review, and exhaustion pathways*), in a forum outside the family that keeps this body, such as the Integrity family, never in a panel of the keeping family.
+    - A contest goes to the contest seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) and **CF-15.420** (*Appeal, secondary review, and exhaustion pathways*), in a forum outside the family that keeps the Backup Record Custodian, such as the Integrity family, never in a panel of the keeping family.
   - It does not take over the Chartered Party's whole store. It takes only the Standing Records named above, and the rest stay where they are, preserved unchanged. It does not take part of a Standing Record: a Standing Record moves whole, with its trail.
   - It does not apply a Chapter Ten (*Standing Assessment*) standing effect, decide a merits question, or measure how good or bad the Standing Record is.
 - **No validity ruling, operational gate, fee, or outside instruction:**
@@ -1511,11 +1541,12 @@ Class-matched clocks and fallback routing keep custody moving when capacity is e
   - **Silence:**
     - If it has not answered by then, the Standing Record goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), which holds it or names a holder that passes the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat), and the subject, a claimant, or a challenger may take it there at once.
     - A forum that holds a Standing Record or names its holder does not hear a contest of that Standing Record. A missed target is recorded and published as the custodian's own failure under **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*).
-  - **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) at once. A continuing shortfall is a capacity-failure matter under **CF-15.415 §6** (*Capacity-Failure Routing*), and **CI-18.210** (*Remedy systems and institutional redress capacity*) holds the funding minimum.
+  - **Surge:** If open requests exceed what it can answer inside the intake targets, it says so on the day it knows, publishes the shortfall, and sends the excess to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) at once:
+    - A continuing shortfall is a capacity-failure matter under **CF-15.415 §6** (*Capacity-Failure Routing*), and **CI-18.210** (*Remedy systems and institutional redress capacity*) holds the funding minimum.
 - **Unavailability, conflict, and capture:**
   - **Unavailable:** If the Backup Record Custodian cannot be reached or is in capacity failure under **CF-15.415 §6** (*Capacity-Failure Routing*), the Standing Record goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
   - **Conflict of its own:** If it has an interest in the Standing Record, it declines the seat, logs the conflict, and routes the Standing Record to a forum.
-  - **Family capture:** If **CF-15.425 §5.8** (*Family-Level Capture Activation*) displaces the family that keeps it, that family does not appoint, staff, fund, or instruct it. The body the continuity record names for activation oversight ([Subcore 16-C §8 Family-Capture Fallback Operation](subcore_16.030_forum_continuity.md#8-family-capture-fallback-operation)) names the keeper until restoration, and the custodian keeps answering.
+  - **Family capture:** If **CF-15.425 §5.8** (*Family-Level Capture Activation*) displaces the family that keeps it, that family does not appoint, staff, fund, or instruct it. The institution the continuity record names for activation oversight ([Subcore 16-C §8 Family-Capture Fallback Operation](subcore_16.030_forum_continuity.md#8-family-capture-fallback-operation)) names the keeper until restoration, and the custodian keeps answering.
 
 <a id="946-safeguards"></a>
 
@@ -1540,11 +1571,11 @@ Hash-verified backup copies, restricted-information controls, and supervision se
 
 - **Second copy:** It records a hash with each version and keeps a second copy of each Standing Record it holds with an independent assurance body under [Subcore 6-A §8 Investigation Roles and Required Separations](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations), so a loss or alteration shows.
 - **Restricted information:** Restricted information in a Standing Record it holds is handled under **CF-15.415 §10** (*Restricted Information Authority*), and access is limited to those the Standing Record's published terms allow.
-- **Concentration:** The same family keeps this body and the Backup Record Authority, so no one sentient may supervise both on a Standing Record, and a contest of a Standing Record either handled goes outside that family.
+- **Concentration:** The same family keeps the Backup Record Custodian and the Backup Record Authority, so no one sentient may supervise both on a Standing Record, and a contest of a Standing Record either handled goes outside that family.
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): every full vignette opens at Question 1, for example [CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a), [CJS-14.105 §7 An Ordinary Year with No Filing and No Sensitive Role](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-7-an-ordinary-year-with-no-filing-and-no-sensitive-role), and [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (every full vignette opens at Question 1, including the Tier A child-neglect, ordinary-year, and watershed-steward negligence examples).
 
 **Previous file:** [subcore_10.010_standing_record_event_types_fields_custody.md](subcore_10.010_standing_record_event_types_fields_custody.md)
 

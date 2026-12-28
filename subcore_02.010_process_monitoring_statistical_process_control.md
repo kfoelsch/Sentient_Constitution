@@ -36,7 +36,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 
 **Institutions' own sections:** each institution this Constitution creates has a *Statistical Process Control* section in its own text that names the processes it watches and any rules it adds:
 
-- **Independent Bodies:** each office subcore from 7-A through 7-AA, under [Chapter Seven §3.6 Monitoring Its Own Work](core_07.000_independent_bodies.md#36-monitoring-its-own-work);
+- **Independent Bodies:** each office subcore from 7-A through 7-AA, under [Subcore 7-AN §3.6 Monitoring Its Own Work](subcore_07.400_independent_body_requirements.md#36-monitoring-its-own-work);
 - **Forums:** [Subcore 16-B §5 Statistical Process Control in Forums](subcore_16.020_stage_targets_outer_bounds.md#5-statistical-process-control-in-forums);
 - **Assemblies:** [Chapter Seventeen §12 Statistical Process Control in Assemblies](core_17.000_assemblies.md#12-statistical-process-control-in-assemblies); and
 - **Enforcement:** [Chapter Eighteen §9 Statistical Process Control in Enforcement](core_18.000_enforcement.md#9-statistical-process-control-in-enforcement), with the special-enforcement and handover rules it names.
@@ -163,13 +163,13 @@ Each assessment is stated, published, and used on these terms:
 
 <br>
 
-*In plain terms: each process is watched at the class its own risk would earn, but never above the class of the body that runs it. A hospital's surgery is watched closely; its parking lot is not.*
+*In plain terms: each process is watched at the class its own risk would earn, but never above the class of the institution that runs it. A hospital's surgery is watched closely; its parking lot is not.*
 
 Each process has a **monitoring class**, set as follows:
 
 - **Process class:** apply the class tests of [Subcore 8-A §§4–5](subcore_08.010_system_classification.md#4-finding-the-system-class), including the risk line, to the process alone, as if it were a System of its own.
 - **Ceiling:** the monitoring class is never higher than the class of the System or Institution that runs the process.
-- **Burden:** a process placed below the class of the body that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
+- **Burden:** a process placed below the class of the institution that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
 
 **Keeping the classification accurate:**
 
@@ -240,7 +240,7 @@ Control charts cannot see events that are too rare to chart. Where §3 (*Measuri
 <a id="55-capacity-of-public-institutions"></a>
 #### 5.5 Capacity of Public Institutions
 
-A public institution's capacity figures under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) decide when lent staff, surge funding, and a handover start. So, whatever the monitoring class of its other processes, every public institution:
+A public institution's capacity figures under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds) decide when lent staff, surge funding, and a handover start. So, whatever the monitoring class of its other processes, every public institution:
 
 - **At least Class B methods:** keeps control charts of its capacity figures under the Class B duties, with its [capacity threshold](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) and lower alert threshold marked on them;
 - **Trend toward the threshold:** treats a sustained trend toward its capacity threshold as a special-cause signal, investigates it under §6 (*Reading the Measures*) before the threshold is reached, and reports it at once to the Public Backup Office; and

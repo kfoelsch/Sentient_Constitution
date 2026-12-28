@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Z**. It was added on 2026-12-26.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Housing Office*); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Housing Office*); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 > **Read with:** [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*); [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 > **Downstream:** adopted implementation text that sets the affordability measure, the help and allocation rules, the action levels for home hazards, and the reporting formats.
 
@@ -23,7 +23,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 
 </details>
@@ -52,7 +52,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
   - closes homes that are too dangerous, and rules with a technical forum on whether homes in a place can last (§7 *Homes That Cannot Stay in Use*); and
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other bodies (§8 *Working with Other Bodies*); and
+  - works with other institutions (§8 *Working with Other Bodies*); and
   - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
 
 **Out of scope:** Apart from the two powers in §7 (*Homes That Cannot Stay in Use*), the office measures, funds, arranges, and advises. It does not:
@@ -94,7 +94,7 @@ Subcore 7-Z is the constitutional owner of **the public watch over housing need,
 
 Without an office like this, four things tend to go wrong:
 
-- **No one owns the shortage:** many bodies touch housing, but none has to say how many homes are missing or see that they get built.
+- **No one owns the shortage:** many institutions touch housing, but none has to say how many homes are missing or see that they get built.
 - **Help comes after the loss:** it usually costs less, and hurts less, to keep a sentient in a home than to find them another.
 - **One household cannot fix a shared problem:** bedbugs treated in one apartment return from the next, and the household pays again each time.
 - **Hidden hazards stay hidden:** radon and stale air have no obvious sign, and a resident may fear that reporting a problem will raise the rent or cost them the home.
@@ -340,7 +340,7 @@ These protections hold however the cost is divided:
 <a id="65-money-kept-ready"></a>
 #### 6.5 Money Kept Ready
 
-The office must be able to pay on the day it is needed. Its reserve under [Chapter Seven §4.2 The Reserve](../core_07.000_independent_bodies.md#42-the-reserve) covers its programs as well as its running costs, on these terms:
+The office must be able to pay on the day it is needed. Its reserve under [Subcore 7-AN §5.2 The Reserve](../subcore_07.400_independent_body_requirements.md#52-the-reserve) covers its programs as well as its running costs, on these terms:
 
 - **What counts:** its full yearly spending includes homes, help, treatment that it advances money for or owes a part of under [§6.4 Who Pays](#64-who-pays), housing it provides for displaced residents, and moves and purchases under [§7 Homes That Cannot Stay in Use](#7-homes-that-cannot-stay-in-use).
 - **Paid back:** what owners and others repay goes back into the reserve until it is at its target.
@@ -468,8 +468,8 @@ These powers protect sentients, and may never be used to clear them out:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Read with: [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) (S7-AN §3.8).
 
 </details>
 
@@ -477,7 +477,7 @@ These powers protect sentients, and may never be used to clear them out:
 
 *In plain terms: one office writes the standards, one inspects, one watches health, and this one funds homes and arranges treatment. None is under another.*
 
-The office works with other bodies under the two subsections below.
+The office works with other institutions under the two subsections below.
 
 <a id="81-standards-safety-and-health"></a>
 #### 8.1 Standards, Safety, and Health
@@ -491,7 +491,7 @@ These four offices help keep homes safe and healthy:
 <a id="82-building-buying-figures-and-emergencies"></a>
 #### 8.2 Building, Buying, Figures, and Emergencies
 
-These bodies help it build, buy, plan, measure, and respond:
+These institutions help it build, buy, plan, measure, and respond:
 
 - **Contracting:** [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) runs its bidding, sets up its standing contracts under [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts), and keeps the record of how well each contractor performed;
 - **Infrastructure and other essentials:** [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) plans public works so that new homes have water, power, and transport, and does not plan new ones for homes where a place is not viable, and [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office) joins a shared plan where a place lacks homes along with food, treatment, or school places;
@@ -505,7 +505,7 @@ These bodies help it build, buy, plan, measure, and respond:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Read with: [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 
 </details>
 
@@ -515,8 +515,8 @@ These bodies help it build, buy, plan, measure, and respond:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -571,7 +571,7 @@ For healthy homes:
 <a id="102-capacity"></a>
 #### 10.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="103-security-incidents"></a>
 #### 10.3 Security Incidents

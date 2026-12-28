@@ -151,7 +151,7 @@ Material weakening includes indirect narrowing through:
 
 <br>
 
-*In plain terms: Substantive Test 1 is the checklist — if a proposal would gut Chapter Two (Values and Principles) constraints, Subcores 3-A to 3-C integrity, Chapter Four Rights Floors, or Chapter Nineteen (Governance and Legitimacy) legitimacy, it fails, including when the damage is done through procedure, evidence rules, or re-tagging rather than a single blunt deletion. The Constitutional Forum decides whether a proposal fails it, in public, with reasons, after everyone has had time to respond. A change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening. Replacing an office or body is not a weakening if the protection it served stays at least as strong.*
+*In plain terms: Substantive Test 1 is the checklist — if a proposal would gut Chapter Two (Values and Principles) constraints, Subcores 3-A to 3-C integrity, Chapter Four Rights Floors, or Chapter Nineteen (Governance and Legitimacy) legitimacy, it fails, including when the damage is done through procedure, evidence rules, or re-tagging rather than a single blunt deletion. The Constitutional Forum decides whether a proposal fails it, in public, with reasons, after everyone has had time to respond. A change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening. Replacing an office or institution is not a weakening if the protection it served stays at least as strong.*
 
 A proposed amendment is invalid if it materially weakens any of the following:
 - Chapter Two (*Values and Principles*) non-negotiable principle constraints
@@ -168,7 +168,7 @@ Invalidity includes indirect narrowing through:
 
 **Who decides.** The **Constitutional Forum** decides whether a proposed amendment fails Substantive Test 1, in a published determination with reasons that is open to independent review, under [Subcore 20-A — §4](subcore_20.010_non_regression_determinations.md#4-who-decides) (*Who Decides*). A proposer's own statement is an input, not the determination.
 
-**Replacing a mechanism.** Replacing a mechanism, office, or body is not a weakening where the protection it served stays at least as strong, under [Subcore 20-A — §5](subcore_20.010_non_regression_determinations.md#5-replacing-a-mechanism) (*Replacing a Mechanism*).
+**Replacing a mechanism.** Replacing a mechanism, office, or institution is not a weakening where the protection it served stays at least as strong, under [Subcore 20-A — §5](subcore_20.010_non_regression_determinations.md#5-replacing-a-mechanism) (*Replacing a Mechanism*).
 
 **Corrections.** A change that narrows a Chapter Four (*Foundational Rights*) protection is not a weakening only where the **Constitutional Forum** finds it to be a correction on the findings in [Subcore 20-A — §6](subcore_20.010_non_regression_determinations.md#6-corrections) (*Corrections*). A proposer's label of a change as a correction is never enough.
 

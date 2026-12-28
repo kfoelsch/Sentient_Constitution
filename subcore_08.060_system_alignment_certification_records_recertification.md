@@ -178,14 +178,17 @@ A **System Certification Record** is bounded, reviewable, scope-bound, time-boun
   - **material-impact profile:** how much the system can affect sentients.
   - **System Version:** which version of the system is being certified.
     - **Dependencies go with the System Version:** the System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance that sentients place on it (its dependency types, recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)). A material change in either can reopen review ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
-    - **Two kinds of versions:** the System Version is the one listed above. The System Certification Record has its own **Record Versions**. Correcting a finished System Certification Record adds a new Record Version of the same System Certification Record. It does not change the System Version, and it does not open a new System Certification Record, because the decision the System Certification Record supports is the same. The Record Version that was relied on stays on file, marked as corrected ([Record Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity)).
+    - **Two kinds of versions:** the System Version is the one listed above, while the System Certification Record has its own **Record Versions**:
+      - Correcting a finished System Certification Record adds a new Record Version of the same System Certification Record; it does not change the System Version and does not open a new System Certification Record, because the decision it supports is the same.
+      - The Record Version that was relied on stays on file, marked as corrected ([Record Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity)).
 - **Who and what:**
   - **operator or steward:** who runs or looks after the system.
   - **scope:** what the certification covers.
   - **data types:** the kinds of data the system handles, and how they are classified and handled.
 - **Span:**
   - **record span:** the time the System Certification Record covers.
-    - It runs from when the System Certification Record is opened (step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)) until the outcome and operating plan are entered and the System Certification Record is complete ([Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) and [Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan)).
+    - It runs from when the System Certification Record is opened (step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)) until the outcome and operating plan are entered and the System Certification Record is complete:
+      - [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) and [Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan).
 
 It also records:
 
@@ -206,7 +209,8 @@ The System Certification Record must also meet [Record Integrity](z_subcore_defi
   - **Who keeps it** ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)): the [Record Seat](z_subcore_definitions/governance_architecture.md#defa-s37-record-seat) opens, enters, amends, preserves, and publishes it.
     - **Others may ask, not change:** the operator, steward, or proponent may submit evidence and ask for a change, but may not enter or change the System Certification Record.
     - **Requests are logged:** each request is logged, whether or not it is acted on.
-  - **Open and completed:** the System Certification Record is open from step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) until the Record Seat enters the outcome under [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) and the operating plan under [Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan) and publishes it. While it is open, each amendment is a new Record Version that shows what changed.
+  - **Open and completed:** the System Certification Record is open from step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) until the Record Seat enters and publishes the outcome and operating plan (while it is open, each amendment is a new Record Version that shows what changed):
+    - [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) and [Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan).
 - **Changes and challenge:**
   - **Changes to a completed System Certification Record:** once the System Certification Record is completed, its existing entries are not changed in place. What follows depends on what happened:
     - **A correction or a later finding:** a new Record Version of the same System Certification Record. It states what changed, who made the change, under what authority, on what verification materials, and at whose request. The Record Version that was relied on stays reachable and is marked as corrected or superseded.
@@ -226,7 +230,9 @@ The System Certification Record must also meet [Record Integrity](z_subcore_defi
 
 Certifying a system is a materially binding act. So the System Certification Record has to meet the rules for a [Materially Binding Act Record](z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record) and for [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and then add to them. It can hold those items itself, or link to them under those rules: each link must show who made it, and its version history must stay intact. It does not need a second, parallel record.
 
-What the System Certification Record must contain is set out in full in [Subcore 8-E §3 Minimum Contents of the System Certification Record](subcore_08.050_system_certification_record_contents.md#3-minimum-contents-of-the-system-certification-record): system identity and scope, classification and whole-system findings, the System Data Types Record, Rights-Floor and domain findings, technical evidence and review findings, supervision, independence, and challenge paths, concerns, cause, and remediation readiness, outcome and reliance limits, and the operating plan. The opening of [§3 System Certification Record](#3-system-certification-record) gives each in overview, and [§3.1.10 Completeness](#3110-completeness) says when a System Certification Record counts as incomplete.
+What the System Certification Record must contain is set out in full in [Subcore 8-E §3 Minimum Contents of the System Certification Record](subcore_08.050_system_certification_record_contents.md#3-minimum-contents-of-the-system-certification-record): system identity and scope, classification and whole-system findings, the System Data Types Record, Rights-Floor and domain findings, technical evidence and review findings, supervision, independence, and challenge paths, concerns, cause, and remediation readiness, outcome and reliance limits, and the operating plan.
+
+The opening of [§3 System Certification Record](#3-system-certification-record) gives each in overview, and [§3.1.10 Completeness](#3110-completeness) says when a System Certification Record counts as incomplete.
 
 <a id="3110-completeness"></a>
 
@@ -234,7 +240,9 @@ What the System Certification Record must contain is set out in full in [Subcore
 
 A System Certification Record is incomplete if it omits the findings of any evaluation that applied:
 
-- [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation), [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation), for every materially impactful system;
+- for every materially impactful system:
+  - [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) and [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation);
+  - [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
 - each [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated) subsection whose locus or principle is implicated; and
 - each [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) domain whose trigger is met.
 
@@ -267,7 +275,7 @@ This section applies [Transparency](z_subcore_definitions/transparency_and_audit
 
 Under transparency, sentients must be able to see what matters in the System Certification Record:
 
-- A System Certification Record must disclose decision-relevant facts, at a level proportionate to system class and material impact under **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, including what [§3 System Certification Record](#3-system-certification-record) requires:
+- A System Certification Record must disclose decision-relevant facts, at a level proportionate to system class and material impact (under **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*)** and **[Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**), including what is required above:
   - **Scope and basis:**
     - scope;
     - assumptions;
@@ -288,7 +296,9 @@ Disclosure limits, clarity, and online publication follow these baseline rules:
 
 - Limits on disclosure justified by safety or security are permitted only where they are consistent with [Epistemic Integrity](z_subcore_definitions/truth_and_publication.md#defo21-epistemic-integrity) and Chapter Two (*Values and Principles*) disclosure constraints;
 - Volume, formatting, or technical obscurity must not stand in for decision-relevant clarity; and
-- The online-publication baseline, the paywall prohibition for [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and the maximum-feasible public-substitute discipline are governed by [Transparency](z_subcore_definitions/transparency_and_audit.md#defo17-transparency) and Public Oversight Baseline Disclosure, and implemented as **Type O** data under **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, read with **CJS-3.110 §4** (*transparency levels and audit-access terms*).
+- The online-publication baseline, the paywall prohibition for [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), and the maximum-feasible public-substitute discipline are governed by [Transparency](z_subcore_definitions/transparency_and_audit.md#defo17-transparency) and Public Oversight Baseline Disclosure:
+  - **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types)** and **[CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**: implemented as **Type O** data;
+  - **CJS-3.110 §4** (*transparency levels and audit-access terms*): transparency levels and audit access.
 
 <a id="323-auditability-and-joint-requirement"></a>
 
@@ -433,7 +443,8 @@ Classification misalignment, overdue reviews, System Charter mismatches, or inst
 
 Any defect in a required evaluation also reopens review to protect ongoing compliance:
 
-- **Evaluation misalignment:** misalignment or a defect reflected on the System Certification Record under any evaluation that applied, from [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations). That includes risk-evaluation or risk-disclosure defects under [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors).
+- **Evaluation misalignment:** misalignment or a defect reflected on the System Certification Record under any evaluation that applied, from [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations):
+  - [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors): includes risk-evaluation or risk-disclosure defects.
 
 **Why reopening matters.** Reopening on misalignment, dependency growth, or credible challenge protects the **Continuity** aim under [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). This matters where shared systems gate the durable supply of survival essentials, educational access, capability-building pathways, trustworthy reliance, or safety. An out-of-date certification must not substitute for current Rights-Floor compliance.
 
@@ -668,7 +679,9 @@ A System Certification Record must name the four challenge paths below, so anyon
   Internal operator review, vendor attestation, or technical sign-off is not this path.
 - **Component forum path** — for a challenge to one finding in the System Certification Record. It goes to the Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum family that has authority over that finding.
 - **Lead-integrity path** — for a challenge to how the lead forum ran the process, such as capture, hidden information, reviewing its own work, or calling certification finished too soon. It goes through Integrity routing, with a backup forum so the lead forum does not judge itself.
-- **Escalation path** — for a dispute that needs to move to a different forum or a higher one under Chapter Fifteen (*Standards, Routing, and Forum Cases*). That means transfer, sending a question to another forum for ruling, backup routing, or escalation from one forum family to another. It applies when the main stakes belong elsewhere, constitutional validity is in question, a structural fix is needed, two forum families are deadlocked, or a forum would otherwise be judging itself.
+- **Escalation path** — for a dispute that needs to move to a different forum or a higher one under Chapter Fifteen (*Standards, Routing, and Forum Cases*):
+  - That means transfer, sending a question to another forum for ruling, backup routing, or escalation from one forum family to another.
+  - It applies when the main stakes belong elsewhere, constitutional validity is in question, a structural fix is needed, two forum families are deadlocked, or a forum would otherwise be judging itself.
 
 Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration. Unfinished use of the published record challenge path must not stall those forum paths or use up [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
 
@@ -754,7 +767,9 @@ Standing input needs facts that support an adverse classification and attributio
 
 A System Certification Record may feed Chapter Ten (*Standing Assessment*) standing only when it is bounded, traceable, contestable, and verified under all of these:
 
-- the system class evaluation ([Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)), which settles what system class the system is in, the whole-system evaluation ([Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation)), and the data types and handling evaluation ([Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation)), which settles what data it handles and how;
+- the baseline evaluations:
+  - [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) (which settles what system class the system is in) and [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation);
+  - [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (which settles what data it handles and how);
 - every evaluation in [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated) and [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) that applies to this system, meaning each one whose trigger is met;
 - the System Certification Record's own transparency and auditability rules ([§3.2 Transparency and Auditability of the System Certification Record](#32-transparency-and-auditability-of-the-system-certification-record)) and the forum review rules ([Subcore 8-D §3 Forum Process](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#3-forum-process)); and
 - Subcores 3-A to 3-C, and whichever Chapter Fifteen (*Standards, Routing, and Forum Cases*) process applies.

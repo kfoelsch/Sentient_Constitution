@@ -99,7 +99,7 @@ Without shared rules, a governing authority may do too little and leave sentient
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); [Article IV-A](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*).
-- Read with: [Chapter Seven §7.3 The Offices](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Read with: [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
 
@@ -117,7 +117,7 @@ Each essential has one **responsible office**:
 - **Homes:** [Subcore 7-Z Public Housing Office](z_subcore_offices/subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) answers for them; and
 - **Medicines and prevention:** [Subcore 7-Y Public Health Office](z_subcore_offices/subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) answers for them.
 
-The offices agree in public who leads where one shortage touches several essentials, such as a clinic that cannot find staff because there are no homes nearby. An adopter without territory applies this Subcore to the essentials its members rely on it to provide, and may share an office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies).
+The offices agree in public who leads where one shortage touches several essentials, such as a clinic that cannot find staff because there are no homes nearby. An adopter without territory applies this Subcore to the essentials its members rely on it to provide, and may share an office under [Subcore 7-AN §3.8 Scaling and Shared Bodies](subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies).
 
 <a id="4-five-measures"></a>
 ### 4. Five Measures
@@ -176,9 +176,9 @@ The measures are taken on these terms:
 The **supply ladder** has six steps:
 
 1. **Leave it to the market:** where all five answers are yes, the office only watches. <!-- structure-density: keep -->
-2. **Clear the way:** where something blocks supply, the office asks the body that can remove it to act:
+2. **Clear the way:** where something blocks supply, the office asks the institution that can remove it to act:
    - a dominant firm goes to [Subcore 7-AD Public Market Integrity Office](z_subcore_offices/subcore_07.300_public_market_integrity_office.md#subcore-7-ad-public-market-integrity-office);
-   - a slow or needless permit or license goes to the body that requires it, which answers in public; and
+   - a slow or needless permit or license goes to the institution that requires it, which answers in public; and
    - a missing road, pipe, or line goes to [Subcore 7-P Public Infrastructure Office](z_subcore_offices/subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 3. **Help sentients pay:** where supply is there but the price is out of reach, [Subcore 7-AF Public Support and Care Office](z_subcore_offices/subcore_07.320_public_support_and_care_office.md#subcore-7-af-public-support-and-care-office) adds to what sentients have to spend. Where supply is short as well, step 4 is taken at the same time, so that the money does not simply raise the price.
 4. **Pay for more supply:** the office publishes the work on the needed-work list of section 7, and buys ahead through open standing contracts under [Subcore 7-R §4.1 Standing Contracts](z_subcore_offices/subcore_07.180_public_contracting_office.md#41-standing-contracts), with at least two suppliers wherever enough qualify.
@@ -261,7 +261,7 @@ Each responsible office keeps a public **needed-work list** for its essentials:
 The list is kept honest on these terms:
 
 - **From shortages, not favors:** an entry rests on the five measures or an early warning. Anyone may propose an entry, and the office answers in public.
-- **Separate hands:** the office that lists the work does not verify the result. [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), or an independent body it accepts, does. Standard measures under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures) are set and verified by separate bodies in the same way.
+- **Separate hands:** the office that lists the work does not verify the result. [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), or an independent body it accepts, does. Standard measures under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures) are set and verified by separate institutions in the same way.
 - **Measures retired:** a measure that stops tracking real supply is changed or dropped, as [Proxy Divergence](z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) requires.
 - **Taken down when done:** an entry comes off the list when the need is met. Contracts and awards already made are honored.
 
@@ -283,8 +283,8 @@ The list invites, and never compels:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
-- Read with: [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability) (7.000 §6).
+- Upstream: [Subcore 7-AN §7.4 Audit and Challenge](subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
+- Read with: [Subcore 7-AN §7 Information, Openness, and Accountability](subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability) (S7-AN §7).
 
 </details>
 

@@ -440,7 +440,7 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:**
-      - A [Gated Pathway](standing.md#defa35-gated-pathway) by which a sentient seeks to shape a decision made by a body, office-holder, or system that decides, reviews, audits, procures, selects, or supports a decision, other than by open advocacy on that matter's open Forum Case Record.
+      - A [Gated Pathway](standing.md#defa35-gated-pathway) by which a sentient seeks to shape a decision made by an institution, office-holder, or system that decides, reviews, audits, procures, selects, or supports a decision, other than by open advocacy on that matter's open Forum Case Record.
       - It has five kinds of route:
         - **Contact:** influence contact under [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
         - **Access:** private channels, briefings, advisory or liaison seats, insider information, introductions, and brokered meetings.
@@ -452,7 +452,7 @@ See **Anti-Segmentation Principle**.
     - **Rule:** Apply the listed route rules to efforts to shape covered decisions.
     - **Not a defense:** Ordinary contact alone does not establish a gated influence route.
   - **Out of scope:**
-    - open advocacy, petition, public comment, testimony, defense, whistleblowing, and filings on an open Forum Case Record, and the access of an affected sentient to any body that must hear them;
+    - open advocacy, petition, public comment, testimony, defense, whistleblowing, and filings on an open Forum Case Record, and the access of an affected sentient to any institution that must hear them;
     - transparent, lawful, constitutionally aligned exchanges of value that [Subcore 14-A §5.1 Bribery and Improper Benefit Exchange](../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) excludes from bribery; and
     - the conduct rules in [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Subcore 14-A §5.1 Bribery and Improper Benefit Exchange](../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange), which say what is wrongful. This entry names only what a lock can close.
 <a id="influence-pathway-a"></a>
@@ -460,7 +460,7 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether a lock on an influence pathway closed the routes it names and left open advocacy available.
 
     **Primary assessment:** Evaluate whether:
-    1. the lock names its form and the bodies, office-holders, or systems it covers;
+    1. the lock names its form and the institutions, office-holders, or systems it covers;
     2. routes through intermediaries, affiliates, shells, successors, and systems were closed along with the sentient's own; and
     3. open advocacy, petition, public comment, testimony, defense, and whistleblowing stayed available.
 <a id="influence-pathway-c"></a>
@@ -499,7 +499,7 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:** Apply the attachment and evidence requirements for special locks. Name the verified institution or enterprise used, the subject's role, the authority pathway, the risk of recurrence, the corrective conditions, and the independent review route. Assess restoration only under Chapter Seventeen §4.5 Special locks.
 - **What must hold**
-  - **Primary failure:** It is non-compliant to attach the lock without a verified violation finding, extend it beyond the named authority pathway, use it as a gate on forming or operating a body (other than forming a successor), or lift or narrow it without the independent restoration finding and reasons Chapter Fifteen (*Standards, Routing, and Forum Cases*) requires.
+  - **Primary failure:** It is non-compliant to attach the lock without a verified violation finding, extend it beyond the named authority pathway, use it as a gate on forming or operating an institution (other than forming a successor), or lift or narrow it without the independent restoration finding and reasons Chapter Fifteen (*Standards, Routing, and Forum Cases*) requires.
 
 ---
 
@@ -706,7 +706,9 @@ See **Anti-Segmentation Principle**.
     - use **opaque** or **undisclosed standing** criteria;
     - use unverified allegations, provisional labels, or forum-phase material as adverse standing inputs;
     - use records that merge distinct subjects, scopes, record spans, or review statuses, or that place both axes in one Standing Record;
-    - use **netting**, **averaging**, offsetting, or substitution that displaces **Subcore 10-F §4** (*Automatic Integration, Review, and Continuity*) or **Chapter Eleven §3** (*Contribution Consequences*) through **Chapter Thirteen §3** (*Final Standing Effect*) or verified-input rules;
+    - use **netting**, **averaging**, offsetting, or substitution that displaces verified-input rules or:
+      - **Subcore 10-F §4** (*Automatic Integration, Review, and Continuity*);
+      - **Chapter Eleven §3** (*Contribution Consequences*) through **Chapter Thirteen §3** (*Final Standing Effect*);
     - use positive recognition or contribution credit to erase unresolved violations;
     - impose a restrictive **standing effect** broader, less reviewable, or less time-bounded than Article **XXIX** allows; or
     - apply a standing effect that suspends, waives, extinguishes, or reduces Rights-Floor minimums where Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) and Article **XXIX** forbid it, including:
@@ -837,7 +839,8 @@ See **Anti-Segmentation Principle**.
       - A bounded, **axis-pure** record that applies Subcore 10-D measurements to a defined subject, functional scope, record span, review status, and decision context. The **record span** is the stretch of time the Standing Record covers, stated on the Standing Record. It is not a deadline and does not start or stop any window.
       - Each Standing Record measures verified behavior or findings on the Contribution Axis or the Violation Axis, never both.
       - A **contribution Standing Record** measures verified [contribution nature](standing.md#defa34-contribution-nature); a **violation Standing Record** measures verified [violation nature](standing.md#defa317-violation-nature).
-      - Whichever axis it measures, a Standing Record about a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**. A Standing Record about a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**. A Standing Record with neither subject follows the general rules. The two kinds face different conflicts of interest, so their custody rules differ (Subcore 10-B §7 (*Record Custody and Opening Authority*), *Two kinds of Standing Record by subject*).
+      - Whichever axis it measures, a Standing Record about a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**, while a Standing Record about a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**:
+        - A Standing Record with neither subject follows the general rules; the two kinds face different conflicts of interest, so their custody rules differ (Subcore 10-B §7 (*Record Custody and Opening Authority*), *Two kinds of Standing Record by subject*).
       - [Subcore 10-B §6.2 Related Standing Record Cross-References](../subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) requires related Standing Records to cross-reference each other when they share a subject, overlapping record span, bounded event, pattern, or decision context.
       - The subject may be a sentient, institution, system, assessment, event, role, collective, actor-specific record, or another constitutionally relevant unit — but distinct units and contexts must remain separately traceable.
       - The Standing Record supplies source material for later [Standing Effect](standing.md#defa310-standing-effect) analysis; Subcore 10-F applies that separate consequence layer from the linked Standing Record set.

@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **545** of **1008** headings carry a gloss (54%).
+Coverage: **531** of **965** headings carry a gloss (55%).
 
 ## Contents
 
@@ -28,7 +28,7 @@ Coverage: **545** of **1008** headings carry a gloss (54%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/68 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/25 glossed)
-- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (22/61 glossed)
+- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (8/18 glossed)
 - [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](#chapter-eight-system-alignment-certification) — `core_08.000_system_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
@@ -934,7 +934,7 @@ every step this Constitution asks anyone to take has a clock. If the rule that a
 
 ##### 15.7 Missed Windows Escalate
 
-a missed deadline never settles anything by itself. When a body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing. A sentient waiting for a go-ahead waits through that first escalation; if the backup misses too, the sentient may go ahead, the matter escalates again, and those who failed twice answer more heavily.
+a missed deadline never settles anything by itself. When a responsible body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing. A sentient waiting for a go-ahead waits through that first escalation; if the backup misses too, the sentient may go ahead, the matter escalates again, and those who failed twice answer more heavily.
 
 [Source](../../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)
 
@@ -1950,7 +1950,7 @@ Source file: [`core_04.020_rights_part_c.md`](../../core_04.020_rights_part_c.md
 
 #### 1. Purpose, Role, and Scope
 
-sentients may believe, speak, stay silent, and gather freely. They may work together, build institutions, and have a say in the systems that affect them. The bodies that decide for others are kept from being captured from within, or steered by hidden, bought, or faked influence. These are **Articles XI through XVI** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake).
+sentients may believe, speak, stay silent, and gather freely. They may work together, build institutions, and have a say in the systems that affect them. The covered bodies that decide for others are kept from being captured from within, or steered by hidden, bought, or faked influence. These are **Articles XI through XVI** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](../../core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](../../core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](../../core_00.000_preamble.md#material-stake).
 
 [Source](../../core_04.020_rights_part_c.md#1-purpose-role-and-scope)
 
@@ -2070,19 +2070,19 @@ roles must carry real responsibility, not just titles — and anyone facing a ma
 
 #### Article XV: Non-Capture and Integrity of Office
 
-**Article XV** (*Non-Capture and Integrity of Office*) keeps the bodies that decide for others from being taken over or steered from within. They are built so no group can quietly control them; their members disclose their ties and step aside when those ties would sway them; no one games vacancies, rotation, or recusal; members are removed only for real cause, never as a pretext; and every officeholder, enforcer, and steward who answers to others swears or affirms an oath to uphold this Constitution and do the job faithfully, which is a promise about conduct, not belief, and is owed to no leader or faction. Pressure from outside, such as lobbying, gifts, and money, is the subject of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
+**Article XV** (*Non-Capture and Integrity of Office*) keeps the covered bodies that decide for others from being taken over or steered from within. They are built so no group can quietly control them; their members disclose their ties and step aside when those ties would sway them; no one games vacancies, rotation, or recusal; members are removed only for real cause, never as a pretext; and every officeholder, enforcer, and steward who answers to others swears or affirms an oath to uphold this Constitution and do the job faithfully, which is a promise about conduct, not belief, and is owed to no leader or faction. Pressure from outside, such as lobbying, gifts, and money, is the subject of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
 
 [Source](../../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office)
 
 ##### Article XV-A: Non-Capture Structure
 
-every body that makes decisions for others must be built so no single group can quietly take it over. Key duties stay in separate hands, membership rules are open, and members disclose conflicts and step aside when compromised. No body is the only judge of whether its own member should have stepped aside.
+every public or private body that makes decisions for others must be built so no single group can quietly take it over. Key duties stay in separate hands, membership rules are open, and members disclose conflicts and step aside when compromised. No covered body is the only judge of whether its own member should have stepped aside.
 
 [Source](../../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure)
 
 ##### Article XV-B: Procedural Integrity and External Review
 
-nobody may rig vacancies, rotations, or recusals to stall a body or control it quietly, and outsiders check every covered body regularly.
+nobody may rig vacancies, rotations, or recusals to stall a covered body or control it quietly, and outsiders check every covered body regularly.
 
 [Source](../../core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review)
 
@@ -2100,7 +2100,7 @@ everyone who takes a public office, and everyone who holds enforcement power, fi
 
 #### Article XVI: Influence and Anti-Corruption Safeguards
 
-**Article XVI** (*Influence and Anti-Corruption Safeguards*) guards the bodies that decide for others against pressure from outside. Interested parties approach them only in the open; their members turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and wait out a cooling-off period before taking a role from a party they ruled on; no one uses money to steer what they decide; and no one fakes the public's voice.
+**Article XVI** (*Influence and Anti-Corruption Safeguards*) guards the covered bodies that decide for others against pressure from outside. Interested parties approach them only in the open; their members turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and wait out a cooling-off period before taking a role from a party they ruled on; no one uses money to steer what they decide; and no one fakes the public's voice.
 
 [Source](../../core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards)
 
@@ -2118,13 +2118,13 @@ members step aside when a fair-minded observer would doubt their impartiality, e
 
 ##### Article XVI-C: Funding Integrity
 
-money can keep a deciding body running. It must never decide what the body decides.
+money can keep a deciding body running. It must never decide what that deciding body decides.
 
 [Source](../../core_04.020_rights_part_c.md#article-xvi-c-funding-integrity)
 
 ##### Article XVI-D: Authentic Voices and System-Mediated Influence
 
-a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and where a body uses a system, such as an AI tool, to sort or summarize what it receives, a submission must speak to the sentients who decide, not trick the tool. Instructions hidden in a document, planted data, or text built to game a ranking count as influence contact, and the body treats everything it receives as evidence, never as instructions to its tools.
+a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and where a covered body uses a system, such as an AI tool, to sort or summarize what it receives, a submission must speak to the sentients who decide, not trick the tool. Instructions hidden in a document, planted data, or text built to game a ranking count as influence contact, and the covered body treats everything it receives as evidence, never as instructions to its tools.
 
 [Source](../../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence)
 
@@ -2686,19 +2686,19 @@ Constitutional Forums rule on constitutional questions, not on everything. They 
 
 ##### Article XXXI-B: Challenge Rights and Independent Review
 
-if a ruling affects you, you can ask a different body to look at it again — not the panel that made it. That reviewer can fix, pause, or undo the ruling if the Forum Case Record shows a serious mistake, capture, or a Rights-Floor violation.
+if a ruling affects you, you can ask a separate review body to look at it again — not the panel that made it. That reviewer can fix, pause, or undo the ruling if the Forum Case Record shows a serious mistake, capture, or a Rights-Floor violation.
 
 [Source](../../core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review)
 
 ##### Article XXXI-C: Constitutional Forum Independence and External Review
 
-the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.
+the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the forums that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.
 
 [Source](../../core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review)
 
 ##### Article XXXI-D: Removal for Cause and Non-Entrenchment
 
-**Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-C** (*Removal for Cause and Revalidation*)](../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation). For the bodies that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.
+**Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-C** (*Removal for Cause and Revalidation*)](../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation). For the forums that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.
 
 [Source](../../core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment)
 
@@ -2710,7 +2710,7 @@ the general rules against capture in Articles XV-A to XV-C apply to every decisi
 
 ##### Article XXXII-A: Non-Entrenchment and Revisability
 
-governance must earn its continued authority through regular review — and must be reviewed faster when capture, exclusion, or failure is showing up. Anyone affected can ask for that faster review, and the body being reviewed does not decide it.
+governance must earn its continued authority through regular review — and must be reviewed faster when capture, exclusion, or failure is showing up. Anyone affected can ask for that faster review, and the institution being reviewed does not decide it.
 
 [Source](../../core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability)
 
@@ -3330,11 +3330,11 @@ later chapters tell each process what to evaluate, record, decide, and remedy. T
 
 ## CHAPTER SEVEN: INDEPENDENT BODIES
 
-Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 22/61 headings glossed
+Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 8/18 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
-this chapter sets the rules that keep certain public bodies free from pressure, and lists the bodies the Constitution creates, with what each one promises sentients.
+this chapter says what keeps certain public bodies free from pressure, and lists the independent bodies the Constitution creates, with what each one promises sentients.
 
 [Source](../../core_07.000_independent_bodies.md#1-purpose-role-and-scope)
 
@@ -3346,351 +3346,93 @@ some public jobs (keeping money sound, publishing honest findings, supervising b
 
 #### 3. What Makes a Body Independent
 
-some bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. This section, §4 *Protected Funding*, §5 *Emergency Capacity and Surge*, and §6 *Information, Openness, and Accountability* set, once for all of them, the protections that make that true: funding with a reserve that a budget fight cannot cut off, members drawn by lot from those who pass a published test, the power to demand the information their job needs, no shared decision-makers or money with one another, privacy for the personal data they see, open decisions and public correction of mistakes, outside audit and challenge, and no one who may give them orders, even in an emergency. A chapter that creates such a body cites this section and adds only what is special to that body.
+some independent bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. The Constitution names each one, and every one of them must then keep the same protections. A chapter that creates an independent body cites this section and adds only what is special to it.
 
 [Source](../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)
 
-##### 3.1 Naming a Body
+#### 4. Appointment by Sortition
 
-a body counts as independent when the Constitution names it as one, and it must then meet every requirement below.
+this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.
 
-[Source](../../core_07.000_independent_bodies.md#31-naming-a-body)
+[Source](../../core_07.000_independent_bodies.md#4-appointment-by-sortition)
 
-##### 3.2 Independence from Control
+#### 5. Protected Funding
 
-no one outside the body can direct it, and punishing it for an unwelcome result counts as interference.
+whoever pays an independent body could steer it, so its funding is set by a published formula, backed by a reserve, and never cut to punish it.
 
-[Source](../../core_07.000_independent_bodies.md#32-independence-from-control)
+[Source](../../core_07.000_independent_bodies.md#5-protected-funding)
 
-##### 3.3 Appointment by Sortition
+#### 6. Emergency Capacity and Surge
 
-members are drawn by lot from everyone who passes a published competency test, so no one who wants to steer the body can choose who sits on it.
+every independent body says in public how much work it can carry, and gets help by rule when it passes that limit.
 
-[Source](../../core_07.000_independent_bodies.md#33-appointment-by-sortition)
+[Source](../../core_07.000_independent_bodies.md#6-emergency-capacity-and-surge)
 
-###### 3.3.1 Entering the Pool
+#### 7. Information, Openness, and Accountability
 
-*(no plain-terms gloss in source)*
+an independent body sorts its data by type, so that public records stay open and personal data stays protected. It can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.
 
-[Source](../../core_07.000_independent_bodies.md#331-entering-the-pool)
+[Source](../../core_07.000_independent_bodies.md#7-information-openness-and-accountability)
 
-###### 3.3.2 Running the Draw
+#### 8. The Bodies This Constitution Creates
 
-*(no plain-terms gloss in source)*
+this is the map of the Independent Bodies every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which others it works with most closely.
 
-[Source](../../core_07.000_independent_bodies.md#332-running-the-draw)
+[Source](../../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates)
 
-###### 3.3.3 Once Drawn
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#333-once-drawn)
-
-##### 3.4 Removal, Seats, and Dual Roles
-
-members cannot be removed for their decisions, and they may not hold another public role at the same time.
-
-[Source](../../core_07.000_independent_bodies.md#34-removal-seats-and-dual-roles)
-
-##### 3.5 Equal and Separate Bodies
-
-independent bodies work together as equals. None is above another or gives it orders. They share no decision-makers or money, and none passes another personal data gathered for statistics, though each may use what the others publish.
-
-[Source](../../core_07.000_independent_bodies.md#35-equal-and-separate-bodies)
-
-##### 3.6 Monitoring Its Own Work
-
-each body tracks its own work processes with the statistical methods of Subcore 2-A, names in its governing text which processes it tracks (always including how much work it can carry), and has the Public Audit Office confirm that it does so; the Public Audit Office's own tracking is confirmed by an auditor independent of it.
-
-[Source](../../core_07.000_independent_bodies.md#36-monitoring-its-own-work)
-
-##### 3.7 Forum Families
-
-where the body is a forum family that judges cases, its rulings are reviewed on appeal rather than by challenge, each case panel is formed from its drawn members and never chosen by a party, each ruling is published with its reasons and every panel member's vote, the body does not discuss a pending case or defend a ruling beyond its published reasons, and a challenge or appeal about an Integrity Forum's own act goes to an independent backup forum.
-
-[Source](../../core_07.000_independent_bodies.md#37-forum-families)
-
-##### 3.8 Scaling and Shared Bodies
-
-a small community may share or borrow such a body, but none of these protections shrink when it does.
-
-[Source](../../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies)
-
-###### 3.8.1 Sharing and Borrowing
+##### 8.1 How the Bodies Connect
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#381-sharing-and-borrowing)
+[Source](../../core_07.000_independent_bodies.md#81-how-the-bodies-connect)
 
-###### 3.8.2 Seats and Appointment
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#382-seats-and-appointment)
-
-###### 3.8.3 Protections in Full
+##### 8.2 The Forum Families
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#383-protections-in-full)
+[Source](../../core_07.000_independent_bodies.md#82-the-forum-families)
 
-#### 4. Protected Funding
-
-whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least one cycle's spending and is built up to three by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.
-
-[Source](../../core_07.000_independent_bodies.md#4-protected-funding)
-
-##### 4.1 Setting the Floor
+##### 8.3 The Offices
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#41-setting-the-floor)
+[Source](../../core_07.000_independent_bodies.md#83-the-offices)
 
-##### 4.2 The Reserve
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#42-the-reserve)
-
-###### 4.2.1 How Much
+###### 8.3.1 Services to Sentients
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#421-how-much)
+[Source](../../core_07.000_independent_bodies.md#831-services-to-sentients)
 
-###### 4.2.2 Building and Restoring the Reserve
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#422-building-and-restoring-the-reserve)
-
-###### 4.2.3 Keeping the Reserve Safe
+###### 8.3.2 Information Services
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#423-keeping-the-reserve-safe)
+[Source](../../core_07.000_independent_bodies.md#832-information-services)
 
-###### 4.2.4 What the Reserve May Pay For
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#424-what-the-reserve-may-pay-for)
-
-###### 4.2.5 Misuse and Withheld Contributions
+###### 8.3.3 Governance and Oversight
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#425-misuse-and-withheld-contributions)
+[Source](../../core_07.000_independent_bodies.md#833-governance-and-oversight)
 
-##### 4.3 Shortfalls
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#43-shortfalls)
-
-#### 5. Emergency Capacity and Surge
-
-every body publishes how much work it can carry. When an emergency or a sudden rise in work passes that limit, it adds capacity at once, paid first from its reserve down to its minimum and then by whoever funds it; the surge ends when the figures fall, and a surge that lasts raises the body's permanent capacity.
-
-[Source](../../core_07.000_independent_bodies.md#5-emergency-capacity-and-surge)
-
-##### 5.1 Capacity Figures and Thresholds
-
-every body says in public how much work it can carry, measured the same way each time, so that lent staff, surge money, or a handover start by rule when it is overwhelmed, not when someone decides it is.
-
-[Source](../../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds)
-
-###### 5.1.1 What It Publishes
+###### 8.3.4 Finance
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#511-what-it-publishes)
+[Source](../../core_07.000_independent_bodies.md#834-finance)
 
-###### 5.1.2 How Thresholds Are Set
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#512-how-thresholds-are-set)
-
-###### 5.1.3 What They Start
+###### 8.3.5 Technical
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#513-what-they-start)
+[Source](../../core_07.000_independent_bodies.md#835-technical)
 
-##### 5.2 Starting and Ending a Surge
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#52-starting-and-ending-a-surge)
-
-##### 5.3 Paying for a Surge
+###### 8.3.6 Infrastructure and Ecology
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#53-paying-for-a-surge)
-
-##### 5.4 Staffing a Surge
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#54-staffing-a-surge)
-
-##### 5.5 Persistent Surge
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#55-persistent-surge)
-
-#### 6. Information, Openness, and Accountability
-
-an Independent Body protects the personal data it sees, can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.
-
-[Source](../../core_07.000_independent_bodies.md#6-information-openness-and-accountability)
-
-##### 6.1 Information Handling and Privacy
-
-the body publishes patterns about groups, never details about individuals, and never turns data against those who gave it.
-
-[Source](../../core_07.000_independent_bodies.md#61-information-handling-and-privacy)
-
-###### 6.1.1 Collecting and Passing On
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#611-collecting-and-passing-on)
-
-###### 6.1.2 Publishing
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#612-publishing)
-
-###### 6.1.3 One-Way Statistics
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#613-one-way-statistics)
-
-##### 6.2 Access to Information
-
-the body can demand the information its job needs from those it checks, and a refusal is published.
-
-[Source](../../core_07.000_independent_bodies.md#62-access-to-information)
-
-###### 6.2.1 Feeds, Requests, and Response Times
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#621-feeds-requests-and-response-times)
-
-###### 6.2.2 Refusal and Delay
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#622-refusal-and-delay)
-
-##### 6.3 Open Work and Corrections
-
-the body publishes the basis for its work, corrects mistakes in public with the earlier version left visible, and shows each year how its past work held up.
-
-[Source](../../core_07.000_independent_bodies.md#63-open-work-and-corrections)
-
-##### 6.4 Audit and Challenge
-
-outside auditors check the body's books and work, and anyone it harms can challenge it before a forum that is not itself affected.
-
-[Source](../../core_07.000_independent_bodies.md#64-audit-and-challenge)
-
-###### 6.4.1 Audits
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#641-audits)
-
-###### 6.4.2 Challenges
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#642-challenges)
-
-###### 6.4.3 Outcome of a Challenge
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#643-outcome-of-a-challenge)
-
-##### 6.5 Open Decisions
-
-the body decides in the open, with votes, minutes, and later transcripts published.
-
-[Source](../../core_07.000_independent_bodies.md#65-open-decisions)
-
-##### 6.6 Market-Moving Information, Gifts, and Conflicts
-
-no one in the body may profit from what it knows before the public does, or accept favors that could bend its work.
-
-[Source](../../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts)
-
-#### 7. The Bodies This Constitution Creates
-
-this is the map of the Independent Bodies every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which other bodies it works with most closely.
-
-[Source](../../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)
-
-##### 7.1 How the Bodies Connect
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#71-how-the-bodies-connect)
-
-##### 7.2 The Forum Families
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#72-the-forum-families)
-
-##### 7.3 The Offices
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#73-the-offices)
-
-###### 7.3.1 Services to Sentients
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#731-services-to-sentients)
-
-###### 7.3.2 Information Services
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#732-information-services)
-
-###### 7.3.3 Governance and Oversight
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#733-governance-and-oversight)
-
-###### 7.3.4 Finance
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#734-finance)
-
-###### 7.3.5 Technical
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#735-technical)
-
-###### 7.3.6 Infrastructure and Ecology
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#736-infrastructure-and-ecology)
+[Source](../../core_07.000_independent_bodies.md#836-infrastructure-and-ecology)
 
 ## CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION
 
@@ -4116,7 +3858,7 @@ detention and other liberty restrictions are not locks. They need full process p
 
 ###### 4.4.6 Influence-Pathway Locks
 
-an influence-pathway lock closes the routes used to shape a decision, either to on-record contact only or, where that is not enough, to no contact with the bodies it names. It never reaches open advocacy.
+an influence-pathway lock closes the routes used to shape a decision, either to on-record contact only or, where that is not enough, to no contact with the institutions it names. It never reaches open advocacy.
 
 [Source](../../core_12.000_violation_consequences.md#446-influence-pathway-locks)
 
@@ -4164,7 +3906,7 @@ a sentient who knowingly lied on a material point under oath or attestation can 
 
 ###### 4.5.5 Anti-Constitutional Trust Lock
 
-after a final anti-constitutional misconduct designation, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.
+after a final anti-constitutional misconduct designation, or a verified violation finding that a sentient knowingly tampered with a public draw, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.
 
 [Source](../../core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)
 
@@ -4918,7 +4660,7 @@ emergencies can justify temporary measures, but they must have a real clock, rea
 
 #### 7. Escalation Chain, Capacity, and Emergency Succession
 
-when a body misses its window, the matter moves along a chain of backups, published in advance, until someone rules. It skips any backup that is already overloaded and goes to the next one that can take it. If none can, an emergency is declared, and an emergency panel gives preliminary rulings until ordinary capacity returns and the matter is finally decided. The emergency is graded by the most urgent tier whose windows were missed, and the panel can act only up to that tier. The emergency also releases reserve funds, trains new reserve seat holders, and allows faster promotion of those who show the competence. Every deciding seat has a named line of successors, so someone can always rule.
+when a responsible body misses its window, the matter moves along a chain of backups, published in advance, until someone rules. It skips any backup that is already overloaded and goes to the next one that can take it. If none can, an emergency is declared, and an emergency panel gives preliminary rulings until ordinary capacity returns and the matter is finally decided. The emergency is graded by the most urgent tier whose windows were missed, and the panel can act only up to that tier. The emergency also releases reserve funds, trains new reserve seat holders, and allows faster promotion of those who show the competence. Every deciding seat has a named line of successors, so someone can always rule.
 
 [Source](../../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)
 
@@ -5328,7 +5070,7 @@ freezing or seizing money or property, anything that could turn violent, domesti
 
 #### 9. Statistical Process Control in Enforcement
 
-every body that carries out binding orders tracks over time how quickly and how safely it does so. Special enforcement adds rules of its own.
+every enforcement body that carries out binding orders tracks over time how quickly and how safely it does so. Special enforcement adds rules of its own.
 
 [Source](../../core_18.000_enforcement.md#9-statistical-process-control-in-enforcement)
 
@@ -5548,7 +5290,7 @@ power must sit with **stewards** and **officers** who can actually do the job �
 
 #### 8. Continuity of Public Functions and Handover
 
-a public function never stops because the body that holds it cannot do its work. Each public institution says in advance who takes its work if it fails, the work moves there on its own without anyone having to order it, the case files and the sentients waiting move with the work and lose nothing, the institution whose work it is pays, and the work comes back once the cause has ended. A forum steps in only to settle disputes, and an Integrity Forum only when handovers become chronic. This holds for every public institution, between adopters as well as inside one.
+a public function never stops because the institution that holds it cannot do its work. Each public institution says in advance who takes its work if it fails, the work moves there on its own without anyone having to order it, the case files and the sentients waiting move with the work and lose nothing, the institution whose work it is pays, and the work comes back once the cause has ended. A forum steps in only to settle disputes, and an Integrity Forum only when handovers become chronic. This holds for every public institution, between adopters as well as inside one.
 
 [Source](../../core_19.000_governance.md#8-continuity-of-public-functions-and-handover)
 
@@ -5618,7 +5360,7 @@ weakening **Safety (Constitutional Constraint)**, **Truth (Constitutional Constr
 
 #### 4. Substantive Test 1 — Substantive Non-Regression Validity
 
-Substantive Test 1 is the checklist — if a proposal would gut Chapter Two (Values and Principles) constraints, Subcores 3-A to 3-C integrity, Chapter Four Rights Floors, or Chapter Nineteen (Governance and Legitimacy) legitimacy, it fails, including when the damage is done through procedure, evidence rules, or re-tagging rather than a single blunt deletion. The Constitutional Forum decides whether a proposal fails it, in public, with reasons, after everyone has had time to respond. A change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening. Replacing an office or body is not a weakening if the protection it served stays at least as strong.
+Substantive Test 1 is the checklist — if a proposal would gut Chapter Two (Values and Principles) constraints, Subcores 3-A to 3-C integrity, Chapter Four Rights Floors, or Chapter Nineteen (Governance and Legitimacy) legitimacy, it fails, including when the damage is done through procedure, evidence rules, or re-tagging rather than a single blunt deletion. The Constitutional Forum decides whether a proposal fails it, in public, with reasons, after everyone has had time to respond. A change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening. Replacing an office or institution is not a weakening if the protection it served stays at least as strong.
 
 [Source](../../core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)
 
@@ -5670,7 +5412,7 @@ one procedure amends the core files, the subcore, and the implementation text, a
 
 ##### 3.2 Proposal, Hearing, and Comment Window
 
-anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the stewards of a Class A, B, or C system or institution does, or the body that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.
+anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the stewards of a Class A, B, or C system or institution does, or the institution that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.
 
 [Source](../../core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)
 
@@ -5784,7 +5526,7 @@ while **adopters** are amending the rules, this **Constitution** still applies �
 
 #### 11. Invalid-Change Handling and Remediation Continuity
 
-when a change is declared invalid, treat it as void for constitutional purposes from that determination forward, spell out what must be rolled back and how **affected** **parties** get a fair remedy — and publish a time-bounded plan that restores protections and preserves evidence. Serious bad-faith conduct in making or adopting a change is referred to the bodies that own labels and sanctions, not relabeled here.
+when a change is declared invalid, treat it as void for constitutional purposes from that determination forward, spell out what must be rolled back and how **affected** **parties** get a fair remedy — and publish a time-bounded plan that restores protections and preserves evidence. Serious bad-faith conduct in making or adopting a change is referred to the institutions that own labels and sanctions, not relabeled here.
 
 [Source](../../core_21.000_amendment_ratification.md#11-invalid-change-handling-and-remediation-continuity)
 
@@ -5926,19 +5668,19 @@ if an outside process cannot deliver timely, real protection, the constitution's
 
 #### 7. Relation to Applicable External Law
 
-this Constitution is not a secret override of city, national, or international law. Publishing it, reading it, or using it as a guide does not make it supreme. A body can bind itself only by adopting through Chapter Twenty-One (Amendment and Ratification), and only as far as that body already has lawful authority to bind itself. If you use it inside someone else’s legal order, the processes here have to be runnable without violating that order — and you may not use “the other law is weaker” or “the other law forbids this” as a way to hollow out floors this Constitution still requires.
+this Constitution is not a secret override of city, national, or international law. Publishing it, reading it, or using it as a guide does not make it supreme. A community or institution can bind itself only by adopting through Chapter Twenty-One (Amendment and Ratification), and only as far as it already has lawful authority to bind itself. If you use it inside someone else’s legal order, the processes here have to be runnable without violating that order — and you may not use “the other law is weaker” or “the other law forbids this” as a way to hollow out floors this Constitution still requires.
 
 [Source](../../core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law)
 
 ##### 7.1 Non-Displacement and Limited Binding Effect
 
-the document does not repeal other law just by existing. Adoption makes it binding for the adopting body, inside that body’s lawful reach and the recorded scope — not a claim that every other legal order has been replaced.
+the document does not repeal other law just by existing. Adoption makes it binding for the adopting body, inside its lawful reach and the recorded scope — not a claim that every other legal order has been replaced.
 
 [Source](../../core_22.000_expansion_supremacy.md#71-non-displacement-and-limited-binding-effect)
 
 ##### 7.2 Alignment When Used within External Legal Frameworks
 
-if you are using this Constitution inside a company, university, protocol, city, or other body that already lives under other law, the certification, standing, contest, and participation processes here have to be ones you can actually run without violating that law — and you still may not use the outside rulebook as cover to skip floors this Constitution requires where they can be honored together.
+if you are using this Constitution inside a company, university, protocol, city, or other organization that already lives under other law, the certification, standing, contest, and participation processes here have to be ones you can actually run without violating that law — and you still may not use the outside rulebook as cover to skip floors this Constitution requires where they can be honored together.
 
 [Source](../../core_22.000_expansion_supremacy.md#72-alignment-when-used-within-external-legal-frameworks)
 
@@ -5996,7 +5738,7 @@ quietly swapping in a newer draft — or relabeling a real change as “just a c
 
 #### 5. Adoption Framing and Scope of Authority
 
-this is a model constitution about systems that affect sentients. A body can make it enforceable for itself only by deliberately adopting it through the published rules. If a body has not adopted it, the Constitution cannot be enforced against that body on the basis of adoption. That does not change what the Constitution says or mean its protections can be read more narrowly. Making this Constitution public does not, by itself, change or cancel any applicable law.
+this is a model constitution about systems that affect sentients. A community or institution can make it enforceable for itself only by deliberately adopting it through the published rules. If a community or institution has not adopted it, the Constitution cannot be enforced against it on the basis of adoption. That does not change what the Constitution says or mean its protections can be read more narrowly. Making this Constitution public does not, by itself, change or cancel any applicable law.
 
 [Source](../../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)
 

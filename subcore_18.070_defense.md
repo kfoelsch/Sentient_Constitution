@@ -29,7 +29,7 @@ Subcore 18-G is the constitutional owner of **the defense forces**: their missio
 
 <br>
 
-*In plain terms: an adopter may keep forces to defend its sentients from armed attack. Those forces answer to an accountable civilian, are sent into action only with the assembly's approval, are never turned on the adopter's own sentients for politics, and are overseen like every other body that can use force.*
+*In plain terms: an adopter may keep forces to defend its sentients from armed attack. Those forces answer to an accountable civilian, are sent into action only with the assembly's approval, are never turned on the adopter's own sentients for politics, and are overseen like every other public body that can use force.*
 
 **Purpose:** Subcore 18-G lets an adopter defend its sentients against armed attack while keeping its defense forces under civilian command and outside domestic politics.
 
@@ -196,7 +196,7 @@ Readiness and procurement are set on these terms:
 
 <br>
 
-*In plain terms: the forces are overseen like every other body that can use force: an assembly panel sees everything, an independent office reviews every use of force, and secrets run out.*
+*In plain terms: the forces are overseen like every other public body that can use force: an assembly panel sees everything, an independent office reviews every use of force, and secrets run out.*
 
 Subcore 18-F (*Exceptional Powers Oversight*) applies in full. In addition:
 

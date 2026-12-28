@@ -86,7 +86,7 @@ Special enforcement exists because some binding orders cannot be carried out any
 
 The same powers can do lasting harm if they are used carelessly, so this file sets how they are used: freeze or seize no more than the binding order requires, leave what a household needs to live, and prefer non-lethal and indirect means wherever they will still achieve those three ends. Enforcement carried out this way, with as little trauma as the binding order allows, keeps sentients willing to come forward, to comply, and to repair, and it builds trust in enforcement rather than fear of it.
 
-The same logic applies to failure. When the same kind of binding order repeatedly goes unenforced, the cause is usually in the design: a body without the capacity to act, an incentive that rewards delay, a gap that lets assets slip away. [What Systems Reward](core_00.000_preamble.md#what-systems-reward) applies here too: if the system rewards dodging, it gets dodging. [**Article XXI** (*Root Cause Analysis and Adaptive Response*)](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) states the principle: when something keeps failing, the real cause is found and fixed, not patched over. Finding and removing the cause is cheaper and kinder than repeating the failure.
+The same logic applies to failure. When the same kind of binding order repeatedly goes unenforced, the cause is usually in the design: an enforcement body without the capacity to act, an incentive that rewards delay, a gap that lets assets slip away. [What Systems Reward](core_00.000_preamble.md#what-systems-reward) applies here too: if the system rewards dodging, it gets dodging. [**Article XXI** (*Root Cause Analysis and Adaptive Response*)](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) states the principle: when something keeps failing, the real cause is found and fixed, not patched over. Finding and removing the cause is cheaper and kinder than repeating the failure.
 
 **Grounded in:**
 
@@ -127,7 +127,7 @@ This section sets the floors that every step routed to this file must meet. They
 <a id="31-whether-to-act"></a>
 #### 3.1 Whether to Act
 
-No step is taken without an Enforcement Record, a named body, and a reason why nothing gentler would work.
+No step is taken without an Enforcement Record, a named enforcement body, and a reason why nothing gentler would work.
 
 <a id="311-issuing-the-enforcement-record"></a>
 ##### 3.1.1 Issuing the Enforcement Record
@@ -216,7 +216,7 @@ Enforcement bodies must apply [Subcore 18-E — Trauma-Informed Participation, S
 Every step is open to notice, challenge, and review, and harm it causes is cared for.
 
 - **Notice and challenge:**
-  - **Notice:** the sentient or body affected gets notice of the step, of the Standing Record on which its Enforcement Record rests, and of how to contest that Standing Record. Notice may be delayed only where giving it first would defeat the step or put someone in danger, and is then given as soon as that reason ends.
+  - **Notice:** the sentient or institution affected gets notice of the step, of the Standing Record on which its Enforcement Record rests, and of how to contest that Standing Record. Notice may be delayed only where giving it first would defeat the step or put someone in danger, and is then given as soon as that reason ends.
   - **Where a challenge goes:** a challenge goes to that Standing Record under [Chapter Fifteen §5.5 Contests of Standing Records](core_15.000_forum.md#55-contests-of-standing-records), not to the Enforcement Record or to a single step, and gets prompt independent review under [Chapter Sixteen §5 Prompt review](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review).
   - **Enforcement meanwhile:** enforcement continues while the contest is open unless the forum hearing it pauses reliance on the Standing Record.
   - **Reports about how the binding order was carried out:**
@@ -345,7 +345,7 @@ This section governs any use or threat of physical force, and any carrying out o
 
 **Review:**
 
-- **A death is reviewed independently** ([Subcore 18-B §4.8 When Someone Dies](subcore_18.020_special_enforcement_procedure.md#48-when-someone-dies)): evidence is preserved, the body that used force does not investigate itself, the Exceptional Powers Review Office (ERO) investigates the death, and the family is told and supported.
+- **A death is reviewed independently** ([Subcore 18-B §4.8 When Someone Dies](subcore_18.020_special_enforcement_procedure.md#48-when-someone-dies)): evidence is preserved, the enforcement body that used force does not investigate itself, the Exceptional Powers Review Office (ERO) investigates the death, and the family is told and supported.
 - **Every use of force is reviewed** ([Subcore 18-B §4.9 Record, Review, and Care](subcore_18.020_special_enforcement_procedure.md#49-record-review-and-care)): every use or threat of force is recorded and reviewed by the ERO, and anyone hurt is cared for.
 
 <a id="51-exceptional-powers-review-office"></a>

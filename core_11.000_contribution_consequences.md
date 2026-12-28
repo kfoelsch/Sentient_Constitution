@@ -138,7 +138,7 @@ Every competency bar stays proportionate, open, and contestable:
 
 - **Proportionate bars** ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#41-what-a-bar-requires)): a bar asks only for the readiness the gated pathway needs, scaled to its reach, others' reliance on it, and the foreseeable risk, and informal work meets it on the same standard as a formal credential.
 - **No gatekeeping** ([Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping)): a bar or clearance process may not become arbitrary gatekeeping, opaque credentialism, prestige screening, insider sponsorship, or a formal-channel monopoly.
-- **Trust-sensitive is contestable:** an adopter publishes which gated pathways it treats as trust-sensitive and why, and any sentient affected may challenge that conclusion and the bar before an independent reviewer outside the body that set it.
+- **Trust-sensitive is contestable:** an adopter publishes which gated pathways it treats as trust-sensitive and why, and any sentient affected may challenge that conclusion and the bar before an independent reviewer outside the institution that set it.
 - **No bundled clearances:** no one may require clearances from several gated pathways as a joint condition of another role, access, or standing.
 
 <a id="322-roles-that-could-do-lasting-harm"></a>

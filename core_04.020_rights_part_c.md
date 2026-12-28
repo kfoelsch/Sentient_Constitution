@@ -33,7 +33,7 @@ Chapter Four, Part C, is the constitutional owner of **Rights Floors for conscie
 
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: sentients may believe, speak, stay silent, and gather freely. They may work together, build institutions, and have a say in the systems that affect them. The bodies that decide for others are kept from being captured from within, or steered by hidden, bought, or faked influence. These are **Articles XI through XVI** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](core_00.000_preamble.md#material-stake).*
+*In plain terms: sentients may believe, speak, stay silent, and gather freely. They may work together, build institutions, and have a say in the systems that affect them. The covered bodies that decide for others are kept from being captured from within, or steered by hidden, bought, or faked influence. These are **Articles XI through XVI** in the planet-first reading order. Those floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](core_00.000_preamble.md#material-stake).*
 
 **Purpose:** Part C states Rights Floors for conscience, expression, and association, cooperative interaction, institutional formation and practice, stakeholder system participation, and non-capture and anti-corruption safeguards. Those floors serve the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -257,7 +257,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 **Money and conduct:**
 
-- **Money is not speech:** Giving or spending money, credit, or in-kind support to influence a selection, a decision, or a body that decides for others is conduct, not expression. Each sentient keeps the full floor for what they say in their own voice; the floor does not extend to the amount anyone may pay to amplify it.
+- **Money is not speech:** Giving or spending money, credit, or in-kind support to influence a selection, a decision, or a covered body that decides for others is conduct, not expression. Each sentient keeps the full floor for what they say in their own voice; the floor does not extend to the amount anyone may pay to amplify it.
   - **Limits are allowed and expected:** Limits on contributions and on spending to influence a selection are not limits on expression. They are not reviewed as limits based on what is said or on who is speaking. They include:
     - the caps, eligible-source rules, and third-party spending limits in [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries); and
     - the gift and funding floors of [Article XVI-B](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-C](#article-xvi-c-funding-integrity) (*Funding Integrity*).
@@ -359,7 +359,7 @@ This Article sets out when sexual, violent, and disturbing expression is protect
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Downstream:
-  - [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information) (7.000 §6.2);
+  - [Subcore 7-AN §7.2 Access to Information](subcore_07.400_independent_body_requirements.md#72-access-to-information) (S7-AN §7.2);
   - [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock);
   - [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction);
   - [CF-15.420](z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*);
@@ -393,7 +393,7 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 
 - **Being made to carry a message:** a rule that makes a sentient state, endorse, or carry a message of opinion, belief, identity, or affiliation is a limit based on what is said under **Article XI-B** (*Ordinary Expression*). It is presumed non-compliant and faces [highest scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#highest-scrutiny).
   - **Facts are not covered:** a lawful duty to give facts under [**Article XVIII-D**](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) is not compelled speech under this paragraph.
-  - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the only permitted constitutional oaths are the oath of office and the stewardship oath under [**Article XV-D**](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*), which ask for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
+  - **No oaths of belief:** no investigation, forum, or other institution may require a sentient to state or swear to a belief, opinion, loyalty, or identity, or to apologize. Apart from an oath or affirmation to tell the truth when giving facts, which states no belief, the only permitted constitutional oaths are the oath of office and the stewardship oath under [**Article XV-D**](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*), which ask for no belief. Oaths a sentient chooses to take, alone or in a voluntary association, are their own expression and are not limited here. Any apology stays voluntary under [Chapter Twelve §3.3 Voluntary Public Accountability Expression](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression).
 
 **Silence carries no penalty:**
 
@@ -831,7 +831,7 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 - **Who:** an Operating Party under any of these locks, with its successors, controlled entities, and nominee- or shell-held entities:
   - a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks);
-  - an [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) whose final anti-constitutional-misconduct designation names it; or
+  - an [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) whose final anti-constitutional-misconduct designation, or verified violation finding of tampering with a public draw, names it; or
   - a [Risk Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks).
 - **What is barred:** what the lock's gated pathway names. A dissolved Operating Party may not come back under any name or form, and no sentient may take or exercise authority in one that does.
 - **When it ends:** as the lock's entry states. A dissolution lock is permanent only where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm.
@@ -1089,11 +1089,11 @@ This Article sets out the right to form institutions and enterprises, the authen
 Each may be required only where all of the following hold:
 
 - **A published risk finding:** the Public Risk Office has found, in the open, that the acts can harm a sentient who cannot judge or avoid the risk, and whether lighter measures would protect them.
-- **Nothing lighter works:** the body that adopts the requirement shows, on the office's finding, that it is necessary and proportionate, because lighter measures would not protect those at risk.
+- **Nothing lighter works:** the institution that adopts the requirement shows, on the office's finding, that it is necessary and proportionate, because lighter measures would not protect those at risk.
 - **Decided in the open:** whether a finding is enough is decided by a published route that can be challenged, and the requirement may be lighter than the finding supports, never heavier.
 - **Kept current:** the Public Risk Office reviews its finding within a practice review interval of at most three years for a license and five for a clearance. The requirement is lowered or ended when the renewed finding is lower. A missed review does not end the requirement: it is escalated, and those responsible answer for it, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 
-**Limits:** the Public Risk Office's published finding must show the risk and assess whether lighter measures would protect those at risk; a technical specialist forum sets only the competence and the practice level. The body that adopts the requirement carries the burden of showing it is justified on that finding, and decides by the published route. The sentient who must hold the license or clearance never has to prove that it is unneeded. Any fee for the license or clearance, or for renewing it, may not exceed the cost of deciding and issuing it, and is waived for any sentient who cannot pay it, so that cost never bars someone with the competence. The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. Capacity is judged as it is now, on what the act requires, and not on disability or health status as such.
+**Limits:** the Public Risk Office's published finding must show the risk and assess whether lighter measures would protect those at risk; a technical specialist forum sets only the competence and the practice level. The institution that adopts the requirement carries the burden of showing it is justified on that finding, and decides by the published route. The sentient who must hold the license or clearance never has to prove that it is unneeded. Any fee for the license or clearance, or for renewing it, may not exceed the cost of deciding and issuing it, and is waived for any sentient who cannot pay it, so that cost never bars someone with the competence. The requirement may not bar wages for other work, the Rights Floor, survival-critical access, speech, defense, or protected reporting, and it may not be used against dissenters, reporters, or worker organizers. Capacity is judged as it is now, on what the act requires, and not on disability or health status as such.
 
 ### Article XIV: Stakeholder System Participation, Representation, and Due Process
 
@@ -1190,7 +1190,7 @@ This Article sets out the floors for deliberation records, for representation in
   - a practical opportunity for affected stakeholders to contest the decision, consistent with adopted adjudicative implementation safeguards.
 - **Representation and standing in high-impact decisions:** For materially high-impact decisions, governance design must:
   - document stakeholder-class mapping;
-  - maintain representation pathways for each materially affected class. Where the decision materially affects [developing sentients](z_subcore_definitions/development_family_care.md#defp32-developing-sentient), or binds future generations under [Intergenerational Responsibility](z_subcore_definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), the default pathway for them is a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat) on the body that decides or advises. Another pathway serves only where the decision record shows it gives them an equal voice;
+  - maintain representation pathways for each materially affected class. Where the decision materially affects [developing sentients](z_subcore_definitions/development_family_care.md#defp32-developing-sentient), or binds future generations under [Intergenerational Responsibility](z_subcore_definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), the default pathway for them is a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat) on the institution that decides or advises. Another pathway serves only where the decision record shows it gives them an equal voice;
   - preserve procedural standing for dependency-affected and high-risk groups, even where they lack conventional market or institutional power.
 - **Legitimacy gate before binding adoption:** No materially high-impact decision is binding unless legitimacy checks are completed and recorded before adoption. Recorded checks must include:
   - participation sufficiency;
@@ -1300,7 +1300,7 @@ This Article sets out the floors for internal roles and due process:
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-[**Article XIV**](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) sets the participation floors that these safeguards protect from capture; [**Article XVI**](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) guards the same bodies against outside pressure.
+[**Article XIV**](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) sets the participation floors that these safeguards protect from capture; [**Article XVI**](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) guards the same covered bodies against outside pressure.
 
 </details>
 
@@ -1320,12 +1320,12 @@ This Article sets out the floors for internal roles and due process:
 
 <br>
 
-*In plain terms: **Article XV** (*Non-Capture and Integrity of Office*) keeps the bodies that decide for others from being taken over or steered from within. They are built so no group can quietly control them; their members disclose their ties and step aside when those ties would sway them; no one games vacancies, rotation, or recusal; members are removed only for real cause, never as a pretext; and every officeholder, enforcer, and steward who answers to others swears or affirms an oath to uphold this Constitution and do the job faithfully, which is a promise about conduct, not belief, and is owed to no leader or faction. Pressure from outside, such as lobbying, gifts, and money, is the subject of **Article XVI** (*Influence and Anti-Corruption Safeguards*).*
+*In plain terms: **Article XV** (*Non-Capture and Integrity of Office*) keeps the covered bodies that decide for others from being taken over or steered from within. They are built so no group can quietly control them; their members disclose their ties and step aside when those ties would sway them; no one games vacancies, rotation, or recusal; members are removed only for real cause, never as a pretext; and every officeholder, enforcer, and steward who answers to others swears or affirms an oath to uphold this Constitution and do the job faithfully, which is a promise about conduct, not belief, and is owed to no leader or faction. Pressure from outside, such as lobbying, gifts, and money, is the subject of **Article XVI** (*Influence and Anti-Corruption Safeguards*).*
 
 This Article sets out the safeguards that keep deciding bodies independent, under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
 - **Flourishing:** sentients can trust that decisions about them are made on the merits, not by whoever has access, money, or a hold over the decision-makers.
-- **Continuity:** the bodies that decide stay resistant to capture over time.
+- **Continuity:** the covered bodies that decide stay resistant to capture over time.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
 
@@ -1335,14 +1335,14 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Timeliness:** in disclosure and recusal before a matter is decided, and in remedy when these floors are contested.
 
 - **Scope:**
-  - **Who is covered:** The safeguards below apply to every [**covered body**](z_subcore_definitions/governance_architecture.md#defa-s41-covered-body), that is, every body that exercises decision, adjudicative, or interpretive authority over others, together with the bodies that seat and remove their members:
+  - **Who is covered:** The safeguards below apply to every [**covered body**](z_subcore_definitions/governance_architecture.md#defa-s41-covered-body), that is, every public or private body that exercises decision, adjudicative, or interpretive authority over others, together with the appointing bodies that seat and remove their members:
     - every **forum** family under **Chapter Fifteen** (*Standards, Routing, and Forum Cases*);
     - **Stakeholder System Participation** bodies under [Article XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*); and
     - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove their members.
-  - **Outside influence:** [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) protects the same bodies from outside pressure.
+  - **Outside influence:** [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) protects the same covered bodies from outside pressure.
   - **Oaths of office and stewardship:** [Article XV-D](#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) also reaches every sentient who holds a public office or enforcement power, whatever body they serve, and the stewards it names, in private institutions and systems too.
   - **How requirements scale:** Requirements scale with [material stake](core_00.000_preamble.md#material-stake) and dependency.
-  - **Floors that apply to every such body:** disclosure, recusal, procedural gaming, and pretextual removal.
+  - **Floors that apply to every covered body:** disclosure, recusal, procedural gaming, and pretextual removal.
   - **Constitutional Forums:** Held to these safeguards at their most stringent under [**Article XXXI-C**](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*) and [**Article XXXI-D**](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*).
 
 *Sub-Articles:*
@@ -1384,7 +1384,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 <br>
 
-*In plain terms: every body that makes decisions for others must be built so no single group can quietly take it over. Key duties stay in separate hands, membership rules are open, and members disclose conflicts and step aside when compromised. No body is the only judge of whether its own member should have stepped aside.*
+*In plain terms: every public or private body that makes decisions for others must be built so no single group can quietly take it over. Key duties stay in separate hands, membership rules are open, and members disclose conflicts and step aside when compromised. No covered body is the only judge of whether its own member should have stepped aside.*
 
 This sub-Article sets out the structural safeguards for the covered bodies named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*):
 
@@ -1410,7 +1410,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
     - appointing authority;
     - institution; or
     - stakeholder bloc.
-  - **Appointing authorities and adopting institutions:** for them, this floor protects the bodies they seat: no single appointing authority, institution, or stakeholder bloc, themselves included, may hold durable control of those bodies.
+  - **Appointing authorities and adopting institutions:** for them, this floor protects the covered bodies they seat: no single appointing authority, institution, or stakeholder bloc, themselves included, may hold durable control of those covered bodies.
 
 **Disclosure and recusal:**
 
@@ -1429,20 +1429,20 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 
 <br>
 
-*In plain terms: nobody may rig vacancies, rotations, or recusals to stall a body or control it quietly, and outsiders check every covered body regularly.*
+*In plain terms: nobody may rig vacancies, rotations, or recusals to stall a covered body or control it quietly, and outsiders check every covered body regularly.*
 
 This sub-Article applies to the covered bodies named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*):
 
-- **No procedural gaming:** Covered bodies and the bodies that govern vacancy, rotation, and recusal continuity must not use those levers to create:
+- **No procedural gaming:** Covered bodies and the institutions that govern vacancy, rotation, and recusal continuity must not use those levers to create:
   - selective paralysis;
   - covert control.
 - **Independent external review:**
   - **Requirement:** At defined intervals, independent external review of covered bodies is mandatory, with depth and frequency scaled to material stake and dependency.
-  - **Appointing authorities and adopting institutions:** their review covers how they design, seat, rotate, and remove the members of the bodies they seat, not their other functions.
+  - **Appointing authorities and adopting institutions:** their review covers how they design, seat, rotate, and remove the members of the covered bodies they seat, not their other functions.
   - **Default reviewer:** By default, **Integrity** forums conduct it under [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) and the cross-forum anti-self-judging rule in [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
   - **Reviewer independence:** The reviewer:
-    - must be structurally separate from the body under review; and
-    - must not include overlapping decision-makers from its recent panels, and no reviewer may hold a Primary Role in the body under review, under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role).
+    - must be structurally separate from the covered body under review; and
+    - must not include overlapping decision-makers from its recent panels, and no reviewer may hold a Primary Role in the covered body under review, under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incentive_application.md#178-one-public-primary-role).
   - **Backup routing:** Where the integrity of an **Integrity** forum is itself materially at issue, the review is routed as [Subcore 4-F §7 Recusal Failures and Review Routing](subcore_04.060_integrity_triggers_enforcement.md#7-recusal-failures-and-review-routing) provides, without narrowing this obligation.
   - **The review must assess:**
     - capture indicators;
@@ -1466,7 +1466,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 
 This sub-Article applies to the covered bodies named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*):
 
-- **Anti-pretext:** this floor governs every step below. Covered bodies must not use removal, an interim hold, restructuring, or redesign of a body or its panels as a pretext to:
+- **Anti-pretext:** this floor governs every step below. Covered bodies must not use removal, an interim hold, restructuring, or redesign of a covered body or its panels as a pretext to:
   - defeat independence;
   - terminate pending review;
   - retaliate for good-faith dissent;
@@ -1576,12 +1576,12 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 
 <br>
 
-*In plain terms: **Article XVI** (*Influence and Anti-Corruption Safeguards*) guards the bodies that decide for others against pressure from outside. Interested parties approach them only in the open; their members turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and wait out a cooling-off period before taking a role from a party they ruled on; no one uses money to steer what they decide; and no one fakes the public's voice.*
+*In plain terms: **Article XVI** (*Influence and Anti-Corruption Safeguards*) guards the covered bodies that decide for others against pressure from outside. Interested parties approach them only in the open; their members turn down gifts that could buy influence, step aside when a fair-minded observer would doubt them, and wait out a cooling-off period before taking a role from a party they ruled on; no one uses money to steer what they decide; and no one fakes the public's voice.*
 
 This Article sets out the safeguards against outside influence on deciding bodies, under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
 - **Flourishing:** sentients can trust that decisions about them are made on the merits, not by whoever has access, money, or the loudest manufactured voice.
-- **Continuity:** the bodies that decide stay resistant to corruption and quiet influence over time.
+- **Continuity:** the covered bodies that decide stay resistant to corruption and quiet influence over time.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
 
@@ -1604,7 +1604,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Non-capture floor:** [**Article XV-A**](#article-xv-a-non-capture-structure) (*Non-Capture Structure*) covers composition, conflicts, recusal, external review, and removal. This sub-Article adds the rules for approach by interested parties to the same bodies. [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) covers offers of gifts and later roles, and [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) covers contact made by systems or in bulk.
+- **Non-capture floor:** [**Article XV-A**](#article-xv-a-non-capture-structure) (*Non-Capture Structure*) covers composition, conflicts, recusal, external review, and removal. This sub-Article adds the rules for approach by interested parties to the same covered bodies. [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) covers offers of gifts and later roles, and [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) covers contact made by systems or in bulk.
 - **Participation weight:** [**Article XIV-B**](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*) bars token participation. Volume of contact is not support under [**Article XVI-D**](#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*) either.
 - **Systems and information:** See [**Article XVII-E**](core_04.030_rights_part_d.md#article-xvii-e-high-autonomy-systems-and-tool-mediated-process-integrity) (*High-Autonomy Systems and Tool-Mediated Process Integrity*) for systems held to the same rules as everyone else, and [**Article XXII**](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*) for the shared information environment.
 - **Selection funding:** [**Chapter Nineteen §3.2.4 Selection-Funding Boundaries**](core_19.000_governance.md#324-selection-funding-boundaries) sets the funding boundaries for selection by campaigning, nomination, or competitive appointment.
@@ -1635,7 +1635,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - Flourishing — an open way to be heard for those without money, staff, or tools; decisions rest on the open Forum Case Record, not private access.
   - Continuity — resistance to quiet influence through private access, offers of benefit, later jobs, faked support, or automation at scale.
 - Constitutional Tetrad, as applied here:
-  - Participation — open advocacy, petition, and public comment, and access to any body that must hear affected sentients;
+  - Participation — open advocacy, petition, and public comment, and access to any covered body that must hear affected sentients;
   - Oversight — contact records kept in an independent seat, and disclosure in the matter record;
   - Accountability — for private approach, concealed contact, fabricated voices, and offers of benefit;
   - Timeliness — disclosure of contact in time for other participants to respond.
@@ -1676,12 +1676,12 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 **Published rules for influence contact:** Covered bodies must publish rules for **influence contact**. The rules scale with material stake and must at least cover:
 
-- **Recording:** Each material influence contact is recorded: who made it, when, by what channel, about which matter, and a summary of what was asked or offered. The influence-contact record is kept by the [Subcore 7-I Public Disclosure Office](z_subcore_offices/subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office), the seat independent of the member, panelist, or staff member contacted ([Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)). The body files each influence-contact record there and keeps its own copy.
-- **Declarations:** An interested party that pays or is paid to make influence contact, that acts for another, that is an institution above a declaration threshold, or that is a major influencer declares its contacts to the Public Disclosure Office, which checks them against the bodies' records ([Subcore 7-I §4 What It Collects](z_subcore_offices/subcore_07.090_public_disclosure_office.md#4-what-it-collects)). A sentient who speaks only for their own stake never declares.
+- **Recording:** Each material influence contact is recorded: who made it, when, by what channel, about which matter, and a summary of what was asked or offered. The influence-contact record is kept by the [Subcore 7-I Public Disclosure Office](z_subcore_offices/subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office), the seat independent of the member, panelist, or staff member contacted ([Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)). The covered body files each influence-contact record there and keeps its own copy.
+- **Declarations:** An interested party that pays or is paid to make influence contact, that acts for another, that is an institution above a declaration threshold, or that is a major influencer declares its contacts to the Public Disclosure Office, which checks them against the covered bodies' records ([Subcore 7-I §4 What It Collects](z_subcore_offices/subcore_07.090_public_disclosure_office.md#4-what-it-collects)). A sentient who speaks only for their own stake never declares.
 - **Disclosure and the open Forum Case Record:** Material contacts are **disclosed** in the matter record in time for other participants to respond. Evidence and argument stay on the open Forum Case Record: private contact may not supply evidence or argument that a decision relies on.
 - **Closing window:** no interested party may make influence contact on a matter in the seven-day **closing window** before it is decided, so that every contact can be published before the decision. A contact made in the closing window is recorded, a decision may not rely on it, and the Public Disclosure Office refers it as an integrity trigger ([Subcore 7-I §6 Reconciliation and Pattern Flags](z_subcore_offices/subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)).
 - **Offers and threats:** Any offer of a gift, benefit, or future role, and any threat, is a conflict to be disclosed, refused, and routed as an integrity trigger under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), not ordinary contact.
-- **Open advocacy:** Open advocacy, petition, and public comment made on the Forum Case Record are protected, and so is the access of affected sentients to any body that must hear them. These rules must not be used to limit what affected sentients may say about their own stake.
+- **Open advocacy:** Open advocacy, petition, and public comment made on the Forum Case Record are protected, and so is the access of affected sentients to any covered body that must hear them. These rules must not be used to limit what affected sentients may say about their own stake.
 
 **Special cases:**
 
@@ -1743,15 +1743,15 @@ The rules below apply that floor where impartiality is most often doubted:
 
 <br>
 
-*In plain terms: money can keep a deciding body running. It must never decide what the body decides.*
+*In plain terms: money can keep a deciding body running. It must never decide what that deciding body decides.*
 
-This sub-Article applies to whoever funds, budgets for, or pays a covered body named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*). For an appointing authority or adopting institution, it applies to the funding of its work designing, seating, rotating, and removing members, and to the funding of the bodies it seats:
+This sub-Article applies to whoever funds, budgets for, or pays a covered body named in [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*). For an appointing authority or adopting institution, it applies to the funding of its work designing, seating, rotating, and removing members, and to the funding of the covered bodies it seats:
 
 - **Funding integrity:** No one who funds, budgets for, or pays a covered body may use that power to steer it. They must not:
   - tie funding to the outcome of a matter, a class of outcomes, a finding, or a published figure;
   - reduce, delay, or threaten funding because of a decision, dissent, publication, or challenge;
-  - fund the body per case in a way that rewards a kind of disposition, speed over merits, or one party over another; or
-  - let fee or sanction revenue from a matter flow to the body that decides it.
+  - fund the covered body per case in a way that rewards a kind of disposition, speed over merits, or one party over another; or
+  - let fee or sanction revenue from a matter flow to the covered body that decides it.
   A funding change that follows a decision adverse to the funder is evidence of steering, and the funder must show a lawful, published reason unrelated to that decision.
 - **Records and routing:** Funding changes are logged under [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), and steering is an integrity trigger under [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories).
 
@@ -1776,7 +1776,7 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 
 <br>
 
-*In plain terms: a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and where a body uses a system, such as an AI tool, to sort or summarize what it receives, a submission must speak to the sentients who decide, not trick the tool. Instructions hidden in a document, planted data, or text built to game a ranking count as influence contact, and the body treats everything it receives as evidence, never as instructions to its tools.*
+*In plain terms: a message from a system must say it comes from a system and who it speaks for; nobody may fake supporters or voices; a thousand copies of one message count as one campaign; and where a covered body uses a system, such as an AI tool, to sort or summarize what it receives, a submission must speak to the sentients who decide, not trick the tool. Instructions hidden in a document, planted data, or text built to game a ranking count as influence contact, and the covered body treats everything it receives as evidence, never as instructions to its tools.*
 
 This sub-Article applies to:
 
@@ -1791,12 +1791,12 @@ Such contact is influence contact like any other, with these added floors:
 - **Real voices only:** No one may approach a [**covered body**](z_subcore_definitions/governance_architecture.md#defa-s41-covered-body) through a false identity, a fabricated supporter, impersonated or synthetic testimony, or an invented grassroots group. This holds whether one party acts alone or several act together.
 - **Assistive use:** A sentient who uses a system to draft, translate, or send their own message, and approves it, makes their own contact.
 
-**How a body takes input:**
+**How a covered body takes input:**
 
-- **Bulk contact:** Where the same or a substantially similar approach reaches a body in volume, the body records it once, as a single campaign. The influence-contact record states the sponsor, the funding, the method, the volume, and the number of distinct sentients verified, and is filed with the Public Disclosure Office. Volume is not evidence of support. A body may rely on support only to the extent of distinct verified sentients.
-  - **Default for "in volume":** the body publishes its own threshold. Until it does, the same or a substantially similar approach reaching more than one quarter of the body's members, or reaching the body 50 or more times in one matter, by or for the same interested party, is in volume.
+- **Bulk contact:** Where the same or a substantially similar approach reaches a covered body in volume, the covered body records it once, as a single campaign. The influence-contact record states the sponsor, the funding, the method, the volume, and the number of distinct sentients verified, and is filed with the Public Disclosure Office. Volume is not evidence of support. A covered body may rely on support only to the extent of distinct verified sentients.
+  - **Default for "in volume":** the covered body publishes its own threshold. Until it does, the same or a substantially similar approach reaching more than one quarter of the covered body's members, or reaching the covered body 50 or more times in one matter, by or for the same interested party, is in volume.
 - **Channels:** A covered body must publish an authenticated channel for on-record input. It may rate-limit, deduplicate, and set aside input that breaks these rules. Automated approach to a member, panelist, staff member, facilitator, or briefing source through any private channel is barred.
-- **Systems on the deciding side:** Where a body uses a system to receive, sort, summarize, or draft for a decision, an approach aimed at steering that system rather than informing the decision-makers is influence contact. This includes instructions hidden in submitted material, poisoned data, and content built to game a ranking. The body must treat submitted material as evidence and never as instructions, keep each output traceable to the source record, and disclose which inbound material reached a system that fed the decision. Contact between an interested party's system and the body's system is recorded the same way as contact between sentients.
+- **Systems on the deciding side:** Where a covered body uses a system to receive, sort, summarize, or draft for a decision, an approach aimed at steering that system rather than informing the decision-makers is influence contact. This includes instructions hidden in submitted material, poisoned data, and content built to game a ranking. The covered body must treat submitted material as evidence and never as instructions, keep each output traceable to the source record, and disclose which inbound material reached a system that fed the decision. Contact between an interested party's system and the covered body's system is recorded the same way as contact between sentients.
 
 **Responsibility:** The interested party and the operator who deploys the system both answer for the contact. Not knowing is no defense where they disregarded an obvious risk.
 

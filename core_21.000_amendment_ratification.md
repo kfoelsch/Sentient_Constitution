@@ -51,7 +51,7 @@ Chapter Twenty-One (*Amendment and Ratification*) is the constitutional owner of
   - **Procedural Test 3:** can anyone tell which text is authoritative, who approved it, and when it took effect? (**section 7**)
   - **Procedural Test 4:** did **affected** **parties** get a real chance to object, with independent review where this chapter requires it? (**section 8**)
 - **When a change needs review or fails:** some kinds of change automatically get the harder review (**section 9**), a high-stakes change cannot become irreversible before review has run (**section 10**), and an invalid change is unwound and remedied, with any serious bad faith referred to the chapters that decide it (**section 11**).
-- **How a body adopts:** how a body adopts this Constitution (**section 12**).
+- **How adoption works:** how a community or institution adopts this Constitution (**section 12**).
 
 <a id="validity-floor"></a>
 **Validity floor:** This chapter states minimum constitutional **procedural and custody** validity conditions for amendment and adoption actions, together with **Chapter Twenty** (*Non-Regression*) substantive conditions. Any amendment that fails **Chapter Twenty** (*Non-Regression*) or any procedural test in **sections 6 through 8** of this chapter is invalid regardless of procedural completion, and is handled under **section 11**.
@@ -62,7 +62,7 @@ Chapter Twenty-One (*Amendment and Ratification*) is the constitutional owner of
 - high scrutiny and the burden of justification (**section 4** and **section 5**), and the validity floor (*Validity floor* above);
 - Procedural Tests 2 to 4 (**section 6** to **section 8**);
 - review triggers, the provisional effect rule, continuity of supremacy and challenge rights during amendment, invalid-change handling, and the referral of serious bad-faith conduct (**section 9** to **section 11**);
-- ratification and adoption (**section 12**), where a body binds itself to this Constitution only by adopting through this chapter (**Chapter Twenty-Two section 7**).
+- ratification and adoption (**section 12**), where an adopter binds itself to this Constitution only by adopting through this chapter (**Chapter Twenty-Two section 7**).
 
 The chapter leaves:
 
@@ -82,7 +82,7 @@ When amendment or adoption conduct shows serious bad faith, this chapter opens a
 
 *In plain terms: a change can be right in substance and still fail if it was made in the dark. This chapter exists so every change is published, traceable, and open to challenge before it takes effect.*
 
-A constitution that cannot change will fail, and one that can be changed quietly will be captured. This chapter sets how a change is proposed, published, reviewed, adopted, and recorded, with harder review for changes that affect rights and a contest path that actually works. It also sets how a body adopts this Constitution in the first place.
+A constitution that cannot change will fail, and one that can be changed quietly will be captured. This chapter sets how a change is proposed, published, reviewed, adopted, and recorded, with harder review for changes that affect rights and a contest path that actually works. It also sets how a community or institution adopts this Constitution in the first place.
 
 **Grounded in:**
 
@@ -164,14 +164,14 @@ Every such change follows this chapter in full, including high scrutiny under **
 
 <br>
 
-*In plain terms: anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the stewards of a Class A, B, or C system or institution does, or the body that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.*
+*In plain terms: anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the stewards of a Class A, B, or C system or institution does, or the institution that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.*
 
 This subsection sets out how a proposed change to the text of this Constitution is put forward, reaches the **Constitutional** forum, and is open to public response:
 
 
 ##### 3.2.1 Proposal
 
-Any sentient, group, or body may put a proposed change on the Forum Case Record. The proposal is published on the Forum Case Record with its exact wording and the justification required by **section 5**. Every later change to that wording is recorded with its date.
+Any sentient, group, or institution may put a proposed change on the Forum Case Record. The proposal is published on the Forum Case Record with its exact wording and the justification required by **section 5**. Every later change to that wording is recorded with its date.
 
 ##### 3.2.2 Hearing Gate
 
@@ -179,7 +179,7 @@ The **Constitutional Forum** takes up a proposal for determination when it has a
 - sign-off by at least 1% of the electorate for governance voting under [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility), counted for the community that adopted the text the change would alter;
 - a vote in favor by a majority of the members then seated of any forum, taken in a recorded decision of that forum;
 - a recorded decision in favor by a majority of the stewards then holding the role in one Class A, Class B, or Class C system or institution, made under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests); or
-- the body that holds [governing authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) for the community that adopted the text the change would alter, including an assembly where it holds that authority, puts the change forward by a recorded decision taken under its [documented legitimacy mechanism](z_subcore_definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) and entered on the Forum Case Record.
+- the institution that holds [governing authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) for the community that adopted the text the change would alter, including an assembly where it holds that authority, puts the change forward by a recorded decision taken under its [documented legitimacy mechanism](z_subcore_definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) and entered on the Forum Case Record.
 
 ##### 3.2.3 Counting Sign-Off
 
@@ -404,7 +404,7 @@ No amendment process may suspend constitutional supremacy, auditability, challen
 
 <br>
 
-*In plain terms: when a change is declared invalid, treat it as void for constitutional purposes from that determination forward, spell out what must be rolled back and how **affected** **parties** get a fair remedy — and publish a time-bounded plan that restores protections and preserves evidence. Serious bad-faith conduct in making or adopting a change is referred to the bodies that own labels and sanctions, not relabeled here.*
+*In plain terms: when a change is declared invalid, treat it as void for constitutional purposes from that determination forward, spell out what must be rolled back and how **affected** **parties** get a fair remedy — and publish a time-bounded plan that restores protections and preserves evidence. Serious bad-faith conduct in making or adopting a change is referred to the institutions that own labels and sanctions, not relabeled here.*
 
 This section sets what an invalidity finding does (§11.1 *Effect of an Invalidity Finding*), the plan that restores protections afterward (§11.2 *Remediation Plan*), and the referral of serious misconduct in making or adopting a change (§11.3 *Serious-Misconduct Referral*).
 
@@ -579,7 +579,7 @@ The Adoption Charter is published at the final phase gate:
 - **Contents:** the Adoption Charter states:
   - **Who the adopter is and what it runs:**
     - a pointer to the adopter's adoption document under [§12.2 Adoption Document](#122-adoption-document), so a reader can see who adopted and what the adoption covers;
-    - the institutions roster: each Independent Body that [Chapter Seven §7 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) requires, the forum families included, each marked as the adopter's own, shared with named adopters, or used from another adopter, with a [Charter Pointer](z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each published sharing agreement and to each sortition pool shared with other adopters;
+    - the institutions roster: each Independent Body that [Chapter Seven §8 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) requires, the forum families included, each marked as the adopter's own, shared with named adopters, or used from another adopter, with a [Charter Pointer](z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each published sharing agreement and to each sortition pool shared with other adopters;
     - a [Charter Pointer](z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each [Charter Role Map](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that applies to the adopter's systems and institutions;
   - **Who decides and whom other adopters contact:**
     - the [Forum Authority Assignment](z_subcore_definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment);
