@@ -47,7 +47,7 @@ Placement is never grandfathered (``core_*.md`` and ``subcore_*.md``)
     chapter" used for a subcore.
 
 Institution files (``subcore_07.*.md``)
-    The Chapter Seven Independent Bodies (Subcores 7-A to 7-AN) are never
+    The Chapter Seven offices and their requirements (Subcore 7-A) are never
     grandfathered by the baseline: every OWNER-OPENING-01 finding in them
     fails the gate.
 

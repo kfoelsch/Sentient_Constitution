@@ -62,7 +62,7 @@ Internal Intelligence Office is the constitutional owner of **counter-espionage 
 
 - **Conduct and approval:**
   - no investigation opens on birth, heritage, family ties, belief, or association; and
-  - no covert measure is used without a forum's approval, except in the narrow emergency that Subcore 18-F §6 (*Authorization in Advance*) allows;
+  - no covert measure is used without a forum's approval in advance, including in an emergency;
 - **Fair treatment:**
   - a sentient who is cleared is told so and gets its access and record restored; and
   - vetting standards are public, rest on conduct and real ties, and can be challenged.
@@ -112,7 +112,7 @@ The Internal Intelligence Office is an Independent Body and meets [Chapter Seven
 
 These rules cover who may sit, and whom they must stay independent of:
 
-- **Competency gate:** the competency gate covers investigation, evidence, the law of covert power and privacy, information security, vetting, bias in suspicion, and statistics including statistical process control.
+- **Competency gate:** the competency gate covers counter-espionage, investigation, evidence and rights safeguards, data protection, the law of covert power and privacy, limits on covert measures, information security, vetting, bias in suspicion, and statistics including statistical process control.
 - **Named parties:** every political party, defense supplier, security firm, and foreign state. *No stake* also binds every investigator and vetting officer.
 - **Vetting:** members are vetted only under [Article XXVII-C](../core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*).
 
@@ -161,7 +161,7 @@ Each investigation runs on these terms:
 
 - **Facts first:** it opens only on specific, recorded facts about a sentient's own conduct, under the thresholds of **Article XXVII-C** (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*);
 - **A public protocol:** it follows the response protocol that **Article XXVII-B** (*Counter-Espionage Scope and Pre-Crisis Protocols*) requires, which an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) approves before it is used;
-- **Open steps first:** it uses public information, interviews, and voluntary cooperation before any covert measure, unless the request to the forum shows why these will not do; and
+- **Open steps first:** it uses open inquiry first, such as public information, interviews, and voluntary cooperation, before any covert measure; and
 - **Approval for each covert measure:** a forum approves each covert measure in advance under [Subcore 18-F §6 Authorization in Advance](../subcore_18.060_exceptional_powers_oversight.md#6-authorization-in-advance). The approval names the sentient, the measure, and the end date.
 
 The office may use covert measures only while a grant by the national assembly is in force. The grant expires and is renewed under [Subcore 18-F §11 Powers That Expire](../subcore_18.060_exceptional_powers_oversight.md#11-powers-that-expire).
@@ -242,7 +242,7 @@ The office stays apart from the External Intelligence Office, the [Defense Readi
 
 - **Nothing in common:** they have separate members, staff, budgets, systems, and files, and no common head;
 - **No borrowing:** none of them may ask another, a private firm, or a foreign partner to do what it may not do itself; and
-- **Logged referrals only:** information about a sentient crosses between them only in a specific referral that states its facts and purpose. Each referral is logged, and the oversight panel can see it.
+- **Logged referrals only:** information about a sentient crosses between them only in a specific referral that states its facts and purpose. Each referral is logged, and the oversight panel can see it. Any information crossing between the two intelligence offices travels only in a specific, logged referral visible to both offices' oversight panels.
 
 <a id="7-working-with-other-bodies"></a>
 ### 7. Working with Other Bodies
@@ -319,7 +319,7 @@ The office applies Subcore 2-A (*Process Monitoring and Statistical Process Cont
 The office watches at least these processes:
 
 - **Investigations:** how many are opened, how many end with the sentient cleared, and time to close;
-- **Covert measures:** requests, refusals, emergency uses, and emergency uses later found unjustified;
+- **Covert measures:** requests, approvals, refusals, unauthorized emergency uses, and measures later found unjustified;
 - **Fairness:** how investigations, measures, and vetting refusals fall across groups; and
 - **Vetting:** time to decide, refusals by kind of role, and refusals reversed on challenge.
 

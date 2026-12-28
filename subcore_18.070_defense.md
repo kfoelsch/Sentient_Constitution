@@ -222,7 +222,8 @@ Readiness and procurement are set under the two subsections below.
 What the forces need, and how ready they are, is judged by others as well as by themselves:
 
 - **Independent threat assessment:** the Defense Office plans the size and readiness of the forces against the threat assessments of the External Intelligence Office, and the forces' own assessments are published beside them;
-- **Independent readiness check:** the [Defense Readiness Office](z_subcore_offices/subcore_07.security_defense_readiness.md#defense-readiness-office) rates the forces' readiness, their spending against plan, and their major purchases, and reports straight to the assembly; and
+- **Independent readiness check:** the [Defense Readiness Office](z_subcore_offices/subcore_07.security_defense_readiness.md#defense-readiness-office) rates the forces' readiness, their spending against plan, and their major purchases, and reports straight to the assembly;
+- **No direction or editing:** the Defense Office may not direct the independent security offices or edit a readiness or intelligence finding; and
 - **Readiness figures:** the forces publish readiness and capacity figures, verified by the Public Audit Office, withholding only details that [Subcore 18-F §8 Act Records and Expiring Secrecy](subcore_18.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows to be withheld.
 
 <a id="62-buying-and-transferring-arms"></a>

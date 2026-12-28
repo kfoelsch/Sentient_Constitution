@@ -109,7 +109,7 @@ The Defense Readiness Office is an Independent Body and meets [Chapter Seven §3
 
 These rules cover who may sit, and whom they must stay independent of:
 
-- **Competency gate:** the competency gate covers logistics, engineering and maintenance, training and staffing, cost analysis, testing methods, and statistics including statistical process control.
+- **Competency gate:** the competency gate covers readiness assessment, defense planning, procurement oversight, logistics, engineering and maintenance, training and staffing, cost analysis, testing methods, and statistics including statistical process control.
 - **Named parties:** the Defense Office, the defense forces, every defense supplier, and every foreign state. *No stake* also binds every inspector and analyst.
 - **Vetting:** members who need protected details are vetted only under [Article XXVII-C](../core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*).
 

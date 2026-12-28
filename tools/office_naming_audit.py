@@ -18,6 +18,12 @@ ELECTORAL_CITATION = re.compile(r"\b(?:Subcore|S)\s*7-A\s+Electoral\s+Office\b",
 RETIRED_ANCHOR = re.compile(r"\bsubcore-7-(?!a-)[a-z]{1,2}-")
 ELECTORAL_ANCHOR = re.compile(r"\bsubcore-7-a-electoral-office\b")
 OLD_OFFICE_FILENAME = re.compile(r"\bsubcore_07\.\d{3}_[a-z_]*office\.md\b")
+# Catalogs outside the corpus that cite the offices.
+EXTRA_FILES = (
+    "project/CONSTITUTIONAL_REGRESSION_SCENARIOS.md",
+    "tools/architecture/regression_scenarios.json",
+    "tools/time_reference_registry.json",
+)
 
 
 def findings(root: Path) -> list[str]:
@@ -30,7 +36,8 @@ def findings(root: Path) -> list[str]:
         match = FILENAME.fullmatch(path.name)
         if not match or match.group(1) not in CATEGORIES:
             errors.append(f"{path.relative_to(root)}: invalid office category filename")
-    for path in discover_corpus_paths(root):
+    extra = [root / name for name in EXTRA_FILES if (root / name).is_file()]
+    for path in [*discover_corpus_paths(root), *extra]:
         rel = path.relative_to(root).as_posix()
         for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             if any(pattern.search(line) for pattern in (

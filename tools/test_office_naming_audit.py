@@ -37,6 +37,13 @@ class OfficeNamingAuditTests(unittest.TestCase):
         )
         self.assertEqual(sum("retired Chapter Seven" in x for x in findings(self.root)), 6)
 
+    def test_finds_retired_citations_in_catalogs(self):
+        self.add_office("subcore_07.finance_tax.md")
+        (self.root / "tools").mkdir()
+        (self.root / "tools" / "time_reference_registry.json").write_text(
+            '{"owner": "Subcore 7-C §4"}\n{"owner": "Subcore 17-A §4"}\n', encoding="utf-8")
+        self.assertEqual(sum("retired Chapter Seven" in x for x in findings(self.root)), 1)
+
     def test_missing_office_directory_is_a_failure(self):
         self.assertTrue(any("no office files" in x for x in findings(self.root)))
 
