@@ -1,0 +1,65 @@
+# Def.C-S10.3 - ru
+
+<!-- AI-assisted draft, unreviewed. Source: definitions/capture_and_resistance.md, definition SHA-256 2a9452d828fa47ea831ce3c1c1170c5d7eb1d4db1d9824892d9344c6d4c7389f. -->
+
+<a id="systemic"></a>
+
+#### Def.C-S10.3 Системный
+
+<details>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
+
+- Компонент группы: [Системные эффекты и захват](../../../../definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
+- Читать вместе с:
+  - [Системная существенность](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
+  - [Зависимость](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
+  - [Риск](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk),
+  - [Каскадный сбой](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure), [Существенность](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+
+</details>
+
+<br>
+
+*Проще говоря, это эффекты взаимодействия систем и зависимости друг от друга, а не отдельно взятой части.*
+
+- **Что это**
+  - **В пределах:**
+    - **Охватывает эффекты взаимодействия систем и отношений Зависимость, включая возникающие из [Зависимость](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency):**
+      - взаимодействия двух или более компонентов;
+      - распространения между системами через зависимости;
+      - обратной связи компонентов и их зависимостей;
+      - накопления отдельных эффектов ниже порога.
+    - Правило: оценивать эффекты взаимодействия систем и отношений зависимости.
+    - Не оправдание: изолированный эффект сам по себе не доказывает системного взаимодействия.
+  - **За пределами:**
+    - эффекты одного компонента без взаимодействия;
+    - эффекты без распространения между системами через зависимости.
+<a id="systemic-a"></a>
+- **Как измерять и оценивать**
+  - **Основная мера:** [Семейство измерений Непрерывности](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Могут ли чувствующие существа и системы сохраняться экологически, надежно и при сбоях?*
+
+    **Основная оценка: проследить взаимодействия между**
+    - компонентами;
+    - отношениями Зависимость [Зависимость](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - циклами обратной связи между ними.
+
+    Применять прослеживание, когда изолированный анализ занижает существенные пути взаимодействия для:
+    - [Существенность](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality);
+    - [Риск](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk);
+    - [Системная существенность](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality).
+  - Дополнительная мера: сопутствующие меры выявляют взаимодействия, пропущенные анализом одного компонента:
+    - [Системная существенность](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
+    - [Зависимость](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - [Каскадный сбой](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+    - [Существенность](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+
+    Дополнительная оценка: проверяя основные выводы, применять каждую относящуюся к делу меру и включать выводы о взаимодействии и распространении в оценку существенности и риска. Не останавливаться, когда каждая часть отдельно выглядит исправной.
+<a id="systemic-c"></a>
+- **Что должно соблюдаться**
+  - Первичный сбой: исключать системные закономерности лишь потому, что ни один элемент не пересекает порог, включая:
+    - оценку по компонентам без оценки взаимодействия;
+    - неоцененное распространение через зависимости;
+    - изолированную оценку эффектов ниже порога при существенном накоплении.
+  - Вторичный сбой: завершать оценку изолированных элементов, когда [Системная существенность](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality) или совместная дисциплина группы требует оценки взаимодействия и распространения.
+
+---

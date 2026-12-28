@@ -29,7 +29,9 @@ Subcore 14-A is the constitutional owner of **named pattern applications and cri
 
 *In plain terms: this file applies [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)'s decision model to recurring patterns of anti-constitutional conduct. It names how each pattern attacks accountability. It creates no new criteria and no new lock types.*
 
-**Purpose:** Subcore 14-A answers a practical question that follows from [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation): how do recurring patterns of attack on constitutional duties enter the ACMD decision? Chapter Fourteen sets the criteria and safeguards for deciding whether conduct already in Violation Axis slot 7, 8, or 9 is also anti-constitutional misconduct (ACM). This file names the recurring patterns and routes each one into that same decision model (**Chapter Fourteen sections 5 to 7**). A pattern name is a way in, not a violation finding. Each case is judged by what the conduct actually does.
+**Purpose:** Subcore 14-A answers a practical question that follows from [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation): how do recurring patterns of attack on constitutional duties enter the ACMD decision? Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) sets the criteria and safeguards for deciding whether conduct already in Violation Axis slot 7, 8, or 9 is also anti-constitutional misconduct (ACM).
+
+This file names the recurring patterns and routes each one into that same decision model (**Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) sections 5 to 7**). A pattern name is a way in, not a violation finding. Each case is judged by what the conduct actually does.
 
 **Role:** This file is jointly owned with Chapter Fourteen (*Anti-Constitutional Misconduct Designation*), which owns the final ACMD for Violation Axis slot 7, 8, or 9 findings:
 
@@ -70,7 +72,7 @@ This file adds no ACMD criteria and no Chapter Twelve (*Violation Consequences*)
 
 *In plain terms: attacks on constitutional protection tend to repeat in recognizable forms. This file exists so those forms are recognized consistently.*
 
-Capture, manipulation of evidence, and domination of markets or information recur across settings. Without named patterns, each forum would have to recognize them from scratch, and similar cases would be decided differently. This file names the recurring patterns and routes each into Chapter Fourteen's decision, without adding new criteria or new consequences.
+Capture, manipulation of evidence, and domination of markets or information recur across settings. Without named patterns, each forum would have to recognize them from scratch, and similar cases would be decided differently. This file names the recurring patterns and routes each into the Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) decision, without adding new criteria or new consequences.
 
 **Grounded in:**
 
@@ -142,7 +144,7 @@ Materially implicated patterns are assessed together before any anti-constitutio
 
 Process safeguards and lock ownership remain unchanged across all pattern applications:
 
-- **Preserve safeguards and boundary:** Preserve **Chapter Fourteen section 7** safeguards and the **Chapter Fourteen section 3.2** boundary with Chapters Twenty through Twenty-Two.
+- **Preserve safeguards and boundary:** Preserve **Chapter Fourteen section 7** safeguards and the **Chapter Fourteen section 3.2** boundary with Chapters Twenty (*Non-Regression*) through Twenty-Two (*Expansion, Supremacy, and External Legal Orders*).
 - **Consequences stay in Chapter Twelve (*Violation Consequences*):** The one pattern-specific lock hook is the **Forum-Service Standing Lock** for required-recusal failure under [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure and Biased Panel Participation*).
 - **No new criterion:** No subsection below adds an additional ACMD criterion beyond the **Chapter Fourteen section 5** set; each routes evaluation of its named pattern into that set.
 
@@ -857,7 +859,7 @@ When that is the case, all of the following apply:
 - Protected-reporting safeguards apply.
 - Provisional containment is put in place where necessary to prevent continued harm.
 
-This does not itself make a final ACMD. That is decided only under Chapter Fourteen ([§6 Violation Axis Slot 7–9 Anti-Constitutional Designation](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) and [§7 Due-Process Safeguards, Remedy, and Prevention](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention)).
+This does not itself make a final ACMD. That is decided only under Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) ([§6 Violation Axis Slot 7–9 Anti-Constitutional Designation](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) and [§7 Due-Process Safeguards, Remedy, and Prevention](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention)).
 
 <a id="523-personal-accountability-and-non-substitution"></a>
 

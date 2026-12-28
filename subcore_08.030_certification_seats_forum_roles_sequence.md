@@ -81,7 +81,9 @@ A certification is trusted only if the sentients who rely on it know that the op
 
 <br>
 
-This section is how system alignment certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement). [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires every later process to say how it assigns and uses all four seats, and this section is that statement for certification. A certification is a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), so every certification pass has the four seats Chapter Six defines, under the names Chapter Six gives them. This section adds no seat and relaxes no rule of Chapter Six. Other rules in Subcore 8-D and in this file may be stricter, never weaker.
+This section is how system alignment certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement). [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires every later process to say how it assigns and uses all four seats, and this section is that statement for certification.
+
+A certification is a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), so every certification pass has the four seats Chapter Six (*Functional Independence and Separation of Duties*) defines, under the names Chapter Six (*Functional Independence and Separation of Duties*) gives them. This section adds no seat and relaxes no rule of Chapter Six (*Functional Independence and Separation of Duties*). Other rules in Subcore 8-D and in this file may be stricter, never weaker.
 
 <a id="31-the-four-seats"></a>
 #### 3.1 The Four Seats

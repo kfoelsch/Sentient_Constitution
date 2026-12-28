@@ -1,26 +1,30 @@
-<!-- Translation draft: Vietnamese; status: unreviewed; source-sha256: ac62d84edd3d2e559850fedf75972ec95ae16508275b33e1302526ea0ea7a316 -->
+<!-- Translation draft: Vietnamese; status: unreviewed; source-sha256: 579b75a8d70bfa11af46ed5313d6d164940d24a94c82c43c9ea9f82ad6f76b03 -->
 
 <a id="adoption-charter"></a>
+
+Tệp này là một phần của Hiến pháp của các hữu thể có cảm nhận, là tiểu lõi gắn với [Chương Ba Định nghĩa nền tảng](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) và có cùng hiệu lực. Tệp chứa các định nghĩa về thông qua và chuyển tiếp. [Bản đồ Chương Ba](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) liệt kê từng định nghĩa và mã ID.
+
+Tệp này là nguồn hiến định của các định nghĩa về thông qua và chuyển tiếp theo [Chương Ba Định nghĩa nền tảng](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions). Tệp có cùng hiệu lực ràng buộc và được đọc cùng phần lõi và phần còn lại của tiểu lõi.
 
 ### Def.C-I1 Hiến chương tiếp nhận
 
 <details>
 <summary><strong><span style="color: #2563eb;">Dấu vết / liên kết nguồn</span></strong></summary>
 
-- Khuôn khổ hiến định: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **giám sát**, **trách nhiệm giải trình** và **tính kịp thời**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
+- Khuôn khổ hiến định: [Constitutional Tetrad](../../../../core_00.000_preamble.md#constitutional-tetrad) — **giám sát**, **trách nhiệm giải trình** và **tính kịp thời**; [Two Constitutional Aims](../../../../core_00.000_preamble.md#two-constitutional-aims).
 - Nguồn cấp dưới:
-  - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*kiểm tra viên cổng hỏi người lưu giữ hồ sơ; Hiến chương tiếp nhận nêu người lưu giữ đó và cơ quan cần liên hệ*);
-  - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*quyền lưu giữ và mở hồ sơ*); và
-  - [Chapter Twenty-One §12.2](../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*văn kiện tiếp nhận ghi lại hành vi tiếp nhận và là một văn kiện khác*).
+  - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*kiểm tra viên cổng hỏi người lưu giữ hồ sơ; Hiến chương tiếp nhận nêu người lưu giữ đó và cơ quan cần liên hệ*);
+  - [Subcore 10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*quyền lưu giữ và mở hồ sơ*); và
+  - [Chapter Twenty-One §12.2](../../../../core_21.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*văn kiện tiếp nhận ghi lại hành vi tiếp nhận và là một văn kiện khác*).
 - Thành phần cụm: không có. Mục này đứng riêng trong dải Continuity.
-- Đọc cùng:
-  - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition),
-  - [Record Custodian](governance_architecture.md#defa-s36-record-custodian),
-  - [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), và
-  - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational).
-- Phân biệt: Hiến chương tiếp nhận không phải văn kiện mà một cơ quan dùng để tiếp nhận Hiến pháp này (văn kiện tiếp nhận), không phải hồ sơ đang diễn ra của quá trình chuyển tiếp ([Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record)), và cũng không phải [System Charter](systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) hay [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter).
+- Đọc cùng: [Quan hệ Liên bên](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+  - [Adoption Transition Record](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [Adoption Transition](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
+  - [Record Custodian](../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
+  - [Charter Role Map](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
+  - [Public Oversight Baseline Disclosure](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), và
+  - [Privacy (Informational)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
+- Phân biệt: Hiến chương tiếp nhận không phải văn kiện mà một cơ quan dùng để tiếp nhận Hiến pháp này (văn kiện tiếp nhận), không phải hồ sơ đang diễn ra của quá trình chuyển tiếp ([Adoption Transition Record](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)), và cũng không phải [System Charter](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) hay [Constitutional Charter](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
 
 </details>
 
@@ -31,41 +35,49 @@
 - **Định nghĩa**
   - **Trong phạm vi:**
     - **Bao gồm:** Văn kiện được công bố của bên tiếp nhận đã kết thúc Adoption Transition và vượt qua cổng cuối cùng. Văn kiện nêu:
-      - phân công thẩm quyền diễn đàn: diễn đàn nào quyết định các câu hỏi của bên tiếp nhận về mức tin cậy dành cho bên tiếp nhận khác, và đường chuyển lời khuyên kỹ thuật về quyền riêng tư, an ninh đến diễn đàn đó;
-      - [Record Custodian](governance_architecture.md#defa-s36-record-custodian) của bên tiếp nhận đối với Standing Records và đầu mối ở cấp cơ quan để gửi kiểm tra của kiểm tra viên cổng;
-      - mức tin cậy mà bên tiếp nhận dành cho từng bên tiếp nhận khác khi chia sẻ giữa các bên, lý do, lời khuyên kỹ thuật làm căn cứ và lý do nếu không làm theo lời khuyên đó;
-      - tiêu chuẩn mà bên tiếp nhận đã thống nhất với các bên khác; và
-      - [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) tới từng [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) áp dụng cho các hệ thống và tổ chức của bên tiếp nhận.
+      - **Bên chấp nhận là ai và vận hành gì:**
+        - Con trỏ đến văn kiện chấp nhận nêu ai đã chấp nhận và phạm vi chấp nhận.
+        - Danh sách mỗi Cơ quan Độc lập mà [Chương Bảy §7 Các Cơ quan do Hiến pháp này lập](../../../../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) yêu cầu, gồm các nhóm Diễn đàn, ghi rõ của mình, chia sẻ với bên được nêu tên hay dùng từ bên khác, với [Con trỏ Hiến chương](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) đến từng thỏa thuận chia sẻ công bố và từng nhóm bốc thăm dùng chung.
+        - [Con trỏ Hiến chương](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) đến mỗi [Bản đồ Vai trò Hiến chương](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) áp dụng cho hệ thống và cơ quan của bên đó.
+      - **Ai quyết định và các bên khác liên hệ ai:**
+        - [Phân công Thẩm quyền Diễn đàn](../../../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment): các Diễn đàn của mình quyết định, tư vấn và xem xét mức tin cậy dành cho bên khác.
+        - [Người lưu giữ Hồ sơ](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) giữ Hồ sơ Tư cách và đầu mối cấp cơ quan nhận [Kiểm tra Người gác cổng](../../../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) từ bên khác.
+        - [Phần lõi 10-B §9.4 Người lưu giữ dự phòng](../../../../subcore_10.020_standing_assessment.md#94-backup-record-custodian) mà bên đó duy trì.
+        - Văn phòng nhận bộ quyết định của bên khác để công nhận.
+        - Đầu mối liên bên của Văn phòng Lãnh sự và Điều ước Công và con trỏ đến Sổ Điều ước và Nghĩa vụ Đối ngoại công khai theo [Phần lõi 7-O Văn phòng Lãnh sự và Điều ước Công](../../../../subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office).
+      - **Điều khoản với các bên khác:**
+        - [Mức Tin cậy](../../../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust) dành cho mỗi bên khác, cùng lý do và tư vấn kỹ thuật làm căn cứ.
+        - Mỗi [Tiêu chuẩn Liên bên](../../../../definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) đã thỏa thuận với các bên khác.
+        - Quy tắc tiếp nhận thêm bên làm bên chấp nhận, nếu có.
 
-      Công bố Adoption Charter dưới dạng [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). Chỉ nêu cơ quan và vai trò; không nêu địa chỉ, số điện thoại hoặc thông tin liên lạc khác của một sentient được gọi tên, vì chúng được bảo vệ theo [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational).
+      Hiến chương được công bố dưới dạng [Công bố Cơ sở Giám sát Công](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). Hiến chương nêu văn phòng và vai trò, không nêu địa chỉ, số điện thoại hay thông tin liên hệ khác của cá thể có tên, vốn được bảo vệ theo [Quyền riêng tư (Thông tin)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
+
     - **Quy tắc:** Sau khi vượt cổng cuối cùng, công bố văn kiện hậu chuyển tiếp của bên tiếp nhận.
     - **Không phải căn cứ biện hộ:** Chỉ có văn kiện tiếp nhận không chứng minh quá trình chuyển tiếp đã hoàn tất.
   - **Ngoài phạm vi:**
     - Văn kiện tiếp nhận mà một cơ quan dùng để tiếp nhận Hiến pháp này;
-    - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record), văn kiện điều chỉnh quá trình chuyển tiếp và được đóng, lưu trữ khi Adoption Charter tiếp quản;
-    - [System Charter](systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) hoặc [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter); hoặc
-    - Mở rộng phạm vi thông tin được tiết lộ vượt giới hạn tại [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects). Mức tin cậy cho biết ai có thể hỏi và nhận loại câu trả lời nào; tuyệt đối không quyết định phần nào của Standing Record được tiết lộ.
-  - **Phụ thuộc vào:** [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+    - [Adoption Transition Record](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), văn kiện điều chỉnh quá trình chuyển tiếp và được đóng, lưu trữ khi Adoption Charter tiếp quản;
+    - [System Charter](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) hoặc [Constitutional Charter](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); hoặc
+    - Ý nghĩa từng mục thuộc các định nghĩa [Quan hệ Liên bên](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+  - **Phụ thuộc vào:** [Public Oversight Baseline Disclosure](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). Công bố Cơ sở Giám sát Công là mức tối thiểu phải công khai để các thực thể có cảm nhận hiểu, giám sát và phản đối điều ảnh hưởng đến họ. Hiến chương được công bố theo chuẩn này để mọi người, kể cả bên chấp nhận khác, đọc mà không cần yêu cầu. Nội dung là dữ liệu [Type O](../../../../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), mặc định công khai theo phần lõi 4-C §5.
   - Mục này chỉ nêu nghĩa trong Chapter Three. Nghĩa vụ công bố Adoption Charter, nội dung tối thiểu và các mức tin cậy mà bên tiếp nhận có thể dành phải được quy định trong chương vận hành. Mục này không tự tạo ra nghĩa vụ đó.
 <a id="adoption-charter-a"></a>
 - **Cách đo lường và đánh giá**
-  - **Thước đo chính:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Sentient và hệ thống có thể tồn tại bền vững — về sinh thái, đáng tin cậy và xuyên qua các sự cố hay không?*
+  - **Thước đo chính:** [Continuity measurement family](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Sentient và hệ thống có thể tồn tại bền vững — về sinh thái, đáng tin cậy và xuyên qua các sự cố hay không?*
 
     **Đánh giá chính:** Đánh giá liệu:
-    1. Sau khi bên tiếp nhận vượt cổng cuối, Adoption Charter được công bố, dễ tìm dưới dạng Public Oversight Baseline Disclosure và chỉ nêu cơ quan, vai trò hay không;
-    2. phân công thẩm quyền diễn đàn có nêu một diễn đàn tách biệt với vị trí người lưu giữ các hồ sơ mà diễn đàn đó quyết định, đồng thời nêu đường chuyển lời khuyên kỹ thuật hay không;
-    3. kiểm tra của kiểm tra viên cổng gửi đến cơ quan được nêu có đến được người lưu giữ đang hoạt động và được trả lời trong thời hạn phản hồi kiểm tra theo [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) hay không, để [Record Custodian](governance_architecture.md#defa-s36-record-custodian) được ghi trên giấy cũng liên hệ được trong thực tế;
-    4. mỗi mức tin cậy được công bố cùng lý do và lời khuyên kỹ thuật làm căn cứ, và việc không theo lời khuyên có lý do bằng văn bản hay không; và
-    5. các mục có phù hợp với [Charter Role Maps](systems_institutions_charters.md#defc-s92-charter-role-map) áp dụng và xác nhận hoặc thay thế các mục tạm thời trong Adoption Transition Record hay không.
+    1. Hiến chương công khai và dễ tìm từ ngày vượt mốc cuối Chuyển tiếp Chấp nhận dưới dạng công bố cơ sở giám sát công, chỉ nêu văn phòng và vai trò.
+    2. mọi mục đều có, danh sách khớp các Cơ quan Độc lập thực sự hoạt động và thỏa thuận chia sẻ công bố, và mỗi mục liên bên đáp ứng đánh giá riêng trong [Quan hệ Liên bên](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+    3. quy định quan hệ với bên khác hoạt động trong thực tế, có thể liên hệ văn phòng và nhận trả lời, và mức tin cậy được áp dụng như công bố. [Quan hệ Liên bên](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) giải thích cách đánh giá từng phần.
+    4. các mục khớp [Bản đồ Vai trò Hiến chương](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) áp dụng và xác nhận hoặc thay thế từng mục tạm thời trong Hồ sơ Chuyển tiếp.
 <a id="adoption-charter-c"></a>
 - **Điều phải được duy trì**
   - **Sai phạm chính:**
     - đưa Adoption Charter làm bằng chứng về việc tiếp nhận, chứng nhận hoặc hoàn tất Adoption Transition; hoặc
     - công bố thông tin liên lạc của một sentient được nêu tên thay cho đầu mối của cơ quan hay vai trò.
   - **Sai phạm thứ cấp:**
-    - Adoption Charter không được công bố, không thể tìm thấy, không còn hoạt động hoặc lỗi thời vì không được xác nhận trong kỳ rà soát theo [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
-    - Người lưu giữ hoặc đầu mối được nêu không trả lời trong thời hạn phản hồi kiểm tra.
-    - Các mục mâu thuẫn với Charter Role Map.
-    - Mức tin cậy không có lý do được công bố.
-    - Việc rời khỏi lời khuyên kỹ thuật không có lý do bằng văn bản.
-  - **Sai phạm cấp ba:** dùng mức tin cậy để từ chối kiểm tra hợp pháp của kiểm tra viên cổng hoặc mở rộng tiết lộ vượt [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+    - Hiến chương chưa công bố, không tìm được, không hoạt động hoặc lỗi thời do chưa xác nhận trong kỳ xem xét theo [Chương Hai mươi mốt §12.4 Hồ sơ Chuyển tiếp và Hiến chương Chấp nhận](../../../../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter).
+    - Bên khác không liên hệ được văn phòng nêu tên hoặc không nhận trả lời kịp thời.
+    - Danh sách thiếu Cơ quan Độc lập bắt buộc hoặc ghi dùng chung hay mượn mà không có thỏa thuận chia sẻ công bố.
+    - Mục bị thiếu hoặc mâu thuẫn với Bản đồ Vai trò Hiến chương.
+  - Các lỗi trong chính các mục, như mức tin cậy không có lý do công bố hoặc việc từ chối hay trả lời quá mức một kiểm tra người gác cổng hợp lệ, được nêu trong định nghĩa [Quan hệ Liên bên](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).

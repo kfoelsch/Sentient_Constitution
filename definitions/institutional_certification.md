@@ -229,7 +229,10 @@ This file is the constitutional owner of definitions on **institutional certific
     - [Institutional Alignment Certification](institutional_certification.md#defc-i21-institutional-alignment-certification)
     - [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record)
     - [System Data Types Record](system_certification.md#defc-s84-system-data-types-record)
-  - The institutional evaluation, recording, and reevaluation requirements are stated in [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 8, [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents), and [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation); this entry is the Chapter Three meaning only.
+  - This entry is the Chapter Three (*Foundational Definitions*) meaning only. Institutional evaluation, recording, and reevaluation requirements are stated in:
+    - [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 8;
+    - [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents); and
+    - [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation).
 <a id="institutional-data-types-and-handling-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

@@ -151,16 +151,19 @@ This file is the constitutional owner of definitions on **timing and urgency** u
 - **What it is**
   - **In scope:**
     - **Covers:** The band given to a material control failure, integrity incident, data-handling incident, or verified corruption or fraud discovery, by its harm, reversibility, data sensitivity, dependency, and class, and the windows that band sets. Adopting documents may tighten the bands but must not weaken them without lawful authority.
-      - **NU-1 (immediate):** active ongoing harm; unlawful **Type N** access, exposure, or reconstruction risk; active corruption, fraud, or capture in progress; or control collapse affecting rights pathways. Internal escalation and affected-party notice go out inside the notice window. The supervisory, assurance-line, and public declaration is made inside the declaration window. **Type S** or protected-investigation constraints may narrow what the declaration says, and never when it is made.
-      - **NU-2 (expedited):** a confirmed violation, integrity failure, or verified corruption or fraud trigger under [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) with material but contained impact. Affected parties and the independent assurance line are told inside the notice window.
-      - **NU-3 (standard):** a material control weakness or integrity finding that needs resolution but has no active ongoing exposure. Notice goes out inside the notice window, and the matter is included in the next required control declaration if not resolved.
-      - **NU-4 (routine):** baseline controls attestation and non-urgent assurance reporting only, on a published routine cadence aligned with the class-based [Chapter Sixteen §5 review cadence](../core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) where it applies.
-      - **Tier columns:** **NU-1** takes the column of Tier A, **NU-2** Tier B, and **NU-3** Tier C, the same columns as **CU-1** to **CU-3** of [Correction Urgency](timing_and_urgency.md#defc-i13-correction-urgency). **NU-4** takes no tier. A band borrows the column's figures and is not a tier classification.
-      - **Notice window:** the column's intake target, counted from discovery or, where the band needs a verified trigger, from verification. Where the Emergency setting's conditions are met, **NU-1** notice uses the Emergency setting's intake target.
-      - **Declaration window:** for **NU-1** only, the column's outer bound.
-      - Both windows are compliance lines. An institution's published windows may be shorter and never longer.
-      - **Type N** incidents are at least **NU-2**, and **NU-1** while unlawful access, exposure, or reconstruction risk is ongoing.
-      - Routine attestation never replaces the notice an **NU-1**, **NU-2**, or **NU-3** event requires.
+      - **Urgency bands:**
+        - **NU-1 (immediate):** active ongoing harm, unlawful **Type N** access, exposure, or reconstruction risk, active corruption, fraud, or capture in progress, or control collapse affecting rights pathways. Internal escalation and affected-party notice go out inside the notice window. The supervisory, assurance-line, and public declaration is made inside the declaration window. **Type S** or protected-investigation constraints may narrow what the declaration says, and never when it is made.
+        - **NU-2 (expedited):** a confirmed violation, integrity failure, or verified corruption or fraud trigger under [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) with material but contained impact. Affected parties and the independent assurance line are told inside the notice window.
+        - **NU-3 (standard):** a material control weakness or integrity finding that needs resolution but has no active ongoing exposure. Notice goes out inside the notice window, and the matter is included in the next required control declaration if not resolved.
+        - **NU-4 (routine):** baseline controls attestation and non-urgent assurance reporting only, on a published routine cadence aligned with the class-based [Chapter Sixteen §5 review cadence](../core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) where it applies.
+      - **Windows and tier columns:**
+        - **Tier columns:** **NU-1** takes the column of Tier A, **NU-2** Tier B, and **NU-3** Tier C, the same columns as **CU-1** to **CU-3** of [Correction Urgency](timing_and_urgency.md#defc-i13-correction-urgency). **NU-4** takes no tier. A band borrows the column's figures and is not a tier classification.
+        - **Notice window:** the column's intake target, counted from discovery or, where the band needs a verified trigger, from verification. Where the Emergency setting's conditions are met, **NU-1** notice uses the Emergency setting's intake target.
+        - **Declaration window:** for **NU-1** only, the column's outer bound.
+      - **Floors and non-substitution:**
+        - Both windows are compliance lines. An institution's published windows may be shorter and never longer.
+        - **Type N** incidents are at least **NU-2**, and **NU-1** while unlawful access, exposure, or reconstruction risk is ongoing.
+        - Routine attestation never replaces the notice an **NU-1**, **NU-2**, or **NU-3** event requires.
     - **Rule:** Assign the band and its windows using harm, reversibility, data sensitivity, dependency, and class.
     - **Not a defense:** An adopter may tighten bands but cannot weaken them without lawful authority.
   - **Out of scope:**

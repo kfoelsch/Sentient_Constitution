@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2785
+# Archived doc_architecture move history: moves 2626–2801
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -330,3 +330,35 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and eighty-fourth move (Draft Subcore 7-E public risk office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.2, 5.4, 7 in all 19 languages. Compared these sections with the signed baseline at move 2178; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and eighty-fifth move (Draft Subcore 7-P public infrastructure office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.1 in all 19 languages. Compared these sections with the signed baseline at move 1746; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and eighty-sixth move (Draft Subcore 7-Y public health office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3, 3.1, 3.2, 7.1, 7.2, 8.2, 9.4, 10 in all 19 languages. Compared these sections with the signed baseline at move 2469; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and eighty-seventh move (Draft Subcore 7-Q public ecology office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6 in all 19 languages. Compared these sections with the signed baseline at move 1746; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and eighty-eighth move (Move the countercyclical default into the cycle gauge section, custodian decision, 2026-12-27, wording only).** Subcore 17-B §4.3 (*Moving Against the Economy Is the Default*) is now §5.4, beside the gauge it refers to. No rule changes. Committed.
+
+**Two thousand seven hundred and eighty-ninth move (Draft Subcore 2-A process monitoring and statistical process control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2 in all 19 languages. Compared these sections with the signed baseline at move 2231; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninetieth move (Draft Subcore 2-B root cause analysis and corrective action, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 9, 10, 11 in all 19 languages. Compared these sections with the signed baseline at move 1977; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-first move (Draft Subcore 4-B data governance, Type O baseline, and sentient control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-second move (Add seasonal adjustment to Subcore 17-B, custodian decision, 2026-12-27, changes meaning).** Readings of the cycle gauge are adjusted for the usual pattern of the seasons (§5.2). New §6.4 (*Through the Seasons*) plans adjustable work for local slow seasons and readies money for seasonal need, without changing the total for the year. Committed.
+
+**Two thousand seven hundred and ninety-third move (Tier 3 section_split: clear all 9 entries in Subcore 10-B, 70 → 61, custodian, asked in session, 2026-12-27, layout only).** Split all 9 `SECTION-SPLIT-01` entries in `subcore_10.020_standing_assessment.md` into numbered subsections with lead-in prose (§4.2 → §§4.2.1–4.2.3, §4.4 → §§4.4.1–4.4.3, §6.3 → §§6.3.1–6.3.3, §7.9 → §§7.9.1–7.9.3, §8.3 → §§8.3.1–8.3.3, §9.1 → §§9.1.1–9.1.4, §9.2 → §§9.2.1–9.2.5, §9.3 → §§9.3.1–9.3.6, and §9.4 → §§9.4.1–9.4.7). Also broke overlong bullets and dense reference sentences into sub-bullets across those sections, shrinking `tools/architecture/baselines/structure_density.json` by 23 (1631 → 1608) and `tools/architecture/baselines/reference_density.json` by 3 (466 → 463), shrank `tools/architecture/baselines/section_split.json` (70 → 61), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
+
+**Two thousand seven hundred and ninety-fourth move (Draft Subcore 4-C open and audit-accessible data types, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-fifth move (Draft Subcore 4-D restricted and non-accessible data types, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 5, 5.1 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-sixth move (Let project pace follow the cycle gauge, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §6.1 adds the pace of started projects as a second lever beside new starts: faster when the gauge is low and slower when it is high, only where viable, under terms set in the contract, and never stopped. Aligned Subcores 7-P §5.2 and 7-Q §5.2, which had limited the throttle to new starts. Committed.
+
+**Two thousand seven hundred and ninety-seventh move (Draft Subcore 4-E creative works and commercial grants, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 5.3, 5.4, 8.4, 8.6 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-eighth move (Balance spending between regions, custodian decision, 2026-12-27, changes meaning).** New Subcore 17-B §8 divides steady work and adjustable spending between regions by a published formula: by default half by population, and half weighted for how far the region's median sentient falls below the adopter's median and how far its lower-earning half falls below its own. Essentials follow need and are never limited by it. Records moves from §8 to §9. Updated Chapter Seventeen §3 and the README. Committed.
+
+**Two thousand seven hundred and ninety-ninth move (Add environmental condition to the regional formula, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §8 now has three default parts: half by population, a quarter by economic condition, and a quarter by environmental condition. New §8.3 counts the environment where sentients live, damaged ecosystems, and the care of healthy ones. Those who caused damage pay for it, and new damage a region allowed adds nothing to its amount. *Keeping It Fair* moves to §8.4. Aligned Subcore 7-Q §5.2. Committed.
+
+**Two thousand eight hundredth move (Draft Subcore 4-F integrity triggers and enforcement, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3.4, 3.5, 6, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 8, 8.1, 8.2, 8.3, 8.4 in all 19 languages. Compared these sections with the signed baseline at move 2537; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand eight hundred and first move (Draft Subcore 3-A definition structure and component requirements, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 4.4 in all 19 languages. Compared these sections with the signed baseline at move 1747; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.

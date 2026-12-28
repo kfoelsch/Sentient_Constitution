@@ -1,0 +1,89 @@
+# Def.C-S10.2 - ru
+
+<!-- AI-assisted draft, unreviewed. Source: definitions/capture_and_resistance.md, definition SHA-256 80dd89a2e23721bc71b13dd2f5778c4692e25cbc65f130ebdd93cd123960914c. -->
+
+<a id="system-capture"></a>
+
+#### Def.C-S10.2 Захват системы
+
+<details>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
+
+- Читать вместе с: Компонент группы
+  - [Конституционная тетрада](../../../../core_00.000_preamble.md#constitutional-tetrad) (Подотчетность; Надзор);
+  - [Глава вторая §17](../../../../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
+  - [существенные интересы](../../../../core_00.000_preamble.md#material-stake);
+  - [Глава вторая §17 Управление под дисциплиной попечения](../../../../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
+  - [Глава вторая §19 Согласование стимулов и захват системы](../../../../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Компонент группы: [Системные эффекты и захват](../../../../definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
+- Читать вместе с:
+  - [Противодействие захвату](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture),
+  - [Захват путей разрешения (названная форма)](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways),
+  - [Согласование стимулов](../../../../definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
+  - [Надзор](../../../../definitions/apex_oversight_leg.md#oversight-constitutional),
+  - [Подотчетность](../../../../definitions/apex_accountability_leg.md#accountability),
+  - [Оспоримость](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Системный](../../../../definitions/capture_and_resistance.md#defc-s103-systemic),
+  - [Системная существенность](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
+  - [Ухудшение доверия и вводящая в заблуждение опора](../../../../definitions/stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance).
+
+</details>
+
+<br>
+
+*Проще говоря, когда сосредоточенные стимулы или власть искажают управление, надзор или возможность оспаривания, система перестает отвечать конституционным обязанностям.*
+
+<a id="capture-of-resolution-pathways"></a>
+
+- **Что это**
+  - **В пределах:**
+    - **Контроль или предвзятость от сосредоточенных стимулов или власти, искажающие:**
+      - [Управление](../../../../definitions/governance_architecture.md#defa-s43-governance);
+      - [Надзор](../../../../definitions/apex_oversight_leg.md#oversight-constitutional); [Оспоримость](../../../../definitions/accountability_and_redress.md#defa-s17-contestability).
+    - Правило: оценивать, искажают ли сосредоточенные власть или стимулы перечисленные функции.
+    - Не оправдание: раскрытая законная власть без искажения не доказывает захват.
+  - **Названная форма: Захват путей разрешения:**
+    - **Что охватывает: сосредоточенные стимулы, контроль или привилегированная информация искажают действия лиц, процессы, потоки данных или органы, решающие расчеты по условным требованиям или сходные исходы, значимые для прав.**
+    - **Термин: эти решающие стороны названы [Источники расчета](../../../../definitions/markets_incentives_innovation.md#defa-s65-settlement-source) в [Глава вторая §19.5 Условные требования, азартные игры и рынки событийных контрактов](../../../../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets).**
+    - **За пределами: обычная рыночная конкуренция, раскрытая защита интересов или неконтролирующее участие без такого искажения.**
+  - **За пределами:** Обычное сосредоточенное влияние или раскрытая законная власть без искажения управления, надзора, оспоримости или источников расчета.
+<a id="system-capture-a"></a>
+<a id="capture-of-resolution-pathways-a"></a>
+- **Измерение и оценка**
+  - **Основная мера:** [Семейство измерений Непрерывности](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Могут ли чувствующие существа и системы сохраняться экологически, надежно и при сбоях?*
+
+    **Основная оценка: выявлять искажение влияния и результатов. Признаки концентрации:**
+    - длительный контроль большой доли решений, ресурсов или результатов;
+    - контроль критических проходов, обязательных для других;
+    - односторонняя зависимость, делающая смену дорогой или непрактичной;
+    - скрытые пути владения или осуществления бенефициарного контроля;
+    - **Для названной формы**
+      - независимы ли источники расчета от сторон с существенным интересом;
+      - используются ли несколько источников, где возможно;
+      - можно ли оспорить пути спора;
+      - разделены ли роли создания рынка, расчета и судейства, когда конфликты могут исказить исход.
+  - **Вторичная мера: сопутствующие меры, выявляющие захват даже при видимо целостном формальном управлении**
+    - [Согласование стимулов](../../../../definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment);
+    - [Системный](../../../../definitions/capture_and_resistance.md#defc-s103-systemic);
+    - [Системная существенность](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
+    - [Ухудшение доверия и вводящая в заблуждение опора](../../../../definitions/stewardship_and_trust.md#defc42-trust-degradation-and-misleading-reliance);
+    - Для названной формы эти меры проверяют разрешение и предвзятость: [Своевременное разрешение](../../../../definitions/accountability_and_redress.md#defa-s123-timely-resolution), [Оспоримость](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [Надзор](../../../../definitions/apex_oversight_leg.md#oversight-constitutional), [Расхождение косвенных показателей](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence), проверяет, заменяют ли цены, шансы или показатели урегулирования независимую дисциплину разрешения исходов.
+
+  - **Вторичная оценка: при оценке основного прослеживания:**
+    - Недостающие гарантии: читать с [Противодействие захвату](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture), чтобы проверить отсутствие предвидимых гарантий.
+    - Маршруты разрешения: читать с [Захват путей разрешения (названная форма)](../../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), когда пути расчета [существенно затронутый](../../../../definitions/materiality_and_scrutiny.md#materially-implicated).
+    - Скрытое искажение: проверить, сохраняется ли оно за формально соответствующими структурами управления.
+<a id="system-capture-c"></a>
+<a id="capture-of-resolution-pathways-c"></a>
+- **Что должно соблюдаться**
+  - **Первичный сбой: скрытые или косвенные структуры контроля существенно влияют без проверяемого раскрытия на:**
+    - управление;
+    - судейство;
+    - распределение ресурсов.
+  - Вторичный сбой: не выявлять, не раскрывать и не смягчать захват, когда он [существенно затронутый](../../../../definitions/materiality_and_scrutiny.md#materially-implicated).
+  - **Сбой названной формы: когда она существенно затронута, система обязана выполнить эти требования. Любое из следующего является сбоем:**
+    - Предвзятый или непроверяемый расчет: заинтересованные стороны контролируют или искажают источник либо делают систему непроверяемой.
+    - Ложная метка захвата: применять метку без реальной предвзятости или контроля.
+    - Опора на расходящиеся показатели: считать цены, вероятности или метрики расчета решающими при наблюдаемом существенном [Расхождение косвенных показателей](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence).
+
+---

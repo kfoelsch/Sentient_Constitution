@@ -218,7 +218,7 @@ Classification, sanctions, standing measurement, adjudicative workflow, and proc
   - **Final offense classification:**
     - Chapter Ten (*Standing Assessment*) for the Violation Axis slot; and
     - Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) for ACMD determinations;
-  - **Sanction taxonomy:** Chapters Ten to Thirteen;
+  - **Sanction taxonomy:** Chapters Ten (*Standing Assessment*) to Thirteen (*Final Effect, Restoration, and Enforcement*);
 - **Measurement, workflow, and procedure:**
   - **Standing measurement:** Chapter Ten (*Standing Assessment*);
   - **Adjudicative workflow:** Chapter Fifteen (*Standards, Routing, and Forum Cases*); and
@@ -250,7 +250,7 @@ Future additions that touch offense-flavored, sanction-flavored, or classificati
 > - **procedural and custody validity** for amendment, ratification, and adoption — **Chapter Twenty-One** (*Amendment and Ratification*) in [`core_21.000_amendment_ratification.md`](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity); and
 > - **detailed institutional procedure, staffing mechanics, and cross-implementation joint structural integration** for review execution — designated implementation text and owner chapters named in the [Chapter One (*Constitutional Map*) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 >
-> Owner layers must not be read as relocating constitutional validity standards out of **Chapters Twenty and Twenty-One**, Contribution Axis / Violation Axis measurement authority out of the unified scale in **Subcore 10-D §8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*), or ACMD authority out of **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*). Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) does not assign the numeric slot. For a non-operative architecture walkthrough, see [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md).
+> Owner layers must not be read as relocating constitutional validity standards out of **Chapters Twenty (*Non-Regression*) and Twenty-One (*Amendment and Ratification*)**, Contribution Axis / Violation Axis measurement authority out of the unified scale in **Subcore 10-D §8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*), or ACMD authority out of **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*). Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) does not assign the numeric slot. For a non-operative architecture walkthrough, see [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md).
 
 </details>
 

@@ -1,44 +1,44 @@
 # Def.C-I3 採択移行記録
 
-AI 支援による翻訳草案、未レビュー。英語原文 `definitions/adoption_and_transition.md`、SHA-256 `e9ab830b033dc5f5030f6368d485ce4e1a79fc8bd7e2451ec34644680dfe5959`。
+AI 支援による翻訳草案、未レビュー。英語原文 `definitions/adoption_and_transition.md`、SHA-256 `6086c3feb2ac07e9b2b10dbce47cd1d8a3c8a4ce2a20b0d9c0b4d53e82904e97`。
 
 #### Def.C-I3 採択移行記録
 
 <details>
 <summary><strong><span style="color: #2563eb;">追跡情報</span></strong></summary>
 
-- 正式な所管：[第XXXIII条](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*採択移行の統治、継続性、基準再設定*）。
+- 正式な所管：[第XXXIII条](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*採択移行の統治、継続性、基準再設定*）。
 - クラスター構成要素：なし。この項目は継続性分野に単独で属します。
 - 下流の根拠：
-  - [第XXXIII-A条](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*段階的採択と権利最低基準の継続性*）。
-  - [CS-4.350](../../../../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)（*採択移行の憲法および移行統治*）。
-  - [CI-4.275](../../../../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)（*採択移行の統治と機関の進化*）。
-  - [第15章 §5.6 採択移行記録への異議](../../../../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6)（*フォーラムが採択移行記録への異議を審理する方法*）。
-- 以下と併せて読む：
-  - [採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)、
-  - [採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)、
-  - [採択移行ゲート](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)、
-  - [採択移行ゲート基準](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)、および
-  - [運用開始](../../../../definitions/system_certification.md#defc-i18-go-live)。
+  - [第XXXIII-A条](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*段階的採択と権利最低基準の継続性*）。
+  - [CS-4.350](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)（*採択移行の憲法および移行統治*）。
+  - [CI-4.275](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)（*採択移行の統治と機関の進化*）。
+  - [第15章 §5.6 採択移行記録への異議](../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6)（*フォーラムが採択移行記録への異議を審理する方法*）。
+- 以下と併せて読む：:
+  - **移行と引継ぎ:**
+    - [採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)
+    - [採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)
+  - **確認段階と稼働開始:**
+    - [採択移行ゲート](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
+    - [採択移行ゲート基準](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+    - [運用開始](../../../../definitions/system_certification.md#defc-i18-go-live).
 - 区別：採択移行記録は、機関がこの憲法を採択する文書ではなく、移行終了後の確定した取り決めを示す[採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)でもありません。
 
 </details>
 
 <br>
 
-*平易に言えば、**採択移行記録**は、採択者の[採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)に関する公開され、更新され続ける記録です。段階計画、通過・未通過のゲート、権利最低基準達成台帳、責任者、暫定権限とその制限、失敗時の退出経路や基準再設定を記載します。また、後に採択憲章が確定する照会情報を暫定であると明示して保持します。採択者が安定状態に達すると採択憲章が引き継ぎ、採択移行記録は履歴を保ったまま閉鎖・保存されます。*
+*簡単に言えば、**採択移行記録**は採択者が公表する[採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)の進捗記録です。一つの機関が新しいシステムや手続を導入する際、複数の移行審査段階を持つことがあります。機関ごとに通過済みと未通過の段階、審査待ちか審査済みで未達なのかが分かります。*
+
+*記録には段階的計画、各権利最低基準への進捗、責任者、暫定権限の限界、失敗時の退出や基準の再設定も示します。一部の項目は採択憲章が確定するまで暫定と表示します。安定状態に達すると憲章が引き継ぎ、記録は履歴を保ったまま閉鎖、保存されます。*
 
 - **定義**
   - **対象範囲:**
     - **含むもの:** 採択文書の発効日から安定段階の開始まで、採択者が[採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)を記録する公開文書。次を記録します。
-      - 段階計画と[採択移行ゲート基準](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)、各ゲートの結果、その根拠となる検証済み証拠。
-      - 権利最低基準の達成台帳：各開始時測定値、未解消の達成不足、日付付きの達成経路。
-      - 採択移行の責任者と審査機関。
-      - 暫定権限、その制限、各再承認または基準再設定。
-      - 実施された失敗時退出経路。
-      - [採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)が確定する暫定情報。フォーラム権限の割当て、地位記録の管理者とゲートキーパー確認の連絡先、付与する信頼水準をそれぞれ暫定と表示します。
+      - **計画と進捗：** 段階的計画とその[採択移行審査基準](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)、機関ごとの通過済みおよび未通過の[採択移行審査段階](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)（未審査を含む）、各決定と結果および検証済み証拠、各開始測定値、未達の差、日付付き経路を記した権利最低基準達成台帳。
+      - **責任と権限：** 移行責任者と審査機関、暫定権限とその限界、各再承認または基準再設定、実施した失敗時の退出。
+      - **暫定項目：** [採択憲章](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)が確定するまで、[フォーラム権限の割当て](../../../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment)、資格記録の管理者と[ゲートキーパー確認](../../../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check)の連絡先、付与された各[信頼水準](../../../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust)を暫定と表示します。最終段階で憲章が確認または置換し、記録を閉鎖、保存します。
 
-      最終ゲートでは暫定情報を採択憲章で確認または置換し、採択移行記録を閉鎖して保存します。
     - **規則:** 採択文書の発効日から採択者の移行記録を公開します。
     - **抗弁にならないもの:** 採択憲章だけでは採択移行記録に代わりません。
   - **対象外:**
@@ -47,16 +47,17 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/ado
     - 新システムまたは実質的拡張の[運用開始](../../../../definitions/system_certification.md#defc-i18-go-live)記録。
     - スチュワードシップの自己適用宣言。これは段階への移行、ゲート証拠、有効な採択ではありません。
   - **依存先:** [採択移行](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)。
-  - 計画、ゲート、台帳、暫定権限の実体規則は[第XXXIII条](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*採択移行の統治、継続性、基準再設定*）およびその下位条項に定めます。この項目は第3章の意味だけを示し、新たな義務を作りません。
+  - 計画、ゲート、台帳、暫定権限の実体規則は[第XXXIII条](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*採択移行の統治、継続性、基準再設定*）およびその下位条項に定めます。この項目は第3章の意味だけを示し、新たな義務を作りません。
 <a id="adoption-transition-record-a"></a>
 - **測定と評価**
   - **主な測定:** [継続性の測定ファミリー](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *感覚ある存在とシステムは、生態学的に、確実に、障害を越えて存続できるか。*
 
     **主な評価:** 次を確認します。
-    1. 採択文書の発効日から記録が公開・更新され、各ゲートの結果と証拠が記録されているか。
-    2. 台帳に各権利最低基準の開始時測定値、未解消の達成不足、日付付き経路があり、記録された再承認により暫定権限が時間とともに縮小しているか。
-    3. 暫定情報に暫定表示があり、確定事項として提示されていないか。
-    4. 最終ゲートで暫定情報が採択憲章により確認または置換され、記録が閉鎖・保存され、採択者の管理者への連絡方法を示す公開文書が存在しない期間がなかったか。
+    1. 採択文書の発効日から記録が公表、更新されている.
+    2. 各機関の通過済みと未通過の段階、各決定の結果と検証済み証拠を特定できる.
+    3. 台帳に各開始測定値、未達の差、日付付き経路があり、記録された再承認で暫定権限が縮小する.
+    4. 暫定項目に表示があり、確定済みとして提示されていない.
+    5. 最終段階で憲章が暫定項目を確認または置換し、記録が閉鎖、保存され、管理者への連絡方法を示す公表文書がない期間がなかった.
 <a id="adoption-transition-record-c"></a>
 - **満たすべきこと**
   - **主な違反:**
@@ -69,3 +70,5 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/ado
     - 台帳項目に開始時測定値または日付付き経路がない。
     - 暫定情報が定めた期間を超えて残る。
   - **第三次違反:** 移行の履歴を消去または隠す方法で記録を保存すること。
+
+---

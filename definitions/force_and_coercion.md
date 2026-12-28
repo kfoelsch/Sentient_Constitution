@@ -355,11 +355,13 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Test what the measure does in substance: does its effect foreclose [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), regardless of its procedural form? Detect:
 
     - re-introduction framings that route the prohibited measure through:
-      - Subcore 10-D impact slots or Chapter Fourteen designation ("final slot 8 / slot 9" predicates);
-      - **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) emergency measures;
-      - **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition or re-baselining governance;
-      - adopter-document custody; or
-      - comparable mechanisms;
+      - **Standing and emergency routes:**
+        - Subcore 10-D impact slots or Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation ("final slot 8 / slot 9" predicates);
+        - **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) emergency measures;
+      - **Transition, custody, and comparable routes:**
+        - **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition or re-baselining governance;
+        - adopter-document custody; or
+        - comparable mechanisms;
     - "rehabilitation infeasibility" or "less-restrictive measures cannot achieve safety" framings used to carry the prohibited measure past the categorical prohibition in **Article XXIX-B** (*Restriction Floors*);
     - use of a nominally reversible durable-containment regime under **Article XXIX-B** (*Restriction Floors*) as a predicate for the prohibited measure; and
     - re-labeling of an involuntarily-imposed outcome as "voluntary" to route around this entry into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*):

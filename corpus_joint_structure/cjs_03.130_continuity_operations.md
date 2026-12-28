@@ -428,7 +428,11 @@ Dependency-based coercion and reputation-lock pathway integrity
     **Primary assessment:** Evaluation must compare economic dependence, credential or account custody, data and reputation systems, visibility controls, retaliation risk, access to review, and practical alternatives together. Reviewers must verify that formal labels such as marriage, employment, tenancy, membership, contract, or platform account status do not hide dependency sabotage, isolation, reproductive pressure, reputation threats, or comparable coercive leverage that blocks meaningful exit or remedy.
 <a id="dependency-based-coercion-and-reputation-lock-pathway-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** An exit, reporting, remedy, or participation pathway if it recognizes only isolated incidents while ignoring a pattern that functionally blocks exit or challenge; requires a formal relationship label before dependency sabotage can be routed; lets reputation, scoring, or visibility tools trap dependent participants; or treats private association, conscience, household, or community context as a blanket reason to make coercive control illegible.
+  - **Primary failure:** An exit, reporting, remedy, or participation pathway fails if it:
+    - recognizes only isolated incidents while ignoring a pattern that functionally blocks exit or challenge;
+    - requires a formal relationship label before dependency sabotage can be routed;
+    - lets reputation, scoring, or visibility tools trap dependent participants; or
+    - treats private association, conscience, household, or community context as a blanket reason to make coercive control illegible.
 
 <a id="digital-self-service-pathway-integrity"></a>
 Digital self-service pathway integrity
@@ -445,7 +449,17 @@ Digital self-service pathway integrity
     **Primary assessment:** Evaluation must compare entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
 <a id="digital-self-service-pathway-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A self-service pathway fails if it substitutes choice architecture for informed consent; makes exit, downgrade, renewal control, or obligation management materially harder than entry without a narrow documented exception; requires telephone, postal mail, or in-person-only exit where comparable entry was self-service without a justified basis; hides exit behind unrelated tasks; mislabels continued obligations or charges; uses deceptive urgency, guilt, fear, or repetitive refusal cycles as the primary retention tactic; or denies substantive accessibility parity for exit and obligation management. Where recurring or transaction-linked charges apply, this rule is read with the **primary owner**'s billing-integrity requirements.
+  - **Primary failure:** A self-service pathway fails if it:
+    - **Friction and channel traps:**
+      - substitutes choice architecture for informed consent;
+      - makes exit, downgrade, renewal control, or obligation management materially harder than entry without a narrow documented exception;
+      - requires telephone, postal mail, or in-person-only exit where comparable entry was self-service without a justified basis;
+      - hides exit behind unrelated tasks;
+    - **Deception, pressure, and accessibility:**
+      - mislabels continued obligations or charges;
+      - uses deceptive urgency, guilt, fear, or repetitive refusal cycles as the primary retention tactic; or
+      - denies substantive accessibility parity for exit and obligation management.
+    Where recurring or transaction-linked charges apply, this rule is read with the **primary owner**'s billing-integrity requirements.
 
 <a id="exit-feasibility-disclosure-and-dependency-transparency"></a>
 Exit-feasibility disclosure and dependency transparency

@@ -33,7 +33,7 @@
 
 <br>
 
-Subcore 10-F, read with Chapters Eleven to Thirteen, is the constitutional owner of **standing integration and standing effects**, including attachments, the consequence-facing use of Subcore 10-D descriptors, standing locks, remedy assignment, voluntary public accountability expression, and enforcement anchors.
+Subcore 10-F, read with Chapters Eleven (*Contribution Consequences*) to Thirteen (*Final Effect, Restoration, and Enforcement*), is the constitutional owner of **standing integration and standing effects**, including attachments, the consequence-facing use of Subcore 10-D descriptors, standing locks, remedy assignment, voluntary public accountability expression, and enforcement anchors.
 
 <a id="1-purpose-role-and-scope"></a>
 
@@ -58,7 +58,7 @@ A **[gated pathway](definitions/standing.md#defa35-gated-pathway)** is a specifi
 **Role:** Where this file sits:
 
 - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) come first. This file takes their Standing Records and slots as fixed.
-- Chapters Ten through Thirteen together own standing integration and standing effects:
+- Chapters Ten (*Standing Assessment*) through Thirteen (*Final Effect, Restoration, and Enforcement*) together own standing integration and standing effects:
   - this file opens the group. It fixes the Standing Records the group starts from ([§3 Chapter Ten Records Do Not Change](#3-chapter-ten-records-do-not-change)) and sets the eight-step order every decision follows ([§4.4 Processing Order](#44-processing-order));
   - [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) holds the contribution consequences;
   - [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) holds the violation consequences; and

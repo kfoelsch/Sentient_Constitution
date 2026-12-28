@@ -855,7 +855,14 @@ Product and service health and safety information
     **Primary assessment:** Reviewers must compare what the system says in every channel it uses with actual contents, supplier records, test results, and change records, including channels run by resellers and other third parties, and must check that sentients who depend on the information can find and use it.
 <a id="product-and-service-health-and-safety-information-c"></a>
 - **What must hold**
-  - **Primary failure:** A system fails if it states or implies that a product is safe, healthy, or free of an allergen or ingredient without having checked; leaves out a known hazard or allergen; buries safety information where the sentients who need it will not see it; passes along supplier claims it has reason to doubt; or lets old information stay live after the product has changed.
+  - **Primary failure:** A system fails if it:
+    - **Unverified or omitted hazards:**
+      - states or implies that a product is safe, healthy, or free of an allergen or ingredient without having checked;
+      - leaves out a known hazard or allergen;
+      - buries safety information where the sentients who need it will not see it;
+    - **Unchecked or stale claims:**
+      - passes along supplier claims it has reason to doubt; or
+      - lets old information stay live after the product has changed.
 
 <a id="ratings-rankings-and-paid-promotion"></a>
 Ratings, rankings, and paid promotion

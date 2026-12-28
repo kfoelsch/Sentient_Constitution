@@ -707,11 +707,11 @@ Subcore 7-H public tax office is partially drafted in [Subcore 7-H public tax of
 
 Subcore 7-N public compensation office is partially drafted in [Subcore 7-N public compensation office](2026-12-27/ch07n_public_compensation_office/README.md). Sections 5.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 7-P public infrastructure office is partially drafted in [Subcore 7-P public infrastructure office](2026-12-27/ch07p_public_infrastructure_office/README.md). Headings 5.1, 2, 4 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 7-P public infrastructure office is partially drafted in [Subcore 7-P public infrastructure office](2026-12-27/ch07p_public_infrastructure_office/README.md). Headings 5.1, 2, 4, 5, 6 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 7-Y public health office is partially drafted in [Subcore 7-Y public health office](2026-12-27/ch07y_public_health_office/README.md). Sections 3, 3.1, 3.2, 7.1, 7.2, 8.2, 9.4, 10 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 7-Q public ecology office is partially drafted in [Subcore 7-Q public ecology office](2026-12-27/ch07q_public_ecology_office/README.md). Headings 6, 2, 4, 5.1 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 7-Q public ecology office is partially drafted in [Subcore 7-Q public ecology office](2026-12-27/ch07q_public_ecology_office/README.md). Headings 6, 2, 4, 5.1, 5 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 2-A process monitoring and statistical process control is partially drafted in [Subcore 2-A process monitoring and statistical process control](2026-12-27/ch02a_process_monitoring_statistical_process_control/README.md). Sections 2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
@@ -727,15 +727,15 @@ Subcore 4-E creative works and commercial grants is partially drafted in [Subcor
 
 Subcore 4-F integrity triggers and enforcement is partially drafted in [Subcore 4-F integrity triggers and enforcement](2026-12-27/ch04f_integrity_triggers_enforcement/README.md). Sections 3.4, 3.5, 6, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 8, 8.1, 8.2, 8.3, 8.4 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 3-A definition structure and component requirements is partially drafted in [Subcore 3-A definition structure and component requirements](2026-12-27/ch03a_definition_structure/README.md). Sections 4.1, 4.2, 4.4 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 3-A definition structure and component requirements is partially drafted in [Subcore 3-A definition structure and component requirements](2026-12-27/ch03a_definition_structure/README.md). Headings 4.1, 4.2, 4.4, 4 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 3-B definition integrity, evasion, and non-compliance is partially drafted in [Subcore 3-B definition integrity, evasion, and non-compliance](2026-12-27/ch03b_definition_integrity/README.md). Sections 4.1.1, 4.2, 4.3, 4.4, 4.5, 5.5 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 4-A data types is partially drafted in [Subcore 4-A data types](2026-12-27/ch04a_data_types/README.md). Sections 3, 3.1, 3.2, 3.3, 4.1.3 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 7-O public consular and treaty office is partially drafted in [Subcore 7-O public consular and treaty office](2026-12-27/ch07o_public_consular_and_treaty_office/README.md). Sections 2 have unreviewed drafts in all 19 languages.
+Subcore 7-O public consular and treaty office is partially drafted in [Subcore 7-O public consular and treaty office](2026-12-27/ch07o_public_consular_and_treaty_office/README.md). Headings 2, 5, 6, 4 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 7-R public contracting office is partially drafted in [Subcore 7-R public contracting office](2026-12-27/ch07r_public_contracting_office/README.md). Sections 2, 6 have unreviewed drafts in all 19 languages.
+Subcore 7-R public contracting office is partially drafted in [Subcore 7-R public contracting office](2026-12-27/ch07r_public_contracting_office/README.md). Headings 2, 6, 5 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Chapter Seventeen assemblies is partially drafted in [Chapter Seventeen assemblies](2026-12-26/ch17_assemblies/README.md). 18 headings match current text. Earlier changed headings need review.
 
@@ -744,3 +744,19 @@ Reused the migrated Spanish entries for [Agency, Consent, and Anti-Coercion](def
 Subcore 17-B public spending and the economic cycle is fully drafted in [Subcore 17-B public spending](2026-12-27/ch17b_public_spending_and_economic_cycle/README.md). 31 of 31 headings have unreviewed drafts in all 19 languages.
 
 Def.A-S2 and its separate member definitions Def.A-S2.1 and Def.A-S2.2 have [protected-reporting drafts](definitions/protected_reporting/) in all 19 languages. The drafts match the signed English baseline and await independent review.
+
+Added unreviewed drafts for Def.C-I45, Def.C-S10, Def.C-S10.3, Def.P-S3 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
+
+Added unreviewed drafts for Def.P-S3.1, Def.P-S3.2, Def.C-S10.4 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
+
+Reused the historical [Preamble §2](2026-12-27/ch00_preamble/README.md) drafts in all 19 languages after verifying the heading against the signed baseline. Other headings remain pending.
+
+Added unreviewed drafts for Def.I-I6, Def.C-S10.2, Def.O-I1 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
+
+Added unreviewed drafts for Def.C-I2, Def.C-I3, Def.O-I2 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
+
+Added unreviewed drafts for Def.C-I1, Def.P-S2.1, Def.P-S2.2, Def.O1.7 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
+
+Added unreviewed drafts for Def.O1.8, Def.O1.6 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
+
+Added unreviewed drafts for Def.O1.2, Def.P-S3.4 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.

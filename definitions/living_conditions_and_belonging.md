@@ -179,7 +179,10 @@ This file is the constitutional owner of definitions on **living conditions and 
   - **Primary failure:** either condition applies
     - narrowings, displacements, exclusions contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), or category-label exclusions that defeat community-level continuity without satisfying **Article VI-C** (*Nondiscrimination*) [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) tests
     - using this entry or [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md) incorporation to cut land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding documents
-  - **Secondary failure:** adopter narrowing below the adopter's own prior recognition floor ([Chapter Twenty non-regression](../core_20.000_non_regression.md); [Chapter Twenty-Three §4 Safeguards](../core_23.000_incorporation.md#4-safeguards) safeguards and [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) clearly adopted baseline with the [Fullest Protective Effect](interpretation_and_compliance.md#defi-i8-fullest-protective-effect));
+  - **Secondary failure:** adopter narrowing below the adopter's own prior recognition floor, under:
+    - [Chapter Twenty Non-Regression](../core_20.000_non_regression.md);
+    - [Chapter Twenty-Three §4 Safeguards](../core_23.000_incorporation.md#4-safeguards); and
+    - [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) clearly adopted baseline with the [Fullest Protective Effect](interpretation_and_compliance.md#defi-i8-fullest-protective-effect);
   - **Tertiary failure:** misreading the boundary of this entry, including:
     - category-label framings substituting for capability-functional evaluation; and
     - reading this entry as adjudicating historical territorial claims, creating a restitution mandate, or narrowing [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) ecosystem-integrity floors.

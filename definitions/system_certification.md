@@ -1137,7 +1137,11 @@ This file is the constitutional owner of definitions on **system certification**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. the System Certification Record states the data types materially in scope; the purpose, recipients, and basis for each; the derived or inferred data the system produces; and the handling, separation, lifecycle, and attribution posture required by Subcore 4-A (*Data Types*);
+    1. the System Certification Record states:
+       - the data types materially in scope;
+       - the purpose, recipients, and basis for each;
+       - the derived or inferred data the system produces; and
+       - the handling, separation, lifecycle, and attribution posture required by Subcore 4-A (*Data Types*);
     2. typing follows functional effect under Subcore 4-A (*Data Types*) and [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation), not declared intent, [System Charter](systems_institutions_charters.md#defc-s911-system-charter) text alone, or self-description alone;
     3. rationale for ambiguous or multi-type data, the most recent scheduled re-evaluation, justified disclosure restrictions with public substitutes, and Type O coverage where applicable are stated and independently reviewable; and
     4. where [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) runs, the System Data Types Record is included in the [System Certification Record](system_certification.md#defc-s82-system-certification-record) under [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) and [Subcore 8-F §3.1 Minimum Record Contents](../subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents).

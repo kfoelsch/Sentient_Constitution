@@ -304,7 +304,14 @@ It keeps welfare rules, species or category labels, subclass rules, and status d
     - revoked; or
     - restored.
 
-[Substrate Class](sentience_and_personhood.md#substrate-class) and [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) are cluster-level constraints. [Animal Life](sentience_and_personhood.md#defp11-animal-life), [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication), and [Sentient](sentience_and_personhood.md#defp17-sentient) are housed in the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) nested sub-block (protection levels: Animal Life ⊂ Elevated Communicative Life where Elevated's who-test is met; Contested-Sentient Life always includes Animal Life and adds **Article VI-B** (*Sentience-Status Adjudication Floor*) default inclusion, and includes Elevated only where Elevated's who-test or more-protective overlap applies; Sentient includes Contested; adjudication process beside the ladder).
+[Substrate Class](sentience_and_personhood.md#substrate-class) and [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) are cluster-level constraints. [Animal Life](sentience_and_personhood.md#defp11-animal-life), [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication), and [Sentient](sentience_and_personhood.md#defp17-sentient) are housed in the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) nested sub-block.
+
+Their protection ladder runs as follows:
+
+- Animal Life ⊂ Elevated Communicative Life where Elevated's who-test is met;
+- Contested-Sentient Life always includes Animal Life, adds **Article VI-B** (*Sentience-Status Adjudication Floor*) default inclusion, and includes Elevated only where Elevated's who-test or more-protective overlap applies;
+- Sentient includes Contested; and
+- Sentience Status Adjudication sits beside the ladder.
 
 **Anti-bypass.** Compartments: indicator, taxonomy, origin, derivation, development, capability, classification, adjudication, standing, and Rights-Floor. Separating them is non-compliant where it withholds, narrows, or revokes protection while avoiding the full sentience-status discipline.
 
