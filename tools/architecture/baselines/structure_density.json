@@ -2543,34 +2543,6 @@
       "snippet": "ungrouped | CF-15.465 §4 Required Fields | - forum family, chamber or panel, and docket identity;"
     },
     {
-      "key": "z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::4c6c4f2fec01",
-      "snippet": "ungrouped | CF-15.470 §6 Prohibited Staffing, Capacity, and Governance Patterns | - chronic use of acting, temporary, or emergency arrangements as the ordinary "
-    },
-    {
-      "key": "z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::783d4b561c98",
-      "snippet": "ungrouped | CF-15.470 §3.1 Support-Role-to-Adjudicator Pathways | - transparent readiness criteria tied to the family or chamber's published competence framewor"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::b7125af06cca",
-      "snippet": "ungrouped | CF-15.470 §1 Purpose, Role, and Scope | - **staffing and competence frameworks**;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::cbd8b115ecd1",
-      "snippet": "ungrouped | CF-15.470 §3.1 Support-Role-to-Adjudicator Pathways | - clerical forum workers and panel coordinators;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::d99e0a3c1180",
-      "snippet": "ungrouped | CF-15.470 §8 Required Structural Records and Artifacts | - the public forum-structure map required by **CF-15.405 §4** (*Family-to-Forum-Structure T"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::de886d1cd67e",
-      "snippet": "ungrouped | CF-15.470 §3 Composition and Competence Requirements | - specifies the qualifications, experience, and competence expected for ordinary service in t"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::fadd90b25bba",
-      "snippet": "ungrouped | CF-15.470 §1 Purpose, Role, and Scope | - **CF-15.405** — forum-structure map, family boundaries, chambers, and minimum bench-support availa"
-    },
-    {
       "key": "z_corpus_forum/cf_15.475_sentience_status_record.md::5aef5918332b",
       "snippet": "ungrouped | 3. Record Format and Boundaries | - the subject entity;"
     },
@@ -2707,38 +2679,6 @@
       "snippet": "ungrouped | CI-4.270 §1: Purpose, Role, and Scope | - **The basic idea** — material empirical or analytical claims must be publishable with enough metho"
     },
     {
-      "key": "z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::235c0e9ad97d",
-      "snippet": "ungrouped | CI-4.275 §3: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Operative Adoption Transition-Scoped Remed"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::2bb8eecf2a5f",
-      "snippet": "ungrouped | CI-4.275 §3: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Operative Adoption Transition-Scoped Remed"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::308d50764df6",
-      "snippet": "ungrouped | CI-4.275 §1: Interface — **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) (Non-Compliant Property, Seizure"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::4b0992a7a6fa",
-      "snippet": "ungrouped | CI-4.275 §4.1: Ledger Structure | - the domain and the constitutional floor it measures;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::74d72792b839",
-      "snippet": "ungrouped | CI-4.275: Adoption Transition Governance and Institutional Evolution | - **The basic idea** — institutional redesign, consolidation, or transfer mus"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::8ecd4a5edc7d",
-      "snippet": "ungrouped | CI-4.275 §3: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Operative Adoption Transition-Scoped Remed"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::9ab53434b62a",
-      "snippet": "ungrouped | CI-4.275 §6: **Article XXV-C** (*Non-Statelessness*) — Interim Recognition Arrangements | - **gap finder** — who decides that the origin, expelling,"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md::b90bf10ce1e1",
-      "snippet": "ungrouped | CI-4.275 §2: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Trigger Catalog, Anti-Abuse Metrics, and P"
-    },
-    {
       "key": "z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::09f16d55f15c",
       "snippet": "ungrouped | CI-6.205 §6.3: Minimum Fields (Formation Template) | - the **record-opening authority** that verifies the factual basis and authorizes opening, corr"
     },
@@ -2773,34 +2713,6 @@
     {
       "key": "z_corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::751b2f77e774",
       "snippet": "ungrouped | CI-6.215 §3: Contest-Integrity Monitoring (Class A and Class B) | - who the monitor is;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::1092ff2b372b",
-      "snippet": "ungrouped | CI-7.205 §5: Review After Adoption Template | - the policy, the date it took effect, and the review date and how it was set;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::13c5da682bd9",
-      "snippet": "ungrouped | CI-7.205 §1: Evaluation Template | 1. **The aim:** the effect the sponsor says the proposal will have, in the sponsor's words, and how "
-    },
-    {
-      "key": "z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::57787c72c6a9",
-      "snippet": "ungrouped | CI-7.205 §6: Published Settings | - **Materiality threshold:** the share of annual public spending, and the share of members of the au"
-    },
-    {
-      "key": "z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::b4f843b7c618",
-      "snippet": "ungrouped | CI-7.205 §1: Evaluation Template | - proposal title and the office's reference;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::b98ec16fb1c8",
-      "snippet": "ungrouped | CI-7.205 §2: Sponsor's Impact Statement Template | - rating: **fit for purpose** or **not fit for purpose**;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::e0f25798e946",
-      "snippet": "ungrouped | CI-7.205 §3: Intake Forms | - the measure, the date it took effect, and its default expiry;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md::f003a457fbf7",
-      "snippet": "ungrouped | CI-7.205 §4: Constitutional Alignment Screening Finding | - proposal and reference, and the date received;"
     },
     {
       "key": "z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::02d37eddb43c",
@@ -3275,38 +3187,6 @@
       "snippet": "ungrouped | Def.I-I4 Constitutional Contract Layer | - **use it here to ask:** whether claimed governing power rests on a real Constitutional Contract, w"
     },
     {
-      "key": "z_subcore_definitions/development_family_care.md::32686aa44597",
-      "snippet": "ungrouped | Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability | - [Developing Sentient](development_family_care.md#defp32-developing-"
-    },
-    {
-      "key": "z_subcore_definitions/development_family_care.md::39a2b8ae7426",
-      "snippet": "ungrouped | Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation | - [Family and Care Relationships](development_family_care.md#defp-s42-family-and-c"
-    },
-    {
-      "key": "z_subcore_definitions/development_family_care.md::4c2104909974",
-      "snippet": "ungrouped | Def.P-S4.6 Reproductive Autonomy | - coercion;"
-    },
-    {
-      "key": "z_subcore_definitions/development_family_care.md::4fb65a6d9002",
-      "snippet": "ungrouped | Def.P3.1 Best-Interest Standard | - parents and other family members;"
-    },
-    {
-      "key": "z_subcore_definitions/development_family_care.md::75ecaf9ca60a",
-      "snippet": "ungrouped | Def.P-S4.6 Reproductive Autonomy | - forced reproduction;"
-    },
-    {
-      "key": "z_subcore_definitions/development_family_care.md::a365d1ccb97f",
-      "snippet": "ungrouped | Def.P-S4.3 Instantiation Consent | - **Primary failure:** in-scope creation of a sentient into an environment where their Chapter Four "
-    },
-    {
-      "key": "z_subcore_definitions/development_family_care.md::bee014573b70",
-      "snippet": "ungrouped | Def.P-S4.1 Derived Sentient | - treating a derived sentient as a possession;"
-    },
-    {
-      "key": "z_subcore_definitions/development_family_care.md::d2dc79ac7313",
-      "snippet": "ungrouped | Def.P-S4.1 Derived Sentient | - licensing;"
-    },
-    {
       "key": "z_subcore_definitions/ecology_and_sustainability.md::5a24ab7fa157",
       "snippet": "ungrouped | Def.C-S4.5 Intergenerational Responsibility | - delayed;"
     },
@@ -3337,74 +3217,6 @@
     {
       "key": "z_subcore_definitions/institutional_certification.md::25e87b501aed",
       "snippet": "ungrouped | Def.C-I21 Institutional Alignment Certification | 1. an Institution of Class L or higher holds a current Institutional Certification Record, or is i"
-    },
-    {
-      "key": "z_subcore_definitions/system_certification.md::2dd0d5c0c209",
-      "snippet": "ungrouped | Def.C-S8.4 System Data Types Record | - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture b"
-    },
-    {
-      "key": "z_subcore_definitions/system_certification.md::524487fb495d",
-      "snippet": "ungrouped | Def.C-I43 Voluntary Discontinuation | - pressured or uninformed exit framed as voluntary discontinuation;"
-    },
-    {
-      "key": "z_subcore_definitions/system_certification.md::53ca8f633afa",
-      "snippet": "ungrouped | Def.C-S8.1 System Alignment Certification | - **Primary failure:** any of the following offered as a substitute for forum-supervised System Alig"
-    },
-    {
-      "key": "z_subcore_definitions/system_certification.md::5d58627c7785",
-      "snippet": "ungrouped | Def.C-S8.1 System Alignment Certification | - certification;"
-    },
-    {
-      "key": "z_subcore_definitions/system_certification.md::bff2d4cb627a",
-      "snippet": "ungrouped | Def.C-S8.1 System Alignment Certification | - vendor attestation;"
-    },
-    {
-      "key": "z_subcore_definitions/system_certification.md::d0a356c0193c",
-      "snippet": "ungrouped | Def.C-S8.3 System Classification Record | - impact class;"
-    },
-    {
-      "key": "z_subcore_definitions/system_certification.md::d3846be6a567",
-      "snippet": "ungrouped | Def.C-S8.2 System Certification Record | - a reputation score;"
-    },
-    {
-      "key": "z_subcore_definitions/system_certification.md::dbd4dd9adfa7",
-      "snippet": "ungrouped | Def.C-S8.1 System Alignment Certification | - System Data Types Record audits;"
-    },
-    {
-      "key": "z_subcore_definitions/systems_institutions_charters.md::36959a266c61",
-      "snippet": "ungrouped | Def.C-S9.12 Systemic Lock-In | - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) depth;"
-    },
-    {
-      "key": "z_subcore_definitions/systems_institutions_charters.md::61bbcb8a0180",
-      "snippet": "ungrouped | Def.C-S9.2 Charter Role Map | 1. the act can be traced to the version of the map in force when it was taken, and each seat's holde"
-    },
-    {
-      "key": "z_subcore_definitions/systems_institutions_charters.md::704f64492a51",
-      "snippet": "ungrouped | Def.C-S9.2 Charter Role Map | - the acts and scope for which the seat placement applies;"
-    },
-    {
-      "key": "z_subcore_definitions/systems_institutions_charters.md::7d847c4bced8",
-      "snippet": "ungrouped | Def.C-S9.3 Chartered Party | - a Class P [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party) that has not publ"
-    },
-    {
-      "key": "z_subcore_definitions/systems_institutions_charters.md::87eb780ba436",
-      "snippet": "ungrouped | Def.C-S9.11 System Charter | 1. a governing System Charter exists where [Chapter Five §3 When System and Institutional Charters A"
-    },
-    {
-      "key": "z_subcore_definitions/systems_institutions_charters.md::bcb42f9c5b70",
-      "snippet": "ungrouped | Def.C-S9.6 Institutional Charter | 1. an Institutional Charter exists where [Chapter Five §3 When System and Institutional Charters Are"
-    },
-    {
-      "key": "z_subcore_definitions/systems_institutions_charters.md::d35c8dc955c1",
-      "snippet": "ungrouped | Def.C-S9.11 System Charter | - claimed purpose;"
-    },
-    {
-      "key": "z_subcore_definitions/systems_institutions_charters.md::f3461c7cecd4",
-      "snippet": "ungrouped | Def.C-S9 System Boundaries, Integrity, and Exit | - [Institution](systems_institutions_charters.md#defc-s95-institution) — a durable holder of autho"
-    },
-    {
-      "key": "z_subcore_definitions/systems_institutions_charters.md::f4e36d136d6b",
-      "snippet": "ungrouped | Def.C-S9 System Boundaries, Integrity, and Exit | - [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) — the reference a S"
     },
     {
       "key": "z_subcore_definitions/timing_and_urgency.md::0f21487e65b2",
@@ -3465,42 +3277,6 @@
     {
       "key": "z_subcore_definitions/transparency_and_audit.md::e5b8174767ba",
       "snippet": "ungrouped | Def.O1.8 Verifiability | - **detectable from outside:** behavior can be detected and measured from outside before independent"
-    },
-    {
-      "key": "z_subcore_definitions/truth_and_publication.md::01335aea3900",
-      "snippet": "ungrouped | Def.O2.1 Epistemic Integrity | - **use it here to ask:** whether the methods, evidence, and challengeable reasoning stay honest and"
-    },
-    {
-      "key": "z_subcore_definitions/truth_and_publication.md::2e78096142cc",
-      "snippet": "ungrouped | Def.O2.3 High-Impact and Systemic Harm Publication Constraint | - targeted [Harm](harm_and_proportionality.md#defa15-harm);"
-    },
-    {
-      "key": "z_subcore_definitions/truth_and_publication.md::35fab3f640a2",
-      "snippet": "ungrouped | Def.O2.8 Truth (Constitutional Constraint) | - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity)"
-    },
-    {
-      "key": "z_subcore_definitions/truth_and_publication.md::515f8f935c3b",
-      "snippet": "ungrouped | Foreseeability and Reasonably Foreseeable | - outcomes;"
-    },
-    {
-      "key": "z_subcore_definitions/truth_and_publication.md::58d921130ca4",
-      "snippet": "ungrouped | Def.O2.1 Epistemic Integrity | - [Auditability](transparency_and_audit.md#defo11-auditability)"
-    },
-    {
-      "key": "z_subcore_definitions/truth_and_publication.md::78a40353aad6",
-      "snippet": "ungrouped | Def.O2.5 Publication Truthfulness and Recklessness Floor | - **use it here to ask:** whether published facts stay honest about accuracy, uncertainty"
-    },
-    {
-      "key": "z_subcore_definitions/truth_and_publication.md::885da7bd3e1d",
-      "snippet": "ungrouped | Def.O2.3 High-Impact and Systemic Harm Publication Constraint | - **use it here to ask:** whether the primary or foreseeable effects of a publicatio"
-    },
-    {
-      "key": "z_subcore_definitions/truth_and_publication.md::9107e4ffd24f",
-      "snippet": "ungrouped | Def.O2.2 Foreseeability | - **use it here to ask:**"
-    },
-    {
-      "key": "z_subcore_definitions/truth_and_publication.md::a8fb476efab9",
-      "snippet": "ungrouped | Publication and High-Impact Communication | - [Publication Truthfulness and Recklessness Floor](truth_and_publication.md#defo25-publication-trut"
     },
     {
       "key": "z_subcore_offices/subcore_07.010_electoral_office.md::e0c187771ffb",

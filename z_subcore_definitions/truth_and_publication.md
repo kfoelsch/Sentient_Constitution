@@ -170,11 +170,13 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 **Sub-block members.** This sub-block comprises:
 
-- [Publication Truthfulness and Recklessness Floor](truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) — no knowing falsity or reckless disregard for accuracy, uncertainty, context, or interpretive limits;
-- [Protected Data and Internal-State Publication Constraint](truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint) — do not publish restricted data or expose protected internal states;
-- [High-Impact and Systemic Harm Publication Constraint](truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint) — constrain publication that foreseeably enables targeted harm, coercion, harmful coordination, or cascading failure;
-- [Security-Sensitive Disclosure Balance](truth_and_publication.md#defo27-security-sensitive-disclosure-balance) — weigh the benefits of disclosure against the risk of exploitation, keep a usable route for good-faith researchers, and hold back detail that enables an exploit until the fix is complete; and
-- [Communication Confidence](truth_and_publication.md#defo29-communication-confidence) — a duty to communicate an issue falls due once there is confidence in the information needed to communicate it accurately.
+- **Truthfulness, data, and harm floors:**
+  - [Publication Truthfulness and Recklessness Floor](truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) — no knowing falsity or reckless disregard for accuracy, uncertainty, context, or interpretive limits;
+  - [Protected Data and Internal-State Publication Constraint](truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint) — do not publish restricted data or expose protected internal states; and
+  - [High-Impact and Systemic Harm Publication Constraint](truth_and_publication.md#defo23-high-impact-and-systemic-harm-publication-constraint) — constrain publication that foreseeably enables targeted harm, coercion, harmful coordination, or cascading failure.
+- **Disclosure balance and timing:**
+  - [Security-Sensitive Disclosure Balance](truth_and_publication.md#defo27-security-sensitive-disclosure-balance) — weigh the benefits of disclosure against the risk of exploitation, keep a usable route for good-faith researchers, and hold back detail that enables an exploit until the fix is complete; and
+  - [Communication Confidence](truth_and_publication.md#defo29-communication-confidence) — a duty to communicate an issue falls due once there is confidence in the information needed to communicate it accurately.
 
 ---
 
@@ -200,12 +202,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 **Admission scope.** This sub-block applies when the matter materially concerns:
 
-- whether the following were reasonably identifiable before action:
-  - outcomes;
-  - risks;
-  - harms;
-  - misuse pathways; or
-  - operating conditions;
+- whether outcomes, risks, harms, misuse pathways, or operating conditions were reasonably identifiable before action;
 - whether “we could not have foreseen it” claims are justified;
 - whether analysis depth, scope, and scaling match [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), [Material Risk](materiality_and_scrutiny.md#defo-s15-material-risk), [Risk](safety_resilience_emergency.md#defc-s65-risk), and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); or
 - whether evaluation was incomplete in a way that defeats [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Risk](safety_resilience_emergency.md#defc-s65-risk) assessment, or [Foreseeability](truth_and_publication.md#defo22-foreseeability).
@@ -247,20 +244,18 @@ See **Anti-Segmentation Principle**.
     - ordinary stylistic polish, where no constitutionally relevant evaluation is at stake.
 <a id="epistemic-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether the methods, evidence, and challengeable reasoning stay honest and checkable, so that paperwork, black-box opacity, or prestige cannot stand in for truth.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the methods, evidence, and challengeable reasoning stay honest and checkable, so that paperwork, black-box opacity, or prestige cannot stand in for truth.
 
     **Primary assessment:** require openness about methods that matches the stakes, within safety and security limits, and watch for any of these standing in for real integrity:
     - authority;
     - prestige;
     - scale; or
     - complexity.
-  - **Secondary measure:**
+  - **Secondary measure:** co-measures used here to ask whether integrity fails even though methods are formally documented:
     - [Auditability](transparency_and_audit.md#defo11-auditability)
     - [Verifiability](transparency_and_audit.md#defo18-verifiability)
     - [Transparency](transparency_and_audit.md#defo17-transparency)
     - [Contestability](accountability_and_redress.md#defa-s17-contestability)
-    - **use them here to ask:** whether integrity fails even though methods are formally documented.
 
     **Secondary assessment:** alongside the primary assessment, also check [Auditability](transparency_and_audit.md#defo11-auditability), [Verifiability](transparency_and_audit.md#defo18-verifiability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) wherever they matter, and include testing for foreseeable misuse and adversarial use under [Foreseeability](truth_and_publication.md#defo22-foreseeability).
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), for cases where authority, prestige, scale, or complexity stands in for integrity that can be shown.
@@ -313,12 +308,7 @@ See **Anti-Segmentation Principle**.
 <a id="foreseeability-scope-a"></a>
 <a id="foreseeability-diligence-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:**
-      - whether the depth of analysis matches the impact, risk, and dependency;
-      - whether the required boundaries were covered;
-      - whether the evaluation was actually carried out; and
-      - whether claims that something was unforeseeable have justification that can be audited.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the depth of analysis matches the impact, risk, and dependency, whether the required boundaries were covered, whether the evaluation was actually carried out, and whether claims that something was unforeseeable have justification that can be audited.
 
     **Primary assessment:**
     - **methods:** include the known methods and patterns for what is [Reasonably Foreseeable](truth_and_publication.md#defo26-reasonably-foreseeable), scaled to [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), [Risk](safety_resilience_emergency.md#defc-s65-risk), and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
@@ -354,19 +344,20 @@ See **Anti-Segmentation Principle**.
     - **Covers:** publication through channels that can broadly affect the shared information environment ([Info-Sphere](privacy_and_information.md#defp-i5-info-sphere)), cause [Harm](harm_and_proportionality.md#defa15-harm), or shape how sentients coordinate.
     - **Rule:**
       - **even true publication is limited** where its primary or [Reasonably Foreseeable](truth_and_publication.md#defo26-reasonably-foreseeable) effect is to enable:
-        - targeted [Harm](harm_and_proportionality.md#defa15-harm);
-        - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation);
-        - harmful coordination at large scale;
-        - [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure); or
-        - patterns that materially degrade [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity); and
+        - *Direct harm and coercion:*
+          - targeted [Harm](harm_and_proportionality.md#defa15-harm); or
+          - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation).
+        - *Scale, cascading failure, and epistemic degradation:*
+          - harmful coordination at large scale;
+          - [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure); or
+          - patterns that materially degrade [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity); and
       - **Class A and Class B systems** under [Subcore 8-A — System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification) face stricter proportional limits on how they distribute content, and stronger safeguards.
   - **Out of scope:** this entry does not govern:
     - ordinary true reporting with no foreseeable path to systemic harm or harmful coordination; or
     - ordinary disputes about truthfulness, which the [Publication Truthfulness and Recklessness Floor](truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) covers.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether the primary or foreseeable effects of a publication on coordination, safety, and the integrity of the information environment stay within proportional limits on distribution.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the primary or foreseeable effects of a publication on coordination, safety, and the integrity of the information environment stay within proportional limits on distribution.
 
     **Primary assessment:** consider the primary and [Reasonably Foreseeable](truth_and_publication.md#defo26-reasonably-foreseeable) effects on:
     - coordination;
@@ -431,8 +422,7 @@ See **Anti-Segmentation Principle**.
     - good-faith error that is neither knowing falsehood nor reckless disregard for accuracy, uncertainty, context, or material limits of interpretation.
 <a id="publication-truthfulness-and-recklessness-floor-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation, and to tell knowing falsehood or reckless disregard apart from good-faith observation.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation, and to tell knowing falsehood or reckless disregard apart from good-faith observation.
 
     **Primary assessment:** under [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint) and [Good Faith](truth_and_publication.md#defa-i4-good-faith), separate good-faith observation and bounded interpretation from knowing falsehood, or reckless disregard for:
     - accuracy;
@@ -547,12 +537,11 @@ See **Anti-Segmentation Principle**.
     - **what to judge:** the real effect on informed decision-making and on auditability;
     - **how hard to look:** scale scrutiny with [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), and [Risk](safety_resilience_emergency.md#defc-s65-risk); and
     - **what to require:** honest methods, honest treatment of uncertainty, and revision when evidence contradicts earlier conclusions.
-  - **Secondary measure:**
+  - **Secondary measure:** co-measures used here to ask whether truth fails even though formal disclosure exists:
     - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity)
     - [Auditability](transparency_and_audit.md#defo11-auditability)
     - [Transparency](transparency_and_audit.md#defo17-transparency)
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
-    - **use them here to ask:** whether truth fails even though formal disclosure exists.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), [Auditability](transparency_and_audit.md#defo11-auditability), and [Transparency](transparency_and_audit.md#defo17-transparency) that would defeat honest interpretation or verification.
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), for cases where metrics, market signals, or institutional assertion stand in for honest constitutional evaluation.

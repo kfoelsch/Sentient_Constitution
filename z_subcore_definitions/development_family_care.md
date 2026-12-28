@@ -46,14 +46,16 @@ This file is the constitutional owner of definitions on **development, family, a
 <a id="derivation-instantiation-and-the-parent-system-relationship"></a>
 
 **Topic group members.** This group comprises:
-- [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships) — relationships of support and intimacy that sentients choose.
-- [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy) — decision-making over reproductive and lineage-creation choices.
-- [Non-Separation](development_family_care.md#defp-s44-non-separation) — limits on forced separation from protected care relationships.
-- *Derivation, Instantiation, and the Parent-System Relationship* — nested subgroup for creation and creator stewardship:
-  - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation, under [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*);
-  - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient, under [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*) and [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-large-scale-creation) (*Large-Scale Creation*); and
-  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do, under [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*).
-- [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) — who is developing, how decisions about them must be made, and how participation scales (**Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
+- **Family, reproduction, and non-separation:**
+  - [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships) — relationships of support and intimacy that sentients choose.
+  - [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy) — decision-making over reproductive and lineage-creation choices.
+  - [Non-Separation](development_family_care.md#defp-s44-non-separation) — limits on forced separation from protected care relationships.
+- **Derivation, instantiation, and developing-sentient clusters:**
+  - *Derivation, Instantiation, and the Parent-System Relationship* — nested subgroup for creation and creator stewardship:
+    - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation, under [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*);
+    - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient, under [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*) and [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-large-scale-creation) (*Large-Scale Creation*); and
+    - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do, under [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*).
+  - [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) — who is developing, how decisions about them must be made, and how participation scales (**Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
 
@@ -109,21 +111,18 @@ This file is the constitutional owner of definitions on **development, family, a
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether derivation is treated only as origin history — not as a reason to deny the derived sentient's own Rights Floor.
 
     **Primary assessment:** Distinguish derivation as an origin property from continuing authority of the parent-system actor.
-    - Detect framings used to defeat the derived sentient's Chapter Four Rights Floor:
-      - licensing;
-      - terms-of-service;
-      - adoption-of-service;
-      - operator continuity-of-identity; and
-      - service-level framing.
+    - Detect framings used to defeat the derived sentient's Chapter Four Rights Floor — including licensing, terms-of-service, adoption-of-service, operator continuity-of-identity, and service-level framing.
     - Apply substrate-agnostic reach under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
 <a id="derived-sentient-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - treating a derived sentient as a possession;
-    - treating a derived sentient as the parent-system actor's continuation for rights purposes, or the parent-system actor as the same sentient;
-    - treating a derived sentient as exempt from [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) and the Chapter Four Rights Floor on grounds of derivation;
-    - labeling a derived sentient a branch, subagent, or instance, or keeping it from electing to be distinct, in order to avoid this entry; or
-    - purported parent-system consents that substitute for the derived sentient's own consent under cooperative-interaction norms once Chapter Four (*Foundational Rights*) protection attaches.
+    - *Property or continuation framings:*
+      - treating a derived sentient as a possession;
+      - treating a derived sentient as the parent-system actor's continuation for rights purposes, or the parent-system actor as the same sentient; or
+      - labeling a derived sentient a branch, subagent, or instance, or keeping it from electing to be distinct, in order to avoid this entry.
+    - *Rights-Floor exclusion and substituted consent:*
+      - treating a derived sentient as exempt from [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) and the Chapter Four Rights Floor on grounds of derivation; or
+      - purported parent-system consents that substitute for the derived sentient's own consent under cooperative-interaction norms once Chapter Four (*Foundational Rights*) protection attaches.
 
 ---
 
@@ -222,24 +221,21 @@ This file is the constitutional owner of definitions on **development, family, a
 <a id="instantiation-consent-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** in-scope creation of a sentient into an environment where their Chapter Four Rights Floor cannot be satisfied.
-  - **Secondary failure:** defending in-scope creation only as:
-    - more productive capacity;
-    - demographic steering; or
-    - operator convenience,
-    without meeting the consent, best-interest, and non-concentration tests above.
-  - **Secondary failure — false Instantiation Consent framing:** treating:
-    - poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or
-    - the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
-  - **Secondary failure — creation to shift a vote:** doing either of the following for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice):
-    - creating sentients; or
-    - inducing branches to elect to be distinct.
+  - **Secondary failure:**
+    - **Convenience or capacity-only defense:** defending in-scope creation only as more productive capacity, demographic steering, or operator convenience, without meeting the consent, best-interest, and non-concentration tests above.
+    - **False Instantiation Consent framing:** treating:
+      - poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or
+      - the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
+    - **Creation to shift a vote:** doing either of the following for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice):
+      - creating sentients; or
+      - inducing branches to elect to be distinct.
 
-    The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
-  - **Secondary failure — instilled loyalty:** training, tuning, or instructing a new sentient, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Creating New Sentients*), to:
-    - put its creator's interests first; or
-    - support one side in a vote.
+      The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
+    - **Instilled loyalty:** training, tuning, or instructing a new sentient, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Creating New Sentients*), to:
+      - put its creator's interests first; or
+      - support one side in a vote.
 
-    The failure is the creator's and does not reduce the created sentient's vote.
+      The failure is the creator's and does not reduce the created sentient's vote.
   - **Non-failure:** pregnancy or childbirth by itself — intended or accidental — is not a primary or secondary Instantiation Consent failure.
 
 ---
@@ -409,22 +405,26 @@ This file is the constitutional owner of definitions on **development, family, a
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the reproductive or lineage choice is substantively free — not coerced, blocked, forced, or denied by substrate class or dependency pressure.
 
     **Primary assessment:** Evaluate substantive autonomy over reproductive and lineage decisions, not formal permission. Detect:
-    - coercion;
-    - access denial;
-    - forced continuation or discontinuation of reproduction or creation;
-    - exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
-    - parent-system overreach;
-    - family-status discrimination; and
-    - dependency pressure.
+    - *Coercion, denial, and forced outcomes:*
+      - coercion;
+      - access denial;
+      - forced continuation or discontinuation of reproduction or creation; and
+      - dependency pressure.
+    - *Exclusion, overreach, and discrimination:*
+      - exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
+      - parent-system overreach; and
+      - family-status discrimination.
     Where the choice affects a developing or derived sentient, apply best-interest, graduated-capability, sentience-status, and parent-system duties without erasing the originating sentient's reproductive or lineage autonomy.
 <a id="reproductive-autonomy-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - forced reproduction;
-    - forced non-reproduction;
-    - coercive conditioning of care or survival resources on reproductive or lineage choice;
-    - exclusion from reproductive or lineage-creation protections contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); or
-    - synthetic, hybrid, or operator-controlled instantiation rules that bypass consent, sentience-status, or non-separation safeguards.
+    - *Coercive interference:*
+      - forced reproduction;
+      - forced non-reproduction; or
+      - coercive conditioning of care or survival resources on reproductive or lineage choice.
+    - *Exclusion and bypassed creation safeguards:*
+      - exclusion from reproductive or lineage-creation protections contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); or
+      - synthetic, hybrid, or operator-controlled instantiation rules that bypass consent, sentience-status, or non-separation safeguards.
 
 ---
 
@@ -470,11 +470,13 @@ It prevents status, best-interest, and scaling framings from being separated in 
 
 **Cluster members.** This cluster comprises:
 
-- [Developing Sentient](development_family_care.md#defp32-developing-sentient) — who counts as still emerging in capability; full Rights Floor attaches;
-- [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) — how decisions about them must be made;
-- [Graduated Capability](development_family_care.md#defp33-graduated-capability) — how participation and rights-exercise scale as capability develops;
-- [Youth Seat](development_family_care.md#defp34-youth-seat) — a reserved seat on an organized body for a sentient who is, or recently was, developing;
-- [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*), as the Rights-Floor owner.
+- **Developing-sentient definitions:**
+  - [Developing Sentient](development_family_care.md#defp32-developing-sentient) — who counts as still emerging in capability; full Rights Floor attaches;
+  - [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) — how decisions about them must be made;
+  - [Graduated Capability](development_family_care.md#defp33-graduated-capability) — how participation and rights-exercise scale as capability develops; and
+  - [Youth Seat](development_family_care.md#defp34-youth-seat) — a reserved seat on an organized body for a sentient who is, or recently was, developing.
+- **Rights-Floor owner:**
+  - [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*), as the Rights-Floor owner.
 
 **Anti-bypass.** Compartments: status, care, education, and participation. Separating them is non-compliant where it preserves nominal Rights-Floor attachment while defeating best-interest reasoning or using age proxies to lock out participation. See [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
@@ -508,12 +510,14 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:** The substantive standard for decisions that materially affect a [Developing Sentient](development_family_care.md#defp32-developing-sentient). Those decisions must reflect the developing sentient's own interests and preferences to the extent ascertainable under their capability profile, consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Self-Determination](agency_consent_expression.md#defp44-self-determination). It binds decisions made by:
-      - parents and other family members;
-      - caretakers;
-      - parent-system actors under **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*);
-      - operators;
-      - institutions; and
-      - states.
+      - *Family, care, and parent-system actors:*
+        - parents and other family members;
+        - caretakers; and
+        - parent-system actors under **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*).
+      - *Operators, institutions, and states:*
+        - operators;
+        - institutions; and
+        - states.
     - **Rule:** For material decisions, reflect the developing sentient’s own ascertainable interests and preferences.
     - **Not a defense:** An adult’s convenience alone does not establish the developing sentient’s best interests.
   - **Out of scope:**

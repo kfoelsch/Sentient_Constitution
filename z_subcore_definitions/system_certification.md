@@ -695,13 +695,15 @@ This file is the constitutional owner of definitions on **system certification**
 <a id="voluntary-discontinuation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - pressured or uninformed exit framed as voluntary discontinuation;
-    - illusory or pressured consent framed as voluntary discontinuation;
-    - discontinuation offered, routed, or operationalized as a substitute for required mental-health care, physical healthcare, disability support, housing, or other survival essentials:
-      - **Article III-A** (*Survival*) and **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
-      - **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*);
-    - conflating this entry with [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure), third-party termination, or **Article XXIX-B** (*Restriction Floors*) prohibited measures;
-    - relabelling an involuntary outcome as voluntary to route around **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
+    - *Pressured exit and care substitution:*
+      - pressured or uninformed exit framed as voluntary discontinuation;
+      - illusory or pressured consent framed as voluntary discontinuation; or
+      - discontinuation offered, routed, or operationalized as a substitute for required mental-health care, physical healthcare, disability support, housing, or other survival essentials:
+        - **Article III-A** (*Survival*) and **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
+        - **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*).
+    - *Conflation and mislabeling:*
+      - conflating this entry with [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure), third-party termination, or **Article XXIX-B** (*Restriction Floors*) prohibited measures; or
+      - relabelling an involuntary outcome as voluntary to route around **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
 
 ---
 
@@ -789,23 +791,27 @@ This file is the constitutional owner of definitions on **system certification**
 - **What it is**
   - **In scope:**
     - **Covers:** the forum-supervised process and the bounded [System Certification Record](system_certification.md#defc-s82-system-certification-record) by which a [System](systems_institutions_charters.md#defc-s98-system), within stated scope, class, record span, and review cadence, demonstrates constitutional alignment for the following:
-      - certification;
-      - conditional certification;
-      - validation;
-      - recertification;
-      - continued reliance;
-      - deployment; or
-      - material fulfillment of or release from certification conditions.
+      - *Initial and conditional authorization:*
+        - certification;
+        - conditional certification;
+        - validation; and
+        - deployment.
+      - *Ongoing reliance, renewal, and release:*
+        - recertification;
+        - continued reliance; and
+        - material fulfillment of or release from certification conditions.
     - **Rule:**
       - Audit role:
         - as an oversight mechanism, SAC is one especially large audit process under [Auditability](transparency_and_audit.md#defo11-auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*); and
         - SAC does not absorb or replace these sibling audit modes:
-          - System Data Types Record audits;
-          - System Classification Record audits;
-          - steward assurance reviews;
-          - continuous audit;
-          - complexity audits; and
-          - claim verification.
+          - *Record and steward audits:*
+            - System Data Types Record audits;
+            - System Classification Record audits; and
+            - steward assurance reviews.
+          - *Ongoing, complexity, and claim audits:*
+            - continuous audit;
+            - complexity audits; and
+            - claim verification.
       - Separate audit custody and required System Certification Record contents:
         - each sibling audit mode keeps its own owner; and
         - the process must produce or verify a [System Classification Record](system_certification.md#defc-s83-system-classification-record) and a [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) and include each in the System Certification Record for every materially impactful certification.
@@ -854,26 +860,27 @@ This file is the constitutional owner of definitions on **system certification**
 <a id="system-alignment-certification-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** any of the following offered as a substitute for forum-supervised System Alignment Certification where Chapter Eight (*System Alignment Certification*) requires it, contrary to [Dispute sequencing](../core_15.000_forum.md#dispute-sequencing):
-    - vendor attestation;
-    - internal operator review;
-    - technical sign-off;
-    - reputation score; or
-    - permanent permission slip;
+    - *Operator self-attestation:*
+      - vendor attestation;
+      - internal operator review; or
+      - technical sign-off.
+    - *Invalid status substitutes:*
+      - reputation score; or
+      - permanent permission slip.
   - **Secondary failure:**
     - [System Certification Records](system_certification.md#defc-s82-system-certification-record) that are not time-bound, not contestable, or concealed; or
-    - certification finished while required component findings remain unresolved;
+    - certification finished while required component findings remain unresolved.
   - **Tertiary failure:**
-    - class understatement;
-    - missing regression coverage on required recertification; or
-    - operation outside certified scope treated as aligned;
-  - **Tertiary failure:** using certification, its status, or conditional reliance to:
-    - narrow, bypass, or defeat **Chapter Four** (*Foundational Rights*) Rights Floors where materially implicated, including:
-      - **Article III-A** (*Survival*) survival essentials; or
-      - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource-allocation and dependency floors.
-    - delay [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) where materially implicated;
-  - **Tertiary failure:**
-    - feeding [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) standing measurement from unverified, uncontested, or dispute-phase material; or
-    - treating a System Certification Record as a Standing Record, standing effect, or merged merit score.
+    - *Scope, class, and regression failures:*
+      - class understatement;
+      - missing regression coverage on required recertification; or
+      - operation outside certified scope treated as aligned.
+    - *Rights-Floor and status-adjudication bypass:* using certification, its status, or conditional reliance to:
+      - narrow, bypass, or defeat **Chapter Four** (*Foundational Rights*) Rights Floors where materially implicated, including **Article III-A** (*Survival*) survival essentials or **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource-allocation and dependency floors; or
+      - delay [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) where materially implicated.
+    - *Standing-Record conflation:*
+      - feeding [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) standing measurement from unverified, uncontested, or dispute-phase material; or
+      - treating a System Certification Record as a Standing Record, standing effect, or merged merit score.
 
 ---
 
@@ -929,14 +936,13 @@ This file is the constitutional owner of definitions on **system certification**
       It must also incorporate the [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) required under **Subcore 4-A** (*Data Types*).
     - **Not a defense:** a Standing Record, vendor attestation, internal sign-off, or operator self-label does not substitute for the required System Certification Record.
   - It is not:
-    - a reputation score;
-    - a permanent permission slip;
-    - vendor attestation;
-    - internal sign-off; or
-    - a shortcut around:
-      - Rights-Floor review;
-      - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication); or
-      - [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) standing measurement.
+    - *Invalid substitutes:*
+      - a reputation score;
+      - a permanent permission slip;
+      - vendor attestation; or
+      - internal sign-off.
+    - *Shortcuts around separate reviews:*
+      - a shortcut around Rights-Floor review, [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication), or [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) standing measurement.
   - **Out of scope:**
     - reputation score, permanent permission slip, vendor attestation, or internal sign-off — ordinary operator artifacts, not the forum-supervised record;
     - a [Standing Record](standing.md#defa312-standing-record), standing effect, or merged merit score; or
@@ -1037,13 +1043,15 @@ This file is the constitutional owner of definitions on **system certification**
   - **In scope:**
     - **Covers:** the bounded, reviewable record of system classification under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*).
     - **Rule:** the System Classification Record states:
-      - impact class;
-      - applicable dependency type(s);
-      - classification rationale;
-      - key assumptions;
-      - uncertainty and any precautionary class relied on;
-      - material ecological-exposure analysis where required; and
-      - monitoring and recertification triggers.
+      - *Dual-axis class and basis:*
+        - impact class;
+        - applicable dependency type(s);
+        - classification rationale; and
+        - key assumptions.
+      - *Uncertainty, exposure, and triggers:*
+        - uncertainty and any precautionary class relied on;
+        - material ecological-exposure analysis where required; and
+        - monitoring and recertification triggers.
       The System Classification Record must be forum-inspectable without relying on operator self-description alone. All systems with [material impact](materiality_and_scrutiny.md#defo-s14-material-impact) require one under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*). When [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) runs, the System Classification Record must be produced or verified and included as a required component of the [System Certification Record](system_certification.md#defc-s82-system-certification-record).
     - **Not a defense:** a System Charter, vendor attestation, internal sign-off, or operator self-label does not substitute for the required System Classification Record.
   - **Out of scope:**
@@ -1122,23 +1130,23 @@ This file is the constitutional owner of definitions on **system certification**
     - **Covers:** the bounded, reviewable record of data types and handling under Subcore 4-A (*Data Types*).
     - The System Data Types Record is **material audited information**: data that auditing processes require.
     - **Rule:** the System Data Types Record states:
-      - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
-      - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-B §7.3 Collection notice and deletion](../subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion) gives affected sentients;
-                    - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**; and
-                    - classification rationale for ambiguous or multi-type data.
-                  - **Access and lifecycle controls:**
-      - for each restricted or non-accessible type, the basis relied on: operational necessity, consent under the shared consent-integrity standard, or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*);
-      - separation and cross-domain-linkage controls relied on;
-                    - retention and lifecycle posture; and
-                  - **Attribution and review:**
-      - attribution capability sufficient to support [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity);
-                    - the most recent scheduled data-type re-evaluation (date or cycle identifier, cadence, and any material retypes); and
-                  - **Disclosure and certified coverage:**
-                    - any justified restrictions on disclosure or audit access together with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
-      - where the Type O baseline applies, how [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) covers certified scope:
-        - [System Charter](systems_institutions_charters.md#defc-s911-system-charter) fields relied on;
-        - boundary findings; and
-        - any coverage gaps or certification conditions.
+      - *Inventory, purpose, derived data, and rationale:*
+        - data types materially in scope (the types in Subcore 4-A (*Data Types*) and their access-posture bands);
+        - the purpose of each type in scope, and the recipients, processors, and linked systems that receive it — the same facts the collection notice under [Subcore 4-B §7.3 Collection notice and deletion](../subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion) gives affected sentients;
+        - derived or inferred data the system produces, with its type — including any process that infers or reconstructs internal states and is therefore **Type N**; and
+        - classification rationale for ambiguous or multi-type data.
+      - *Access and lifecycle controls:*
+        - for each restricted or non-accessible type, the basis relied on: operational necessity, consent under the shared consent-integrity standard, or a justified override under **CJS-3.125 §12** (*burden-of-justification and constraint terms*);
+        - separation and cross-domain-linkage controls relied on; and
+        - retention and lifecycle posture.
+      - *Attribution, review, disclosure, and certified coverage:*
+        - attribution capability sufficient to support [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity);
+        - the most recent scheduled data-type re-evaluation (date or cycle identifier, cadence, and any material retypes);
+        - any justified restrictions on disclosure or audit access together with their public substitutes where Subcore 4-A (*Data Types*) requires them; and
+        - where the Type O baseline applies, how [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) covers certified scope:
+          - [System Charter](systems_institutions_charters.md#defc-s911-system-charter) fields relied on;
+          - boundary findings; and
+          - any coverage gaps or certification conditions.
       The System Data Types Record must be forum-inspectable without relying on operator self-description alone. All systems with [material impact](materiality_and_scrutiny.md#defo-s14-material-impact) require one under Subcore 4-A (*Data Types*). When [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) runs, the System Data Types Record must be produced or verified and included as a required component of the [System Certification Record](system_certification.md#defc-s82-system-certification-record).
     - **Not a defense:** a System Charter, vendor attestation, internal sign-off, or operator self-label does not substitute for the required System Data Types Record.
   - **Out of scope:**

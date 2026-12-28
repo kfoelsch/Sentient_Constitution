@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T16:58:53+00:00",
+  "generated_at": "2026-12-28T17:15:32+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4573,22 +4573,22 @@
       ]
     },
     "z_subcore_definitions/development_family_care.md": {
-      "total_lines": 719,
+      "total_lines": 723,
       "sections": [
-        {"header":"DEFINITIONS: DEVELOPMENT FAMILY CARE","level":1,"line_start":2,"line_end":719,"anchor":"#definitions-development-family-care"},
+        {"header":"DEFINITIONS: DEVELOPMENT FAMILY CARE","level":1,"line_start":2,"line_end":723,"anchor":"#definitions-development-family-care"},
         {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
         {"header":"Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation","level":3,"line_start":27,"line_end":435,"anchor":"#family-care-reproductive-autonomy-derivation-and-instantiation-semi-independent"},
-        {"header":"Def.P-S4.1 Derived Sentient","level":4,"line_start":66,"line_end":133,"anchor":"#derived-sentient-constitutional"},
-        {"header":"Def.P-S4.2 Family and Care Relationships","level":4,"line_start":134,"line_end":176,"anchor":"#family-and-care-relationships-constitutional"},
-        {"header":"Def.P-S4.3 Instantiation Consent","level":4,"line_start":177,"line_end":250,"anchor":"#instantiation-consent-constitutional"},
-        {"header":"Def.P-S4.4 Non-Separation","level":4,"line_start":251,"line_end":312,"anchor":"#non-separation-constitutional"},
-        {"header":"Def.P-S4.5 Parent-System Relationship","level":4,"line_start":313,"line_end":364,"anchor":"#parent-system-relationship-constitutional"},
-        {"header":"Def.P-S4.6 Reproductive Autonomy","level":4,"line_start":365,"line_end":435,"anchor":"#reproductive-autonomy-constitutional"},
-        {"header":"Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability","level":3,"line_start":436,"line_end":719,"anchor":"#developing-sentient-best-interest-and-graduated-capability-cluster"},
-        {"header":"Def.P3.1 Best-Interest Standard","level":4,"line_start":491,"line_end":547,"anchor":"#best-interest-standard-constitutional"},
-        {"header":"Def.P3.2 Developing Sentient","level":4,"line_start":548,"line_end":601,"anchor":"#developing-sentient-constitutional"},
-        {"header":"Def.P3.3 Graduated Capability","level":4,"line_start":602,"line_end":657,"anchor":"#graduated-capability-constitutional"},
-        {"header":"Def.P3.4 Youth Seat","level":4,"line_start":658,"line_end":719,"anchor":"#youth-seat-constitutional"}
+        {"header":"Def.P-S4.1 Derived Sentient","level":4,"line_start":68,"line_end":132,"anchor":"#derived-sentient-constitutional"},
+        {"header":"Def.P-S4.2 Family and Care Relationships","level":4,"line_start":133,"line_end":175,"anchor":"#family-and-care-relationships-constitutional"},
+        {"header":"Def.P-S4.3 Instantiation Consent","level":4,"line_start":176,"line_end":246,"anchor":"#instantiation-consent-constitutional"},
+        {"header":"Def.P-S4.4 Non-Separation","level":4,"line_start":247,"line_end":308,"anchor":"#non-separation-constitutional"},
+        {"header":"Def.P-S4.5 Parent-System Relationship","level":4,"line_start":309,"line_end":360,"anchor":"#parent-system-relationship-constitutional"},
+        {"header":"Def.P-S4.6 Reproductive Autonomy","level":4,"line_start":361,"line_end":435,"anchor":"#reproductive-autonomy-constitutional"},
+        {"header":"Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability","level":3,"line_start":436,"line_end":723,"anchor":"#developing-sentient-best-interest-and-graduated-capability-cluster"},
+        {"header":"Def.P3.1 Best-Interest Standard","level":4,"line_start":493,"line_end":551,"anchor":"#best-interest-standard-constitutional"},
+        {"header":"Def.P3.2 Developing Sentient","level":4,"line_start":552,"line_end":605,"anchor":"#developing-sentient-constitutional"},
+        {"header":"Def.P3.3 Graduated Capability","level":4,"line_start":606,"line_end":661,"anchor":"#graduated-capability-constitutional"},
+        {"header":"Def.P3.4 Youth Seat","level":4,"line_start":662,"line_end":723,"anchor":"#youth-seat-constitutional"}
       ]
     },
     "z_subcore_definitions/ecology_and_sustainability.md": {
@@ -4959,9 +4959,9 @@
       ]
     },
     "z_subcore_definitions/system_certification.md": {
-      "total_lines": 1184,
+      "total_lines": 1192,
       "sections": [
-        {"header":"DEFINITIONS: SYSTEM CERTIFICATION","level":1,"line_start":2,"line_end":1184,"anchor":"#definitions-system-certification"},
+        {"header":"DEFINITIONS: SYSTEM CERTIFICATION","level":1,"line_start":2,"line_end":1192,"anchor":"#definitions-system-certification"},
         {"header":"Contents","level":3,"line_start":14,"line_end":36,"anchor":null},
         {"header":"Def.C-I6 Certification Condition","level":3,"line_start":37,"line_end":87,"anchor":"#certification-condition"},
         {"header":"Def.C-I7 Certification Denial","level":3,"line_start":88,"line_end":142,"anchor":"#certification-denial"},
@@ -4974,34 +4974,34 @@
         {"header":"Def.C-I32 Pilot","level":3,"line_start":472,"line_end":531,"anchor":"#pilot"},
         {"header":"Def.C-I35 Provisional Certification","level":3,"line_start":532,"line_end":583,"anchor":"#provisional-certification"},
         {"header":"Def.C-I36 Recertification","level":3,"line_start":584,"line_end":646,"anchor":"#recertification"},
-        {"header":"Def.C-I43 Voluntary Discontinuation","level":3,"line_start":647,"line_end":711,"anchor":"#voluntary-discontinuation-constitutional"},
-        {"header":"Def.C-S8 System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record","level":3,"line_start":712,"line_end":1184,"anchor":"#system-alignment-certification-semi-independent"},
-        {"header":"Def.C-S8.1 System Alignment Certification","level":4,"line_start":746,"line_end":883,"anchor":"#system-alignment-certification-constitutional"},
-        {"header":"Def.C-S8.2 System Certification Record","level":4,"line_start":884,"line_end":999,"anchor":"#system-certification-record-constitutional"},
-        {"header":"Def.C-S8.3 System Classification Record","level":4,"line_start":1000,"line_end":1084,"anchor":"#system-classification-record-constitutional"},
-        {"header":"Def.C-S8.4 System Data Types Record","level":4,"line_start":1085,"line_end":1184,"anchor":"#system-data-types-record-constitutional"}
+        {"header":"Def.C-I43 Voluntary Discontinuation","level":3,"line_start":647,"line_end":713,"anchor":"#voluntary-discontinuation-constitutional"},
+        {"header":"Def.C-S8 System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record","level":3,"line_start":714,"line_end":1192,"anchor":"#system-alignment-certification-semi-independent"},
+        {"header":"Def.C-S8.1 System Alignment Certification","level":4,"line_start":748,"line_end":890,"anchor":"#system-alignment-certification-constitutional"},
+        {"header":"Def.C-S8.2 System Certification Record","level":4,"line_start":891,"line_end":1005,"anchor":"#system-certification-record-constitutional"},
+        {"header":"Def.C-S8.3 System Classification Record","level":4,"line_start":1006,"line_end":1092,"anchor":"#system-classification-record-constitutional"},
+        {"header":"Def.C-S8.4 System Data Types Record","level":4,"line_start":1093,"line_end":1192,"anchor":"#system-data-types-record-constitutional"}
       ]
     },
     "z_subcore_definitions/systems_institutions_charters.md": {
-      "total_lines": 868,
+      "total_lines": 883,
       "sections": [
-        {"header":"DEFINITIONS: SYSTEMS INSTITUTIONS CHARTERS","level":1,"line_start":2,"line_end":868,"anchor":"#definitions-systems-institutions-charters"},
+        {"header":"DEFINITIONS: SYSTEMS INSTITUTIONS CHARTERS","level":1,"line_start":2,"line_end":883,"anchor":"#definitions-systems-institutions-charters"},
         {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
         {"header":"Def.C-I11 Cited System","level":3,"line_start":27,"line_end":77,"anchor":"#cited-system"},
         {"header":"Def.C-I31 Operator","level":3,"line_start":78,"line_end":125,"anchor":"#operator"},
-        {"header":"Def.C-S9 System Boundaries, Integrity, and Exit","level":3,"line_start":126,"line_end":868,"anchor":"#system-boundaries-integrity-and-exit"},
-        {"header":"Def.C-S9.1 Charter Pointer","level":4,"line_start":157,"line_end":220,"anchor":"#charter-pointer"},
-        {"header":"Def.C-S9.2 Charter Role Map","level":4,"line_start":221,"line_end":304,"anchor":"#charter-role-map"},
-        {"header":"Def.C-S9.3 Chartered Party","level":4,"line_start":305,"line_end":367,"anchor":"#chartered-party"},
-        {"header":"Def.C-S9.4 Constitutional Charter","level":4,"line_start":368,"line_end":417,"anchor":"#constitutional-charter"},
-        {"header":"Def.C-S9.5 Institution","level":4,"line_start":418,"line_end":479,"anchor":"#institution"},
-        {"header":"Def.C-S9.6 Institutional Charter","level":4,"line_start":480,"line_end":551,"anchor":"#institutional-charter"},
-        {"header":"Def.C-S9.7 Process","level":4,"line_start":552,"line_end":611,"anchor":"#process"},
-        {"header":"Def.C-S9.8 System","level":4,"line_start":612,"line_end":650,"anchor":"#system-definition"},
-        {"header":"Def.C-S9.9 System Boundaries","level":4,"line_start":651,"line_end":686,"anchor":"#system-boundaries"},
-        {"header":"Def.C-S9.10 System Boundary Integrity","level":4,"line_start":687,"line_end":726,"anchor":"#system-boundary-integrity"},
-        {"header":"Def.C-S9.11 System Charter","level":4,"line_start":727,"line_end":809,"anchor":"#system-charter"},
-        {"header":"Def.C-S9.12 Systemic Lock-In","level":4,"line_start":810,"line_end":868,"anchor":"#systemic-lock-in"}
+        {"header":"Def.C-S9 System Boundaries, Integrity, and Exit","level":3,"line_start":126,"line_end":883,"anchor":"#system-boundaries-integrity-and-exit"},
+        {"header":"Def.C-S9.1 Charter Pointer","level":4,"line_start":161,"line_end":224,"anchor":"#charter-pointer"},
+        {"header":"Def.C-S9.2 Charter Role Map","level":4,"line_start":225,"line_end":312,"anchor":"#charter-role-map"},
+        {"header":"Def.C-S9.3 Chartered Party","level":4,"line_start":313,"line_end":377,"anchor":"#chartered-party"},
+        {"header":"Def.C-S9.4 Constitutional Charter","level":4,"line_start":378,"line_end":427,"anchor":"#constitutional-charter"},
+        {"header":"Def.C-S9.5 Institution","level":4,"line_start":428,"line_end":489,"anchor":"#institution"},
+        {"header":"Def.C-S9.6 Institutional Charter","level":4,"line_start":490,"line_end":563,"anchor":"#institutional-charter"},
+        {"header":"Def.C-S9.7 Process","level":4,"line_start":564,"line_end":623,"anchor":"#process"},
+        {"header":"Def.C-S9.8 System","level":4,"line_start":624,"line_end":662,"anchor":"#system-definition"},
+        {"header":"Def.C-S9.9 System Boundaries","level":4,"line_start":663,"line_end":698,"anchor":"#system-boundaries"},
+        {"header":"Def.C-S9.10 System Boundary Integrity","level":4,"line_start":699,"line_end":738,"anchor":"#system-boundary-integrity"},
+        {"header":"Def.C-S9.11 System Charter","level":4,"line_start":739,"line_end":824,"anchor":"#system-charter"},
+        {"header":"Def.C-S9.12 Systemic Lock-In","level":4,"line_start":825,"line_end":883,"anchor":"#systemic-lock-in"}
       ]
     },
     "z_subcore_definitions/timing_and_urgency.md": {
@@ -5033,24 +5033,24 @@
       ]
     },
     "z_subcore_definitions/truth_and_publication.md": {
-      "total_lines": 615,
+      "total_lines": 604,
       "sections": [
-        {"header":"DEFINITIONS: TRUTH AND PUBLICATION","level":1,"line_start":2,"line_end":615,"anchor":"#definitions-truth-and-publication"},
+        {"header":"DEFINITIONS: TRUTH AND PUBLICATION","level":1,"line_start":2,"line_end":604,"anchor":"#definitions-truth-and-publication"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
         {"header":"Def.A-I1 Compelled Testimony","level":3,"line_start":28,"line_end":72,"anchor":"#compelled-testimony"},
         {"header":"Def.A-I4 Good Faith","level":3,"line_start":73,"line_end":106,"anchor":"#good-faith"},
-        {"header":"Def.O2 Truth and Epistemic Integrity","level":3,"line_start":107,"line_end":615,"anchor":"#truth-and-epistemic-integrity-cluster"},
-        {"header":"Publication and High-Impact Communication","level":4,"line_start":167,"line_end":182,"anchor":"#publication-and-high-impact-communication"},
-        {"header":"Foreseeability and Reasonably Foreseeable","level":4,"line_start":183,"line_end":230,"anchor":"#foreseeability-diligence-and-reasonably-foreseeable"},
-        {"header":"Def.O2.1 Epistemic Integrity","level":4,"line_start":231,"line_end":289,"anchor":"#epistemic-integrity"},
-        {"header":"Def.O2.2 Foreseeability","level":4,"line_start":290,"line_end":347,"anchor":"#foreseeability-diligence"},
-        {"header":"Def.O2.3 High-Impact and Systemic Harm Publication Constraint","level":4,"line_start":348,"line_end":384,"anchor":"#high-impact-and-systemic-harm-publication-constraint"},
-        {"header":"Def.O2.4 Protected Data and Internal-State Publication Constraint","level":4,"line_start":385,"line_end":416,"anchor":"#protected-data-and-internal-state-publication-constraint"},
-        {"header":"Def.O2.5 Publication Truthfulness and Recklessness Floor","level":4,"line_start":417,"line_end":454,"anchor":"#publication-truthfulness-and-recklessness-floor"},
-        {"header":"Def.O2.6 Reasonably Foreseeable","level":4,"line_start":455,"line_end":480,"anchor":"#reasonably-foreseeable"},
-        {"header":"Def.O2.7 Security-Sensitive Disclosure Balance","level":4,"line_start":481,"line_end":524,"anchor":"#security-sensitive-disclosure-balance"},
-        {"header":"Def.O2.8 Truth (Constitutional Constraint)","level":4,"line_start":525,"line_end":577,"anchor":"#truth-constitutional-constraint"},
-        {"header":"Def.O2.9 Communication Confidence","level":4,"line_start":578,"line_end":615,"anchor":"#communication-confidence"}
+        {"header":"Def.O2 Truth and Epistemic Integrity","level":3,"line_start":107,"line_end":604,"anchor":"#truth-and-epistemic-integrity-cluster"},
+        {"header":"Publication and High-Impact Communication","level":4,"line_start":167,"line_end":184,"anchor":"#publication-and-high-impact-communication"},
+        {"header":"Foreseeability and Reasonably Foreseeable","level":4,"line_start":185,"line_end":227,"anchor":"#foreseeability-diligence-and-reasonably-foreseeable"},
+        {"header":"Def.O2.1 Epistemic Integrity","level":4,"line_start":228,"line_end":284,"anchor":"#epistemic-integrity"},
+        {"header":"Def.O2.2 Foreseeability","level":4,"line_start":285,"line_end":337,"anchor":"#foreseeability-diligence"},
+        {"header":"Def.O2.3 High-Impact and Systemic Harm Publication Constraint","level":4,"line_start":338,"line_end":375,"anchor":"#high-impact-and-systemic-harm-publication-constraint"},
+        {"header":"Def.O2.4 Protected Data and Internal-State Publication Constraint","level":4,"line_start":376,"line_end":407,"anchor":"#protected-data-and-internal-state-publication-constraint"},
+        {"header":"Def.O2.5 Publication Truthfulness and Recklessness Floor","level":4,"line_start":408,"line_end":444,"anchor":"#publication-truthfulness-and-recklessness-floor"},
+        {"header":"Def.O2.6 Reasonably Foreseeable","level":4,"line_start":445,"line_end":470,"anchor":"#reasonably-foreseeable"},
+        {"header":"Def.O2.7 Security-Sensitive Disclosure Balance","level":4,"line_start":471,"line_end":514,"anchor":"#security-sensitive-disclosure-balance"},
+        {"header":"Def.O2.8 Truth (Constitutional Constraint)","level":4,"line_start":515,"line_end":566,"anchor":"#truth-constitutional-constraint"},
+        {"header":"Def.O2.9 Communication Confidence","level":4,"line_start":567,"line_end":604,"anchor":"#communication-confidence"}
       ]
     },
     "corpus_systems.md": {
@@ -5736,18 +5736,18 @@
       ]
     },
     "z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md": {
-      "total_lines": 441,
+      "total_lines": 454,
       "sections": [
-        {"header":"CI-4.275: Adoption Transition Governance and Institutional Evolution","level":1,"line_start":1,"line_end":441,"anchor":null},
-        {"header":"CI-4.275 §1: Interface — **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) (Non-Compliant Property, Seizure, Voluntary Incentives)","level":2,"line_start":117,"line_end":148,"anchor":"#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives"},
-        {"header":"CI-4.275 §2: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Trigger Catalog, Anti-Abuse Metrics, and Publication Requirements","level":2,"line_start":149,"line_end":195,"anchor":"#ci-142-article-xxxiii-g-trigger-catalog-anti-abuse-metrics-and-publication-requirements"},
-        {"header":"CI-4.275 §3: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Operative Adoption Transition-Scoped Remediation Requirements","level":2,"line_start":196,"line_end":273,"anchor":null},
-        {"header":"CI-4.275 §4: **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) — Rights-Floor Attainment Ledger: Measures, Verification, and Publication","level":2,"line_start":274,"line_end":352,"anchor":null},
-        {"header":"CI-4.275 §4.1: Ledger Structure","level":3,"line_start":300,"line_end":323,"anchor":null},
-        {"header":"CI-4.275 §4.2: Binding Ledger Rules","level":3,"line_start":324,"line_end":339,"anchor":null},
-        {"header":"CI-4.275 §4.3: Implementation Custody (Local Publication Required)","level":3,"line_start":340,"line_end":352,"anchor":null},
-        {"header":"CI-4.275 §5: **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) — Prioritizing Institutional Adoption Transition Targets","level":2,"line_start":353,"line_end":399,"anchor":null},
-        {"header":"CI-4.275 §6: **Article XXV-C** (*Non-Statelessness*) — Interim Recognition Arrangements","level":2,"line_start":400,"line_end":441,"anchor":null}
+        {"header":"CI-4.275: Adoption Transition Governance and Institutional Evolution","level":1,"line_start":1,"line_end":454,"anchor":null},
+        {"header":"CI-4.275 §1: Interface — **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) (Non-Compliant Property, Seizure, Voluntary Incentives)","level":2,"line_start":120,"line_end":154,"anchor":"#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives"},
+        {"header":"CI-4.275 §2: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Trigger Catalog, Anti-Abuse Metrics, and Publication Requirements","level":2,"line_start":155,"line_end":203,"anchor":"#ci-142-article-xxxiii-g-trigger-catalog-anti-abuse-metrics-and-publication-requirements"},
+        {"header":"CI-4.275 §3: **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) — Operative Adoption Transition-Scoped Remediation Requirements","level":2,"line_start":204,"line_end":280,"anchor":null},
+        {"header":"CI-4.275 §4: **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) — Rights-Floor Attainment Ledger: Measures, Verification, and Publication","level":2,"line_start":281,"line_end":362,"anchor":null},
+        {"header":"CI-4.275 §4.1: Ledger Structure","level":3,"line_start":307,"line_end":333,"anchor":null},
+        {"header":"CI-4.275 §4.2: Binding Ledger Rules","level":3,"line_start":334,"line_end":349,"anchor":null},
+        {"header":"CI-4.275 §4.3: Implementation Custody (Local Publication Required)","level":3,"line_start":350,"line_end":362,"anchor":null},
+        {"header":"CI-4.275 §5: **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) — Prioritizing Institutional Adoption Transition Targets","level":2,"line_start":363,"line_end":409,"anchor":null},
+        {"header":"CI-4.275 §6: **Article XXV-C** (*Non-Statelessness*) — Interim Recognition Arrangements","level":2,"line_start":410,"line_end":454,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md": {
@@ -5790,15 +5790,15 @@
       ]
     },
     "z_corpus_institutions/ci_07.205_public_policy_office_templates_forms.md": {
-      "total_lines": 232,
+      "total_lines": 248,
       "sections": [
-        {"header":"CI-7.205: Public Policy Office Templates and Forms","level":1,"line_start":1,"line_end":232,"anchor":null},
-        {"header":"CI-7.205 §1: Evaluation Template","level":2,"line_start":51,"line_end":92,"anchor":null},
-        {"header":"CI-7.205 §2: Sponsor's Impact Statement Template","level":2,"line_start":93,"line_end":114,"anchor":null},
-        {"header":"CI-7.205 §3: Intake Forms","level":2,"line_start":115,"line_end":164,"anchor":null},
-        {"header":"CI-7.205 §4: Constitutional Alignment Screening Finding","level":2,"line_start":165,"line_end":185,"anchor":null},
-        {"header":"CI-7.205 §5: Review After Adoption Template","level":2,"line_start":186,"line_end":208,"anchor":null},
-        {"header":"CI-7.205 §6: Published Settings","level":2,"line_start":209,"line_end":232,"anchor":null}
+        {"header":"CI-7.205: Public Policy Office Templates and Forms","level":1,"line_start":1,"line_end":248,"anchor":null},
+        {"header":"CI-7.205 §1: Evaluation Template","level":2,"line_start":51,"line_end":97,"anchor":null},
+        {"header":"CI-7.205 §2: Sponsor's Impact Statement Template","level":2,"line_start":98,"line_end":121,"anchor":null},
+        {"header":"CI-7.205 §3: Intake Forms","level":2,"line_start":122,"line_end":173,"anchor":null},
+        {"header":"CI-7.205 §4: Constitutional Alignment Screening Finding","level":2,"line_start":174,"line_end":196,"anchor":null},
+        {"header":"CI-7.205 §5: Review After Adoption Template","level":2,"line_start":197,"line_end":222,"anchor":null},
+        {"header":"CI-7.205 §6: Published Settings","level":2,"line_start":223,"line_end":248,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md": {
@@ -6156,19 +6156,19 @@
       ]
     },
     "z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md": {
-      "total_lines": 344,
+      "total_lines": 359,
       "sections": [
-        {"header":"CF-15.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records","level":1,"line_start":1,"line_end":344,"anchor":null},
-        {"header":"CF-15.470 §1 Purpose, Role, and Scope","level":2,"line_start":62,"line_end":86,"anchor":null},
-        {"header":"CF-15.470 §2 Why Forum Staffing and Reserve Capacity Exist","level":2,"line_start":87,"line_end":100,"anchor":null},
-        {"header":"CF-15.470 §3 Composition and Competence Requirements","level":2,"line_start":101,"line_end":202,"anchor":null},
-        {"header":"CF-15.470 §3.1 Support-Role-to-Adjudicator Pathways","level":3,"line_start":142,"line_end":202,"anchor":null},
-        {"header":"CF-15.470 §4 Reserve, Substitute, and Surge Capacity","level":2,"line_start":203,"line_end":208,"anchor":null},
-        {"header":"CF-15.470 §5 Shared Administration and Objective Assignment Safeguards","level":2,"line_start":209,"line_end":214,"anchor":null},
-        {"header":"CF-15.470 §6 Prohibited Staffing, Capacity, and Governance Patterns","level":2,"line_start":215,"line_end":243,"anchor":null},
-        {"header":"CF-15.470 §7 Structural Review and Revision Cadence","level":2,"line_start":244,"line_end":271,"anchor":null},
-        {"header":"CF-15.470 §8 Required Structural Records and Artifacts","level":2,"line_start":272,"line_end":307,"anchor":null},
-        {"header":"Relationship to Existing Files","level":2,"line_start":308,"line_end":344,"anchor":null}
+        {"header":"CF-15.470: Forum Staffing, Reserve Capacity, Shared Administration, Structural Review, and Structural Records","level":1,"line_start":1,"line_end":359,"anchor":null},
+        {"header":"CF-15.470 §1 Purpose, Role, and Scope","level":2,"line_start":62,"line_end":90,"anchor":null},
+        {"header":"CF-15.470 §2 Why Forum Staffing and Reserve Capacity Exist","level":2,"line_start":91,"line_end":104,"anchor":null},
+        {"header":"CF-15.470 §3 Composition and Competence Requirements","level":2,"line_start":105,"line_end":213,"anchor":null},
+        {"header":"CF-15.470 §3.1 Support-Role-to-Adjudicator Pathways","level":3,"line_start":148,"line_end":213,"anchor":null},
+        {"header":"CF-15.470 §4 Reserve, Substitute, and Surge Capacity","level":2,"line_start":214,"line_end":219,"anchor":null},
+        {"header":"CF-15.470 §5 Shared Administration and Objective Assignment Safeguards","level":2,"line_start":220,"line_end":225,"anchor":null},
+        {"header":"CF-15.470 §6 Prohibited Staffing, Capacity, and Governance Patterns","level":2,"line_start":226,"line_end":256,"anchor":null},
+        {"header":"CF-15.470 §7 Structural Review and Revision Cadence","level":2,"line_start":257,"line_end":284,"anchor":null},
+        {"header":"CF-15.470 §8 Required Structural Records and Artifacts","level":2,"line_start":285,"line_end":322,"anchor":null},
+        {"header":"Relationship to Existing Files","level":2,"line_start":323,"line_end":359,"anchor":null}
       ]
     },
     "z_corpus_forum/cf_15.475_sentience_status_record.md": {
