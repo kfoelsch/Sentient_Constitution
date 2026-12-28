@@ -2495,46 +2495,6 @@
       "snippet": "ungrouped | CF-15.420 §4.6 Non-Compliant Patterns | - makes materially impactful decisions effectively unreviewable;"
     },
     {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::210914057309",
-      "snippet": "ungrouped | CF-15.425 §5.1 Activation Threshold | - credible allegations of capture, conflict, concealed dependency, retaliatory routing, recusal fail"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::8b24521c5afa",
-      "snippet": "ungrouped | CF-15.425 §4.3 Minimum System Certification Record | - the system, operator or steward, claimed scope, deployment context, and affected stakeholder "
-    },
-    {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::94437cb4316a",
-      "snippet": "ungrouped | CF-15.425 §4.4 Permitted Dispositions | - **certification** for the stated scope and cadence;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::ad364161c76f",
-      "snippet": "ungrouped | CF-15.425 §3.1 Alignment Ruling Record | - the integrity findings that bind the matter before the Integrity Forum;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::ae15a5cd70d0",
-      "snippet": "ungrouped | CF-15.425 §5.2 Anti-Self-Judging Activation Record | - the ordinary lead family, panel, institution, steward, or integrity process that would otherw"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::b6c9c93bae5b",
-      "snippet": "ungrouped | CF-15.425 §4.2 Triggering Events | - a new system seeks constitutional certification, incorporation, deployment approval, reliance by a"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::c46abdff5964",
-      "snippet": "ungrouped | CF-15.425 §5.8 Family-Level Capture Activation | - the affected family-wide functions, including intake, panel formation, merits adjudication, quest"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::cd5e206a419f",
-      "snippet": "ungrouped | CF-15.425 §5.5 Internal Integrity Process and Forum Access | - the internal chain is itself materially implicated;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::e0c0000873a1",
-      "snippet": "ungrouped | CF-15.425 §5.8 Family-Level Capture Activation | - repeated inability to form independent panels across a material class of cases;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::ecc8f457d0d5",
-      "snippet": "ungrouped | CF-15.425 §5.7 Recusal-Abuse and Routing-Abuse Detection | - repeated recusals or substitutions that predictably remove independent members from a d"
-    },
-    {
       "key": "z_corpus_forum/cf_15.430_forum_forensic_analytical_support.md::b888f364427c",
       "snippet": "ungrouped | CF-15.430 §3 When Forensic or Analytical Support Is Required | - uncertainty that could change the outcome, remedy, or protected status of a sentien"
     },
@@ -3479,94 +3439,6 @@
       "snippet": "ungrouped | Def.C-S4.3 Ecological Recovery Capacity | - **Ecological conditions:**"
     },
     {
-      "key": "z_subcore_definitions/force_and_coercion.md::20d94d9cddfb",
-      "snippet": "ungrouped | Def.A4 Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm | - [Use of Force](force_and_coercion.md#defa45-use-of"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::51c1db3508f0",
-      "snippet": "ungrouped | Def.A4.2 Autonomous Lethal System | - that a human's substantive judgment materially shapes each targeting or engagement decision at ope"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::649a7dab9a93",
-      "snippet": "ungrouped | Def.A4.4 Irreversible Deprivation Measure | - re-introduction framings that route the prohibited measure through:"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::7db0ab731410",
-      "snippet": "ungrouped | Def.A4.3 Combatant / Non-Combatant Distinction | - sentients who are directly taking part in hostilities, armed action, or active coercive-force con"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::a4615622397b",
-      "snippet": "ungrouped | Def.A4.3 Combatant / Non-Combatant Distinction | - the individual's actual conduct at the relevant time, not only a formal class designation;"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::b1216fe8021a",
-      "snippet": "ungrouped | Def.A4.6 Weapons of Mass Harm | - environmental-preconditions discipline under **Article I-A** (*Environmental Preconditions and Eco"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::be76a47e5249",
-      "snippet": "ungrouped | Def.A4.6 Weapons of Mass Harm | - casualty harm;"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::df52093d148f",
-      "snippet": "ungrouped | Def.A4.1 Autonomous Coercion Tool | - nominal human-in-the-loop and systems-layer classification claims under [Subcore 3-B §4.1.1 Formal"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::e7b0821c75e1",
-      "snippet": "ungrouped | Def.A4.1 Autonomous Coercion Tool | - shaping behavior at scale;"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::f621f97bc216",
-      "snippet": "ungrouped | Def.A4.5 Use of Force | - that authorization is lawful and published;"
-    },
-    {
-      "key": "z_subcore_definitions/force_and_coercion.md::fec99182aac5",
-      "snippet": "ungrouped | Def.A4.3 Combatant / Non-Combatant Distinction | - denial-of-quarter;"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::059bf69483d6",
-      "snippet": "ungrouped | Def.A2 Forum Families and Dispute Routing | - [Forum Family, Constitutional](forums_and_routing.md#defa26-forum-family-constitutional);"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::1ffc4273ed9e",
-      "snippet": "ungrouped | Def.A2.5 Forum Case Record | - the matter;"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::5eb3482b395d",
-      "snippet": "ungrouped | Def.A2.9 Forum Family, Integrity | - integrity of office or process;"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::5fa337e5233d",
-      "snippet": "ungrouped | Def.A2.5 Forum Case Record | - claims;"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::6b20c5dd0342",
-      "snippet": "ungrouped | Def.A2.12 Jurisdiction | - a forum's skill, capacity, or independence;"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::788d569b8057",
-      "snippet": "ungrouped | Def.A2.11 Forum Family, Technical | - technical-governance procedure;"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::8c13248f9347",
-      "snippet": "ungrouped | Def.A2 Forum Families and Dispute Routing | - [Direct Case](forums_and_routing.md#defa23-direct-case);"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::a3e2b8131c96",
-      "snippet": "ungrouped | Def.A2.5 Forum Case Record | - [Standing Record](standing.md#defa312-standing-record);"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::b14aeda52197",
-      "snippet": "ungrouped | Def.A2 Forum Families and Dispute Routing | - the default venue;"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::c2128a8b06ea",
-      "snippet": "ungrouped | Def.A2.4 Essential Record | - Every [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-co"
-    },
-    {
-      "key": "z_subcore_definitions/forums_and_routing.md::f04a054836b6",
-      "snippet": "ungrouped | Def.A2.5 Forum Case Record | - a forum case record;"
-    },
-    {
       "key": "z_subcore_definitions/governance_architecture.md::254081cf675c",
       "snippet": "ungrouped | Governance Architecture, Decentralization, and Concentration | - **Core governance and structural design:**"
     },
@@ -3603,100 +3475,12 @@
       "snippet": "ungrouped | Def.A-S4.3 Governance | - negate required [Oversight](apex_oversight_leg.md#oversight-constitutional), [Contestability](acco"
     },
     {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::1034acf5ecca",
-      "snippet": "ungrouped | Def.A1.4 Harassment and Bullying | - how long and how intensely the conduct continues;"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::174ba14a7003",
-      "snippet": "ungrouped | Def.A1.3 Cruelty | - Separate [Harm](harm_and_proportionality.md#defa15-harm) magnitude from cruelty character."
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::659b8ddb0cfc",
-      "snippet": "ungrouped | Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying | - harmful effects or claimed harmlessness;"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::78d46b6ff251",
-      "snippet": "ungrouped | Def.A1.3 Cruelty | - inflicting, designing, or continuing suffering as an end in itself;"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::7b7b3275cdcd",
-      "snippet": "ungrouped | Def.A1.5 Harm | - direct;"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::83f5dc3d0690",
-      "snippet": "ungrouped | Def.A1.4 Harassment and Bullying | - formal rule compliance;"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::92121288848f",
-      "snippet": "ungrouped | Def.A1.1 Animal Cruelty | - Judge by the animal's real welfare effects, using welfare indicators and the best available eviden"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::9e615dbc44bc",
-      "snippet": "ungrouped | Def.A1.1 Animal Cruelty | - inflicting, designing, or continuing an animal's suffering as an end in itself, including as enter"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::cf38157ab7d4",
-      "snippet": "ungrouped | Def.A1.7 Psychological Harm | - institutional process;"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::d38e9afc7050",
-      "snippet": "ungrouped | Def.A1.1 Animal Cruelty | - **In scope:**"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::e0ac6030e449",
-      "snippet": "ungrouped | Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying | - [Harm](harm_and_proportionality.md#defa15-harm), as the general degradation c"
-    },
-    {
-      "key": "z_subcore_definitions/harm_and_proportionality.md::fd1d76e89466",
-      "snippet": "ungrouped | Def.A-I6 Necessity | - when a less-restrictive alternative exists that would still prevent the material harm or systemic "
-    },
-    {
       "key": "z_subcore_definitions/institutional_certification.md::1075042362b5",
       "snippet": "ungrouped | Def.C-I21 Institutional Alignment Certification | - whether its practice matches its [Institutional Charter](systems_institutions_charters.md#defc-s"
     },
     {
       "key": "z_subcore_definitions/institutional_certification.md::25e87b501aed",
       "snippet": "ungrouped | Def.C-I21 Institutional Alignment Certification | 1. an Institution of Class L or higher holds a current Institutional Certification Record, or is i"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::1d6dc53f89bd",
-      "snippet": "ungrouped | Def.C-S7.2 Occupancy Continuity | - physical dwelling;"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::331edaa3cfb9",
-      "snippet": "ungrouped | Def.C-S1.1 Indigenous Continuity | - inclusive — \"not indigenous, so out of scope\"; and"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::4e8fd8045d02",
-      "snippet": "ungrouped | Def.C-S7.1 Bodily-Maintenance Access | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness);"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::8ccd8541633a",
-      "snippet": "ungrouped | Def.C-S1.2 Language, Culture, and Heritage | - language;"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::8fa41cefb9ba",
-      "snippet": "ungrouped | Def.P-S5.4 Refuge from Non-Compliance | - real non-compliance; and"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::b41133d9021f",
-      "snippet": "ungrouped | Def.C-S1.2 Language, Culture, and Heritage | - efficiency;"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::c7228638d65e",
-      "snippet": "ungrouped | Def.C-I14 Essential-Environment Non-Commodification | - physical dwellings;"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::d2349ec288be",
-      "snippet": "ungrouped | Def.C-S7.1 Bodily-Maintenance Access | - preventive care;"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::f5c6b95f9df0",
-      "snippet": "ungrouped | Def.P-S5.1 Movement and Relocation | - paperwork;"
-    },
-    {
-      "key": "z_subcore_definitions/living_conditions_and_belonging.md::f933ddfeff18",
-      "snippet": "ungrouped | Def.C-S1.1 Indigenous Continuity | - language;"
     },
     {
       "key": "z_subcore_definitions/markets_incentives_innovation.md::06dad44460c2",

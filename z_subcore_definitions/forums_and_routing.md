@@ -47,11 +47,13 @@ This file is the constitutional owner of definitions on **forums and routing** u
 
 **Admission scope.** This cluster applies when a matter raises important questions about:
 
-- the default venue;
-- what is mainly at stake;
-- transfer or formal referral between forum families;
-- backup routing that prevents a forum from judging its own matter; or
-- which forum family’s intake rules and rules for deciding the substance of the case apply.
+- *Venue, primary stakes, and transfers:*
+  - the default venue;
+  - what is mainly at stake;
+  - transfer or formal referral between forum families;
+- *Backup routing and family rules:*
+  - backup routing that prevents a forum from judging its own matter; or
+  - which forum family’s intake rules and rules for deciding the substance of the case apply.
 
 Outside that cluster's scope, an individual forum-family entry may still be used as a supporting Independent Definition without applying the entire cluster.
 
@@ -60,18 +62,22 @@ Where admission scope is met, this cluster brings together the six constitutiona
 **Cluster members.** This cluster comprises:
 
 - **Forum families:**
-  - [Forum Family, Constitutional](forums_and_routing.md#defa26-forum-family-constitutional);
-  - [Forum Family, Environment](forums_and_routing.md#defa27-forum-family-environment);
-  - [Forum Family, Institutional](forums_and_routing.md#defa28-forum-family-institutional);
-  - [Forum Family, Integrity](forums_and_routing.md#defa29-forum-family-integrity);
-  - [Forum Family, Sentient](forums_and_routing.md#defa210-forum-family-sentient);
-  - [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical).
+  - *Constitutional, Environment, and Institutional:*
+    - [Forum Family, Constitutional](forums_and_routing.md#defa26-forum-family-constitutional);
+    - [Forum Family, Environment](forums_and_routing.md#defa27-forum-family-environment);
+    - [Forum Family, Institutional](forums_and_routing.md#defa28-forum-family-institutional);
+  - *Integrity, Sentient, and Technical:*
+    - [Forum Family, Integrity](forums_and_routing.md#defa29-forum-family-integrity);
+    - [Forum Family, Sentient](forums_and_routing.md#defa210-forum-family-sentient);
+    - [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical).
 - **Routing and case types:**
-  - [Direct Case](forums_and_routing.md#defa23-direct-case);
-  - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record);
-  - [Jurisdiction](forums_and_routing.md#defa212-jurisdiction);
-  - [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing);
-  - [Review Case](forums_and_routing.md#defa215-review-case).
+  - *Cases and records:*
+    - [Direct Case](forums_and_routing.md#defa23-direct-case);
+    - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record);
+    - [Jurisdiction](forums_and_routing.md#defa212-jurisdiction);
+  - *Routing and review:*
+    - [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing);
+    - [Review Case](forums_and_routing.md#defa215-review-case).
 
 **Anti-bypass.** Compartments: case title, intake category, and specialist panel. Separating them is non-compliant where it would:
 
@@ -238,11 +244,13 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:** A non-routine [Forum Case Record](forums_and_routing.md#defa25-forum-case-record) entry, or a register or index of the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library) or [Constitutional Archive](forums_and_routing.md#defa21-constitutional-archive), whose loss the constitutional order could not repair, as [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) lists.
-      - Every [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) is also an Essential Record.
-      - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Three §3.2 Custody Chain](../core_23.000_incorporation.md#32-custody-chain) are also Essential Records.
-      - A [Standing Record](standing.md#defa312-standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
-      - The record of each [Major Influencer](governance_architecture.md#defa-s47-major-influencer) is also an Essential Record ([Subcore 7-I §7.2 The Major-Influencer Record](../z_subcore_offices/subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
-      - Every Act Record for exceptional powers under [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) is also an Essential Record.
+      - *Collision, adoption, and high-slot Standing Records:*
+        - Every [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) is also an Essential Record.
+        - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Three §3.2 Custody Chain](../core_23.000_incorporation.md#32-custody-chain) are also Essential Records.
+        - A [Standing Record](standing.md#defa312-standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
+      - *Major-influencer and exceptional-powers records:*
+        - The record of each [Major Influencer](governance_architecture.md#defa-s47-major-influencer) is also an Essential Record ([Subcore 7-I §7.2 The Major-Influencer Record](../z_subcore_offices/subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
+        - Every Act Record for exceptional powers under [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) is also an Essential Record.
     - **Rule:** Identify the non-routine case entries and library registers or indexes covered here.
     - **Not a defense:** Routine material alone does not establish Essential Record status.
   - **Out of scope:** routine entries; ordinary non-routine entries, which keep one physical backup; and the working custody of a [Standing Record](standing.md#defa312-standing-record), which stays with its record custodian under [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
@@ -283,48 +291,40 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The case file a forum keeps for a dispute. It includes:
-      - claims;
-      - evidence;
-      - routing choices;
-      - temporary orders;
-      - questions for ruling; and
-      - final findings in that case.
+    - **Covers:** The case file a forum keeps for a dispute. It includes claims, evidence, routing choices, temporary orders, questions for ruling, and final findings in that case.
     - **Rule:** Maintain the case file and its required contents for a forum dispute.
     - **Not a defense:** An informal summary alone does not establish the Forum Case Record.
   - It records forum supervision during the dispute; it is **not** a [Standing Record](standing.md#defa312-standing-record).
   - What does not change standing (filing, routing, intake notes, temporary orders, allegations, settlement talk) and the one verified-input gate through which a forum decision may enter a Standing Record are stated once, in [Chapter Fifteen §5.3 Kinds of Records](../core_15.000_forum.md#53-kinds-of-records). Chapter Three (*Foundational Definitions*) pointer; canonical mechanics: [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests).
   - **Out of scope:**
-    - [Standing Record](standing.md#defa312-standing-record);
-    - [Standing Effect](standing.md#defa310-standing-effect);
-    - Subcore 10-D standing measurement;
-    - Chapter Fifteen (*Standards, Routing, and Forum Cases*) standing-effect decisions; and
-    - operational form libraries, templates, or evidence-artifact catalogs owned by forum implementation layers (**CF-15.465** (*Standard records, forms, and evidence artifacts*)) except insofar as they instantiate this case file.
+    - *Standing Records, effects, and measurement:*
+      - [Standing Record](standing.md#defa312-standing-record);
+      - [Standing Effect](standing.md#defa310-standing-effect);
+      - Subcore 10-D standing measurement;
+    - *Standing-effect decisions and operational form libraries:*
+      - Chapter Fifteen (*Standards, Routing, and Forum Cases*) standing-effect decisions; and
+      - operational form libraries, templates, or evidence-artifact catalogs owned by forum implementation layers (**CF-15.465** (*Standard records, forms, and evidence artifacts*)) except insofar as they instantiate this case file.
 <a id="forum-case-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
     **Primary assessment:** Check that the Forum Case Record clearly identifies:
-    - the matter;
-    - parties or subjects;
-    - routing choices;
-    - applicable preservation and Rights-Floor flags;
-    - orders;
-    - questions for ruling;
-    - findings; and
-    - contest paths.
+    - *Matter, parties, routing, and preservation flags:*
+      - the matter;
+      - parties or subjects;
+      - routing choices;
+      - applicable preservation and Rights-Floor flags;
+    - *Orders, questions for ruling, findings, and contest routes:*
+      - orders;
+      - questions for ruling;
+      - findings; and
+      - contest paths.
 
     Even in a mixed-stakes lead record, Contribution Axis and Violation Axis measurements, any Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation, and Subcore 10-F standing effects must remain separately auditable. Keep dispute-phase material separate from Subcore 10-B verified inputs for standing.
 <a id="forum-case-record-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - treat any of the following as a Standing Record or standing effect:
-      - a forum case record;
-      - an intake label;
-      - a provisional routing tag;
-      - a temporary order;
-      - an unresolved allegation; or
-      - a settlement discussion;
+    - treat a forum case record, an intake label, a provisional routing tag, a temporary order, an unresolved allegation, or a settlement discussion as a Standing Record or standing effect;
     - merge contribution and violation tracks into a case narrative that defeats axis-pure audit; or
     - substitute the case record for Subcore 10-D measurement or Chapter Fifteen (*Standards, Routing, and Forum Cases*) consequence decisions.
 
@@ -457,12 +457,14 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:** The forum family for disputes whose main stake is:
-      - integrity of office or process;
-      - contest pathways;
-      - disclosure;
-      - conflict rules;
-      - anti-capture duties; or
-      - a pattern of system-wide integrity failure across institutions.
+      - *Office, process, and contest integrity:*
+        - integrity of office or process;
+        - contest pathways;
+        - disclosure;
+      - *Conflicts, anti-capture, and systemic failure:*
+        - conflict rules;
+        - anti-capture duties; or
+        - a pattern of system-wide integrity failure across institutions.
     - **Rule:** Route matters with integrity and related primary stakes as listed here.
     - **Not a defense:** A generic integrity label does not establish the primary stake.
   - It applies where any of the following depends on that decision:
@@ -538,12 +540,14 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:** The forum family, including specialized chambers or panels within other families, for matters whose main stake is:
-      - technical-governance procedure;
-      - expert-evidence standards;
-      - knowledge governance;
-      - standards stewardship;
-      - reducing bounded uncertainty that matters to adjudication or regulation; or
-      - [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators, expert evidence, or bounded uncertainty under [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
+      - *Technical procedure, evidence, and knowledge governance:*
+        - technical-governance procedure;
+        - expert-evidence standards;
+        - knowledge governance;
+      - *Standards, bounded uncertainty, and sentience-status determination:*
+        - standards stewardship;
+        - reducing bounded uncertainty that matters to adjudication or regulation; or
+        - [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators, expert evidence, or bounded uncertainty under [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
     - **Rule:** Route matters with the technical primary stakes listed here to the appropriate technical family or specialized panel.
     - **Not a defense:** Technical evidence alone does not determine the primary stake.
   - **Out of scope:** non-technical primary questions — rights, mandate, ecological, or constitutional merits assigned to another family under Chapter Fifteen §4 (*Default Venue and Primary Stakes*), except where this family's sentience-status lead role under [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) applies.
@@ -593,11 +597,13 @@ See **Anti-Segmentation Principle**.
     - **Not a defense:** A case caption alone does not establish jurisdiction.
   - A question that Chapter Fifteen (*Standards, Routing, and Forum Cases*) reserves to another forum family, or to Subcore 10-B, Subcore 10-F, or Chapter Fourteen (*Anti-Constitutional Misconduct Designation*), stays with its owner. A forum with jurisdiction over the matter refers, sends for ruling, or stays it.
   - **Out of scope:**
-    - a forum's skill, capacity, or independence;
-    - who may file or contest a matter;
-    - intra-family docket assignment and scheduling;
-    - [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md): when this Constitution is enforceable against an adopter or a non-adopter; and
-    - [Chapter Twenty-Two Expansion and Supremacy](../core_22.000_expansion_supremacy.md): the lawful authority of an external legal system or regulator over a matter or an adopter.
+    - *Forum attributes and internal docket work:*
+      - a forum's skill, capacity, or independence;
+      - who may file or contest a matter;
+      - intra-family docket assignment and scheduling;
+    - *Enforceability and external legal systems:*
+      - [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md): when this Constitution is enforceable against an adopter or a non-adopter; and
+      - [Chapter Twenty-Two Expansion and Supremacy](../core_22.000_expansion_supremacy.md): the lawful authority of an external legal system or regulator over a matter or an adopter.
 <a id="jurisdiction-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*

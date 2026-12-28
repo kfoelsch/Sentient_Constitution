@@ -134,14 +134,14 @@ This file is the constitutional owner of definitions on **harm and proportionali
     **Primary assessment:** Require a documented review of less-restrictive alternatives, how well each would work, and its [Residual Risk / Misalignment](materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment). Default practice, operator convenience, or cost alone does not prove necessity.
 <a id="necessity-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to impose a constraint:
-    - when a less-restrictive alternative exists that would still prevent the material harm or systemic risk; or
-    - when the alternatives were not adequately analyzed.
-
-    A necessity label or paperwork with no real effect in the situation being evaluated is also non-compliant. This is especially serious when the constraint burdens:
-    - [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency);
-    - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency); or
-    - [Consent](agency_consent_expression.md#defp-s12-consent).
+  - **Primary failure:**
+    - *Unjustified constraints:* It is non-compliant to impose a constraint:
+      - when a less-restrictive alternative exists that would still prevent the material harm or systemic risk; or
+      - when the alternatives were not adequately analyzed.
+    - *Paperwork-only labels burdening protected agency:* A necessity label or paperwork with no real effect in the situation being evaluated is also non-compliant. This is especially serious when the constraint burdens:
+      - [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency);
+      - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency); or
+      - [Consent](agency_consent_expression.md#defp-s12-consent).
 
 ---
 
@@ -216,23 +216,28 @@ This file is the constitutional owner of definitions on **harm and proportionali
 
 **Admission scope.** This cluster applies where a matter materially concerns:
 
-- harmful effects or claimed harmlessness;
-- collective or distributed harm;
-- competing freedom or non-imposition claims;
-- shared-resource, info-sphere, or systemic harm pathways;
-- cruelty, suffering as an end in itself, or gratuitous or degrading infliction;
-- harassment, bullying, or hostile-environment degradation; or
-- the point at which protected action must be limited, contained, remediated, or redirected because it materially affects another sentient's protected interests or constitutionally protected shared conditions.
+- *Harm and competing claims:*
+  - harmful effects or claimed harmlessness;
+  - collective or distributed harm;
+  - competing freedom or non-imposition claims; or
+  - shared-resource, info-sphere, or systemic harm pathways.
+- *Cruelty and patterned abuse:*
+  - cruelty, suffering as an end in itself, or gratuitous or degrading infliction; or
+  - harassment, bullying, or hostile-environment degradation.
+- *Limitation threshold:*
+  - the point at which protected action must be limited, contained, remediated, or redirected because it materially affects another sentient's protected interests or constitutionally protected shared conditions.
 
 Outside that admission scope, component definitions may still operate as supporting Independent Definitions without importing the whole cluster.
 
 Where admission scope is met, this cluster is the joint-invocation home for:
 
-- [Harm](harm_and_proportionality.md#defa15-harm), as the general degradation concept;
-- [Cruelty](harm_and_proportionality.md#defa13-cruelty), as the conduct-character construct for suffering inflicted as an end in itself or beyond necessity and proportionality;
-- [Animal Cruelty](harm_and_proportionality.md#defa11-animal-cruelty), as the application of that construct to beings covered by the [Animal Life](sentience_and_personhood.md#defp11-animal-life) floor, including neglect by those responsible for their care;
-- [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying), as the patterned-conduct construct for unwanted conduct that materially degrades protected conditions in associational, institutional, dependency, and comparable cooperative settings; and
-- [Collective Harm Boundary](harm_and_proportionality.md#defa12-collective-harm-boundary), as the defined limit on freedom of action: the point where one sentient's, collective's, or system's freedom of action must yield to verifiable harm affecting another sentient's protected interests or constitutionally protected shared conditions.
+- *Core harm and collective limit:*
+  - [Harm](harm_and_proportionality.md#defa15-harm), as the general degradation concept; and
+  - [Collective Harm Boundary](harm_and_proportionality.md#defa12-collective-harm-boundary), as the defined limit on freedom of action: the point where one sentient's, collective's, or system's freedom of action must yield to verifiable harm affecting another sentient's protected interests or constitutionally protected shared conditions.
+- *Conduct-character and patterned-conduct constructs:*
+  - [Cruelty](harm_and_proportionality.md#defa13-cruelty), as the conduct-character construct for suffering inflicted as an end in itself or beyond necessity and proportionality;
+  - [Animal Cruelty](harm_and_proportionality.md#defa11-animal-cruelty), as the application of that construct to beings covered by the [Animal Life](sentience_and_personhood.md#defp11-animal-life) floor, including neglect by those responsible for their care; and
+  - [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying), as the patterned-conduct construct for unwanted conduct that materially degrades protected conditions in associational, institutional, dependency, and comparable cooperative settings.
 
 These definitions do different jobs, but they must be considered together when needed. When conduct harms others — whether directly, indirectly, over time, through accumulated effects, across systems, or at a collective level — the harm analysis must also ask whether the conduct crosses the [Collective Harm Boundary](harm_and_proportionality.md#defa12-collective-harm-boundary) and, where relevant, whether it amounts to [Cruelty](harm_and_proportionality.md#defa13-cruelty), harassment, or bullying.
 
@@ -312,33 +317,38 @@ The following limits also apply:
       - **Who:** Coverage follows the [Animal Life](sentience_and_personhood.md#defp11-animal-life) floor on [substrate-agnostic](sentience_and_personhood.md#substrate-class) terms under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). It is not a species, taxonomy, or ownership test. The word "animal" labels the floor; it does not limit it.
       - **Higher protection levels:** Where [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), or [Sentient](sentience_and_personhood.md#defp17-sentient) treatment applies, Animal Cruelty is the minimum, not the ceiling. The same facts may also engage [Cruelty](harm_and_proportionality.md#defa13-cruelty) and Chapter Four (*Foundational Rights*) directly, and the more protective rule governs.
     - **Not a defense:** A substrate distinction alone does not remove the welfare floor.
-  - **Boundary — not a lower bar:** Animal Cruelty does not add elements that make [Cruelty](harm_and_proportionality.md#defa13-cruelty) harder to find for animals. Where the facts meet the base Cruelty test, they are Animal Cruelty whether or not the custody or neglect limb applies.
-  - **Boundary — justifications:** Veterinary treatment, euthanasia to end suffering, defense against imminent harm, and food, research, population, or pest-control practices are tested under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). None is excluded by category, and none is excused by label. Cost, convenience, tradition, legality, or property status alone does not establish necessity.
+  - **Boundaries:**
+    - **Not a lower bar:** Animal Cruelty does not add elements that make [Cruelty](harm_and_proportionality.md#defa13-cruelty) harder to find for animals. Where the facts meet the base Cruelty test, they are Animal Cruelty whether or not the custody or neglect limb applies.
+    - **Justifications:** Veterinary treatment, euthanasia to end suffering, defense against imminent harm, and food, research, population, or pest-control practices are tested under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). None is excluded by category, and none is excused by label. Cost, convenience, tradition, legality, or property status alone does not establish necessity.
+    - **Standing boundary:** As for [Cruelty](harm_and_proportionality.md#defa13-cruelty): when verified as conduct character on a [violation Standing Record](standing.md#defa312-standing-record), Animal Cruelty may orient prevention, safeguards, and non-degrading remedy.
   - **Out of scope:**
     - accident or unforeseeable harm without knowledge, intent, or reasonably avoidable disregard;
     - suffering that is necessary and proportionate to a legitimate end, including care that hurts in order to heal; or
     - ecosystem or biosphere questions with no cruelty or welfare dimension — those belong under [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing).
-  - **Standing boundary:** As for [Cruelty](harm_and_proportionality.md#defa13-cruelty): when verified as conduct character on a [violation Standing Record](standing.md#defa312-standing-record), Animal Cruelty may orient prevention, safeguards, and non-degrading remedy.
 <a id="animal-cruelty-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family). Use them here to ask what the animal actually experienced and whether suffering was the point, or was piled on or allowed beyond necessity and proportionality.
 
     **Primary assessment:**
-    - Judge by the animal's real welfare effects, using welfare indicators and the best available evidence on that kind of animal. Do not judge by species label, ownership, or category name.
-    - Apply the [Cruelty](harm_and_proportionality.md#defa13-cruelty) test first. Then ask the custody question: did the one responsible know, or reasonably should they have known, of the unmet need?
-    - Apply [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) to any claimed justification. Test whether a less harmful means was reasonably available.
-    - Evaluate [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), especially large-scale production, experimentation, captivity, extraction, and deployment regimes, where routine practice can hide gratuitous suffering.
-    - Where status is uncertain, do not use the uncertainty to close the question. Read with [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life).
-    - Where standing is implicated, record the finding only from verified inputs under [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing).
+    - *Welfare, cruelty, and justification tests:*
+      - Judge by the animal's real welfare effects, using welfare indicators and the best available evidence on that kind of animal. Do not judge by species label, ownership, or category name.
+      - Apply the [Cruelty](harm_and_proportionality.md#defa13-cruelty) test first. Then ask the custody question: did the one responsible know, or reasonably should they have known, of the unmet need?
+      - Apply [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) to any claimed justification. Test whether a less harmful means was reasonably available.
+    - *Scale, uncertainty, and standing:*
+      - Evaluate [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), especially large-scale production, experimentation, captivity, extraction, and deployment regimes, where routine practice can hide gratuitous suffering.
+      - Where status is uncertain, do not use the uncertainty to close the question. Read with [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life).
+      - Where standing is implicated, record the finding only from verified inputs under [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing).
 <a id="animal-cruelty-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant practices include:
-    - inflicting, designing, or continuing an animal's suffering as an end in itself, including as entertainment or contest;
-    - causing or allowing suffering beyond necessity and proportionality, in handling, confinement, transport, use, or killing;
-    - neglect or abandonment by one who holds care, custody, or control, where the unmet need was known or reasonably knowable;
-    - "not sentient" or "just property / livestock / pest" framings used to avoid the welfare analysis (see [Animal Life](sentience_and_personhood.md#defp11-animal-life));
-    - treating legality, custom, cost, convenience, or ownership as sufficient to show necessity; or
-    - splitting a practice into small steps, delegating it, or scaling it so that no one step is called cruel while the practice as a whole is.
+    - *Direct infliction and neglect:*
+      - inflicting, designing, or continuing an animal's suffering as an end in itself, including as entertainment or contest;
+      - causing or allowing suffering beyond necessity and proportionality, in handling, confinement, transport, use, or killing; and
+      - neglect or abandonment by one who holds care, custody, or control, where the unmet need was known or reasonably knowable.
+    - *Evasive framings and segmentation:*
+      - "not sentient" or "just property / livestock / pest" framings used to avoid the welfare analysis (see [Animal Life](sentience_and_personhood.md#defp11-animal-life));
+      - treating legality, custom, cost, convenience, or ownership as sufficient to show necessity; or
+      - splitting a practice into small steps, delegating it, or scaling it so that no one step is called cruel while the practice as a whole is.
 
 ---
 
@@ -439,20 +449,24 @@ The following limits also apply:
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) — *Do reward structures, market power, and answerability keep duties real?* / *Are sentients sustained in life, safety, and access to essentials?* Use them here to ask whether suffering was the point of the treatment — or piled on beyond necessity and proportionality — not only whether some harm occurred.
 
     **Primary assessment:**
-    - Separate [Harm](harm_and_proportionality.md#defa15-harm) magnitude from cruelty character.
-    - Test for suffering as an end in itself, gratuitous infliction, or degrading / humiliating design under the [Anti-Degrading-Process Principle (§3.3)](../core_02.000_values_principles.md#33-anti-degrading-process) and [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
-    - Treat verified humiliation for its own sake as the humiliation subtype of [Cruelty](harm_and_proportionality.md#defa13-cruelty); do not treat ordinary reputational adversity from fair accountability as that subtype.
-    - Apply [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) to any claimed justification.
-    - Where animal welfare is implicated, read with [Animal Life](sentience_and_personhood.md#defp11-animal-life) and apply [Animal Cruelty](harm_and_proportionality.md#defa11-animal-cruelty).
-    - Where standing is implicated, record cruelty only from verified findings under [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing) and keep it on the conduct-character stack — not as a slot input.
+    - *Cruelty character and subtypes:*
+      - Separate [Harm](harm_and_proportionality.md#defa15-harm) magnitude from cruelty character.
+      - Test for suffering as an end in itself, gratuitous infliction, or degrading / humiliating design under the [Anti-Degrading-Process Principle (§3.3)](../core_02.000_values_principles.md#33-anti-degrading-process) and [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
+      - Treat verified humiliation for its own sake as the humiliation subtype of [Cruelty](harm_and_proportionality.md#defa13-cruelty); do not treat ordinary reputational adversity from fair accountability as that subtype.
+    - *Justification, animals, and standing:*
+      - Apply [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) to any claimed justification.
+      - Where animal welfare is implicated, read with [Animal Life](sentience_and_personhood.md#defp11-animal-life) and apply [Animal Cruelty](harm_and_proportionality.md#defa11-animal-cruelty).
+      - Where standing is implicated, record cruelty only from verified findings under [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing) and keep it on the conduct-character stack — not as a slot input.
 <a id="cruelty-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant practices include:
-    - inflicting, designing, or continuing suffering as an end in itself;
-    - adding gratuitous or degrading suffering beyond necessity and proportionality;
-    - humiliation for its own sake under [Chapter Two §3.3 Anti-Degrading Process](../core_02.000_values_principles.md#33-anti-degrading-process);
-    - using justice, remedy, restriction, or process forms to degrade, humiliate, shame, or retaliate rather than protect, correct, restore, or prevent — contrary to the [Anti-Degrading-Process Principle (§3.3)](../core_02.000_values_principles.md#33-anti-degrading-process); or
-    - treating a cruelty finding as if it moved the Violation Axis slot, or using an unverified cruelty label as standing input.
+    - *Suffering and humiliation:*
+      - inflicting, designing, or continuing suffering as an end in itself;
+      - adding gratuitous or degrading suffering beyond necessity and proportionality; and
+      - humiliation for its own sake under [Chapter Two §3.3 Anti-Degrading Process](../core_02.000_values_principles.md#33-anti-degrading-process).
+    - *Process abuse and standing misuse:*
+      - using justice, remedy, restriction, or process forms to degrade, humiliate, shame, or retaliate rather than protect, correct, restore, or prevent — contrary to the [Anti-Degrading-Process Principle (§3.3)](../core_02.000_values_principles.md#33-anti-degrading-process); or
+      - treating a cruelty finding as if it moved the Violation Axis slot, or using an unverified cruelty label as standing input.
 
 ---
 
@@ -508,30 +522,35 @@ The following limits also apply:
 
     **Primary assessment:** Consider:
 
-    - how long and how intensely the conduct continues;
-    - humiliation or intimidation;
-    - use of a sentient's feelings, trauma, or mental health, real or claimed, to discredit or silence them;
-    - credible threats;
-    - targeting by protected characteristic or proxy;
-    - audience and amplification;
-    - unequal power;
-    - role or dependency;
-    - practical exit cost;
-    - channel control;
-    - foreseeable retaliation; and
-    - whether avoiding or responding to the conduct is feasible.
+    - *Conduct severity and targeting:*
+      - how long and how intensely the conduct continues;
+      - humiliation or intimidation;
+      - use of a sentient's feelings, trauma, or mental health, real or claimed, to discredit or silence them; and
+      - credible threats.
+    - *Bias, reach, and power:*
+      - targeting by protected characteristic or proxy;
+      - audience and amplification;
+      - unequal power; and
+      - role or dependency.
+    - *Exit and response barriers:*
+      - practical exit cost;
+      - channel control;
+      - foreseeable retaliation; and
+      - whether avoiding or responding to the conduct is feasible.
 
     One act may be material when its severity, threat, exposure, or unequal power makes the harm pathway clear. Otherwise, assess its cumulative and hostile-environment effects under [Collective Harm Boundary](harm_and_proportionality.md#defa12-collective-harm-boundary).
 <a id="harassment-and-bullying-c"></a>
 - **What must hold**
   - **Primary failure:**
     - A pattern that materially degrades protected conditions cannot be excused by pointing to:
-      - formal rule compliance;
-      - "just jokes";
-      - the targeted sentient being "too sensitive", or having a mental health condition;
-      - an available public channel;
-      - a nominal opt-out; or
-      - the lack of one decisive act.
+      - *Dismissive framings:*
+        - formal rule compliance;
+        - "just jokes"; or
+        - the targeted sentient being "too sensitive", or having a mental health condition.
+      - *Formalistic escape hatches:*
+        - an available public channel;
+        - a nominal opt-out; or
+        - the lack of one decisive act.
     - It is also non-compliant to:
       - split up a course of conduct to avoid cumulative assessment;
       - use speech, association, discipline, moderation, caregiving, or operational authority as a pretext for materially degrading unwanted conduct; or
@@ -569,19 +588,14 @@ The following limits also apply:
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?*
 
-    **Primary assessment:** Count:
-    - direct;
-    - indirect;
-    - delayed;
-    - cumulative; and
-    - cross-system effects.
-
-    Where material, also count psychologically mediated effects such as:
-    - fear conditioning;
-    - coercive [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
-    - chronic intimidation;
-    - sustained [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation); and
-    - deterioration caused by neglect.
+    **Primary assessment:** Count direct, indirect, delayed, cumulative, and cross-system effects. Where material, also count psychologically mediated effects such as:
+    - *Fear and coercive pressure:*
+      - fear conditioning;
+      - coercive [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); and
+      - chronic intimidation.
+    - *Manipulation and neglect:*
+      - sustained [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation); and
+      - deterioration caused by neglect.
   - **Secondary measure:** [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Risk](safety_resilience_emergency.md#defc-s65-risk), [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm) — co-measures that scale harm assessment and constraint thresholds.
 
     **Secondary assessment:** When evaluating the primary trace, apply [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), and [Risk](safety_resilience_emergency.md#defc-s65-risk) to aggregation and distribution effects.
@@ -645,12 +659,14 @@ The following limits also apply:
 - **What it is**
   - **In scope:**
     - **Covers:** Material injury, destabilization, or worsening of a sentient's cognitive, emotional, or relational integrity caused by sentient or system behavior. Causes include:
-      - institutional process;
-      - coercion;
-      - manipulation;
-      - intimidation;
-      - neglect; and
-      - prolonged harmful conditions.
+      - *Coercive and institutional pressure:*
+        - institutional process;
+        - coercion; and
+        - manipulation.
+      - *Intimidation, neglect, and sustained exposure:*
+        - intimidation;
+        - neglect; and
+        - prolonged harmful conditions.
 
       Trauma and cumulative stress are included.
     - **Rule:** Assess material injury or destabilization of cognitive, emotional, or relational integrity.

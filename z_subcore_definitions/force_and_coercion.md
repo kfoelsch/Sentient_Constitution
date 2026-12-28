@@ -60,12 +60,14 @@ Where admission scope is met, this cluster is the joint-invocation home for over
 
 **Cluster members.** This cluster comprises:
 
-- [Use of Force](force_and_coercion.md#defa45-use-of-force);
-- [Autonomous Lethal System](force_and_coercion.md#defa42-autonomous-lethal-system);
-- [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm);
-- [Combatant / Non-Combatant Distinction](force_and_coercion.md#defa43-combatant--non-combatant-distinction);
-- [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure), for non-conflation discipline with **Article XXIX-B** (*Restriction Floors*);
-- [Autonomous Coercion Tool](force_and_coercion.md#defa41-autonomous-coercion-tool).
+- **Force, lethal systems, and weapons of mass harm:**
+  - [Use of Force](force_and_coercion.md#defa45-use-of-force);
+  - [Autonomous Lethal System](force_and_coercion.md#defa42-autonomous-lethal-system);
+  - [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm).
+- **Distinction, deprivation boundary, and autonomous coercion:**
+  - [Combatant / Non-Combatant Distinction](force_and_coercion.md#defa43-combatant--non-combatant-distinction);
+  - [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure), for non-conflation discipline with **Article XXIX-B** (*Restriction Floors*);
+  - [Autonomous Coercion Tool](force_and_coercion.md#defa41-autonomous-coercion-tool).
 
 **Anti-bypass.** Compartments: authorization, targeting, weapons-class, autonomy, coercion, and review. Separating them is non-compliant where it satisfies one component while defeating materially interdependent force, discrimination, autonomy-control, or non-conflation duties. See [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
 
@@ -109,13 +111,15 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope — coercive effects:** A system that constrains sentients' freedom or decisions through autonomous or adaptive behavior, without a human's real and timely judgment shaping each coercive application, including:
-    - shaping behavior at scale;
-    - targeted restriction of movement or access;
-    - targeted suppression or chilling of expression;
-    - targeted manipulation as defined in [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation);
-    - untrustworthy or arbitrary behavior and demands that constrain freedom or decisions;
-    - targeted harm calibrated by protected characteristics or their material proxies; and
-    - infliction of psychological trauma, acute stress, or chronic psychological destabilization.
+    - *Behavioral shaping, restriction, suppression, and manipulation:*
+      - shaping behavior at scale;
+      - targeted restriction of movement or access;
+      - targeted suppression or chilling of expression;
+      - targeted manipulation as defined in [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation);
+    - *Arbitrary demands, targeted harm, and psychological destabilization:*
+      - untrustworthy or arbitrary behavior and demands that constrain freedom or decisions;
+      - targeted harm calibrated by protected characteristics or their material proxies; and
+      - infliction of psychological trauma, acute stress, or chronic psychological destabilization.
 
     Substrate-agnostic, covering both non-lethal and lethal coercive effects.
   - **Depends on:** [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness) — constitutive bounds under [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*). Coercive scope must not defeat:
@@ -130,13 +134,14 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Judge what the system actually does, not what it is called. At minimum, check:
-
-    - nominal human-in-the-loop and systems-layer classification claims under [Subcore 3-B §4.1.1 Formal Label and Representation Gaming](../subcore_03.020_definition_integrity.md#411-formal-label-and-representation-gaming);
-    - the coercive effect on sentients, not the weapon-class label ("non-lethal" is not a defense when coercion is present);
-    - whether the system's behavior and demands are untrustworthy or arbitrary under [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness);
-    - classification accuracy and failure modes under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions);
-    - targeting logic under [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact); and
-    - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) for each application.
+    - *Human judgment, coercive effect, and trustworthiness:*
+      - nominal human-in-the-loop and systems-layer classification claims under [Subcore 3-B §4.1.1 Formal Label and Representation Gaming](../subcore_03.020_definition_integrity.md#411-formal-label-and-representation-gaming);
+      - the coercive effect on sentients, not the weapon-class label ("non-lethal" is not a defense when coercion is present);
+      - whether the system's behavior and demands are untrustworthy or arbitrary under [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness);
+    - *Stressed accuracy, targeting proxies, and reversibility:*
+      - classification accuracy and failure modes under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions);
+      - targeting logic under [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact); and
+      - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) for each application.
 <a id="autonomous-coercion-tool-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Deploying or using an Autonomous Coercion Tool when:
@@ -202,12 +207,13 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Judge what the system actually does, not what it is called. At minimum, check:
-
-    - that a human's substantive judgment materially shapes each targeting or engagement decision at operational speed, rather than merely approving it afterward;
-    - classification accuracy, robustness under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), and failure-mode behavior independently satisfying [Combatant / Non-Combatant Distinction](force_and_coercion.md#defa43-combatant--non-combatant-distinction);
-    - whether capability, scale, or deployment conditions materially implicate [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk), triggering [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny;
-    - whether recovery, override, and intervention pathways under [Self-Healing](safety_resilience_emergency.md#defc-s68-self-healing) and [Article XVII-F](../core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) are substantive, not nominal; and
-    - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for each application.
+    - *Human judgment, distinction accuracy, and existential risk:*
+      - that a human's substantive judgment materially shapes each targeting or engagement decision at operational speed, rather than merely approving it afterward;
+      - classification accuracy, robustness under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), and failure-mode behavior independently satisfying [Combatant / Non-Combatant Distinction](force_and_coercion.md#defa43-combatant--non-combatant-distinction);
+      - whether capability, scale, or deployment conditions materially implicate [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk), triggering [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) scrutiny;
+    - *Override integrity and outcome discipline:*
+      - whether recovery, override, and intervention pathways under [Self-Healing](safety_resilience_emergency.md#defc-s68-self-healing) and [Article XVII-F](../core_04.030_rights_part_d.md#article-xvii-f-resilience-and-self-healing-baseline) (*Resilience and Self-Healing Baseline*) are substantive, not nominal; and
+      - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for each application.
 <a id="autonomous-lethal-system-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Deploying or using an Autonomous Lethal System under [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when:
@@ -255,14 +261,7 @@ See **Anti-Segmentation Principle**.
     - sentients who are directly taking part in hostilities, armed action, or active coercive-force conduct (combatants); and
     - those who are not (non-combatants).
 
-    Formal combatant-class assignment is relevant evidence, but:
-    - it cannot establish combatant status where it conflicts with substantive conduct; and
-    - substantive non-combatant conduct is not defeated by adverse formal classification.
-
-    Does not authorize population-level reclassification by:
-    - demographic features;
-    - protected-characteristic features; or
-    - proxy features.
+    Formal combatant-class assignment is relevant evidence, but it cannot establish combatant status where it conflicts with substantive conduct, and substantive non-combatant conduct is not defeated by adverse formal classification. This entry does not authorize population-level reclassification by demographic, protected-characteristic, or proxy features.
   - **Depends on:** [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Use of Force](force_and_coercion.md#defa45-use-of-force) — constitutive bounds. The distinction:
     - applies to all sentients without substrate-class narrowing; and
     - operates only within applicable Use of Force decisions.
@@ -277,23 +276,22 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Check:
-
     - the individual's actual conduct at the relevant time, not only a formal class designation;
     - whether a convenient reclassification sweeps protected populations into combatant status;
     - whether the classification uses [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) or material proxies under [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact); and
     - whether doubt resolves toward non-combatant status, consistent with [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) and [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness).
 
-    For autonomous systems, evaluate under [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*):
-    - classification accuracy; and
-    - failure modes under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+    For autonomous systems, evaluate classification accuracy and failure modes under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) pursuant to [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*).
 <a id="combatant-non-combatant-distinction-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - denial-of-quarter;
-    - collective retaliation;
-    - targeting based on protected characteristics or material proxies;
-    - convenient reclassifications that sweep protected populations into combatant status; or
-    - demographic-group, protected-characteristic, or formal class assignment used as combatant status without individual conduct at the time of the force decision.
+    - *Forbidden targeting and collective retaliation:*
+      - denial-of-quarter;
+      - collective retaliation;
+      - targeting based on protected characteristics or material proxies;
+    - *Invalid reclassification:*
+      - convenient reclassifications that sweep protected populations into combatant status; or
+      - demographic-group, protected-characteristic, or formal class assignment used as combatant status without individual conduct at the time of the force decision.
   - **Secondary failure:** Autonomous-system classification whose accuracy or failure behavior does not independently satisfy this distinction under [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) when tested under:
     - adversarial conditions; and
     - scaled conditions.
@@ -352,34 +350,30 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Test what the measure does in substance: does its effect foreclose [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), regardless of its procedural form? Detect:
-
-    - re-introduction framings that route the prohibited measure through:
-      - **Standing and emergency routes:**
-        - Subcore 10-D impact slots or Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation ("final slot 8 / slot 9" predicates);
-        - **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) emergency measures;
-      - **Transition, custody, and comparable routes:**
-        - **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition or re-baselining governance;
-        - adopter-document custody; or
-        - comparable mechanisms;
-    - "rehabilitation infeasibility" or "less-restrictive measures cannot achieve safety" framings used to carry the prohibited measure past the categorical prohibition in **Article XXIX-B** (*Restriction Floors*);
-    - use of a nominally reversible durable-containment regime under **Article XXIX-B** (*Restriction Floors*) as a predicate for the prohibited measure; and
-    - re-labeling of an involuntarily-imposed outcome as "voluntary" to route around this entry into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*):
-      - a sentient's own freely-formed decision remains governed by **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*) and [Voluntary Discontinuation](system_certification.md#defc-i43-voluntary-discontinuation); and
-      - any conversion of that decision into a non-voluntary outcome by state, operator, or comparable actor returns the question to this entry.
-
-    Distinguish this entry from:
-    - [Use of Force](force_and_coercion.md#defa45-use-of-force);
-    - [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm);
-    - [Autonomous Lethal System](force_and_coercion.md#defa42-autonomous-lethal-system); and
-    - [Autonomous Coercion Tool](force_and_coercion.md#defa41-autonomous-coercion-tool).
-
-    Those entries govern force and weapons discipline under their own owner floors without authorizing deprivation measures. Apply substrate-agnostically:
-    - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
-    - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing); and
-    - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm).
-
-    Substrate-class narrowing (e.g., "synthetic-instance termination is not deprivation of life within this entry") fails this evaluation.
+    **Primary assessment:** Test what the measure does in substance: does its effect foreclose [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), regardless of its procedural form?
+    - *Evasion and re-labeling patterns to detect:*
+      - re-introduction framings that route the prohibited measure through:
+        - **Standing and emergency routes:**
+          - Subcore 10-D impact slots or Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation ("final slot 8 / slot 9" predicates);
+          - **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) emergency measures;
+        - **Transition, custody, and comparable routes:**
+          - **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition or re-baselining governance;
+          - adopter-document custody; or
+          - comparable mechanisms;
+      - "rehabilitation infeasibility" or "less-restrictive measures cannot achieve safety" framings used to carry the prohibited measure past the categorical prohibition in **Article XXIX-B** (*Restriction Floors*);
+      - use of a nominally reversible durable-containment regime under **Article XXIX-B** (*Restriction Floors*) as a predicate for the prohibited measure; and
+      - re-labeling of an involuntarily-imposed outcome as "voluntary" to route around this entry into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*):
+        - a sentient's own freely-formed decision remains governed by **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*) and [Voluntary Discontinuation](system_certification.md#defc-i43-voluntary-discontinuation); and
+        - any conversion of that decision into a non-voluntary outcome by state, operator, or comparable actor returns the question to this entry.
+    - *Distinguish from force and weapons entries (which govern their own owner floors without authorizing deprivation measures):*
+      - [Use of Force](force_and_coercion.md#defa45-use-of-force);
+      - [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm);
+      - [Autonomous Lethal System](force_and_coercion.md#defa42-autonomous-lethal-system); and
+      - [Autonomous Coercion Tool](force_and_coercion.md#defa41-autonomous-coercion-tool).
+    - *Apply substrate-agnostically (substrate-class narrowing, e.g., "synthetic-instance termination is not deprivation of life within this entry", fails this evaluation):*
+      - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
+      - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing); and
+      - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm).
 <a id="irreversible-deprivation-measure-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** A state, operator, or comparable actor imposes irreversible deprivation of life as a justice measure — non-compliant without exception under revised **Article XXIX-B** (*Restriction Floors*).
@@ -439,15 +433,16 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Check:
-
-    - that authorization is lawful and published;
-    - that the objective is legitimate and materially serious;
-    - that less-harmful means are not reasonably sufficient;
-    - [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and narrow tailoring throughout the use;
-    - targeting under [Combatant / Non-Combatant Distinction](force_and_coercion.md#defa43-combatant--non-combatant-distinction);
-    - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) when scaled or adversarial deployment is foreseeable;
-    - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk) when [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm) are materially implicated; and
-    - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
+    - *Authority, objective, and proportionality:*
+      - that authorization is lawful and published;
+      - that the objective is legitimate and materially serious;
+      - that less-harmful means are not reasonably sufficient;
+      - [Necessity](harm_and_proportionality.md#defa-i6-necessity), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and narrow tailoring throughout the use;
+    - *Targeting, stressed conditions, existential risk, and outcomes:*
+      - targeting under [Combatant / Non-Combatant Distinction](force_and_coercion.md#defa43-combatant--non-combatant-distinction);
+      - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) when scaled or adversarial deployment is foreseeable;
+      - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk) when [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm) are materially implicated; and
+      - outcome discipline under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation).
 
     An emergency label fails this test if indefinite extension or routine reauthorization makes force normal in practice.
 <a id="use-of-force-constitutional-c"></a>
@@ -505,12 +500,7 @@ See **Anti-Segmentation Principle**.
     - existential-risk scrutiny under **Article I-D** (*Existential Risk and Ecological Recovery Capacity*); or
     - both.
 
-    Foreseeable harm scale and the burden on ecological recovery capacity control, not weapon-class taxonomy alone. Covered harm pathways include, regardless of substrate:
-    - biological-effect;
-    - synthetic-effect;
-    - informational;
-    - infrastructural; and
-    - hybrid.
+    Foreseeable harm scale and the burden on ecological recovery capacity control, not weapon-class taxonomy alone. Covered harm pathways include biological-effect, synthetic-effect, informational, infrastructural, and hybrid effects, regardless of substrate.
   - **Depends on:** [Use of Force](force_and_coercion.md#defa45-use-of-force), [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk), and [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity) — constitutive bounds. Possession, transfer, deployment, or use must satisfy:
     - Use of Force discipline; and
     - the harm-scale thresholds these entries supply.
@@ -521,15 +511,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Assess foreseeable harm under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), covering:
-
-    - casualty harm;
-    - ecological harm;
-    - informational harm; and
-    - infrastructure harm.
-
-    Also apply:
-
+    **Primary assessment:** Assess foreseeable casualty, ecological, informational, and infrastructure harm under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions). Also apply:
     - [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure) when system-wide spread is plausible;
     - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk) when **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) thresholds are materially implicated; and
     - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) to the recovery path.
