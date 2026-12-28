@@ -36,7 +36,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 
 **Institutions' own sections:** each institution this Constitution creates has a *Statistical Process Control* section in its own text that names the processes it watches and any rules it adds:
 
-- **Independent Bodies:** each office subcore from Electoral Office through Public Inspection Office, under [Subcore 7-A §3.6 Monitoring Its Own Work](subcore_07.010_independent_body_requirements.md#36-monitoring-its-own-work);
+- **Independent Bodies:** each office subcore of [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), under [Subcore 7-A §3.6 Monitoring Its Own Work](subcore_07.010_independent_body_requirements.md#36-monitoring-its-own-work);
 - **Forums:** [Subcore 16-B §5 Statistical Process Control in Forums](subcore_16.020_stage_targets_outer_bounds.md#5-statistical-process-control-in-forums);
 - **Assemblies:** [Chapter Seventeen §12 Statistical Process Control in Assemblies](core_17.000_assemblies.md#12-statistical-process-control-in-assemblies); and
 - **Enforcement:** [Chapter Eighteen §9 Statistical Process Control in Enforcement](core_18.000_enforcement.md#9-statistical-process-control-in-enforcement), with the special-enforcement and handover rules it names.

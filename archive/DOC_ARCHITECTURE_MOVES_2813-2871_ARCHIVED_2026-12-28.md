@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2870
+# Archived doc_architecture move history: moves 2813–2871
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -123,3 +123,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 - **Safeguards added to the proposal:** physical drawing with no choice of code, no outside contact until both results are sealed, observers, recordings released afterward, entry numbers in place of names, fresh groups for each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office, and a void draw where a safeguard fails.
 - **Scope:** every seat filled by lot, assemblies included. Draws that pick a sample for audit or assign one matter are outside it.
 - **Matching edits:** Chapter Seven §3.3.2 (which replaces the wording of move 2868), Subcore 7-A §§1, 3.1, and 11.2.2, Subcore 19-D §§5.1 and 6.1, Subcore 10-B §9.2.2, Subcore 7-G §8, and Subcore 7-AL §7.2. Subcore 7-A was signed off before this move, so its new text awaits the custodian's review.
+
+**Two thousand eight hundred and seventy-first move (Name the two rounds of a public draw the randomizer draw and the selection draw, custodian, asked in the project thread, 2026-12-28; wording only).** The first round of the two-round blind draw, which picks the drawers, is now the **randomizer draw**. The second, which fills the seat, is the **selection draw**. Renamed in [Subcore 7-A](../z_subcore_offices/subcore_07.services_electoral.md) §§8.2 to 8.4 (the heading of §8.2 changed with its links), Chapter Seven §3.3.2, and Subcore 10-B §9.2.2. No duty or scope changed.

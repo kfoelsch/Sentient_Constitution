@@ -116,7 +116,7 @@ These covered bodies are named now, each for the exceptional powers it holds:
   - the Special Enforcement Office under [Subcore 18-A §3.4 Special Enforcement Office](subcore_18.010_special_enforcement.md#34-special-enforcement-office); and
   - the Domestic Enforcement Office under [Subcore 18-C §5.1 Domestic Enforcement Office](subcore_18.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office);
 - **Defense:** the defense forces under [Subcore 18-G Defense](subcore_18.070_defense.md#subcore-18-g-defense);
-- **Intelligence and security:** the [External Intelligence Office](z_subcore_offices/subcore_07.security_external_intelligence.md#external-intelligence-office), for its protective-security work, and every public body with a counter-espionage function under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
+- **Intelligence and security:** the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office), for its counter-espionage investigations and its protective-security work, and any other public body that uses a counter-espionage power under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
 - **Review:** the Exceptional Powers Review Office, for its own investigative powers, under §7.3 (*Who Reviews the Reviewer*).
 
 <a id="4-civilian-command"></a>
@@ -140,11 +140,13 @@ Command is set under the three subsections below.
 
 Each covered body answers to one civilian authority:
 
-- **Named in advance:** the designating text names the office within the executive that commands the covered body, and the covered body's chain of command is published down to the rank or role that approves each kind of exceptional power;
+- **Named in advance:** the designating text names the civilian office that commands the covered body, and the covered body's chain of command is published down to the rank or role that approves each kind of exceptional power;
 - **Civilian:** the commanding authority holds no rank in, and draws no pay from, the covered body it commands; and
-- **Answerable:** the commanding authority answers the assembly's questions about the covered body, and the assembly may remove it as [Chapter Seventeen §6 Executives](core_17.000_assemblies.md#6-executives) provides.
+- **Answerable:** the commanding authority answers the assembly's questions about the covered body, and the assembly may remove it:
+  - **For the defense forces:** the commanding authority is the Defense Commissioner, elected and removed by the national assembly under [Subcore 18-G §4.3 The Defense Commissioner](subcore_18.070_defense.md#43-the-defense-commissioner); and
+  - **For every other covered body:** the commanding authority is an office within the executive, removed as [Chapter Seventeen §6 Executives](core_17.000_assemblies.md#6-executives) provides.
 
-The Exceptional Powers Review Office and the External Intelligence Office are Independent Bodies and take no direction from the executive about their findings. For them, the oversight panel of §5 (*The Oversight Panel*) takes the place of a commanding authority.
+The Exceptional Powers Review Office, the Internal Intelligence Office, and the External Intelligence Office are Independent Bodies and take no direction from the executive or the Defense Commissioner about their work or their findings. For them, the oversight panel of §5 (*The Oversight Panel*) takes the place of a commanding authority.
 
 <a id="42-no-self-tasking"></a>
 #### 4.2 No Self-Tasking
@@ -183,7 +185,7 @@ Assembly oversight is set under the three subsections below.
 <a id="51-who-sits"></a>
 #### 5.1 Who Sits
 
-Each assembly whose executive commands a covered body seats one Exceptional Powers Oversight Panel for all of them:
+Each assembly whose executive or Defense Commissioner commands a covered body seats one Exceptional Powers Oversight Panel for all of them:
 
 - **Assembly members:** members of the assembly, with at least half the assembly seats held by members outside the governing majority, and the chair held by one of them;
 - **Members drawn by lot:** at least one third of the seats are filled by lot from sentients who pass the panel's published competency test, under [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity);

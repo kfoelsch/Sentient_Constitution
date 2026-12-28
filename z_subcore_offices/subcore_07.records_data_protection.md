@@ -234,7 +234,7 @@ These offices shape technical privacy standards, digital portability, and statis
 These offices watch systemic vulnerabilities, review covert powers, or analyze major leaks:
 
 - **Public Risk Office and Public Root-Cause Evaluation Office:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office) receives aggregate data-vulnerability trends, and [Public Root-Cause Evaluation Office](subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office) leads independent post-mortems of major data-security incidents.
-- **Exceptional Powers Review Office and External Intelligence Office:** [Exceptional Powers Review Office](subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office) coordinates where covert collection or enforcement data-handling overlaps with data-protection floors, and [External Intelligence Office](subcore_07.security_external_intelligence.md#external-intelligence-office) shares public protective-security advisories without receiving any personal data from this office.
+- **Exceptional Powers Review Office and Internal Intelligence Office:** [Exceptional Powers Review Office](subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office) coordinates where covert collection or enforcement data-handling overlaps with data-protection floors, and this office audits how the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) handles data about sentients. That office shares public protective-security advisories without receiving any personal data from this office.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge

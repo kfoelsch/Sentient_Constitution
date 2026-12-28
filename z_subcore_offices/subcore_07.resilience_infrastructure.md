@@ -341,4 +341,4 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 
 **Previous file:** [subcore_07.resilience_emergency_management.md](subcore_07.resilience_emergency_management.md)
 
-**Next file:** [subcore_07.security_external_intelligence.md](subcore_07.security_external_intelligence.md)
+**Next file:** [subcore_07.security_defense_readiness.md](subcore_07.security_defense_readiness.md)

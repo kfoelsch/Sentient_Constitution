@@ -94,6 +94,7 @@ Within the matters assigned to its tier under section 4, an assembly:
 - **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget. Revenue is assessed and collected, and public debt is kept below the debt ceiling, under [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office).
 - **Times and balances its spending:** aims to keep public spending within the spending range in normal years, moves it with the economic gauges, and balances it between regions, under [Subcore 17-B Public Spending and the Economic Cycle](subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle).
 - **Chooses and oversees the executive:** chooses the tier's executive under section 6, questions it, holds inquiries, and may remove it.
+- **Chooses and oversees the Defense Commissioner:** where an adopter keeps defense forces, the national assembly elects the civilian who commands them, and may remove that civilian, under [Subcore 18-G §4.3 The Defense Commissioner](subcore_18.070_defense.md#43-the-defense-commissioner).
 - **Gives the polity's assent:** gives the polity's assent to adoption or amendment where [Chapter Twenty-One §12 Ratification and Adoption](core_21.000_amendment_ratification.md#12-ratification-and-adoption) calls for it.
 - **Declares, confirms, and revokes emergencies:** under section 8.
 
@@ -147,6 +148,7 @@ Each tier has an executive, under these rules:
 - **Answerable to it:** the executive answers the assembly's questions, appears before its inquiries, and carries out its rules and budget.
 - **Removable by it:** the assembly may remove the executive by a vote of no confidence. The vote need not name a replacement. The assembly chooses the replacement within one week, and until then the outgoing executive acts only as caretaker for routine business.
 - **Term:** an executive serves for up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
+- **No command of the defense forces:** the executive does not command the defense forces. They answer to the national assembly through the Defense Commissioner, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
 - **Separate seats:** the executive initiates and carries out acts; recording and challenge stay in separate seats under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 
 <a id="7-community-referendums"></a>
@@ -177,7 +179,7 @@ The table names each type, who declares it, and the powers it may unlock:
 
 | Type | Examples | Who declares | Powers it may unlock | Renewal tier |
 | --- | --- | --- | --- | --- |
-| War or armed attack | Invasion, missile or drone strike, attack on a border region | National executive only | Mobilize defense forces; requisition goods and property with compensation; restrict access to combat zones; protect critical infrastructure; control export of military goods; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 1 |
+| War or armed attack | Invasion, missile or drone strike, attack on a border region | National executive only | Ask the Defense Commissioner to mobilize the defense forces under [Subcore 18-G §4.2 Deployment](subcore_18.070_defense.md#42-deployment); requisition goods and property with compensation; restrict access to combat zones; protect critical infrastructure; control export of military goods; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 1 |
 | Insurrection | Armed rebellion, coup attempt, armed seizure of a public body | Executive of the affected tier; national if more than one region | Deploy security forces under civilian command; protect assemblies, forums, and election bodies; curfews in named areas | Tier 1 |
 | System attack or autonomous-system failure | Cyberattack, a high-autonomy system acting outside its bounds, mass system compromise | Tier where the system sits; national if it crosses regions | Isolate or shut down systems; suspend a system's autonomy; preserve evidence; require operator disclosure | Tier 1 |
 | Natural disaster | Earthquake, flood, wildfire, storm, volcanic eruption | Lowest affected tier; a higher tier joins when asked or when the lower tier's capacity is exceeded | Evacuation orders; requisition shelter, transport, and supplies with compensation; emergency procurement entered in the Act Record; caps on price gouging; mutual aid; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |

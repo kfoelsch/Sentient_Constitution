@@ -1146,6 +1146,22 @@
       "office_category": "oversight"
     },
     {
+      "old_id": "Defense Readiness Office (new)",
+      "original_file": "z_subcore_offices/subcore_07.security_defense_readiness.md",
+      "machine_id": "SUB-07410",
+      "display_id": "Defense Readiness Office",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "Defense Readiness Office",
+      "destination_file": "z_subcore_offices/subcore_07.security_defense_readiness.md",
+      "status": "active",
+      "machine_number": "07410",
+      "layer_digit": "0",
+      "ordinal_name": "Defense Readiness Office",
+      "office_title": "Defense Readiness Office",
+      "office_category": "security"
+    },
+    {
       "old_id": "Subcore 7-X (new)",
       "original_file": "z_subcore_offices/subcore_07.240_public_intelligence_office.md",
       "machine_id": "SUB-07240",
@@ -1159,6 +1175,22 @@
       "layer_digit": "0",
       "ordinal_name": "External Intelligence Office",
       "office_title": "External Intelligence Office",
+      "office_category": "security"
+    },
+    {
+      "old_id": "Internal Intelligence Office (new)",
+      "original_file": "z_subcore_offices/subcore_07.security_internal_intelligence.md",
+      "machine_id": "SUB-07420",
+      "display_id": "Internal Intelligence Office",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "Internal Intelligence Office",
+      "destination_file": "z_subcore_offices/subcore_07.security_internal_intelligence.md",
+      "status": "active",
+      "machine_number": "07420",
+      "layer_digit": "0",
+      "ordinal_name": "Internal Intelligence Office",
+      "office_title": "Internal Intelligence Office",
       "office_category": "security"
     },
     {
@@ -4922,6 +4954,6 @@
   ],
   "filename_number_format": "CC.LSS",
   "expected_core_count": 35,
-  "expected_subcore_count": 113,
+  "expected_subcore_count": 115,
   "expected_corpus_count": 77
 }

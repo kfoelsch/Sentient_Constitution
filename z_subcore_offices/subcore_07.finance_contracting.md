@@ -229,6 +229,7 @@ The office works with other institutions as follows:
 - **The Public Essentials Supply Office:** runs the bidding, standing contracts, and advance purchase commitments with which [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) secures food, utilities, treatment places, and school places.
 - **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office).
 - **The Public Audit Office:** [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
+- **The Defense Readiness Office:** gives the [Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office) the bidding and contractor records it needs to check major defense purchases.
 - **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
 - **The Public Standards Office:** receives post-build durability inspections and open performance benchmarks from [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
 

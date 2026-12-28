@@ -29,7 +29,7 @@ Subcore 18-G is the constitutional owner of **the defense forces**: their missio
 
 <br>
 
-*In plain terms: an adopter may keep forces to defend its sentients from armed attack. Those forces answer to an accountable civilian, are sent into action only with the assembly's approval, are never turned on the adopter's own sentients for politics, and are overseen like every other public body that can use force.*
+*In plain terms: an adopter may keep forces to defend its sentients from armed attack. Those forces are led by a civilian whom the national assembly elects and can remove, are sent into action only with the assembly's approval, are never turned on the adopter's own sentients for politics, and are overseen like every other public body that can use force.*
 
 **Purpose:** Subcore 18-G lets an adopter defend its sentients against armed attack while keeping its defense forces under civilian command and outside domestic politics.
 
@@ -37,6 +37,7 @@ Subcore 18-G is the constitutional owner of **the defense forces**: their missio
 
 - **The limits:** [Article XXVI](core_04.040_rights_part_e.md#article-xxvi-use-of-force-military-power-and-autonomous-coercive-systems) (*Use of Force, Military Power, and Autonomous Coercive Systems*) sets what force may and may not do. This Subcore applies those limits to the defense forces.
 - **Oversight:** the defense forces are an exceptional-powers body, and [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) applies in full. This Subcore adds the rules particular to defense.
+- **Outside the executive:** the Defense Office that commands the forces answers to the national assembly, not to the executive (§4.1 *Command*).
 - **Foreign affairs:** the assembly and its executive conduct foreign policy under Chapter Seventeen §11 (*Foreign Affairs, Treaties, and Diplomatic Service*). The defense forces carry it out only where force is authorized.
 
 **Subcore scope:** This Subcore sets:
@@ -63,7 +64,7 @@ Subcore 18-G is the constitutional owner of **the defense forces**: their missio
 
 *In plain terms: a defense force is the largest concentration of force a government has. It protects sentients only while it stays out of politics and under civilian command.*
 
-A defense force can protect a whole population from attack, and it can also overthrow the government that commands it, crush dissent, or draw an adopter into wars of choice. Experience shows that civilian command, assembly approval for war, a ban on domestic political use, open budgets, and independent oversight are what keep such forces protective. Those safeguards hold best when they are written down before they are needed.
+A defense force can protect a whole population from attack, and it can also overthrow the government that commands it, crush dissent, or draw an adopter into wars of choice. These dangers grow when one leader holds both the government and the forces, and also when a crowd of committees tries to command. Experience shows that civilian command, assembly approval for war, a ban on domestic political use, open budgets, and independent oversight are what keep such forces protective. Those safeguards hold best when they are written down before they are needed.
 
 **Grounded in:**
 
@@ -118,16 +119,38 @@ The defense forces may never:
 
 <br>
 
-*In plain terms: a civilian in the executive commands the forces. The forces go into action abroad only when the assembly votes for it, except to meet an attack already under way, and even then the assembly must confirm quickly.*
+*In plain terms: the national assembly elects one civilian, the Defense Commissioner, to command the forces, and can remove that civilian at any time. The executive has no command. The forces go into action abroad only when the assembly votes for it, except to meet an attack already under way, and even then the assembly must confirm quickly.*
 
-Command and deployment are set under the two subsections below.
+Command and deployment are set under the three subsections below.
 
 <a id="41-command"></a>
 #### 4.1 Command
 
-The forces are commanded on these terms:
+Command is set under the three subsections below.
 
-- **Civilian command:** the commanding authority under [Subcore 18-F §4.1 A Named, Accountable Authority](subcore_18.060_exceptional_powers_oversight.md#41-a-named-accountable-authority) is a civilian office of the executive of the highest tier that keeps defense forces;
+<a id="411-who-commands"></a>
+##### 4.1.1 Who Commands
+
+One civilian office commands, and it stands outside the executive:
+
+- **Civilian command:** the Defense Office commands the forces. It is led by one civilian, the **Defense Commissioner**, who is the commanding authority under [Subcore 18-F §4.1 A Named, Accountable Authority](subcore_18.060_exceptional_powers_oversight.md#41-a-named-accountable-authority);
+- **Answers to the assembly:** the Defense Office answers to the national assembly alone, or, where an adopter has no national tier, to the assembly of its highest tier; and
+- **No executive command:** the Defense Office is not part of the executive, and no member of the executive may give an order to it or to the forces.
+
+<a id="412-who-decides"></a>
+##### 4.1.2 Who Decides
+
+The assembly decides whether the forces are used, and the Commissioner decides how:
+
+- **The whole assembly decides:** war, deployments, the size of the forces, and their budget are decided by the assembly's recorded vote;
+- **The Commissioner commands:** the Defense Commissioner runs operations within those votes; and
+- **No command by committee:** no committee, officer, or single member of the assembly may direct an operation or give an order to the forces.
+
+<a id="413-officers-and-rules-of-engagement"></a>
+##### 4.1.3 Officers and Rules of Engagement
+
+Senior officers and the rules they fight under are approved on these terms:
+
 - **Senior appointments:** the assembly confirms the appointment of the most senior officers, by a published competency standard and never by political loyalty; and
 - **Rules of engagement:** the rules of engagement are approved by the commanding authority, reviewed by the oversight panel, and published except for details whose release would put a sentient or a lawful operation at risk.
 
@@ -137,9 +160,23 @@ The forces are commanded on these terms:
 The forces are sent into action on these terms:
 
 - **Assembly vote:** any use of force beyond the adopter's territory, and any deployment into armed conflict, needs a recorded vote of the assembly before it begins;
-- **Attack under way:** to meet an armed attack already under way, the commanding authority may act first, but the assembly must confirm within the deployment confirmation window of 72 hours, or the forces withdraw as soon as they safely can;
+- **Attack under way:** to meet an armed attack already under way, the Defense Commissioner may act first and tells the assembly and the executive at once, but the assembly must confirm within the deployment confirmation window of 72 hours, or the forces withdraw as soon as they safely can;
 - **Fixed term:** each authorization states its aim, its area, and its end date, and lapses on that date unless the assembly renews it with a fresh review under **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-C (*Conscription, Emergency-Force Normalization, and Force Accountability*); and
-- **Treaties:** a treaty commitment never substitutes for the assembly's vote on a particular deployment.
+- **Emergencies and treaties:**
+  - **Emergencies:** an emergency the executive declares under Chapter Seventeen §8 (*Emergencies*) may ask for the forces, but only the Defense Commissioner may send them, within the limits of the declaration and of §3 (*Mission and Limits*); and
+  - **Treaties:** a treaty commitment never substitutes for the assembly's vote on a particular deployment.
+
+<a id="43-the-defense-commissioner"></a>
+#### 4.3 The Defense Commissioner
+
+The Defense Commissioner holds office on these terms:
+
+- **Taking and leaving office:**
+  - **Election:** the national assembly elects the Defense Commissioner by a recorded vote of at least two-thirds of its members, from candidates who meet a published competency standard;
+  - **Term:** the Commissioner serves for a defense commissioner term of up to 5 years;
+  - **Removal:** only the assembly may remove the Commissioner, at any time, by a recorded vote of a simple majority; and
+  - **Deputy:** the assembly elects a deputy in the same way and on the same terms. The deputy takes over when the Commissioner is removed, resigns, or cannot serve, until the assembly elects a new Commissioner.
+- **Independence from politics and rank:** the Commissioner may not be a member of the executive or of any assembly, holds no rank in the forces, and has no stake in a defense supplier.
 
 <a id="5-service"></a>
 ### 5. Service
@@ -177,10 +214,22 @@ Service in the forces is on these terms:
 
 *In plain terms: what the forces need is judged against independent threat assessments, not the forces' own wish lists, and what they buy is bought openly.*
 
-Readiness and procurement are set on these terms:
+Readiness and procurement are set under the two subsections below.
 
-- **Independent threat assessment:** the size and readiness of the forces are planned against the threat assessments of the External Intelligence Office, and the forces' own assessments are published beside them;
-- **Readiness figures:** the forces publish readiness and capacity figures, verified by the Public Audit Office, withholding only details that [Subcore 18-F §8 Act Records and Expiring Secrecy](subcore_18.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows to be withheld;
+<a id="61-judging-need-and-readiness"></a>
+#### 6.1 Judging Need and Readiness
+
+What the forces need, and how ready they are, is judged by others as well as by themselves:
+
+- **Independent threat assessment:** the Defense Office plans the size and readiness of the forces against the threat assessments of the External Intelligence Office, and the forces' own assessments are published beside them;
+- **Independent readiness check:** the [Defense Readiness Office](z_subcore_offices/subcore_07.security_defense_readiness.md#defense-readiness-office) rates the forces' readiness, their spending against plan, and their major purchases, and reports straight to the assembly; and
+- **Readiness figures:** the forces publish readiness and capacity figures, verified by the Public Audit Office, withholding only details that [Subcore 18-F §8 Act Records and Expiring Secrecy](subcore_18.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows to be withheld.
+
+<a id="62-buying-and-transferring-arms"></a>
+#### 6.2 Buying and Transferring Arms
+
+Arms are bought and transferred openly:
+
 - **Open procurement:** the forces buy through the Public Contracting Office, including by [Public Contracting Office §4.1 Standing Contracts](z_subcore_offices/subcore_07.finance_contracting.md#41-standing-contracts), and a purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
 - **Arms transfers:** the adopter sells or gives arms abroad only by a published decision of the assembly, and never where the arms are likely to be used against **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*).
 
@@ -201,7 +250,8 @@ Readiness and procurement are set on these terms:
 Subcore 18-F (*Exceptional Powers Oversight*) applies in full. In addition:
 
 - **Every use of force reviewed:** the Exceptional Powers Review Office reviews every use of force by the forces that causes a death or serious injury, and every complaint of a violation of **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*);
-- **Security within the forces:** the forces may look into a member's own conduct for security reasons only under the protocol of [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
+- **Security within the forces:** the forces may look into a member's own conduct for security reasons only under the protocol of [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*), and pass any suspicion of spying, sabotage, or hostile infiltration to the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office);
+- **Straight to the assembly:** the oversight panel and the Defense Readiness Office report to the assembly on their own, never through the Defense Commissioner; and
 - **Lessons:** a failure in an operation is analyzed under the Public Root-Cause Evaluation Office's rules, and its lessons are published once the details are released.
 
 <a id="8-statistical-process-control"></a>
