@@ -153,12 +153,14 @@ A body is an **Independent Body** when this Constitution, or designated implemen
 
 **Standard requirements:** what each Independent Body must meet, and where it applies differently:
 
-- **Independence:** every Independent Body meets every requirement from [§3.2 Independence from Control](#32-independence-from-control) through [§3.6 Monitoring Its Own Work](#36-monitoring-its-own-work);
-- **Funding:** every Independent Body also meets [§4 Protected Funding](#4-protected-funding);
-- **Capacity and surge:** every Independent Body also meets [§5 Emergency Capacity and Surge](#5-emergency-capacity-and-surge);
-- **Information and openness:** every Independent Body also meets [§6 Information, Openness, and Accountability](#6-information-openness-and-accountability);
-- **Forum families:** [§3.7 Forum Families](#37-forum-families) says how these requirements apply to a forum family; and
-- **Shared bodies:** [§3.8 Scaling and Shared Bodies](#38-scaling-and-shared-bodies) says how they apply where a small adopter shares or borrows a body.
+- **Requirements for every body:** every Independent Body meets all of these:
+  - **Independence:** every requirement from [§3.2 Independence from Control](#32-independence-from-control) through [§3.6 Monitoring Its Own Work](#36-monitoring-its-own-work);
+  - **Funding:** every requirement of [§4 Protected Funding](#4-protected-funding);
+  - **Capacity and surge:** every requirement of [§5 Emergency Capacity and Surge](#5-emergency-capacity-and-surge); and
+  - **Information and openness:** every requirement of [§6 Information, Openness, and Accountability](#6-information-openness-and-accountability); and
+- **Bodies they apply to differently:** two sections say how these requirements apply to particular bodies:
+  - **Forum families:** [§3.7 Forum Families](#37-forum-families) says how they apply to a forum family; and
+  - **Shared bodies:** [§3.8 Scaling and Shared Bodies](#38-scaling-and-shared-bodies) says how they apply where a small adopter shares or borrows a body.
 
 <a id="32-independence-from-control"></a>
 #### 3.2 Independence from Control
