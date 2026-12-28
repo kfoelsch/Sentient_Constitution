@@ -50,35 +50,42 @@ This file is the constitutional owner of definitions on **labor and economic flo
 
 **Dependent cluster context** (joint invocation under admission scope):
 
-- **Admission scope:** matters that materially implicate any of:
-  - fair compensation;
-  - safe productive-activity conditions;
-  - rest and recuperation preserving participation capacity;
-  - collective organization through unions, cooperatives, guilds, or worker councils;
-  - likeness and documentary depiction;
-  - creative-work attribution and training-data use of sentient-produced work; or
-  - anti-displacement of creative and economic participation.
+- **Admission and scope:**
+  - **Admission scope:** matters that materially implicate any of:
+    - *Pay, safety, rest, and collective organizing:*
+      - fair compensation;
+      - safe productive-activity conditions;
+      - rest and recuperation preserving participation capacity;
+      - collective organization through unions, cooperatives, guilds, or worker councils;
+    - *Likeness, creative work, and anti-displacement:*
+      - likeness and documentary depiction;
+      - creative-work attribution and training-data use of sentient-produced work; or
+      - anti-displacement of creative and economic participation.
 
-  Outside that cluster's scope, component definitions may operate as supporting Independent Definitions without importing the whole cluster.
-- **Scope:** where admission scope is met, the joint-invocation home for an integrated floor covering productive, contributed, or comparable activity, combining:
-  - **Article III-C** (*Labor and Economic Floor*) rights:
-    - **Fair Compensation**;
-    - **Safe Conditions**; and
-    - **Leisure and Rest**; and
-  - **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) disciplines where those duties are materially interdependent.
-- **Anti-bypass:** these compartments must not be separated in a way that satisfies one component while defeating materially interdependent duties under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*):
-  - compensation;
-  - organization;
-  - safety;
-  - rest;
-  - privacy;
-  - consent;
-  - attribution;
-  - displacement; or
-  - innovation-reward.
+    Outside that cluster's scope, component definitions may operate as supporting Independent Definitions without importing the whole cluster.
+  - **Scope:** where admission scope is met, the joint-invocation home for an integrated floor covering productive, contributed, or comparable activity, combining:
+    - **Article III-C** (*Labor and Economic Floor*) rights:
+      - **Fair Compensation**;
+      - **Safe Conditions**; and
+      - **Leisure and Rest**; and
+    - **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) disciplines where those duties are materially interdependent.
+- **Anti-bypass and related reads:**
+  - **Anti-bypass:** these compartments must not be separated in a way that satisfies one component while defeating materially interdependent duties under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*):
+    - *Labor-floor compartments:*
+      - compensation;
+      - organization;
+      - safety;
+    - *Rest, privacy, and consent:*
+      - rest;
+      - privacy;
+      - consent;
+    - *Creative-work and displacement compartments:*
+      - attribution;
+      - displacement; or
+      - innovation-reward.
 
-  See **Anti-Segmentation Principle**.
-- **Read with:** [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) where productive-activity organizing is materially implicated.
+    See **Anti-Segmentation Principle**.
+  - **Read with:** [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) where productive-activity organizing is materially implicated.
 
 **Cluster members.** This cluster comprises:
 - **Labor conditions and fair pay:**
@@ -161,17 +168,20 @@ This file is the constitutional owner of definitions on **labor and economic flo
       - cross-domain substitution (replacing work in one field by automating adjacent fields);
     - where a few actors dominate the market, apply the [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) anti-concentration rules and the [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) concentration-threshold mechanism.
   - **Secondary measure:** co-measures that can defeat the floor even where a mitigation program is announced:
-    - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
-    - [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution);
-    - [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use);
-    - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization);
-    - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity); and
-    - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+    - *Compensation, attribution, and training data:*
+      - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
+      - [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution);
+      - [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use);
+    - *Organization, capacity, and burden:*
+      - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization);
+      - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity); and
+      - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
 
     **Secondary assessment:** When evaluating the primary trace, test whether the mitigation actually reaches the displaced population:
-    - whether replacement compensation satisfies [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
-    - whether attribution and licensing structures satisfy [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution) and [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use) where the displacing system was built on the displaced population's work; and
-    - whether affected sentients retain the [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) channels through which transition terms are negotiated.
+    - *Reach of mitigation:*
+      - whether replacement compensation satisfies [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
+      - whether attribution and licensing structures satisfy [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution) and [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use) where the displacing system was built on the displaced population's work; and
+      - whether affected sentients retain the [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) channels through which transition terms are negotiated.
 <a id="anti-displacement-floor-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -216,12 +226,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the attribution interest sentients hold in creative, intellectual, or comparable expressive work they produce, where that work is:
-      - used
-      - reproduced
-      - adapted
-      - transformed
-      - incorporated into derivative output by systems or other sentients.
+    - **Covers:** the attribution interest sentients hold in creative, intellectual, or comparable expressive work they produce, where that work is used, reproduced, adapted, transformed, or incorporated into derivative output by systems or other sentients.
     - **Rule:** attribution must preserve substantive traceability from derivative output to the creator's work. Direct, aggregate, or inventory-based attribution is permitted where that traceability survives. The rule applies under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) across substrates.
     - **Not a defense:** a credit line or aggregate credit that defeats substantive traceability does not satisfy attribution.
   - **Out of scope:**
@@ -239,19 +244,22 @@ This file is the constitutional owner of definitions on **labor and economic flo
 
     "Fair use" or "transformative" framings do not extinguish the floor where derivative output is materially traceable to the creator's work; those framings operate within adopter-specified intellectual-property regimes inside the floor.
   - **Secondary measure:** when any of the following is compromised in a way that interferes with real attribution — even if a credit line exists on paper:
-    - [Consent](agency_consent_expression.md#defp-s12-consent);
-    - [Good Faith](truth_and_publication.md#defa-i4-good-faith);
-    - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
-    - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
-    - [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use); and
-    - [Anti-Displacement Floor](labor_and_economic_floor.md#defc11-anti-displacement-floor).
+    - *Consent, good faith, and truth:*
+      - [Consent](agency_consent_expression.md#defp-s12-consent);
+      - [Good Faith](truth_and_publication.md#defa-i4-good-faith);
+      - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
+    - *Compensation, training data, and anti-displacement:*
+      - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
+      - [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use); and
+      - [Anti-Displacement Floor](labor_and_economic_floor.md#defc11-anti-displacement-floor).
 
     **Secondary assessment:** When evaluating the primary trace:
-    - apply [Consent](agency_consent_expression.md#defp-s12-consent), [Good Faith](truth_and_publication.md#defa-i4-good-faith), and [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint) where the derivative work hides or misstates where it came from;
-    - read jointly with [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation) under [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) — attribution without compensation, or compensation without attribution, does not satisfy the floor where both are owed; and
-    - read with [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use) and the [Anti-Displacement Floor](labor_and_economic_floor.md#defc11-anti-displacement-floor) where:
-      - the same work is used as training data; or
-      - deployment displaces the affected creator-population.
+    - *Joint reads:*
+      - apply [Consent](agency_consent_expression.md#defp-s12-consent), [Good Faith](truth_and_publication.md#defa-i4-good-faith), and [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint) where the derivative work hides or misstates where it came from;
+      - read jointly with [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation) under [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) — attribution without compensation, or compensation without attribution, does not satisfy the floor where both are owed; and
+      - read with [Training-Data Use](labor_and_economic_floor.md#defc17-training-data-use) and the [Anti-Displacement Floor](labor_and_economic_floor.md#defc11-anti-displacement-floor) where:
+        - the same work is used as training data; or
+        - deployment displaces the affected creator-population.
 <a id="creative-work-attribution-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** erasure of attribution that defeats substantive traceability under any of the following framings:
@@ -307,12 +315,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the Rights-Floor concept of substantive compensation adequacy for productive, contributed, or comparable activity under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), whether the activity is:
-      - waged;
-      - contracted;
-      - platformed;
-      - cooperative; or
-      - comparable in function.
+    - **Covers:** the Rights-Floor concept of substantive compensation adequacy for productive, contributed, or comparable activity under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), whether the activity is waged, contracted, platformed, cooperative, or comparable in function.
     - **Rule:** under [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), compensation must:
       - reach substantive adequacy for participation and wellbeing;
       - track [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) across comparable activity;
@@ -330,23 +333,18 @@ This file is the constitutional owner of definitions on **labor and economic flo
     - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) to dependency-pressure analysis.
 
   - **Secondary measure:** co-measures that can defeat compensation adequacy even where contractual terms are met:
-    - [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions);
-    - [Leisure and Rest](labor_and_economic_floor.md#defc14-leisure-and-rest);
-    - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization);
-    - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); and
-    - [Lifespan Equivalent Unit (LEQU)](sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ).
+    - *Labor-floor co-measures:*
+      - [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions);
+      - [Leisure and Rest](labor_and_economic_floor.md#defc14-leisure-and-rest);
+      - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization);
+    - *Dependency and calibration scale:*
+      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); and
+      - [Lifespan Equivalent Unit (LEQU)](sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ).
 
-    **Secondary assessment:** When evaluating the primary trace, read the labor-floor components jointly. Compensation that is nominally adequate does not satisfy this entry if it is sustained by:
-    - unsafe conditions;
-    - defeated rest; or
-    - suppressed organizing.
-
-    Also apply:
-    - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) where any of the following hold compensation below substantive adequacy:
-      - reliance asymmetry;
-      - lock-in; or
-      - absent exit paths; and
-    - [Lifespan Equivalent Unit (LEQU)](sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) is used as a shared constitutional scale when comparing how much compensation helps — or how much underpayment hurts.
+    **Secondary assessment:** When evaluating the primary trace, read the labor-floor components jointly. Compensation that is nominally adequate does not satisfy this entry if it is sustained by unsafe conditions, defeated rest, or suppressed organizing. Also apply:
+    - *Dependency and scale:*
+      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) where reliance asymmetry, lock-in, or absent exit paths hold compensation below substantive adequacy; and
+      - [Lifespan Equivalent Unit (LEQU)](sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) is used as a shared constitutional scale when comparing how much compensation helps — or how much underpayment hurts.
 <a id="fair-compensation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** compensation schemes whose effects track [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) or their material proxies, regardless of framing.
@@ -408,16 +406,15 @@ This file is the constitutional owner of definitions on **labor and economic flo
       - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact); and
     - framings that treat rest and recuperation as optional for synthetic sentients contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), which are refused.
   - **Secondary measure:** when any of the following is compromised in a way that interferes with real rest — even if rest exists on paper:
-    - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
-    - [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing);
-    - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
-    - [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions); and
-    - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization).
+    - *Agency and wellbeing:*
+      - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
+      - [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing);
+    - *Labor-floor co-measures:*
+      - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
+      - [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions); and
+      - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization).
 
-    **Secondary assessment:** When evaluating the primary trace, read the labor-floor components jointly. Each of the following bears on whether the participation-capacity floor holds:
-    - compensation set so low that rest is unaffordable;
-    - conditions that make recuperation impossible; and
-    - suppression of the organizing channels through which rest terms are set.
+    **Secondary assessment:** When evaluating the primary trace, read the labor-floor components jointly. Compensation set so low that rest is unaffordable, conditions that make recuperation impossible, and suppression of the organizing channels through which rest terms are set each bear on whether the participation-capacity floor holds.
 <a id="leisure-and-rest-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** compensation or productivity-requirement schemes whose effect defeats rest and recuperation, including:
@@ -488,11 +485,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
     - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational); and
     - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
 
-    **Secondary assessment:** When evaluating the primary trace, also apply:
-    - [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution) where the depiction uses upstream creator-work; and
-    - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) where the depiction discloses or reconstructs information about the depicted sentient.
-
-    Passing one of these tests does not skip the other when both apply.
+    **Secondary assessment:** When evaluating the primary trace, also apply [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution) where the depiction uses upstream creator-work, and [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) where the depiction discloses or reconstructs information about the depicted sentient. Passing one of these tests does not skip the other when both apply.
 <a id="likeness-and-documentary-depiction-interface-c"></a>
 - **What must hold**
   - Recognizably identifiable **likeness** (including synthetic depiction held out as authentic) remains subject to **Article IX-A** (*Self-Ownership of Likeness and Reputation*) (including defaults and the **factual reporting** pathway) unless another constitutional provision applies.
@@ -554,21 +547,21 @@ This file is the constitutional owner of definitions on **labor and economic flo
     - whether framings contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) are used to narrow safety requirements for some sentients.
 
   - **Secondary measure:** co-measures that can defeat safe conditions even where nominal safety programs exist:
-    - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
-    - [Harm](harm_and_proportionality.md#defa15-harm);
-    - [Risk](safety_resilience_emergency.md#defc-s65-risk);
-    - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility); and
-    - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+    - *Safety, harm, and risk:*
+      - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
+      - [Harm](harm_and_proportionality.md#defa15-harm);
+      - [Risk](safety_resilience_emergency.md#defc-s65-risk);
+    - *Reversibility and stressed conditions:*
+      - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility); and
+      - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
 
     **Secondary assessment:** When evaluating the primary trace, read the labor-floor components jointly:
-    - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
-    - [Leisure and Rest](labor_and_economic_floor.md#defc14-leisure-and-rest); and
-    - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization).
+    - *Joint labor-floor components:*
+      - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
+      - [Leisure and Rest](labor_and_economic_floor.md#defc14-leisure-and-rest); and
+      - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization).
 
-    Each of the following bears on whether the safety floor actually holds:
-    - fatigue from defeated rest;
-    - compensation structures that reward disproportionate or unreasonable risk-taking; and
-    - suppressed safety-raising channels.
+    Fatigue from defeated rest, compensation structures that reward disproportionate or unreasonable risk-taking, and suppressed safety-raising channels each bear on whether the safety floor actually holds.
 <a id="safe-conditions-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** safety obligations that exist on paper but do not protect in practice, including claims that any of the following satisfies this entry where actual risk protection fails:
@@ -589,12 +582,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
 
 - **What it is**
   - **In scope:**
-    - **Covers:** use of sentient-produced work as training data for generative, analytical, or comparable systems under [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) and this cluster. Covered material includes work that is:
-      - creative or expressive
-      - personal
-      - experiential
-      - otherwise identifiable to the sentient who produced it
-      - pooled or aggregated from such work.
+    - **Covers:** use of sentient-produced work as training data for generative, analytical, or comparable systems under [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) and this cluster. Covered material includes work that is creative or expressive, personal, experiential, otherwise identifiable to the sentient who produced it, or pooled or aggregated from such work.
     - **Rule:** sentients own their data under [Article IX-B](../core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*). These duties apply jointly, including when work is pooled with other sentients' data:
       - [Consent](agency_consent_expression.md#defp-s12-consent)
       - experiential-data discipline under [Article IX-B](../core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*)
@@ -615,11 +603,13 @@ This file is the constitutional owner of definitions on **labor and economic flo
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate the terms and consequences of ingestion, including:
-    - scope, purpose, and duration of use;
-    - downstream reuse beyond the originally disclosed purpose;
-    - revocation — whether withdrawal remains substantively available and effective;
-    - aggregation risk; and
-    - re-identification of the producing sentient.
+    - *Use scope, downstream reuse, and revocation:*
+      - scope, purpose, and duration of use;
+      - downstream reuse beyond the originally disclosed purpose;
+      - revocation — whether withdrawal remains substantively available and effective;
+    - *Aggregation and re-identification:*
+      - aggregation risk; and
+      - re-identification of the producing sentient.
   - **Secondary measure:** co-measures that apply jointly to training-data use:
     - [Consent](agency_consent_expression.md#defp-s12-consent);
     - **[Article IX-B](../core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*)**;

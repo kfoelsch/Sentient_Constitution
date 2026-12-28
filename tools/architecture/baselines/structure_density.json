@@ -2451,66 +2451,6 @@
       "snippet": "ungrouped | CF-15.405 §3 Core Structural Rule | - **Sentient** forums."
     },
     {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::0945e1fe3737",
-      "snippet": "ungrouped | CF-15.410 §13 Backup-Forum Activation | - published unless a narrower lawful restriction is temporarily necessary;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::0a1b08e90e01",
-      "snippet": "ungrouped | CF-15.410 §15 Required Records for Panel Formation and Recusal | - panel-formation record;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::0cc4d91d1bc2",
-      "snippet": "ungrouped | CF-15.410 §17 Interim Hold on a Panel Member or Seat Holder | - **Verified basis:** The hold requires specific verified facts that show a conflict, "
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::10961871ba6d",
-      "snippet": "ungrouped | CF-15.410 §5 Publication and Pre-Assignment Transparency | - how members are drawn or assigned;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::1cff56e5012e",
-      "snippet": "ungrouped | CF-15.410 §10 Replacement and Substitute Selection | - preserves family and chamber competence;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::23b0003766f2",
-      "snippet": "ungrouped | CF-15.410 §6 Mandatory Disclosures Before Merits Participation | - financial or professional interest in the outcome;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::32acb64168a2",
-      "snippet": "ungrouped | CF-15.410 §4 Minimum Lawful-Panel Requirements | - the minimum and ordinary panel size by matter type;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::74148a82e1dc",
-      "snippet": "ungrouped | CF-15.410 §8 Recusal Challenge Workflow | - non-disclosed conflict,"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::8b2635689e20",
-      "snippet": "ungrouped | CF-15.410 §8 Recusal Challenge Workflow | - a short filing path in plain language accessible to everyday sentients;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::8d2748416b76",
-      "snippet": "ungrouped | CF-15.410 §11 Inability to Form an Independent Panel | - the matter and designated lead family;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::a79f3d95f825",
-      "snippet": "ungrouped | CF-15.410 §9 Strategic or Abusive Recusal | - outcome shopping,"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::c6b4d0e7eb7c",
-      "snippet": "ungrouped | CF-15.410 §7 Recusal Triggers | - conflict is material under [**CI-6.210**](../z_corpus_institutions/ci_06.210_conflict_integrity_an"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::c95636e30077",
-      "snippet": "ungrouped | CF-15.410 §1 Purpose, Role, and Scope | - selection of a lawful and independent panel;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::de8a6c69bacb",
-      "snippet": "ungrouped | CF-15.410 §16 Independent Representative Appointment | - is a sentient or institution with no material dependence on, ownership interest in, or empl"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::f05c66ce31e9",
-      "snippet": "ungrouped | CF-15.410 §11 Inability to Form an Independent Panel | - material conflict concentration;"
-    },
-    {
       "key": "z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::349623349eb4",
       "snippet": "ungrouped | CF-15.415 §12 Transfer Procedure | - **Complete or not done:** The move is not complete until the docket portal shows it and the alerts"
     },
@@ -2641,58 +2581,6 @@
     {
       "key": "z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md::d06117812b16",
       "snippet": "ungrouped | CF-15.440 §4 Core Functions | - publish and periodically revise the expert-evidence standards other specialist forums use, includi"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::0ae1a67c254c",
-      "snippet": "ungrouped | CF-15.445 §11 Non-Compliant Performance Patterns | - chronic delay concentrated in Rights-Floor or emergency matters;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::0c6ddd98bded",
-      "snippet": "ungrouped | CF-15.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - current performance by forum famil"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::1c1ea92ef3d1",
-      "snippet": "ungrouped | CF-15.445 §10 Contest-Integrity Monitoring Interface | - persistent delay by family, **CF-15.445 §4** (*Urgency-Scaled Service Requirements (Notice "
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::5acdd17a32f6",
-      "snippet": "ungrouped | CF-15.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - ease of filing and challenge initi"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::6137ad675e38",
-      "snippet": "ungrouped | CF-15.445 §6 Performance Thresholds and Alerts | - an aging alert threshold;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::6a5a04b506dc",
-      "snippet": "ungrouped | CF-15.445 §8.1 Assurance Scenarios | - **Delayed notice:** confirm that missed acknowledgement, routing, panel, or delay-notice windows a"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::6aeb8afd0972",
-      "snippet": "ungrouped | CF-15.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability | - a forum-performance dashboard or e"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::6c848e247185",
-      "snippet": "ungrouped | CF-15.445 §7 Required Remediation Actions for Threshold Crossings | - the affected **CF-15.445 §4** (*Urgency-Scaled Service Requirements (Notice th"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::77b435963a1d",
-      "snippet": "ungrouped | CF-15.445 §4.2 Service Lifecycle Traceability | - intake acknowledgement and urgency designation;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::9195b65aa21a",
-      "snippet": "ungrouped | CF-15.445 §6 Performance Thresholds and Alerts | - aging alert threshold triggers internal review and scheduling explanation;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::a016065e50ee",
-      "snippet": "ungrouped | CF-15.445 §8 Forum-Performance Review Cadence | - emergency and high-impact metrics should be reviewed more frequently than ordinary matters;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::b90a32348d76",
-      "snippet": "ungrouped | CF-15.445 §4.3 Minimum Urgency Categories | - **Emergency / imminent harm** — hours to a small number of days for initial responsive action wher"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::be82c4cfe833",
-      "snippet": "ungrouped | CF-15.445 §7 Required Remediation Actions for Threshold Crossings | - temporary reassignment;"
     },
     {
       "key": "z_corpus_forum/cf_15.450_forum_continuity.md::1625b35a6d2a",
@@ -3771,58 +3659,6 @@
       "snippet": "ungrouped | Def.C-I21 Institutional Alignment Certification | 1. an Institution of Class L or higher holds a current Institutional Certification Record, or is i"
     },
     {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::05240a584f22",
-      "snippet": "ungrouped | Def.C1.2 Creative Work Attribution | - used"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::1b6bc9aaf5f8",
-      "snippet": "ungrouped | Def.C1.1 Anti-Displacement Floor | - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::2285cafcc88e",
-      "snippet": "ungrouped | Def.C1.5 Likeness and Documentary Depiction Interface | - [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution);"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::2d34456a3a7a",
-      "snippet": "ungrouped | Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work | - fair compensation;"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::5494b1d95b7a",
-      "snippet": "ungrouped | Def.C1.7 Training-Data Use | - scope, purpose, and duration of use;"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::71af6de17b6c",
-      "snippet": "ungrouped | Def.C1.6 Safe Conditions | - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::7979ff476c43",
-      "snippet": "ungrouped | Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work | - compensation;"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::8409888f3d57",
-      "snippet": "ungrouped | Def.C1.4 Leisure and Rest | - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::9e733ebaff7e",
-      "snippet": "ungrouped | Def.C1.7 Training-Data Use | - creative or expressive"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::aa4a108ba52a",
-      "snippet": "ungrouped | Def.C1.3 Fair Compensation | - [Safe Conditions](labor_and_economic_floor.md#defc16-safe-conditions);"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::b6a362148901",
-      "snippet": "ungrouped | Def.C1.2 Creative Work Attribution | - [Consent](agency_consent_expression.md#defp-s12-consent);"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::bd9a76c1ad66",
-      "snippet": "ungrouped | Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work | - **Admission scope:** matters that mater"
-    },
-    {
-      "key": "z_subcore_definitions/labor_and_economic_floor.md::d6a7c7cc5689",
-      "snippet": "ungrouped | Def.C1.3 Fair Compensation | - waged;"
-    },
-    {
       "key": "z_subcore_definitions/living_conditions_and_belonging.md::1d6dc53f89bd",
       "snippet": "ungrouped | Def.C-S7.2 Occupancy Continuity | - physical dwelling;"
     },
@@ -3901,62 +3737,6 @@
     {
       "key": "z_subcore_definitions/markets_incentives_innovation.md::f59fda1867a4",
       "snippet": "ungrouped | Def.A-S5.2 Market Concentration Threshold | - **Entity indirection:** federated structures and shell entities."
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::1251f3668a9f",
-      "snippet": "ungrouped | Def.O-S1.6 Materiality | - **use it here to ask:** whether calling something \"not material\" only works because the pieces wer"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::3a72f7b419e5",
-      "snippet": "ungrouped | Def.O-I3 Adversarial, Scaled, and Exploited Conditions | - **use it here to ask:** whether oversight still works under gaming, scale, coordination, "
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::3ca71675fd0a",
-      "snippet": "ungrouped | Def.O-S1.1 Domain-Specific Materiality | - **One yes is enough:** crossing any single domain makes the act or Operating Party material; a \"no"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::50289d72e61e",
-      "snippet": "ungrouped | Def.O-S1.1 Domain-Specific Materiality | - how duties scale to material stake, which stays with [Materiality](materiality_and_scrutiny.md#def"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::58eb58057178",
-      "snippet": "ungrouped | Def.O-S1.9 Proxy Divergence | - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constrain"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::8c605f6369af",
-      "snippet": "ungrouped | Def.O-S1.8 Materiality under Uncertainty | - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact)"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::8f1c2704ecae",
-      "snippet": "ungrouped | Def.O-I5 Classification-Scaled Governance | - **use it here to ask:** whether the depth of oversight and the burden of verification match the sy"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::c948e3c54eec",
-      "snippet": "ungrouped | Def.O-S1.3 Material Degradation | - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::ca65b70a74ba",
-      "snippet": "ungrouped | Def.O-S1.9 Proxy Divergence | - metrics;"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::ce403228d941",
-      "snippet": "ungrouped | Def.O-S1.4 Material Impact | - [Harm](harm_and_proportionality.md#defa15-harm)"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::db3d18d6f83f",
-      "snippet": "ungrouped | Def.O-S1.4 Material Impact | - direct effects;"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::db70544bfb67",
-      "snippet": "ungrouped | Def.O-I6 High Scrutiny | - **use it here to ask:** whether the harder review actually happened and can be checked by outsider"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::ead1258b6d9b",
-      "snippet": "ungrouped | Def.O-S1.7 Materiality Integrity Constraint | - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality)"
-    },
-    {
-      "key": "z_subcore_definitions/materiality_and_scrutiny.md::ee5109e10df9",
-      "snippet": "ungrouped | Def.O-S1.5 Material Risk | - [Harm](harm_and_proportionality.md#defa15-harm)"
     },
     {
       "key": "z_subcore_definitions/privacy_and_information.md::015c852d0699",
