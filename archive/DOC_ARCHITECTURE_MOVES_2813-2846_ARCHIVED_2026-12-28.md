@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2845
+# Archived doc_architecture move history: moves 2813–2846
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -69,3 +69,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and forty-fourth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I2, Def.C-I3, Def.O-I2 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
 **Two thousand eight hundred and forty-fifth move (Tier 3 chapter_cite_name batch 3: clear final 51 unsigned entries across 39 files — 190 → 139, plus 20 REF-DENSITY-01 and 9 STRUCTURE-DENSITY-01, custodian, asked in session, 2026-12-27, citation and layout only).** Added canonical chapter titles to bare `Chapter <Name>` cites across all remaining 39 unsigned files (excluding the 22 literal `Chapter Two basis:` Trace metadata lines expected by `cjs-operational-cluster-audit` across `cjs_03.110`–`03.135`), shrinking `tools/architecture/baselines/chapter_cite_name.json` (190 → 139, leaving only those 22 CJS Trace metadata lines and 117 entries in signed-off files). Also resolved 20 `REF-DENSITY-01` packed-citation sentences (437 → 417) and 9 `STRUCTURE-DENSITY-01` items (1552 → 1543) with zero new baseline entries added, and refreshed AI corpus indexes. No duty, scope, or signed-off file changed. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
+
+**Two thousand eight hundred and forty-sixth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I1, Def.P-S2.1, Def.P-S2.2, Def.O1.7 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.

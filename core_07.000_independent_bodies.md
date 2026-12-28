@@ -402,7 +402,7 @@ The reserve has a binding minimum and a published multi-cycle target:
 
 - **Minimum:** the reserve holds at least the Independent Body's full yearly spending for three funding cycles. Once the reserve has first reached its minimum, a reserve below it is a shortfall in the Independent Body's funding;
 - **Target:** the published target is, by default, the Independent Body's full yearly spending for five funding cycles, counting rare and severe years in what its programs are expected to cost. A separate program reserve that a designating text sets up counts toward it. A designating text may set a higher target, never a lower one; and
-- **At target:** once the reserve reaches its target, scheduled contributions stop. They resume only to restore the reserve after a draw, or to bring it up to a higher target when the spending rises, and returns earned on the reserve stay in it.
+- **Slower, then stopped:** once the reserve holds its minimum, scheduled contributions fall to half, under [§5.2.2 Building and Restoring the Reserve](#522-building-and-restoring-the-reserve). Once it reaches its target, they stop. They resume only to restore the reserve after a draw, or to bring it up to a higher target when the spending rises, and returns earned on the reserve stay in it.
 
 <a id="522-building-and-restoring-the-reserve"></a>
 ##### 5.2.2 Building and Restoring the Reserve
@@ -410,7 +410,8 @@ The reserve has a binding minimum and a published multi-cycle target:
 Contributions are made on a regular monthly schedule and treated as protected commitments paid first:
 
 - **Building up:**
-  - **Every month:** from the time the Independent Body begins its work, whoever pays it makes a contribution to the Public Reserve Office every month, on a published schedule that reaches the minimum by the end of the fifth funding cycle and the target by the end of the eighth;
+  - **Every month:** from the time the Independent Body begins its work, whoever pays it makes a contribution to the Public Reserve Office every month, on a published schedule that reaches the minimum by the end of the fifth funding cycle;
+  - **Half speed past the minimum:** while the reserve holds its minimum or more, the monthly amount is half of what it would otherwise be. At that rate the schedule reaches the target by the end of the twelfth funding cycle. If the reserve falls below its minimum, the full amount resumes;
   - **Faster in good years:** the monthly amount is the same all through a funding cycle, and is set for each cycle by the gauge under [§5.2.6 One Standard for Every Public Reserve](#526-one-standard-for-every-public-reserve); and
   - **No lump sums:** the monthly amount may be raised only by a published change that holds for a whole funding cycle, never by a one-off lump sum, and a missed month is not made good by a later lump sum alone;
 - **Paid first:** each contribution is a protected commitment paid first under [Subcore 7-H §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first), and a missed contribution is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*); and
