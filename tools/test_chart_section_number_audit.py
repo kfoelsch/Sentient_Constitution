@@ -29,6 +29,13 @@ class ChartSectionNumberTests(unittest.TestCase):
         )
         self.assertEqual(self._kinds(text), [])
 
+    def test_ignores_bold_tags_around_the_title(self) -> None:
+        text = chart(
+            'H["<b>§5 Publish the statement</b><br/>&nbsp;<br/>Who holds the offices"]',
+            'K["<b>Keep it true — §7</b><br/>&nbsp;<br/>Review on schedule"]',
+        )
+        self.assertEqual(self._kinds(text), ["title"])
+
     def test_flags_title_with_trailing_dash_cite(self) -> None:
         text = chart('K["Keep it true — §7<br/><br/>Review on schedule"]')
         self.assertEqual(self._kinds(text), ["title"])

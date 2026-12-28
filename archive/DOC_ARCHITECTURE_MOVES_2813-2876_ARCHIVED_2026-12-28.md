@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2875
+# Archived doc_architecture move history: moves 2813–2876
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -140,3 +140,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 - **No reward and protected reporting:** for a published period, drawers take no benefit from those they helped seat or their new body, and they can report any approach under Protected Reporting.
 
 A draw is also void where the tokens fail the second inspection.
+
+**Two thousand eight hundred and seventy-sixth move (Add a location draw that picks the facility for each public draw, custodian proposal, asked in the project thread, 2026-12-28).** A **location draw** now comes before the randomizer draw and the selection draw, so the procedure is a three-round blind draw with six blind sides. In [Subcore 7-A](../z_subcore_offices/subcore_07.services_electoral.md) the new §8.3 *The Three Draws* sets it out. New duties: each region keeps a drawing facility to one published standard, in its capital unless the adopter publishes another place; the Electoral Office and an Integrity registrar assign each sitting of draws to a facility by the same blind method, for local, regional, and national seats alike; a facility is left out where the seat serves its own region; the choice is announced only when observers and drawers must set out; and an adopter with fewer than three facilities shares them. A void draw starts again from the location draw. §8.2 became §§8.2 and 8.3, and the old §§8.3 to 8.6 are now §§8.4 to 8.7, with their links. Matching edits: Chapter Seven §3.3.2, Subcore 19-D §§5.1 and 6.1, Subcore 10-B §9.2.2, Subcore 7-G §8, and Subcore 7-AL §7.2.

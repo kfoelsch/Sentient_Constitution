@@ -61,6 +61,8 @@ NODE_LABEL_RE = re.compile(
     r"\"(?P<label>(?:[^\"\\]|\\.)*)\""
 )
 BR_RE = re.compile(r"<br\s*/?>", re.IGNORECASE)
+# Bold and italic tags are formatting, not text.
+FORMAT_TAG_RE = re.compile(r"</?(?:b|strong|i|em)>", re.IGNORECASE)
 
 SECTION_REF_RE = re.compile(r"§\d")
 # A section cite qualified by the document it belongs to: ``CS-19.305 §10``,
@@ -114,7 +116,7 @@ def has_own_section_ref(line: str) -> bool:
 def label_findings(label: str) -> list[tuple[str, str]]:
     """Return (kind, line text) for each problem in one box label."""
     problems: list[tuple[str, str]] = []
-    parts = [part.strip() for part in BR_RE.split(label)]
+    parts = [part.strip() for part in BR_RE.split(FORMAT_TAG_RE.sub("", label))]
     first = next((i for i, part in enumerate(parts) if part), None)
     for index, part in enumerate(parts):
         if not part:

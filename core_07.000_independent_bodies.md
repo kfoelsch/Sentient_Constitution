@@ -227,31 +227,34 @@ For the forum families, the guarantees are stated here. Each office entry also n
 <a id="81-how-the-bodies-connect"></a>
 #### 8.1 How the Bodies Connect
 
-The chart shows the ten office categories of [§8.3 The Offices](#83-the-offices), with the offices of each in alphabetical order. The categories only help readers find an office. They give no office authority over another. Each line shows the main thing two categories exchange, and lighter links are left off to keep the chart readable. Each office's own links are under *Works with:* in that section.
+The chart shows the ten office categories of [§8.3 The Offices](#83-the-offices), with the offices of each in alphabetical order. The categories only help readers find an office. They give no office authority over another. Planning is at the top because it looks furthest ahead, and Oversight is at the center because it checks the work of the rest. Each line shows the main thing two categories exchange, and lighter links are left off to keep the chart readable. Each office's own links are under *Works with:* in that section.
 
 ```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 80, "rankSpacing": 60}}}%%
 flowchart TB
-    FI["§8.3.1 Finance<br/><br/>Compensation<br/>Contracting<br/>Financial Supervision<br/>Monetary<br/>Reserve<br/>Tax"]
-    RS["§8.3.7 Resilience<br/><br/>Ecology<br/>Emergency Management<br/>Infrastructure"]
-    PL["§8.3.5 Planning<br/><br/>Backup<br/>Policy<br/>Stewardship"]
-    LN["§8.3.2 Living Needs<br/><br/>Education<br/>Essentials Supply<br/>Health<br/>Housing<br/>Support and Care"]
-    RI["§8.3.6 Records and Information<br/><br/>Archives<br/>Creation and Invention<br/>Data Protection<br/>Disclosure<br/>Information"]
-    MW["§8.3.3 Markets and Work<br/><br/>Labor<br/>Market Integrity<br/>Registry and Licensing"]
-    TE["§8.3.10 Technical<br/><br/>Research Evaluation<br/>Risk<br/>Root-Cause Evaluation<br/>Standards"]
-    SV["§8.3.9 Services to Sentients<br/><br/>Advocate<br/>Consular and Treaty<br/>Electoral<br/>Refuge and Civil Registry<br/>Remedy and Restoration"]
-    OV["§8.3.4 Oversight<br/><br/>Audit<br/>Exceptional Powers Review<br/>Inspection<br/>Safety"]
-    SE["§8.3.8 Security<br/><br/>Defense Readiness<br/>External Intelligence<br/>Internal Intelligence"]
-    DO[["Defense Office<br/><br/>Outside this chapter:<br/>commands the forces and<br/>answers to the national assembly"]]
-    FI ---|"funding and<br/>contracts"| RS
-    FI ---|"forecasts, pay,<br/>and staffing"| PL
-    RS ---|"supplies and<br/>emergencies"| LN
+    PL["<b>§8.3.5 Planning</b><br/>&nbsp;<br/>Backup<br/>Policy<br/>Stewardship"]
+    FI["<b>§8.3.1 Finance</b><br/>&nbsp;<br/>Compensation<br/>Contracting<br/>Financial Supervision<br/>Monetary<br/>Reserve<br/>Tax"]
+    RI["<b>§8.3.6 Records and Information</b><br/>&nbsp;<br/>Archives<br/>Creation and Invention<br/>Data Protection<br/>Disclosure<br/>Information"]
+    RS["<b>§8.3.7 Resilience</b><br/>&nbsp;<br/>Ecology<br/>Emergency Management<br/>Infrastructure"]
+    OV["<b>§8.3.4 Oversight</b><br/>&nbsp;<br/>Audit<br/>Exceptional Powers Review<br/>Inspection<br/>Safety"]
+    SV["<b>§8.3.9 Services to Sentients</b><br/>&nbsp;<br/>Advocate<br/>Consular and Treaty<br/>Electoral<br/>Refuge and Civil Registry<br/>Remedy and Restoration"]
+    LN["<b>§8.3.2 Living Needs</b><br/>&nbsp;<br/>Education<br/>Essentials Supply<br/>Health<br/>Housing<br/>Support and Care"]
+    TE["<b>§8.3.10 Technical</b><br/>&nbsp;<br/>Research Evaluation<br/>Risk<br/>Root-Cause Evaluation<br/>Standards"]
+    SE["<b>§8.3.8 Security</b><br/>&nbsp;<br/>Defense Readiness<br/>External Intelligence<br/>Internal Intelligence"]
+    MW["<b>§8.3.3 Markets and Work</b><br/>&nbsp;<br/>Labor<br/>Market Integrity<br/>Registry and Licensing"]
+    DO[["<b>Defense Office</b><br/>&nbsp;<br/>Outside this chapter:<br/>commands the forces and<br/>answers to the national assembly"]]
+    PL ---|"forecasts, pay,<br/>and staffing"| FI
     PL ---|"measures for<br/>decisions"| RI
-    LN ---|"work and<br/>supply"| MW
-    LN ---|"evidence and<br/>standards"| TE
-    RI ---|"data and<br/>evidence"| TE
+    FI ---|"funding and<br/>contracts"| RS
+    FI ---|"accounts to<br/>verify"| OV
+    RI ---|"figures to<br/>verify"| OV
     RI ---|"rolls, registers,<br/>and records"| SV
-    TE ---|"risks, causes,<br/>and standards"| OV
+    RS ---|"supplies and<br/>emergencies"| LN
+    OV ---|"inspections<br/>and safety"| LN
+    OV ---|"risks, causes,<br/>and standards"| TE
     OV ---|"review of<br/>exceptional powers"| SE
+    LN ---|"work and<br/>supply"| MW
+    TE ---|"license findings<br/>and standards"| MW
     SE -.-|"threat and<br/>readiness findings"| DO
     style FI fill:#1e293b,stroke:#16a34a,color:#ffffff
     style RS fill:#1e293b,stroke:#16a34a,color:#ffffff
@@ -306,7 +309,7 @@ The offices in this category are:
 
 - **Compensation to Financial Supervision:**
   - **Public Compensation Office** ([Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office)): sets the pay of public roles by published formula and holds deferred outcome rewards. *Works with:* Stewardship, Information, Risk, Backup, Contracting, Essentials Supply.
-  - **Public Contracting Office** ([Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office)): runs open public bidding, sets up standing contracts for any public institution, and keeps the public record of each contractor's owners and past performance. *Works with:* Disclosure, Compensation, Infrastructure, Ecology, Standards, Housing, Emergency Management, Health, Labor, Market Integrity, Registry and Licensing, Support and Care, Essentials Supply.
+  - **Public Contracting Office** ([Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office)): runs open public bidding, sets up standing contracts for any public institution, and keeps the public record of each contractor's owners and past performance. *Works with:* Disclosure, Compensation, Infrastructure, Ecology, Standards, Housing, Emergency Management, Health, Labor, Market Integrity, Registry and Licensing, Support and Care, Essentials Supply, Defense Readiness.
   - **Public Financial Supervision Office** ([Public Financial Supervision Office](z_subcore_offices/subcore_07.finance_financial_supervision.md#public-financial-supervision-office)): examines banks, insurers, and systemic financial institutions, runs public stress tests, protects ordinary depositors, and winds down failing institutions without bailouts. *Works with:* Monetary, Risk, Audit, Information, Standards, Root-Cause Evaluation, Tax, Market Integrity.
 
 - **Monetary to Tax:**
@@ -343,7 +346,7 @@ The offices in this category are:
 The offices in this category are:
 
 - **Public Audit Office** ([Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office)): verifies the figures this Constitution attaches consequences to, and is the auditor of last resort. *Works with:* every Independent Body.
-- **Exceptional Powers Review Office** ([Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office)): reviews every use of force, detention, and covert measures by an exceptional-powers body, conducts routine unannounced inspections of custodial and involuntary-care facilities, and investigates deaths, serious injuries, and complaints of abuse. *Works with:* Audit, Remedy and Restoration, Root-Cause Evaluation, Intelligence, Data Protection, Advocate, and every exceptional-powers body.
+- **Exceptional Powers Review Office** ([Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office)): reviews every use of force, detention, and covert measures by an exceptional-powers body, conducts routine unannounced inspections of custodial and involuntary-care facilities, and investigates deaths, serious injuries, and complaints of abuse. *Works with:* Audit, Remedy and Restoration, Root-Cause Evaluation, Internal Intelligence, Data Protection, Advocate, and every exceptional-powers body.
 - **Public Inspection Office** ([Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office)): inspects workplaces, public places, food and drinking-water facilities, and product recalls for safety, by risk and by random draw, and can stop an immediate danger until it is made safe, with every stop reviewed by a technical forum. *Works with:* Safety, Risk, Audit, Standards, Housing, Health, Labor.
 - **Public Safety Office** ([Public Safety Office](z_subcore_offices/subcore_07.oversight_safety.md#public-safety-office)): collects and publishes incident, injury, near-miss, and outcome data, and runs the public incident-reporting route, which passes every immediate danger to the inspectors automatically. *Works with:* Audit, Inspection, Stewardship, Information, Risk, Research Evaluation, Remedy and Restoration, Standards, Root-Cause Evaluation, Health, Housing, Labor.
 
@@ -364,10 +367,10 @@ The offices in this category are:
 - **Archives to Data Protection:**
   - **Public Archives Office** ([Public Archives Office](z_subcore_offices/subcore_07.records_archives.md#public-archives-office)): permanently preserves official public acts, enacted laws, forum rulings, transcripts, and audits in open, tamper-evident storage and releases delayed transcripts on schedule. *Works with:* Standards, Data Protection, Information, Stewardship, and every originating public body.
   - **Public Creation and Invention Office** ([Public Creation and Invention Office](z_subcore_offices/subcore_07.records_creation_and_invention.md#public-creation-and-invention-office)): keeps the open registries of expressive and functional works and examines functional claims against prior art. *Works with:* Stewardship, Research Evaluation, Health, Market Integrity.
-  - **Public Data Protection Office** ([Public Data Protection Office](z_subcore_offices/subcore_07.records_data_protection.md#public-data-protection-office)): audits public and private compliance with data-type bands and sentient data-control rights, runs unauthorized-disclosure intake, keeps the Data-Broker Registry, and verifies Type N non-access boundaries. *Works with:* Standards, Market Integrity, Information, Risk, Root-Cause Evaluation, Exceptional Powers Review, Intelligence, Archives, Refuge and Civil Registry.
+  - **Public Data Protection Office** ([Public Data Protection Office](z_subcore_offices/subcore_07.records_data_protection.md#public-data-protection-office)): audits public and private compliance with data-type bands and sentient data-control rights, runs unauthorized-disclosure intake, keeps the Data-Broker Registry, and verifies Type N non-access boundaries. *Works with:* Standards, Market Integrity, Information, Risk, Root-Cause Evaluation, Exceptional Powers Review, Internal Intelligence, Archives, Refuge and Civil Registry.
 
 - **Disclosure to Information:**
-  - **Public Disclosure Office** ([Public Disclosure Office](z_subcore_offices/subcore_07.records_disclosure.md#public-disclosure-office)): keeps one public register of who tries to influence the public bodies that decide for others, and checks declarations against records. *Works with:* Electoral, Information, Consular and Treaty, Contracting, Intelligence, Registry and Licensing.
+  - **Public Disclosure Office** ([Public Disclosure Office](z_subcore_offices/subcore_07.records_disclosure.md#public-disclosure-office)): keeps one public register of who tries to influence the public bodies that decide for others, and checks declarations against records. *Works with:* Electoral, Information, Consular and Treaty, Contracting, External Intelligence, Registry and Licensing.
   - **Public Information Office** ([Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office)): measures constitutional results and produces official statistics, including the census. *Works with:* Electoral, Policy, Stewardship, Risk, Safety, Disclosure, Research Evaluation, Compensation, Infrastructure, Education, Housing, Monetary, Data Protection, Advocate, Archives, Financial Supervision, Health, Labor, Market Integrity, Refuge and Civil Registry, Support and Care, Essentials Supply.
 
 <a id="837-resilience"></a>
@@ -397,12 +400,12 @@ The offices in this category are:
 
 - **Advocate to Electoral:**
   - **Public Advocate Office** ([Public Advocate Office](z_subcore_offices/subcore_07.services_advocate.md#public-advocate-office)): provides free forum navigation and high-stakes representation support, guarantees dedicated advocacy for vulnerable and developing sentients, and reports systemic maladministration. *Works with:* Remedy and Restoration, Exceptional Powers Review, Support and Care, Housing, Root-Cause Evaluation, Information.
-  - **Public Consular and Treaty Office** ([Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office)): gives consular protection and travel credentials on equal rules and keeps the public Treaty and External-Obligations Register. *Works with:* Policy, Disclosure, Refuge and Civil Registry, Intelligence.
+  - **Public Consular and Treaty Office** ([Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office)): gives consular protection and travel credentials on equal rules and keeps the public Treaty and External-Obligations Register. *Works with:* Policy, Disclosure, Refuge and Civil Registry, External Intelligence.
   - **Electoral Office** ([Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office)): keeps the electorate roll and runs elections, referendums, and public draws. *Works with:* Disclosure, Information, Refuge and Civil Registry.
 
 - **Refuge and Civil Registry to Remedy and Restoration:**
   - **Public Refuge and Civil Registry Office** ([Public Refuge and Civil Registry Office](z_subcore_offices/subcore_07.services_refuge_and_civil_registry.md#public-refuge-and-civil-registry-office)): evaluates inbound refuge claims under non-refoulement, prevents statelessness with interim continuity credentials, and keeps the neutral civil and sentient registry. *Works with:* Consular and Treaty, Support and Care, Housing, Health, Electoral, Information, Data Protection.
-  - **Public Remedy and Restoration Office** ([Public Remedy and Restoration Office](z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office)): tracks ordered remedies and restitution through to delivery, and runs reassessment intake and staged re-entry. *Works with:* Safety, Audit, Advocate, Exceptional Powers Review, Labor, and the forums whose orders it tracks.
+  - **Public Remedy and Restoration Office** ([Public Remedy and Restoration Office](z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office)): tracks ordered remedies and restitution through to delivery, and runs reassessment intake and staged re-entry. *Works with:* Safety, Audit, Advocate, Exceptional Powers Review, Labor, Internal Intelligence, and the forums whose orders it tracks.
 
 <a id="8310-technical"></a>
 ##### 8.3.10 Technical
@@ -410,7 +413,7 @@ The offices in this category are:
 The offices in this category are:
 
 - **Public Research Evaluation Office** ([Public Research Evaluation Office](z_subcore_offices/subcore_07.technical_research_evaluation.md#public-research-evaluation-office)): rates the research claims that public decisions rely on, commissions replications, and keeps the public registry of replications and corrections. *Works with:* Policy, Stewardship, Information, Risk, Safety, Creation and Invention, Ecology, Standards, Education, Health.
-- **Public Risk Office** ([Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office)): watches material risks to others in every field, monitors environmental stress as a primary responsibility, keeps the Public Risk Register, and warns early. *Works with:* Stewardship, Information, Safety, Inspection, Policy, Research Evaluation, Compensation, Standards, Root-Cause Evaluation, Ecology, Health, Monetary, Data Protection, Emergency Management, Financial Supervision, Intelligence, Market Integrity, Registry and Licensing.
+- **Public Risk Office** ([Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office)): watches material risks to others in every field, monitors environmental stress as a primary responsibility, keeps the Public Risk Register, and warns early. *Works with:* Stewardship, Information, Safety, Inspection, Policy, Research Evaluation, Compensation, Standards, Root-Cause Evaluation, Ecology, Health, Monetary, Data Protection, Emergency Management, Financial Supervision, External Intelligence, Market Integrity, Registry and Licensing.
 - **Public Root-Cause Evaluation Office** ([Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office)): assigns independent leads for root-cause analyses and keeps the public register of lessons across institutions. *Works with:* Risk, Safety, Advocate, Data Protection, Emergency Management, Exceptional Powers Review, Financial Supervision, and any institution whose failure it analyzes.
 - **Public Standards Office** ([Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#public-standards-office)): publishes free, open, vendor-neutral technical standards, reference designs, and verification registries. *Works with:* Risk, Safety, Inspection, Research Evaluation, Infrastructure, Ecology, Contracting, Education, Housing, Monetary, Archives, Data Protection, Financial Supervision, Health, Market Integrity, Registry and Licensing, Essentials Supply.
 
