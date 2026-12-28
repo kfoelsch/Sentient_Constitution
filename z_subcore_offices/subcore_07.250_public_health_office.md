@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Y**. It was added on 2026-12-21.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Health Office*); [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Health Office*); [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*).
 > **Read with:** [Article VII-C](../core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) and [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies).
 > **Downstream:** adopted implementation text that sets the essential medicines list, the pricing method, the allocation rules, and the reporting formats; institutional local duties sit in [CI-4.235](../z_corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*).
 
@@ -23,7 +23,7 @@ Subcore 7-Y is the constitutional owner of **population health monitoring and ea
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
 
 </details>
@@ -199,7 +199,7 @@ The office warns on these terms:
   - **Access and supply:** a group or place losing access to care or medicines or falling behind in health, or a shortage, now or coming, of an essential medicine or countermeasure;
 - **How a warning goes out:**
   - **As soon as it is seen:** it publishes a warning as soon as its charts show a real change rather than chance variation, with its evidence, its confidence, and what it does not yet know;
-  - **Automatic:** the warning goes out by itself when a chart meets its published warning rule, and no one has to approve it first. Staff check it afterward and correct any error openly under [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections); and
+  - **Automatic:** the warning goes out by itself when a chart meets its published warning rule, and no one has to approve it first. Staff check it afterward and correct any error openly under [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections); and
   - **To everyone at once:** the public, the assembly, the executive, providers, and the Public Risk Office all receive it at the same moment; where a warning concerns contaminated food, drinking water, or an unsafe consumer health product, it routes automatically to the [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office) for immediate facility inspection and recall verification; and
 - **Nothing hidden:**
   - **Open by default:** each warning and its evidence are **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications);
@@ -287,7 +287,7 @@ Certifying a crossing also releases the money to respond, so that no measure wai
 
 - **Unlocked at once:** an automatic health emergency unlocks the tier's emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding). It pays for the scheduled measures, the support that comes with them, medical supplies, and free testing and treatment;
 - **Costed in advance:** the preventive measures schedule publishes what each measure and its support would cost, so that the reserve can be sized to pay for them;
-- **The office's own work:** where the emergency pushes the office past its capacity threshold, its own reserve pays for its surge under [Chapter Seven §5.3 Paying for a Surge](../core_07.000_independent_bodies.md#53-paying-for-a-surge); and
+- **The office's own work:** where the emergency pushes the office past its capacity threshold, its own reserve pays for its surge under [Chapter Seven §6.3 Paying for a Surge](../core_07.000_independent_bodies.md#63-paying-for-a-surge); and
 - **Cost never delays a finding:** the office never delays or withholds a certification because of what the response will cost.
 
 <a id="56-advice-during-an-emergency"></a>
@@ -610,7 +610,7 @@ The teaching helps and never harms, judges, or silences anyone:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
 
 </details>
@@ -656,7 +656,7 @@ It supplies and shares with these:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Read with: [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
 
 </details>
 
@@ -666,7 +666,7 @@ It supplies and shares with these:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -716,7 +716,7 @@ For its services:
 <a id="122-capacity"></a>
 #### 12.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="123-security-incidents"></a>
 #### 12.3 Security Incidents

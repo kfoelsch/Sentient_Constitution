@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-V**. It was added on 2026-12-21.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Education Office*); [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Education Office*); [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
 > **Read with:** [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*) and [Subcore 11-A §4 Competency Bars and Clearances in Detail](../subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail).
 > **Downstream:** adopted implementation text that sets the learning frameworks, the test catalog, the testing sites and windows, and the format of each record of competencies.
 
@@ -23,7 +23,7 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*).
 
 </details>
@@ -252,7 +252,7 @@ The office keeps each learner's record on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
 
 </details>
@@ -290,7 +290,7 @@ For outcome data, long-term skills, public training, and shared testing, the off
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Read with: [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
 
 </details>
 
@@ -300,7 +300,7 @@ For outcome data, long-term skills, public training, and shared testing, the off
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -343,7 +343,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

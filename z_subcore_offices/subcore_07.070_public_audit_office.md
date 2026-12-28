@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-G**. It was added on 2026-12-06.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Audit Office*); [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Audit Office*); [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 > **Read with:** [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
 > **Downstream:** adopted implementation text that sets the audit methods, the list of verified figures for each body, and the publication calendar.
 
@@ -21,7 +21,7 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -130,7 +130,7 @@ The office that verifies figures must have no stake in what they show. The Publi
 The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
 - **Competency gate:** this competency gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
-- **No trading in what it audits:** the office sees results before the public does, so all of [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies to it. That section bars holdings only for decision-makers and senior staff. Here the bar is wider:
+- **No trading in what it audits:** the office sees results before the public does, so all of [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) applies to it. That section bars holdings only for decision-makers and senior staff. Here the bar is wider:
   - **The bar:**
     - **Who:** every decision-maker, staff member, and contractor of the office, whatever their role.
     - **What:** they may not hold or trade shares, debt, or any other financial interest in a System or Institution whose audit information reaches the office, in its operator or owner, or in anything whose value is tied to theirs. That includes bets for or against them.
@@ -139,7 +139,7 @@ The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What
   - **Around the bar:**
     - **Broad funds:** broad funds cleared in advance, as that section describes, stay allowed.
     - **Disclosed and audited:** they disclose their holdings and trades to the auditor that §9 (*Records, Audit, and Challenge*) names, before access and as they change. A suspected violation goes to an **Integrity** forum.
-- **Proportion:** it obtains only the information its verification needs, and keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy).
+- **Proportion:** it obtains only the information its verification needs, and keeps identifiable data under [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy).
 - **No reward from findings:** no decision-maker or staff member is paid or ranked by the number of misstatements found or referrals made.
 
 **Named parties:** every public body, Operating Party, System, and Institution whose figures or accounts the office verifies or audits, and their owners, contractors, or trade associations.
@@ -150,7 +150,7 @@ The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (16.000 §7).
 
 </details>
@@ -173,7 +173,7 @@ The office verifies figures across capacity, funding and deadlines, public pay, 
 
 The office verifies operational capacity figures and emergency reserve balances:
 
-- **Capacity and backlog figures** that skip a backup, or start, grade, or end a capacity emergency or Independent Body surge, under [Chapter Seven §5 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) and [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
+- **Capacity and backlog figures** that skip a backup, or start, grade, or end a capacity emergency or Independent Body surge, under [Chapter Seven §6 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#6-emergency-capacity-and-surge) and [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
     - **Its own figures:** where the Public Audit Office itself is surging, an independent backup auditor verifies its figures;
 - **Emergency capacity reserves:** their balances, draws, and restoration across all Independent Bodies and forums;
 - **Emergency response reserves:** each tier's target, balance, draws, and restoration under [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding);
@@ -212,7 +212,7 @@ Implementation text may add figures to the list. It may not remove one.
 
 *In plain terms: audit results go to the office by themselves, straight from the source, so no one can hold back or polish bad news.*
 
-The operator of each System of Class A, B, or C, and each Institution of Class A, B, or C, keeps an automatic feed to the office under [Chapter Seven §6.2.1 Feeds, Requests, and Response Times](../core_07.000_independent_bodies.md#621-feeds-requests-and-response-times):
+The operator of each System of Class A, B, or C, and each Institution of Class A, B, or C, keeps an automatic feed to the office under [Chapter Seven §7.2.1 Feeds, Requests, and Response Times](../core_07.000_independent_bodies.md#721-feeds-requests-and-response-times):
 
 - **What flows:**
   - **From monitoring:** the results, signals, and gaps of passive auditing, internal and external, as they arise.
@@ -233,7 +233,7 @@ The operator of each System of Class A, B, or C, and each Institution of Class A
 The office verifies as follows:
 
 - **Before it counts:** a figure listed in §4.1 (*Figures It Verifies*) takes effect only once the office has verified it. Until then it is read as [§6 Figures It Cannot Verify](#6-figures-it-cannot-verify) provides.
-- **Access:** it may obtain the documents and data its verification needs under [Chapter Seven §6.2 Access to Information](../core_07.000_independent_bodies.md#62-access-to-information).
+- **Access:** it may obtain the documents and data its verification needs under [Chapter Seven §7.2 Access to Information](../core_07.000_independent_bodies.md#72-access-to-information).
 - **In time:** it checks a figure that triggers a consequence within the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and other figures on a published calendar.
 - **How sure:** each verified figure states its method and how sure the office is, on the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
 
@@ -265,7 +265,7 @@ Where this Constitution or adopted implementation requires an independent audit 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (2.040 §15.7).
 
 </details>
@@ -286,7 +286,7 @@ Where the office cannot verify a figure, because records are missing, refused, o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 
 </details>
@@ -307,7 +307,7 @@ The office publishes and refers as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
 
 </details>
@@ -342,7 +342,7 @@ The office works with the other bodies as follows:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -386,7 +386,7 @@ The office watches at least these processes:
 <a id="102-capacity"></a>
 #### 10.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="103-security-incidents"></a>
 #### 10.3 Security Incidents

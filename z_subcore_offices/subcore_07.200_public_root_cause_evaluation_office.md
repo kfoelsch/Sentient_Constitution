@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-T**. It was added on 2026-12-18.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 > **Read with:** [Article XXI](../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §9 No Self-Investigation](../subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
 > **Downstream:** adopted implementation text that sets the roster's competency gate, the published rates, and the request forms.
 
@@ -23,7 +23,7 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 2-B — Root-Cause Analysis and Corrective Action](../subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action).
 
 </details>
@@ -59,7 +59,7 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 - **Order or sanction:** order any correction, or impose any penalty, lock, or restriction. A recommendation binds no one:
   - **Who orders corrections:** those with authority under Subcore 2-B §8 (*Corrective and Preventive Action*), and forums, which may act on the evidence the office publishes; and
   - **An auditor's verdict:** it has only the effect that Subcore 2-B §8 (*Corrective and Preventive Action*) gives it, and may be challenged there;
-- **Compel beyond access:** use any power to compel other than the access to information that [Chapter Seven §6.2 Access to Information](../core_07.000_independent_bodies.md#62-access-to-information) gives an Independent Body; or
+- **Compel beyond access:** use any power to compel other than the access to information that [Chapter Seven §7.2 Access to Information](../core_07.000_independent_bodies.md#72-access-to-information) gives an Independent Body; or
 - **Turn accounts against those who give them:** let an account given to it in good faith be used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, under [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -138,7 +138,7 @@ These rules are special to this office:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
-- Read with: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*Appointment by sortition*).
+- Read with: [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition) (7.000 §4).
 
 </details>
 
@@ -238,7 +238,7 @@ The office shares what analyses find on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
 
 </details>
@@ -273,7 +273,7 @@ The office works with other bodies as follows:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -311,7 +311,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

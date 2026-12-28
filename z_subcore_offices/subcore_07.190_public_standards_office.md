@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-S**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Standards Office*); [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Standards Office*); [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
 > **Read with:** [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Article II](../core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office), and [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
 > **Downstream:** adopted implementation text that sets division panel sizes, equivalency test procedures, open reference-design libraries, and registry formats.
 
@@ -21,7 +21,7 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*); [Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2).
 
 </details>
@@ -121,7 +121,7 @@ When a building agency writes its own engineering standards, it faces pressure t
 The Public Standards Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
 - **Competency gate:** the office-wide gate covers open technical standard-setting, performance-based testing, anti-capture governance, and equivalency review, while each specialist division panel adds the domain-specific engineering, scientific, medical, or ecological competencies of that division.
-- **Seats and terms:** each technical division under §5 (*Nine Core Technical Divisions*) and §6 (*Extensible Technical Divisions*) is governed by its own competency-gated specialist panel drawn by lot under *Appointment by sortition* in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent), with conflict screening barring any [material stake](../core_00.000_preamble.md#material-stake) in industries governed by that division's standards.
+- **Seats and terms:** each technical division under §5 (*Nine Core Technical Divisions*) and §6 (*Extensible Technical Divisions*) is governed by its own competency-gated specialist panel drawn by lot under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition), with conflict screening barring any [material stake](../core_00.000_preamble.md#material-stake) in industries governed by that division's standards.
 - **Named parties:** every maker, supplier, vendor, and trade association whose products the office's standards touch, such as pharmaceutical companies, chemical makers, construction suppliers, and technology vendors. *No stake* also binds every division panel member.
 - **No user fees:** no division may accept user fees, review fees, or sponsorship from a named party.
 
@@ -131,7 +131,7 @@ The Public Standards Office is an Independent Body and meets [Chapter Seven §3 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*); [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide) (17.000 §3).
 
 </details>
@@ -166,7 +166,7 @@ Every division handles proprietary checks, adoption, and updates on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*); [Article II](../core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*).
 
 </details>
@@ -220,7 +220,7 @@ These three divisions set open technical baselines for biological safety, medica
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide) (17.000 §3).
 
 </details>
@@ -237,7 +237,7 @@ An adopter's assembly (or the office on a published risk-backed proposal approve
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office); [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 
 </details>
@@ -282,7 +282,7 @@ For hazards and the evidence behind them, the office works with these bodies:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -325,7 +325,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

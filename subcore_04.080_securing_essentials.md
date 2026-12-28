@@ -99,7 +99,7 @@ Without shared rules, a governing authority may do too little and leave sentient
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); [Article IV-A](core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*).
-- Read with: [Chapter Seven §7.3 The Offices](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Read with: [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
 
@@ -283,8 +283,8 @@ The list invites, and never compels:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
-- Read with: [Chapter Seven §6 Information, Openness, and Accountability](core_07.000_independent_bodies.md#6-information-openness-and-accountability) (7.000 §6).
+- Upstream: [Chapter Seven §7.4 Audit and Challenge](core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
+- Read with: [Chapter Seven §7 Information, Openness, and Accountability](core_07.000_independent_bodies.md#7-information-openness-and-accountability) (7.000 §7).
 
 </details>
 

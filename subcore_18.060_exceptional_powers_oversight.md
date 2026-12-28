@@ -170,7 +170,7 @@ No member of a covered body may carry out an order that breaks the Articles on f
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVII-F](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) (*Covert-Power Accountability and Remedy*).
-- Read with: [Chapter Seven §6.5 Open Decisions](core_07.000_independent_bodies.md#65-open-decisions) (7.000 §6.5).
+- Read with: [Chapter Seven §7.5 Open Decisions](core_07.000_independent_bodies.md#75-open-decisions) (7.000 §7.5).
 
 </details>
 
@@ -280,7 +280,7 @@ The review office holds investigative powers of its own, and is checked as follo
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*).
-- Read with: [Chapter Seven §6.5 Open Decisions](core_07.000_independent_bodies.md#65-open-decisions) (7.000 §6.5).
+- Read with: [Chapter Seven §7.5 Open Decisions](core_07.000_independent_bodies.md#75-open-decisions) (7.000 §7.5).
 
 </details>
 

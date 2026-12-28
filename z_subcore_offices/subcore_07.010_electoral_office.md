@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
 > **Downstream:** [Subcore 19-B §3 Disclosure Register and Protected-Identity Route](../subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 19-D §6 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
 
 </details>
@@ -24,7 +24,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 19-C Voting Entitlement](../subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement).
 
 </details>
@@ -145,7 +145,7 @@ These rules cover who may sit, and whom they must stay independent of:
 These rules are special to this office:
 
 - **Funding through an election:** its floor covers a full electoral cycle and may not be cut between the call of a vote and the certification of its result.
-- **Access to information:** under *Access to information* in [Chapter Seven §6.2 Access to Information](../core_07.000_independent_bodies.md#62-access-to-information), the office may obtain the registry entries it needs to keep the roll from any public body that registers:
+- **Access to information:** under *Access to information* in [Chapter Seven §7.2 Access to Information](../core_07.000_independent_bodies.md#72-access-to-information), the office may obtain the registry entries it needs to keep the roll from any public body that registers:
   - births, creations, arrivals, and departures;
   - branches, merges, and deaths; and
   - sentience-status decisions and standing locks.
@@ -341,7 +341,7 @@ The office runs every public draw that fills a seat, as the eight subsections be
 The three-round blind draw fills every seat that this Constitution fills by lot, under the published rules of [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules):
 
 - **Assemblies:** the seats of upper assemblies drawn from the elected members of smaller ones, under [Subcore 19-D §6 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool);
-- **Independent Bodies:** the decision seats of every Independent Body, including the forum families, under [Chapter Seven §3.3 Appointment by Sortition](../core_07.000_independent_bodies.md#33-appointment-by-sortition); and
+- **Independent Bodies:** the decision seats of every Independent Body, including the forum families, under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition); and
 - **Other seats:** any other seat filled by lot, even where a designating text names another body to run the draw.
 
 A draw that does not fill a seat, such as one that picks a sample for audit or assigns one matter, follows the rules of the text that calls for it.
@@ -487,7 +487,7 @@ Each body keeps its own competency gate and conflict screen. The office does not
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -543,7 +543,7 @@ The office watches at least these processes:
 
 A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](../subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](../subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why sentients in some places or groups vote less, and which ballot designs lead to the fewest mistakes.
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="112-security-incidents-that-could-compromise-the-vote"></a>
 #### 11.2 Security Incidents That Could Compromise the Vote

@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-U**. It was added on 2026-12-20.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Reserve Office*); [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Reserve Office*); [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding).
 > **Read with:** [Subcore 7-H §6 Protected Commitments Paid First](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first) and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 > **Downstream:** adopted implementation text that sets the investment policy, the release forms, and the payment dates.
 
@@ -23,8 +23,8 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
-- Read with: [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding) (7.000 §4).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Read with: [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding) (7.000 §5).
 
 </details>
 
@@ -32,11 +32,11 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
 
 *In plain terms: every Independent Body keeps a reserve so that a fiscal failure by whoever pays it cannot starve it. One office holds all of them together, invests them as one safe pool, keeps a separate account for each body, and pays each body its own money when the rules say it may draw. It never decides whether a body deserves its money.*
 
-**Purpose:** The Public Reserve Office holds the reserve of every Independent Body under [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding), so that those reserves are kept safe at the lower cost and greater skill that one pooled holder brings, and stay out of reach of whoever pays the bodies.
+**Purpose:** The Public Reserve Office holds the reserve of every Independent Body under [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding), so that those reserves are kept safe at the lower cost and greater skill that one pooled holder brings, and stay out of reach of whoever pays the bodies.
 
 **Role:** Where it sits:
 
-- **The rules on reserves:** Chapter Seven §4 (*Protected Funding*) sets how large each reserve is, how it is built up, and what it may be drawn for. This office holds the money under those rules and does not change them.
+- **The rules on reserves:** Chapter Seven §5 (*Protected Funding*) sets how large each reserve is, how it is built up, and what it may be drawn for. This office holds the money under those rules and does not change them.
 - **The payer:** the governing authority, through [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), pays each scheduled contribution to this office. A self-funded body pays its own contributions to this office.
 - **The verifier:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's balances, contributions, returns, and releases.
 
@@ -66,7 +66,7 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
   - **Give orders:** order any body or payer to do anything. A missed contribution goes to the escalation of Chapter Two §15.7 (*Missed Windows Escalate*), not to the office; or
 - **Use the money as leverage:**
   - **Steer:** use a release, a delay, or its view of a body's work to reward, penalize, or steer a body, or hint that it might; or
-  - **Hold back or divert:** withhold or delay a release the rules allow, or use reserve funds for any other purpose. Either is interference under *Pattern evidence* in [Chapter Seven §3.2 Independence from Control](../core_07.000_independent_bodies.md#32-independence-from-control).
+  - **Hold back or divert:** withhold or delay a release the rules allow, or use reserve funds for any other purpose. Either is interference under *Pattern evidence* in [Chapter Seven §3.3 Independence from Control](../core_07.000_independent_bodies.md#33-independence-from-control).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -84,7 +84,7 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.2 Independence from Control](../core_07.000_independent_bodies.md#32-independence-from-control) (7.000 §3.2).
+- Upstream: [Chapter Seven §3.3 Independence from Control](../core_07.000_independent_bodies.md#33-independence-from-control) (7.000 §3.3).
 - Read with: [Article XVI-C](../core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*).
 
 </details>
@@ -144,8 +144,8 @@ These rules are special to this office:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4.2 The Reserve](../core_07.000_independent_bodies.md#42-the-reserve) (7.000 §4.2).
-- Read with: [Chapter Seven §5.3 Paying for a Surge](../core_07.000_independent_bodies.md#53-paying-for-a-surge) (7.000 §5.3).
+- Upstream: [Chapter Seven §5.2 The Reserve](../core_07.000_independent_bodies.md#52-the-reserve) (7.000 §5.2).
+- Read with: [Chapter Seven §6.3 Paying for a Surge](../core_07.000_independent_bodies.md#63-paying-for-a-surge) (7.000 §6.3).
 
 </details>
 
@@ -187,7 +187,7 @@ The pool is invested for safety, not for gain:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4.2 The Reserve](../core_07.000_independent_bodies.md#42-the-reserve) (7.000 §4.2).
+- Upstream: [Chapter Seven §5.2 The Reserve](../core_07.000_independent_bodies.md#52-the-reserve) (7.000 §5.2).
 - Read with: [Subcore 7-H §6 Protected Commitments Paid First](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first).
 
 </details>
@@ -224,8 +224,8 @@ The office watches whether each tier could pay for an emergency today, on these 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §4.3 Shortfalls](../core_07.000_independent_bodies.md#43-shortfalls) (7.000 §4.3).
-- Read with: [Chapter Seven §5 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) (7.000 §5).
+- Upstream: [Chapter Seven §5.3 Shortfalls](../core_07.000_independent_bodies.md#53-shortfalls) (7.000 §5.3).
+- Read with: [Chapter Seven §6 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#6-emergency-capacity-and-surge) (7.000 §6).
 
 </details>
 
@@ -241,7 +241,7 @@ The office releases reserve funds under the two subsections below.
 The office verifies eligibility and pays on time:
 
 - **What it checks:** on a body's request, the office checks only that:
-  - the draw is of a kind that Chapter Seven §4 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the body's published surge figures or program costs for a draw that leaves the reserve at or above its minimum; and
+  - the draw is of a kind that Chapter Seven §5 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the body's published surge figures or program costs for a draw that leaves the reserve at or above its minimum; and
   - the account holds enough.
 - **Emergency response reserves:** on a tier's request, the office checks only that a declaration is in force, that the draw is of a kind [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding) allows, and that the account holds enough. It pays on the day it is asked, and does not hold the payment back while the Public Audit Office verifies it.
 - **Stabilization reserves:** on a tier's request, the office checks only that the certified setting of the gauge the reserve follows allows a draw, that the draw is within the limits of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve), and that the account holds enough.
@@ -253,7 +253,7 @@ The office verifies eligibility and pays on time:
 Releases stay unconditional, with clear recovery and wind-down rules:
 
 - **No conditions:** it may not refuse, delay, reduce, or attach any condition to a release that meets these terms, and may not ask about or weigh the body's decisions or work.
-- **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the body restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Chapter Seven §5.2 Starting and Ending a Surge](../core_07.000_independent_bodies.md#52-starting-and-ending-a-surge).
+- **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the body restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Chapter Seven §6.2 Starting and Ending a Surge](../core_07.000_independent_bodies.md#62-starting-and-ending-a-surge).
 - **When a body ends:** where a body is dissolved or merged, its accounts pass to the body that takes over its duties, or, where none does, return to whoever paid them, by a rule published in advance.
 
 <a id="7-working-with-other-bodies"></a>
@@ -262,7 +262,7 @@ Releases stay unconditional, with clear recovery and wind-down rules:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
 
 </details>
@@ -285,7 +285,7 @@ The office works with other bodies as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Read with: [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
 
 </details>
 
@@ -295,7 +295,7 @@ The office works with other bodies as follows:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -339,7 +339,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

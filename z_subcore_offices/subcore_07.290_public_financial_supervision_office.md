@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-AC**, which follows Subcore 7-AB. It was added on 2026-12-26.
 >
-> **Upstream:** [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Public Financial Supervision Office*); [Chapter Seven §2 Why Independent Bodies Exist](../core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2).
+> **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Financial Supervision Office*); [Chapter Seven §2 Why Independent Bodies Exist](../core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2).
 > **Read with:** [Subcore 7-AB Public Monetary Office](subcore_07.280_public_monetary_office.md#subcore-7-ab-public-monetary-office), [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), and [Subcore 9-A Institution Class and Evaluation Items](../subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items).
 > **Downstream:** adopted implementation text that sets capital and liquidity ratios, stress-test scenarios, small-depositor protection limits, resolution-plan standards, and examination cycles.
 
@@ -23,7 +23,7 @@ Subcore 7-AC is the constitutional owner of **prudential financial supervision**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 - Read with: [Chapter Seven §2 Why Independent Bodies Exist](../core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -112,8 +112,8 @@ Financial intermediaries hold the savings and payment flows that everyday life d
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) (7.000 §6.6).
-- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) (7.000 §7.6).
+- Read with: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
 
 </details>
 
@@ -125,8 +125,8 @@ The Public Financial Supervision Office is an Independent Body and meets [Chapte
 
 - **Competency gate:** the competency gate covers bank and insurance accounting, prudential risk modeling, liquidity and capital adequacy, insolvency and resolution law, and financial-system cybersecurity.
 - **Named parties:** banks, credit unions, insurers, clearing houses, payment intermediaries, credit-rating agencies, investment funds, and their trade associations or parent holding entities.
-- **Market-moving information:** [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies in full to every decision-maker, examiner, and contractor, including the bar on holding or trading individual financial-sector securities.
-- **Examiner rotation and no industry fees:** examination teams rotate across supervised institutions on a published rotation interval so no examiner stays assigned to the same firm indefinitely; the office is funded through the protected floor of [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding) and never by supervisory fees paid directly by the firms it examines.
+- **Market-moving information:** [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) applies in full to every decision-maker, examiner, and contractor, including the bar on holding or trading individual financial-sector securities.
+- **Examiner rotation and no industry fees:** examination teams rotate across supervised institutions on a published rotation interval so no examiner stays assigned to the same firm indefinitely; the office is funded through the protected floor of [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding) and never by supervisory fees paid directly by the firms it examines.
 
 <a id="4-prudential-examination-and-stress-testing"></a>
 ### 4. Prudential Examination and Stress Testing
@@ -148,7 +148,7 @@ The Public Financial Supervision Office is an Independent Body and meets [Chapte
 
 The office examines every regulated financial institution on a risk-weighted and random-draw schedule:
 
-- **Direct access to books:** under [Chapter Seven §6.2 Access to Information](../core_07.000_independent_bodies.md#62-access-to-information), regulated institutions maintain automated prudential data feeds and submit to unannounced on-site examinations of asset valuations, off-balance-sheet exposures, and liquidity buffers.
+- **Direct access to books:** under [Chapter Seven §7.2 Access to Information](../core_07.000_independent_bodies.md#72-access-to-information), regulated institutions maintain automated prudential data feeds and submit to unannounced on-site examinations of asset valuations, off-balance-sheet exposures, and liquidity buffers.
 - **Simple, hard floors:** supervision verifies both risk-weighted buffers and simple, non-manipulable leverage and liquidity floors enacted in statute, so complex internal models cannot mask thin capital.
 - **Early corrective steps:** when an institution falls below a published buffer threshold, automatic, rule-based corrective steps apply — starting with restrictions on dividends, bonuses, and asset growth — before insolvency is reached.
 
@@ -210,7 +210,7 @@ No financial institution may rely on public bailouts:
 The office requires clear disclosure from every institution it supervises:
 
 - **Plain-language terms:** regulated institutions publish standardized, plain-language summaries of fees, interest rates, coverage exclusions, and insolvency risk before a sentient signs or deposits funds.
-- **Systemic concentration reporting:** the office publishes aggregate data on sector leverage, interconnected exposures, and off-balance-sheet liabilities, stripping personal data under [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy).
+- **Systemic concentration reporting:** the office publishes aggregate data on sector leverage, interconnected exposures, and off-balance-sheet liabilities, stripping personal data under [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy).
 
 <a id="7-working-with-the-other-offices"></a>
 ### 7. Working with the Other Offices
@@ -218,8 +218,8 @@ The office requires clear disclosure from every institution it supervises:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
-- Read with: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
+- Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
 
@@ -252,7 +252,7 @@ These offices supply open statistics, technical standards, or independent post-f
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3); [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Upstream: [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) (7.000 §7.3); [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -263,14 +263,14 @@ These offices supply open statistics, technical standards, or independent post-f
 
 These apply in full:
 
-- [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections), including its *Track record*;
-- [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) and [Chapter Seven §6.5 Open Decisions](../core_07.000_independent_bodies.md#65-open-decisions);
+- [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections), including its *Track record*;
+- [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) and [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions);
 - [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
-- **Public trail:** examination schedules and methods, stress-test scenarios and results, early-corrective triggers, resolution orders, and post-failure root-cause reports. Confidential institution-specific security weaknesses wait only under the security exception of [Chapter Seven §6.5 Open Decisions](../core_07.000_independent_bodies.md#65-open-decisions).
+- **Public trail:** examination schedules and methods, stress-test scenarios and results, early-corrective triggers, resolution orders, and post-failure root-cause reports. Confidential institution-specific security weaknesses wait only under the security exception of [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions).
 - **Yearly report:** institutions examined, buffer violations detected, stress-test pass and fail rates, resolutions completed, depositor-payout timelines, and supervisory misses identified in post-mortems.
 - **Challenge:** any supervised institution, depositor, or affected sentient may challenge an examination order, capital directive, solvency assessment, or resolution act before an Integrity Forum or Technical Forum Domain.
 
@@ -303,7 +303,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

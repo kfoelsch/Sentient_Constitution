@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-AD**, which follows Subcore 7-AC. It was added on 2026-12-26.
 >
-> **Upstream:** [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Public Market Integrity Office*); [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
+> **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Market Integrity Office*); [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
 > **Read with:** [Article II](../core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Article XXII-A](../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*), and [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
 > **Downstream:** adopted implementation text that sets concentration-threshold triggers, merger-notification thresholds, repairability and anti-lock-in test procedures, and investigation timelines.
 
@@ -23,7 +23,7 @@ Subcore 7-AD is the constitutional owner of **market-concentration monitoring**,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 - Read with: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Article XVIII-B](../core_04.030_rights_part_d.md#article-xviii-b-distributed-oversight-and-anti-monopoly-review) (*Distributed Oversight and Anti-Monopoly Review*).
 
 </details>
@@ -113,8 +113,8 @@ Market concentration and lock-in erode freedom of choice and inflate waste. Plac
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) (7.000 §6.6).
-- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) (7.000 §7.6).
+- Read with: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
 
 </details>
 
@@ -126,7 +126,7 @@ The Public Market Integrity Office is an Independent Body and meets [Chapter Sev
 
 - **Competency gate:** the competency gate covers industrial organization and competition economics, product lifecycle and repair engineering, digital interoperability, forensic accounting, and consumer-protection law.
 - **Named parties:** dominant market operators, platform intermediaries, merging enterprises, trade associations, and manufacturers or operators subject to an active market study or investigation.
-- **Market-moving information:** [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies in full to merger reviews and investigations, including the bar on holding or trading individual securities of affected enterprises.
+- **Market-moving information:** [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) applies in full to merger reviews and investigations, including the bar on holding or trading individual securities of affected enterprises.
 - **No outcome quota:** no decision-maker or investigator is paid or ranked by the number of mergers challenged, investigations opened, or referrals filed.
 
 <a id="4-market-concentration-and-merger-review"></a>
@@ -221,8 +221,8 @@ The office maintains an open public complaint intake and investigates market mis
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
-- Read with: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
+- Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
 
@@ -255,7 +255,7 @@ These offices supply economic baselines, watch systemic dependency, or supervise
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3); [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Upstream: [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) (7.000 §7.3); [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -266,8 +266,8 @@ These offices supply economic baselines, watch systemic dependency, or supervise
 
 These apply in full:
 
-- [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections), including its *Track record*;
-- [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) and [Chapter Seven §6.5 Open Decisions](../core_07.000_independent_bodies.md#65-open-decisions);
+- [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections), including its *Track record*;
+- [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) and [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions);
 - [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -306,7 +306,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

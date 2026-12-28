@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-Q**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Ecology Office*); [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Ecology Office*); [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
 > **Read with:** [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Chapter Sixteen §3.4 Environment Forums](../core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), and [Subcore 17-A §4.3 Taxes on Harm](../subcore_17.010_taxation.md#43-taxes-on-harm).
 > **Downstream:** adopted implementation text that sets ecological monitoring protocols, restoration-shelf readiness checklists, the countercyclical throttle curve, harm-tax reserve shares, and local consultation rules.
 
@@ -21,7 +21,7 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*); [Subcore 17-A §4.3 Taxes on Harm](../subcore_17.010_taxation.md#43-taxes-on-harm).
 
 </details>
@@ -151,7 +151,7 @@ The office prepares ecological evidence and restoration work across all phases o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-P §5 Countercyclical Spending Throttle and Reserve](subcore_07.160_public_infrastructure_office.md#5-countercyclical-spending-throttle-and-reserve); [Subcore 17-A §4.3 Taxes on Harm](../subcore_17.010_taxation.md#43-taxes-on-harm).
 
 </details>
@@ -187,7 +187,7 @@ Beyond that steady ecological baseline, how fast the office launches large-scale
 <a id="53-countercyclical-ecology-reserve-and-harm-tax-link"></a>
 #### 5.3 Countercyclical Ecology Reserve and Harm-Tax Link
 
-The office holds a dedicated **Countercyclical Ecology Reserve**, kept separate from its running costs and protected under [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding):
+The office holds a dedicated **Countercyclical Ecology Reserve**, kept separate from its running costs and protected under [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding):
 
 - **Pro-cyclical harm-tax feed:** assemblies fund the office through a published baseline formula plus a dedicated share of revenue from ecological harm taxes enacted under [Subcore 17-A §4.3 Taxes on Harm](../subcore_17.010_taxation.md#43-taxes-on-harm) (after the low-income offset required by that subsection). Because harm-tax receipts naturally rise during booms, booms automatically fill the reserve.
 - **Unraidable in booms:** unspent inflows accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept into general spending.
@@ -222,7 +222,7 @@ Every restoration project meets three substantive integrity floors:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here); [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 
 </details>
@@ -267,7 +267,7 @@ These bodies set its measuring standards, check its results, and route its funds
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -309,7 +309,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

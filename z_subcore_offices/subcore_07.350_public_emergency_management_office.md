@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-AI**, which follows Subcore 7-AH. It was added on 2026-12-26.
 >
-> **Upstream:** [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Public Emergency Management Office*); [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
+> **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Emergency Management Office*); [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
 > **Read with:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), and [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 > **Downstream:** adopted implementation text that sets disaster-readiness drill schedules, shelter and supply-stockpile minimums, alert-routing standards, and after-action review intervals.
 
@@ -23,7 +23,7 @@ Subcore 7-AI is the constitutional owner of **civil disaster preparedness**, **m
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 - Read with: [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 
 </details>
@@ -109,7 +109,7 @@ Civil disasters test every public institution at once. Placing disaster prepared
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+- Read with: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
 
 </details>
 
@@ -170,7 +170,7 @@ The office maintains physical disaster-relief capacity:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+- Upstream: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
 - Read with: [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office).
 
 </details>
@@ -190,8 +190,8 @@ During an acute civil disaster, the office operates the shared civilian situatio
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
-- Read with: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
+- Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
 
@@ -224,7 +224,7 @@ These offices deliver direct human services, surge staffing, or post-disaster an
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3); [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Upstream: [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) (7.000 §7.3); [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -235,14 +235,14 @@ These offices deliver direct human services, surge staffing, or post-disaster an
 
 These apply in full:
 
-- [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections), including its *Track record*;
-- [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) and [Chapter Seven §6.5 Open Decisions](../core_07.000_independent_bodies.md#65-open-decisions);
+- [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections), including its *Track record*;
+- [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) and [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions);
 - [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
-- **Public trail:** regional disaster plans, drill evaluations, stockpile inventory audits, alert logs, and post-disaster after-action reports. Sensitive physical-security details of critical reserve depots wait only under the security exception of [Chapter Seven §6.5 Open Decisions](../core_07.000_independent_bodies.md#65-open-decisions).
+- **Public trail:** regional disaster plans, drill evaluations, stockpile inventory audits, alert logs, and post-disaster after-action reports. Sensitive physical-security details of critical reserve depots wait only under the security exception of [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions).
 - **Yearly report:** readiness-drill completion and gaps fixed, stockpile freshness and coverage, disaster activations and response times, shelter accessibility audits, and emergency procurement performance.
 - **Challenge:** any sentient or community denied equal access to emergency alerts, shelters, or disaster relief may challenge the act before a Sentient Forum or Integrity Forum.
 
@@ -275,7 +275,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

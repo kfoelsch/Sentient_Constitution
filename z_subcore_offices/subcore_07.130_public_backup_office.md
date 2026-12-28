@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-M**. It was added on 2026-12-12.
 >
-> **Upstream:** [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (*Public Backup Office*); [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
+> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Backup Office*); [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
 > **Read with:** [Subcore 19-G Public Function Handover](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover), [Chapter Two §15.8 Emergency Reserve Roster](../core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
 > **Downstream:** adopted implementation text that sets the reserve corps size, the training curricula, the lending forms, and the cost schedules.
 
@@ -21,7 +21,7 @@ Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-tr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 19-G Public Function Handover](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover).
 
 </details>
@@ -140,8 +140,8 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 The corps supports public institutions in four ways:
 
 - **Lending staff:** the office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed, and to an institution that is over capacity or in handover, to work inside that institution under its rules.
-- **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its reserve pool, under [Chapter Seven §3.3 Appointment by Sortition](../core_07.000_independent_bodies.md#33-appointment-by-sortition). Membership in the corps gives no seat by itself.
-- **Moving to permanent staff:** where a surge persists under [Chapter Seven §5.5 Persistent Surge](../core_07.000_independent_bodies.md#55-persistent-surge), a member lent to that body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
+- **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its reserve pool, under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition). Membership in the corps gives no seat by itself.
+- **Moving to permanent staff:** where a surge persists under [Chapter Seven §6.5 Persistent Surge](../core_07.000_independent_bodies.md#65-persistent-surge), a member lent to that body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
 - **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](../subcore_19.070_public_function_handover.md#8-the-receiving-body).
 
 <a id="42-what-it-never-takes-on"></a>
@@ -160,7 +160,7 @@ The office publishes its capacity. When it is past that capacity, a handover lin
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2).
 
 </details>
@@ -200,7 +200,7 @@ A trainee may join the reserve corps on these terms:
 
 When an Independent Body runs short of candidates, the office trains more:
 
-- **Seen without waiting:** the office learns that an Independent Body's candidate pool has fallen below its published minimum under *Thin pool* in [Chapter Seven §3.3 Appointment by Sortition](../core_07.000_independent_bodies.md#33-appointment-by-sortition) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the body, and publishes that the pool is thin.
+- **Seen without waiting:** the office learns that an Independent Body's candidate pool has fallen below its published minimum under *Thin pool* in [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the body, and publishes that the pool is thin.
 - **Training directed to the gap:** the office at once directs training resources to the competency domains of that body's competency gate, under a published plan with a target date, so that more sentients can prepare to meet it.
 - **No shortcut to a seat:** the training prepares sentients to meet the competency gate and never lowers it. Finishing a course gives no place in the pool and no seat by itself: a trainee enters the pool by applying and passing the competency gate, and is seated only if drawn by lot.
 - **Results reported:** each yearly report lists every thin pool it found, the training given, and how many trainees then passed the competency gate.
@@ -257,7 +257,7 @@ Once handovers happen, the office tracks them in public:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) (7.000 §7).
+- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 19-G §7 Resources Follow the Work](../subcore_19.070_public_function_handover.md#7-resources-follow-the-work).
 
 </details>
@@ -289,7 +289,7 @@ The office works with other bodies as follows:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §6 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#6-information-openness-and-accountability);
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
 - *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
@@ -329,7 +329,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

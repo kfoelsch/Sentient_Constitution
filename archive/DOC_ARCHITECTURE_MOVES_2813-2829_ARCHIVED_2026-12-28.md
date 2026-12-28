@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2828
+# Archived doc_architecture move history: moves 2813–2829
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -35,3 +35,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and twenty-seventh move (Complete participation definition draft coverage, custodian, asked in session, 2026-12-27).** Added the remaining 18 locales for Def.P-S1 and Def.P-S6, retaining the reconciled Spanish drafts. Verified the signed English entries, source links and draft hashes. All 19 locales await independent review. Published translations remain unchanged. Committed.
 
 **Two thousand eight hundred and twenty-eighth move (Cite the sources for the pregnancy and childbirth bullet in Def.P-S4 and tidy its lists, custodian, asked in session, 2026-12-27; citation and layout only).** In [definitions/development_family_care.md](../z_subcore_definitions/development_family_care.md), the **Ordinary pregnancy and childbirth** bullet now links Reproductive Autonomy, Developing Sentient, and Instantiation Consent, and cites **Article VIII-C** (*Creating New Sentients*), which states the rule. The three Articles under **Owner floor** are now sub-bullets. Removed the *Sub-block members* list under Derivation, Instantiation, and the Parent-System Relationship, which repeated word for word the nested list in the group's **Topic group members**. No duty or scope changed. Committed.
+
+**Two thousand eight hundred and twenty-ninth move (Fold the Derivation, Instantiation sub-block into the Def.P-S4 member list, custodian, asked in session, 2026-12-27; layout only).** In [definitions/development_family_care.md](../z_subcore_definitions/development_family_care.md), removed the separate heading and introduction for *Derivation, Instantiation, and the Parent-System Relationship*, which stood before Def.P-S4.1 although its members (Def.P-S4.1, 4.3 and 4.5) are not consecutive. The nested subgroup stays in **Topic group members**, and each member there now cites the Article it serves (VIII-C, VIII-D or VIII-E). The old link targets were kept, so links from Chapter Four and the member definitions still work. No duty or scope changed. Committed.

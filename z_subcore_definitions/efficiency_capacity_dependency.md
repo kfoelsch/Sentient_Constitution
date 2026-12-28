@@ -36,7 +36,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 - Canonical owner: [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover) (19.000 §8) (*funding cycle of public institutions*).
 - Cluster component: none.
 - Read with:
-  - [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding) (7.000 §4), and
+  - [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding) (7.000 §5), and
   - [Subcore 19-G Public Function Handover](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover).
 
 </details>
@@ -52,7 +52,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - **Not a defense:** An arbitrary accounting period does not establish the adopter’s funding cycle.
   - **Out of scope:**
     - the start date of the fiscal year, which adopted implementation text sets;
-    - the amount of any funding floor or reserve, which [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding) and adopted text set —
+    - the amount of any funding floor or reserve, which [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding) and adopted text set —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
   - The rule is stated in [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
@@ -122,10 +122,10 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) (7.000 §5.1).
+- Canonical owner: [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds) (7.000 §6.1).
 - Cluster component: none.
 - Read with:
-  - [Chapter Seven §5 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) (7.000 §5), and
+  - [Chapter Seven §6 Emergency Capacity and Surge](../core_07.000_independent_bodies.md#6-emergency-capacity-and-surge) (7.000 §6), and
   - [Subcore 19-G §4 Starting a Handover](../subcore_19.070_public_function_handover.md#4-starting-a-handover).
 
 </details>
@@ -140,11 +140,11 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - **Rule:** Treat an institution as over capacity only by its published, verified capacity threshold, never by a claim made for the occasion.
     - **Not a defense:** A threshold set, changed, or left unpublished to start, prolong, or avoid a surge or handover does not establish that the institution is, or is not, over capacity.
   - **Out of scope:**
-    - the method and the figures for each institution, which [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) and adopted text set;
+    - the method and the figures for each institution, which [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds) and adopted text set;
     - the staffing alert thresholds that the Public Backup Office sets for its own staffing view —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds); this entry gives only the meaning of the term.
+  - The rule is stated in [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds); this entry gives only the meaning of the term.
 <a id="capacity-threshold-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

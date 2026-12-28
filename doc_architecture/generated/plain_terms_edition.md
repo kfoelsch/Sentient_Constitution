@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **545** of **1008** headings carry a gloss (54%).
+Coverage: **546** of **1009** headings carry a gloss (54%).
 
 ## Contents
 
@@ -28,7 +28,7 @@ Coverage: **545** of **1008** headings carry a gloss (54%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/68 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/25 glossed)
-- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (22/61 glossed)
+- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (23/62 glossed)
 - [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](#chapter-eight-system-alignment-certification) — `core_08.000_system_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
@@ -3330,7 +3330,7 @@ later chapters tell each process what to evaluate, record, decide, and remedy. T
 
 ## CHAPTER SEVEN: INDEPENDENT BODIES
 
-Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 22/61 headings glossed
+Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 23/62 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3346,7 +3346,7 @@ some public jobs (keeping money sound, publishing honest findings, supervising b
 
 #### 3. What Makes a Body Independent
 
-some bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. This section, §4 *Protected Funding*, §5 *Emergency Capacity and Surge*, and §6 *Information, Openness, and Accountability* set, once for all of them, the protections that make that true: funding with a reserve that a budget fight cannot cut off, members drawn by lot from those who pass a published test, the power to demand the information their job needs, no shared decision-makers or money with one another, privacy for the personal data they see, open decisions and public correction of mistakes, outside audit and challenge, and no one who may give them orders, even in an emergency. A chapter that creates such a body cites this section and adds only what is special to that body.
+some bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. This section, §4 *Appointment by Sortition*, §5 *Protected Funding*, §6 *Emergency Capacity and Surge*, and §7 *Information, Openness, and Accountability* set, once for all of them, the protections that make that true: funding with a reserve that a budget fight cannot cut off, members drawn by lot from those who pass a published test, the power to demand the information their job needs, no shared decision-makers or money with one another, privacy for the personal data they see, open decisions and public correction of mistakes, outside audit and challenge, and no one who may give them orders, even in an emergency. A chapter that creates such a body cites this section and adds only what is special to that body.
 
 [Source](../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)
 
@@ -3356,47 +3356,29 @@ a body counts as independent when the Constitution names it as one, and it must 
 
 [Source](../../core_07.000_independent_bodies.md#31-naming-a-body)
 
-##### 3.2 Independence from Control
+##### 3.2 The Standard Requirements
+
+this is the full list of what every independent body must meet, with a pointer to the part of this chapter that sets out each one.
+
+[Source](../../core_07.000_independent_bodies.md#32-the-standard-requirements)
+
+##### 3.3 Independence from Control
 
 no one outside the body can direct it, and punishing it for an unwelcome result counts as interference.
 
-[Source](../../core_07.000_independent_bodies.md#32-independence-from-control)
+[Source](../../core_07.000_independent_bodies.md#33-independence-from-control)
 
-##### 3.3 Appointment by Sortition
-
-this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.
-
-[Source](../../core_07.000_independent_bodies.md#33-appointment-by-sortition)
-
-###### 3.3.1 Entering the Pool
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#331-entering-the-pool)
-
-###### 3.3.2 Running the Draw
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#332-running-the-draw)
-
-###### 3.3.3 Once Drawn
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#333-once-drawn)
-
-##### 3.4 Removal, Seats, and Dual Roles
-
-members cannot be removed for their decisions, and they may not hold another public role at the same time.
-
-[Source](../../core_07.000_independent_bodies.md#34-removal-seats-and-dual-roles)
-
-##### 3.5 Equal and Separate Bodies
+##### 3.4 Equal and Separate Bodies
 
 independent bodies work together as equals. None is above another or gives it orders. They share no decision-makers or money, and none passes another personal data gathered for statistics, though each may use what the others publish.
 
-[Source](../../core_07.000_independent_bodies.md#35-equal-and-separate-bodies)
+[Source](../../core_07.000_independent_bodies.md#34-equal-and-separate-bodies)
+
+##### 3.5 Removal, Seats, and Dual Roles
+
+members cannot be removed for their decisions, and they may not hold another public role at the same time.
+
+[Source](../../core_07.000_independent_bodies.md#35-removal-seats-and-dual-roles)
 
 ##### 3.6 Monitoring Its Own Work
 
@@ -3434,263 +3416,287 @@ a small community may share or borrow such a body, but none of these protections
 
 [Source](../../core_07.000_independent_bodies.md#383-protections-in-full)
 
-#### 4. Protected Funding
+#### 4. Appointment by Sortition
+
+this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.
+
+[Source](../../core_07.000_independent_bodies.md#4-appointment-by-sortition)
+
+##### 4.1 Entering the Pool
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#41-entering-the-pool)
+
+##### 4.2 Running the Draw
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#42-running-the-draw)
+
+##### 4.3 Once Drawn
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#43-once-drawn)
+
+#### 5. Protected Funding
 
 whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least one cycle's spending and is built up to three by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.
 
-[Source](../../core_07.000_independent_bodies.md#4-protected-funding)
+[Source](../../core_07.000_independent_bodies.md#5-protected-funding)
 
-##### 4.1 Setting the Floor
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#41-setting-the-floor)
-
-##### 4.2 The Reserve
+##### 5.1 Setting the Floor
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#42-the-reserve)
+[Source](../../core_07.000_independent_bodies.md#51-setting-the-floor)
 
-###### 4.2.1 How Much
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#421-how-much)
-
-###### 4.2.2 Building and Restoring the Reserve
+##### 5.2 The Reserve
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#422-building-and-restoring-the-reserve)
+[Source](../../core_07.000_independent_bodies.md#52-the-reserve)
 
-###### 4.2.3 Keeping the Reserve Safe
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#423-keeping-the-reserve-safe)
-
-###### 4.2.4 What the Reserve May Pay For
+###### 5.2.1 How Much
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#424-what-the-reserve-may-pay-for)
+[Source](../../core_07.000_independent_bodies.md#521-how-much)
 
-###### 4.2.5 Misuse and Withheld Contributions
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#425-misuse-and-withheld-contributions)
-
-##### 4.3 Shortfalls
+###### 5.2.2 Building and Restoring the Reserve
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#43-shortfalls)
+[Source](../../core_07.000_independent_bodies.md#522-building-and-restoring-the-reserve)
 
-#### 5. Emergency Capacity and Surge
+###### 5.2.3 Keeping the Reserve Safe
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#523-keeping-the-reserve-safe)
+
+###### 5.2.4 What the Reserve May Pay For
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#524-what-the-reserve-may-pay-for)
+
+###### 5.2.5 Misuse and Withheld Contributions
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#525-misuse-and-withheld-contributions)
+
+##### 5.3 Shortfalls
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#53-shortfalls)
+
+#### 6. Emergency Capacity and Surge
 
 every body publishes how much work it can carry. When an emergency or a sudden rise in work passes that limit, it adds capacity at once, paid first from its reserve down to its minimum and then by whoever funds it; the surge ends when the figures fall, and a surge that lasts raises the body's permanent capacity.
 
-[Source](../../core_07.000_independent_bodies.md#5-emergency-capacity-and-surge)
+[Source](../../core_07.000_independent_bodies.md#6-emergency-capacity-and-surge)
 
-##### 5.1 Capacity Figures and Thresholds
+##### 6.1 Capacity Figures and Thresholds
 
 every body says in public how much work it can carry, measured the same way each time, so that lent staff, surge money, or a handover start by rule when it is overwhelmed, not when someone decides it is.
 
-[Source](../../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds)
+[Source](../../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds)
 
-###### 5.1.1 What It Publishes
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#511-what-it-publishes)
-
-###### 5.1.2 How Thresholds Are Set
+###### 6.1.1 What It Publishes
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#512-how-thresholds-are-set)
+[Source](../../core_07.000_independent_bodies.md#611-what-it-publishes)
 
-###### 5.1.3 What They Start
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#513-what-they-start)
-
-##### 5.2 Starting and Ending a Surge
+###### 6.1.2 How Thresholds Are Set
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#52-starting-and-ending-a-surge)
+[Source](../../core_07.000_independent_bodies.md#612-how-thresholds-are-set)
 
-##### 5.3 Paying for a Surge
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#53-paying-for-a-surge)
-
-##### 5.4 Staffing a Surge
+###### 6.1.3 What They Start
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#54-staffing-a-surge)
+[Source](../../core_07.000_independent_bodies.md#613-what-they-start)
 
-##### 5.5 Persistent Surge
+##### 6.2 Starting and Ending a Surge
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#55-persistent-surge)
+[Source](../../core_07.000_independent_bodies.md#62-starting-and-ending-a-surge)
 
-#### 6. Information, Openness, and Accountability
+##### 6.3 Paying for a Surge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#63-paying-for-a-surge)
+
+##### 6.4 Staffing a Surge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#64-staffing-a-surge)
+
+##### 6.5 Persistent Surge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#65-persistent-surge)
+
+#### 7. Information, Openness, and Accountability
 
 an Independent Body protects the personal data it sees, can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.
 
-[Source](../../core_07.000_independent_bodies.md#6-information-openness-and-accountability)
+[Source](../../core_07.000_independent_bodies.md#7-information-openness-and-accountability)
 
-##### 6.1 Information Handling and Privacy
+##### 7.1 Information Handling and Privacy
 
 the body publishes patterns about groups, never details about individuals, and never turns data against those who gave it.
 
-[Source](../../core_07.000_independent_bodies.md#61-information-handling-and-privacy)
+[Source](../../core_07.000_independent_bodies.md#71-information-handling-and-privacy)
 
-###### 6.1.1 Collecting and Passing On
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#611-collecting-and-passing-on)
-
-###### 6.1.2 Publishing
+###### 7.1.1 Collecting and Passing On
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#612-publishing)
+[Source](../../core_07.000_independent_bodies.md#711-collecting-and-passing-on)
 
-###### 6.1.3 One-Way Statistics
+###### 7.1.2 Publishing
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#613-one-way-statistics)
+[Source](../../core_07.000_independent_bodies.md#712-publishing)
 
-##### 6.2 Access to Information
+###### 7.1.3 One-Way Statistics
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#713-one-way-statistics)
+
+##### 7.2 Access to Information
 
 the body can demand the information its job needs from those it checks, and a refusal is published.
 
-[Source](../../core_07.000_independent_bodies.md#62-access-to-information)
+[Source](../../core_07.000_independent_bodies.md#72-access-to-information)
 
-###### 6.2.1 Feeds, Requests, and Response Times
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#621-feeds-requests-and-response-times)
-
-###### 6.2.2 Refusal and Delay
+###### 7.2.1 Feeds, Requests, and Response Times
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#622-refusal-and-delay)
+[Source](../../core_07.000_independent_bodies.md#721-feeds-requests-and-response-times)
 
-##### 6.3 Open Work and Corrections
+###### 7.2.2 Refusal and Delay
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#722-refusal-and-delay)
+
+##### 7.3 Open Work and Corrections
 
 the body publishes the basis for its work, corrects mistakes in public with the earlier version left visible, and shows each year how its past work held up.
 
-[Source](../../core_07.000_independent_bodies.md#63-open-work-and-corrections)
+[Source](../../core_07.000_independent_bodies.md#73-open-work-and-corrections)
 
-##### 6.4 Audit and Challenge
+##### 7.4 Audit and Challenge
 
 outside auditors check the body's books and work, and anyone it harms can challenge it before a forum that is not itself affected.
 
-[Source](../../core_07.000_independent_bodies.md#64-audit-and-challenge)
+[Source](../../core_07.000_independent_bodies.md#74-audit-and-challenge)
 
-###### 6.4.1 Audits
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#641-audits)
-
-###### 6.4.2 Challenges
+###### 7.4.1 Audits
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#642-challenges)
+[Source](../../core_07.000_independent_bodies.md#741-audits)
 
-###### 6.4.3 Outcome of a Challenge
+###### 7.4.2 Challenges
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#643-outcome-of-a-challenge)
+[Source](../../core_07.000_independent_bodies.md#742-challenges)
 
-##### 6.5 Open Decisions
+###### 7.4.3 Outcome of a Challenge
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#743-outcome-of-a-challenge)
+
+##### 7.5 Open Decisions
 
 the body decides in the open, with votes, minutes, and later transcripts published.
 
-[Source](../../core_07.000_independent_bodies.md#65-open-decisions)
+[Source](../../core_07.000_independent_bodies.md#75-open-decisions)
 
-##### 6.6 Market-Moving Information, Gifts, and Conflicts
+##### 7.6 Market-Moving Information, Gifts, and Conflicts
 
 no one in the body may profit from what it knows before the public does, or accept favors that could bend its work.
 
-[Source](../../core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts)
+[Source](../../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts)
 
-#### 7. The Bodies This Constitution Creates
+#### 8. The Bodies This Constitution Creates
 
 this is the map of the Independent Bodies every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which other bodies it works with most closely.
 
-[Source](../../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates)
+[Source](../../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates)
 
-##### 7.1 How the Bodies Connect
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#71-how-the-bodies-connect)
-
-##### 7.2 The Forum Families
+##### 8.1 How the Bodies Connect
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#72-the-forum-families)
+[Source](../../core_07.000_independent_bodies.md#81-how-the-bodies-connect)
 
-##### 7.3 The Offices
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#73-the-offices)
-
-###### 7.3.1 Services to Sentients
+##### 8.2 The Forum Families
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#731-services-to-sentients)
+[Source](../../core_07.000_independent_bodies.md#82-the-forum-families)
 
-###### 7.3.2 Information Services
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#732-information-services)
-
-###### 7.3.3 Governance and Oversight
+##### 8.3 The Offices
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#733-governance-and-oversight)
+[Source](../../core_07.000_independent_bodies.md#83-the-offices)
 
-###### 7.3.4 Finance
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#734-finance)
-
-###### 7.3.5 Technical
+###### 8.3.1 Services to Sentients
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#735-technical)
+[Source](../../core_07.000_independent_bodies.md#831-services-to-sentients)
 
-###### 7.3.6 Infrastructure and Ecology
+###### 8.3.2 Information Services
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#736-infrastructure-and-ecology)
+[Source](../../core_07.000_independent_bodies.md#832-information-services)
+
+###### 8.3.3 Governance and Oversight
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#833-governance-and-oversight)
+
+###### 8.3.4 Finance
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#834-finance)
+
+###### 8.3.5 Technical
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#835-technical)
+
+###### 8.3.6 Infrastructure and Ecology
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#836-infrastructure-and-ecology)
 
 ## CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION
 

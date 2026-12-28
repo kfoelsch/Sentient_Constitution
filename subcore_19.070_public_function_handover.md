@@ -154,7 +154,7 @@ Handover triggers, proactive backup lending, automatic transfer, overflow checks
 <a id="41-capacity-publication-and-triggers"></a>
 #### 4.1 Capacity Publication and Triggers
 
-Every public institution this subcore covers publishes its capacity figures, capacity threshold, and lower alert threshold, set and verified as [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) provides for Independent Bodies.
+Every public institution this subcore covers publishes its capacity figures, capacity threshold, and lower alert threshold, set and verified as [Chapter Seven §6.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds) provides for Independent Bodies.
 
 A handover starts automatically, by rule, where the institution:
 
@@ -197,7 +197,7 @@ The capacity rules that [Chapter Sixteen §7 Escalation Chain, Capacity, and Eme
 
 A capacity emergency begins automatically, as it does for forums under Chapter Sixteen §7 (*Escalation Chain, Capacity, and Emergency Succession*):
 
-- **Surge first:** the Public Backup Office and the institutions in the line draw on their reserves and surge capacity, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding) where they are Independent Bodies.
+- **Surge first:** the Public Backup Office and the institutions in the line draw on their reserves and surge capacity, under [Chapter Seven §5 Protected Funding](core_07.000_independent_bodies.md#5-protected-funding) where they are Independent Bodies.
 - **Preliminary steps only:** until ordinary capacity returns, those who act in the emergency take only preliminary and protective steps, such as interim protection and steps that cannot wait. The final act on each matter is left to an ordinary holder of the function.
 - **Automatic end:** the emergency ends automatically when the verified figures fall below the receivers' lower alert thresholds. No one may prolong it.
 - **Too long:** an emergency that continues past three consecutive reviews is a capacity failure of whoever funds the line, heard under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
@@ -282,7 +282,7 @@ Handover funding, receiver protections, and remedies for non-payment are governe
 The institution whose function it is bears the cost of the handover, as [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) provides. It pays:
 
 1. from its own funding;
-2. then from its reserve, down to its minimum, under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) where it is an Independent Body; and
+2. then from its reserve, down to its minimum, under [Chapter Seven §5.2 The Reserve](core_07.000_independent_bodies.md#52-the-reserve) where it is an Independent Body; and
 3. then, where both fall short, from the governing authority that funds it.
 
 Payment amounts and timing follow three rules:

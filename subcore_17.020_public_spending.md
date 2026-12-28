@@ -468,7 +468,7 @@ The reserve is opened by that gauge, not by a vote:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.4 Audit and Challenge](core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Upstream: [Chapter Seven §7.4 Audit and Challenge](core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
 - Read with: [Subcore 7-D Public Information Office](z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
 
 </details>

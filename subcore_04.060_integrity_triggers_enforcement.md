@@ -259,7 +259,7 @@ Every institution that keeps an integrity control map also keeps an **integrity 
 
 - **What an entry says:** the category, a short basis, the date received, the seat or forum that investigates, any delay of notice and the reasons for it, and the outcome with its date. An entry is corrected by a dated addition, never by deleting or overwriting it.
 - **Names:** an entry leaves out anything that would identify a reporter. It names no one accused, and points to the case file by number.
-- **Who can see it:** the log is not public. The Public Audit Office sees the whole log at any time, through a standing feed under [Chapter Seven §6.2.1 Feeds, Requests, and Response Times](core_07.000_independent_bodies.md#621-feeds-requests-and-response-times) that the institution cannot edit, delay, or filter. An Integrity Forum sees the entries that bear on a matter before it.
+- **Who can see it:** the log is not public. The Public Audit Office sees the whole log at any time, through a standing feed under [Chapter Seven §7.2.1 Feeds, Requests, and Response Times](core_07.000_independent_bodies.md#721-feeds-requests-and-response-times) that the institution cannot edit, delay, or filter. An Integrity Forum sees the entries that bear on a matter before it.
 - **Receipt:** a reporter who can be reached is given the number and date of the entry, and may ask the Public Audit Office to check that it was made.
 
 <a id="36-outside-checks"></a>
@@ -636,7 +636,7 @@ Audits are chosen in two ways:
 
 *In plain terms: the office compares what someone disclosed with the facts, and looks only at what it needs.*
 
-Each audit checks whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
+Each audit checks whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under [Chapter Seven §7.1 Information Handling and Privacy](core_07.000_independent_bodies.md#71-information-handling-and-privacy).
 
 <a id="83-reconciliation-audits"></a>
 

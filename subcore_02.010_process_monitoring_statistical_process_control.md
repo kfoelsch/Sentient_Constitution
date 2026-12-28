@@ -240,7 +240,7 @@ Control charts cannot see events that are too rare to chart. Where §3 (*Measuri
 <a id="55-capacity-of-public-institutions"></a>
 #### 5.5 Capacity of Public Institutions
 
-A public institution's capacity figures under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) decide when lent staff, surge funding, and a handover start. So, whatever the monitoring class of its other processes, every public institution:
+A public institution's capacity figures under [Chapter Seven §6.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds) decide when lent staff, surge funding, and a handover start. So, whatever the monitoring class of its other processes, every public institution:
 
 - **At least Class B methods:** keeps control charts of its capacity figures under the Class B duties, with its [capacity threshold](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) and lower alert threshold marked on them;
 - **Trend toward the threshold:** treats a sustained trend toward its capacity threshold as a special-cause signal, investigates it under §6 (*Reading the Measures*) before the threshold is reached, and reports it at once to the Public Backup Office; and

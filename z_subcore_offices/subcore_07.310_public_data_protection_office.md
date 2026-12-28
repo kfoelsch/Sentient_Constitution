@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-AE**, which follows Subcore 7-AD. It was added on 2026-12-26.
 >
-> **Upstream:** [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*Public Data Protection Office*); [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types); [Subcore 4-B Data Governance, Type O Baseline, and Sentient Control](../subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient-control).
+> **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Data Protection Office*); [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types); [Subcore 4-B Data Governance, Type O Baseline, and Sentient Control](../subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient-control).
 > **Read with:** [Subcore 4-D Restricted and Non-Accessible Data Types (F, H, I, K, N, S)](../subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s), [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*), and [Article IX](../core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*).
 > **Downstream:** adopted implementation text that sets unauthorized-disclosure notification windows, audit-sampling intervals, data-broker registration rules, and cross-border transfer safeguards.
 
@@ -23,7 +23,7 @@ Subcore 7-AE is the constitutional owner of **data-protection oversight**, **una
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 - Read with: [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types); [Subcore 4-B Data Governance, Type O Baseline, and Sentient Control](../subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient-control).
 
 </details>
@@ -114,7 +114,7 @@ Personal, experiential, and derived data are invisible once copied. Placing data
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+- Read with: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
 
 </details>
 
@@ -157,7 +157,7 @@ The office audits both public institutions and private operators through two rou
 
 The office audits inter-agency data transfers and cross-system linkage:
 
-- **Transfer logs:** it reviews the logged inter-institutional personal-data transfers required by [Subcore 4-B §5.5 Sharing between Public Institutions](../subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) and [Chapter Seven §6.1.1 Collecting and Passing On](../core_07.000_independent_bodies.md#611-collecting-and-passing-on) to verify that every transfer rested on a published lawful basis.
+- **Transfer logs:** it reviews the logged inter-institutional personal-data transfers required by [Subcore 4-B §5.5 Sharing between Public Institutions](../subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) and [Chapter Seven §7.1.1 Collecting and Passing On](../core_07.000_independent_bodies.md#711-collecting-and-passing-on) to verify that every transfer rested on a published lawful basis.
 - **Anti-aggregation checks:** it audits standing, civic, and commercial data pipelines against [Article XXVIII-H](../core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) to detect unlawful cross-domain profiling.
 
 <a id="5-unauthorized-disclosure-intake-and-public-notices"></a>
@@ -166,7 +166,7 @@ The office audits inter-agency data transfers and cross-system linkage:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.1.2 Publishing](../core_07.000_independent_bodies.md#612-publishing) (7.000 §6.1.2).
+- Upstream: [Chapter Seven §7.1.2 Publishing](../core_07.000_independent_bodies.md#712-publishing) (7.000 §7.1.2).
 - Read with: [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
 
 </details>
@@ -208,8 +208,8 @@ The office enforces three high-priority protective boundaries:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.5 Equal and Separate Bodies](../core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
-- Read with: [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- Upstream: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
+- Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
 
@@ -242,7 +242,7 @@ These offices watch systemic vulnerabilities, review covert powers, or analyze m
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections) (7.000 §6.3); [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) (7.000 §6.4).
+- Upstream: [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) (7.000 §7.3); [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -253,14 +253,14 @@ These offices watch systemic vulnerabilities, review covert powers, or analyze m
 
 These apply in full:
 
-- [Chapter Seven §6.3 Open Work and Corrections](../core_07.000_independent_bodies.md#63-open-work-and-corrections), including its *Track record*;
-- [Chapter Seven §6.4 Audit and Challenge](../core_07.000_independent_bodies.md#64-audit-and-challenge) and [Chapter Seven §6.5 Open Decisions](../core_07.000_independent_bodies.md#65-open-decisions);
+- [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections), including its *Track record*;
+- [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) and [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions);
 - [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
-- **Public trail:** the yearly audit program, audit summaries and named-party replies, the public Incident Register, the Data-Broker Registry, and forum referrals. Unpatched technical security weaknesses wait only under the security exception of [Chapter Seven §6.5 Open Decisions](../core_07.000_independent_bodies.md#65-open-decisions), and **Type N** data is never collected or held.
+- **Public trail:** the yearly audit program, audit summaries and named-party replies, the public Incident Register, the Data-Broker Registry, and forum referrals. Unpatched technical security weaknesses wait only under the security exception of [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions), and **Type N** data is never collected or held.
 - **Yearly report:** audits completed across public and private controllers, complaints received and resolved, unauthorized-disclosure notices logged and verified, Type N boundary checks, and forum outcomes.
 - **Challenge:** any sentient whose complaint was closed without action, or any operator subject to an audit demand or published adverse assessment, may challenge the act before an Integrity Forum or Technical Forum Domain.
 
@@ -293,7 +293,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents
