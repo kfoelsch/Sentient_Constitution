@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from corpus_paths import JOINT_STRUCTURE_DIR
+from corpus_paths import FORUM_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR
 
 import os
 import re
@@ -10,7 +10,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROUTER_PATH = Path(f"{JOINT_STRUCTURE_DIR}/cjs_00.105_registry_and_reading_rules.md")
-CORPUS_FOLDERS = ("corpus_forum", "corpus_institutions", "corpus_joint_structure")
+CORPUS_FOLDERS = (FORUM_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR)
 SKIP_PARTS = {"archive", ".git", "__pycache__", "node_modules", "evidence"}
 
 ROW_RE = re.compile(

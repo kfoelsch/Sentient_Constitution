@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2806
+# Archived doc_architecture move history: moves 2626–2807
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -372,3 +372,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and fifth move (Swap the reserve and regional sections of Subcore 17-B, custodian decision, 2026-12-27, wording only).** *Balancing Spending Between Regions* is now Subcore 17-B §7, and *The Stabilization Reserve* is §8, just before *Records, Audit, and Challenge*. Updated the links in Subcores 7-H, 7-P, 7-Q, and 7-U. No rule changes. Committed.
 
 **Two thousand eight hundred and sixth move (Tier 3 section_split: clear final 5 Chapter Ten entries and all 4 Chapter Eleven entries — 100% of Chapters Ten and Eleven now at 0, 61 → 52, custodian, asked in session, 2026-12-27, layout only).** Split all 9 remaining `SECTION-SPLIT-01` entries across Chapters Ten and Eleven into numbered subsections with lead-in prose (`subcore_10.010_standing_record_event_types_fields_custody.md` §4.1 → §§4.1.1–4.1.4, §6 → §§6.1–6.4; `subcore_10.040_standing_measurement.md` §6.2 → §§6.2.1–6.2.4, §8 → §§8.1–8.3; `subcore_10.050_integration_record_processing_order.md` §5 → §§5.1–5.4; and `subcore_11.010_recency_competency_clearance.md` §3 → §§3.1–3.2, §4.2 → §§4.2.1–4.2.2, §4.5 → §§4.5.1–4.5.6, §4.6 → §§4.6.1–4.6.5), bringing **100% of Chapters Ten and Eleven** to **0** in `SECTION-SPLIT-01`. Also broke overlong prose and bullets into sub-bullets in `subcore_11.010` §4.6, shrinking `tools/architecture/baselines/structure_density.json` by 15 (1608 → 1593), shrank `tools/architecture/baselines/section_split.json` (61 → 52), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
+
+**Two thousand eight hundred and seventh move (Refresh Subcore 7-P and 7-Q translation source pins, custodian, asked in session, 2026-12-27).** Updated source-file hashes and draft headers after unrelated English edits in moves 2798–2799 and 2805. Verified the drafted sections still match their pinned section hashes. No translated text changed. Regenerated the translation status. Committed.
