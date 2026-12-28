@@ -994,7 +994,7 @@ Evaluators assess this pattern as follows:
   - **Criterion 5** (*Insurrection or material forcible subversion*) — where unlawful force or coercion is used on the draw to take over constitutional authority.
   - **Criterion 6** (*Operative nullification*) — only where **Chapter Fourteen section 5** and **Chapter Fourteen section 7** substantiation shows that selection by lot became unusable in practice.
 - **Slot, lock, and limits:**
-  - **Measured on what was at stake:** only Subcore 10-D sets the Violation Axis slot. The Standing Record it works from states which seat, and which body's power over sentients, the tampering put at risk.
+  - **Measured on what was at stake:** only Subcore 10-D sets the Violation Axis slot, under [Subcore 10-D §6.2.5 Gaming a Constitutional Process](subcore_10.040_standing_measurement.md#625-gaming-a-constitutional-process). The Standing Record it works from states which seat, and which body's power over sentients, the tampering put at risk.
   - **Trust Lock at any slot:** a verified violation finding of this conduct brings the [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock) whether or not a final ACMD follows. The ACMD itself still needs slot 7, 8, or 9.
   - **Not enough alone:** a broken rule of the draw, without knowledge or intent, is not sufficient for final ACMD.
 

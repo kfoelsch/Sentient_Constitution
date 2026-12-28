@@ -293,6 +293,40 @@ Reading the schedule against instances:
 - A litter crew also traces and removes the dumping source. That is above the standard's “no dumping source addressed” assumption; the verified durability gain is measured, not the label.
 - No one is required to do any of these tasks, and doing none of them opens no record ([Subcore 10-B §4.2](../subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
 
+<a id="65-gaming-a-constitutional-process"></a>
+### 6.5 Gaming a constitutional process
+
+*In plain terms: this shows how to turn a rigged draw, vote, or ruling into a LEQU number, using how many sentients the power reaches, for how long, how much of it was taken, and how deeply it touches their lives.*
+
+Binding home: [Subcore 10-D §6.2.5 Gaming a Constitutional Process](../subcore_10.040_standing_measurement.md#625-gaming-a-constitutional-process). This section is method and worked examples. It cannot assign a live record and cannot narrow that section.
+
+**Method.** `x = reach × years × share of control × depth ÷ 80`. The 80 is the display column of [§1](#1-one-unit). State a low, central, and high depth. If the estimates fall in different slots, follow the slot-boundary rule of [Subcore 10-D §6.2.1](../subcore_10.040_standing_measurement.md#621-slot-assignment-and-character-separation).
+
+**Proposed depth values (awaiting custodian approval; not measured).** These are starting judgments for an adopter to test and replace with evidence:
+
+| Kind of body | Proposed depth | Why |
+|---|---|---|
+| Decides liberty, survival, basic rights, or the meaning of this Constitution, such as forums, enforcement bodies, and amendment processes | **2%** | One wrong decision can take away a life's freedom or safety, though most sentients never face one |
+| Makes general rules, controls public money, or checks those who do, such as assemblies, the Electoral Office, and audit bodies | **1%** | Reaches daily life broadly but seldom deeply |
+| Runs one service, advises, or informs, without power over the matters above | **0.2%** | Touches one part of life, and other bodies can correct it |
+
+At 1% depth, full control of a body reaches `s` = 7 at 8,000 sentient-years, such as 2,000 sentients for four years.
+
+**Worked examples.** Each assumes verified, knowing gaming, whether or not it succeeded:
+
+| | Facts | Working | `x` | Violation `s` |
+|---|---|---|---|---|
+| <a id="w15-village-seat"></a>**W15** | Rigged draw for one of nine council seats; village of 500; four-year term | `500 × 4 × 1/9 × 1%` ≈ 2.2 years | `≈ 0.028` | **4** (*Significant Constitutional Impact*) |
+| <a id="w16-town-seat"></a>**W16** | The same for a town of 10,000 | `10,000 × 4 × 1/9 × 1%` ≈ 44 years | `≈ 0.56` | **6** (*Major Constitutional Impact*) |
+| <a id="w17-town-council"></a>**W17** | The same town; enough seats rigged to decide the majority | `10,000 × 4 × 1 × 1%` = 400 years | `= 5` | **8** (*Grave Constitutional Impact*) |
+| <a id="w18-national-forum-seat"></a>**W18** | Rigged draw for one of nine seats on a national forum; 300 million sentients; ten-year term | `300,000,000 × 10 × 1/9 × 2%` ≈ 6.7 million years | `≈ 83,000` | **9** (*Catastrophic Constitutional Impact*) |
+
+**Reading the examples:**
+
+- W17 sits exactly on the line between `s` = 7 and `s` = 8, so a slightly lower depth gives `s` = 7. The slot-boundary rule decides it.
+- W15 is a low slot, not a pardon. Tampering with a public draw brings the Anti-Constitutional Trust Lock at any slot under [Subcore 12-A §3.5.1](../subcore_12.010_special_locks.md#351-trigger-and-what-the-lock-closes).
+- National bodies reach `s` = 9 at almost any depth, so the exact value matters most for towns and regions.
+
 ---
 
 <a id="7-related-materials"></a>

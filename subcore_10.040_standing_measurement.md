@@ -515,6 +515,30 @@ Consent, honest error, attribution, calibration, and non-coercion limit how LEQU
 - **Calibration:** adopted implementation may publish a risk calibration (a method for converting risk into LEQU) that anyone can inspect. It may refine the estimate, and it may not exclude what this rule counts.
 - **No force from a number:** LEQU at risk sets the Standing Record, and a process's yearly LEQU at risk sets the class floor of the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line) and the monitoring duties of [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control). Neither authorizes any restraint, and the limit on coercive use in this subcore stands.
 
+<a id="625-gaming-a-constitutional-process"></a>
+
+##### 6.2.5 Gaming a Constitutional Process
+
+*In plain terms: rigging a draw, a vote, or a ruling may leave no one visibly hurt, yet it takes fair government away from everyone that power reaches. The size of that harm is how many sentients it reaches, for how long, how much control was taken, and how deeply that power touches their lives.*
+
+Knowingly gaming a constitutional process puts others at risk by turning public power away from the fair process that protects them. It is measured as [LEQU at risk](#lequ-at-risk). The processes include public draws, elections and votes, forum rulings, certifications, audits, appointments, and amendments:
+
+- **The measure:** multiply these four, then convert the result to LEQU at one full lifespan per LEQU:
+  - **Reach:** the sentients whose lives the body or decision governs;
+  - **Time:** the years the gaming would have controlled, counting the whole term or period at stake and any lasting effect, even if it was caught early;
+  - **Share of control:** the part of the body's power it would have controlled. This is at least the share of the seats or votes gamed, and all of it where the gaming would decide the majority; and
+  - **Depth:** the part of a sentient's rights-consistent wellbeing that the body's power puts at stake, from none to all.
+- **Rules for the estimate:**
+  - **Attempts:** a knowing attempt is measured as if it had succeeded, so that strong safeguards or early discovery do not make the violation look smaller. This replaces the likelihood step of [§6.2.2 How LEQU at Risk Is Measured](#622-how-lequ-at-risk-is-measured) for knowing gaming only;
+  - **Depth set in advance:** each adopter publishes a depth value for each kind of body, with reasons, open to challenge, and no body sets its own. The value in force when the conduct took place applies. Where none was published, the assessment states the value it uses and why; and
+  - **One decision only:** where the gaming aimed at a single ruling, certificate, or other decision, reach, time, and depth are those of that decision and not of the whole body.
+- **Limits:**
+  - **Never added to harm done:** where the gaming also caused verified loss, the slot follows the larger of the two under [§6.2.3 How LEQU at Risk Counts](#623-how-lequ-at-risk-counts);
+  - **What is not gaming:** an honest error, dissent, lawful campaigning, or a good-faith challenge; and
+  - **A small number excuses nothing:** a small community gives a small number. That does not make the conduct lawful, and it does not prevent a lock that attaches at any slot.
+
+A reference method, worked examples, and proposed depth values are in [LEQU_CALIBRATION_REFERENCE.md §6.5](implementation/LEQU_CALIBRATION_REFERENCE.md#65-gaming-a-constitutional-process) (*process support; cannot assign a live record*).
+
 ### 7. Constitutional Inputs to Axis Assignment
 
 <details>
