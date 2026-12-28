@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2840
+# Archived doc_architecture move history: moves 2813–2841
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -59,3 +59,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and thirty-ninth move (Extend signed-baseline translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 3-A definition structure and component requirements §§4; Subcore 7-O public consular and treaty office §§4; Subcore 7-P public infrastructure office §§5, 6; Subcore 7-Q public ecology office §§5. Verified current heading hashes, signed-baseline comparisons and draft hashes. Only unchanged text and citation remaps are included. Changed operative text remains pending renewed sign-off. Drafts are unreviewed and unpublished. Committed.
 
 **Two thousand eight hundred and fortieth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I45, Def.C-S10, Def.C-S10.3, Def.P-S3 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
+
+**Two thousand eight hundred and forty-first move (Extend signed-baseline definition and preamble drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.P-S3.1, Def.P-S3.2, Def.C-S10.4 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Reused Preamble §2 drafts after confirming the unchanged signed heading. Published translations remain unchanged. Committed.

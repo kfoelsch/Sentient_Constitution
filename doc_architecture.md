@@ -1759,9 +1759,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2840:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2840_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2840_ARCHIVED_2026-12-28.md) (base commit `8dd7122e`). Entries retain their original wording.
-
-**Two thousand eight hundred and forty-first move (Extend signed-baseline definition and preamble drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.P-S3.1, Def.P-S3.2, Def.C-S10.4 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Reused Preamble §2 drafts after confirming the unchanged signed heading. Published translations remain unchanged. Committed.
+**Historical moves 2813–2841:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2841_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2841_ARCHIVED_2026-12-28.md) (base commit `40b9e659`). Entries retain their original wording.
 
 **Two thousand eight hundred and forty-second move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.I-I6, Def.C-S10.2, Def.O-I1 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
@@ -1875,5 +1873,7 @@ This replaces the three observer sets of move 2887. It also ends the part that E
 §8.3 also closes a gap: the very first sitting had no earlier draw to pick its crew. A one-time draw run by the Public Audit Office now picks it, with an independent auditor as the other side.
 
 **Two thousand eight hundred and ninetieth move (Draw from other localities and regions when qualified candidates are scarce, custodian decision, asked in the project thread, 2026-12-28).** In [core_07.000_independent_bodies.md](core_07.000_independent_bodies.md) the thin-pool rules and *Other methods* move out of §4.2 into a new §4.3 *When Candidates Are Scarce*, and *Once Drawn* becomes §4.4. The new section opens the pool for any seat that is not an assembly seat to other localities in the same region, and then to other regions, when a wider call has not filled it. A candidate from elsewhere joins only after agreeing to take on the duties of the seat and to relocate if its work requires it. They meet the same competency gate, oath, and conflict screen as local candidates. *Other methods* may now rely on a small pool only where it is still too small after this step.
+
+**Two thousand eight hundred and ninety-first move (Group the list in Setting the Floor, custodian, asked in the project thread, 2026-12-28; layout only).** In [core_07.000_independent_bodies.md](core_07.000_independent_bodies.md) §5.1, the seven items now sit under two groups: *How the floor is set and changed*, and *Where the money comes from*. *Cycle protection* is split in two, with its bar on cuts made in response to findings, decisions, or advice now labeled *No punishment*. No rule changed.
 
 **Next file:** [README.md](README.md)

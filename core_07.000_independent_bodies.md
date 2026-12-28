@@ -379,13 +379,16 @@ Every Independent Body named under [§3 What Makes a Body Independent](#3-what-m
 
 The floor is set on its own track, apart from those the body checks:
 
-- **Own track:** its funding floor is set on its own published track, by a published formula tied to its duties, separate from the budgets of the bodies it serves, funds, checks, or measures;
-- **Not set by those it checks:** no body it funds, checks, measures, or decides about may set, reduce, delay, or condition its funding;
-- **Mutual checks:** where two Independent Bodies check or fund each other, neither sets the other's floor;
-- **Cycle protection:** its floor may never be cut in response to its findings, decisions, or advice. It may not be reduced during a [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) except as a last resort under [§5.3 Shortfalls](#53-shortfalls), and a change to the formula takes effect no earlier than the next cycle;
-- **Funding integrity:** the funding-integrity floor of [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*) applies to whoever funds it, whether or not the body decides for others;
-- **Not paid by those it deals with:** no part of the body's funding comes from fees, charges, or gifts from a body or party it serves, funds, checks, measures, or decides about, except where its designating text provides for operating income under *Self-funded bodies*; and
-- **Self-funded bodies:** a body paid from its own operating income under a published budget meets this requirement where no one may seize, redirect, or condition that income except by a published rule set in advance. It builds its reserve from that income.
+- **How the floor is set and changed:**
+  - **Own track:** its funding floor is set on its own published track, by a published formula tied to its duties, separate from the budgets of the bodies it serves, funds, checks, or measures;
+  - **Not set by those it checks:** no body it funds, checks, measures, or decides about may set, reduce, delay, or condition its funding;
+  - **Mutual checks:** where two Independent Bodies check or fund each other, neither sets the other's floor;
+  - **No punishment:** its floor may never be cut in response to its findings, decisions, or advice; and
+  - **Cycle protection:** the floor may not be reduced during a [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) except as a last resort under [§5.3 Shortfalls](#53-shortfalls), and a change to the formula takes effect no earlier than the next cycle; and
+- **Where the money comes from:**
+  - **Funding integrity:** the funding-integrity floor of [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*) applies to whoever funds it, whether or not the body decides for others;
+  - **Not paid by those it deals with:** no part of the body's funding comes from fees, charges, or gifts from a body or party it serves, funds, checks, measures, or decides about, except where its designating text provides for operating income under *Self-funded bodies*; and
+  - **Self-funded bodies:** a body paid from its own operating income under a published budget meets this requirement where no one may seize, redirect, or condition that income except by a published rule set in advance. It builds its reserve from that income.
 
 <a id="52-the-reserve"></a>
 #### 5.2 The Reserve
