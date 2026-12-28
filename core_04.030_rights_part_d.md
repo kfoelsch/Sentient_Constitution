@@ -765,7 +765,7 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
 
 - Upstream: Principles: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1) and [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1).
 - Upstream: parent [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Downstream: [Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office); [Subcore 7-A §7.2 Access to Information](subcore_07.010_independent_body_requirements.md#72-access-to-information) (Subcore 7-A §7.2).
+- Downstream: [Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office); [Subcore 7-A §7.2 Access to Information](subcore_07.010_independent_body_requirements.md#72-access-to-information).
 - Read with: [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), its counterpart for sentients; [**Article XVIII-D**](#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*); **Article XI-D** (*Right of Silence*).
 
 </details>
