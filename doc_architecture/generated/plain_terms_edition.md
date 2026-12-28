@@ -3334,7 +3334,7 @@ Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent
 
 #### 1. Purpose, Role, and Scope
 
-this chapter sets the rules that keep certain public bodies free from pressure, and lists the bodies the Constitution creates, with what each one promises sentients.
+this chapter sets the rules that keep certain public bodies free from pressure, and lists the independent bodies the Constitution creates, with what each one promises sentients.
 
 [Source](../../core_07.000_independent_bodies.md#1-purpose-role-and-scope)
 
@@ -3346,13 +3346,13 @@ some public jobs (keeping money sound, publishing honest findings, supervising b
 
 #### 3. What Makes a Body Independent
 
-some bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. This section, §4 *Appointment by Sortition*, §5 *Protected Funding*, §6 *Emergency Capacity and Surge*, and §7 *Information, Openness, and Accountability* set, once for all of them, the protections that make that true: funding with a reserve that a budget fight cannot cut off, members drawn by lot from those who pass a published test, the power to demand the information their job needs, no shared decision-makers or money with one another, privacy for the personal data they see, open decisions and public correction of mistakes, outside audit and challenge, and no one who may give them orders, even in an emergency. A chapter that creates such a body cites this section and adds only what is special to that body.
+some independent bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. This section, §4 *Appointment by Sortition*, §5 *Protected Funding*, §6 *Emergency Capacity and Surge*, and §7 *Information, Openness, and Accountability* set, once for all of them, the protections that make that true: funding with a reserve that a budget fight cannot cut off, members drawn by lot from those who pass a published test, the power to demand the information their job needs, no shared decision-makers or money with one another, privacy for the personal data they see, open decisions and public correction of mistakes, outside audit and challenge, and no one who may give them orders, even in an emergency. A chapter that creates such an independent body cites this section and adds only what is special to that independent body.
 
 [Source](../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)
 
 ##### 3.1 Naming a Body
 
-a body counts as independent when the Constitution names it as one, and it must then meet every requirement below.
+an institution counts as independent when the Constitution names it as one, and it must then meet every requirement below.
 
 [Source](../../core_07.000_independent_bodies.md#31-naming-a-body)
 
@@ -3364,7 +3364,7 @@ this is the full list of what every independent body must meet, with a pointer t
 
 ##### 3.3 Independence from Control
 
-no one outside the body can direct it, and punishing it for an unwelcome result counts as interference.
+no one outside the independent body can direct it, and punishing it for an unwelcome result counts as interference.
 
 [Source](../../core_07.000_independent_bodies.md#33-independence-from-control)
 
@@ -3382,19 +3382,19 @@ members cannot be removed for their decisions, and they may not hold another pub
 
 ##### 3.6 Monitoring Its Own Work
 
-each body tracks its own work processes with the statistical methods of Subcore 2-A, names in its governing text which processes it tracks (always including how much work it can carry), and has the Public Audit Office confirm that it does so; the Public Audit Office's own tracking is confirmed by an auditor independent of it.
+each independent body tracks its own work processes with the statistical methods of Subcore 2-A, names in its governing text which processes it tracks (always including how much work it can carry), and has the Public Audit Office confirm that it does so; the Public Audit Office's own tracking is confirmed by an auditor independent of it.
 
 [Source](../../core_07.000_independent_bodies.md#36-monitoring-its-own-work)
 
 ##### 3.7 Forum Families
 
-where the body is a forum family that judges cases, its rulings are reviewed on appeal rather than by challenge, each case panel is formed from its drawn members and never chosen by a party, each ruling is published with its reasons and every panel member's vote, the body does not discuss a pending case or defend a ruling beyond its published reasons, and a challenge or appeal about an Integrity Forum's own act goes to an independent backup forum.
+where the independent body is a forum family that judges cases, its rulings are reviewed on appeal rather than by challenge, each case panel is formed from its drawn members and never chosen by a party, each ruling is published with its reasons and every panel member's vote, the independent body does not discuss a pending case or defend a ruling beyond its published reasons, and a challenge or appeal about an Integrity Forum's own act goes to an independent backup forum.
 
 [Source](../../core_07.000_independent_bodies.md#37-forum-families)
 
 ##### 3.8 Scaling and Shared Bodies
 
-a small community may share or borrow such a body, but none of these protections shrink when it does.
+a small community may share or borrow such an independent body, but none of these protections shrink when it does.
 
 [Source](../../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies)
 
@@ -3448,7 +3448,7 @@ when too few qualified sentients come forward, the search widens, first at home 
 
 #### 5. Protected Funding
 
-whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least three cycles' spending and is built up to five by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.
+whoever pays an independent body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the independent body spends, its own costs and its programs alike. It holds at least three cycles' spending and is built up to five by default. It keeps the independent body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded independent body alike. The Public Reserve Office holds every independent body's reserve, out of reach of whoever pays it.
 
 [Source](../../core_07.000_independent_bodies.md#5-protected-funding)
 
@@ -3508,13 +3508,13 @@ whoever pays a body could steer it, so its funding floor is set by a published f
 
 #### 6. Emergency Capacity and Surge
 
-every body publishes how much work it can carry. When an emergency or a sudden rise in work passes that limit, it adds capacity at once, paid first from its reserve down to its minimum and then by whoever funds it; the surge ends when the figures fall, and a surge that lasts raises the body's permanent capacity.
+every independent body publishes how much work it can carry. When an emergency or a sudden rise in work passes that limit, it adds capacity at once, paid first from its reserve down to its minimum and then by whoever funds it; the surge ends when the figures fall, and a surge that lasts raises the independent body's permanent capacity.
 
 [Source](../../core_07.000_independent_bodies.md#6-emergency-capacity-and-surge)
 
 ##### 6.1 Capacity Figures and Thresholds
 
-every body says in public how much work it can carry, measured the same way each time, so that lent staff, surge money, or a handover start by rule when it is overwhelmed, not when someone decides it is.
+every independent body says in public how much work it can carry, measured the same way each time, so that lent staff, surge money, or a handover start by rule when it is overwhelmed, not when someone decides it is.
 
 [Source](../../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds)
 
@@ -3568,7 +3568,7 @@ an Independent Body protects the personal data it sees, can demand the facts its
 
 ##### 7.1 Information Handling and Privacy
 
-the body publishes patterns about groups, never details about individuals, and never turns data against those who gave it.
+the independent body publishes patterns about groups, never details about individuals, and never turns data against those who gave it.
 
 [Source](../../core_07.000_independent_bodies.md#71-information-handling-and-privacy)
 
@@ -3592,7 +3592,7 @@ the body publishes patterns about groups, never details about individuals, and n
 
 ##### 7.2 Access to Information
 
-the body can demand the information its job needs from those it checks, and a refusal is published.
+the independent body can demand the information its job needs from those it checks, and a refusal is published.
 
 [Source](../../core_07.000_independent_bodies.md#72-access-to-information)
 
@@ -3610,13 +3610,13 @@ the body can demand the information its job needs from those it checks, and a re
 
 ##### 7.3 Open Work and Corrections
 
-the body publishes the basis for its work, corrects mistakes in public with the earlier version left visible, and shows each year how its past work held up.
+the independent body publishes the basis for its work, corrects mistakes in public with the earlier version left visible, and shows each year how its past work held up.
 
 [Source](../../core_07.000_independent_bodies.md#73-open-work-and-corrections)
 
 ##### 7.4 Audit and Challenge
 
-outside auditors check the body's books and work, and anyone it harms can challenge it before a forum that is not itself affected.
+outside auditors check the independent body's books and work, and anyone it harms can challenge it before a forum that is not itself affected.
 
 [Source](../../core_07.000_independent_bodies.md#74-audit-and-challenge)
 
@@ -3640,19 +3640,19 @@ outside auditors check the body's books and work, and anyone it harms can challe
 
 ##### 7.5 Open Decisions
 
-the body decides in the open, with votes, minutes, and later transcripts published.
+the independent body decides in the open, with votes, minutes, and later transcripts published.
 
 [Source](../../core_07.000_independent_bodies.md#75-open-decisions)
 
 ##### 7.6 Market-Moving Information, Gifts, and Conflicts
 
-no one in the body may profit from what it knows before the public does, or accept favors that could bend its work.
+no one in the independent body may profit from what it knows before the public does, or accept favors that could bend its work.
 
 [Source](../../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts)
 
 #### 8. The Bodies This Constitution Creates
 
-this is the map of the Independent Bodies every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which other bodies it works with most closely.
+this is the map of the Independent Bodies every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which others it works with most closely.
 
 [Source](../../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates)
 

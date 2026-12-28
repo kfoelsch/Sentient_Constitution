@@ -1211,6 +1211,9 @@
       ],
       "reason": "Navigation documents exist to point at the layers; their wrapper links are routing, not citations."
     },
+    "body-qualified-audit": {
+      "scope": "corpus"
+    },
     "ground-qualified-audit": {
       "scope": "corpus"
     },

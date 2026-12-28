@@ -607,6 +607,13 @@
       "status": "blocking"
     },
     {
+      "id": "BODY-QUALIFIED-01",
+      "legacy_ref": "body wording",
+      "summary": "The noun \"body\" says which kind of body it is (Independent Body, public body, enforcement body, governing body, covered body), or a plainer word takes its place; a bare \"the body\", \"a body\", \"each body\" or \"another body\" fails. Headings and link text are not matched. Older uses sit in a shrink-only baseline.",
+      "make_target": "body-qualified-audit",
+      "status": "blocking"
+    },
+    {
       "id": "GROUND-QUALIFIED-01",
       "legacy_ref": "ground wording",
       "summary": "The noun \"ground\" says which kind of ground it is (denial ground, revocation ground, reopening ground, System ground, institutional ground) or \"ground for ...\"; a bare \"a ground\", \"the grounds\", \"that ground\" or \"its own ground\" fails. Older uses sit in a shrink-only baseline.",
