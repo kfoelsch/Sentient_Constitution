@@ -196,47 +196,47 @@
     },
     {
       "name": "roll correction period",
-      "owner": "Subcore 7-A §4"
+      "owner": "Electoral Office §4"
     },
     {
       "name": "roll closing period",
-      "owner": "Subcore 7-A §4"
+      "owner": "Electoral Office §4"
     },
     {
       "name": "preliminary-results period",
-      "owner": "Subcore 7-A §5"
+      "owner": "Electoral Office §5"
     },
     {
       "name": "result certification period",
-      "owner": "Subcore 7-A §5"
+      "owner": "Electoral Office §5"
     },
     {
       "name": "register entry period",
-      "owner": "Subcore 7-A §7"
+      "owner": "Electoral Office §7"
     },
     {
       "name": "emergency full-evaluation period",
-      "owner": "Subcore 7-B §5"
+      "owner": "Public Policy Office §5"
     },
     {
       "name": "screening period",
-      "owner": "Subcore 7-B §4.5"
+      "owner": "Public Policy Office §4.5"
     },
     {
       "name": "evaluation period",
-      "owner": "Subcore 7-B §7"
+      "owner": "Public Policy Office §7"
     },
     {
       "name": "amendment update period",
-      "owner": "Subcore 7-B §7"
+      "owner": "Public Policy Office §7"
     },
     {
       "name": "default review interval",
-      "owner": "Subcore 7-B §8"
+      "owner": "Public Policy Office §8"
     },
     {
       "name": "costing lead time",
-      "owner": "Subcore 7-B §9"
+      "owner": "Public Policy Office §9"
     },
     {
       "name": "independent body term",
@@ -256,31 +256,31 @@
     },
     {
       "name": "outlook horizon",
-      "owner": "Subcore 7-C §4"
+      "owner": "Public Stewardship Office §4"
     },
     {
       "name": "outlook cycle",
-      "owner": "Subcore 7-C §4 and §8.1"
+      "owner": "Public Stewardship Office §4 and §8.1"
     },
     {
       "name": "planning-step interval",
-      "owner": "Subcore 7-C §7.3"
+      "owner": "Public Stewardship Office §7.3"
     },
     {
       "name": "first-plan lead time",
-      "owner": "Subcore 7-C §7.3"
+      "owner": "Public Stewardship Office §7.3"
     },
     {
       "name": "incentive program term",
-      "owner": "Subcore 7-C §9.2"
+      "owner": "Public Stewardship Office §9.2"
     },
     {
       "name": "withholding review interval",
-      "owner": "Subcore 7-C §10"
+      "owner": "Public Stewardship Office §10"
     },
     {
       "name": "research look-back period",
-      "owner": "Subcore 7-C §10"
+      "owner": "Public Stewardship Office §10"
     },
     {
       "name": "practice review interval",
@@ -292,11 +292,11 @@
     },
     {
       "name": "final decision period",
-      "owner": "Subcore 7-I §4"
+      "owner": "Public Disclosure Office §4"
     },
     {
       "name": "final-period window",
-      "owner": "Subcore 7-I §4"
+      "owner": "Public Disclosure Office §4"
     },
     {
       "name": "closing window",
@@ -336,7 +336,7 @@
     },
     {
       "name": "survey identity period",
-      "owner": "Subcore 7-F §6.2"
+      "owner": "Public Safety Office §6.2"
     }
   ],
   "scaled_windows": [

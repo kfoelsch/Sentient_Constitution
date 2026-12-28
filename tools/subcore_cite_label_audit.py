@@ -21,7 +21,7 @@ SUBCORE-CITE-02 (title, aligned with SECTION-CITE-NAME-01 for chapter citing):
     ``[Subcore 19-C — Voting Entitlement](…)``);
   - in a following capitalized gloss (``[Subcore 19-C](…) (*Voting Entitlement*)``); or
   - named immediately before a parenthetical cite
-    (``Public Risk Office ([Subcore 7-E](…))``).
+    (``Voting Entitlement ([Subcore 19-C](…))``).
   A lowercase note such as ``(*voting rules*)`` describes a cite but does not
   name it and fails, matching SECTION-CITE-NAME-01.
 
