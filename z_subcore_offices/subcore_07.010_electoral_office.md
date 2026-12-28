@@ -135,7 +135,7 @@ The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Ma
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** this competency gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
-- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [§8.4 Who Takes Part, and When a Draw Fails](#84-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [§8.5 Who Takes Part, and When a Draw Fails](#85-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](../core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
 
@@ -331,7 +331,7 @@ The office's duties under the register are:
 
 *In plain terms: when a public seat is filled by lottery, one group gives every candidate a secret code and another group, which cannot talk to the first, draws the winning code. Both groups are themselves picked by the same kind of lottery just beforehand, so no one knows whom to bribe.*
 
-The office runs every public draw that fills a seat, as the five subsections below set out.
+The office runs every public draw that fills a seat, as the six subsections below set out.
 
 <a id="81-which-draws"></a>
 #### 8.1 Which Draws
@@ -378,8 +378,19 @@ These rules hold in both the randomizer draw and the selection draw:
   - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public; and
   - **Watched, with a delay:** independent observers stay with each side from start to seal, under the same bar on contact. Each room is recorded, and the recordings are released once both results are opened.
 
-<a id="84-who-takes-part-and-when-a-draw-fails"></a>
-#### 8.4 Who Takes Part, and When a Draw Fails
+<a id="84-the-drawing-rooms"></a>
+#### 8.4 The Drawing Rooms
+
+*In plain terms: no signal can get in or out of the rooms, and phones and other devices are handed in at the door.*
+
+Each side draws in its own room, and these rules hold in both the randomizer draw and the selection draw:
+
+- **Shielded rooms:** each room is built as a Faraday cage, which blocks radio and other wireless signals. The shielding is tested just before the draw, and no cable or other link carries a signal out of the room or into it;
+- **No electronic devices:** everyone who enters, observers included, hands in every electronic device at the door and gets it back once both results are sealed. Only the draw's own recording equipment stays in the room; and
+- **Bodies and needed devices:** a medical or assistive device stays with the sentient who needs it, and a sentient who runs on electronic hardware may serve. In both cases, any link to the outside is switched off or blocked, and its absence is verified, without inspecting anyone's thoughts or private data.
+
+<a id="85-who-takes-part-and-when-a-draw-fails"></a>
+#### 8.5 Who Takes Part, and When a Draw Fails
 
 *In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing groups, and a draw that goes wrong is held again from the start.*
 
@@ -388,10 +399,10 @@ These rules cover the bodies and groups that take part, and a draw that goes wro
 - **No one runs its own draw:** where a seat to be filled is in the Electoral Office, an Integrity Forum, or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
 - **Sharing groups:** the same two groups may fill all the seats in one sitting of draws. Small adopters may share a pool of drawers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
 - **Fresh groups for the most sensitive seats:** each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has two groups of its own; and
-- **Void draw:** if a seal is broken, a bar on contact is not kept, or the two sets of codes do not match, the draw is void. It is held again from the randomizer draw, with new groups, and the reason is published.
+- **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, or the two sets of codes do not match, the draw is void. It is held again from the randomizer draw, with new groups, and the reason is published.
 
-<a id="85-what-is-published"></a>
-#### 8.5 What Is Published
+<a id="86-what-is-published"></a>
+#### 8.6 What Is Published
 
 *In plain terms: anyone can follow each step afterward, and every candidate can confirm that their own number was in the draw.*
 
