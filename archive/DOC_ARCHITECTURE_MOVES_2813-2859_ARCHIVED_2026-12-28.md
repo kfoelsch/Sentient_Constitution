@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2858
+# Archived doc_architecture move history: moves 2813–2859
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -95,3 +95,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and fifty-seventh move (Preserve router audit coverage for the folder migration, custodian, asked in session, 2026-12-28).** Switched the router's implementation folder list to the shared path names. A disposable trial of the planned layout showed that the audit otherwise read only the router file; with this change it reads the same 62 files as before. No corpus folder or translation moved.
 
 **Two thousand eight hundred and fifty-eighth move (Prepare router index output and reference audit paths, custodian, asked in session, 2026-12-28).** Updated the router audit and generated-index descriptions to use the shared joint-structure folder name, and the corpus-reference audit to use the shared implementation folder names. Their output is unchanged on the present layout. The folder migration and its translation update remain outstanding.
+
+**Two thousand eight hundred and fifty-ninth move (Keep office translations visible after the planned folder move, custodian, asked in session, 2026-12-28).** Updated the translation status report to discover numbered subcore files through the shared path helper and identify them by repository-relative path. Added a test for an office in a separate folder. The current report is unchanged; no folder or translation moved.

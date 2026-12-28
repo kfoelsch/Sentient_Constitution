@@ -1760,9 +1760,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2858:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2858_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2858_ARCHIVED_2026-12-28.md) (base commit `3952ff8d`). Entries retain their original wording.
-
-**Two thousand eight hundred and fifty-ninth move (Keep office translations visible after the planned folder move, custodian, asked in session, 2026-12-28).** Updated the translation status report to discover numbered subcore files through the shared path helper and identify them by repository-relative path. Added a test for an office in a separate folder. The current report is unchanged; no folder or translation moved.
+**Historical moves 2813–2859:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2859_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2859_ARCHIVED_2026-12-28.md) (base commit `57c937d3`). Entries retain their original wording.
 
 **Two thousand eight hundred and sixtieth move (Keep definition translation inventory pointed at the shared source folder, custodian, asked in session, 2026-12-28).** Updated the definition translation inventory to use the shared English definitions folder name. Translation files and their own definitions folders are unchanged. The folder migration remains in progress.
 
@@ -1886,5 +1884,7 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and seventh move (Unpack final 61 packed cross-reference sentences in 47 unsigned files — REF-DENSITY-01 Batch 5, antigravity, asked in session, 2026-12-28; layout only).** Unpacked the final 61 unsigned `REF-DENSITY-01` packed cross-reference sentences into concise bulleted lists (≤2 references per bullet) across 47 unsigned files (`corpus_forum.md`, `corpus_systems.md`, 11 subcores, 7 definition subfiles, 7 `cf_*` files, 12 `ci_*` files, 5 `cjs_*` files, and 3 `cs_*` files), preserving every duty, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/reference_density.json` by 61 entries (138 → 77, leaving **0 unsigned findings** across the entire repository; all 77 remaining entries are in custodian-signed-off files) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 195/195.
 
 **Two thousand nine hundred and eighth move (Data types named in the information rules for Independent Bodies, custodian, asked in the project thread, 2026-12-28).** Chapter Seven §7 gains *Data types*: all the data an Independent Body handles is typed under Subcore 4-A, and the type decides who may see it, how it is stored, and whether it may be passed on. The opening of Subcore 7-AN §7 says the same and adds that its own rules never loosen the data-type rules. Subcore 4-A already applied to all data, so this adds no new duty; before, only data typed on intake was mentioned (§7.1.1).
+
+**Two thousand nine hundred and ninth move (Chapter Seven §8.1 chart names each office's subcore, custodian, asked in the project thread, 2026-12-28).** Each of the 39 boxes now shows the office's subcore and the start of its file name under the title. The notes below the chart cited §5, §5.2, §6, and §6.4 as if they were still in the chapter; they now link to Subcore 7-AN, completing move 2906.
 
 **Next file:** [README.md](README.md)

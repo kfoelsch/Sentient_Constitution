@@ -222,60 +222,60 @@ For the forum families, the guarantees are stated here. Each office entry also n
 <a id="81-how-the-bodies-connect"></a>
 #### 8.1 How the Bodies Connect
 
-The chart shows the offices in six groups. A line between two groups means that offices in them work closely together under their subcores, and its label says what mainly passes between them. Lighter links, such as those from Finance to the information and technical offices, are left off the chart. Each office's own links are under *Works with:* in [§8.3 The Offices](#83-the-offices). It is a reading aid: the subcores and the entries in §8.2 (*The Forum Families*) and §8.3 (*The Offices*) control.
+The chart shows the offices in six groups. A line between two groups means that offices in them work closely together under their subcores, and its label says what mainly passes between them. Lighter links, such as those from Finance to the information and technical offices, are left off the chart. Each box gives the office's subcore and the start of its file name. Each office's own links are under *Works with:* in [§8.3 The Offices](#83-the-offices). It is a reading aid: the subcores and the entries in §8.2 (*The Forum Families*) and §8.3 (*The Offices*) control.
 
 ```mermaid
 flowchart TB
     subgraph SV["Services to sentients"]
-        A["Electoral"]
-        K["Creation and Invention"]
-        V["Education"]
-        O["Consular and Treaty"]
-        L["Remedy and Restoration"]
-        Z["Housing"]
-        AM["Essentials Supply"]
-        AF["Support and Care"]
-        AH["Refuge and Civil Registry"]
-        AJ["Advocate"]
+        A["Electoral<br/>Subcore 7-A · subcore_07.010"]
+        K["Creation and Invention<br/>Subcore 7-K · subcore_07.110"]
+        V["Education<br/>Subcore 7-V · subcore_07.220"]
+        O["Consular and Treaty<br/>Subcore 7-O · subcore_07.150"]
+        L["Remedy and Restoration<br/>Subcore 7-L · subcore_07.120"]
+        Z["Housing<br/>Subcore 7-Z · subcore_07.260"]
+        AM["Essentials Supply<br/>Subcore 7-AM · subcore_07.390"]
+        AF["Support and Care<br/>Subcore 7-AF · subcore_07.320"]
+        AH["Refuge and Civil Registry<br/>Subcore 7-AH · subcore_07.340"]
+        AJ["Advocate<br/>Subcore 7-AJ · subcore_07.360"]
     end
     subgraph IS["Information services"]
-        D["Information"]
-        I["Disclosure"]
-        F["Safety"]
-        X["Intelligence"]
-        AE["Data Protection"]
-        AL["Archives"]
+        D["Information<br/>Subcore 7-D · subcore_07.040"]
+        I["Disclosure<br/>Subcore 7-I · subcore_07.090"]
+        F["Safety<br/>Subcore 7-F · subcore_07.060"]
+        X["Intelligence<br/>Subcore 7-X · subcore_07.240"]
+        AE["Data Protection<br/>Subcore 7-AE · subcore_07.310"]
+        AL["Archives<br/>Subcore 7-AL · subcore_07.380"]
     end
     subgraph GO["Governance and oversight"]
-        C["Stewardship"]
-        B["Policy"]
-        G["Audit"]
-        AA["Inspection"]
-        M["Backup"]
-        W["Exceptional Powers Review"]
-        AD["Market Integrity"]
-        AG["Labor"]
-        AK["Registry and Licensing"]
+        C["Stewardship<br/>Subcore 7-C · subcore_07.030"]
+        B["Policy<br/>Subcore 7-B · subcore_07.020"]
+        G["Audit<br/>Subcore 7-G · subcore_07.070"]
+        AA["Inspection<br/>Subcore 7-AA · subcore_07.270"]
+        M["Backup<br/>Subcore 7-M · subcore_07.130"]
+        W["Exceptional Powers Review<br/>Subcore 7-W · subcore_07.230"]
+        AD["Market Integrity<br/>Subcore 7-AD · subcore_07.300"]
+        AG["Labor<br/>Subcore 7-AG · subcore_07.330"]
+        AK["Registry and Licensing<br/>Subcore 7-AK · subcore_07.370"]
     end
     subgraph FI["Finance"]
-        H["Tax"]
-        N["Compensation"]
-        R["Contracting"]
-        U["Reserve"]
-        AB["Monetary"]
-        AC["Financial Supervision"]
+        H["Tax<br/>Subcore 7-H · subcore_07.080"]
+        N["Compensation<br/>Subcore 7-N · subcore_07.140"]
+        R["Contracting<br/>Subcore 7-R · subcore_07.180"]
+        U["Reserve<br/>Subcore 7-U · subcore_07.210"]
+        AB["Monetary<br/>Subcore 7-AB · subcore_07.280"]
+        AC["Financial Supervision<br/>Subcore 7-AC · subcore_07.290"]
     end
     subgraph TE["Technical"]
-        E["Risk"]
-        J["Research Evaluation"]
-        T["Root-Cause Evaluation"]
-        S["Standards"]
-        Y["Health"]
+        E["Risk<br/>Subcore 7-E · subcore_07.050"]
+        J["Research Evaluation<br/>Subcore 7-J · subcore_07.100"]
+        T["Root-Cause Evaluation<br/>Subcore 7-T · subcore_07.200"]
+        S["Standards<br/>Subcore 7-S · subcore_07.190"]
+        Y["Health<br/>Subcore 7-Y · subcore_07.250"]
     end
     subgraph IE["Infrastructure and ecology"]
-        P["Infrastructure"]
-        Q["Ecology"]
-        AI["Emergency Management"]
+        P["Infrastructure<br/>Subcore 7-P · subcore_07.160"]
+        Q["Ecology<br/>Subcore 7-Q · subcore_07.170"]
+        AI["Emergency Management<br/>Subcore 7-AI · subcore_07.350"]
     end
     GO ---|"priorities and evaluations"| SV
     GO ---|"measures for decisions"| IS
@@ -291,9 +291,9 @@ flowchart TB
 
 Three offices serve every Independent Body, so the chart does not draw their link to each Independent Body:
 
-- **Audit:** the Public Audit Office verifies the figures of every Independent Body, under §5 (*Protected Funding*) and §6 (*Emergency Capacity and Surge*).
-- **Reserve:** the Public Reserve Office holds the reserve of every Independent Body, under §5.2 (*The Reserve*).
-- **Backup:** the Public Backup Office keeps a staffing view of every Independent Body and lends it trained staff, under §6.4 (*Staffing a Surge*).
+- **Audit:** the Public Audit Office verifies the figures of every Independent Body, under [Subcore 7-AN §5 Protected Funding](subcore_07.400_independent_body_requirements.md#5-protected-funding) and [Subcore 7-AN §6 Emergency Capacity and Surge](subcore_07.400_independent_body_requirements.md#6-emergency-capacity-and-surge).
+- **Reserve:** the Public Reserve Office holds the reserve of every Independent Body, under [Subcore 7-AN §5.2 The Reserve](subcore_07.400_independent_body_requirements.md#52-the-reserve).
+- **Backup:** the Public Backup Office keeps a staffing view of every Independent Body and lends it trained staff, under [Subcore 7-AN §6.4 Staffing a Surge](subcore_07.400_independent_body_requirements.md#64-staffing-a-surge).
 
 The Public Tax Office pays every Independent Body's funding floor, and the Public Root-Cause Evaluation Office may lead the analysis of any institution's failure.
 
