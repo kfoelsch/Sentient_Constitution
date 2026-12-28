@@ -178,7 +178,7 @@ An Independent Body stands outside the control of those it deals with:
 <a id="33-appointment-by-sortition"></a>
 #### 3.3 Appointment by Sortition
 
-*In plain terms: members are drawn by lot from everyone who passes a published competency test, so no one who wants to steer the body can choose who sits on it.*
+*In plain terms: this works more like a jury than an election. Anyone who passes the published test and has no conflict of interest can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.*
 
 An Independent Body's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the body can pick who sits on it.
 

@@ -3364,7 +3364,7 @@ no one outside the body can direct it, and punishing it for an unwelcome result 
 
 ##### 3.3 Appointment by Sortition
 
-members are drawn by lot from everyone who passes a published competency test, so no one who wants to steer the body can choose who sits on it.
+this works more like a jury than an election. Anyone who passes the published test and has no conflict of interest can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.
 
 [Source](../../core_07.000_independent_bodies.md#33-appointment-by-sortition)
 
