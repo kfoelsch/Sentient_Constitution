@@ -3364,7 +3364,7 @@ no one outside the body can direct it, and punishing it for an unwelcome result 
 
 ##### 3.3 Appointment by Sortition
 
-this works more like a jury than an election. Anyone who passes the published test and has no conflict of interest can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.
+this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest or a violation lock can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.
 
 [Source](../../core_07.000_independent_bodies.md#33-appointment-by-sortition)
 

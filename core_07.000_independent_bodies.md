@@ -178,7 +178,7 @@ An Independent Body stands outside the control of those it deals with:
 <a id="33-appointment-by-sortition"></a>
 #### 3.3 Appointment by Sortition
 
-*In plain terms: this works more like a jury than an election. Anyone who passes the published test and has no conflict of interest can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.*
+*In plain terms: this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest or a violation lock can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.*
 
 An Independent Body's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the body can pick who sits on it.
 
@@ -194,8 +194,9 @@ Every candidate enters the sortition pool through an open, published competency 
 - **Open entry:** any sentient who passes the competency gate enters the pool by applying. No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge; and
 - **Conflict screen:** before the draw, a candidate is set aside for a published reason if they:
   - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the body's work;
-  - **Barred seat:** hold a seat that *No dual roles* in [§3.4 Removal, Seats, and Dual Roles](#34-removal-seats-and-dual-roles) bars; or
-  - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+  - **Barred seat:** hold a seat that *No dual roles* in [§3.4 Removal, Seats, and Dual Roles](#34-removal-seats-and-dual-roles) bars;
+  - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); or
+  - **Violation lock:** are under a [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock), general or special, that closes the gated pathway to that seat, under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
   The conflict screen is open to challenge.
 
 <a id="332-running-the-draw"></a>
