@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T10:19:51+00:00",
+  "generated_at": "2026-12-28T10:21:41+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3130,9 +3130,9 @@
       ]
     },
     "z_subcore_offices/subcore_07.010_electoral_office.md": {
-      "total_lines": 581,
+      "total_lines": 583,
       "sections": [
-        {"header":"SUBCORE 7-A: ELECTORAL OFFICE","level":1,"line_start":2,"line_end":581,"anchor":"#subcore-7-a-electoral-office"},
+        {"header":"SUBCORE 7-A: ELECTORAL OFFICE","level":1,"line_start":2,"line_end":583,"anchor":"#subcore-7-a-electoral-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":22,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Electoral Office Exists","level":3,"line_start":75,"line_end":115,"anchor":"#2-why-the-electoral-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":116,"line_end":156,"anchor":"#3-independence-and-placement"},
@@ -3149,7 +3149,7 @@
         {"header":"5.3 Checking the Result","level":4,"line_start":260,"line_end":271,"anchor":"#53-checking-the-result"},
         {"header":"6. Emergencies","level":3,"line_start":272,"line_end":289,"anchor":"#6-emergencies"},
         {"header":"7. Selection-Funding Register","level":3,"line_start":290,"line_end":317,"anchor":"#7-selection-funding-register"},
-        {"header":"8. Public Draws","level":3,"line_start":318,"line_end":467,"anchor":"#8-public-draws"},
+        {"header":"8. Public Draws","level":3,"line_start":318,"line_end":469,"anchor":"#8-public-draws"},
         {"header":"8.1 Which Draws","level":4,"line_start":337,"line_end":349,"anchor":"#81-which-draws"},
         {"header":"8.2 How Each Draw Works","level":4,"line_start":350,"line_end":359,"anchor":"#82-how-each-draw-works"},
         {"header":"8.3 The Three Draws","level":4,"line_start":360,"line_end":394,"anchor":"#83-the-three-draws"},
@@ -3158,17 +3158,17 @@
         {"header":"8.3.3 The Selection Draw","level":5,"line_start":386,"line_end":394,"anchor":"#833-the-selection-draw"},
         {"header":"8.4 Keeping the Two Groups Apart","level":4,"line_start":395,"line_end":412,"anchor":"#84-keeping-the-two-groups-apart"},
         {"header":"8.5 The Drawing Rooms","level":4,"line_start":413,"line_end":424,"anchor":"#85-the-drawing-rooms"},
-        {"header":"8.6 Certifying the Facility","level":4,"line_start":425,"line_end":438,"anchor":"#86-certifying-the-facility"},
-        {"header":"8.7 Who Takes Part, and When a Draw Fails","level":4,"line_start":439,"line_end":454,"anchor":"#87-who-takes-part-and-when-a-draw-fails"},
-        {"header":"8.8 What Is Published","level":4,"line_start":455,"line_end":467,"anchor":"#88-what-is-published"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":468,"line_end":496,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Proportional Scaling","level":3,"line_start":497,"line_end":513,"anchor":"#10-proportional-scaling"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":514,"line_end":581,"anchor":"#11-statistical-process-control"},
-        {"header":"11.1 Processes It Watches","level":4,"line_start":530,"line_end":542,"anchor":"#111-processes-it-watches"},
-        {"header":"11.2 Security Incidents That Could Compromise the Vote","level":4,"line_start":543,"line_end":581,"anchor":"#112-security-incidents-that-could-compromise-the-vote"},
-        {"header":"11.2.1 Machines, Ballots, and Custody","level":5,"line_start":548,"line_end":556,"anchor":"#1121-machines-ballots-and-custody"},
-        {"header":"11.2.2 Roll, Voters, and Draws","level":5,"line_start":557,"line_end":566,"anchor":"#1122-roll-voters-and-draws"},
-        {"header":"11.2.3 Incident Review, Security Details, and Reporting","level":5,"line_start":567,"line_end":581,"anchor":"#1123-incident-review-security-details-and-reporting"}
+        {"header":"8.6 Certifying the Facility","level":4,"line_start":425,"line_end":440,"anchor":"#86-certifying-the-facility"},
+        {"header":"8.7 Who Takes Part, and When a Draw Fails","level":4,"line_start":441,"line_end":456,"anchor":"#87-who-takes-part-and-when-a-draw-fails"},
+        {"header":"8.8 What Is Published","level":4,"line_start":457,"line_end":469,"anchor":"#88-what-is-published"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":470,"line_end":498,"anchor":"#9-records-audit-and-challenge"},
+        {"header":"10. Proportional Scaling","level":3,"line_start":499,"line_end":515,"anchor":"#10-proportional-scaling"},
+        {"header":"11. Statistical Process Control","level":3,"line_start":516,"line_end":583,"anchor":"#11-statistical-process-control"},
+        {"header":"11.1 Processes It Watches","level":4,"line_start":532,"line_end":544,"anchor":"#111-processes-it-watches"},
+        {"header":"11.2 Security Incidents That Could Compromise the Vote","level":4,"line_start":545,"line_end":583,"anchor":"#112-security-incidents-that-could-compromise-the-vote"},
+        {"header":"11.2.1 Machines, Ballots, and Custody","level":5,"line_start":550,"line_end":558,"anchor":"#1121-machines-ballots-and-custody"},
+        {"header":"11.2.2 Roll, Voters, and Draws","level":5,"line_start":559,"line_end":568,"anchor":"#1122-roll-voters-and-draws"},
+        {"header":"11.2.3 Incident Review, Security Details, and Reporting","level":5,"line_start":569,"line_end":583,"anchor":"#1123-incident-review-security-details-and-reporting"}
       ]
     },
     "z_subcore_offices/subcore_07.020_public_policy_office.md": {

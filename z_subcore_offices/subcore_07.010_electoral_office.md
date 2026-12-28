@@ -433,7 +433,9 @@ Every drawing facility has an on-site team of auditors and technical staff:
 - **Before the draw:**
   - **Every facility ready:** each facility that could be picked is certified before the location is announced, so that the preparations do not show which one it will be; and
   - **Certified again on the day:** the facility in use is certified again just before the draw begins, covering the shielding, the search of the rooms, the drawing tools, the recording equipment, and the seals; and
-- **After the draw:** before anyone but the drawers and observers enters or anything is moved, the team certifies that the seals held, the shielding still works, no hidden device is present, and the drawing tools and recording equipment are the ones certified before and show no sign of tampering.
+- **After the draw:**
+  - **Certified once more:** before anyone else enters or anything is moved, the team certifies that the seals held, the shielding still works, no hidden device is present, and the drawing tools and recording equipment are the ones certified before and show no sign of tampering; and
+  - **Results wait:** the results of the selection draw are opened only once this certificate is signed or refused, so that no one can refuse it because of who won.
 
 <a id="87-who-takes-part-and-when-a-draw-fails"></a>
 #### 8.7 Who Takes Part, and When a Draw Fails
