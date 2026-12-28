@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/crossref_matrix.schema.json",
-  "generated_at": "2026-12-28T09:38:07+00:00",
+  "generated_at": "2026-12-28T09:45:03+00:00",
   "description": "Source-derived file-to-file Markdown reference graph.",
   "format": "interned-v1",
   "layout": {"nodes": "[id, type]", "anchors": "distinct anchor strings", "edges": "[source_index, [[target_index, count, [anchor_index, ...]], ...]]"},
@@ -2294,7 +2294,7 @@
 "#cf-15415-10-restricted-information-authority",
 "#cjs-14105-1-child-neglect--care-duty-failure-tier-a",
 "#cjs-14105-7-an-ordinary-year-with-no-filing-and-no-sensitive-role",
-"#82-the-two-rounds",
+"#82-the-randomizer-draw-and-the-selection-draw",
 "#52-violation-route-descriptor-catalog-and-measurement-roles",
 "#incentive-alignment-adoption-transition-carve-out",
 "#44-special-violation-rules",

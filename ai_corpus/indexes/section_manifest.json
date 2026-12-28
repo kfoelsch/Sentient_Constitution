@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T09:38:06+00:00",
+  "generated_at": "2026-12-28T09:45:02+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3149,7 +3149,7 @@
         {"header":"7. Selection-Funding Register","level":3,"line_start":290,"line_end":317,"anchor":"#7-selection-funding-register"},
         {"header":"8. Public Draws","level":3,"line_start":318,"line_end":406,"anchor":"#8-public-draws"},
         {"header":"8.1 Which Draws","level":4,"line_start":337,"line_end":349,"anchor":"#81-which-draws"},
-        {"header":"8.2 The Two Rounds","level":4,"line_start":350,"line_end":366,"anchor":"#82-the-two-rounds"},
+        {"header":"8.2 The Randomizer Draw and the Selection Draw","level":4,"line_start":350,"line_end":366,"anchor":"#82-the-randomizer-draw-and-the-selection-draw"},
         {"header":"8.3 Keeping the Two Groups Apart","level":4,"line_start":367,"line_end":381,"anchor":"#83-keeping-the-two-groups-apart"},
         {"header":"8.4 Who Takes Part, and When a Draw Fails","level":4,"line_start":382,"line_end":393,"anchor":"#84-who-takes-part-and-when-a-draw-fails"},
         {"header":"8.5 What Is Published","level":4,"line_start":394,"line_end":406,"anchor":"#85-what-is-published"},

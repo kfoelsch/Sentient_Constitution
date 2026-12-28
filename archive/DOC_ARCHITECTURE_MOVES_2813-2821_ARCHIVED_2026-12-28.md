@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2820
+# Archived doc_architecture move history: moves 2813–2821
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -19,3 +19,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and nineteenth move (Tier 3 section_split: clear all 9 entries across Chapters Thirteen through Fifteen — 100% of Chapters One through Sixteen now at 0, 40 → 31, custodian, asked in session, 2026-12-27, layout only).** Split all 9 `SECTION-SPLIT-01` entries across Chapters Thirteen through Fifteen into numbered subsections with lead-in prose (`subcore_13.010_cross_adopter_checks_remedy_durability.md` §3 → §§3.1–3.3, §4 → §§4.1–4.3; `subcore_14.010_misconduct_pattern_applications.md` §3 → §§3.1–3.3, §4.3 → §§4.3.1–4.3.5, §5.1 → §§5.1.1–5.1.6, §7.2 → §§7.2.1–7.2.6, §8 → §§8.1–8.2; and `subcore_15.020_forum_case_seats_contest_routing.md` §6 → §§6.1–6.2, §7 → §§7.1–7.3), bringing **100% of Chapters One through Sixteen** to **0** in `SECTION-SPLIT-01`. Also broke overlong bullets into sub-bullets across those sections, shrinking `tools/architecture/baselines/structure_density.json` by 5 (1580 → 1575), shrank `tools/architecture/baselines/section_split.json` (40 → 31), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
 
 **Two thousand eight hundred and twentieth move (Reconcile two Spanish definition drafts, custodian, asked in session, 2026-12-27).** Reused the migrated Spanish text for Def.P-S1 and Def.P-S6 after comparing their English entries with the signed baseline. Corrected source links and article numbering, and recorded the drafts as awaiting review. Other languages remain pending. Published translations are unchanged. Committed.
+
+**Two thousand eight hundred and twenty-first move (Draft signed Subcore 17-B spending sections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for §§3.1, 3.2 and 4.2 in all 19 languages against the source signed in move 2818. Updated coverage and the tracker. Other headings remain pending. Drafts are unpublished. Committed.

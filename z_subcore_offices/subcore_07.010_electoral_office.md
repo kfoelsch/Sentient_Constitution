@@ -346,20 +346,20 @@ The two-round blind draw fills every seat that this Constitution fills by lot, u
 
 A draw that does not fill a seat, such as one that picks a sample for audit or assigns one matter, follows the rules of the text that calls for it.
 
-<a id="82-the-two-rounds"></a>
-#### 8.2 The Two Rounds
+<a id="82-the-randomizer-draw-and-the-selection-draw"></a>
+#### 8.2 The Randomizer Draw and the Selection Draw
 
-*In plain terms: the first round picks the sentients who will do the drawing. The second round uses them to fill the seat. In each round, one side hands out codes, the other side draws codes, and neither knows what the other did.*
+*In plain terms: the randomizer draw picks the sentients who will do the drawing. The selection draw uses them to fill the seat. In each draw, one side hands out codes, the other side draws codes, and neither knows what the other did.*
 
-Each round has two sides that work at the same time and apart. One side gives each entry number a code, by chance. The other side draws codes, by chance, from an identical set. An entry is chosen only when the two results are put together:
+The two rounds are the **randomizer draw**, which picks the drawers, and the **selection draw**, which fills the seat. Each has two sides that work at the same time and apart. One side gives each entry number a code, by chance. The other side draws codes, by chance, from an identical set. An entry is chosen only when the two results are put together:
 
 - **Entry numbers, not names:** the body that certifies a pool gives each entrant a private entry number and publishes the list of numbers, without names, before the draw. No one who takes part in the draw is told whose number is whose;
-- **First round, picking the drawers:**
+- **Randomizer draw, picking the drawers:**
   - **The two sides:** the Electoral Office gives the codes, and an Integrity registrar draws them;
-  - **The pool of drawers:** it holds sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body. It has a published minimum size, large enough that no one could realistically reach its members in advance. Whoever is a candidate in the draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out; and
+  - **The pool of drawers:** it holds sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body. It has a published minimum size, large enough that no one could realistically reach its members in advance. Whoever is a candidate in the selection draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out; and
   - **The result:** the first codes drawn form the coding group and the next form the picking group, each of a published size of at least three; and
-- **Second round, filling the seat:**
-  - **Straight after:** it begins as soon as the first round has named the two groups;
+- **Selection draw, filling the seat:**
+  - **Straight after:** it begins as soon as the randomizer draw has named the two groups;
   - **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat; and
   - **Strata:** where the draw is stratified, each stratum has its own set of codes.
 
@@ -368,7 +368,7 @@ Each round has two sides that work at the same time and apart. One side gives ea
 
 *In plain terms: the two sides cannot talk to each other or to anyone outside until both results are sealed, and no one ever picks a code by choice.*
 
-These rules hold in both rounds:
+These rules hold in both the randomizer draw and the selection draw:
 
 - **Chance, not choice:**
   - **Physical method:** codes are given and drawn by a published physical method, tested before use, such as well-mixed tokens drawn from a container; and
@@ -388,7 +388,7 @@ These rules cover the bodies and groups that take part, and a draw that goes wro
 - **No one runs its own draw:** where a seat to be filled is in the Electoral Office, an Integrity Forum, or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
 - **Sharing groups:** the same two groups may fill all the seats in one sitting of draws. Small adopters may share a pool of drawers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
 - **Fresh groups for the most sensitive seats:** each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has two groups of its own; and
-- **Void draw:** if a seal is broken, a bar on contact is not kept, or the two sets of codes do not match, the draw is void. It is held again from the first round, with new groups, and the reason is published.
+- **Void draw:** if a seal is broken, a bar on contact is not kept, or the two sets of codes do not match, the draw is void. It is held again from the randomizer draw, with new groups, and the reason is published.
 
 <a id="85-what-is-published"></a>
 #### 8.5 What Is Published

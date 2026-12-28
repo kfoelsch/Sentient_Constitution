@@ -1759,9 +1759,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2820:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2820_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2820_ARCHIVED_2026-12-28.md) (base commit `e5b56bf9`). Entries retain their original wording.
-
-**Two thousand eight hundred and twenty-first move (Draft signed Subcore 17-B spending sections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for §§3.1, 3.2 and 4.2 in all 19 languages against the source signed in move 2818. Updated coverage and the tracker. Other headings remain pending. Drafts are unpublished. Committed.
+**Historical moves 2813–2821:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2821_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2821_ARCHIVED_2026-12-28.md) (base commit `558aa6c2`). Entries retain their original wording.
 
 **Two thousand eight hundred and twenty-second move (Reconcile citation titles in Chapters 5–21, custodian, asked in session, 2026-12-27).** Updated verified citation titles, link paths and navigation in Chapters 5, 12, 18, 19, 20 and 21 across 19 languages. Kept earlier pins for substantive changes and refreshed the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1864,5 +1862,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **Safeguards added to the proposal:** physical drawing with no choice of code, no outside contact until both results are sealed, observers, recordings released afterward, entry numbers in place of names, fresh groups for each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office, and a void draw where a safeguard fails.
 - **Scope:** every seat filled by lot, assemblies included. Draws that pick a sample for audit or assign one matter are outside it.
 - **Matching edits:** Chapter Seven §3.3.2 (which replaces the wording of move 2868), Subcore 7-A §§1, 3.1, and 11.2.2, Subcore 19-D §§5.1 and 6.1, Subcore 10-B §9.2.2, Subcore 7-G §8, and Subcore 7-AL §7.2. Subcore 7-A was signed off before this move, so its new text awaits the custodian's review.
+
+**Two thousand eight hundred and seventy-first move (Name the two rounds of a public draw the randomizer draw and the selection draw, custodian, asked in the project thread, 2026-12-28; wording only).** The first round of the two-round blind draw, which picks the drawers, is now the **randomizer draw**. The second, which fills the seat, is the **selection draw**. Renamed in [Subcore 7-A](z_subcore_offices/subcore_07.010_electoral_office.md) §§8.2 to 8.4 (the heading of §8.2 changed with its links), Chapter Seven §3.3.2, and Subcore 10-B §9.2.2. No duty or scope changed.
 
 **Next file:** [README.md](README.md)

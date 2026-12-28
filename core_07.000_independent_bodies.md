@@ -209,8 +209,8 @@ The draw is a two-round blind draw under published rules, with safeguards for st
 
 - **The draw:** a two-round blind draw, set out in full in [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws):
   - **How it works:**
-    - **Two groups:** one group gives each candidate a code by chance, while a second group draws the winning code by chance from an identical set;
-    - **The groups are drawn too:** both groups are picked by the same method just before the draw, so that no one knows in advance who will serve; and
+    - **Randomizer draw:** this first round picks two groups of drawers by lot just before the selection draw, so that no one knows in advance who will serve;
+    - **Selection draw:** this second round fills the seat. One group gives each candidate a code by chance, while the other group draws the winning code by chance from an identical set; and
     - **No contact:** the groups have no contact with each other or with anyone outside until both results are sealed, and the results are opened together.
   - **Authority and integrity:**
     - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, and may not change the pool. Another body takes its part where the seat is its own; and
