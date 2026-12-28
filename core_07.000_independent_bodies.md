@@ -210,14 +210,14 @@ The draw is a three-round blind draw under published rules, with safeguards for 
 - **The draw:** a three-round blind draw, set out in full in [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws):
   - **How it works:** three draws, one after the other, use the same method. One side gives each entrant a code by chance, while the other side draws the winning codes by chance from an identical set. The two sides have no contact with each other or with anyone outside until both results are sealed, and the results are opened together:
     - **Location draw:** this first round picks the regional facility where the other two are held, which auditors and technical staff on site certify before and after, so that no one can prepare a place in advance;
-    - **Randomizer draw:** this second round picks the two groups who will do the drawing, just before the selection draw, so that no one knows in advance who will serve; and
+    - **Randomizer draw:** this second round picks the two groups who will do the drawing, and the observers who will watch them, just before the selection draw, so that no one knows in advance who will serve; and
     - **Selection draw:** this third round fills the seat, with those two groups as the two sides and the candidates as the entrants.
   - **Authority and integrity:**
     - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, and may not change the pool. Another body takes its part where the seat is its own; and
     - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism).
   - **Openness and publication:**
     - **Published first:** the method, and a list of the candidates by number and not by name, are published before the draw;
-    - **Watched and recorded:** independent observers watch each group, and the recordings are released once both results are opened; and
+    - **Watched and recorded:** observers, themselves drawn by lot, watch each group, and the recordings are released once both results are opened; and
     - **Result published:** the codes given, the codes drawn, the pool size, and the names of those drawn are published together, so that anyone can confirm the result.
 - **Balance:** the draw may be stratified so that the body reflects the fields or places it serves, but only by criteria published before the pool opens;
 - **Thin pool:** where fewer candidates pass than a published minimum (by default, three for each open seat):

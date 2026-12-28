@@ -354,12 +354,12 @@ A draw that does not fill a seat, such as one that picks a sample for audit or a
 Each draw has two sides that work at the same time and apart. One side gives each entry number a code, by chance. The other side draws codes, by chance, from an identical set. An entry is chosen only when the two results are put together. No one who takes part knows what the numbers stand for:
 
 - **Entry numbers, not names:** the body that certifies a pool gives each entrant a private entry number and publishes the list of numbers, without names, before the draw. No one who takes part in the draw is told whose number is whose; and
-- **Seat not named:** no drawer is told which seat is being filled until both results are opened. A drawer's stakes are screened from what they disclosed when they joined the pool, so the screening does not name the seat.
+- **Seat not named:** no drawer or observer is told which seat is being filled until both results are opened. Their stakes are screened from what they disclosed when they joined the pool, so the screening does not name the seat.
 
 <a id="83-the-three-draws"></a>
 #### 8.3 The Three Draws
 
-*In plain terms: the first draw picks the place, the second picks the sentients who will do the drawing, and the third fills the seat.*
+*In plain terms: the first draw picks the place, the second picks the sentients who will do the drawing and those who will watch, and the third fills the seat.*
 
 Every seat is filled by three draws, one after the other. Each uses the method of [§8.2 How Each Draw Works](#82-how-each-draw-works).
 
@@ -376,11 +376,15 @@ The **location draw** picks the drawing facility where the other two draws are h
 <a id="832-the-randomizer-draw"></a>
 ##### 8.3.2 The Randomizer Draw
 
-The **randomizer draw** picks the sentients who will do the drawing:
+The **randomizer draw** picks the sentients who will do the drawing and the observers who will watch them:
 
 - **The two sides:** the Electoral Office gives the codes, and an Integrity registrar draws them;
-- **The pool of drawers:** it holds sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body. It has a published minimum size, large enough that no one could realistically reach its members in advance. Whoever is a candidate in the selection draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out; and
-- **The result:** the first codes drawn form the coding group and the next form the picking group, each of a published size of at least three.
+- **The pool of drawers and observers:**
+  - **Who is in it:** it holds sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body;
+  - **Size:** it has a published minimum size, large enough that no one could realistically reach its members in advance; and
+  - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
+- **The result:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three; and
+- **Observers for the early draws:** the location draw and the randomizer draw come before these observers are picked, so they are watched by two groups of observers that the randomizer draw of the sitting before picked for them.
 
 <a id="833-the-selection-draw"></a>
 ##### 8.3.3 The Selection Draw
@@ -407,7 +411,7 @@ These rules hold in all three draws:
   - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
   - **Fixed times:** both sides start at the same published time and hand over their sealed results at the same published time. Neither is told when the other has finished;
   - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for the location draw, at the time set in [§8.3.1 The Location Draw](#831-the-location-draw)); and
-  - **Watched, with a delay:** independent observers stay with each side from start to seal, under the same bar on contact. Each room is recorded, and the recordings are released once both results are opened.
+  - **Watched, with a delay:** observers drawn by lot under [§8.3.2 The Randomizer Draw](#832-the-randomizer-draw) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
 
 <a id="85-the-drawing-rooms"></a>
 #### 8.5 The Drawing Rooms
@@ -440,7 +444,7 @@ Every drawing facility has an on-site team of auditors and technical staff:
 <a id="87-who-takes-part-and-when-a-draw-fails"></a>
 #### 8.7 Who Takes Part, and When a Draw Fails
 
-*In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing groups, drawers cannot be rewarded afterward, and a draw that goes wrong is held again from the start.*
+*In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing groups, drawers and observers cannot be rewarded afterward, and a draw that goes wrong is held again from the start.*
 
 These rules cover the bodies and groups that take part, and a draw that goes wrong:
 
@@ -449,8 +453,8 @@ These rules cover the bodies and groups that take part, and a draw that goes wro
   - **Sharing groups:** the same two groups may fill all the seats in one sitting of draws. Small adopters may share a pool of drawers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
   - **Fresh groups for the most sensitive seats:** each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has two groups of its own; and
 - **Afterward:**
-  - **No reward:** for a published period after the draw, no drawer may take a job, contract, gift, or other benefit from a sentient they helped seat, or from that sentient's new body;
-  - **Protected reporting:** a drawer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
+  - **No reward:** for a published period after the draw, no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new body;
+  - **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
   - **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, a facility certificate is missing or refused, or the two sets of codes do not match, the draw is void. It is held again from the location draw, with new groups, and the reason is published.
 
 <a id="88-what-is-published"></a>
