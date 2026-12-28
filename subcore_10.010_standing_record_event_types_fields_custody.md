@@ -50,7 +50,9 @@ Subcore 10-A is the constitutional owner of four pieces of Standing Record detai
 
 *In plain terms: a Standing Record follows a sentient wherever they go, so it has to mean the same thing everywhere.*
 
-Standing Records move between adopters, forums, and systems, and effects on standing are drawn from them in [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). If each adopter chose its own fields, its own event types, or its own answer to a missing seat, the same Standing Record could be complete in one place and void in another, and a Chartered Party could leave a seat empty to keep its own Standing Records in its own hands. One set of fields, one guide to event types, and one route for gaps and informal work, the same for every adopter, keep Standing Records portable, comparable, and out of the subject's control.
+Standing Records move between adopters, forums, and systems, and effects on standing are drawn from them in [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). If each adopter chose its own fields, its own event types, or its own answer to a missing seat, the same Standing Record could be complete in one place and void in another, and a Chartered Party could leave a seat empty to keep its own Standing Records in its own hands.
+
+One set of fields, one guide to event types, and one route for gaps and informal work, the same for every adopter, keep Standing Records portable, comparable, and out of the subject's control.
 
 **Grounded in:**
 

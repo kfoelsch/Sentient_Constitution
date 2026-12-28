@@ -80,7 +80,9 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 
 *In plain terms: those who create a risk are the last to want it seen, and those who suffer from it often cannot see it until it is too late. Someone independent has to look, and has to be kept apart from the official statistics so that both stay honest.*
 
-[Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) puts risk to others at the center of the Constitution: exposing others to risk they did not accept is a wrong even when no harm follows, and restricting others in risk's name needs a shown danger. Both rules depend on someone seeing the risk in time. Without an independent watcher, the main sources of that information are those who carry the risk, who gain by understating it, and those who would restrict others, who may gain by overstating it. Forums and locks act after a filing or a violation finding. The Public Stewardship Office looks decades ahead. No body watches present risk to others across every field, in public, with no stake in the answer.
+[Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) puts risk to others at the center of the Constitution: exposing others to risk they did not accept is a wrong even when no harm follows, and restricting others in risk's name needs a shown danger. Both rules depend on someone seeing the risk in time.
+
+Without an independent watcher, the main sources of that information are those who carry the risk, who gain by understating it, and those who would restrict others, who may gain by overstating it. Forums and locks act after a filing or a violation finding. The Public Stewardship Office looks decades ahead. No body watches present risk to others across every field, in public, with no stake in the answer.
 
 <a id="21-why-apart-from-the-public-information-office"></a>
 #### 2.1 Why Apart from the Public Information Office

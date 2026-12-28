@@ -50,7 +50,9 @@ Subcore 9-E is the constitutional owner of three procedures of institutional rec
 
 *In plain terms: if each adopter set its own rules for clearing new authority, some would wave power through and others would use the wait to block rivals.*
 
-New authority over others is where an Institution can do the most harm before anyone looks, and where a forum can do the most harm by never answering. One procedure, the same for every adopter and scaled only by institution class, keeps both risks small: the Institution waits, the forum must answer inside fixed windows or the authority clears for the time being, apart from the exceptions in [§3.4 Risks of New Material Authority](#34-risks-of-new-material-authority), and only six named blockers can stop it. The same is true of reopening: a governance failure that matters reaches every System it touches, without stopping any of them and without letting the Institution choose which ones are looked at again.
+New authority over others is where an Institution can do the most harm before anyone looks, and where a forum can do the most harm by never answering. One procedure, the same for every adopter and scaled only by institution class, keeps both risks small: the Institution waits, the forum must answer inside fixed windows or the authority clears for the time being, apart from the exceptions in [§3.4 Risks of New Material Authority](#34-risks-of-new-material-authority), and only six named blockers can stop it.
+
+The same is true of reopening: a governance failure that matters reaches every System it touches, without stopping any of them and without letting the Institution choose which ones are looked at again.
 
 **Grounded in:**
 
@@ -240,7 +242,9 @@ flowchart TD
 
 #### 3.3 Blockers to Clearing New Material Authority
 
-The lead forum may decline to clear new material authority only for one of these blockers. Blocker 2 is mostly a matter of plain fact, read from the Charter Role Map and the authority chain, and an automated screen can run it ([§3.2 Recertification for New Material Authority](#32-recertification-for-new-material-authority)). Blockers 1, 3, 4, 5, and 6 call for judgment, so a screen may flag them and only a sentient reviewer may state them. Each must be shown on evidence about the new authority or about the Institution's readiness to hold it, and the forum states it on the Institutional Certification Record with what would clear it:
+The lead forum may decline to clear new material authority only for one of these blockers. Blocker 2 is mostly a matter of plain fact, read from the Charter Role Map and the authority chain, and an automated screen can run it ([§3.2 Recertification for New Material Authority](#32-recertification-for-new-material-authority)).
+
+Blockers 1, 3, 4, 5, and 6 call for judgment, so a screen may flag them and only a sentient reviewer may state them. Each must be shown on evidence about the new authority or about the Institution's readiness to hold it, and the forum states it on the Institutional Certification Record with what would clear it:
 
 1. **Misaligned authority:** The new authority would violate a [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) or a Rights Floor protection, or the evaluations in [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) to [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) find a certification defect in it, and no certification condition could contain the problem.
 2. **No accountability for it:** No accountable office can be named for the new authority, or no independent route can reach it, as [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (items 3 and 5) requires.
