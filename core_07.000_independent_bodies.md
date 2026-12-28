@@ -330,7 +330,7 @@ The draw is a three-round blind draw under published rules, with safeguards for 
     - **Selection draw:** this third round fills the seat, with those two groups as the two sides and the candidates as the entrants.
   - **Authority and integrity:**
     - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, and may not change the pool. Another body takes its part where the seat is its own; and
-    - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism).
+    - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism). Everyone who takes part first swears the oath of office, and knowingly tampering with a draw is anti-constitutional misconduct under [Subcore 14-A §5.3 Tampering with a Public Draw](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw).
   - **Openness and publication:**
     - **Published first:** the method, and a list of the candidates by number and not by name, are published before the draw;
     - **Watched and recorded:** observers, themselves drawn by lot, watch each group, and the recordings are released once both results are opened; and

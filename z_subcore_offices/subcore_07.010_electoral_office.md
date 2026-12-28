@@ -331,7 +331,7 @@ The office's duties under the register are:
 
 *In plain terms: when a public seat is filled by lottery, one group gives every candidate a secret code and another group, which cannot talk to the first, draws the winning code. The place and both groups are themselves picked by the same kind of lottery beforehand, so no one knows where to go or whom to bribe.*
 
-The office runs every public draw that fills a seat, as the eight subsections below set out.
+The office runs every public draw that fills a seat, as the nine subsections below set out.
 
 <a id="81-which-draws"></a>
 #### 8.1 Which Draws
@@ -449,16 +449,33 @@ Every drawing facility has an on-site team of auditors and technical staff:
 These rules cover the bodies and groups that take part, and a draw that goes wrong:
 
 - **Who takes part:**
+  - **Oath first:** everyone who takes part in a draw first swears or affirms the oath of office under [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*):
+    - **Who swears:** the drawers, the observers, the on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility), the Integrity registrar, and the staff of the Electoral Office, the Public Archives Office, or any body that takes their part;
+    - **When:** drawers and observers swear when they join the pool, and everyone else before their first work on a draw;
+    - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
+    - **Without it:** no one who has not sworn may take part. A sentient who declines is left out, with no other penalty. Candidates swear when they take the seat;
   - **No one runs its own draw:** where a seat to be filled is in the Electoral Office, an Integrity Forum, or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
   - **Sharing groups:** the same two groups may fill all the seats in one sitting of draws. Small adopters may share a pool of drawers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
   - **Fresh groups for the most sensitive seats:** each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has two groups of its own; and
 - **Afterward:**
   - **No reward:** for a published period after the draw, no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new body;
   - **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
-  - **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, a facility certificate is missing or refused, or the two sets of codes do not match, the draw is void. It is held again from the location draw, with new groups, and the reason is published.
+  - **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, a facility certificate is missing or refused, or the two sets of codes do not match, someone who took part had not sworn the oath, or tampering is verified, the draw is void. It is held again from the location draw, with new groups, and the reason is published.
 
-<a id="88-what-is-published"></a>
-#### 8.8 What Is Published
+<a id="88-tampering-with-a-draw"></a>
+#### 8.8 Tampering with a Draw
+
+*In plain terms: rigging a public draw is an attack on this Constitution itself. Those who do it are treated that way, and they lose their place in the positions that keep public power honest.*
+
+Knowingly tampering with a public draw, or trying to, is anti-constitutional misconduct under [Subcore 14-A §5.3 Tampering with a Public Draw](../subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw), whoever does it and whether or not it changed who was drawn:
+
+- **Sent to a forum:** the office, an observer, or anyone on the on-site team who finds signs of tampering reports them at once to an Integrity Forum, or to an independent backup forum where the draw was for an Integrity Forum's own seat. The tools, seals, and recordings are kept as evidence;
+- **The lock that follows:** a final designation under [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) brings the mandatory [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](../subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock). It never lifts on time alone, and restoration is exceptional;
+- **Lesser cases:** where no final anti-constitutional misconduct designation follows, a verified violation still carries ordinary locks under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks), which may close every role in a public draw and every seat filled by one; and
+- **Honest mistakes:** a dropped token, a misread code, or another honest mistake may void the draw, but it is not tampering.
+
+<a id="89-what-is-published"></a>
+#### 8.9 What Is Published
 
 *In plain terms: anyone can follow each step afterward, and every candidate can confirm that their own number was in the draw.*
 

@@ -189,6 +189,7 @@ Operational safeguards for sortition integrity belong in designated implementati
 Verification and conflict checks guard the draw itself:
 
 - the three-round blind draw of [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws), for every draw that fills a seat;
+- the oath of office for everyone who takes part in such a draw, before they take part;
 - randomization verification; and
 - conflict screening.
 
@@ -207,8 +208,9 @@ Role separation and transparency guard ongoing operations:
 
 Protected reporting and response procedures address suspected capture:
 
-- protected escalation; and
-- response to capture allegations.
+- protected escalation;
+- response to capture allegations; and
+- treatment of tampering as anti-constitutional misconduct under [Subcore 14-A §5.3 Tampering with a Public Draw](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw).
 
 <a id="6-lot-drawn-from-an-elected-pool"></a>
 

@@ -956,6 +956,7 @@ These ten are the only special locks. The following fact families do not create 
 - Rights-Floor waiver or unconstitutional contract devices;
 - contest-pathway or info-sphere flooding;
 - infrastructure denial or dependency cutoff;
+- tampering with a public draw;
 - obstruction of accountability, apart from the forum-integrity and required-recusal trigger in [§4.5.1 Forum-Service Standing Lock](#451-forum-service-standing-lock); and
 - verified cruelty character, apart from the trigger in [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock).
 
