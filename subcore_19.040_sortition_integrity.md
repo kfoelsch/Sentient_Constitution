@@ -310,7 +310,7 @@ The members are drawn from the certified pool by the public draw:
 <a id="73-when-candidates-are-scarce"></a>
 #### 7.3 When Candidates Are Scarce
 
-*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent body pays for the move.*
+*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent body pays for the move there and back.*
 
 A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). These rules then apply:
 
@@ -319,7 +319,7 @@ A pool is thin where fewer candidates pass than a published minimum (by default,
   - **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
     - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
     - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool;
-    - **Moving costs paid:** the Independent Body pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
+    - **Moving costs paid:** the Independent Body pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, and of moving them back when their service ends, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
     - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
   - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Subcore 7-M §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.130_public_backup_office.md#54-thin-candidate-pools);
 - **While the pool is thin:**
