@@ -135,7 +135,7 @@ The chapter leaves the certification rules to the certification chapters, the st
 
 *In plain terms: every right needs a place where a sentient can be heard when it is denied. This chapter exists so that place is fair, independent, timely, and actually reachable.*
 
-A right that cannot be brought before someone independent is only a hope. Disputes also go wrong in predictable ways: the powerful choose a friendly venue, a case is passed between offices until it lapses, or the body being challenged hears the challenge. This chapter supervises the forums, decides which forum hears a matter by its primary stake, and keeps any body from judging its own case.
+A right that cannot be brought before someone independent is only a hope. Disputes also go wrong in predictable ways: the powerful choose a friendly venue, a case is passed between offices until it lapses, or the institution being challenged hears the challenge. This chapter supervises the forums, decides which forum hears a matter by its primary stake, and keeps any institution from judging its own case.
 
 **Grounded in:**
 
@@ -695,10 +695,10 @@ Where credible evidence indicates **capture**, compromise, coercive control, coo
 
 #### 6.5 Capacity Failure Is Heard Outside the Starved Body
 
-A claim that a forum family, remedy system, or standing-integration function is under capacity — designed backlog, inaccessible intake, chronic underfunding, chronic milestone failure, or a tripped [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) remedy-parity tripwire — is an anti-self-judging matter. The body whose capacity is in question must not be the sole finder of fact on its own capacity.
-- The **Integrity** family is the default lead for capacity-failure claims, with the **section 6** backup pairs applying where Integrity is itself the body in question.
+A claim that a forum family, remedy system, or standing-integration function is under capacity — designed backlog, inaccessible intake, chronic underfunding, chronic milestone failure, or a tripped [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) remedy-parity tripwire — is an anti-self-judging matter. The institution whose capacity is in question must not be the sole finder of fact on its own capacity.
+- The **Integrity** family is the default lead for capacity-failure claims, with the **section 6** backup pairs applying where Integrity is itself the forum in question.
 - Any affected party, protected reporter, or self-organized group under [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) may file a capacity-failure claim. It is heard on a Tier B window under **Chapter Sixteen section 5** unless the Forum Case Record shows Tier A stakes.
-- The body in question must supply its published [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) and **Chapter Sixteen section 5** backlog figures, and may give evidence, but must not control the capacity-failure finding or the corrective order.
+- The institution in question must supply its published [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) and **Chapter Sixteen section 5** backlog figures, and may give evidence, but must not control the capacity-failure finding or the corrective order.
 - A capacity-failure finding is a [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) durability failure. It routes corrective orders to the [primary-stakes](#4-default-venue-and-primary-stakes) family responsible for staffing and funding and, where the pattern is chronic or concealed, opens the ordinary Chapter Ten (*Standing Assessment*) path.
 
 ---

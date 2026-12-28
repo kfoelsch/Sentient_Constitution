@@ -63,7 +63,7 @@ Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assemb
 
 *In plain terms: someone has to make the general rules and set the budget, in public, and answer for it. An assembly does that, and keeps the executive in check.*
 
-General rules and budgets bind everyone, so they must be made in the open by a body the community can see, question, and replace. Forums decide cases and Independent Bodies check and measure, but neither makes general rules. Without a standing assembly, that work drifts to executives and staff who answer to no one. This chapter puts it in an accountable body and fences it with the Rights Floor.
+General rules and budgets bind everyone, so they must be made in the open by an institution the community can see, question, and replace. Forums decide cases and Independent Bodies check and measure, but neither makes general rules. Without a standing assembly, that work drifts to executives and staff who answer to no one. This chapter puts it in an accountable body and fences it with the Rights Floor.
 
 **Grounded in:**
 
@@ -186,7 +186,7 @@ The table names each type, who declares it, and the powers it may unlock:
 | Ecological or slow-onset crisis | Drought, crop failure, toxic release, ecosystem collapse | Tier matching the affected area | Equitable rationing of water or food; limits on extraction or emissions; relocation support; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |
 | Economic or supply collapse | Payment-system failure, hyperinflation, shortage of essential goods | Tier matching the affected market | Rationing of essentials; temporary price limits; continuity of payments and benefits; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |
 | Mass displacement | Large arrival or flight of sentients after disaster, war, or invasion | Tier receiving or losing the population | Emergency reception and shelter; requisition housing with compensation; coordination across tiers; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |
-| Institutional breakdown | An assembly or forum cannot meet or reach quorum; or no backup in a matter's escalation chain has the capacity to rule on it in time ([Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)) | Next tier up, or the forum fallback route | Fallback operation of the stalled body; temporary substitute seats by draw; an emergency panel giving preliminary rulings on backlogged matters of the emergency's urgency tier or a less urgent one; the body's emergency capacity reserve, reserve training, and rapid promotions; all limited to restoring and growing capacity | Tier 2, ending as soon as the body can meet; a capacity emergency is automatic and needs no confirmation (see *Capacity emergencies* in §8.3 (*Emergencies That Start Automatically*)) |
+| Institutional breakdown | An assembly or forum cannot meet or reach quorum; or no backup in a matter's escalation chain has the capacity to rule on it in time ([Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)) | Next tier up, or the forum fallback route | Fallback operation of the stalled body; temporary substitute seats by draw; an emergency panel giving preliminary rulings on backlogged matters of the emergency's urgency tier or a less urgent one; the stalled body's emergency capacity reserve, reserve training, and rapid promotions; all limited to restoring and growing capacity | Tier 2, ending as soon as the stalled body can meet; a capacity emergency is automatic and needs no confirmation (see *Capacity emergencies* in §8.3 (*Emergencies That Start Automatically*)) |
 
 A declaration unlocks only the powers listed for its type. Using a power of another type needs a new declaration.
 
@@ -284,12 +284,12 @@ Each tier builds and protects its emergency response reserve as follows:
 - **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the rules of [Chapter Seven §5.2.6 One Standard for Every Public Reserve](core_07.000_independent_bodies.md#526-one-standard-for-every-public-reserve). Outside an emergency it is not lent, pledged, or spent;
 - **Three-year minimum, five-year target:** it holds at least the **emergency reserve minimum**, which is three funding cycles of the tier's expected response costs. Its published target is, by default, five funding cycles of those costs. The tier may set a higher target, never a lower one;
 - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
-- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Chapter Seven §5.2.2 Building and Restoring the Reserve](core_07.000_independent_bodies.md#522-building-and-restoring-the-reserve) sets for a body's reserve.
+- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Chapter Seven §5.2.2 Building and Restoring the Reserve](core_07.000_independent_bodies.md#522-building-and-restoring-the-reserve) sets for an Independent Body's reserve.
 
 <a id="862-unlocking-it"></a>
 ##### 8.6.2 Unlocking It
 
-Access to the reserve follows the type of emergency while leaving other bodies' reserves untouched:
+Access to the reserve follows the type of emergency while leaving the Independent Bodies' reserves untouched:
 
 - **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
 - **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and

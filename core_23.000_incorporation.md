@@ -244,17 +244,17 @@ This section sets out the safeguards that protect incorporated text:
 
 <br>
 
-*In plain terms: this is a model constitution about systems that affect sentients. A body can make it enforceable for itself only by deliberately adopting it through the published rules. If a body has not adopted it, the Constitution cannot be enforced against that body on the basis of adoption. That does not change what the Constitution says or mean its protections can be read more narrowly. Making this Constitution public does not, by itself, change or cancel any applicable law.*
+*In plain terms: this is a model constitution about systems that affect sentients. A community or institution can make it enforceable for itself only by deliberately adopting it through the published rules. If a community or institution has not adopted it, the Constitution cannot be enforced against it on the basis of adoption. That does not change what the Constitution says or mean its protections can be read more narrowly. Making this Constitution public does not, by itself, change or cancel any applicable law.*
 
 #### 5.1 What It Is
 
-This Sentient Constitution is a **model constitution**. In its own terms, it speaks to systems that materially affect sentients. It becomes **enforceable** for a particular adopter — a jurisdiction, federation, polity, organization, system, or other body — **only after valid adoption** under **Chapter Twenty-One** (*Ratification and Adoption*) and this chapter. Until then, it may guide, inform, or serve as a reference, but it has no independent power to enforce against non-adopters.
+This Sentient Constitution is a **model constitution**. In its own terms, it speaks to systems that materially affect sentients. It becomes **enforceable** for a particular adopter — a jurisdiction, federation, polity, organization, system, or other organized body — **only after valid adoption** under **Chapter Twenty-One** (*Ratification and Adoption*) and this chapter. Until then, it may guide, inform, or serve as a reference, but it has no independent power to enforce against non-adopters.
 
 #### 5.2 Who May Adopt
 
 The following rules address who may adopt and the scope of adoption:
 
-- Valid adopters may include — without limitation — constitutional federations, polities, sovereign or cooperative entities, organizations, system operators, system-developer consortia, or any other body that can bind itself and the systems under its authority to these obligations.
+- Valid adopters may include — without limitation — constitutional federations, polities, sovereign or cooperative entities, organizations, system operators, system-developer consortia, or any other organized body that can bind itself and the systems under its authority to these obligations.
 - Adoption may cover the whole Constitution or only specified chapters, articles, or obligations, consistent with **Chapter Twenty-One** (*Amendment and Ratification*) and **Chapter Twenty** (*Non-Regression*) non-regression rules.
 - Partial adoption may not wipe out the non-regression floor.
 - Incorporation and partial adoption must not be used to shrink land, consultation, or free, prior, and informed consent (FPIC) duties the adopter already bears under its own law or binding documents.

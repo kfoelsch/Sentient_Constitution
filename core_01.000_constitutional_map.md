@@ -204,7 +204,7 @@ Chapter Four (*Foundational Rights*) owns and produces the following:
 
 *In plain terms: a system or institution of real impact publishes a System Charter or Institutional Charter that says what it may do and who holds each seat. Then, before a materially binding act moves, separate who starts it, who checks or authorizes it, who holds the official record, and who reviews a challenge. The roles may scale to the setting, but the same actor and its control line cannot quietly hold the seats that check its own act.*
 
-This section summarizes the requirements for System Charters, Institutional Charters, and separation of duties, and the chapter on bodies that must stand apart from those they check. It also explains what each produces.
+This section summarizes the requirements for System Charters, Institutional Charters, and separation of duties, and the chapter on institutions that must stand apart from those they check. It also explains what each produces.
 
 **[Chapter Five — System and Institutional Charters](core_05.000_charters.md#chapter-five-system-and-institutional-charters)**
 
@@ -234,8 +234,8 @@ This section summarizes the requirements for System Charters, Institutional Char
 
 **[Chapter Seven — Independent Bodies](core_07.000_independent_bodies.md)**
 
-- **What it owns:** What makes a body independent, the rule for naming a body as an Independent Body, and the list of Independent Bodies every adopter must have, each with its guarantees to sentients in one line.
-- **What it produces:** One standard that every Independent Body meets, so a body's independence is checked the same way wherever it sits. Each listed body's full operating rules sit in its own subcore file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
+- **What it owns:** What makes an institution independent, the rule for naming an institution as an Independent Body, and the list of Independent Bodies every adopter must have, each with its guarantees to sentients in one line.
+- **What it produces:** One standard that every Independent Body meets, so an Independent Body's independence is checked the same way wherever it sits. Each listed Independent Body's full operating rules sit in its own subcore file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
 #### 7.1 Four-Seat Separation Map
 

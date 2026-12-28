@@ -849,7 +849,7 @@ This sub-Article sets the terms for every search or seizure that **Article VII-F
 
 A [Warrant](z_subcore_definitions/privacy_and_information.md#defo-i9-warrant) is given only on these terms:
 
-- **An independent forum:** the forum is separate from the body that asks, and decides before the search or seizure happens.
+- **An independent forum:** the forum is separate from the institution that asks, and decides before the search or seizure happens.
 - **Specific facts:** verified facts give good reason to believe that a named thing or sentient connected to a violation or a danger will be found in a named place. A rumor, a risk score, a group the sentient belongs to, or protected activity is never enough.
 - **Narrow terms:** the warrant names the place, who or what may be looked for or taken, who may act, and when it expires. Less intrusive means would not work. No warrant is open-ended or covers a whole group or area.
 

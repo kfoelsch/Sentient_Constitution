@@ -575,6 +575,10 @@
       "snippet": "overlong | Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement | - **Protection against being pushed out:** Sometimes AI, automation, or simil"
     },
     {
+      "key": "core_04.020_rights_part_c.md::0043aa92b746",
+      "snippet": "overlong | Article XVI-D: Authentic Voices and System-Mediated Influence | - **Bulk contact:** Where the same or a substantially similar approach reaches a cove"
+    },
+    {
       "key": "core_04.020_rights_part_c.md::016408895e0a",
       "snippet": "ungrouped | Article XI-C: Hard Content | - be truly needed (**Necessity**);"
     },
@@ -583,12 +587,16 @@
       "snippet": "ungrouped | Article XIII-B: Institutional Formation and Business Creation | - licensing regimes, authorization thresholds, or procedural complexity designed to "
     },
     {
-      "key": "core_04.020_rights_part_c.md::0dc82adf4d46",
-      "snippet": "overlong | Article XI-D: Right of Silence | - **No oaths of belief:** no investigation, forum, or other body may require a sentient to state or "
+      "key": "core_04.020_rights_part_c.md::1a80be3cd72d",
+      "snippet": "inline-list | Article XVI: Influence and Anti-Corruption Safeguards | *In plain terms: **Article XVI** (*Influence and Anti-Corruption Safeguards*) guards the c"
     },
     {
       "key": "core_04.020_rights_part_c.md::1bb5c87f094f",
       "snippet": "ungrouped | Article XV: Non-Capture and Integrity of Office | - **Who is covered:** The safeguards below apply to every [**covered body**](z_subcore_definitions"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::1e6b8f68d68f",
+      "snippet": "overlong | Article XVI-D: Authentic Voices and System-Mediated Influence | - **Systems on the deciding side:** Where a covered body uses a system to receive, so"
     },
     {
       "key": "core_04.020_rights_part_c.md::2883764ecda3",
@@ -601,10 +609,6 @@
     {
       "key": "core_04.020_rights_part_c.md::2e1541d6d3a4",
       "snippet": "overlong | Article XVI-B: Conflicts of Interest, Gifts, and Benefits | - **Public to private seats:** separately, a sentient who leaves a public Primary Role ta"
-    },
-    {
-      "key": "core_04.020_rights_part_c.md::33661580b996",
-      "snippet": "inline-list | Article XVI: Influence and Anti-Corruption Safeguards | *In plain terms: **Article XVI** (*Influence and Anti-Corruption Safeguards*) guards the b"
     },
     {
       "key": "core_04.020_rights_part_c.md::33e2b5117c63",
@@ -663,10 +667,6 @@
       "snippet": "ungrouped | Article XV-D: Oath of Office and Stewardship | - **Public office:** every sentient who takes a public office, including a seat in a forum or an Ind"
     },
     {
-      "key": "core_04.020_rights_part_c.md::63ccbd4383b9",
-      "snippet": "inline-list | Article XV: Non-Capture and Integrity of Office | *In plain terms: **Article XV** (*Non-Capture and Integrity of Office*) keeps the bodies that de"
-    },
-    {
       "key": "core_04.020_rights_part_c.md::6852ddd831a3",
       "snippet": "overlong | Article XIII-B: Institutional Formation and Business Creation | - **Authentic formation:** A sentient may form or run an institution or enterprise on"
     },
@@ -681,6 +681,10 @@
     {
       "key": "core_04.020_rights_part_c.md::7557f02003b4",
       "snippet": "ungrouped | Article XV-B: Procedural Integrity and External Review | - **Requirement:** At defined intervals, independent external review of covered bodies is m"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::883fa6cae168",
+      "snippet": "overlong | Article XI-D: Right of Silence | - **No oaths of belief:** no investigation, forum, or other institution may require a sentient to st"
     },
     {
       "key": "core_04.020_rights_part_c.md::8ce2a850b20e",
@@ -703,8 +707,8 @@
       "snippet": "ungrouped | Article XI: Conscience, Expression, Silence, and Press | - **Article XI-A** (*Freedom of Conscience, Religion, and Comparable Worldview*) states the"
     },
     {
-      "key": "core_04.020_rights_part_c.md::c3b8a1743ea9",
-      "snippet": "overlong | Article XVI-D: Authentic Voices and System-Mediated Influence | - **Systems on the deciding side:** Where a body uses a system to receive, sort, summ"
+      "key": "core_04.020_rights_part_c.md::b59f6b814a02",
+      "snippet": "inline-list | Article XV: Non-Capture and Integrity of Office | *In plain terms: **Article XV** (*Non-Capture and Integrity of Office*) keeps the covered bodies"
     },
     {
       "key": "core_04.020_rights_part_c.md::d2cdfc9ab354",
@@ -717,10 +721,6 @@
     {
       "key": "core_04.020_rights_part_c.md::d6f84b03cee5",
       "snippet": "ungrouped | Article XII-A: Assembly, Dissent, and Peaceful Protest | - demonstrations, marches, vigils, and sit-ins;"
-    },
-    {
-      "key": "core_04.020_rights_part_c.md::defe41bc8b68",
-      "snippet": "overlong | Article XVI-D: Authentic Voices and System-Mediated Influence | - **Bulk contact:** Where the same or a substantially similar approach reaches a body"
     },
     {
       "key": "core_04.020_rights_part_c.md::e195357ae878",
@@ -1643,14 +1643,6 @@
       "snippet": "ungrouped | 3.5 Integrity Forums | - integrity of office;"
     },
     {
-      "key": "core_16.000_forum_families_escalation_timeliness_support.md::0928290adaad",
-      "snippet": "overlong | 7.5 What an Institutional Emergency Also Unlocks | - **Reserve spent:** when a body's emergency capacity reserve is spent while the emergency continu"
-    },
-    {
-      "key": "core_16.000_forum_families_escalation_timeliness_support.md::099bac9bf1c2",
-      "snippet": "overlong | 7.5 What an Institutional Emergency Also Unlocks | - **Reserve funds:** each body that decides matters holds a published emergency capacity reserve, "
-    },
-    {
       "key": "core_16.000_forum_families_escalation_timeliness_support.md::0a532a0c3ca6",
       "snippet": "ungrouped | 5.3 Windows for Particular Steps | - **Default window:** A required step that states no window of its own takes the default window unde"
     },
@@ -1787,6 +1779,10 @@
       "snippet": "ungrouped | 3.4 Environment Forums | - environmental-alignment approval;"
     },
     {
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::a8ae48e3cf5f",
+      "snippet": "overlong | 7.5 What an Institutional Emergency Also Unlocks | - **Reserve funds:** each deciding body holds a published emergency capacity reserve, scaled to it"
+    },
+    {
       "key": "core_16.000_forum_families_escalation_timeliness_support.md::aa9c2cb1a4c1",
       "snippet": "ungrouped | 7.4 Emergency Panels | - **Grade of the emergency:** the emergency is graded by the most urgent tier, under *Materiality ti"
     },
@@ -1845,6 +1841,10 @@
     {
       "key": "core_16.000_forum_families_escalation_timeliness_support.md::ce5840a7e679",
       "snippet": "ungrouped | Sentience-Status Adjudication (**Article VI-B** (*Sentience-Status Adjudication Floor*) Implementation Hook) | - **lead family** — Technical Forum D"
+    },
+    {
+      "key": "core_16.000_forum_families_escalation_timeliness_support.md::cfea7a5fb9e9",
+      "snippet": "overlong | 7.5 What an Institutional Emergency Also Unlocks | - **Reserve spent:** when a deciding body's emergency capacity reserve is spent while the emergenc"
     },
     {
       "key": "core_16.000_forum_families_escalation_timeliness_support.md::d08108a959ef",
@@ -1923,16 +1923,12 @@
       "snippet": "overlong-prose | 8. Continuity of Public Functions and Handover | A public function never lapses because the institution that holds it cannot carry it out. A **"
     },
     {
-      "key": "core_19.000_governance.md::29682c2272da",
-      "snippet": "overlong | 3.2.2 Eligibility for Governing and Critical-Stewardship Roles | - **Youth seat:** a body may keep a [Youth Seat](z_subcore_definitions/development_f"
+      "key": "core_19.000_governance.md::1de5c2f6c8e2",
+      "snippet": "ungrouped | 5.3 Public Institutions Supporting Stewardship | - **Long-horizon outlook and guidance:** the institution that publishes the long-term outlook and s"
     },
     {
       "key": "core_19.000_governance.md::2d688c47f488",
       "snippet": "ungrouped | 3.2.4 Selection-Funding Boundaries | - **What the boundaries are and where they apply:**"
-    },
-    {
-      "key": "core_19.000_governance.md::4f8607a6255a",
-      "snippet": "ungrouped | 5.3 Public Institutions Supporting Stewardship | - **Long-horizon outlook and guidance:** the body that publishes the long-term outlook and stewards"
     },
     {
       "key": "core_19.000_governance.md::504f60b6aaa2",
@@ -1965,6 +1961,10 @@
     {
       "key": "core_19.000_governance.md::8c8e165d98bc",
       "snippet": "ungrouped | 6.1 Entitlement and Eligibility | - **The only ground for withholding:** only a final designation of anti-constitutional misconduct fo"
+    },
+    {
+      "key": "core_19.000_governance.md::a3e6b018c2e4",
+      "snippet": "overlong | 3.2.2 Eligibility for Governing and Critical-Stewardship Roles | - **Youth seat:** an institution may keep a [Youth Seat](z_subcore_definitions/devel"
     },
     {
       "key": "core_19.000_governance.md::acd48f062930",

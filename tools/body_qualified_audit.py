@@ -73,9 +73,11 @@ _OTHER_SENSE = re.compile(r"\s+(?:of|weight|mass|temperature|parts?|heat|fluids?
 _HEADING = re.compile(r"^\s*(?:<a [^>]*></a>\s*)?#{1,6}\s")
 _LINK_TEXT = re.compile(r"\[[^\]]*\](?=\()")
 _CITED_TITLE = re.compile(r"§+\s?[\d.]+[*]*\s+\(?\*[^*]+\*")  # §7 (*Working with Other Bodies*)
-# The physical body, as in "body and mind", "minds and bodies", "a mind and body".
+# The physical body, as in "body and mind", "a body or a mind", "their own body".
 _PHYSICAL = re.compile(
-    r"\b(?:body\s+(?:and|or)\s+(?:the\s+)?minds?|minds?\s+(?:and|or)\s+(?:the\s+)?bod(?:y|ies))\b", re.IGNORECASE
+    r"\b(?:body\s*(?:,|and|or)\s+(?:the\s+|a\s+)?minds?|minds?\s+(?:and|or)\s+(?:the\s+|a\s+)?bod(?:y|ies)"
+    r"|(?:their|one['’]s|sentient['’]s)\s+own\s+body|self-ownership of body|sentient, its body)\b",
+    re.IGNORECASE,
 )
 
 

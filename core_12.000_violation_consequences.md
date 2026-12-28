@@ -309,7 +309,7 @@ No-offset and contribution visibility remain governed by [Subcore 10-B §4.4 Lin
 
 *In plain terms: a public apology or acknowledgment, if used on a restorative pathway, must be voluntary, sincere, and non-degrading. Refusal alone does not raise sanctions. A fake or abusive apology does not count as repair.*
 
-Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act. No body may require an apology, under the *No oaths of belief* provision of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+Where restorative pathways for a verified violation include public acknowledgment or apology, accountable parties may voluntarily choose that expression as a supplementary accountability act. No institution may require an apology, under the *No oaths of belief* provision of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 
 - The choice is permitted where it supports repair, trust restoration, or community healing.
 - Such expression must be:
@@ -820,7 +820,7 @@ This rule fills the attachment fields as follows:
 <a id="446-influence-pathway-locks"></a>
 ##### 4.4.6 Influence-Pathway Locks
 
-*In plain terms: an influence-pathway lock closes the routes used to shape a decision, either to on-record contact only or, where that is not enough, to no contact with the bodies it names. It never reaches open advocacy.*
+*In plain terms: an influence-pathway lock closes the routes used to shape a decision, either to on-record contact only or, where that is not enough, to no contact with the institutions it names. It never reaches open advocacy.*
 
 This rule fills the attachment fields as follows:
 
@@ -828,15 +828,15 @@ This rule fills the attachment fields as follows:
 
 - **Gated pathway:** the [Influence Pathway](z_subcore_definitions/standing.md#defa36-influence-pathway), closed in one of two forms:
   - **On-record-only lock**, the default: closes every route except the matter's open Forum Case Record and contact that is recorded and disclosed under [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*). It bars private channels, access seats, benefit exchange, manufactured support, and pressure.
-  - **No-contact lock:** also closes recorded contact with the bodies, office-holders, or systems it names. The sentient can still file on the matter's open Forum Case Record, and the protections in [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict) stay in place.
+  - **No-contact lock:** also closes recorded contact with the institutions, office-holders, or systems it names. The sentient can still file on the matter's open Forum Case Record, and the protections in [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict) stay in place.
 - **Finding:** a verified violation finding in which the sentient's use of an influence route was part of the violation.
 - **Choosing the form:** the on-record-only lock is the default. The no-contact lock applies only where an on-record-only lock could not contain the risk ([§4.2 Proportionality and Calibration](#42-proportionality-and-calibration)). The Violation Axis slot does not decide the form.
 
 **Risk and protection:**
 
 - **Risk:** recurrence of the same distortion of a decision through the same route, including through an intermediary, affiliate, shell, successor, or system acting for the sentient. Those routes are closed with the sentient's own ([§5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
-- **Protected subjects or interests:** the bodies, office-holders, and systems that decide, the other participants in their matters, and affected sentients whose matters rest on the open Forum Case Record.
-- **Does not by itself restrict:** open advocacy, petition, public comment, testimony, defense, whistleblowing, or the access of an affected sentient to a body that must hear them.
+- **Protected subjects or interests:** the institutions, office-holders, and systems that decide, the other participants in their matters, and affected sentients whose matters rest on the open Forum Case Record.
+- **Does not by itself restrict:** open advocacy, petition, public comment, testimony, defense, whistleblowing, or the access of an affected sentient to an institution that must hear them.
 
 **Correction, and how the lock is classed:**
 
@@ -1010,7 +1010,7 @@ The full terms are in [Subcore 12-A — §3.3 Institutional Authority Standing L
 - **Trigger:** a verified violation finding, still open or not repaired in a way that matters, that the subject made real use of an institution, an enterprise, or an office in one to carry out the violation: by directing it, by hiding who controls it, by a knowingly false formation check statement or certification evidence, by retaliation, by suppressing a protected report, or by keeping a misaligned reward after notice.
 - **What it closes:** governing, controlling, or owning authority in that institution or enterprise, its successors and controlled, nominee-, shell-, or proxy-held entities, and named look-alikes where the verified risk would recur. It also closes forming a successor, alone or through others ([§4.1.7 Successors](#417-successors)). The lock follows the authority, not the label.
 - **What it leaves open:** forming or leading other institutions or enterprises that are not successors; joining, working in, or being served by any of them in a role without that authority; the existence of the institution itself; passive holdings without control; and wages, the Rights-Floor minimums, survival-critical access, and the required audit, challenge, and remedy pathways.
-- **The institution is not stopped:** it fills the authority with another lawful holder, and a body that knowingly seats the subject, directly or through a nominee, or anyone who knowingly forms a successor for the subject, commits evasion of the lock.
+- **The institution is not stopped:** it fills the authority with another lawful holder, and an institution that knowingly seats the subject, directly or through a nominee, or anyone who knowingly forms a successor for the subject, commits evasion of the lock.
 - **How it lifts:** only on an independent restoration finding, including an authenticity finding shown in conduct, control, and rewards. Founder status, capital, indispensability, prior contribution, reputation, or apology cannot lift it by itself.
 - **Honest error is not a trigger:** knowledge is shown by verified facts and is not presumed from falsity alone.
 

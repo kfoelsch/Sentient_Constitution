@@ -31,6 +31,8 @@ class BodyQualifiedTests(unittest.TestCase):
         self.assertEqual(phrases("A body of law is not a body weight."), [])
         self.assertEqual(phrases("Each sentient decides about their body."), [])
         self.assertEqual(phrases("Care for body and mind, and how the mind and the body react."), [])
+        self.assertEqual(phrases("It never reaches into a body or a mind, or what they do to their own body."), [])
+        self.assertEqual(phrases("The subject's own body may not issue the hold."), ["own body"])
 
     def test_ignores_code_link_targets_and_headings(self) -> None:
         self.assertEqual(phrases("See `the body` and [the rule](core_the_body.md)."), [])

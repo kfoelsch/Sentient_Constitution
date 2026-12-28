@@ -187,7 +187,7 @@ A System of Class L or higher must publish and maintain a [System Charter](z_sub
 
 ##### 3.1.1 A Scope Document Kept Under Another Name
 
-A body may already have a published document that describes the scope of its operations but has a different name. It can use that document to meet its duty to publish a System Charter or Institutional Charter under [§3.1 Who Must Publish](#31-who-must-publish) only if:
+An institution may already have a published document that describes the scope of its operations but has a different name. It can use that document to meet its duty to publish a System Charter or Institutional Charter under [§3.1 Who Must Publish](#31-who-must-publish) only if:
 
 - the document includes at least the information required by [§5 What System and Institutional Charters Must State](#5-what-system-and-institutional-charters-must-state); and
 - the document is identified as the Chartered Party's System Charter or Institutional Charter, and the reasons are recorded.
@@ -645,7 +645,7 @@ The map can change in two ways, and each has its own route:
   - **Notice and a chance to contest:** For the record seat, the contest seat, and any verify-or-authorize seat the map places, the new version takes effect only after notice and a chance to contest. Notice goes at once to the subject, each claimant, and each challenger on every open Standing Record the seat touches.
   - **Where a contest goes:** A contest goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not only to the path the System Charter or Institutional Charter names for amendments, and a pending contest holds the change back: the current holder stays in the seat.
   - **What the new holder must show:** The Chartered Party must show that the new holder passes every test in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
-    - The tests have one objective: the seat must be held by a body that cannot be pressured by, or favor, the subject, a claimant, or a challenger, and that keeps the Standing Record safe and open to challenge.
+    - The tests have one objective: the seat must be held by an institution that cannot be pressured by, or favor, the subject, a claimant, or a challenger, and that keeps the Standing Record safe and open to challenge.
     - The new holder must therefore sit outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of those parties, must not hold two seats for the same Standing Record or host in a reciprocal or circular arrangement, must keep the Standing Record and its audit trail intact, route challenges the day they arrive, charge no fee, and disclose who funds and governs it.
   - **An empty seat:** A seat that is actually empty is handled under [§6.7 Gaps in the Map for Operator Standing Records](#67-gaps-in-the-map-for-operator-standing-records), not by this provision.
 
@@ -987,7 +987,7 @@ The formation check may turn up facts that support an Interim Hold. They are han
 - **Referral:** Where those facts are specific and verified, and make it more likely than not that a holder is misaligned with the Chartered Party's stated purpose, the Chartered Party refers them to the forum with jurisdiction.
 - **Who may issue a hold:** Only that forum may issue an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), and it may do so for a holder of a covered office at any time and not only at formation.
 - **Not the Chartered Party's call:** The Chartered Party can't decide on its own to keep someone out of an office, because it would be judging its own member.
-- **What the forum needs:** The forum can issue a hold only if the facts are specific and verified, the risk is more likely real than not, the facts show a risk of serious harm to others, or of defeating the oversight of a body, a forum, or a certification, that can't wait, and a narrower safeguard would not be enough. The full test is in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+- **What the forum needs:** The forum can issue a hold only if the facts are specific and verified, the risk is more likely real than not, the facts show a risk of serious harm to others, or of defeating the oversight of an institution, a forum, or a certification, that can't wait, and a narrower safeguard would not be enough. The full test is in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
 
 <a id="84-when-the-authenticity-check-fails"></a>
 #### 8.4 When the Authenticity Check Fails

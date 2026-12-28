@@ -206,7 +206,7 @@ The office tracks each contribution on these terms:
 - **Against the schedule:** it records each Independent Body's published contribution schedule, minimum, and target, and credits each monthly contribution to the right account on the day it arrives;
 - **Missed or short:** where a scheduled contribution does not arrive in full by its due date, the office publishes the shortfall at once and notifies the Independent Body, the Public Tax Office, and the Public Audit Office. The shortfall is a missed window under [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
 - **No lump sums in place of months:** a later lump sum is credited, but the office still reports the months it replaced as missed; and
-- **At target:** it tells the Public Tax Office at once when an account reaches its target, so that scheduled contributions stop, and when a draw or a rise in the floor puts it back below target, so that they resume.
+- **At minimum and at target:** it tells the Public Tax Office at once when an account reaches its minimum or falls below it, so that scheduled contributions change to or from half speed. It does the same when an account reaches its target, so that they stop, and when a draw or a rise in the floor puts it back below target, so that they resume.
 
 <a id="52-watching-emergency-funding"></a>
 #### 5.2 Watching Emergency Funding

@@ -212,7 +212,7 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
 
 <br>
 
-*In plain terms: if a ruling affects you, you can ask a different body to look at it again — not the panel that made it. That reviewer can fix, pause, or undo the ruling if the Forum Case Record shows a serious mistake, capture, or a Rights-Floor violation.*
+*In plain terms: if a ruling affects you, you can ask a separate review body to look at it again — not the panel that made it. That reviewer can fix, pause, or undo the ruling if the Forum Case Record shows a serious mistake, capture, or a Rights-Floor violation.*
 
 Affected stakeholders have standing to challenge an interpretive ruling of a Constitutional Forum through independent secondary review — never by the same participants or panel that made the original ruling.
 
@@ -253,9 +253,9 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
 </details>
 <br>
 
-*In plain terms: the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the bodies that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.*
+*In plain terms: the general rules against capture in Articles XV-A to XV-C apply to every decision-making body. **Constitutional Forums** — the forums that decide what the Constitution means — are held to them at their strictest. Their outside checkups are mandatory and are not scaled down.*
 
-**Constitutional Forums** — and the bodies that design, seat, rotate, and remove their panels under adopting documents — must meet the strictest non-capture safeguards, which no adopting document or forum procedure may relax:
+**Constitutional Forums** — and the institutions that design, seat, rotate, and remove their panels under adopting documents — must meet the strictest non-capture safeguards, which no adopting document or forum procedure may relax:
 
 - every safeguard in [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) — composition and conflict controls, ongoing disclosure and recusal, and enforcement and routing; and
 - the bar on procedural gaming in [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review).
@@ -286,7 +286,7 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
 
 <br>
 
-*In plain terms: **Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation). For the bodies that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.*
+*In plain terms: **Constitutional Forum** panelists can be removed for real cause through due process, exactly as under [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation). For the forums that interpret the Constitution, the ban on using "removal," "restructuring," or "redesign" as a weapon against independence or dissent is applied with special force.*
 
 This Article sets out the grounds for removing panelists, their periodic revalidation, and the guard against pretext:
 
@@ -342,7 +342,7 @@ Governance rules, participation mechanisms, weighting models, and funding struct
 
 <br>
 
-*In plain terms: governance must earn its continued authority through regular review — and must be reviewed faster when capture, exclusion, or failure is showing up. Anyone affected can ask for that faster review, and the body being reviewed does not decide it.*
+*In plain terms: governance must earn its continued authority through regular review — and must be reviewed faster when capture, exclusion, or failure is showing up. Anyone affected can ask for that faster review, and the institution being reviewed does not decide it.*
 
 Material governance and allocation mechanisms must be revalidated on published schedules with stakeholder-visible criteria for continuation or replacement, never left indefinite:
 
@@ -357,10 +357,10 @@ Material governance and allocation mechanisms must be revalidated on published s
   - stakeholder exclusion;
   - challenge-right degradation;
   - material under-performance.
-- **Who starts and decides accelerated review:** The body whose mechanism is under review must not control whether review accelerates or how it ends:
+- **Who starts and decides accelerated review:** The institution whose mechanism is under review must not control whether review accelerates or how it ends:
   - any affected party, protected reporter, or self-organized group under [Chapter Two §16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) may file evidence of a condition above;
-  - the **Integrity** forum family leads the finding that a condition is shown, the accelerated revalidation, and the decision on continuation or replacement, with the backup pairs in [Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule) where Integrity is itself the body under review; and
-  - the body under review must supply its records of the mechanism's operation and performance and may give evidence, but must not control the trigger finding, the revalidation, or the decision, as with a capacity-failure claim under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
+  - the **Integrity** forum family leads the finding that a condition is shown, the accelerated revalidation, and the decision on continuation or replacement, with the backup pairs in [Chapter Fifteen §6.3 Cross-Forum Anti-Self-Judging Rule](core_15.000_forum.md#63-cross-forum-anti-self-judging-rule) where Integrity is itself the forum under review; and
+  - the institution under review must supply its records of the mechanism's operation and performance and may give evidence, but must not control the trigger finding, the revalidation, or the decision, as with a capacity-failure claim under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
 #### Article XXXII-B: Periodic Revalidation and Transparent Change
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
