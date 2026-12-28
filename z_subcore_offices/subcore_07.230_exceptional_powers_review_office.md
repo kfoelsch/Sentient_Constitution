@@ -223,7 +223,7 @@ The office reports its findings on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
-- Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
+- Read with: [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) (S7-AN §3.8).
 
 </details>
 
@@ -248,7 +248,7 @@ For remedies, recurring failures, and shared arrangements, the office works with
 
 - **Remedy:** [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) tracks remedies ordered on the office's findings.
 - **Lessons:** [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) leads the analysis of recurring failures the office refers.
-- **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and it meets the same safeguards for each of them.
+- **Other adopters:** adopters may share one office under [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies), and it meets the same safeguards for each of them.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge
@@ -257,7 +257,7 @@ For remedies, recurring failures, and shared arrangements, the office works with
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
+- Read with: [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 
 </details>
 
@@ -267,8 +267,8 @@ For remedies, recurring failures, and shared arrangements, the office works with
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -309,7 +309,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

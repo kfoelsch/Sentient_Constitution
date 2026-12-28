@@ -147,7 +147,7 @@ These rules govern who may hold a seat on the office, for how long, and what its
 - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Seats and terms:** members serve one **stewardship term**, which is eight years, not renewable, staggered so that no single selection cycle replaces a majority. Members of the Public Risk Office serve the same term.
 - **Named parties:** every planning body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
-- **Separate fund:** the office's running costs come under [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding). The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
+- **Separate fund:** the office's running costs come under [Subcore 7-AN §5 Protected Funding](../subcore_07.400_independent_body_requirements.md#5-protected-funding). The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
 
 <a id="32-rewarded-for-accuracy"></a>
 
@@ -918,8 +918,8 @@ Incentives and guidance remain voluntary, with two narrow exceptions:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -979,7 +979,7 @@ The office watches at least these processes:
 <a id="162-capacity"></a>
 #### 16.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="163-security-incidents"></a>
 #### 16.3 Security Incidents

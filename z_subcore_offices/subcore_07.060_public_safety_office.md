@@ -170,7 +170,7 @@ The Public Safety Office is an Independent Body and meets [Chapter Seven §3 Wha
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.2 Access to Information](../core_07.000_independent_bodies.md#72-access-to-information) (7.000 §7.2).
+- Upstream: [Subcore 7-AN §7.2 Access to Information](../subcore_07.400_independent_body_requirements.md#72-access-to-information) (S7-AN §7.2).
 - Read with: [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
 
 </details>
@@ -276,8 +276,8 @@ The office draws on these sources:
   - **Issuers of practice licenses and clearances:** each issuer reports, for each listed act, the outcomes its own safety records show, including complaints upheld and licenses or clearances withdrawn.
   - **Enforcement offices:** the Special Enforcement Office and the Domestic Enforcement Office report totals under [§6.4 Sharing with Enforcement Offices](#64-sharing-with-enforcement-offices).
 - **What it gathers itself:**
-  - **Victimization survey:** because most crime and abuse is never reported, the office also runs a regular victimization survey. Its answers are data held for statistics under [Chapter Seven §7.1.3 One-Way Statistics](../core_07.000_independent_bodies.md#713-one-way-statistics).
-  - **Its own access:** it may obtain other information its duties need under [Chapter Seven §7.2 Access to Information](../core_07.000_independent_bodies.md#72-access-to-information).
+  - **Victimization survey:** because most crime and abuse is never reported, the office also runs a regular victimization survey. Its answers are data held for statistics under [Subcore 7-AN §7.1.3 One-Way Statistics](../subcore_07.400_independent_body_requirements.md#713-one-way-statistics).
+  - **Its own access:** it may obtain other information its duties need under [Subcore 7-AN §7.2 Access to Information](../subcore_07.400_independent_body_requirements.md#72-access-to-information).
 
 <a id="46-harm-in-education-and-training"></a>
 #### 4.6 Harm in Education and Training
@@ -360,7 +360,7 @@ The office protects those who report in these ways:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy) (7.000 §7.1).
+- Upstream: [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy) (S7-AN §7.1).
 - Read with: [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types).
 
 </details>
@@ -383,12 +383,12 @@ The **Public Safety Record** is the collection of all the safety records the off
 
 These rules apply to every report and survey answer:
 
-- **Held by the office:** identifiable reports stay with the office, under [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy), on these time limits:
+- **Held by the office:** identifiable reports stay with the office, under [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy), on these time limits:
   - **Safety records:** a safety record that identifies a sentient is kept for no longer than the **evidence-keeping period** (by default, seven years) of [Chapter Sixteen §5.5.5 Keeping the Evidence](../core_16.000_forum_families_escalation_timeliness_support.md#555-keeping-the-evidence). It is kept longer only while an open case needs it, or where it shows a [harm with no time limit](../core_16.000_forum_families_escalation_timeliness_support.md#552-harms-with-no-time-limit).
   - **Survey answers:** what identifies the sentient is removed within the **survey identity period** (by default, one year). It is kept longer only if that sentient agrees to be asked again.
   - **Afterward:** the office keeps only what identifies no sentient. An adopter's retention schedule may set shorter times for reports that no case could need.
 - **Totals by default:** the Public Risk Office, forums, certifiers, and other institutions receive data in totals that identify no sentient.
-- **Survey answers never released:** under [Chapter Seven §7.1.3 One-Way Statistics](../core_07.000_independent_bodies.md#713-one-way-statistics), what a sentient tells the victimization survey is never released in a form that identifies anyone or used against anyone it identifies, and no forum order overrides this. Only the consent of the sentient concerned allows another use.
+- **Survey answers never released:** under [Subcore 7-AN §7.1.3 One-Way Statistics](../subcore_07.400_independent_body_requirements.md#713-one-way-statistics), what a sentient tells the victimization survey is never released in a form that identifies anyone or used against anyone it identifies, and no forum order overrides this. Only the consent of the sentient concerned allows another use.
 
 <a id="63-when-a-safety-record-identifies-a-sentient"></a>
 #### 6.3 When a Safety Record Identifies a Sentient
@@ -425,7 +425,7 @@ This office and the enforcement offices of [§9.4 Enforcement Offices](#94-enfor
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) (7.000 §7.3).
+- Upstream: [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) (S7-AN §7.3).
 - Read with: [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
 
 </details>
@@ -484,7 +484,7 @@ Safety inspections and danger stops belong to [Subcore 7-AA Public Inspection Of
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
-- Read with: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
+- Read with: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
 
 </details>
 
@@ -537,7 +537,7 @@ These are the Special Enforcement Office of [Subcore 18-A §3.4](../subcore_18.0
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) (7.000 §7.3); [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
+- Upstream: [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) (S7-AN §7.3); [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -548,9 +548,9 @@ These are the Special Enforcement Office of [Subcore 18-A §3.4](../subcore_18.0
 
 These apply in full:
 
-- [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections), including its *Track record*;
-- [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge);
-- [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
+- [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge);
+- [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -590,7 +590,7 @@ The office watches at least these processes:
 <a id="112-capacity"></a>
 #### 11.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="113-security-incidents"></a>
 #### 11.3 Security Incidents

@@ -186,7 +186,7 @@ Beyond that steady maintenance and planning baseline, how fast the office starts
 <a id="53-countercyclical-infrastructure-reserve-and-borrowing"></a>
 #### 5.3 Countercyclical Infrastructure Reserve and Borrowing
 
-The office holds a dedicated **Countercyclical Infrastructure Reserve**, kept separate from its own running costs and subject to the reserve safeguards of [Chapter Seven §5 Protected Funding](../core_07.000_independent_bodies.md#5-protected-funding):
+The office holds a dedicated **Countercyclical Infrastructure Reserve**, kept separate from its own running costs and subject to the reserve safeguards of [Subcore 7-AN §5 Protected Funding](../subcore_07.400_independent_body_requirements.md#5-protected-funding):
 
 - **Steady formula inflow:** assemblies enact a published baseline funding formula (such as a fixed share of public capital revenue or trend output) that flows into the office's program account each funding cycle.
 - **Unraidable in booms:** unspent capital inflows during booms accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept back into general spending.
@@ -273,8 +273,8 @@ For procurement, residential viability, supply needs, and engineering benchmarks
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -317,7 +317,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

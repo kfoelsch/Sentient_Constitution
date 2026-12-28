@@ -24,7 +24,7 @@ Subcore 7-AL is the constitutional owner of **permanent public-record preservati
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
-- Read with: [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*); [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions) (7.000 §7.5).
+- Read with: [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*); [Subcore 7-AN §7.5 Open Decisions](../subcore_07.400_independent_body_requirements.md#75-open-decisions) (S7-AN §7.5).
 
 </details>
 
@@ -109,7 +109,7 @@ Institutional memory is easily lost to both political convenience and ordinary t
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
+- Read with: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
 
 </details>
 
@@ -131,7 +131,7 @@ The Public Archives Office is an Independent Body and meets [Chapter Seven §3 W
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9).
-- Read with: [Chapter Seven §7.2.1 Feeds, Requests, and Response Times](../core_07.000_independent_bodies.md#721-feeds-requests-and-response-times) (7.000 §7.2.1).
+- Read with: [Subcore 7-AN §7.2.1 Feeds, Requests, and Response Times](../subcore_07.400_independent_body_requirements.md#721-feeds-requests-and-response-times) (S7-AN §7.2.1).
 
 </details>
 
@@ -143,7 +143,7 @@ The office preserves public institutional output through automated ingestion:
 
 - **Standing archival feeds:** every assembly, executive body, forum family, and Independent Body pushes its published **Type O** acts, enacted texts, votes, minutes, rulings, audits, and official releases to the archive automatically upon publication.
 - **Tamper-evident proofs:** each ingested item receives a cryptographic digest anchored in an open append-only log, verified continuously against bit-rot and unauthorized modification.
-- **Missing-record alerts:** if a required feed stops or an originating body fails to deposit required archival items, the office publishes a missing-record notice and refers persistent non-delivery to an Integrity Forum as potential obstruction under [Chapter Seven §7.2.2 Refusal and Delay](../core_07.000_independent_bodies.md#722-refusal-and-delay).
+- **Missing-record alerts:** if a required feed stops or an originating body fails to deposit required archival items, the office publishes a missing-record notice and refers persistent non-delivery to an Integrity Forum as potential obstruction under [Subcore 7-AN §7.2.2 Refusal and Delay](../subcore_07.400_independent_body_requirements.md#722-refusal-and-delay).
 
 <a id="5-open-public-access-and-durable-formats"></a>
 ### 5. Open Public Access and Durable Formats
@@ -171,7 +171,7 @@ The archive is built for universal, enduring access:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions) (7.000 §7.5).
+- Upstream: [Subcore 7-AN §7.5 Open Decisions](../subcore_07.400_independent_body_requirements.md#75-open-decisions) (S7-AN §7.5).
 - Read with: [Subcore 7-AE Public Data Protection Office](subcore_07.310_public_data_protection_office.md#subcore-7-ae-public-data-protection-office).
 
 </details>
@@ -182,7 +182,7 @@ The archive is built for universal, enduring access:
 
 The office holds delayed official records in independent archival escrow:
 
-- **Automatic release:** verbatim transcripts held for the transcript delay of [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions) and items withheld under the security exception are deposited at creation with their scheduled release date. When that date arrives, the office removes personal data under [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy) and publishes the item automatically unless a forum orders a bounded extension.
+- **Automatic release:** verbatim transcripts held for the transcript delay of [Subcore 7-AN §7.5 Open Decisions](../subcore_07.400_independent_body_requirements.md#75-open-decisions) and items withheld under the security exception are deposited at creation with their scheduled release date. When that date arrives, the office removes personal data under [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy) and publishes the item automatically unless a forum orders a bounded extension.
 - **No silent extensions:** every extension order and its expiry date are logged publicly.
 
 <a id="7-working-with-the-other-offices"></a>
@@ -191,7 +191,7 @@ The office holds delayed official records in independent archival escrow:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
+- Upstream: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
 - Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
@@ -226,7 +226,7 @@ These institutions rely on or feed the permanent historical record:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) (7.000 §7.3); [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
+- Upstream: [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) (S7-AN §7.3); [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -237,9 +237,9 @@ These institutions rely on or feed the permanent historical record:
 
 These apply in full:
 
-- [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections), including its *Track record*;
-- [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) and [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions);
-- [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
+- [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) and [Subcore 7-AN §7.5 Open Decisions](../subcore_07.400_independent_body_requirements.md#75-open-decisions);
+- [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -277,7 +277,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

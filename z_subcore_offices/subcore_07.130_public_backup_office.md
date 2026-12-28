@@ -141,7 +141,7 @@ The corps supports public institutions in four ways:
 
 - **Lending staff:** the office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed, and to an institution that is over capacity or in handover, to work inside that institution under its rules.
 - **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its candidate pool, like any other candidate, under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition). Membership in the corps gives no seat by itself.
-- **Moving to permanent staff:** where a surge persists under [Chapter Seven §6.5 Persistent Surge](../core_07.000_independent_bodies.md#65-persistent-surge), a member lent to that Independent Body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
+- **Moving to permanent staff:** where a surge persists under [Subcore 7-AN §6.5 Persistent Surge](../subcore_07.400_independent_body_requirements.md#65-persistent-surge), a member lent to that Independent Body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
 - **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](../subcore_19.070_public_function_handover.md#8-the-receiving-body).
 
 <a id="42-what-it-never-takes-on"></a>
@@ -289,8 +289,8 @@ The office works with other institutions as follows:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -329,7 +329,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

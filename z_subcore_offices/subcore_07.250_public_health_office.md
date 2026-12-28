@@ -199,7 +199,7 @@ The office warns on these terms:
   - **Access and supply:** a group or place losing access to care or medicines or falling behind in health, or a shortage, now or coming, of an essential medicine or countermeasure;
 - **How a warning goes out:**
   - **As soon as it is seen:** it publishes a warning as soon as its charts show a real change rather than chance variation, with its evidence, its confidence, and what it does not yet know;
-  - **Automatic:** the warning goes out by itself when a chart meets its published warning rule, and no one has to approve it first. Staff check it afterward and correct any error openly under [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections); and
+  - **Automatic:** the warning goes out by itself when a chart meets its published warning rule, and no one has to approve it first. Staff check it afterward and correct any error openly under [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections); and
   - **To everyone at once:** the public, the assembly, the executive, providers, and the Public Risk Office all receive it at the same moment; where a warning concerns contaminated food, drinking water, or an unsafe consumer health product, it routes automatically to the [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office) for immediate facility inspection and recall verification; and
 - **Nothing hidden:**
   - **Open by default:** each warning and its evidence are **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications);
@@ -287,7 +287,7 @@ Certifying a crossing also releases the money to respond, so that no measure wai
 
 - **Unlocked at once:** an automatic health emergency unlocks the tier's emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding). It pays for the scheduled measures, the support that comes with them, medical supplies, and free testing and treatment;
 - **Costed in advance:** the preventive measures schedule publishes what each measure and its support would cost, so that the reserve can be sized to pay for them;
-- **The office's own work:** where the emergency pushes the office past its capacity threshold, its own reserve pays for its surge under [Chapter Seven §6.3 Paying for a Surge](../core_07.000_independent_bodies.md#63-paying-for-a-surge); and
+- **The office's own work:** where the emergency pushes the office past its capacity threshold, its own reserve pays for its surge under [Subcore 7-AN §6.3 Paying for a Surge](../subcore_07.400_independent_body_requirements.md#63-paying-for-a-surge); and
 - **Cost never delays a finding:** the office never delays or withholds a certification because of what the response will cost.
 
 <a id="56-advice-during-an-emergency"></a>
@@ -611,7 +611,7 @@ The teaching helps and never harms, judges, or silences anyone:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
-- Read with: [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
+- Read with: [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) (S7-AN §3.8).
 
 </details>
 
@@ -647,7 +647,7 @@ It supplies and shares with these:
   - **Learning:** [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §9 (*Mental Health Education*).
   - **Healthy homes:** [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) takes its warnings of illness linked to homes, and its advice on when a home hazard needs action. That office arranges the treatment, and the cost is divided under [Subcore 7-Z §6.4 Who Pays](subcore_07.260_public_housing_office.md#64-who-pays).
 - **Treatment places:** [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office) takes its figures on illness and unmet need, and makes sure there are enough clinics, beds, and staff. This office neither funds nor runs them.
-- **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
+- **Other adopters:** adopters may share one office under [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
 
 <a id="11-records-audit-and-challenge"></a>
 ### 11. Records, Audit, and Challenge
@@ -656,7 +656,7 @@ It supplies and shares with these:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
+- Read with: [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 
 </details>
 
@@ -666,8 +666,8 @@ It supplies and shares with these:
 
 These apply in full:
 
-- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Chapter Seven §7 Information, Openness, and Accountability](../core_07.000_independent_bodies.md#7-information-openness-and-accountability);
-- *Scaling* in [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-AN §7 Information, Openness, and Accountability](../subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability);
+- *Scaling* in [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -716,7 +716,7 @@ For its services:
 <a id="122-capacity"></a>
 #### 12.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="123-security-incidents"></a>
 #### 12.3 Security Incidents

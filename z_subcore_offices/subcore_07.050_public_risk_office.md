@@ -67,7 +67,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - **Openness and honesty:**
-  - [Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](../subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections): every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors;
+  - [Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](../subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections): every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors;
   - each risk assessment maps root causes and interdependent risk factors and compares candidate mitigation strategies — including the risks of restricting, delaying, or not acting; and
   - the office says just as plainly when a feared risk is small.
 - **Protection and limits:**
@@ -90,7 +90,7 @@ Without an independent watcher, the main sources of that information are those w
 Keeping risk assessment separate from official statistics protects both functions from pressure and capture:
 
 - **Different work:** the Public Information Office measures what has happened and must be trusted by everyone, whatever its numbers show. Risk work looks ahead, names the institutions that carry a risk, and leads to warnings that others may act on. Pressure on a warning would become pressure on the official statistics if one office held both.
-- **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of [Chapter Seven §7.1.3 One-Way Statistics](../core_07.000_independent_bodies.md#713-one-way-statistics), data held for statistics is never used against anyone it identifies. An office that watches named institutions for risk must not hold that data. Keeping the two offices apart keeps that line firm.
+- **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of [Subcore 7-AN §7.1.3 One-Way Statistics](../subcore_07.400_independent_body_requirements.md#713-one-way-statistics), data held for statistics is never used against anyone it identifies. An office that watches named institutions for risk must not hold that data. Keeping the two offices apart keeps that line firm.
 - **Each tests the other:** the Public Information Office publishes the outcome data against which this office's past warnings are scored, and this office may question whether a statistic captures a risk. Neither can do that to itself.
 - **No single office of official truth:** one office holding both the official numbers and the official warnings would be the most valuable target for capture in the Constitution.
 
@@ -124,8 +124,8 @@ Keeping risk assessment separate from official statistics protects both function
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 - Read with:
-  - [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4);
-  - [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8); and
+  - [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4);
+  - [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) (S7-AN §3.8); and
   - [Subcore 7-F §3 Independence and Placement](subcore_07.060_public_safety_office.md#3-independence-and-placement).
 
 </details>
@@ -155,8 +155,8 @@ The competency gate, youth seat, and terms are set for risk assessment:
 
 The office adds these safeguards for warnings and separation from the statistics offices:
 
-- **Market-moving information:** [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) applies in full, because a warning can move prices.
-- **Kept apart:** under [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies), its decision-makers stay separate from those of the Public Information Office and the Public Safety Office, whose outcome data scores its warnings, even where [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) applies.
+- **Market-moving information:** [Subcore 7-AN §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.400_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) applies in full, because a warning can move prices.
+- **Kept apart:** under [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies), its decision-makers stay separate from those of the Public Information Office and the Public Safety Office, whose outcome data scores its warnings, even where [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) applies.
 
 <a id="33-limits-on-power-and-accuracy-incentives"></a>
 #### 3.3 Limits on Power and Accuracy Incentives
@@ -271,7 +271,7 @@ The office makes the risk finding on which a practice license or practice cleara
 
 The office's information comes from three sources:
 
-- **Its own access:** it may obtain the information its duties need under [Chapter Seven §7.2 Access to Information](../core_07.000_independent_bodies.md#72-access-to-information), from public bodies and from any institution whose risk to others it is assessing.
+- **Its own access:** it may obtain the information its duties need under [Subcore 7-AN §7.2 Access to Information](../subcore_07.400_independent_body_requirements.md#72-access-to-information), from public bodies and from any institution whose risk to others it is assessing.
 - **Protected reports:** any sentient may report a risk to the office. A sentient who does is protected as [Protected Reporting (Whistleblowing)](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states, and the office withholds the reporter's identity unless the reporter agrees to its release.
 - **Public statistics:** it uses the Public Information Office's published statistics and may question in public whether a statistic captures a risk.
 
@@ -316,10 +316,10 @@ The office coordinates with the Public Ecology Office and long-term risk trackin
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy) (7.000 §7.1); and
+  - [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy) (S7-AN §7.1); and
   - [Article XVIII-D](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*).
 - Read with:
-  - [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) (7.000 §7.6); and
+  - [Subcore 7-AN §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.400_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) (S7-AN §7.6); and
   - [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -347,8 +347,8 @@ The office publishes a **warning** where it finds a credible, material risk to o
   - **Mitigation strategies and scenarios:** the assessed mitigation strategies and scenarios under [§4.2 How It Assesses Risk](#42-how-it-assesses-risk), including the risks of restricting, delaying, or not acting, and the lightest effective option;
 - **Names what carries it:** the systems, Institutions, Operating Parties, and public bodies that carry the risk:
   - **No individual sentient:** it does not name an individual sentient, except one who alone runs the activity that carries a material risk at scale to others.
-  - **A published exception:** naming that sentient is a published lawful exception under [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy); and
-- **Is released to everyone at once:** no recipient sees it early, and the quiet period under [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) never delays an urgent warning.
+  - **A published exception:** naming that sentient is a published lawful exception under [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy); and
+- **Is released to everyone at once:** no recipient sees it early, and the quiet period under [Subcore 7-AN §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.400_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) never delays an urgent warning.
 
 **Before naming anyone:** the office gives each institution it names the draft finding and a chance to answer within a published time, and publishes the answer with the warning. For an urgent warning, the office may publish first and invite the answer at the same time.
 
@@ -490,9 +490,9 @@ These four offices handle standards gaps, recurring root causes, audit verificat
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) (7.000 §7.3);
-  - [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4); and
-  - [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies) (7.000 §3.8).
+  - [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) (S7-AN §7.3);
+  - [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4); and
+  - [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies) (S7-AN §3.8).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -503,8 +503,8 @@ These four offices handle standards gaps, recurring root causes, audit verificat
 
 These apply in full:
 
-- [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) and [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge);
-- [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) and [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge);
+- [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -543,7 +543,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

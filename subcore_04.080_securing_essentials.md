@@ -117,7 +117,7 @@ Each essential has one **responsible office**:
 - **Homes:** [Subcore 7-Z Public Housing Office](z_subcore_offices/subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) answers for them; and
 - **Medicines and prevention:** [Subcore 7-Y Public Health Office](z_subcore_offices/subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) answers for them.
 
-The offices agree in public who leads where one shortage touches several essentials, such as a clinic that cannot find staff because there are no homes nearby. An adopter without territory applies this Subcore to the essentials its members rely on it to provide, and may share an office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies).
+The offices agree in public who leads where one shortage touches several essentials, such as a clinic that cannot find staff because there are no homes nearby. An adopter without territory applies this Subcore to the essentials its members rely on it to provide, and may share an office under [Subcore 7-AN §3.8 Scaling and Shared Bodies](subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies).
 
 <a id="4-five-measures"></a>
 ### 4. Five Measures
@@ -283,8 +283,8 @@ The list invites, and never compels:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.4 Audit and Challenge](core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
-- Read with: [Chapter Seven §7 Information, Openness, and Accountability](core_07.000_independent_bodies.md#7-information-openness-and-accountability) (7.000 §7).
+- Upstream: [Subcore 7-AN §7.4 Audit and Challenge](subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
+- Read with: [Subcore 7-AN §7 Information, Openness, and Accountability](subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability) (S7-AN §7).
 
 </details>
 

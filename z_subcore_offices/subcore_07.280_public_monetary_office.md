@@ -113,8 +113,8 @@ An unstable currency erodes savings, wages, and the survival floor fastest for s
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) (7.000 §7.6).
-- Read with: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
+- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Subcore 7-AN §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.400_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) (S7-AN §7.6).
+- Read with: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
 
 </details>
 
@@ -126,7 +126,7 @@ The Public Monetary Office is an Independent Body and meets [Chapter Seven §3 W
 
 - **Competency gate:** the competency gate covers monetary economics, macroeconomics, payment-system engineering and settlement, financial-market liquidity, collateral valuation, and public-finance accounting.
 - **Named parties:** banks, credit unions, payment networks, clearing houses, investment funds, financial-market intermediaries, and the governing authority's treasury or borrowing authority.
-- **Market-moving information:** [Chapter Seven §7.6 Market-Moving Information, Gifts, and Conflicts](../core_07.000_independent_bodies.md#76-market-moving-information-gifts-and-conflicts) applies in full to every decision-maker, staff member, and contractor with access to policy deliberations, balance-sheet operations, or liquidity facilities, including the pre-release quiet period and the bar on holding or trading individual financial assets.
+- **Market-moving information:** [Subcore 7-AN §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.400_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) applies in full to every decision-maker, staff member, and contractor with access to policy deliberations, balance-sheet operations, or liquidity facilities, including the pre-release quiet period and the bar on holding or trading individual financial assets.
 - **Structural separations:** its decision-makers and staff never compile official price or employment statistics and never exercise day-to-day prudential supervision over individual financial institutions; any net operating surplus after funding the office's floor, reserve, and published capital buffer remits automatically to the public treasury by published formula, never by discretion.
 
 <a id="4-keeping-money-sound"></a>
@@ -135,7 +135,7 @@ The Public Monetary Office is an Independent Body and meets [Chapter Seven §3 W
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions) (7.000 §7.5).
+- Upstream: [Subcore 7-AN §7.5 Open Decisions](../subcore_07.400_independent_body_requirements.md#75-open-decisions) (S7-AN §7.5).
 - Read with: [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
 
 </details>
@@ -190,7 +190,7 @@ The office operates or guarantees a public settlement and retail payment infrast
 
 Public payment infrastructure protects everyday privacy and stays usable in an outage:
 
-- **Privacy-preserving baseline:** the office maintains a privacy-preserving payment option for ordinary everyday transactions — whether physical cash, privacy-preserving digital cash, or both — typed and protected under [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy).
+- **Privacy-preserving baseline:** the office maintains a privacy-preserving payment option for ordinary everyday transactions — whether physical cash, privacy-preserving digital cash, or both — typed and protected under [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy).
 - **No general surveillance:** payment logs are never mined to profile sentients or passed to other institutions except under a lawful warrant under [Article VII-G](../core_04.010_rights_part_b.md#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*).
 - **Outage resilience:** the office maintains offline-capable payment continuity so that a power, network, or private-vendor failure does not cut sentients off from essential goods.
 
@@ -200,7 +200,7 @@ Public payment infrastructure protects everyday privacy and stays usable in an o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.3 Independence from Control](../core_07.000_independent_bodies.md#33-independence-from-control) (7.000 §3.3).
+- Upstream: [Subcore 7-AN §3.3 Independence from Control](../subcore_07.400_independent_body_requirements.md#33-independence-from-control) (S7-AN §3.3).
 - Read with: [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office); [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
 
 </details>
@@ -232,7 +232,7 @@ The office is strictly barred from financing public budgets:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3.4 Equal and Separate Bodies](../core_07.000_independent_bodies.md#34-equal-and-separate-bodies) (7.000 §3.4).
+- Upstream: [Subcore 7-AN §3.4 Equal and Separate Bodies](../subcore_07.400_independent_body_requirements.md#34-equal-and-separate-bodies) (S7-AN §3.4).
 - Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
@@ -267,7 +267,7 @@ These offices watch systemic risk, set open payment standards, or audit this off
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections) (7.000 §7.3); [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) (7.000 §7.4).
+- Upstream: [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections) (S7-AN §7.3); [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -278,16 +278,16 @@ These offices watch systemic risk, set open payment standards, or audit this off
 
 These apply in full:
 
-- [Chapter Seven §7.3 Open Work and Corrections](../core_07.000_independent_bodies.md#73-open-work-and-corrections), including its *Track record*;
-- [Chapter Seven §7.4 Audit and Challenge](../core_07.000_independent_bodies.md#74-audit-and-challenge) and [Chapter Seven §7.5 Open Decisions](../core_07.000_independent_bodies.md#75-open-decisions);
-- [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), including where a small adopter shares a currency union or adopts an external anchor; and
+- [Subcore 7-AN §7.3 Open Work and Corrections](../subcore_07.400_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
+- [Subcore 7-AN §7.4 Audit and Challenge](../subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) and [Subcore 7-AN §7.5 Open Decisions](../subcore_07.400_independent_body_requirements.md#75-open-decisions);
+- [Subcore 7-AN §3.8 Scaling and Shared Bodies](../subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies), including where a small adopter shares a currency union or adopts an external anchor; and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
 
 - **Public trail:** policy calendar, votes, dissents, minutes, transcripts, weekly balance-sheet summaries, collateral schedules, payment-rail access rules, and delayed emergency-liquidity disclosures.
 - **Yearly report:** inflation and stability outcomes against the published target range, forecast accuracy scores in both directions, payment-rail uptime and access denials, emergency facilities opened and closed, and audited financial statements.
-- **Challenge:** any sentient or institution denied access to the public payment rail, subjected to discriminatory collateral or settlement terms, or affected by an unlawful violation of the monetary-financing bar may challenge the act before an Integrity Forum or Technical Forum Domain. Policy-rate choices made within the office's published mandate and rules are not overruled on the merits under [Chapter Seven §7.4.3 Outcome of a Challenge](../core_07.000_independent_bodies.md#743-outcome-of-a-challenge).
+- **Challenge:** any sentient or institution denied access to the public payment rail, subjected to discriminatory collateral or settlement terms, or affected by an unlawful violation of the monetary-financing bar may challenge the act before an Integrity Forum or Technical Forum Domain. Policy-rate choices made within the office's published mandate and rules are not overruled on the merits under [Subcore 7-AN §7.4.3 Outcome of a Challenge](../subcore_07.400_independent_body_requirements.md#743-outcome-of-a-challenge).
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control
@@ -318,7 +318,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §6.1 Capacity Figures and Thresholds](../core_07.000_independent_bodies.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

@@ -292,7 +292,7 @@ Every candidate enters the sortition pool through an open, published competency 
 - **Conflict screen:** before the draw, a candidate is set aside for a published reason if they:
   - **Conflicts:** have a conflict with the work or the seat, because they:
     - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the Independent Body's work;
-    - **Barred seat:** hold a seat that *No dual roles* in [Chapter Seven §3.5 Removal, Seats, and Dual Roles](core_07.000_independent_bodies.md#35-removal-seats-and-dual-roles) bars; or
+    - **Barred seat:** hold a seat that *No dual roles* in [Subcore 7-AN §3.5 Removal, Seats, and Dual Roles](subcore_07.400_independent_body_requirements.md#35-removal-seats-and-dual-roles) bars; or
     - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); or
   - **Locks and holds:** are kept out of the seat for now, because they:
     - **Standing lock:** are under a [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock), general or special, that closes the gated pathway to that seat, under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks); or
@@ -402,7 +402,7 @@ Every seat is filled by three draws, one after the other. Each uses the method o
 
 The **location draw** picks the drawing facility where the other two draws are held, so that no one can prepare a place in advance:
 
-- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
+- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-AN §3.8 Scaling and Shared Bodies](subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies);
 - **Holding the draw:**
   - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
   - **Where:** this draw is held at the facility used for the sitting before;
@@ -505,7 +505,7 @@ These rules cover the institutions and groups that take part, and a draw that go
     - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
     - **Candidates:** they swear before they enter the pool, under [§7.1 Entering the Pool](#71-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
   - **No one runs its own draw:** where a seat to be filled is in the Electoral Office or the Public Archives Office, the Public Audit Office takes that office's part in the draw;
-  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
+  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Subcore 7-AN §3.8 Scaling and Shared Bodies](subcore_07.400_independent_body_requirements.md#38-scaling-and-shared-bodies);
   - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw; and
 - **Afterward:**
   - **No reward:** for a published period after the draw, no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution;

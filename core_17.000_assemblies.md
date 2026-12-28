@@ -281,10 +281,10 @@ Every tier that may declare an emergency keeps an **emergency response reserve**
 
 Each tier builds and protects its emergency response reserve as follows:
 
-- **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the rules of [Chapter Seven §5.2.6 One Standard for Every Public Reserve](core_07.000_independent_bodies.md#526-one-standard-for-every-public-reserve). Outside an emergency it is not lent, pledged, or spent;
+- **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the rules of [Subcore 7-AN §5.2.6 One Standard for Every Public Reserve](subcore_07.400_independent_body_requirements.md#526-one-standard-for-every-public-reserve). Outside an emergency it is not lent, pledged, or spent;
 - **Three-year minimum, five-year target:** it holds at least the **emergency reserve minimum**, which is three funding cycles of the tier's expected response costs. Its published target is, by default, five funding cycles of those costs. The tier may set a higher target, never a lower one;
 - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
-- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Chapter Seven §5.2.2 Building and Restoring the Reserve](core_07.000_independent_bodies.md#522-building-and-restoring-the-reserve) sets for an Independent Body's reserve.
+- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Subcore 7-AN §5.2.2 Building and Restoring the Reserve](subcore_07.400_independent_body_requirements.md#522-building-and-restoring-the-reserve) sets for an Independent Body's reserve.
 
 <a id="862-unlocking-it"></a>
 ##### 8.6.2 Unlocking It
@@ -293,7 +293,7 @@ Access to the reserve follows the type of emergency while leaving the Independen
 
 - **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
 - **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
-- **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Chapter Seven §6.3 Paying for a Surge](core_07.000_independent_bodies.md#63-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
+- **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Subcore 7-AN §6.3 Paying for a Surge](subcore_07.400_independent_body_requirements.md#63-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
 
 <a id="863-spending-it-and-when-it-runs-out"></a>
 ##### 8.6.3 Spending It and When It Runs Out

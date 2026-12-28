@@ -1323,6 +1323,20 @@
       "ordinal_name": "7-AM"
     },
     {
+      "old_id": "Subcore 7-AN (new)",
+      "original_file": "subcore_07.400_independent_body_requirements.md",
+      "machine_id": "SUB-07400",
+      "display_id": "S7-AN",
+      "layer": "SUBCORE",
+      "core_home": "07",
+      "title": "7-AN",
+      "destination_file": "subcore_07.400_independent_body_requirements.md",
+      "status": "active",
+      "machine_number": "07400",
+      "layer_digit": "0",
+      "ordinal_name": "7-AN"
+    },
+    {
       "old_id": "Subcore 8-B",
       "original_file": "core_08.000_system_alignment_certification_evaluation.md",
       "machine_id": "SUB-08020",

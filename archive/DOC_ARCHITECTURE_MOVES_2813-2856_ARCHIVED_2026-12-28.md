@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2855
+# Archived doc_architecture move history: moves 2813–2856
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -89,3 +89,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and fifty-fourth move (Prepare shared corpus paths, custodian, asked in session, 2026-12-28).** Centralized the current implementation and definition directory names and added shared numbered-subcore discovery that can include a separate office folder. Updated several audits and navigation tools to use it, and made the audit-scope gate fail when an implementation, definitions, or office family is missing or empty. Added tests for the guard and a separate office folder. No folder has moved; the remaining migration preparation is not complete.
 
 **Two thousand eight hundred and fifty-fifth move (Continue corpus path preparation, custodian, asked in session, 2026-12-28).** Updated chapter, placement, ownership, sign-off, implementation, O/M/A/C, example-link, and translation discovery tools to use shared corpus paths or recognize a separate office folder. Added a path-classification test. The full audit and measured audit coverage remain unchanged on the present layout. The folder migration is not yet ready; no folder or translation moved.
+
+**Two thousand eight hundred and fifty-sixth move (Prepare fixed corpus paths, custodian, asked in session, 2026-12-28).** Replaced fixed implementation and definition folder names in the footer chain, selected indexes, generators, and audits with the shared path names. The current layout and reader-facing text remain unchanged. This is preparation only: the remaining migration work and folder moves are still outstanding.

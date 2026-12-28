@@ -131,6 +131,7 @@ CORE_CHAIN = (
     office_path("subcore_07.370_public_registry_and_licensing_office.md"),
     office_path("subcore_07.380_public_archives_office.md"),
     office_path("subcore_07.390_public_essentials_supply_office.md"),
+    "subcore_07.400_independent_body_requirements.md",
     "core_08.000_system_alignment_certification_evaluation.md",
     "subcore_08.010_system_classification.md",
     "subcore_08.020_system_alignment_certification_evaluation.md",
