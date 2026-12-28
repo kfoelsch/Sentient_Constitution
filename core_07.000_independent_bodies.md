@@ -674,7 +674,9 @@ No decision-maker, staff member, or contractor of the body may trade on, or pass
 
 *In plain terms: this is the map of the Independent Bodies every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which other bodies it works with most closely.*
 
-Each entry below names an Independent Body that this Constitution requires of every adopter, says in one line what it does, and links the file that holds its operating rules and the guarantees it gives every sentient directly. For an office, that file is a subcore attached to this chapter, which states its guarantees at the end of its §1 (*Purpose, Role, and Scope*). For the forum families, the guarantees are stated here. Each office entry also names the bodies it works with most closely, as that office's subcore sets out. Each listed body meets [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) in full.
+Each entry below names an Independent Body that this Constitution requires of every adopter, says in one line what it does, and links the file that holds its operating rules and the guarantees it gives every sentient directly. For an office, that file is a subcore attached to this chapter, which states its guarantees at the end of its §1 (*Purpose, Role, and Scope*).
+
+For the forum families, the guarantees are stated here. Each office entry also names the bodies it works with most closely, as that office's subcore sets out. Each listed body meets [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) in full.
 
 **Adding bodies:**
 
