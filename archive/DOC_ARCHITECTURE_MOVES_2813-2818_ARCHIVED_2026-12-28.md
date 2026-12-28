@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2817
+# Archived doc_architecture move history: moves 2813–2818
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -13,3 +13,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and sixteenth move (Draft consular and contracting office translations, custodian, asked in session, 2026-12-27).** Added Subcore 7-O §2 and 7-R §§2 and 6 in all 19 languages. Checked the historical signed administrative text and citation or layout changes. Other changed text remains pending. Updated coverage and the tracker. Drafts are unreviewed and unpublished. Committed.
 
 **Two thousand eight hundred and seventeenth move (Reconcile citation titles in translation drafts, custodian, asked in session, 2026-12-27).** Updated verified citation-title changes across Chapters 13–17 and 21–23 in all 19 languages. Chapter 22 §5.2 also replaces an Urdu paragraph in the Arabic draft. Preserved older pins for substantive changes, refreshed coverage hashes, and updated the tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and eighteenth move (Custodian sign-off for Subcore 17-B, custodian decision, 2026-12-27, sign-off only).** The custodian signed off on [Subcore 17-B Public Spending and the Economic Cycle](../subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle), covering the whole file as of move 2814. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01 and in the subcore consistency tracker. No rule changed. Committed.

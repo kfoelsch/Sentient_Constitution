@@ -214,7 +214,7 @@ The draw itself is conducted openly under published rules, with safeguards for s
     - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism).
   - **Openness and publication:**
     - **Method published first:** its method and random source are published before the pool closes;
-    - **Open and repeatable:** the draw is open to observers, and anyone can rerun it and get the same result; and
+    - **Open to watch and check:** anyone may watch the draw. Afterward, anyone can check it by repeating its steps with the same pool and the same random numbers, which must give the same names. Repeating the steps only confirms the result and is not a second draw; and
     - **Result published:** the pool size and the result are published together.
 - **Balance:** the draw may be stratified so that the body reflects the fields or places it serves, but only by criteria published before the pool opens;
 - **Thin pool:** where fewer candidates pass than a published minimum (by default, three for each open seat):
