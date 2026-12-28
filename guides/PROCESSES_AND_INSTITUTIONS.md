@@ -172,7 +172,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 ### 2.2 Electoral Office
 
-- **What it is:** keeps the roll, runs and counts votes, keeps the funding register, and runs public draws ([Subcore 7-A](../z_subcore_offices/subcore_07.010_electoral_office.md)).
+- **What it is:** keeps the roll, runs and counts votes, keeps the funding register, and runs public draws ([Electoral Office](../z_subcore_offices/subcore_07.services_electoral.md)).
 - **Processes it runs or answers to:** [Making binding collective choices: assemblies, referendums, and taxation](#151-making-binding-collective-choices-assemblies-referendums-and-taxation); [Authorizing and steering a governing authority](#152-authorizing-and-steering-a-governing-authority).
 - **Principles that bear most on its own conduct:**
   - [Chapter Two §3.1.1](../core_02.000_values_principles.md#311-access-and-opportunity);
@@ -181,7 +181,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 ### 2.3 Public Policy Office
 
-- **What it is:** evaluates proposed binding policy before the decision and reviews it after ([Subcore 7-B](../z_subcore_offices/subcore_07.020_public_policy_office.md)).
+- **What it is:** evaluates proposed binding policy before the decision and reviews it after ([Public Policy Office](../z_subcore_offices/subcore_07.planning_policy.md)).
 - **Processes it runs or answers to:** [Authorizing and steering a governing authority](#152-authorizing-and-steering-a-governing-authority); [Making binding collective choices: assemblies, referendums, and taxation](#151-making-binding-collective-choices-assemblies-referendums-and-taxation).
 - **Principles that bear most on its own conduct:**
   - [Chapter Two §5.1](../core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support);
@@ -190,7 +190,7 @@ The twelve processes are grouped under six topics. Within each topic they keep c
 
 ### 2.4 Public Stewardship Office
 
-- **What it is:** publishes the Long-Term Outlook, reviews stewardship plans, and runs the Stewardship Fund ([Subcore 7-C](../z_subcore_offices/subcore_07.030_public_stewardship_office.md)).
+- **What it is:** publishes the Long-Term Outlook, reviews stewardship plans, and runs the Stewardship Fund ([Public Stewardship Office](../z_subcore_offices/subcore_07.planning_stewardship.md)).
 - **Processes it runs or answers to:** [Authorizing and steering a governing authority](#152-authorizing-and-steering-a-governing-authority); [Publishing a System or Institutional Charter](#111-publishing-a-system-or-institutional-charter).
 - **Principles that bear most on its own conduct:**
   - [Chapter Two §5.1](../core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support);

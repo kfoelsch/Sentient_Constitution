@@ -40,7 +40,7 @@ This file is the constitutional owner of definitions on **governance architectur
     - [Public Figure](governance_architecture.md#defa-s49-public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
   - *Interested parties, influence, and control lines:*
     - [Interested Party](governance_architecture.md#defa-s46-interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
-    - [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Subcore 7-I; its major-influencer record is an Essential Record.
+    - [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Public Disclosure Office; its major-influencer record is an Essential Record.
     - [Material Control Line](governance_architecture.md#defa-s48-material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
 - **Required seats and roles:**
   - *Operational and authorization seats:*
@@ -1006,9 +1006,9 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-I §7.1 Who Is a Major Influencer](../z_subcore_offices/subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1), which sets the thresholds.
+- Upstream: [Public Disclosure Office §7.1 Who Is a Major Influencer](../z_subcore_offices/subcore_07.records_disclosure.md#71-who-is-a-major-influencer) (Public Disclosure Office §7.1), which sets the thresholds.
 - Downstream:
-  - [Subcore 7-I §7.2 The Major-Influencer Record](../z_subcore_offices/subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); and
+  - [Public Disclosure Office §7.2 The Major-Influencer Record](../z_subcore_offices/subcore_07.records_disclosure.md#72-the-major-influencer-record) (Public Disclosure Office §7.2); and
   - [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup), which lists the major-influencer record among the Essential Records.
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
@@ -1027,7 +1027,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **In scope:**
     - **Covers:** An [interested party](governance_architecture.md#defa-s46-interested-party) that, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries:
       - spends more than the major-influencer spending threshold to influence [covered bodies](governance_architecture.md#defa-s41-covered-body), or uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact;
-      - the thresholds and their defaults are in Subcore 7-I §7.1 (*Who Is a Major Influencer*); an adopter may lower them and never raise them.
+      - the thresholds and their defaults are in Public Disclosure Office §7.1 (*Who Is a Major Influencer*); an adopter may lower them and never raise them.
     - **Rule:** Aggregate spending by parties acting together or through intermediaries across the gift-aggregation period against the stated thresholds.
     - **Not a defense:** Unpaid advocacy for one’s own stake alone does not establish major-influencer status.
   - **Out of scope:** A sentient who speaks only for their own stake, unpaid and for no one else. A party below every threshold for a full gift-aggregation period is no longer current, though its major-influencer record is kept.
@@ -1118,7 +1118,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: [Subcore 7-I §8 Privacy and What It Keeps](../z_subcore_offices/subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps) (S7-I §8), where a public figure is named in the influence register even when speaking only for their own stake.
+- Downstream: [Public Disclosure Office §8 Privacy and What It Keeps](../z_subcore_offices/subcore_07.records_disclosure.md#8-privacy-and-what-it-keeps) (Public Disclosure Office §8), where a public figure is named in the influence register even when speaking only for their own stake.
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Interested Party](governance_architecture.md#defa-s46-interested-party),

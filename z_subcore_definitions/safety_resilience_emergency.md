@@ -466,7 +466,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - **Not a defense:** a published contingency plan, a staffing shortage, a deadline, a release target, or a reputational concern does not establish temporary continuity authority, and invoking crisis or existential risk never excuses bypassing sunset, review, or restoration duties.
   - **Out of scope:**
     - ordinary delegated authority under a valid System Charter or Institutional Charter outside a verified emergency or compromise predicate;
-    - capacity-surge staffing for an uncompromised Independent Body under [Subcore 7-AN §6 Emergency Capacity and Surge](../subcore_07.400_independent_body_requirements.md#6-emergency-capacity-and-surge); or
+    - capacity-surge staffing for an uncompromised Independent Body under [Subcore 7-A §6 Emergency Capacity and Surge](../subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge); or
     - permanent constitutional or institutional redesign, which belongs only to ordinary [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) and amendment procedures.
 <a id="temporary-continuity-authority-a"></a>
 - **How to measure and assess**

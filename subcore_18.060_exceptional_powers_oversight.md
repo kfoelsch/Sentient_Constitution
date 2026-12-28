@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 18-F** under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement). It was added on 2026-12-21.
 >
 > **Upstream:** [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) and [Article XXVII-F](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) (*Covert-Power Accountability and Remedy*).
-> **Read with:** [Subcore 6-A §8.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#83-separation-of-enforcement-offices) and [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
+> **Read with:** [Subcore 6-A §8.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#83-separation-of-enforcement-offices) and [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office).
 > **Downstream:** adopted implementation text that names each covered body's commanding authority, seats the oversight panel, and sets the authorization forms, the release schedules, and the renewal dates.
 
 </details>
@@ -116,7 +116,7 @@ These covered bodies are named now, each for the exceptional powers it holds:
   - the Special Enforcement Office under [Subcore 18-A §3.4 Special Enforcement Office](subcore_18.010_special_enforcement.md#34-special-enforcement-office); and
   - the Domestic Enforcement Office under [Subcore 18-C §5.1 Domestic Enforcement Office](subcore_18.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office);
 - **Defense:** the defense forces under [Subcore 18-G Defense](subcore_18.070_defense.md#subcore-18-g-defense);
-- **Intelligence and security:** the [Subcore 7-X Public Intelligence Office](z_subcore_offices/subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office), for its protective-security work, and every public body with a counter-espionage function under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
+- **Intelligence and security:** the [External Intelligence Office](z_subcore_offices/subcore_07.security_external_intelligence.md#external-intelligence-office), for its protective-security work, and every public body with a counter-espionage function under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
 - **Review:** the Exceptional Powers Review Office, for its own investigative powers, under §7.3 (*Who Reviews the Reviewer*).
 
 <a id="4-civilian-command"></a>
@@ -144,7 +144,7 @@ Each covered body answers to one civilian authority:
 - **Civilian:** the commanding authority holds no rank in, and draws no pay from, the covered body it commands; and
 - **Answerable:** the commanding authority answers the assembly's questions about the covered body, and the assembly may remove it as [Chapter Seventeen §6 Executives](core_17.000_assemblies.md#6-executives) provides.
 
-The Exceptional Powers Review Office and the Public Intelligence Office are Independent Bodies and take no direction from the executive about their findings. For them, the oversight panel of §5 (*The Oversight Panel*) takes the place of a commanding authority.
+The Exceptional Powers Review Office and the External Intelligence Office are Independent Bodies and take no direction from the executive about their findings. For them, the oversight panel of §5 (*The Oversight Panel*) takes the place of a commanding authority.
 
 <a id="42-no-self-tasking"></a>
 #### 4.2 No Self-Tasking
@@ -170,7 +170,7 @@ No member of a covered body may carry out an order that breaks the Articles on f
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVII-F](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) (*Covert-Power Accountability and Remedy*).
-- Read with: [Subcore 7-AN §7.5 Open Decisions](subcore_07.400_independent_body_requirements.md#75-open-decisions) (S7-AN §7.5).
+- Read with: [Subcore 7-A §7.5 Open Decisions](subcore_07.010_independent_body_requirements.md#75-open-decisions) (Subcore 7-A §7.5).
 
 </details>
 
@@ -238,7 +238,7 @@ Intrusive steps are approved on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
-- Read with: [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
+- Read with: [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office).
 
 </details>
 
@@ -251,7 +251,7 @@ Review is set under the three subsections below.
 <a id="71-the-review-office"></a>
 #### 7.1 The Review Office
 
-The [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews every covered body:
+The [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office) reviews every covered body:
 
 - **What it reviews:** every use or threat of force, every death or serious injury in a covered body's custody or caused by its acts, every complaint of abuse, and a sample of covert measures and their Act Records;
 - **Its access:** it has the same access as the oversight panel under §5.2 (*What It May See*); and
@@ -262,7 +262,7 @@ The [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.
 
 Audit and the rule against self-investigation work beside the review office:
 
-- **Money and figures:** the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits each covered body's spending, assets, contracts, and the figures in its reports, with the same access as the panel; and
+- **Money and figures:** the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) audits each covered body's spending, assets, contracts, and the figures in its reports, with the same access as the panel; and
 - **No self-investigation:** no covered body investigates an allegation against itself or its members, under Subcore 6-A §9 (*No Self-Investigation*).
 
 <a id="73-who-reviews-the-reviewer"></a>
@@ -280,7 +280,7 @@ The review office holds investigative powers of its own, and is checked as follo
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*).
-- Read with: [Subcore 7-AN §7.5 Open Decisions](subcore_07.400_independent_body_requirements.md#75-open-decisions) (S7-AN §7.5).
+- Read with: [Subcore 7-A §7.5 Open Decisions](subcore_07.010_independent_body_requirements.md#75-open-decisions) (Subcore 7-A §7.5).
 
 </details>
 
@@ -302,7 +302,7 @@ Act Records and secrecy are kept on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVII-F](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) (*Covert-Power Accountability and Remedy*).
-- Read with: [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
+- Read with: [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office).
 
 </details>
 
@@ -323,7 +323,7 @@ Reporting from inside is protected on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
-- Read with: [Subcore 7-L Public Remedy and Restoration Office](z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office).
+- Read with: [Public Remedy and Restoration Office](z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office).
 
 </details>
 
@@ -364,7 +364,7 @@ Each covert or intrusive power is reviewed and renewed on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVII-E](core_04.040_rights_part_e.md#article-xxvii-e-safeguards-on-covert-measures) (*Safeguards on Covert Measures*).
-- Read with: [Subcore 7-W §4 What It Reviews](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#4-what-it-reviews).
+- Read with: [Exceptional Powers Review Office §4 What It Reviews](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#4-what-it-reviews).
 
 </details>
 

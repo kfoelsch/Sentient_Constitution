@@ -862,7 +862,7 @@ Systems may not act — or fail to act — in ways that foreseeably increase unc
   - [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality),
   - [Subcore 9-E §3.4 Risks of New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority),
   - [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk),
-  - [Subcore 7-E Public Risk Office](z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office),
+  - [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office),
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Risk Authority Standing Lock*),
   - [**Article XXIII** (*Innovation, Experimentation, and Creative Freedom*)](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom), and
   - [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors).
@@ -897,11 +897,11 @@ Risk is assessed against concrete criteria and monitored through public safety a
   - **Who bears it:** every assessment names who would bear the risk and whether they accepted it under [Consent](z_subcore_definitions/agency_consent_expression.md#defp-s12-consent).
   - **Honest uncertainty:** what is not known is stated as unknown, with its methods and limits, under [§5.1 Science-Informed Inquiry and Decision Support](#51-science-informed-inquiry-and-decision-support). Uncertainty licenses neither recklessness nor prohibition.
 - **Public watch, records, and inspection:**
-  - **Watched in public:** the [Subcore 7-E Public Risk Office](z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) watches material risks to others from outside the institutions that carry them, publishes what it finds, and refers it to the institutions that can act:
+  - **Watched in public:** the [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) watches material risks to others from outside the institutions that carry them, publishes what it finds, and refers it to the institutions that can act:
     - It cannot restrict anyone, and its findings do not replace any actor's own assessment.
     - A practice license or practice clearance may be required only on its risk finding, which by itself requires nothing ([Subcore 11-A §4.5](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
-  - **Counted in public:** the [Subcore 7-F Public Safety Office](z_subcore_offices/subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records incidents, injuries, near misses, and outcomes in every field and publishes safety statistics, so that risk is judged on what actually happens. A sentient who reports a danger is protected.
-  - **Inspected before harm:** the [Subcore 7-AA Public Inspection Office](z_subcore_offices/subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office) inspects for safety and may halt one immediate danger until it is made safe, with every stop reviewed by a forum. It may restrict nothing else.
+  - **Counted in public:** the [Public Safety Office](z_subcore_offices/subcore_07.oversight_safety.md#public-safety-office) records incidents, injuries, near misses, and outcomes in every field and publishes safety statistics, so that risk is judged on what actually happens. A sentient who reports a danger is protected.
+  - **Inspected before harm:** the [Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office) inspects for safety and may halt one immediate danger until it is made safe, with every stop reviewed by a forum. It may restrict nothing else.
 
 <a id="412-weighing-both-sides"></a>
 ##### 4.1.2 Weighing Both Sides

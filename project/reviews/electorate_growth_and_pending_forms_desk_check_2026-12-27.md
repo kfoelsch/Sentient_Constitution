@@ -42,7 +42,7 @@ Two adopter-tunable defaults were tested across community sizes from $N = 20$ to
 
 ## 2. Desk Test of Pending Forms (`PENDING-TESTS-01`)
 
-All 13 forms tracked in `tools/architecture/pending_tests.json` were reviewed against their governing subcores ([Subcore 7-B](../../z_subcore_offices/subcore_07.020_public_policy_office.md) and [Subcore 7-C](../../z_subcore_offices/subcore_07.030_public_stewardship_office.md)). Overall structure is clear, consistent, and well-bounded; the small field gaps below are recommended before closing `PENDING-TESTS-01`.
+All 13 forms tracked in `tools/architecture/pending_tests.json` were reviewed against their governing subcores ([Public Policy Office](../../z_subcore_offices/subcore_07.planning_policy.md) and [Public Stewardship Office](../../z_subcore_offices/subcore_07.planning_stewardship.md)). Overall structure is clear, consistent, and well-bounded; the small field gaps below are recommended before closing `PENDING-TESTS-01`.
 
 ### CI-7.205 — Public Policy Office Templates and Forms (6 forms)
 
@@ -65,4 +65,4 @@ All 13 forms tracked in `tools/architecture/pending_tests.json` were reviewed ag
 | **§4 Strategic-Development List Form** | Sound (1 minor note) | Add `review date` and `reviewing office/body` to item 7 (Yearly review). |
 | **§5 Stewardship Plan and Progress Report Templates** | Sound (1 minor note) | Add `plan reference` and `reporting period` fields to the Progress Report header so reports link unambiguously to the plan version they track. |
 | **§6 Review and Alignment Rating Record** | Sound (1 minor note) | Add `review date` and (when applicable) `reconsideration date` fields. |
-| **§7 Submissions for Future Generations** | Sound | Concise, non-party, non-delaying, and well-aligned with Subcore 7-C §12. |
+| **§7 Submissions for Future Generations** | Sound | Concise, non-party, non-delaying, and well-aligned with Public Stewardship Office §12. |

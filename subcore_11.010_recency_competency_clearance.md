@@ -268,9 +268,9 @@ A practice license or practice clearance may be required only where both the Pub
 
 - **Risk finding (Public Risk Office):**
   - **What the finding rests on:**
-    - The [Subcore 7-E Public Risk Office](z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) has published a risk finding for a named family of acts.
+    - The [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) has published a risk finding for a named family of acts.
     - The finding applies the shared measurement standards that [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep under **CF-15.440** (*Technical specialist forums and specialist chambers*).
-    - The finding states the office's confidence on the [Subcore 7-D §5 confidence ladder](z_subcore_offices/subcore_07.040_public_information_office.md#5-the-confidence-ladder).
+    - The finding states the office's confidence on the [Public Information Office §5 confidence ladder](z_subcore_offices/subcore_07.records_information.md#5-the-confidence-ladder).
   - **What the finding says and does:**
     - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it, and states how serious that harm is.
     - The finding assesses, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk.
@@ -311,7 +311,7 @@ Every finding and requirement is reviewed on a published schedule and reopens ea
     - any affected sentient, including one who must hold the license or clearance, may point out the miss, and a dispute about the handover goes to a forum; and
     - the miss is published, and where neglect or other misconduct is found, standing consequences follow for the office and its responsible role holders.
   - Where the new finding is lower, because the harm is less serious or a lighter measure would now protect those at risk, the requirement is lowered to match, to a clearance or to none. Where it is higher, the adopting body may raise the requirement only by the published route.
-  - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data from the [Subcore 7-F Public Safety Office](z_subcore_offices/subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
+  - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data from the [Public Safety Office](z_subcore_offices/subcore_07.oversight_safety.md#public-safety-office), a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
 
 <a id="454-earning-a-license-or-clearance"></a>
 

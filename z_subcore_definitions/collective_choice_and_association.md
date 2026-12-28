@@ -355,7 +355,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
     - [Chapter Two §5 Truth](../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
     - [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline).
   - Public office:
-    - [Subcore 7-E Public Risk Office](../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (published risk findings supporting practice-license and practice-clearance requirements).
+    - [Public Risk Office](../z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) (published risk findings supporting practice-license and practice-clearance requirements).
 - Owner floor:
   - [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) for conditions on offering things that can affect body or health;
   - [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*);
@@ -393,7 +393,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
         - [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*): practice license and practice clearance; and
         - Pre-operation certification: certification before go-live.
     - **Rule:** Conditions on offering goods, services, or systems that pose credible serious harm must satisfy both of these:
-      - **Risk-matched conditions:** match the published risk finding (including [Subcore 7-E Public Risk Office](../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) findings where applicable) and address the applicable safety and disclosure requirements.
+      - **Risk-matched conditions:** match the published risk finding (including [Public Risk Office](../z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) findings where applicable) and address the applicable safety and disclosure requirements.
       - **Right of Silence:** Operating Parties have no right of silence over their operational records, logs, or required offer disclosures; an individual sentient who works for or runs one still keeps their personal [Article XI-D](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) protections (see [Article XVIII-D](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*)).
     - **Not a defense:** Calling a rule a condition on an offer never allows forcing a sentient to endorse a belief, opinion, or affiliation — Commercial Compliance may require verifiable facts about what is offered, never compelled speech or belief.
   - **Out of scope:** this entry does not govern:
@@ -407,7 +407,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
     **Primary assessment:** Sort the rule with four questions. Each must be answered yes:
     - **Offer:** does it attach to the act of offering something to others, and not to a sentient as a speaker, believer, or member of a group?
     - **Fact:** does it require only verifiable facts about the thing offered, and never opinion, praise, belief, or affiliation?
-    - **Risk:** is it tied to a published finding (including a [Subcore 7-E Public Risk Office](../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) finding for practice licenses and clearances) that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it?
+    - **Risk:** is it tied to a published finding (including a [Public Risk Office](../z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) finding for practice licenses and clearances) that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it?
     - **Least:** is there no lighter measure that would protect them, is it the same rule for every party making that kind of offer, and can it be contested and reviewed, with the burden on the party that imposes it ([Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden), [Necessity](harm_and_proportionality.md#defa-i6-necessity), and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality))?
 
     Two further checks apply. The condition leaves a sentient free to say anything else about the thing offered, and it is not enforced by cutting off survival-critical access.

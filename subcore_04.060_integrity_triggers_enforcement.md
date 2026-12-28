@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-F**. Until 2026-12-18 it was Subcore 4-B, in `subcore_04.080_integrity_triggers_enforcement.md`. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
 >
 > **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*), and the enforcement floors of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
-> **Downstream:** [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md) (*disclosure audits*); [Subcore 7-I Public Disclosure Office](z_subcore_offices/subcore_07.090_public_disclosure_office.md) (*filing and reconciliation*); [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's named role holders, local records, and escalation routes); [CJS-3.110 §6](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
+> **Downstream:** [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md) (*disclosure audits*); [Public Disclosure Office](z_subcore_offices/subcore_07.records_disclosure.md) (*filing and reconciliation*); [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's named role holders, local records, and escalation routes); [CJS-3.110 §6](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
 
 </details>
 
@@ -98,8 +98,8 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
   - [Interested Party](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party).
 - Downstream:
   - [Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds) (5.000 §5.3);
-  - [Subcore 7-G §4.1 Figures It Verifies](z_subcore_offices/subcore_07.070_public_audit_office.md#41-figures-it-verifies); and
-  - [Subcore 7-I §6 Reconciliation and Pattern Flags](z_subcore_offices/subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags).
+  - [Public Audit Office §4.1 Figures It Verifies](z_subcore_offices/subcore_07.oversight_audit.md#41-figures-it-verifies); and
+  - [Public Disclosure Office §6 Reconciliation and Pattern Flags](z_subcore_offices/subcore_07.records_disclosure.md#6-reconciliation-and-pattern-flags).
 
 </details>
 
@@ -210,7 +210,7 @@ These categories cover influence that others cannot see or cannot trust:
 - **Conflict concealment** ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*)): failing to disclose a conflict, or failing to recuse;
 - **Influence-contact concealment** ([Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*)): influence contact left unrecorded or undisclosed;
 - **Fabricated or inauthentic voices** ([Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*)): a false identity, a fabricated supporter, impersonated or synthetic testimony, an invented group, or bulk contact passed off as distinct support; and
-- **Disclosure mismatch or pattern** ([Subcore 7-I §6 Reconciliation and Pattern Flags](z_subcore_offices/subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)): a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it.
+- **Disclosure mismatch or pattern** ([Public Disclosure Office §6 Reconciliation and Pattern Flags](z_subcore_offices/subcore_07.records_disclosure.md#6-reconciliation-and-pattern-flags)): a mismatch between what an interested party declared and what covered bodies filed, a missed filing, or a pattern of hidden or coordinated influence, as the Public Disclosure Office flags it.
 
 <a id="33-integrity-control-map"></a>
 
@@ -259,7 +259,7 @@ Every institution that keeps an integrity control map also keeps an **integrity 
 
 - **What an entry says:** the category, a short basis, the date received, the seat or forum that investigates, any delay of notice and the reasons for it, and the outcome with its date. An entry is corrected by a dated addition, never by deleting or overwriting it.
 - **Names:** an entry leaves out anything that would identify a reporter. It names no one accused, and points to the case file by number.
-- **Who can see it:** the log is not public. The Public Audit Office sees the whole log at any time, through a standing feed under [Subcore 7-AN §7.2.1 Feeds, Requests, and Response Times](subcore_07.400_independent_body_requirements.md#721-feeds-requests-and-response-times) that the institution cannot edit, delay, or filter. An Integrity Forum sees the entries that bear on a matter before it.
+- **Who can see it:** the log is not public. The Public Audit Office sees the whole log at any time, through a standing feed under [Subcore 7-A §7.2.1 Feeds, Requests, and Response Times](subcore_07.010_independent_body_requirements.md#721-feeds-requests-and-response-times) that the institution cannot edit, delay, or filter. An Integrity Forum sees the entries that bear on a matter before it.
 - **Receipt:** a reporter who can be reached is given the number and date of the entry, and may ask the Public Audit Office to check that it was made.
 
 <a id="36-outside-checks"></a>
@@ -270,17 +270,17 @@ Every institution that keeps an integrity control map also keeps an **integrity 
 
 These offices look for some of the categories from outside, and refer what they find:
 
-- [Subcore 7-I §6 Reconciliation and Pattern Flags](z_subcore_offices/subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags): influence-contact concealment, and disclosure mismatch or pattern;
-- [Subcore 7-A §7 Selection-Funding Register](z_subcore_offices/subcore_07.010_electoral_office.md#7-selection-funding-register): selection-funding circumvention;
-- [Subcore 7-R Public Contracting Office](z_subcore_offices/subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office): procurement capture; and
+- [Public Disclosure Office §6 Reconciliation and Pattern Flags](z_subcore_offices/subcore_07.records_disclosure.md#6-reconciliation-and-pattern-flags): influence-contact concealment, and disclosure mismatch or pattern;
+- [Electoral Office §7 Selection-Funding Register](z_subcore_offices/subcore_07.services_electoral.md#7-selection-funding-register): selection-funding circumvention;
+- [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office): procurement capture; and
 - [§8 Disclosure Audits](#8-disclosure-audits): conflict concealment.
 
-For every category, the Public Audit Office audits integrity control maps and integrity trigger logs under [Subcore 7-G §4.1 Figures It Verifies](z_subcore_offices/subcore_07.070_public_audit_office.md#41-figures-it-verifies):
+For every category, the Public Audit Office audits integrity control maps and integrity trigger logs under [Public Audit Office §4.1 Figures It Verifies](z_subcore_offices/subcore_07.oversight_audit.md#41-figures-it-verifies):
 
 - **How audits are chosen:** some by lot each year, at a published rate that rises with the institution's class and material stake, and others only on a stated basis, such as a reporter who says a trigger was not logged.
 - **What is checked:** whether the map covers every category and its safeguards work in practice, whether every trigger was logged, and whether each one went to an independent seat and reached an outcome.
 - **What follows:** the office publishes each result, without anything that would expose a reporter, someone accused, or a way around a safeguard. It refers a missing or false map, a trigger left out of the log, and a trigger left without investigation to an **Integrity** forum, or to the backup forum of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) where that applies.
-- **The office's own map and log:** they are audited by the panel of [Subcore 7-G §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.070_public_audit_office.md#9-records-audit-and-challenge), which sees them in full, never by the office itself.
+- **The office's own map and log:** they are audited by the panel of [Public Audit Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.oversight_audit.md#9-records-audit-and-challenge), which sees them in full, never by the office itself.
 
 Leaving a trigger out of the log, or altering an entry, to hide it is itself an integrity trigger. Outside audits change nothing in [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off): the same seat or forum still investigates and decides.
 
@@ -465,7 +465,7 @@ The map says where to start reading. A trigger that another provision names star
 - Upstream:
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
   - [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*).
-- Downstream: [Subcore 7-I §4 What It Collects](z_subcore_offices/subcore_07.090_public_disclosure_office.md#4-what-it-collects).
+- Downstream: [Public Disclosure Office §4 What It Collects](z_subcore_offices/subcore_07.records_disclosure.md#4-what-it-collects).
 
 </details>
 
@@ -540,7 +540,7 @@ Each funder, budget authority, or paying body of a covered body keeps a public f
 
 *In plain terms: the gift and funding entries also go to one public office, so they can be compared.*
 
-Under [Subcore 7-I §4 What It Collects](z_subcore_offices/subcore_07.090_public_disclosure_office.md#4-what-it-collects), and within the gift-register entry window or any shorter time that section sets:
+Under [Public Disclosure Office §4 What It Collects](z_subcore_offices/subcore_07.records_disclosure.md#4-what-it-collects), and within the gift-register entry window or any shorter time that section sets:
 
 - **Gifts:** the covered body files each gift-register entry; and
 - **Funding changes:** whoever keeps the funding-change log files each entry. The covered body reports any change to its funding that the log leaves out, counted from the day it learns of the change.
@@ -603,7 +603,7 @@ The rules are as follows:
 - Upstream:
   - [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7); and
   - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*).
-- Downstream: [Subcore 7-G §4 What It Verifies](z_subcore_offices/subcore_07.070_public_audit_office.md#4-what-it-verifies).
+- Downstream: [Public Audit Office §4 What It Verifies](z_subcore_offices/subcore_07.oversight_audit.md#4-what-it-verifies).
 
 </details>
 
@@ -611,7 +611,7 @@ The rules are as follows:
 
 *In plain terms: members and panelists say what ties and stakes they have, and covered bodies and interested parties file what influence was sought. The Public Audit Office checks some of these at random, and checks others when there is a stated reason to. An Integrity Forum decides what happens if something was hidden.*
 
-The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Subcore 7-G §4 What It Verifies](z_subcore_offices/subcore_07.070_public_audit_office.md#4-what-it-verifies). For an appointing authority or adopting institution, the audits reach only the members and officers who take part in seating, rotating, or removing members.
+The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Public Audit Office §4 What It Verifies](z_subcore_offices/subcore_07.oversight_audit.md#4-what-it-verifies). For an appointing authority or adopting institution, the audits reach only the members and officers who take part in seating, rotating, or removing members.
 
 <a id="81-how-audits-are-chosen"></a>
 
@@ -636,7 +636,7 @@ Audits are chosen in two ways:
 
 *In plain terms: the office compares what someone disclosed with the facts, and looks only at what it needs.*
 
-Each audit checks whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under [Subcore 7-AN §7.1 Information Handling and Privacy](subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy).
+Each audit checks whether a disclosure matches the facts, against the gift register, the funding-change log, and the documents the audit needs. The office obtains only what that needs and keeps identifiable data under [Subcore 7-A §7.1 Information Handling and Privacy](subcore_07.010_independent_body_requirements.md#71-information-handling-and-privacy).
 
 <a id="83-reconciliation-audits"></a>
 
@@ -647,7 +647,7 @@ Each audit checks whether a disclosure matches the facts, against the gift regis
 The office also audits whether the influence filings of covered bodies and the declarations of interested parties match the facts:
 
 - **by lot:** a sample drawn each year, at a published rate that rises with material stake;
-- **pinpointed:** on a mismatch or pattern flag referred by the Public Disclosure Office under [Subcore 7-I §6 Reconciliation and Pattern Flags](z_subcore_offices/subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags); and
+- **pinpointed:** on a mismatch or pattern flag referred by the Public Disclosure Office under [Public Disclosure Office §6 Reconciliation and Pattern Flags](z_subcore_offices/subcore_07.records_disclosure.md#6-reconciliation-and-pattern-flags); and
 - **checking the checker:** the same audits check the Public Disclosure Office's reconciliations.
 
 <a id="84-who-does-the-work-and-what-follows"></a>

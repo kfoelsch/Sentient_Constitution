@@ -11,6 +11,7 @@ LABELS = {
     "subcore_08.050_system_certification_record_contents.md": "Subcore 8-E",
     "subcore_04.050_data_types.md": "Subcore 4-A",
     "subcore_20.030_voting_entitlement.md": "Subcore 20-C",
+    "subcore_07.finance_tax.md": "Public Tax Office",
 }
 T10 = "subcore_08.050_system_certification_record_contents.md#3-x"
 T4 = "subcore_04.050_data_types.md#10133-reserved-rights"
@@ -23,6 +24,12 @@ class SubcoreCiteLabelTests(unittest.TestCase):
 
     def test_flags_unlabelled_link(self) -> None:
         self.assertEqual(len(self._scan(f"See the [record contents]({T10}).")), 1)
+
+    def test_office_title_required_for_named_office(self) -> None:
+        target = "z_subcore_offices/subcore_07.finance_tax.md#5-tax"
+        self.assertEqual(self._scan(f"See [Public Tax Office §5]({target})."), [])
+        self.assertEqual(len(self._scan(f"See [tax rules]({target}).")), 1)
+        self.assertEqual(len(self._scan("See [x](subcore_07.finance_unknown.md).")), 1)
 
     def test_accepts_label_in_link_text(self) -> None:
         self.assertEqual(self._scan(f"See [Subcore 8-E §3 Record Contents]({T10})."), [])

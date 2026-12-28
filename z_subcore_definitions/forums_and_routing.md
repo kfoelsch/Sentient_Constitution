@@ -249,7 +249,7 @@ See **Anti-Segmentation Principle**.
         - Adoption records in the adoption chain and the custody records required by [Chapter Twenty-Three §3.2 Custody Chain](../core_23.000_incorporation.md#32-custody-chain) are also Essential Records.
         - A [Standing Record](standing.md#defa312-standing-record) at slot 5 or above on either axis is also an Essential Record ([Subcore 10-B §8.5 Physical Backup and Certified Copies](../subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)). Its physical backup is held in at least three separate places in different regions, so that no one disaster, seizure, legal order, or capture reaches every copy.
       - *Major-influencer and exceptional-powers records:*
-        - The record of each [Major Influencer](governance_architecture.md#defa-s47-major-influencer) is also an Essential Record ([Subcore 7-I §7.2 The Major-Influencer Record](../z_subcore_offices/subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)).
+        - The record of each [Major Influencer](governance_architecture.md#defa-s47-major-influencer) is also an Essential Record ([Public Disclosure Office §7.2 The Major-Influencer Record](../z_subcore_offices/subcore_07.records_disclosure.md#72-the-major-influencer-record)).
         - Every Act Record for exceptional powers under [Article XXVI-D](../core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) is also an Essential Record.
     - **Rule:** Identify the non-routine case entries and library registers or indexes covered here.
     - **Not a defense:** Routine material alone does not establish Essential Record status.

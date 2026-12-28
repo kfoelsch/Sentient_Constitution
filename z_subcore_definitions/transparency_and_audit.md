@@ -352,12 +352,12 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy).
+- Canonical owner: [Subcore 7-A §7.1 Information Handling and Privacy](../subcore_07.010_independent_body_requirements.md#71-information-handling-and-privacy).
 - Cluster component: none.
 - Read with:
-  - [Subcore 7-D Public Information Office](../z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office),
-  - [Subcore 7-E Public Risk Office](../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), and
-  - [Subcore 7-F Public Safety Office](../z_subcore_offices/subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
+  - [Public Information Office](../z_subcore_offices/subcore_07.records_information.md#public-information-office),
+  - [Public Risk Office](../z_subcore_offices/subcore_07.technical_risk.md#public-risk-office), and
+  - [Public Safety Office](../z_subcore_offices/subcore_07.oversight_safety.md#public-safety-office).
 
 </details>
 
@@ -375,7 +375,7 @@ See **Anti-Segmentation Principle**.
     - published totals that identify no sentient, and totals about a named institution acted on through that institution's ordinary routes —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Subcore 7-AN §7.1 Information Handling and Privacy](../subcore_07.400_independent_body_requirements.md#71-information-handling-and-privacy); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The rule is stated in [Subcore 7-A §7.1 Information Handling and Privacy](../subcore_07.010_independent_body_requirements.md#71-information-handling-and-privacy); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="one-way-statistics-rule-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*

@@ -671,9 +671,9 @@ See **Anti-Segmentation Principle**.
   - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), and
   - [Chapter Nineteen §3.2.2 Eligibility for Governing and Critical-Stewardship Roles](../core_19.000_governance.md#322-eligibility-for-governing-and-critical-stewardship-roles) (19.000 §3.2.2), which allows a youth seat as the one reserved seat that is not an age requirement.
 - Downstream:
-  - [Subcore 7-C §3.1 Who Sits](../z_subcore_offices/subcore_07.030_public_stewardship_office.md#31-who-sits);
-  - [Subcore 7-E §3 Independence and Placement](../z_subcore_offices/subcore_07.050_public_risk_office.md#3-independence-and-placement);
-  - [Subcore 7-Q §3 Independence and Placement](../z_subcore_offices/subcore_07.170_public_ecology_office.md#3-independence-and-placement);
+  - [Public Stewardship Office §3.1 Who Sits](../z_subcore_offices/subcore_07.planning_stewardship.md#31-who-sits);
+  - [Public Risk Office §3 Independence and Placement](../z_subcore_offices/subcore_07.technical_risk.md#3-independence-and-placement);
+  - [Public Ecology Office §3 Independence and Placement](../z_subcore_offices/subcore_07.resilience_ecology.md#3-independence-and-placement);
   - [Article XIV-A](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), where it is the default representation pathway; and
   - [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules), for constitutional deliberation drawn by lot.
 - Boundary: this entry defines who may hold a youth seat. Which organized bodies must have one is set by the file that creates each organized body, or by **Article XIV-A** (*Stakeholder System Participation and Representation*) where the youth seat is the representation pathway. Whether and when a sentient is or stopped being a developing sentient is assessed under [Developing Sentient](development_family_care.md#defp32-developing-sentient).

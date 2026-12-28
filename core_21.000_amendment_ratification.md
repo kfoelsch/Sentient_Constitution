@@ -250,7 +250,7 @@ Any proposed amendment that materially affects Chapter Four Rights Floors, adjud
 
 - Upstream: [§4](#4-high-scrutiny-for-rights-affecting-changes) high scrutiny.
 - Downstream: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 publication elements; [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) traceability of definitions to results referenced in operative text.
-- Read with: [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000)non-regression compatibility as required justification content; [Subcore 7-B §4.6 Proposed Amendments](z_subcore_offices/subcore_07.020_public_policy_office.md#46-proposed-amendments) independent evaluation of a proposed amendment by the **Public Policy Office**.
+- Read with: [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000)non-regression compatibility as required justification content; [Public Policy Office §4.6 Proposed Amendments](z_subcore_offices/subcore_07.planning_policy.md#46-proposed-amendments) independent evaluation of a proposed amendment by the **Public Policy Office**.
 </details>
 
 <br>
@@ -261,7 +261,9 @@ Proposed amendments must provide publicly auditable justification, including exp
 
 The proposer's claims are tested independently, not taken on trust:
 
-- **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1 The Materiality Threshold](z_subcore_offices/subcore_07.020_public_policy_office.md#41-the-materiality-threshold), or whose evaluation is asked for under Subcore 7-B §4.2 (*Evaluation on Request*), is evaluated by the **Public Policy Office** under [Subcore 7-B §4.6 Proposed Amendments](z_subcore_offices/subcore_07.020_public_policy_office.md#46-proposed-amendments) before the adoption decision. The proposer's justification serves as the sponsor's impact statement under Subcore 7-B §6.2 (*The Sponsor's Impact Statement*).
+- **Independent evaluation:**
+  - A proposed amendment that meets the materiality threshold of [Public Policy Office §4.1 The Materiality Threshold](z_subcore_offices/subcore_07.planning_policy.md#41-the-materiality-threshold), or whose evaluation is asked for under Public Policy Office §4.2 (*Evaluation on Request*), is evaluated by the **Public Policy Office** under [Public Policy Office §4.6 Proposed Amendments](z_subcore_offices/subcore_07.planning_policy.md#46-proposed-amendments) before the adoption decision.
+  - The proposer's justification serves as the sponsor's impact statement under Public Policy Office §6.2 (*The Sponsor's Impact Statement*).
 - **Part of the publication record:** the evaluation, the office's rating of the proposer's justification, and the adopting body's reasoned response to each material finding are published with the justification and form part of the publication record under [§6 Procedural Test 2](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity).
 - **Evidence, not a ruling:** the evaluation informs the justification and any review of it. It does not decide whether the amendment is valid under **Chapter Twenty** (*Non-Regression*) or this chapter.
 
@@ -586,7 +588,7 @@ The Adoption Charter is published at the final phase gate:
     - the record custodian for Standing Records and the office-level contact for a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check);
     - the Backup Record Custodian the adopter keeps under [Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian);
     - the office that receives another adopter's decision packages for recognition under [CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls](z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls);
-    - the cross-adopter liaison of the Public Consular and Treaty Office under [Subcore 7-O §6 Compliance Reporting and Cross-Adopter Liaison](z_subcore_offices/subcore_07.150_public_consular_and_treaty_office.md#6-compliance-reporting-and-cross-adopter-liaison), and a pointer to its public register under [Subcore 7-O §5 Public Treaty and External-Obligations Register](z_subcore_offices/subcore_07.150_public_consular_and_treaty_office.md#5-public-treaty-and-external-obligations-register);
+    - the cross-adopter liaison of the Public Consular and Treaty Office under [Public Consular and Treaty Office §6 Compliance Reporting and Cross-Adopter Liaison](z_subcore_offices/subcore_07.services_consular_and_treaty.md#6-compliance-reporting-and-cross-adopter-liaison), and a pointer to its public register under [Public Consular and Treaty Office §5 Public Treaty and External-Obligations Register](z_subcore_offices/subcore_07.services_consular_and_treaty.md#5-public-treaty-and-external-obligations-register);
   - **Terms with other adopters:**
     - the [Level of Trust](z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust) extended to each other adopter, with its reasons, the technical advice it rests on, and any reasons for departing from that advice;
     - each [Inter-Adopter Standard](z_subcore_definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) agreed with other adopters;

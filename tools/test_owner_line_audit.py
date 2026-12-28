@@ -251,6 +251,12 @@ class RestatedClaimTests(unittest.TestCase):
 
 
 class InstitutionTests(unittest.TestCase):
+    def test_named_office_owner_requires_matching_title(self):
+        text = core("Public Tax Office is the constitutional owner of **tax administration**.\n\n### 1. Purpose\n")
+        path = "z_subcore_offices/subcore_07.finance_tax.md"
+        self.assertEqual(ola.check_core(path, text, "Public Tax Office"), [])
+        self.assertTrue(ola.check_core(path, text, "Public Reserve Office"))
+
     def test_institution_findings_are_never_baselined(self):
         late = ("# SUBCORE 7-C\n\n" + WIDGET + "### 1. Purpose\n\n"
                 "**Role:** Subcore 7-C is the constitutional owner of **X**. Where it sits:\n")

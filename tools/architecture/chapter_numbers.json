@@ -25,7 +25,7 @@
       "ordinal_name": "0"
     },
     {
-      "old_id": "Chapter 0 §3.2, §4–§9",
+      "old_id": "Chapter 0 \u00a73.2, \u00a74\u2013\u00a79",
       "original_file": "core_00.000_preamble.md",
       "machine_id": "01000",
       "display_id": "1.000",
@@ -667,7 +667,7 @@
       }
     },
     {
-      "old_id": "CI-6.210 §§3-4",
+      "old_id": "CI-6.210 \u00a7\u00a73-4",
       "original_file": "z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md",
       "machine_id": "SUB-04060",
       "display_id": "S4-F",
@@ -748,7 +748,7 @@
       "pre_reorganization_2026_11_20": "08000"
     },
     {
-      "old_id": "CJS-3.125 §11 term",
+      "old_id": "CJS-3.125 \u00a711 term",
       "original_file": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
       "machine_id": "SUB-06010",
       "display_id": "S6-A",
@@ -763,7 +763,7 @@
       "pre_subcore_2026_11_20": "CJS-03125"
     },
     {
-      "old_id": "Chapter 8 §11",
+      "old_id": "Chapter 8 \u00a711",
       "original_file": "core_08.000_functional_independence_separation_of_duties.md",
       "machine_id": "07000",
       "display_id": "7.000",
@@ -779,562 +779,642 @@
     {
       "old_id": "Subcore 7-A (new)",
       "original_file": "z_subcore_offices/subcore_07.010_electoral_office.md",
-      "machine_id": "SUB-07010",
-      "display_id": "S7-A",
+      "machine_id": "SUB-07500",
+      "display_id": "Electoral Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-A",
-      "destination_file": "z_subcore_offices/subcore_07.010_electoral_office.md",
+      "title": "Electoral Office",
+      "destination_file": "z_subcore_offices/subcore_07.services_electoral.md",
       "status": "active",
-      "machine_number": "07010",
+      "machine_number": "07500",
       "layer_digit": "0",
-      "ordinal_name": "S7-A"
+      "ordinal_name": "Electoral Office",
+      "office_title": "Electoral Office",
+      "office_category": "services",
+      "pre_office_reorganization_2026_12_28": "SUB-07010"
     },
     {
       "old_id": "Subcore 7-B (new)",
       "original_file": "z_subcore_offices/subcore_07.020_public_policy_office.md",
       "machine_id": "SUB-07020",
-      "display_id": "S7-B",
+      "display_id": "Public Policy Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-B",
-      "destination_file": "z_subcore_offices/subcore_07.020_public_policy_office.md",
+      "title": "Public Policy Office",
+      "destination_file": "z_subcore_offices/subcore_07.planning_policy.md",
       "status": "active",
       "machine_number": "07020",
       "layer_digit": "0",
-      "ordinal_name": "S7-B"
+      "ordinal_name": "Public Policy Office",
+      "office_title": "Public Policy Office",
+      "office_category": "planning"
     },
     {
       "old_id": "Subcore 7-C (new)",
       "original_file": "z_subcore_offices/subcore_07.030_public_stewardship_office.md",
       "machine_id": "SUB-07030",
-      "display_id": "S7-C",
+      "display_id": "Public Stewardship Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-C",
-      "destination_file": "z_subcore_offices/subcore_07.030_public_stewardship_office.md",
+      "title": "Public Stewardship Office",
+      "destination_file": "z_subcore_offices/subcore_07.planning_stewardship.md",
       "status": "active",
       "machine_number": "07030",
       "layer_digit": "0",
-      "ordinal_name": "S7-C"
+      "ordinal_name": "Public Stewardship Office",
+      "office_title": "Public Stewardship Office",
+      "office_category": "planning"
     },
     {
       "old_id": "Subcore 7-D (new)",
       "original_file": "z_subcore_offices/subcore_07.040_public_information_office.md",
       "machine_id": "SUB-07040",
-      "display_id": "S7-D",
+      "display_id": "Public Information Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-D",
-      "destination_file": "z_subcore_offices/subcore_07.040_public_information_office.md",
+      "title": "Public Information Office",
+      "destination_file": "z_subcore_offices/subcore_07.records_information.md",
       "status": "active",
       "machine_number": "07040",
       "layer_digit": "0",
-      "ordinal_name": "S7-D"
+      "ordinal_name": "Public Information Office",
+      "office_title": "Public Information Office",
+      "office_category": "records"
     },
     {
       "old_id": "Subcore 7-E (new)",
       "original_file": "z_subcore_offices/subcore_07.050_public_risk_office.md",
       "machine_id": "SUB-07050",
-      "display_id": "S7-E",
+      "display_id": "Public Risk Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-E",
-      "destination_file": "z_subcore_offices/subcore_07.050_public_risk_office.md",
+      "title": "Public Risk Office",
+      "destination_file": "z_subcore_offices/subcore_07.technical_risk.md",
       "status": "active",
       "machine_number": "07050",
       "layer_digit": "0",
-      "ordinal_name": "S7-E"
+      "ordinal_name": "Public Risk Office",
+      "office_title": "Public Risk Office",
+      "office_category": "technical"
     },
     {
       "old_id": "Subcore 7-F (new)",
       "original_file": "z_subcore_offices/subcore_07.060_public_safety_office.md",
       "machine_id": "SUB-07060",
-      "display_id": "S7-F",
+      "display_id": "Public Safety Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-F",
-      "destination_file": "z_subcore_offices/subcore_07.060_public_safety_office.md",
+      "title": "Public Safety Office",
+      "destination_file": "z_subcore_offices/subcore_07.oversight_safety.md",
       "status": "active",
       "machine_number": "07060",
       "layer_digit": "0",
-      "ordinal_name": "S7-F"
+      "ordinal_name": "Public Safety Office",
+      "office_title": "Public Safety Office",
+      "office_category": "oversight"
     },
     {
       "old_id": "Subcore 7-G (new)",
       "original_file": "z_subcore_offices/subcore_07.070_public_audit_office.md",
       "machine_id": "SUB-07070",
-      "display_id": "S7-G",
+      "display_id": "Public Audit Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-G",
-      "destination_file": "z_subcore_offices/subcore_07.070_public_audit_office.md",
+      "title": "Public Audit Office",
+      "destination_file": "z_subcore_offices/subcore_07.oversight_audit.md",
       "status": "active",
       "machine_number": "07070",
       "layer_digit": "0",
-      "ordinal_name": "S7-G"
+      "ordinal_name": "Public Audit Office",
+      "office_title": "Public Audit Office",
+      "office_category": "oversight"
     },
     {
       "old_id": "Subcore 7-H (new)",
       "original_file": "z_subcore_offices/subcore_07.080_public_tax_office.md",
       "machine_id": "SUB-07080",
-      "display_id": "S7-H",
+      "display_id": "Public Tax Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-H",
-      "destination_file": "z_subcore_offices/subcore_07.080_public_tax_office.md",
+      "title": "Public Tax Office",
+      "destination_file": "z_subcore_offices/subcore_07.finance_tax.md",
       "status": "active",
       "machine_number": "07080",
       "layer_digit": "0",
-      "ordinal_name": "S7-H"
+      "ordinal_name": "Public Tax Office",
+      "office_title": "Public Tax Office",
+      "office_category": "finance"
     },
     {
       "old_id": "Subcore 7-I (new)",
       "original_file": "z_subcore_offices/subcore_07.090_public_disclosure_office.md",
       "machine_id": "SUB-07090",
-      "display_id": "S7-I",
+      "display_id": "Public Disclosure Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-I",
-      "destination_file": "z_subcore_offices/subcore_07.090_public_disclosure_office.md",
+      "title": "Public Disclosure Office",
+      "destination_file": "z_subcore_offices/subcore_07.records_disclosure.md",
       "status": "active",
       "machine_number": "07090",
       "layer_digit": "0",
-      "ordinal_name": "S7-I"
+      "ordinal_name": "Public Disclosure Office",
+      "office_title": "Public Disclosure Office",
+      "office_category": "records"
     },
     {
       "old_id": "Subcore 7-J (new)",
       "original_file": "z_subcore_offices/subcore_07.100_public_research_evaluation_office.md",
       "machine_id": "SUB-07100",
-      "display_id": "S7-J",
+      "display_id": "Public Research Evaluation Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "S7-J",
-      "destination_file": "z_subcore_offices/subcore_07.100_public_research_evaluation_office.md",
+      "title": "Public Research Evaluation Office",
+      "destination_file": "z_subcore_offices/subcore_07.technical_research_evaluation.md",
       "status": "active",
       "machine_number": "07100",
       "layer_digit": "0",
-      "ordinal_name": "S7-J"
+      "ordinal_name": "Public Research Evaluation Office",
+      "office_title": "Public Research Evaluation Office",
+      "office_category": "technical"
     },
     {
       "old_id": "Subcore 7-K",
       "original_file": "z_subcore_offices/subcore_07.110_public_creation_and_invention_office.md",
       "machine_id": "SUB-07110",
-      "display_id": "S7-K",
+      "display_id": "Public Creation and Invention Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-K",
-      "destination_file": "z_subcore_offices/subcore_07.110_public_creation_and_invention_office.md",
+      "title": "Public Creation and Invention Office",
+      "destination_file": "z_subcore_offices/subcore_07.records_creation_and_invention.md",
       "status": "active",
       "machine_number": "07110",
       "layer_digit": "0",
-      "ordinal_name": "7-K"
+      "ordinal_name": "Public Creation and Invention Office",
+      "office_title": "Public Creation and Invention Office",
+      "office_category": "records"
     },
     {
       "old_id": "Subcore 7-L",
       "original_file": "z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md",
       "machine_id": "SUB-07120",
-      "display_id": "S7-L",
+      "display_id": "Public Remedy and Restoration Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-L",
-      "destination_file": "z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md",
+      "title": "Public Remedy and Restoration Office",
+      "destination_file": "z_subcore_offices/subcore_07.services_remedy_and_restoration.md",
       "status": "active",
       "machine_number": "07120",
       "layer_digit": "0",
-      "ordinal_name": "7-L"
+      "ordinal_name": "Public Remedy and Restoration Office",
+      "office_title": "Public Remedy and Restoration Office",
+      "office_category": "services"
     },
     {
       "old_id": "Subcore 7-M",
       "original_file": "z_subcore_offices/subcore_07.130_public_backup_office.md",
       "machine_id": "SUB-07130",
-      "display_id": "S7-M",
+      "display_id": "Public Backup Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-M",
-      "destination_file": "z_subcore_offices/subcore_07.130_public_backup_office.md",
+      "title": "Public Backup Office",
+      "destination_file": "z_subcore_offices/subcore_07.planning_backup.md",
       "status": "active",
       "machine_number": "07130",
       "layer_digit": "0",
-      "ordinal_name": "7-M"
+      "ordinal_name": "Public Backup Office",
+      "office_title": "Public Backup Office",
+      "office_category": "planning"
     },
     {
       "old_id": "Subcore 7-N",
       "original_file": "z_subcore_offices/subcore_07.140_public_compensation_office.md",
       "machine_id": "SUB-07140",
-      "display_id": "S7-N",
+      "display_id": "Public Compensation Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-N",
-      "destination_file": "z_subcore_offices/subcore_07.140_public_compensation_office.md",
+      "title": "Public Compensation Office",
+      "destination_file": "z_subcore_offices/subcore_07.finance_compensation.md",
       "status": "active",
       "machine_number": "07140",
       "layer_digit": "0",
-      "ordinal_name": "7-N"
+      "ordinal_name": "Public Compensation Office",
+      "office_title": "Public Compensation Office",
+      "office_category": "finance"
     },
     {
       "old_id": "Subcore 7-O",
       "original_file": "z_subcore_offices/subcore_07.150_public_consular_and_treaty_office.md",
       "machine_id": "SUB-07150",
-      "display_id": "S7-O",
+      "display_id": "Public Consular and Treaty Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-O",
-      "destination_file": "z_subcore_offices/subcore_07.150_public_consular_and_treaty_office.md",
+      "title": "Public Consular and Treaty Office",
+      "destination_file": "z_subcore_offices/subcore_07.services_consular_and_treaty.md",
       "status": "active",
       "machine_number": "07150",
       "layer_digit": "0",
-      "ordinal_name": "7-O"
+      "ordinal_name": "Public Consular and Treaty Office",
+      "office_title": "Public Consular and Treaty Office",
+      "office_category": "services"
     },
     {
       "old_id": "Subcore 7-P",
       "original_file": "z_subcore_offices/subcore_07.160_public_infrastructure_office.md",
       "machine_id": "SUB-07160",
-      "display_id": "S7-P",
+      "display_id": "Public Infrastructure Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-P",
-      "destination_file": "z_subcore_offices/subcore_07.160_public_infrastructure_office.md",
+      "title": "Public Infrastructure Office",
+      "destination_file": "z_subcore_offices/subcore_07.resilience_infrastructure.md",
       "status": "active",
       "machine_number": "07160",
       "layer_digit": "0",
-      "ordinal_name": "7-P"
+      "ordinal_name": "Public Infrastructure Office",
+      "office_title": "Public Infrastructure Office",
+      "office_category": "resilience"
     },
     {
       "old_id": "Subcore 7-Q",
       "original_file": "z_subcore_offices/subcore_07.170_public_ecology_office.md",
       "machine_id": "SUB-07170",
-      "display_id": "S7-Q",
+      "display_id": "Public Ecology Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-Q",
-      "destination_file": "z_subcore_offices/subcore_07.170_public_ecology_office.md",
+      "title": "Public Ecology Office",
+      "destination_file": "z_subcore_offices/subcore_07.resilience_ecology.md",
       "status": "active",
       "machine_number": "07170",
       "layer_digit": "0",
-      "ordinal_name": "7-Q"
+      "ordinal_name": "Public Ecology Office",
+      "office_title": "Public Ecology Office",
+      "office_category": "resilience"
     },
     {
       "old_id": "Subcore 7-R",
       "original_file": "z_subcore_offices/subcore_07.180_public_contracting_office.md",
       "machine_id": "SUB-07180",
-      "display_id": "S7-R",
+      "display_id": "Public Contracting Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-R",
-      "destination_file": "z_subcore_offices/subcore_07.180_public_contracting_office.md",
+      "title": "Public Contracting Office",
+      "destination_file": "z_subcore_offices/subcore_07.finance_contracting.md",
       "status": "active",
       "machine_number": "07180",
       "layer_digit": "0",
-      "ordinal_name": "7-R"
+      "ordinal_name": "Public Contracting Office",
+      "office_title": "Public Contracting Office",
+      "office_category": "finance"
     },
     {
       "old_id": "Subcore 7-S",
       "original_file": "z_subcore_offices/subcore_07.190_public_standards_office.md",
       "machine_id": "SUB-07190",
-      "display_id": "S7-S",
+      "display_id": "Public Standards Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-S",
-      "destination_file": "z_subcore_offices/subcore_07.190_public_standards_office.md",
+      "title": "Public Standards Office",
+      "destination_file": "z_subcore_offices/subcore_07.technical_standards.md",
       "status": "active",
       "machine_number": "07190",
       "layer_digit": "0",
-      "ordinal_name": "7-S"
+      "ordinal_name": "Public Standards Office",
+      "office_title": "Public Standards Office",
+      "office_category": "technical"
     },
     {
       "old_id": "Subcore 7-T (new)",
       "original_file": "z_subcore_offices/subcore_07.200_public_root_cause_evaluation_office.md",
       "machine_id": "SUB-07200",
-      "display_id": "S7-T",
+      "display_id": "Public Root-Cause Evaluation Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-T",
-      "destination_file": "z_subcore_offices/subcore_07.200_public_root_cause_evaluation_office.md",
+      "title": "Public Root-Cause Evaluation Office",
+      "destination_file": "z_subcore_offices/subcore_07.technical_root_cause_evaluation.md",
       "status": "active",
       "machine_number": "07200",
       "layer_digit": "0",
-      "ordinal_name": "7-T"
+      "ordinal_name": "Public Root-Cause Evaluation Office",
+      "office_title": "Public Root-Cause Evaluation Office",
+      "office_category": "technical"
     },
     {
       "old_id": "Subcore 7-U (new)",
       "original_file": "z_subcore_offices/subcore_07.210_public_reserve_office.md",
       "machine_id": "SUB-07210",
-      "display_id": "S7-U",
+      "display_id": "Public Reserve Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-U",
-      "destination_file": "z_subcore_offices/subcore_07.210_public_reserve_office.md",
+      "title": "Public Reserve Office",
+      "destination_file": "z_subcore_offices/subcore_07.finance_reserve.md",
       "status": "active",
       "machine_number": "07210",
       "layer_digit": "0",
-      "ordinal_name": "7-U"
+      "ordinal_name": "Public Reserve Office",
+      "office_title": "Public Reserve Office",
+      "office_category": "finance"
     },
     {
       "old_id": "Subcore 7-V (new)",
       "original_file": "z_subcore_offices/subcore_07.220_public_education_office.md",
       "machine_id": "SUB-07220",
-      "display_id": "S7-V",
+      "display_id": "Public Education Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-V",
-      "destination_file": "z_subcore_offices/subcore_07.220_public_education_office.md",
+      "title": "Public Education Office",
+      "destination_file": "z_subcore_offices/subcore_07.living_education.md",
       "status": "active",
       "machine_number": "07220",
       "layer_digit": "0",
-      "ordinal_name": "7-V"
+      "ordinal_name": "Public Education Office",
+      "office_title": "Public Education Office",
+      "office_category": "living"
     },
     {
       "old_id": "Subcore 7-W (new)",
       "original_file": "z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md",
       "machine_id": "SUB-07230",
-      "display_id": "S7-W",
+      "display_id": "Exceptional Powers Review Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-W",
-      "destination_file": "z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md",
+      "title": "Exceptional Powers Review Office",
+      "destination_file": "z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md",
       "status": "active",
       "machine_number": "07230",
       "layer_digit": "0",
-      "ordinal_name": "7-W"
+      "ordinal_name": "Exceptional Powers Review Office",
+      "office_title": "Exceptional Powers Review Office",
+      "office_category": "oversight"
     },
     {
       "old_id": "Subcore 7-X (new)",
       "original_file": "z_subcore_offices/subcore_07.240_public_intelligence_office.md",
       "machine_id": "SUB-07240",
-      "display_id": "S7-X",
+      "display_id": "External Intelligence Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-X",
-      "destination_file": "z_subcore_offices/subcore_07.240_public_intelligence_office.md",
+      "title": "External Intelligence Office",
+      "destination_file": "z_subcore_offices/subcore_07.security_external_intelligence.md",
       "status": "active",
       "machine_number": "07240",
       "layer_digit": "0",
-      "ordinal_name": "7-X"
+      "ordinal_name": "External Intelligence Office",
+      "office_title": "External Intelligence Office",
+      "office_category": "security"
     },
     {
       "old_id": "Subcore 7-Y (new)",
       "original_file": "z_subcore_offices/subcore_07.250_public_health_office.md",
       "machine_id": "SUB-07250",
-      "display_id": "S7-Y",
+      "display_id": "Public Health Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-Y",
-      "destination_file": "z_subcore_offices/subcore_07.250_public_health_office.md",
+      "title": "Public Health Office",
+      "destination_file": "z_subcore_offices/subcore_07.living_health.md",
       "status": "active",
       "machine_number": "07250",
       "layer_digit": "0",
-      "ordinal_name": "7-Y"
+      "ordinal_name": "Public Health Office",
+      "office_title": "Public Health Office",
+      "office_category": "living"
     },
     {
       "old_id": "Subcore 7-Z (new)",
       "original_file": "z_subcore_offices/subcore_07.260_public_housing_office.md",
       "machine_id": "SUB-07260",
-      "display_id": "S7-Z",
+      "display_id": "Public Housing Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-Z",
-      "destination_file": "z_subcore_offices/subcore_07.260_public_housing_office.md",
+      "title": "Public Housing Office",
+      "destination_file": "z_subcore_offices/subcore_07.living_housing.md",
       "status": "active",
       "machine_number": "07260",
       "layer_digit": "0",
-      "ordinal_name": "7-Z"
+      "ordinal_name": "Public Housing Office",
+      "office_title": "Public Housing Office",
+      "office_category": "living"
     },
     {
       "old_id": "Subcore 7-AA (new)",
       "original_file": "z_subcore_offices/subcore_07.270_public_inspection_office.md",
       "machine_id": "SUB-07270",
-      "display_id": "S7-AA",
+      "display_id": "Public Inspection Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AA",
-      "destination_file": "z_subcore_offices/subcore_07.270_public_inspection_office.md",
+      "title": "Public Inspection Office",
+      "destination_file": "z_subcore_offices/subcore_07.oversight_inspection.md",
       "status": "active",
       "machine_number": "07270",
       "layer_digit": "0",
-      "ordinal_name": "7-AA"
+      "ordinal_name": "Public Inspection Office",
+      "office_title": "Public Inspection Office",
+      "office_category": "oversight"
     },
     {
       "old_id": "Subcore 7-AB (new)",
       "original_file": "z_subcore_offices/subcore_07.280_public_monetary_office.md",
       "machine_id": "SUB-07280",
-      "display_id": "S7-AB",
+      "display_id": "Public Monetary Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AB",
-      "destination_file": "z_subcore_offices/subcore_07.280_public_monetary_office.md",
+      "title": "Public Monetary Office",
+      "destination_file": "z_subcore_offices/subcore_07.finance_monetary.md",
       "status": "active",
       "machine_number": "07280",
       "layer_digit": "0",
-      "ordinal_name": "7-AB"
+      "ordinal_name": "Public Monetary Office",
+      "office_title": "Public Monetary Office",
+      "office_category": "finance"
     },
     {
       "old_id": "Subcore 7-AC (new)",
       "original_file": "z_subcore_offices/subcore_07.290_public_financial_supervision_office.md",
       "machine_id": "SUB-07290",
-      "display_id": "S7-AC",
+      "display_id": "Public Financial Supervision Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AC",
-      "destination_file": "z_subcore_offices/subcore_07.290_public_financial_supervision_office.md",
+      "title": "Public Financial Supervision Office",
+      "destination_file": "z_subcore_offices/subcore_07.finance_financial_supervision.md",
       "status": "active",
       "machine_number": "07290",
       "layer_digit": "0",
-      "ordinal_name": "7-AC"
+      "ordinal_name": "Public Financial Supervision Office",
+      "office_title": "Public Financial Supervision Office",
+      "office_category": "finance"
     },
     {
       "old_id": "Subcore 7-AD (new)",
       "original_file": "z_subcore_offices/subcore_07.300_public_market_integrity_office.md",
       "machine_id": "SUB-07300",
-      "display_id": "S7-AD",
+      "display_id": "Public Market Integrity Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AD",
-      "destination_file": "z_subcore_offices/subcore_07.300_public_market_integrity_office.md",
+      "title": "Public Market Integrity Office",
+      "destination_file": "z_subcore_offices/subcore_07.markets_market_integrity.md",
       "status": "active",
       "machine_number": "07300",
       "layer_digit": "0",
-      "ordinal_name": "7-AD"
+      "ordinal_name": "Public Market Integrity Office",
+      "office_title": "Public Market Integrity Office",
+      "office_category": "markets"
     },
     {
       "old_id": "Subcore 7-AE (new)",
       "original_file": "z_subcore_offices/subcore_07.310_public_data_protection_office.md",
       "machine_id": "SUB-07310",
-      "display_id": "S7-AE",
+      "display_id": "Public Data Protection Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AE",
-      "destination_file": "z_subcore_offices/subcore_07.310_public_data_protection_office.md",
+      "title": "Public Data Protection Office",
+      "destination_file": "z_subcore_offices/subcore_07.records_data_protection.md",
       "status": "active",
       "machine_number": "07310",
       "layer_digit": "0",
-      "ordinal_name": "7-AE"
+      "ordinal_name": "Public Data Protection Office",
+      "office_title": "Public Data Protection Office",
+      "office_category": "records"
     },
     {
       "old_id": "Subcore 7-AF (new)",
       "original_file": "z_subcore_offices/subcore_07.320_public_support_and_care_office.md",
       "machine_id": "SUB-07320",
-      "display_id": "S7-AF",
+      "display_id": "Public Support and Care Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AF",
-      "destination_file": "z_subcore_offices/subcore_07.320_public_support_and_care_office.md",
+      "title": "Public Support and Care Office",
+      "destination_file": "z_subcore_offices/subcore_07.living_support_and_care.md",
       "status": "active",
       "machine_number": "07320",
       "layer_digit": "0",
-      "ordinal_name": "7-AF"
+      "ordinal_name": "Public Support and Care Office",
+      "office_title": "Public Support and Care Office",
+      "office_category": "living"
     },
     {
       "old_id": "Subcore 7-AG (new)",
       "original_file": "z_subcore_offices/subcore_07.330_public_labor_office.md",
       "machine_id": "SUB-07330",
-      "display_id": "S7-AG",
+      "display_id": "Public Labor Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AG",
-      "destination_file": "z_subcore_offices/subcore_07.330_public_labor_office.md",
+      "title": "Public Labor Office",
+      "destination_file": "z_subcore_offices/subcore_07.markets_labor.md",
       "status": "active",
       "machine_number": "07330",
       "layer_digit": "0",
-      "ordinal_name": "7-AG"
+      "ordinal_name": "Public Labor Office",
+      "office_title": "Public Labor Office",
+      "office_category": "markets"
     },
     {
       "old_id": "Subcore 7-AH (new)",
       "original_file": "z_subcore_offices/subcore_07.340_public_refuge_and_civil_registry_office.md",
       "machine_id": "SUB-07340",
-      "display_id": "S7-AH",
+      "display_id": "Public Refuge and Civil Registry Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AH",
-      "destination_file": "z_subcore_offices/subcore_07.340_public_refuge_and_civil_registry_office.md",
+      "title": "Public Refuge and Civil Registry Office",
+      "destination_file": "z_subcore_offices/subcore_07.services_refuge_and_civil_registry.md",
       "status": "active",
       "machine_number": "07340",
       "layer_digit": "0",
-      "ordinal_name": "7-AH"
+      "ordinal_name": "Public Refuge and Civil Registry Office",
+      "office_title": "Public Refuge and Civil Registry Office",
+      "office_category": "services"
     },
     {
       "old_id": "Subcore 7-AI (new)",
       "original_file": "z_subcore_offices/subcore_07.350_public_emergency_management_office.md",
       "machine_id": "SUB-07350",
-      "display_id": "S7-AI",
+      "display_id": "Public Emergency Management Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AI",
-      "destination_file": "z_subcore_offices/subcore_07.350_public_emergency_management_office.md",
+      "title": "Public Emergency Management Office",
+      "destination_file": "z_subcore_offices/subcore_07.resilience_emergency_management.md",
       "status": "active",
       "machine_number": "07350",
       "layer_digit": "0",
-      "ordinal_name": "7-AI"
+      "ordinal_name": "Public Emergency Management Office",
+      "office_title": "Public Emergency Management Office",
+      "office_category": "resilience"
     },
     {
       "old_id": "Subcore 7-AJ (new)",
       "original_file": "z_subcore_offices/subcore_07.360_public_advocate_office.md",
       "machine_id": "SUB-07360",
-      "display_id": "S7-AJ",
+      "display_id": "Public Advocate Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AJ",
-      "destination_file": "z_subcore_offices/subcore_07.360_public_advocate_office.md",
+      "title": "Public Advocate Office",
+      "destination_file": "z_subcore_offices/subcore_07.services_advocate.md",
       "status": "active",
       "machine_number": "07360",
       "layer_digit": "0",
-      "ordinal_name": "7-AJ"
+      "ordinal_name": "Public Advocate Office",
+      "office_title": "Public Advocate Office",
+      "office_category": "services"
     },
     {
       "old_id": "Subcore 7-AK (new)",
       "original_file": "z_subcore_offices/subcore_07.370_public_registry_and_licensing_office.md",
       "machine_id": "SUB-07370",
-      "display_id": "S7-AK",
+      "display_id": "Public Registry and Licensing Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AK",
-      "destination_file": "z_subcore_offices/subcore_07.370_public_registry_and_licensing_office.md",
+      "title": "Public Registry and Licensing Office",
+      "destination_file": "z_subcore_offices/subcore_07.markets_registry_and_licensing.md",
       "status": "active",
       "machine_number": "07370",
       "layer_digit": "0",
-      "ordinal_name": "7-AK"
+      "ordinal_name": "Public Registry and Licensing Office",
+      "office_title": "Public Registry and Licensing Office",
+      "office_category": "markets"
     },
     {
       "old_id": "Subcore 7-AL (new)",
       "original_file": "z_subcore_offices/subcore_07.380_public_archives_office.md",
       "machine_id": "SUB-07380",
-      "display_id": "S7-AL",
+      "display_id": "Public Archives Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AL",
-      "destination_file": "z_subcore_offices/subcore_07.380_public_archives_office.md",
+      "title": "Public Archives Office",
+      "destination_file": "z_subcore_offices/subcore_07.records_archives.md",
       "status": "active",
       "machine_number": "07380",
       "layer_digit": "0",
-      "ordinal_name": "7-AL"
+      "ordinal_name": "Public Archives Office",
+      "office_title": "Public Archives Office",
+      "office_category": "records"
     },
     {
       "old_id": "Subcore 7-AM (new)",
       "original_file": "z_subcore_offices/subcore_07.390_public_essentials_supply_office.md",
       "machine_id": "SUB-07390",
-      "display_id": "S7-AM",
+      "display_id": "Public Essentials Supply Office",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AM",
-      "destination_file": "z_subcore_offices/subcore_07.390_public_essentials_supply_office.md",
+      "title": "Public Essentials Supply Office",
+      "destination_file": "z_subcore_offices/subcore_07.living_essentials_supply.md",
       "status": "active",
       "machine_number": "07390",
       "layer_digit": "0",
-      "ordinal_name": "7-AM"
+      "ordinal_name": "Public Essentials Supply Office",
+      "office_title": "Public Essentials Supply Office",
+      "office_category": "living"
     },
     {
       "old_id": "Subcore 7-AN (new)",
       "original_file": "subcore_07.400_independent_body_requirements.md",
-      "machine_id": "SUB-07400",
-      "display_id": "S7-AN",
+      "machine_id": "SUB-07010",
+      "display_id": "S7-A",
       "layer": "SUBCORE",
       "core_home": "07",
-      "title": "7-AN",
-      "destination_file": "subcore_07.400_independent_body_requirements.md",
+      "title": "S7-A",
+      "destination_file": "subcore_07.010_independent_body_requirements.md",
       "status": "active",
-      "machine_number": "07400",
+      "machine_number": "07010",
       "layer_digit": "0",
-      "ordinal_name": "7-AN"
+      "ordinal_name": "S7-A",
+      "pre_office_reorganization_2026_12_28": "SUB-07400"
     },
     {
       "old_id": "Subcore 8-B",
@@ -1404,7 +1484,7 @@
       "pre_consolidation_original_file": "core_09_b_system_alignment_certification_record_process.md"
     },
     {
-      "old_id": "Chapter 9 §§3.1.1, 3.1.2, 3.1.5–3.1.7, 3.2.2",
+      "old_id": "Chapter 9 \u00a7\u00a73.1.1, 3.1.2, 3.1.5\u20133.1.7, 3.2.2",
       "original_file": "subcore_09.010_certification_seats_forum_roles_sequence.md",
       "machine_id": "SUB-08030",
       "display_id": "S8-C",
@@ -1418,7 +1498,7 @@
       "ordinal_name": "S8-C",
       "pre_consolidation_2026_11_24": "subcore_09.010_certification_seats_forum_roles_sequence.md",
       "pre_consolidation_display_id": "S9-A",
-      "pre_consolidation_old_id": "Chapter 9 §§3.1.1, 3.1.2, 3.1.5–3.1.7, 3.2.2",
+      "pre_consolidation_old_id": "Chapter 9 \u00a7\u00a73.1.1, 3.1.2, 3.1.5\u20133.1.7, 3.2.2",
       "pre_consolidation_original_file": "core_09.000_system_alignment_certification_forum_process_outcomes.md"
     },
     {
@@ -1441,7 +1521,7 @@
       "pre_consolidation_original_file": "core_09_c_system_alignment_certification_record_recertification.md"
     },
     {
-      "old_id": "Subcore 8-A §7 (split)",
+      "old_id": "Subcore 8-A \u00a77 (split)",
       "original_file": "subcore_08.070_duties_by_system_class.md",
       "machine_id": "SUB-08070",
       "display_id": "S8-G",
@@ -1492,7 +1572,7 @@
       "pre_consolidation_original_file": "core_09_d_institutional_alignment_certification.md"
     },
     {
-      "old_id": "Chapter 11 §§3.1, 4, 6",
+      "old_id": "Chapter 11 \u00a7\u00a73.1, 4, 6",
       "original_file": "subcore_11.010_institution_class_evaluation_items.md",
       "machine_id": "SUB-09010",
       "display_id": "S9-A",
@@ -1506,7 +1586,7 @@
       "ordinal_name": "S9-A",
       "pre_consolidation_2026_11_24": "subcore_11.010_institution_class_evaluation_items.md",
       "pre_consolidation_display_id": "S11-A",
-      "pre_consolidation_old_id": "Chapter 11 §§3.1, 4, 6",
+      "pre_consolidation_old_id": "Chapter 11 \u00a7\u00a73.1, 4, 6",
       "pre_consolidation_original_file": "core_11.000_institutional_alignment_certification_evaluation.md"
     },
     {
@@ -1529,7 +1609,7 @@
       "pre_consolidation_original_file": "core_09_d_institutional_alignment_certification.md"
     },
     {
-      "old_id": "Chapter 12 §§3.1, 3.2, 4.3, 4.4",
+      "old_id": "Chapter 12 \u00a7\u00a73.1, 3.2, 4.3, 4.4",
       "original_file": "subcore_12.010_institutional_certification_seats_sequence_readiness.md",
       "machine_id": "SUB-09030",
       "display_id": "S9-C",
@@ -1543,7 +1623,7 @@
       "ordinal_name": "S9-C",
       "pre_consolidation_2026_11_24": "subcore_12.010_institutional_certification_seats_sequence_readiness.md",
       "pre_consolidation_display_id": "S12-A",
-      "pre_consolidation_old_id": "Chapter 12 §§3.1, 3.2, 4.3, 4.4",
+      "pre_consolidation_old_id": "Chapter 12 \u00a7\u00a73.1, 3.2, 4.3, 4.4",
       "pre_consolidation_original_file": "core_12.000_institutional_alignment_certification_forum_process_outcomes.md"
     },
     {
@@ -1566,7 +1646,7 @@
       "pre_consolidation_original_file": "core_09_d_institutional_alignment_certification.md"
     },
     {
-      "old_id": "Chapter 13 §§4.2.1–4.2.3, 4.6",
+      "old_id": "Chapter 13 \u00a7\u00a74.2.1\u20134.2.3, 4.6",
       "original_file": "subcore_13.010_new_material_authority_system_reopening.md",
       "machine_id": "SUB-09050",
       "display_id": "S9-E",
@@ -1580,7 +1660,7 @@
       "ordinal_name": "S9-E",
       "pre_consolidation_2026_11_24": "subcore_13.010_new_material_authority_system_reopening.md",
       "pre_consolidation_display_id": "S13-A",
-      "pre_consolidation_old_id": "Chapter 13 §§4.2.1–4.2.3, 4.6",
+      "pre_consolidation_old_id": "Chapter 13 \u00a7\u00a74.2.1\u20134.2.3, 4.6",
       "pre_consolidation_original_file": "core_13.000_institutional_alignment_certification_records_recertification.md"
     },
     {
@@ -1603,7 +1683,7 @@
       "pre_consolidation_original_file": "core_10_standing_assessment.md"
     },
     {
-      "old_id": "Chapter 14 §§5.1–5.2 tables, 6.1.1, 6.1.4, 6.1.5, 7.7, 7.9",
+      "old_id": "Chapter 14 \u00a7\u00a75.1\u20135.2 tables, 6.1.1, 6.1.4, 6.1.5, 7.7, 7.9",
       "original_file": "core_14.000_standing_assessment.md",
       "machine_id": "SUB-10010",
       "display_id": "S10-A",
@@ -1617,7 +1697,7 @@
       "ordinal_name": "S10-A",
       "pre_consolidation_2026_11_24": "subcore_14.010_standing_record_event_types_fields_custody.md",
       "pre_consolidation_display_id": "S14-A",
-      "pre_consolidation_old_id": "Chapter 14 §§5.1–5.2 tables, 6.1.1, 6.1.4, 6.1.5, 7.7, 7.9"
+      "pre_consolidation_old_id": "Chapter 14 \u00a7\u00a75.1\u20135.2 tables, 6.1.1, 6.1.4, 6.1.5, 7.7, 7.9"
     },
     {
       "old_id": "Subcore 10-D",
@@ -1639,7 +1719,7 @@
       "pre_consolidation_original_file": "core_11_b_standing_measurement.md"
     },
     {
-      "old_id": "Chapter 15 §§5.1.1–5.2.5 and 7.1–7.3 tables",
+      "old_id": "Chapter 15 \u00a7\u00a75.1.1\u20135.2.5 and 7.1\u20137.3 tables",
       "original_file": "subcore_15.010_route_descriptor_constitutional_input_tables.md",
       "machine_id": "SUB-10030",
       "display_id": "S10-C",
@@ -1653,7 +1733,7 @@
       "ordinal_name": "S10-C",
       "pre_consolidation_2026_11_24": "subcore_15.010_route_descriptor_constitutional_input_tables.md",
       "pre_consolidation_display_id": "S15-A",
-      "pre_consolidation_old_id": "Chapter 15 §§5.1.1–5.2.5 and 7.1–7.3 tables",
+      "pre_consolidation_old_id": "Chapter 15 \u00a7\u00a75.1.1\u20135.2.5 and 7.1\u20137.3 tables",
       "pre_consolidation_original_file": "core_15.000_standing_measurement.md"
     },
     {
@@ -1676,7 +1756,7 @@
       "pre_consolidation_original_file": "core_11_standing_integration.md"
     },
     {
-      "old_id": "Chapter 16 §§3.1, 4.2, 4.4, 4.5",
+      "old_id": "Chapter 16 \u00a7\u00a73.1, 4.2, 4.4, 4.5",
       "original_file": "subcore_16.010_integration_record_processing_order.md",
       "machine_id": "SUB-10050",
       "display_id": "S10-E",
@@ -1690,7 +1770,7 @@
       "ordinal_name": "S10-E",
       "pre_consolidation_2026_11_24": "subcore_16.010_integration_record_processing_order.md",
       "pre_consolidation_display_id": "S16-A",
-      "pre_consolidation_old_id": "Chapter 16 §§3.1, 4.2, 4.4, 4.5",
+      "pre_consolidation_old_id": "Chapter 16 \u00a7\u00a73.1, 4.2, 4.4, 4.5",
       "pre_consolidation_original_file": "core_16.000_standing_integration.md"
     },
     {
@@ -1713,7 +1793,7 @@
       "pre_consolidation_original_file": "core_11_b_contribution_consequences.md"
     },
     {
-      "old_id": "Chapter 17 §§3.1-3.2.4",
+      "old_id": "Chapter 17 \u00a7\u00a73.1-3.2.4",
       "original_file": "subcore_17.010_recency_competency_clearance.md",
       "machine_id": "SUB-11010",
       "display_id": "S11-A",
@@ -1727,7 +1807,7 @@
       "ordinal_name": "S11-A",
       "pre_consolidation_2026_11_24": "subcore_17.010_recency_competency_clearance.md",
       "pre_consolidation_display_id": "S17-A",
-      "pre_consolidation_old_id": "Chapter 17 §§3.1-3.2.4",
+      "pre_consolidation_old_id": "Chapter 17 \u00a7\u00a73.1-3.2.4",
       "pre_consolidation_original_file": "core_17.000_contribution_consequences.md"
     },
     {
@@ -1750,7 +1830,7 @@
       "pre_consolidation_original_file": "core_11_c_violation_consequences.md"
     },
     {
-      "old_id": "Chapter 18 §§4.5.1–4.5.8",
+      "old_id": "Chapter 18 \u00a7\u00a74.5.1\u20134.5.8",
       "original_file": "subcore_18.010_special_locks.md",
       "machine_id": "SUB-12010",
       "display_id": "S12-A",
@@ -1764,7 +1844,7 @@
       "ordinal_name": "S12-A",
       "pre_consolidation_2026_11_24": "subcore_18.010_special_locks.md",
       "pre_consolidation_display_id": "S18-A",
-      "pre_consolidation_old_id": "Chapter 18 §§4.5.1–4.5.8",
+      "pre_consolidation_old_id": "Chapter 18 \u00a7\u00a74.5.1\u20134.5.8",
       "pre_consolidation_original_file": "core_18.000_violation_consequences.md"
     },
     {
@@ -1891,7 +1971,7 @@
       "pre_consolidation_original_file": "core_11_d_final_effect_restoration_enforcement.md"
     },
     {
-      "old_id": "Chapter 19 §§3.4, 5.2",
+      "old_id": "Chapter 19 \u00a7\u00a73.4, 5.2",
       "original_file": "subcore_19.010_cross_adopter_checks_remedy_durability.md",
       "machine_id": "SUB-13010",
       "display_id": "S13-A",
@@ -1905,7 +1985,7 @@
       "ordinal_name": "S13-A",
       "pre_consolidation_2026_11_24": "subcore_19.010_cross_adopter_checks_remedy_durability.md",
       "pre_consolidation_display_id": "S19-A",
-      "pre_consolidation_old_id": "Chapter 19 §§3.4, 5.2",
+      "pre_consolidation_old_id": "Chapter 19 \u00a7\u00a73.4, 5.2",
       "pre_consolidation_original_file": "core_19.000_final_effect_restoration_enforcement.md"
     },
     {
@@ -1971,7 +2051,7 @@
       }
     },
     {
-      "old_id": "Chapter 22 §4.2.2 and §§4.3.1-4.3.4",
+      "old_id": "Chapter 22 \u00a74.2.2 and \u00a7\u00a74.3.1-4.3.4",
       "original_file": "subcore_22.010_forum_intake_default_venue.md",
       "machine_id": "SUB-15010",
       "display_id": "S15-A",
@@ -1986,7 +2066,7 @@
       "pre_subcore_2026_11_20": "22000",
       "pre_consolidation_2026_11_24": "subcore_22.010_forum_intake_default_venue.md",
       "pre_consolidation_display_id": "S22-A",
-      "pre_consolidation_old_id": "Chapter 22 §4.2.2 and §§4.3.1-4.3.4",
+      "pre_consolidation_old_id": "Chapter 22 \u00a74.2.2 and \u00a7\u00a74.3.1-4.3.4",
       "pre_consolidation_original_file": "core_22.000_forum.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-16010",
@@ -1995,7 +2075,7 @@
       }
     },
     {
-      "old_id": "Chapter 22 §§5.1-5.6",
+      "old_id": "Chapter 22 \u00a7\u00a75.1-5.6",
       "original_file": "subcore_22.020_forum_case_seats_contest_routing.md",
       "machine_id": "SUB-15020",
       "display_id": "S15-B",
@@ -2009,7 +2089,7 @@
       "ordinal_name": "S15-B",
       "pre_consolidation_2026_11_24": "subcore_22.020_forum_case_seats_contest_routing.md",
       "pre_consolidation_display_id": "S22-B",
-      "pre_consolidation_old_id": "Chapter 22 §§5.1-5.6",
+      "pre_consolidation_old_id": "Chapter 22 \u00a7\u00a75.1-5.6",
       "pre_consolidation_original_file": "core_22.000_forum.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-16020",
@@ -2065,7 +2145,7 @@
       }
     },
     {
-      "old_id": "Chapter 24 §3 (new)",
+      "old_id": "Chapter 24 \u00a73 (new)",
       "original_file": "subcore_24.010_taxation.md",
       "machine_id": "SUB-17010",
       "display_id": "S17-A",
@@ -2079,7 +2159,7 @@
       "ordinal_name": "S17-A",
       "pre_consolidation_2026_11_24": "subcore_24.010_taxation.md",
       "pre_consolidation_display_id": "S24-A",
-      "pre_consolidation_old_id": "Chapter 24 §3 (new)",
+      "pre_consolidation_old_id": "Chapter 24 \u00a73 (new)",
       "pre_consolidation_original_file": "subcore_24.010_taxation.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-18010",
@@ -2247,7 +2327,7 @@
       }
     },
     {
-      "old_id": "Chapter 25 §§4-6",
+      "old_id": "Chapter 25 \u00a7\u00a74-6",
       "original_file": "subcore_26.010_special_enforcement_procedure.md",
       "machine_id": "SUB-18020",
       "display_id": "S18-B",
@@ -2262,7 +2342,7 @@
       "pre_assemblies_2026_11_23": "25010",
       "pre_consolidation_2026_11_24": "subcore_26.010_special_enforcement_procedure.md",
       "pre_consolidation_display_id": "S26-A",
-      "pre_consolidation_old_id": "Chapter 25 §§4-6",
+      "pre_consolidation_old_id": "Chapter 25 \u00a7\u00a74-6",
       "pre_consolidation_original_file": "core_25.000_special_enforcement.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-19020",
@@ -2296,7 +2376,7 @@
       }
     },
     {
-      "old_id": "CI-4.205 §4",
+      "old_id": "CI-4.205 \u00a74",
       "original_file": "subcore_27.010_governance_disclosure.md",
       "machine_id": "SUB-19010",
       "display_id": "S19-A",
@@ -2312,7 +2392,7 @@
       "pre_assemblies_2026_11_23": "26010",
       "pre_consolidation_2026_11_24": "subcore_27.010_governance_disclosure.md",
       "pre_consolidation_display_id": "S27-A",
-      "pre_consolidation_old_id": "CI-4.205 §4",
+      "pre_consolidation_old_id": "CI-4.205 \u00a74",
       "pre_consolidation_original_file": "z_corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-20010",
@@ -2321,7 +2401,7 @@
       }
     },
     {
-      "old_id": "Chapter 26 §3.2.3",
+      "old_id": "Chapter 26 \u00a73.2.3",
       "original_file": "subcore_27.020_selection_funding.md",
       "machine_id": "SUB-19020",
       "display_id": "S19-B",
@@ -2336,7 +2416,7 @@
       "pre_assemblies_2026_11_23": "26020",
       "pre_consolidation_2026_11_24": "subcore_27.020_selection_funding.md",
       "pre_consolidation_display_id": "S27-B",
-      "pre_consolidation_old_id": "Chapter 26 §3.2.3",
+      "pre_consolidation_old_id": "Chapter 26 \u00a73.2.3",
       "pre_consolidation_original_file": "core_26.000_governance.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-20020",
@@ -2345,7 +2425,7 @@
       }
     },
     {
-      "old_id": "Chapter 26 §6.1",
+      "old_id": "Chapter 26 \u00a76.1",
       "original_file": "subcore_27.030_voting_entitlement.md",
       "machine_id": "SUB-19030",
       "display_id": "S19-C",
@@ -2360,7 +2440,7 @@
       "pre_assemblies_2026_11_23": "26030",
       "pre_consolidation_2026_11_24": "subcore_27.030_voting_entitlement.md",
       "pre_consolidation_display_id": "S27-C",
-      "pre_consolidation_old_id": "Chapter 26 §6.1",
+      "pre_consolidation_old_id": "Chapter 26 \u00a76.1",
       "pre_consolidation_original_file": "core_26.000_governance.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-20030",
@@ -2369,7 +2449,7 @@
       }
     },
     {
-      "old_id": "Chapter 26 §3.1.2",
+      "old_id": "Chapter 26 \u00a73.1.2",
       "original_file": "subcore_27.040_sortition_integrity.md",
       "machine_id": "SUB-19040",
       "display_id": "S19-D",
@@ -2384,7 +2464,7 @@
       "pre_assemblies_2026_11_23": "26040",
       "pre_consolidation_2026_11_24": "subcore_27.040_sortition_integrity.md",
       "pre_consolidation_display_id": "S27-D",
-      "pre_consolidation_old_id": "Chapter 26 §3.1.2",
+      "pre_consolidation_old_id": "Chapter 26 \u00a73.1.2",
       "pre_consolidation_original_file": "core_26.000_governance.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-20040",
@@ -2393,7 +2473,7 @@
       }
     },
     {
-      "old_id": "CI-26.205 §§2, 4",
+      "old_id": "CI-26.205 \u00a7\u00a72, 4",
       "original_file": "subcore_27.050_role_holders_interpretive_bodies.md",
       "machine_id": "SUB-19050",
       "display_id": "S19-E",
@@ -2408,7 +2488,7 @@
       "pre_assemblies_2026_11_23": "26050",
       "pre_consolidation_2026_11_24": "subcore_27.050_role_holders_interpretive_bodies.md",
       "pre_consolidation_display_id": "S27-E",
-      "pre_consolidation_old_id": "CI-26.205 §§2, 4",
+      "pre_consolidation_old_id": "CI-26.205 \u00a7\u00a72, 4",
       "pre_consolidation_original_file": "z_corpus_institutions/ci_26.205_appointment_competency_rotation_removal.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-20050",
@@ -2417,7 +2497,7 @@
       }
     },
     {
-      "old_id": "Chapter 26 §§6.2-6.3",
+      "old_id": "Chapter 26 \u00a7\u00a76.2-6.3",
       "original_file": "subcore_27.060_binding_collective_choice.md",
       "machine_id": "SUB-19060",
       "display_id": "S19-F",
@@ -2432,7 +2512,7 @@
       "pre_assemblies_2026_11_23": "26060",
       "pre_consolidation_2026_11_24": "subcore_27.060_binding_collective_choice.md",
       "pre_consolidation_display_id": "S27-F",
-      "pre_consolidation_old_id": "Chapter 26 §§6.2-6.3",
+      "pre_consolidation_old_id": "Chapter 26 \u00a7\u00a76.2-6.3",
       "pre_consolidation_original_file": "core_26.000_governance.md",
       "pre_gap_2026_12_26": {
         "machine_id": "SUB-20060",

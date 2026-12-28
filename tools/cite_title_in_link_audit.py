@@ -3,8 +3,8 @@
 
 The corpus named linked cites two ways side by side, for example:
 
-- ``[Subcore 7-D](subcore_07.040_public_information_office.md#…) (*Public Information Office*)``
-- ``[Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#…)``
+- ``[Subcore 19-C](subcore_19.030_voting_entitlement.md#…) (*Voting Entitlement*)``
+- ``[Subcore 19-C Voting Entitlement](subcore_19.030_voting_entitlement.md#…)``
 
 Both satisfy CHAPTER-CITE-NAME-01 and SUBCORE-CITE-02, so a reader saw two styles in one
 paragraph. CITE-TITLE-IN-LINK-01 picks one: when a cite is a Markdown link, its title goes
@@ -18,7 +18,7 @@ finish*)`` is a description, not a title, and passes. Unlinked cites (``Chapter 
 (*Foundational Rights*)``, ``**Chapter Two §19.5** (*…*)``) have no link text to hold the
 title and keep the gloss form.
 
-``--fix`` moves the gloss into the link text (``[Subcore 7-D Public Information Office](…)``),
+``--fix`` moves the gloss into the link text (``[Subcore 19-C Voting Entitlement](…)``),
 or drops it when the link text already contains it. A gloss beside a link that already
 carries a different title names an item inside the cited part (``[Chapter Seven §4 The
 Bodies This Constitution Creates](…) (*Public Policy Office*)``) and passes.

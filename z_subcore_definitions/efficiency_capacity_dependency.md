@@ -36,7 +36,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 - Canonical owner: [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover) (19.000 §8) (*funding cycle of public institutions*).
 - Cluster component: none.
 - Read with:
-  - [Subcore 7-AN §5 Protected Funding](../subcore_07.400_independent_body_requirements.md#5-protected-funding) (S7-AN §5), and
+  - [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding) (Subcore 7-A §5), and
   - [Subcore 19-G Public Function Handover](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover).
 
 </details>
@@ -52,7 +52,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - **Not a defense:** An arbitrary accounting period does not establish the adopter’s funding cycle.
   - **Out of scope:**
     - the start date of the fiscal year, which adopted implementation text sets;
-    - the amount of any funding floor or reserve, which [Subcore 7-AN §5 Protected Funding](../subcore_07.400_independent_body_requirements.md#5-protected-funding) and adopted text set —
+    - the amount of any funding floor or reserve, which [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding) and adopted text set —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
   - The rule is stated in [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
@@ -122,10 +122,10 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds) (S7-AN §6.1).
+- Canonical owner: [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds) (Subcore 7-A §6.1).
 - Cluster component: none.
 - Read with:
-  - [Subcore 7-AN §6 Emergency Capacity and Surge](../subcore_07.400_independent_body_requirements.md#6-emergency-capacity-and-surge) (S7-AN §6), and
+  - [Subcore 7-A §6 Emergency Capacity and Surge](../subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge) (Subcore 7-A §6), and
   - [Subcore 19-G §4 Starting a Handover](../subcore_19.070_public_function_handover.md#4-starting-a-handover).
 
 </details>
@@ -140,11 +140,11 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - **Rule:** Treat an institution as over capacity only by its published, verified capacity threshold, never by a claim made for the occasion.
     - **Not a defense:** A threshold set, changed, or left unpublished to start, prolong, or avoid a surge or handover does not establish that the institution is, or is not, over capacity.
   - **Out of scope:**
-    - the method and the figures for each institution, which [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds) and adopted text set;
+    - the method and the figures for each institution, which [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds) and adopted text set;
     - the staffing alert thresholds that the Public Backup Office sets for its own staffing view —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds); this entry gives only the meaning of the term.
+  - The rule is stated in [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds); this entry gives only the meaning of the term.
 <a id="capacity-threshold-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -165,7 +165,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges).
-- Upstream: [Subcore 7-C §6.3 Recession Test](../z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test).
+- Upstream: [Public Stewardship Office §6.3 Recession Test](../z_subcore_offices/subcore_07.planning_stewardship.md#63-recession-test).
 - Cluster component: none. This entry stands alone in the Continuity band.
 - Read with:
   - [Regional Economic Gauge](efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge), and
@@ -214,7 +214,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Subcore 17-B §5.4 What Follows a Regional Gauge](../subcore_17.020_public_spending.md#54-what-follows-a-regional-gauge).
-- Upstream: [Subcore 7-C §6.3 Recession Test](../z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test).
+- Upstream: [Public Stewardship Office §6.3 Recession Test](../z_subcore_offices/subcore_07.planning_stewardship.md#63-recession-test).
 - Cluster component: none. This entry stands alone in the Continuity band.
 - Read with:
   - [National Economic Gauge](efficiency_capacity_dependency.md#defc-i46-national-economic-gauge), and

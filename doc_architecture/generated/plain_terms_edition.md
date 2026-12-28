@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **531** of **965** headings carry a gloss (55%).
+Coverage: **531** of **969** headings carry a gloss (55%).
 
 ## Contents
 
@@ -28,7 +28,7 @@ Coverage: **531** of **965** headings carry a gloss (55%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/68 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/25 glossed)
-- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (8/18 glossed)
+- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (8/22 glossed)
 - [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](#chapter-eight-system-alignment-certification) — `core_08.000_system_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
@@ -3330,7 +3330,7 @@ later chapters tell each process what to evaluate, record, decide, and remedy. T
 
 ## CHAPTER SEVEN: INDEPENDENT BODIES
 
-Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 8/18 headings glossed
+Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 8/22 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3398,41 +3398,65 @@ this is the map of the Independent Bodies every adopter must have: what each one
 
 [Source](../../core_07.000_independent_bodies.md#83-the-offices)
 
-###### 8.3.1 Services to Sentients
+###### 8.3.1 Finance
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#831-services-to-sentients)
+[Source](../../core_07.000_independent_bodies.md#831-finance)
 
-###### 8.3.2 Information Services
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#832-information-services)
-
-###### 8.3.3 Governance and Oversight
+###### 8.3.2 Living Needs
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#833-governance-and-oversight)
+[Source](../../core_07.000_independent_bodies.md#832-living-needs)
 
-###### 8.3.4 Finance
-
-*(no plain-terms gloss in source)*
-
-[Source](../../core_07.000_independent_bodies.md#834-finance)
-
-###### 8.3.5 Technical
+###### 8.3.3 Markets and Work
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#835-technical)
+[Source](../../core_07.000_independent_bodies.md#833-markets-and-work)
 
-###### 8.3.6 Infrastructure and Ecology
+###### 8.3.4 Oversight
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#836-infrastructure-and-ecology)
+[Source](../../core_07.000_independent_bodies.md#834-oversight)
+
+###### 8.3.5 Planning
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#835-planning)
+
+###### 8.3.6 Records and Information
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#836-records-and-information)
+
+###### 8.3.7 Resilience
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#837-resilience)
+
+###### 8.3.8 Security
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#838-security)
+
+###### 8.3.9 Services to Sentients
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#839-services-to-sentients)
+
+###### 8.3.10 Technical
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#8310-technical)
 
 ## CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION
 

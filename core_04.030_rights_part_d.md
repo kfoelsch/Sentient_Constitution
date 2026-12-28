@@ -551,7 +551,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
 - Read with:
   - [Three-layer audit picture](#audit-three-layers) above;
   - [Article XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) for the right to challenge a system, which audits support but do not replace;
-  - [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), the auditor of last resort, which verifies the figures this Constitution attaches consequences to and is one safeguard among several and controls no review;
+  - [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office), the auditor of last resort, which verifies the figures this Constitution attaches consequences to and is one safeguard among several and controls no review;
   - [Article XXII](#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
   - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
   - [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
@@ -708,7 +708,7 @@ This Article sets out the floor for verification accessibility:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Upstream: parent [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Read with: [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9); [Subcore 7-E Public Risk Office](z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office).
+- Read with: [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*), whose protections apply to every duty here; **Article XI-B** (*Ordinary Expression*); [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9); [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office).
 </details>
 
 <details>
@@ -732,7 +732,7 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
 
 - **Compelled Testimony:** [Compelled Testimony](z_subcore_definitions/truth_and_publication.md#defa-i1-compelled-testimony) in a forum case, investigation, audit, or certification, or from an official required to account for their public acts, required only as [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) allows.
 - **Records are not testimony:** the right of silence covers what a sentient is made to say now. Records already kept, act records under [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs), and other evidence that exists apart from the sentient's own words stay obtainable under their own rules. A sentient's own private papers, messages, and devices are also protected by [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
-- **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Subcore 7-E Public Risk Office](z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), must still be made.
+- **Required disclosures and responses:** disclosures this Constitution requires, such as the facts that [Commercial Compliance](z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) requires or a certification statement, and responses it requires, such as to a warning of the [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office), must still be made.
 - **Affiliation as a fact:** a question about a sentient's affiliation is a question of fact only where the affiliation is itself part of the matter being decided.
 
 **Why these are not compelled speech:**
@@ -765,7 +765,7 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
 
 - Upstream: Principles: [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1) and [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1).
 - Upstream: parent [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
-- Downstream: [Subcore 7-AA Public Inspection Office](z_subcore_offices/subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office); [Subcore 7-AN §7.2 Access to Information](subcore_07.400_independent_body_requirements.md#72-access-to-information) (S7-AN §7.2).
+- Downstream: [Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office); [Subcore 7-A §7.2 Access to Information](subcore_07.010_independent_body_requirements.md#72-access-to-information) (Subcore 7-A §7.2).
 - Read with: [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), its counterpart for sentients; [**Article XVIII-D**](#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*); **Article XI-D** (*Right of Silence*).
 
 </details>
@@ -1502,7 +1502,7 @@ Where disclosure is restricted under **Chapter Two §19** (*Incentive Alignment 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Subcore 7-D §5 The Confidence Ladder](z_subcore_offices/subcore_07.040_public_information_office.md#5-the-confidence-ladder), for how evidentiary confidence is rated; [Subcore 7-J Public Research Evaluation Office](z_subcore_offices/subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) for independent research evaluation, commissioned replication, and the public replication and correction registry.
+- Read with: [Public Information Office §5 The Confidence Ladder](z_subcore_offices/subcore_07.records_information.md#5-the-confidence-ladder), for how evidentiary confidence is rated; [Public Research Evaluation Office](z_subcore_offices/subcore_07.technical_research_evaluation.md#public-research-evaluation-office) for independent research evaluation, commissioned replication, and the public replication and correction registry.
 </details>
 
 <details>
@@ -1538,7 +1538,7 @@ They must not be organized for prestige hoarding, opaque gatekeeping, or manufac
   - long-run explanatory or predictive reliability.
 
   It must not track journal brand, impact-factor proxy, or closed editorial status.
-  - **Credibility scales with discipline:** The more thoroughly sentients and institutions meet these publication, evidence, replication, and correction standards, the greater the constitutional credibility and weight their results carry when relied on for public decisions, safety, or governance. The Public Information Office maintains the nine-rung confidence ladder ([Subcore 7-D §5 The Confidence Ladder](z_subcore_offices/subcore_07.040_public_information_office.md#5-the-confidence-ladder)), and the [Subcore 7-J Public Research Evaluation Office](z_subcore_offices/subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) applies it to external scientific claims, commissions independent replications, and maintains the public registry of replications, null results, and corrections.
+  - **Credibility scales with discipline:** The more thoroughly sentients and institutions meet these publication, evidence, replication, and correction standards, the greater the constitutional credibility and weight their results carry when relied on for public decisions, safety, or governance. The Public Information Office maintains the nine-rung confidence ladder ([Public Information Office §5 The Confidence Ladder](z_subcore_offices/subcore_07.records_information.md#5-the-confidence-ladder)), and the [Public Research Evaluation Office](z_subcore_offices/subcore_07.technical_research_evaluation.md#public-research-evaluation-office) applies it to external scientific claims, commissions independent replications, and maintains the public registry of replications, null results, and corrections.
   - Claims with [Material Impact](z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) that are policy-relevant, safety-relevant, or dependency-relevant should face a strong presumption of independent replication, adversarial review, or both before they receive durable institutional deference.
   - Replication, null-result, and correction-oriented work must remain publishable and citable on terms that do not depend on prestige signaling.
 - **Correction and contestability:** Good-faith correction, amendment, and supersession must remain easier than concealment.
@@ -1713,7 +1713,7 @@ When impact, dependency, irreversibility, or integration with shared systems gro
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
-- Read with: [Article XXIII-E](#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*), which set the rules for each kind of work; [Subcore 7-K Public Creation and Invention Office](z_subcore_offices/subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office) for the unified registries, prior-art examination, and published open-licensing fee schedules.
+- Read with: [Article XXIII-E](#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*), which set the rules for each kind of work; [Public Creation and Invention Office](z_subcore_offices/subcore_07.records_creation_and_invention.md#public-creation-and-invention-office) for the unified registries, prior-art examination, and published open-licensing fee schedules.
 </details>
 
 <details>

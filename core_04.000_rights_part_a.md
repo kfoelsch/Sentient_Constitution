@@ -555,7 +555,7 @@ This Article sets out when highest scrutiny applies to existential and ecologica
     - **No swapping one for another:** doing better on one pressure does not excuse going over the limit on another.
     - **[Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share):** how much stress one system adds counts toward its system class under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress).
   - **A limit on the total:** each polity adopter must set, by its assembly's general rule, published limits on what sources within its authority may add. There is a limit for each material pressure, and the limits together must keep the total within what living systems can recover from. The limits must:
-    - rest on published, independent evidence, including the stress monitoring of the Public Risk Office ([Subcore 7-E §4.5 Environmental Stress](z_subcore_offices/subcore_07.050_public_risk_office.md#45-environmental-stress)) and the field measurements of the Public Ecology Office, with uncertainty stated and resolved toward safety;
+    - rest on published, independent evidence, including the stress monitoring of the Public Risk Office ([Public Risk Office §4.5 Environmental Stress](z_subcore_offices/subcore_07.technical_risk.md#45-environmental-stress)) and the field measurements of the Public Ecology Office, with uncertainty stated and resolved toward safety;
     - explain openly why the polity's part of the world total is fair;
     - divide that part fairly among the sources, putting what sentients need to survive first; and
     - set dated steps, report the total every year, and be tightened when the evidence calls for it.
@@ -945,7 +945,7 @@ Those rules may decide how support is delivered. They must not be used to take a
 - Read with: Flourishing measurement family (*Survival-floor access as constitutional measurement*); [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** in allocation and contest pathways, **oversight** and audit, **accountability** and remedy, **timeliness** under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (survival-essential access) and **Continuity** (durable supply and non-regressive delivery).
 - Read with: [**Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*)](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) for how essential environments are kept running and cared for during the Adoption Transition. The detailed rules are in [**CI-4.275 §1**](z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through [**CI-4.275 §3**](z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-3-article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives--operative-adoption-transition-scoped-remediation-requirements) (*operative Adoption Transition-scoped remediation requirements*).
 - Read with: [**Article III-F** (*Safe Products and Health Information*)](#article-iii-f-safe-products-and-health-information) for the safety of food, water, and other essentials as supplied.
-- Read with: [Subcore 7-Z Public Housing Office](z_subcore_offices/subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) for the office that helps every sentient get and keep a home.
+- Read with: [Public Housing Office](z_subcore_offices/subcore_07.living_housing.md#public-housing-office) for the office that helps every sentient get and keep a home.
 - Read with: Chapter Three (*Foundational Definitions*) [*Occupancy Continuity*](z_subcore_definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) and [*Essential-Environment Non-Commodification*](z_subcore_definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification); where applicable, the joint-invocation cluster at [**§3.7** *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](z_subcore_definitions/living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment).
 - Downstream: [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) where systems gate or sustain delivery; **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2).
 </details>
@@ -1134,7 +1134,7 @@ This Article sets out the labor and economic floor — fair compensation, collec
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
-- Downstream: **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability as it bears on working conditions; [Subcore 7-AA Public Inspection Office](z_subcore_offices/subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office); [CS-4.345](z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) safety profiles.
+- Downstream: **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability as it bears on working conditions; [Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office); [CS-4.345](z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) safety profiles.
 - Read with:
   - [**Article III-C** (*Labor and Economic Floor*)](#article-iii-c-labor-and-economic-floor) and
   - [**Article III-E** (*Rest and Recuperation*)](#article-iii-e-rest-and-recuperation); Chapter Three (*Foundational Definitions*)
@@ -1277,8 +1277,8 @@ This Article sets out the safe-products floor, the information floor, the duty t
   - [Chapter Two §3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (2.000 §3); and
   - [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4).
 - Downstream:
-  - [Subcore 7-Z §6.4 Who Pays](z_subcore_offices/subcore_07.260_public_housing_office.md#64-who-pays); and
-  - [Subcore 7-Z §7.1 Condemning a Home](z_subcore_offices/subcore_07.260_public_housing_office.md#71-condemning-a-home).
+  - [Public Housing Office §6.4 Who Pays](z_subcore_offices/subcore_07.living_housing.md#64-who-pays); and
+  - [Public Housing Office §7.1 Condemning a Home](z_subcore_offices/subcore_07.living_housing.md#71-condemning-a-home).
 - Read with:
   - [**Article III-A** (*Survival*)](#article-iii-a-survival), which protects against arbitrary eviction;
   - [**Article III-H** (*Permanent Displacement from Home*)](#article-iii-h-permanent-displacement-from-home); and
@@ -1324,7 +1324,7 @@ This Article covers a home that can be made livable again before the resident's 
 **If the owner does not or cannot act:**
 
 - **No one waits:** the Public Housing Office houses the resident the same day and settles the bill with the owner afterward. It does the same for a sentient who owns the home they live in and has nowhere safe to go.
-- **Who pays in the end:** the final cost follows fault, as [Subcore 7-Z §6.4 Who Pays](z_subcore_offices/subcore_07.260_public_housing_office.md#64-who-pays) sets out.
+- **Who pays in the end:** the final cost follows fault, as [Public Housing Office §6.4 Who Pays](z_subcore_offices/subcore_07.living_housing.md#64-who-pays) sets out.
   - **Owners:** an owner who neglected a duty pays. An owner who met every duty and could not reasonably have prevented the loss is repaid.
   - **Residents:** a resident pays only for damage they caused on purpose or by serious neglect, and only if a forum so finds. They are housed all the same.
 
@@ -1337,8 +1337,8 @@ This Article covers a home that can be made livable again before the resident's 
   - [Chapter Two §3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (2.000 §3); and
   - [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4).
 - Downstream:
-  - [Subcore 7-Z §6.4 Who Pays](z_subcore_offices/subcore_07.260_public_housing_office.md#64-who-pays); and
-  - [Subcore 7-Z §7.4 Moving with Dignity](z_subcore_offices/subcore_07.260_public_housing_office.md#74-moving-with-dignity).
+  - [Public Housing Office §6.4 Who Pays](z_subcore_offices/subcore_07.living_housing.md#64-who-pays); and
+  - [Public Housing Office §7.4 Moving with Dignity](z_subcore_offices/subcore_07.living_housing.md#74-moving-with-dignity).
 - Read with:
   - [**Article III-A** (*Survival*)](#article-iii-a-survival), which protects against arbitrary eviction; and
   - [**Article III-G** (*Temporary Displacement from Home*)](#article-iii-g-temporary-displacement-from-home), whose meanings of *unlivable*, *owner*, and *lease* apply here.
@@ -1378,7 +1378,7 @@ This Article applies when a home cannot be made livable before the resident's le
 
 - **An owner at fault:** an owner whose neglect caused the loss, or kept the home from being repaired in time, keeps paying until the resident is in a comparable lasting home.
 - **An owner without fault:** the owner's duty ends with the lease, and the Public Housing Office carries it from there. What the owner paid before then is repaid as **Article III-G** (*Temporary Displacement from Home*) sets out.
-- **A sentient who owned the home they lived in:** the Public Housing Office helps them on the terms of [Subcore 7-Z §7.4 Moving with Dignity](z_subcore_offices/subcore_07.260_public_housing_office.md#74-moving-with-dignity).
+- **A sentient who owned the home they lived in:** the Public Housing Office helps them on the terms of [Public Housing Office §7.4 Moving with Dignity](z_subcore_offices/subcore_07.living_housing.md#74-moving-with-dignity).
 
 **Never a way to push residents out:**
 

@@ -147,7 +147,7 @@ The forces are sent into action on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXVI-C](core_04.040_rights_part_e.md#article-xxvi-c-conscription-emergency-force-normalization-and-force-accountability) (*Conscription, Emergency-Force Normalization, and Force Accountability*).
-- Read with: [Subcore 7-N Public Compensation Office](z_subcore_offices/subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office).
+- Read with: [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office).
 
 </details>
 
@@ -168,8 +168,8 @@ Service in the forces is on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-X Public Intelligence Office](z_subcore_offices/subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office).
-- Read with: [Subcore 7-R Public Contracting Office](z_subcore_offices/subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office).
+- Upstream: [External Intelligence Office](z_subcore_offices/subcore_07.security_external_intelligence.md#external-intelligence-office).
+- Read with: [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office).
 
 </details>
 
@@ -179,9 +179,9 @@ Service in the forces is on these terms:
 
 Readiness and procurement are set on these terms:
 
-- **Independent threat assessment:** the size and readiness of the forces are planned against the threat assessments of the Public Intelligence Office, and the forces' own assessments are published beside them;
+- **Independent threat assessment:** the size and readiness of the forces are planned against the threat assessments of the External Intelligence Office, and the forces' own assessments are published beside them;
 - **Readiness figures:** the forces publish readiness and capacity figures, verified by the Public Audit Office, withholding only details that [Subcore 18-F §8 Act Records and Expiring Secrecy](subcore_18.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows to be withheld;
-- **Open procurement:** the forces buy through the Public Contracting Office, including by [Subcore 7-R §4.1 Standing Contracts](z_subcore_offices/subcore_07.180_public_contracting_office.md#41-standing-contracts), and a purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
+- **Open procurement:** the forces buy through the Public Contracting Office, including by [Public Contracting Office §4.1 Standing Contracts](z_subcore_offices/subcore_07.finance_contracting.md#41-standing-contracts), and a purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
 - **Arms transfers:** the adopter sells or gives arms abroad only by a published decision of the assembly, and never where the arms are likely to be used against **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*).
 
 <a id="7-oversight"></a>
@@ -190,7 +190,7 @@ Readiness and procurement are set on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight).
-- Read with: [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
+- Read with: [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office).
 
 </details>
 
