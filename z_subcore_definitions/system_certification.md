@@ -688,14 +688,18 @@ This file is the constitutional owner of definitions on **system certification**
 
     **Primary assessment:** Verify genuine voluntariness:
     - adequate information, time, reviewability, and reversibility up to irreversible execution consistent with the reversibility-under-uncertainty rule;
-    - detect dependency pressure, manipulation, rushed framing, and care-substitute routing where discontinuation is offered or operationalized instead of required mental-health care, physical healthcare, disability support, housing, or other survival essentials under **Articles III-A** (*Survival*), **III-B** (*Bodily-Maintenance and Healthcare Access*), and **VII-C** (*Health Crisis and Involuntary-Intervention Floor*);
+    - detect dependency pressure, manipulation, rushed framing, and care-substitute routing where discontinuation is offered or operationalized instead of required mental-health care, physical healthcare, disability support, housing, or other survival essentials:
+      - **Article III-A** (*Survival*) and **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
+      - **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*);
     - apply [Graduated Capability](development_family_care.md#defp33-graduated-capability) for [Developing Sentient](development_family_care.md#defp32-developing-sentient) cases under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 <a id="voluntary-discontinuation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:**
     - pressured or uninformed exit framed as voluntary discontinuation;
     - illusory or pressured consent framed as voluntary discontinuation;
-    - discontinuation offered, routed, or operationalized as a substitute for required mental-health care, physical healthcare, disability support, housing, or other survival essentials under **Articles III-A** (*Survival*), **III-B** (*Bodily-Maintenance and Healthcare Access*), and **VII-C** (*Health Crisis and Involuntary-Intervention Floor*);
+    - discontinuation offered, routed, or operationalized as a substitute for required mental-health care, physical healthcare, disability support, housing, or other survival essentials:
+      - **Article III-A** (*Survival*) and **Article III-B** (*Bodily-Maintenance and Healthcare Access*);
+      - **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*);
     - conflating this entry with [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure), third-party termination, or **Article XXIX-B** (*Restriction Floors*) prohibited measures;
     - relabelling an involuntary outcome as voluntary to route around **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
 
@@ -843,7 +847,9 @@ This file is the constitutional owner of definitions on **system certification**
       4. certification or continued reliance does not foreclose:
          - survival-essential access;
          - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource-allocation and dependency floors where materially implicated; or
-         - challenge, audit, or remedy pathways protected under **Article III-A** (*Survival*), **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*), **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*), or applicable incorporated procedure; and
+         - challenge, audit, or remedy routes protected under applicable incorporated procedure or:
+           - **Article III-A** (*Survival*) and **Article XVII-A** (*Reliability and Trustworthiness Baseline*);
+           - **Article XVII-B** (*Right to Redress and Remedy*) and **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*); and
       5. any feed into [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) Standing Records satisfies [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing) and does not substitute certification for standing measurement or standing effects.
 <a id="system-alignment-certification-constitutional-c"></a>
 - **What must hold**
@@ -918,7 +924,9 @@ This file is the constitutional owner of definitions on **system certification**
       - scope-bound;
       - time-bound; and
       - contestable.
-      It must incorporate the [System Classification Record](system_certification.md#defc-s83-system-classification-record) required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and the [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) required under Subcore 4-A (*Data Types*) as components of every materially impactful System Certification Record.
+      Every materially impactful System Certification Record must incorporate the [System Classification Record](system_certification.md#defc-s83-system-classification-record) required under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*).
+
+      It must also incorporate the [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) required under **Subcore 4-A** (*Data Types*).
     - **Not a defense:** a Standing Record, vendor attestation, internal sign-off, or operator self-label does not substitute for the required System Certification Record.
   - It is not:
     - a reputation score;

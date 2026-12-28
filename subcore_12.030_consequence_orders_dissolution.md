@@ -60,7 +60,12 @@ A Chartered Party that keeps breaking its constitutional obligations harms the s
 
 *In plain terms: this procedure opens only on a verified finding. A late filing, a failed first certification, or a mismatch is a defect to fix, not a reason to start a consequence matter. A plan for an institution's risks that is left unfixed after notice, a hearing, and a deadline is the exception. When a matter does open, the lead Integrity Forum works up a ladder of measures, using the lightest one that protects others, and the last rung is rarely reached.*
 
-This section, [§4 Findings Before Any Order](#4-findings-before-any-order), [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution), [§6 Correction and Constrained Authority](#6-correction-and-constrained-authority) to [§8 Supervised Operation and Receivership](#8-supervised-operation-and-receivership), [§9 Dissolution](#9-dissolution), and [§10 Emergency Containment](#10-emergency-containment) to [§12 Review, Fairness, and Enforcement](#12-review-fairness-and-enforcement) state the procedure that **CJS-3.125 §15** (*structural review, correction urgency, and disclosure terms*) and [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) leave to these two files.
+The sections below state the procedure that **CJS-3.125 §15** (*structural review, correction urgency, and disclosure terms*) and [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) leave to these two files:
+
+- [§4 Findings Before Any Order](#4-findings-before-any-order) and [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution);
+- [§6 Correction and Constrained Authority](#6-correction-and-constrained-authority) through [§8 Supervised Operation and Receivership](#8-supervised-operation-and-receivership);
+- [§9 Dissolution](#9-dissolution);
+- [§10 Emergency Containment](#10-emergency-containment) through [§12 Review, Fairness, and Enforcement](#12-review-fairness-and-enforcement).
 
 Nothing in them is a license or a formation gate. They are consequences of verified pre-order findings, aimed at the activity that puts others at risk, and each is time-bounded and reviewable under **Article XXIX-B** (*Restriction Floors*).
 
@@ -136,7 +141,9 @@ The Chartered Party is told what is wrong, answers, and gets a bounded window to
 | 5 | Receivership or structural separation | Carves the material activity out to an independent successor; what remains may stay Class P. |
 | 6 | Dissolution | Orderly wind-down, after continuity transfer and remedy, with a bar on the Chartered Party's return. Set out in [§9 Dissolution](#9-dissolution). |
 
-Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)). The forum moves up a rung when the resolution window lapses without a verified resolution, when it finds on the Forum Case Record that the lighter rung cannot work, or when resistance of the kind in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1 recurs. It moves down or out when a resolution is verified.
+Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)).
+
+The forum moves up a rung when the resolution window lapses without a verified resolution, when it finds on the Forum Case Record that the lighter rung cannot work, or when resistance of the kind in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1 recurs. It moves down or out when a resolution is verified.
 
 It may skip a lower rung on the emergency showing in [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution) item 6, or on a documented finding that the lower rung would plainly fail or cannot be carried out safely, with the reasons recorded under [§4 Findings Before Any Order](#4-findings-before-any-order). A Class P Operating Party is already below every line, so rung 3 has nothing to remove from it.
 
@@ -375,7 +382,8 @@ Cross-jurisdiction recognition, willful defiance, and receiver cost recovery fol
 7. **Money:** The costs of the steward, receiver, liquidator, and verifying authority are met in this order, so that a receiver is not left unpaid:
    - the Chartered Party's own assets, after remedy to those harmed and wages owed to workers and ahead of every later step in the order of payment ([§9 Dissolution](#9-dissolution) item 4);
    - the sentients found responsible, through the malus and clawback routes in **CI-4.215 §4** (*Local Alignment Duties*), so far as the findings support it, after an individualized finding on the standard of **Article XXIX-B** (*Restriction Floors*) with notice and a hearing; and
-   - any shortfall that remains, from a published budget line held outside the forum family that issued the order, or from the funding minimum in **CI-18.210** (*Remedy systems and institutional redress capacity*) ([Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)). It never falls on affected sentients or dependents ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)).
+   - any shortfall that remains, from a published budget line held outside the forum family that issued the order, or from the funding minimum in **CI-18.210** (*Remedy systems and institutional redress capacity*) ([Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)):
+     - [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding): it never falls on affected sentients or dependents.
 
 ---
 

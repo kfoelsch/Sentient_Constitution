@@ -150,7 +150,9 @@ An institutional certification is a [Materially Binding Act](z_subcore_definitio
 
 *In plain terms: an Integrity Forum leads, the Institutional Forums judge the core parts, a System's own questions stay in the System's own review, and the sentients the Institution affects can speak, anonymously if they need to.*
 
-The supervisory sequence of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) apply, with the changes set out in full in [Subcore 9-C §4 Forum Roles and Sequence](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence).
+The supervisory sequence of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) apply.
+
+The changes for Institutions are set out in full in [Subcore 9-C §4 Forum Roles and Sequence](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence).
 
 <a id="321-who-leads-and-who-is-a-party"></a>
 
@@ -304,7 +306,9 @@ Sanctions, dissolution, and institutional-failure consequences stay with [Subcor
 
 *In plain terms: a certification defect is a real problem the evaluation turns up, not a paperwork slip. When one is found in an Institution, the repair rules are the same as for a System.*
 
-[Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) applies when a certification pass finds a defect in an Institution. The findings of the institutional evaluation, from [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) through [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), take the place of the System evaluations listed there. That section sets:
+[Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) applies when a certification pass finds a defect in an Institution.
+
+The findings of the institutional evaluation, from [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) through [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), take the place of the System evaluations listed there. That section sets:
 
 - the choices open to the forums;
 - the statement of what is affected, the interim protection and reliance limits, and the corrective work required; and

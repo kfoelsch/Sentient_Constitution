@@ -39,9 +39,12 @@
 
 Core home: 06
 
-This file is the joint-structure implementation home for **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*), **CJS-6.105 §10** (*Institution-Hosted or Forum-Adjacent Operations*), and **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*).
-
 *In plain terms: monitors and forensic helpers must not quietly decide who wins; hosting a forum's building or software does not let the host control its decisions; and published system classifications must match actual operation.*
+
+This file is the joint-structure implementation home for **CJS-6.105** (*Support Roles, Hosting Independence, and Classification Alignment*), covering:
+
+- **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*) and **CJS-6.105 §10** (*Institution-Hosted or Forum-Adjacent Operations*);
+- **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*).
 
 ## Purpose, Role, and Scope
 
@@ -67,7 +70,10 @@ Institutions must publish what each role may do and what it may **not** decide �
 
 A separate lawful grant of limited decision-making authority remains subject to [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and its independence, substitution, and hosting rules: the role may not verify its own act, hear its own challenge, or acquire a prohibited seat combination. Its [Act Record](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) must identify that authority and the seats used. A support-role title or delegation does not waive those requirements.
 
-See **CI-6.215 §3** (*Contest-Integrity Monitoring (Class A and Class B)*), **CF-15.430** (*Forum forensic and analytical support*), **CF-15.435** (*Independent investigative service and prosecution interface*), and **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*).
+Related provisions:
+
+- **CI-6.215 §3** (*Contest-Integrity Monitoring (Class A and Class B)*) and **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*);
+- **CF-15.430** (*Forum forensic and analytical support*) and **CF-15.435** (*Independent investigative service and prosecution interface*).
 
 ## CJS-6.105 §10: Institution-Hosted or Forum-Adjacent Operations
 
@@ -85,7 +91,9 @@ Assess those arrangements for the particular act under [Chapter Six §4 Independ
 
 Apply **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) **Classification-scaled governance burden** for the shared class- and stewardship-level scaling rule.
 
-When an institution supervises systems under [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) or **CS-19.305 — Critical system stewardship**, its published maps under **CI-8.210 §2** (*Published Industry and Domain Mapping*) and related **CI-8.210** (*Classification-linked institutional obligations*) material must match the operative systems classification profile, including when reclassification is required.
+When an institution supervises systems under [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) or **CS-19.305** (*Critical system stewardship*), its published maps and classification-linked material must match the operative systems classification profile, including when reclassification is required:
+
+- **CI-8.210 §2** (*Published Industry and Domain Mapping*) and related **CI-8.210** (*Classification-linked institutional obligations*) material.
 
 ---
 

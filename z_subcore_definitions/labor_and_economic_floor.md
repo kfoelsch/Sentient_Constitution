@@ -66,7 +66,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
     - **Safe Conditions**; and
     - **Leisure and Rest**; and
   - **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) disciplines where those duties are materially interdependent.
-- **Anti-bypass:** these compartments must not be separated in a way that satisfies one component while defeating materially interdependent duties under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) (see [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)):
+- **Anti-bypass:** these compartments must not be separated in a way that satisfies one component while defeating materially interdependent duties under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*):
   - compensation;
   - organization;
   - safety;
@@ -466,7 +466,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
         - depiction of a sentient in documentary, reporting, or comparable factual framing;
         - synthetic or generated depiction held out as authentic; and
         - voice and comparable identity-bearing modalities where a sentient remains reasonably identifiable.
-      - **Data types:** Recognizably identifiable likeness and voice are [**Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) (Subcore 4-D). Depiction or analysis that infers a sentient's internal states from likeness or voice is also [**Type N**](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data).
+      - **Data types:** Recognizably identifiable likeness and voice are **Type I** ([Subcore 4-D §5 Type I: Personal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)), and depiction or analysis that infers a sentient's internal states from likeness or voice is also **Type N** ([Subcore 4-D §7 Type N: Neurocognitive and Internal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)).
     - **Not a defense:** A synthetic depiction held out as authentic, deceptive editing, or unrelated identity-linked reuse does not qualify as factual reporting.
   - **Out of scope:**
     - non-identifiable generic imagery or anonymized depiction that cannot reasonably identify a sentient;
@@ -601,7 +601,9 @@ This file is the constitutional owner of definitions on **labor and economic flo
       - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational)
       - [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution).
     - **Not a defense:** pooling or labeling identifiable work as non-personal does not remove applicable consent and attribution duties.
-  - **Data types:** Covered interaction-derived information is [**Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) (Subcore 4-D) where it concerns an identified or reasonably identifiable sentient; non-personal system history is [**Type H**](../subcore_04.040_data_types_restricted_and_non_accessible.md#4-type-h-non-personal-system-and-operational-history). Training, evaluation, or analysis that infers or reconstructs a sentient's internal states is [**Type N**](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data). Pooling does not lower the type while re-identification or reconstruction remains reasonably possible.
+  - **Data types:**
+    - **Type I** ([Subcore 4-D §5 Type I: Personal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)) and **Type H** ([Subcore 4-D §4 Type H: Non-Personal System and Operational History](../subcore_04.040_data_types_restricted_and_non_accessible.md#4-type-h-non-personal-system-and-operational-history)): covered interaction-derived information is **Type I** where it concerns an identified or reasonably identifiable sentient; non-personal system history is **Type H**.
+    - **Type N** ([Subcore 4-D §7 Type N: Neurocognitive and Internal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)): training, evaluation, or analysis that infers or reconstructs a sentient's internal states. Pooling does not lower the type while re-identification or reconstruction remains reasonably possible.
   - **Out of scope:**
     - non-sentient-produced material where **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) consent and attribution duties do not apply; or
     - ordinary operational aggregates that are not traced to specific sentients — for example:
