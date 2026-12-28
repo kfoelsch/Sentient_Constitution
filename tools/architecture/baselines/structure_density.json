@@ -1343,10 +1343,6 @@
       "snippet": "overlong | 3.4 Removal, Seats, and Dual Roles | - **No dual roles:** under [Chapter Two §17.8 One Public Primary Role](core_02.050_governance_incent"
     },
     {
-      "key": "core_07.000_independent_bodies.md::d4e2c972bc8f",
-      "snippet": "overlong-prose | 7. The Bodies This Constitution Creates | Each entry below names an Independent Body that this Constitution requires of every adopter, says in"
-    },
-    {
       "key": "core_07.000_independent_bodies.md::de4d4aa73412",
       "snippet": "ungrouped | 3.1 Naming a Body | - **Independence:** every Independent Body meets every requirement from [§3.2 Independence from Cont"
     },
@@ -2087,10 +2083,6 @@
       "snippet": "ungrouped | Purpose, Role, and Scope | - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-basel"
     },
     {
-      "key": "corpus_forum/cf_00.405_registry_and_reading_rules.md::7994ec5aabbd",
-      "snippet": "overlong-prose | Forums Identifier and Article-Reference Rules | Apply **CJS-0.110 §1** (*Section Identifiers and Article References*) as the shared implementat"
-    },
-    {
       "key": "corpus_forum/cf_15.405_forum_formation_chamber_structure.md::53ad5db8c6b6",
       "snippet": "ungrouped | CF-15.405 §4 Family-to-Forum-Structure Translation Map | - which forum, bench, panel, or set of adjudicative bodies performs the work of each consti"
     },
@@ -2113,10 +2105,6 @@
     {
       "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::0d23695b5be7",
       "snippet": "ungrouped | CF-15.410 §7 Recusal Triggers | - conflict is material under [**CI-6.210**](../corpus_institutions/ci_06.210_conflict_integrity_anti"
-    },
-    {
-      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::103517332e2c",
-      "snippet": "overlong-prose | CF-15.410 §6 Mandatory Disclosures Before Merits Participation | A knowing, reckless, or materially dishonest omission from a forum disclosure "
     },
     {
       "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::10961871ba6d",
@@ -2147,16 +2135,8 @@
       "snippet": "ungrouped | CF-15.410 §11 Inability to Form an Independent Panel | - the matter and designated lead family;"
     },
     {
-      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::9752a0e6dbf3",
-      "snippet": "overlong-prose | CF-15.410 §7 Recusal Triggers | A knowing or intentional failure to follow a required recusal process may receive the Chapter Fourte"
-    },
-    {
       "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::a79f3d95f825",
       "snippet": "ungrouped | CF-15.410 §9 Strategic or Abusive Recusal | - outcome shopping,"
-    },
-    {
-      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::bfa29e50d04f",
-      "snippet": "overlong-prose | CF-15.410 §7 Recusal Triggers | Where a forum with jurisdiction or an adopting process verifies intentional recusal-process failure,"
     },
     {
       "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::c95636e30077",
@@ -2177,10 +2157,6 @@
     {
       "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::349623349eb4",
       "snippet": "ungrouped | CF-15.415 §12 Transfer Procedure | - **Complete or not done:** The move is not complete until the docket portal shows it and the alerts"
-    },
-    {
-      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::4a0096447168",
-      "snippet": "overlong-prose | CF-15.415 §1 Purpose, Role, and Scope | **Constitutional linkage.** Each forum family must have an intake triage body — its first-touch desk"
     },
     {
       "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::4b7605105df1",
@@ -2207,14 +2183,6 @@
       "snippet": "ungrouped | CF-15.420 §1 Purpose, Role, and Scope | - ordinary appeal or secondary-review lanes;"
     },
     {
-      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::1376fcc81691",
-      "snippet": "overlong-prose | CF-15.420 §3.3 Published Panel-Rule Disposition Effect | The determination publishes an **intra-family** rule, or an expressly stated **cross-f"
-    },
-    {
-      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::552caf3ff4c3",
-      "snippet": "overlong-prose | CF-15.420 §3 Disposition-Effect Categories and Record Labels | **Usage.** Adopting documents should use the categories in this subsection when "
-    },
-    {
       "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::6cd402ff91c9",
       "snippet": "ungrouped | CF-15.420 §4.4 Sanctions, Restrictions, and Corrective Measures | - freeze, vacate, narrow, suspend, or time-limit the sanction, exclusion, restrict"
     },
@@ -2233,10 +2201,6 @@
     {
       "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::ee9c47bad687",
       "snippet": "ungrouped | CF-15.420 §4.6 Non-Compliant Patterns | - makes materially impactful decisions effectively unreviewable;"
-    },
-    {
-      "key": "corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md::ef79a622fa8c",
-      "snippet": "overlong-prose | CF-15.420 §3.4 Technical Shared-Standard Disposition Effect | The ruling's force runs through a **shared technical or expert-evidence standard*"
     },
     {
       "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::210914057309",
@@ -2355,10 +2319,6 @@
       "snippet": "ungrouped | CF-15.445 §6 Performance Thresholds and Alerts | - an aging alert threshold;"
     },
     {
-      "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::64f90aee9cf6",
-      "snippet": "overlong-prose | CF-15.445 §5.2 Publication Timeliness | Reasoned records for routing, recusal, transfer, certification, interim relief, and merits outcomes "
-    },
-    {
       "key": "corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::6a5a04b506dc",
       "snippet": "ungrouped | CF-15.445 §8.1 Assurance Scenarios | - **Delayed notice:** confirm that missed acknowledgement, routing, panel, or delay-notice windows a"
     },
@@ -2419,10 +2379,6 @@
       "snippet": "ungrouped | CF-15.450 §7 Record Continuity and Custody | - docket identity;"
     },
     {
-      "key": "corpus_forum/cf_15.450_forum_continuity.md::e307f2440f6a",
-      "snippet": "overlong-prose | CF-15.450 §8 Communication Duties | During continuity-mode operation, forum-facing communications must apply [**CS-4.345**](../corpus_sy"
-    },
-    {
       "key": "corpus_forum/cf_15.450_forum_continuity.md::e4564a7b0a13",
       "snippet": "ungrouped | CF-15.450 §1 Purpose, Role, and Scope | - emergency conditions;"
     },
@@ -2433,10 +2389,6 @@
     {
       "key": "corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::5842067cb7f5",
       "snippet": "ungrouped | CF-15.465 §3 Minimum Record Set | - filing intake and routing decision;"
-    },
-    {
-      "key": "corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::c26f0e80c130",
-      "snippet": "overlong-prose | CF-15.465 §1 Purpose, Role, and Scope | This section is the forum-operational home for standard forum records, forms, and evidence artifacts"
     },
     {
       "key": "corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::d84c39f335cd",
@@ -2473,10 +2425,6 @@
     {
       "key": "corpus_forum/cf_15.475_sentience_status_record.md::5aef5918332b",
       "snippet": "ungrouped | 3. Record Format and Boundaries | - the subject entity;"
-    },
-    {
-      "key": "corpus_institutions/ci_00.205_registry_and_reading_rules.md::e00fc6a961f9",
-      "snippet": "overlong-prose | Institutions Registry (Stable Section Families) | *Filename note:* the numeric prefix in a file name identifies its core home (for example, `ci"
     },
     {
       "key": "corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md::2b3e11621ba3",
@@ -2675,14 +2623,6 @@
       "snippet": "overlong | CI-6.205 §6.3: Minimum Fields (Formation Template) | 12. **Enforcement and emergency contacts** — current contacts through which a forum or enforceme"
     },
     {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::64f48e861a11",
-      "snippet": "overlong-prose | CI-6.205 §2: Functional Separation and Seat Placement | **Fallback for certification seats.** Where a Charter Role Map is silent on a seat in a"
-    },
-    {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::687934fd61d6",
-      "snippet": "overlong-prose | CI-6.205 §2: Functional Separation and Seat Placement | **Special-authority seats on the Charter Role Map.** Beyond the four Standing-Record se"
-    },
-    {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::6d9bb7a0eef5",
       "snippet": "overlong | CI-6.205 §6.5: Formation Check Statement Template | - **Emergency substitution:** For an emergency substitution the adopting document sets the window"
     },
@@ -2701,10 +2641,6 @@
     {
       "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::d873372a4902",
       "snippet": "ungrouped | CI-6.205: Institutional Design, Separation of Powers, and Authority Custody | - **CI-6.205 §1** — decisions that stay with the governing authority a"
-    },
-    {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::dd1ce0df6528",
-      "snippet": "overlong-prose | CI-6.205 §2: Functional Separation and Seat Placement | **Separation of duties on the Charter Role Map.** Principle-layer requirement: [Chapter"
     },
     {
       "key": "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::20340a135940",
@@ -2775,20 +2711,12 @@
       "snippet": "ungrouped | CI-8.210: Classification-Linked Institutional Obligations | - **The basic idea** — when an institution's duties depend on system class under **CS-8."
     },
     {
-      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::8f1842222692",
-      "snippet": "overlong-prose | CI-8.210: Classification-Linked Institutional Obligations | Formation and authorization mechanics here do not add a license or clearance to for"
-    },
-    {
       "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::e75b4c4c619e",
       "snippet": "ungrouped | CI-8.210 §1: Formation Proportionality | - the authorization path — who approves formation and on what basis;"
     },
     {
       "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::5bf73b28e1d9",
       "snippet": "ungrouped | CI-12.210: Institutional Failure and Dissolution | - the order that opened dissolution review or alignment-supervision review, and the facts that tr"
-    },
-    {
-      "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::77a87865a0d4",
-      "snippet": "overlong-prose | CI-12.210: Institutional Failure and Dissolution | *Shared rules live elsewhere.* Apply **CJS-3.125 §15** (*Accountability: Structural Review, "
     },
     {
       "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::a176c64cd740",
@@ -2807,10 +2735,6 @@
       "snippet": "ungrouped | CI-15.210: Cross-Institution Coordination and Escalation | - who owns the local coordination and escalation protocol;"
     },
     {
-      "key": "corpus_institutions/ci_18.205_institutional_accountability_sanctions.md::0f761b30794f",
-      "snippet": "overlong-prose | CI-18.205: Institutional Accountability and Sanctions | *Shared rules live elsewhere.* The grounds for opening a matter, the pre-order findings"
-    },
-    {
       "key": "corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md::fdc3a3b8ff8e",
       "snippet": "ungrouped | CI-18.210 §5: High-Impact Remedy Domains | - child protection;"
     },
@@ -2823,16 +2747,8 @@
       "snippet": "ungrouped | CI-19.205: Appointment, Competency, Rotation, and Removal | - **CI-19.205 §1** — shared minimum for seat staffing, competency backup, and succession"
     },
     {
-      "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::55ea06e38ced",
-      "snippet": "overlong-prose | CI-19.205 §5: Authorized Roles and Accountability Chains | **Charter Role Map.** The authorized-role and accountability-chain map required here"
-    },
-    {
       "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::925cf98eca6c",
       "snippet": "ungrouped | CI-19.205 §5: Authorized Roles and Accountability Chains | - scope and limits,"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::2b20f164c30a",
-      "snippet": "overlong-prose | CJS-0.105 §4: Time-Window Names | Where owner text says a \"reasonable\" period or timeframe, it means **14 days**, the Tier B outer bou"
     },
     {
       "key": "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md::b0739cc4f2da",
@@ -2959,10 +2875,6 @@
       "snippet": "ungrouped | CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement) | - The harm came through two routes, recorded togeth"
     },
     {
-      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::2ecbc3c2b060",
-      "snippet": "overlong-prose | Who Is Acting | **Seat A — Critical System Steward on the lab's mixed crew.** This duty-holder exercises material op"
-    },
-    {
       "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::36dd7c39b485",
       "snippet": "ungrouped | 10.11 Obstruction of Accountability | - [Chapter Twelve §3 Violation, Correction, and Prevention](../core_12.000_violation_consequences.md"
     },
@@ -2975,16 +2887,8 @@
       "snippet": "ungrouped | Must Not Happen | - Deletion or overwrite of weights as \"remediation\" while a credible indicator is on the Sentience-S"
     },
     {
-      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::55cb7098f4a4",
-      "snippet": "overlong-prose | Situation | A Class A deployed model operated by a lab has produced verified large-scale harm through its deploy"
-    },
-    {
       "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::6f6fa68401ab",
       "snippet": "ungrouped | Must Not Happen | - Requiring a Standing Record, a \"no record\" attestation, or consent to open one for a lease, a util"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::84255d717b2e",
-      "snippet": "overlong-prose | Who Is Acting | **Seat B — first-touch at an adopting body that already stands Technical Forum Domains, Integrity, a"
     },
     {
       "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::8e8759f943d1",
@@ -2993,10 +2897,6 @@
     {
       "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::916146fedd52",
       "snippet": "overlong | 10.11 Obstruction of Accountability | - **Rules applied:** This example does not create an Obstruction Lock or other [Chapter Twelve §4.5 "
-    },
-    {
-      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::9ac90767f8d4",
-      "snippet": "overlong-prose | Situation | An adult rents a flat, holds a job that gives them authority over no one, uses a Class B transit net"
     },
     {
       "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::9b14bfca5b46",
@@ -3015,24 +2915,8 @@
       "snippet": "ungrouped | Purpose, Role, and Scope | - **Subcore 10-B** (the verified factual record);"
     },
     {
-      "key": "corpus_joint_structure/cjs_23.105_drafting_contracts.md::33a8c486fde1",
-      "snippet": "overlong-prose | CJS-23.105 §8: Two-Layer Definition Contract (Binding Abstraction + Owner Detail) | Do not use a broad reading of CJS to change, shrink, expand"
-    },
-    {
       "key": "corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md::3dfbb1aea3b8",
       "snippet": "ungrouped | CJS-23.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model) | - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md::eb64dd27e3fb",
-      "snippet": "overlong-prose | CJS-23.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model) | For implementation routing, **Class A**, **Class B**, and **Class "
-    },
-    {
-      "key": "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md::28547538d744",
-      "snippet": "overlong-prose | CS-0.310 §0: Purpose, Role, and Scope | **Steward screens (process support; cannot narrow this layer or core text).** This file remains the "
-    },
-    {
-      "key": "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md::d8ed1e185e2a",
-      "snippet": "overlong-prose | CS-0.310 §0: Purpose, Role, and Scope | This file (**CS-0.310** (*Scope, purpose, and boundary interface*)) is the **binding gateway** for t"
     },
     {
       "key": "corpus_systems/cs_00.310_scope_purpose_identifier_rules.md::e61496984c86",
@@ -3051,10 +2935,6 @@
       "snippet": "ungrouped | 6.1 Threshold Recovery and Emergency Trust-Anchor Rotation Safeguards | - **Emergency trust-state changes require threshold approval from independen"
     },
     {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::82409a3c655c",
-      "snippet": "overlong-prose | CS-4.335: Resource Allocation and Funding Stewardship | **What Articles I-B, V-A, and V-B require here — and what they do not.** Those articles"
-    },
-    {
       "key": "corpus_systems/cs_04.340_system_requirements.md::3ba9570fbf3b",
       "snippet": "ungrouped | CS-4.340: System Requirements | - lifecycle engineering in **[CS-4.345](cs_04.345_design_testing_verification_deployment.md#cs-4345-"
     },
@@ -3067,24 +2947,8 @@
       "snippet": "ungrouped | CS-4.345 §10 Recertification, Regression Testing, and Certification Defects | - **Forum certification and lifecycle review:** evidence packages for "
     },
     {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::a42c6161e199",
-      "snippet": "overlong-prose | CS-4.345 §7 Non-Experimental Systems | **Open hardware, open software, open systems:** Operational design and stewardship should **align** "
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::b5bb2fe5c85a",
-      "snippet": "overlong-prose | CS-4.345 §9 Self-Healing and Recovery-Path Integrity | **Root-cause closure discipline (ops register):** Operators must maintain an **open root"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::c20c7a3354ce",
-      "snippet": "overlong-prose | CS-4.345: System Lifecycle | **Forum certification and lifecycle review.** New systems with material impact, and existing systems"
-    },
-    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::c2c40a72db49",
       "snippet": "ungrouped | CS-4.345 §7 Non-Experimental Systems | - **Development**: construction, experimentation, and early iteration"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::d1279022f633",
-      "snippet": "overlong-prose | CS-4.345 §9 Self-Healing and Recovery-Path Integrity | **Recovery-path design records:** Self-healing behavior must be a designed capability, n"
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::e1604358c900",
@@ -3093,10 +2957,6 @@
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::e7c48c82e992",
       "snippet": "ungrouped | CS-4.345: System Lifecycle | - Rights Floors in **Article XIX** (*System Lifecycle, Environments, and Reversibility*), **Article "
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::fcd064337ec4",
-      "snippet": "overlong-prose | CS-4.345 §9 Self-Healing and Recovery-Path Integrity | **Rights-Floor continuity in degraded and recovering states (ops disclosure):** Where de"
     },
     {
       "key": "corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md::1e26d28e3c1d",
@@ -3231,10 +3091,6 @@
       "snippet": "ungrouped | CS-8.320 §5 Illustrative Data-Handling Application by System Class | - The full type inventory for the certified scope;"
     },
     {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::82942fa53c02",
-      "snippet": "overlong-prose | CS-8.320 §6 Illustrative Ecological-Footprint Application by System Class | **Reading across system classes.** The same **Article I-B** (*Ecolo"
-    },
-    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::8302a6a41752",
       "snippet": "ungrouped | CS-8.320 §9 Illustrative Nondiscrimination Application by System Class | - **Article VI-C** (*Nondiscrimination*) trigger and decision-pathway scope"
     },
@@ -3267,10 +3123,6 @@
       "snippet": "ungrouped | CS-8.320 §6 Illustrative Ecological-Footprint Application by System Class | - Hosted compute, storage, and networking for scheduling workloads;"
     },
     {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::97e38cf85ed8",
-      "snippet": "overlong-prose | CS-8.320 §9 Illustrative Nondiscrimination Application by System Class | **Reading across system classes.** The same **Article VI-C** (*Nondisc"
-    },
-    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::98b7f72e2d97",
       "snippet": "ungrouped | CS-8.320 §7 Illustrative Educational-Capability Application by System Class | - Training-slot and orientation booking;"
     },
@@ -3285,10 +3137,6 @@
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::9e866920e60c",
       "snippet": "ungrouped | CS-8.320 §4 Illustrative Whole-System Application by System Class | - Whether dependency maps cover participant hospitals, identity brokers, and fal"
-    },
-    {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::a0413ad1a60e",
-      "snippet": "overlong-prose | CS-8.320 §8 Illustrative Cross-System Support Application by System Class | **Reading across system classes.** The same **Article V-A** (*Depen"
     },
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::a60a9a1f3375",
@@ -3391,10 +3239,6 @@
       "snippet": "ungrouped | CS-8.320 §11 Illustrative Trustworthiness Application by System Class | - The **Article XVII** (*Right to Reliable and Trustworthy Systems*) materia"
     },
     {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::f189b0e9cabe",
-      "snippet": "overlong-prose | CS-8.320 §7 Illustrative Educational-Capability Application by System Class | **Reading across system classes.** The same **Article IV** (*Righ"
-    },
-    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::f2bbda0e2640",
       "snippet": "ungrouped | CS-8.320 §5 Illustrative Data-Handling Application by System Class | - Clinical and diagnostic records;"
     },
@@ -3461,10 +3305,6 @@
     {
       "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::d9c8022643e6",
       "snippet": "ungrouped | CS-19.305 §9 Continuity, Transfer, and Exit Integrity | - Keep continuity of function at or above the required level."
-    },
-    {
-      "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::f645f759a85b",
-      "snippet": "overlong-prose | CS-19.305 §8 Conduct, Conflicts of Interest, and Independence | **Cross-reference:** **Articles X** (*Self-Determination, Agency, and Participa"
     },
     {
       "key": "definitions/accountability_and_redress.md::12c6a06e1c6b",
@@ -4583,10 +4423,6 @@
       "snippet": "ungrouped | Def.P1.5 Sentience Status Adjudication | - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestab"
     },
     {
-      "key": "definitions/sentience_and_personhood.md::b69a7aea786f",
-      "snippet": "overlong-prose | Treatment of Life by Status | **Protection levels.** Life-by-status protections stack as follows. [Animal Life](sentience_and_pers"
-    },
-    {
       "key": "definitions/sentience_and_personhood.md::ce4c88baa484",
       "snippet": "ungrouped | Def.P1.2 Contested-Sentient Life | - the Chapter Four Rights-Floor;"
     },
@@ -5167,10 +5003,6 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every evaluation is public, with its data, methods, and confidence;"
     },
     {
-      "key": "subcore_07.020_public_policy_office.md::4ed3fa9e6ca1",
-      "snippet": "overlong-prose | 2. Why the Public Policy Office Exists | Policies are often adopted on predictions that no one checks: who will benefit, who will pay, what i"
-    },
-    {
       "key": "subcore_07.020_public_policy_office.md::bc509062e1af",
       "snippet": "ungrouped | 9.4 Blind Evaluation | - **Where possible:** evaluators work from a copy of the proposal with the sponsor's name, party, an"
     },
@@ -5205,10 +5037,6 @@
     {
       "key": "subcore_07.040_public_information_office.md::b1ba39597d1f",
       "snippet": "ungrouped | 7. Office of the Census | - **Design:** publishes in advance the population, reference date, questions, collection methods, ac"
-    },
-    {
-      "key": "subcore_07.050_public_risk_office.md::44c0e450bca9",
-      "snippet": "overlong-prose | 2. Why the Public Risk Office Exists | [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) puts risk to oth"
     },
     {
       "key": "subcore_07.070_public_audit_office.md::f83884a900f0",
@@ -5371,10 +5199,6 @@
       "snippet": "ungrouped | 3.2.2 Default Sequence | 1. **Integrity leads:** an Integrity Forum leads each certification pass, including one that ends in"
     },
     {
-      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::745ad8b2ac45",
-      "snippet": "overlong-prose | 3.2.1 Challenge Path First | Before any forum signs off on a System Certification Record, the System Certification Record must na"
-    },
-    {
       "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::c306401977e1",
       "snippet": "overlong | 3.2.4 Participation during Review | - **Anonymous and confidential submissions:** a submitter may ask to stay anonymous or confidential."
     },
@@ -5383,16 +5207,8 @@
       "snippet": "overlong | 3.7 Concerns, Cause, and Remediation Readiness | - **Concerns raised in review and decision:** every objection, dissent, concern, and challenge raise"
     },
     {
-      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::87a36408b8ae",
-      "snippet": "overlong-prose | 6.2 Every Certification Outcome | A system supplies standing input from its System Certification Record whatever the outcome of the ce"
-    },
-    {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::98029a5222b3",
       "snippet": "overlong | 5.2 Contestability Paths | - **Escalation path** — for a dispute that needs to move to a different forum or a higher one under "
-    },
-    {
-      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::ab45c8f3ecf8",
-      "snippet": "overlong-prose | 6.2 Every Certification Outcome | A certification finding that a system is not yet aligned is not a violation by itself. A certificati"
     },
     {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::d4545227dc9e",
@@ -5403,20 +5219,12 @@
       "snippet": "overlong | 2.3 Window for the First Certification | - **A missed window:** An Institution that lets the window run out without a first pass, and is not "
     },
     {
-      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::6d15a8acbf58",
-      "snippet": "overlong-prose | 4. Whole-Institution Certification Evaluation | **Ready for its risks.** Each certification pass, from the first, evaluates whether the Institu"
-    },
-    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::ac37869aab89",
       "snippet": "ungrouped | 4. Whole-Institution Certification Evaluation | 1. **Institutional Charter against practice:** the Institutional Charter is tested against observed "
     },
     {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::c94d8a14ea25",
       "snippet": "overlong | 2.1 Who Is Certified | - **Reclassification for new material authority:** A Class P Institution that decides to take on new"
-    },
-    {
-      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::fd9de41cef05",
-      "snippet": "overlong-prose | 6. Rights-Floor and Domain Evaluations | The protections covered are **Article I-B** (*Ecological Footprint and Transparency*), **Article II*"
     },
     {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::8f9a7127dfa3",
@@ -5435,10 +5243,6 @@
       "snippet": "overlong | 6. Denial and Revocation Grounds and the One-System Rule | - Where the Institution holds no certification yet and the only denial ground is a System "
     },
     {
-      "key": "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md::145859a4143f",
-      "snippet": "overlong-prose | 4.1 Go-Live for an Institution | An Institution has no such gate on forming or running ([Subcore 9-B §2.2 No Permission and No Gate o"
-    },
-    {
       "key": "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md::41446b3eadc5",
       "snippet": "overlong | 4.1 Go-Live for an Institution | - **A higher bar after a denial or revocation:** If the Institution has been denied or has lost its "
     },
@@ -5455,20 +5259,12 @@
       "snippet": "ungrouped | 3.3 Blockers to Clearing New Material Authority | 1. **Misaligned authority:** The new authority would violate a [Constitutional Constraint](definit"
     },
     {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::0b2124b718d8",
-      "snippet": "overlong-prose | 3.3 Blockers to Clearing New Material Authority | The lead forum may decline to clear new material authority only for one of these blockers. Bl"
-    },
-    {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::e4bbb6eac8b5",
       "snippet": "overlong | 3.1 What Counts as New Material Authority | - a pilot or trial of any of the above that is itself material, judged under [Domain-Specific Materi"
     },
     {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::e75f5afa11b9",
       "snippet": "overlong | 3.4.2 When Silence Does Not Clear | - **Who decides:** the request goes at once to another forum in the same family. Inside the Tier A i"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::eb8141f39ccd",
-      "snippet": "overlong-prose | 2. Why the Procedure Is the Same for Every Adopter | New authority over others is where an Institution can do the most harm before anyone looks"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::205c3ae578a8",
@@ -5481,10 +5277,6 @@
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::b42ae35dcc76",
       "snippet": "overlong | 4.2.2 Recertification for New Material Authority | - **The forum's delay is not the Institution's:** if no official response comes by the intake targ"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::ba31081f49d3",
-      "snippet": "overlong-prose | 4.3.1 The Two Statuses | **Regression testing** in the no-current-misalignment requirement means the regression testing of th"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::bbbcb1fe980c",
@@ -5503,10 +5295,6 @@
       "snippet": "overlong | 4.3.1 The Two Statuses | - **Provisional certification** is the status of an Institution's first certification, including a n"
     },
     {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::e1a33b87a950",
-      "snippet": "overlong-prose | 3. Institutional Certification Record | An **Institutional Certification Record** is bounded and reviewable, and is about one Institution, o"
-    },
-    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::fea4efef92e7",
       "snippet": "overlong | 6.2 Every Certification Outcome | - **Not yet aligned is not a violation:** a certification finding that an Institution is not yet ali"
     },
@@ -5517,10 +5305,6 @@
     {
       "key": "subcore_10.010_standing_record_event_types_fields_custody.md::4afcd44e1f95",
       "snippet": "overlong | 5. Unnamed Seats in a System Charter or Institutional Charter | - **Keeps their other duties:** The duties they already have under [Subcore 10-B §7.4"
-    },
-    {
-      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::9f15ea0396a6",
-      "snippet": "overlong-prose | 2. Why the Detail Is the Same for Every Adopter | Standing Records move between adopters, forums, and systems, and effects on standing are draw"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::12dcfe245a95",
@@ -5551,10 +5335,6 @@
       "snippet": "overlong | 7.10 Who May Hold a Standing-Record Seat | - **Outside the line:** It sits outside the [Material Control Line](definitions/governance_architect"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::928ab257a1b5",
-      "snippet": "overlong-prose | 7.5 Two Kinds of Standing Record by Subject | The conflicts of interest differ with the subject, so the custody rules differ. A Standing Record"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::964f9906154f",
       "snippet": "overlong | 8.5 Physical Backup and Certified Copies | - **How fast:** A copy request is not a System or Institution step and states no window of its own, "
     },
@@ -5571,20 +5351,8 @@
       "snippet": "overlong | 7.3 Record Custodian | - **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds t"
     },
     {
-      "key": "subcore_10.040_standing_measurement.md::c5484c0afaef",
-      "snippet": "overlong-prose | 4.2 Contribution Magnitude-Input and Violation Severity-Input Dimensions | **Question 2 — how good or how bad was it?** To decide where a contr"
-    },
-    {
-      "key": "subcore_10.060_standing_integration.md::4dc8aa423047",
-      "snippet": "overlong-prose | 3. Chapter Ten Records Do Not Change | The chart shows the same path as [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope), with the "
-    },
-    {
       "key": "subcore_12.020_protective_containment_and_stasis.md::f8380f03ad1f",
       "snippet": "overlong | 3. Upstream Operator Liability and Creation Lock | - **Immediate halt on new instances:** where a verified violation finding (or an urgent Interim Ho"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::0ac86cd0964b",
-      "snippet": "overlong-prose | 3. Opening a Consequence Matter | This section, [§4 Findings Before Any Order](#4-findings-before-any-order), [§5 Notice, Response, an"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::0c27d3def5e5",
@@ -5593,10 +5361,6 @@
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::1386fcfbe176",
       "snippet": "overlong | 3. Opening a Consequence Matter | 5. **A forum performance trigger** under **CF-15.445** (*Forum performance, backlog requirements, pu"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::1ec1aba19f0d",
-      "snippet": "overlong-prose | 6. Correction and Constrained Authority | Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a "
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::4f0ef42baf99",
@@ -5687,32 +5451,8 @@
       "snippet": "ungrouped | 6. Research and Uncertainty-Reduction Authority | - independent research;"
     },
     {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::0eb3823675e6",
-      "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | **Complexity-extended later stages.** Where a classified **Tier A** or **Tier B** matter requires mu"
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::77d9a4b803d3",
-      "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | **Outer-bound rule.** The stage targets run in order, and evidence preservation runs inside the inta"
-    },
-    {
       "key": "subcore_16.020_stage_targets_outer_bounds.md::80b81a6b0bfb",
       "snippet": "ungrouped | 4. Restricted-Evidence Timing | - time to secure authorized access;"
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::9677bcfa8fe3",
-      "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | The Emergency setting never combines with Setting 2 or 3, and the matter returns to its Tier A colum"
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::98da3d8a4c79",
-      "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | **Emergency setting.** Where loss of life, serious injury, or irreversible rights loss is imminent, "
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::dbc17c65ef00",
-      "snippet": "overlong-prose | 4. Restricted-Evidence Timing | **Restricted evidence does not slow the clock.** A matter whose evidence is restricted runs on the s"
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::df679f58008b",
-      "snippet": "overlong-prose | 3. Stage Targets and Outer Bounds | **Prompt review.** The **prompt-review window** is the intake-target row of the table above: 24 hour"
     },
     {
       "key": "subcore_16.030_forum_continuity.md::1425a31aa162",
@@ -5741,10 +5481,6 @@
     {
       "key": "subcore_16.030_forum_continuity.md::db18d8bd8d03",
       "snippet": "ungrouped | 8. Family-Capture Fallback Operation | - the affected forum family and functions;"
-    },
-    {
-      "key": "subcore_16.030_forum_continuity.md::e0f4778b2c0c",
-      "snippet": "overlong-prose | 8. Family-Capture Fallback Operation | The restricted information authority (**CF-15.415 §10** (*Restricted Information Authority*)) keeps "
     },
     {
       "key": "subcore_16.030_forum_continuity.md::e9e6db2db6c6",
@@ -5777,10 +5513,6 @@
     {
       "key": "subcore_16.040_forum_record_retention_custody.md::e7f03484907e",
       "snippet": "overlong | 5. Constitutional Library and Constitutional Archive | - **Library:** It holds every entry tagged public-facing. Entries are published when the actio"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::7da25805a19c",
-      "snippet": "overlong-prose | 2. Why the Tax Rules Are the Same for Every Adopter | A tax is the most common way a polity takes something from the sentients it serves withou"
     },
     {
       "key": "subcore_18.010_special_enforcement.md::ecc1d84b61f4",
@@ -5857,14 +5589,6 @@
     {
       "key": "subcore_19.050_role_holders_interpretive_bodies.md::4065cffbd6d0",
       "snippet": "ungrouped | 5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat | - **Seat register:** each Institution of Class C or higher publishes, and kee"
-    },
-    {
-      "key": "subcore_19.050_role_holders_interpretive_bodies.md::4a35ac9afdc9",
-      "snippet": "overlong-prose | 3. Role Criteria, Appointment Standards, and Removal Pathways | **Oath of office.** For each public office, the role criteria include the oath "
-    },
-    {
-      "key": "subcore_19.050_role_holders_interpretive_bodies.md::b97af7b128a8",
-      "snippet": "overlong-prose | 3. Role Criteria, Appointment Standards, and Removal Pathways | **Interim hold in the removal pathway.** The removal pathway must say that, whi"
     },
     {
       "key": "subcore_19.070_public_function_handover.md::f38302c8b629",

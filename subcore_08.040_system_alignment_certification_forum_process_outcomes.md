@@ -284,7 +284,9 @@ Constitutional and other regular forum families keep the questions Chapter Fifte
 
 ##### 3.2.1 Challenge Path First
 
-Before any forum signs off on a System Certification Record, the System Certification Record must name the [Subcore 8-F — published record challenge path](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) under [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification). That means saying who receives challenges, how to file them, and what the windows are. The path opens when the outcome is published. Where the system is already operating, it is already open (see [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens)). A System Certification Record that does not name the path cannot be signed off. A system with stakeholders cannot hold certification while it has no open, contestable path, whatever the component findings say.
+Before any forum signs off on a System Certification Record, the System Certification Record must name the [Subcore 8-F — published record challenge path](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) under [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification). That means saying who receives challenges, how to file them, and what the windows are. The path opens when the outcome is published.
+
+Where the system is already operating, it is already open (see [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens)). A System Certification Record that does not name the path cannot be signed off. A system with stakeholders cannot hold certification while it has no open, contestable path, whatever the component findings say.
 
 <a id="322-default-sequence"></a>
 

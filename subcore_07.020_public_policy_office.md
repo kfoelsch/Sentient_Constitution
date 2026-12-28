@@ -93,7 +93,9 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 
 *In plain terms: decision-makers have every reason to oversell their own proposals. An office that tests every proposal the same way, in public, makes it harder to promise one thing and deliver another.*
 
-Policies are often adopted on predictions that no one checks: who will benefit, who will pay, what it will cost, and whether it will work. Sponsors tend to overstate benefits and understate costs, and the sentients who bear the costs are often the least able to say so in time. Once a policy is in force, there is rarely a set moment to ask whether it did what it promised. An independent office that evaluates every material proposal by the same published methods, and returns to it after adoption, gives decision-makers and the public the same evidence and makes the promise checkable.
+Policies are often adopted on predictions that no one checks: who will benefit, who will pay, what it will cost, and whether it will work. Sponsors tend to overstate benefits and understate costs, and the sentients who bear the costs are often the least able to say so in time.
+
+Once a policy is in force, there is rarely a set moment to ask whether it did what it promised. An independent office that evaluates every material proposal by the same published methods, and returns to it after adoption, gives decision-makers and the public the same evidence and makes the promise checkable.
 
 **Grounded in:**
 
