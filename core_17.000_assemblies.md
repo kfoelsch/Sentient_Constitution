@@ -282,9 +282,9 @@ Every tier that may declare an emergency keeps an **emergency response reserve**
 Each tier builds and protects its emergency response reserve as follows:
 
 - **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the rules of [Chapter Seven §5.2.6 One Standard for Every Public Reserve](core_07.000_independent_bodies.md#526-one-standard-for-every-public-reserve). Outside an emergency it is not lent, pledged, or spent;
-- **Two-year minimum:** it holds at least the **emergency reserve minimum**, which is two years of the tier's expected response costs. The tier may set a higher target, never a lower one;
+- **Three-year minimum, five-year target:** it holds at least the **emergency reserve minimum**, which is three funding cycles of the tier's expected response costs. Its published target is, by default, five funding cycles of those costs. The tier may set a higher target, never a lower one;
 - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
-- **Built month by month:** it reaches the minimum by the end of the third funding cycle, by monthly contributions made as [Chapter Seven §5.2.2 Building and Restoring the Reserve](core_07.000_independent_bodies.md#522-building-and-restoring-the-reserve) sets out for a body's reserve.
+- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Chapter Seven §5.2.2 Building and Restoring the Reserve](core_07.000_independent_bodies.md#522-building-and-restoring-the-reserve) sets for a body's reserve.
 
 <a id="862-unlocking-it"></a>
 ##### 8.6.2 Unlocking It
@@ -302,7 +302,7 @@ Draws stay open, bounded to the response, and backed by refill and higher-tier s
 
 - **On the response only:** it pays for the type's powers and for what they owe to sentients, such as rescue, shelter, supplies, care, support during isolation, production orders, and compensation for what is requisitioned;
 - **In the open:** each draw is published as it is made, with its amount, purpose, and payee, and the Public Audit Office audits them all afterward;
-- **Restored:** an emergency may draw it below the minimum. Once the emergency ends, it is refilled to the minimum by monthly contributions on a published schedule; and
+- **Restored:** an emergency may draw it below the minimum. Once the emergency ends, it is refilled to its target by monthly contributions on a published schedule; and
 - **When it runs out:** the response continues. The tier funds the rest at once, and may borrow under [Subcore 7-H §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession). A higher tier helps from its own reserve where the lower tier cannot pay.
 
 <a id="87-what-is-never-allowed"></a>
