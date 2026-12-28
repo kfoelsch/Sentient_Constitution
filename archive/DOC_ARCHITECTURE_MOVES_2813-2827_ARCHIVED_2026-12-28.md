@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2826
+# Archived doc_architecture move history: moves 2813–2827
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -31,3 +31,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and twenty-fifth move (Draft protected-reporting definitions, custodian, asked in session, 2026-12-27).** Added Def.A-S2, Def.A-S2.1 and Def.A-S2.2 in all 19 languages after checking the signed baseline. Verified source links and draft hashes, and refreshed the definition tracker. Drafts await independent review and remain unpublished. Committed.
 
 **Two thousand eight hundred and twenty-sixth move (Extend signed Subcore 17-B spending drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts in all 19 languages for the verified signed spending headings, including §§1–8 and selected subsections. Other headings remain pending. Updated coverage and the tracker. Drafts remain unpublished. Committed.
+
+**Two thousand eight hundred and twenty-seventh move (Complete participation definition draft coverage, custodian, asked in session, 2026-12-27).** Added the remaining 18 locales for Def.P-S1 and Def.P-S6, retaining the reconciled Spanish drafts. Verified the signed English entries, source links and draft hashes. All 19 locales await independent review. Published translations remain unchanged. Committed.

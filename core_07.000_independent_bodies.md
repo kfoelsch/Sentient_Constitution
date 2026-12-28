@@ -209,7 +209,7 @@ The draw is a three-round blind draw under published rules, with safeguards for 
 
 - **The draw:** a three-round blind draw, set out in full in [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws):
   - **How it works:** three draws, one after the other, use the same method. One side gives each entrant a code by chance, while the other side draws the winning codes by chance from an identical set. The two sides have no contact with each other or with anyone outside until both results are sealed, and the results are opened together:
-    - **Location draw:** this first round picks the regional facility where the other two are held, so that no one can prepare a place in advance;
+    - **Location draw:** this first round picks the regional facility where the other two are held, which auditors and technical staff on site certify before and after, so that no one can prepare a place in advance;
     - **Randomizer draw:** this second round picks the two groups who will do the drawing, just before the selection draw, so that no one knows in advance who will serve; and
     - **Selection draw:** this third round fills the seat, with those two groups as the two sides and the candidates as the entrants.
   - **Authority and integrity:**

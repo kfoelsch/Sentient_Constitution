@@ -135,7 +135,7 @@ The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Ma
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** this competency gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
-- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [§8.6 Who Takes Part, and When a Draw Fails](#86-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [§8.7 Who Takes Part, and When a Draw Fails](#87-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](../core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
 
@@ -331,7 +331,7 @@ The office's duties under the register are:
 
 *In plain terms: when a public seat is filled by lottery, one group gives every candidate a secret code and another group, which cannot talk to the first, draws the winning code. The place and both groups are themselves picked by the same kind of lottery beforehand, so no one knows where to go or whom to bribe.*
 
-The office runs every public draw that fills a seat, as the seven subsections below set out.
+The office runs every public draw that fills a seat, as the eight subsections below set out.
 
 <a id="81-which-draws"></a>
 #### 8.1 Which Draws
@@ -368,7 +368,7 @@ Every seat is filled by three draws, one after the other. Each uses the method o
 
 The **location draw** picks the drawing facility where the other two draws are held, so that no one can prepare a place in advance:
 
-- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
+- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
 - **The two sides:** the Electoral Office gives each facility a code, and an Integrity registrar draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named. This draw is held at the facility used for the sitting before;
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
 - **Announced late:** both sealed results stay with the Public Archives Office, unopened, until the observers and drawers must set out. Only then are they opened and the facility announced.
@@ -400,7 +400,8 @@ These rules hold in all three draws:
 
 - **Chance, not choice:**
   - **Physical method:** codes are given and drawn by a published physical method, tested before use, such as well-mixed tokens drawn from a container;
-  - **Tamper-proof tokens:** inspectors who serve on neither side and belong to no body that takes part confirm that the tokens match in size, weight, and feel, and that no container favors any of them. Several sets are sealed after inspection, and the set each side uses is picked by lot just before the draw. The tokens used are inspected again afterward; and
+  - **Tamper-resistant tools:** the tokens, containers, and every other tool used to draw are built so that tampering is hard to do and leaves a visible mark. The on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility) certifies them before and after the draw. It confirms that the tokens match in size, weight, and feel, and that no container or tool favors any of them;
+  - **Set picked by lot:** several sets of tools are sealed after they are certified, and the set each side uses is picked by lot just before the draw; and
   - **No picking:** no one chooses, looks for, or puts back a code; and
 - **Secrecy until both results are sealed:**
   - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
@@ -416,12 +417,26 @@ These rules hold in all three draws:
 Each side draws in its own room, which shares no wall, window, or air duct with the other, and these rules hold in all three draws:
 
 - **Shielded rooms:** each room is built as a Faraday cage, which blocks radio and other wireless signals. The shielding is tested just before the draw, and no cable or other link carries a signal out of the room or into it;
-- **Searched and sealed:** inspectors who serve on neither side search each room for hidden devices, then seal it until the draw starts;
+- **Searched and sealed:** the on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility) searches each room for hidden devices, then seals it until the draw starts;
 - **No electronic devices:** everyone who enters, observers included, hands in every electronic device at the door and gets it back once both results are sealed. Only the draw's own recording equipment stays in the room; and
 - **Bodies and needed devices:** a medical or assistive device stays with the sentient who needs it, and a sentient who runs on electronic hardware may serve. In both cases, any link to the outside is switched off or blocked, and its absence is verified, without inspecting anyone's thoughts or private data.
 
-<a id="86-who-takes-part-and-when-a-draw-fails"></a>
-#### 8.6 Who Takes Part, and When a Draw Fails
+<a id="86-certifying-the-facility"></a>
+#### 8.6 Certifying the Facility
+
+*In plain terms: every location has its own auditors and technical staff. They certify that the building and the drawing tools are secure before a draw begins and again after it ends, and without both certificates the draw does not count.*
+
+Every drawing facility has an on-site team of auditors and technical staff:
+
+- **Two roles, two signatures:** technical staff of the facility test and search it. Auditors sent by the Public Audit Office watch each step and repeat some of the tests themselves. Each role signs separately, and neither may sign for the other. Where the Public Audit Office takes part in the draw, or the seat is its own, the auditors come from an independent auditor outside it;
+- **Kept apart from the draw:** no one on the team may serve on a side, have a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, or be in a drawing room during a draw. Auditors are moved between facilities by lot, so that none stays long enough to grow close to the local staff;
+- **Before the draw:**
+  - **Every facility ready:** each facility that could be picked is certified before the location is announced, so that the preparations do not show which one it will be; and
+  - **Certified again on the day:** the facility in use is certified again just before the draw begins, covering the shielding, the search of the rooms, the drawing tools, the recording equipment, and the seals; and
+- **After the draw:** before anyone but the drawers and observers enters or anything is moved, the team certifies that the seals held, the shielding still works, no hidden device is present, and the drawing tools and recording equipment are the ones certified before and show no sign of tampering.
+
+<a id="87-who-takes-part-and-when-a-draw-fails"></a>
+#### 8.7 Who Takes Part, and When a Draw Fails
 
 *In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing groups, drawers cannot be rewarded afterward, and a draw that goes wrong is held again from the start.*
 
@@ -434,17 +449,17 @@ These rules cover the bodies and groups that take part, and a draw that goes wro
 - **Afterward:**
   - **No reward:** for a published period after the draw, no drawer may take a job, contract, gift, or other benefit from a sentient they helped seat, or from that sentient's new body;
   - **Protected reporting:** a drawer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
-  - **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, the tokens fail the second inspection, or the two sets of codes do not match, the draw is void. It is held again from the location draw, with new groups, and the reason is published.
+  - **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, a facility certificate is missing or refused, or the two sets of codes do not match, the draw is void. It is held again from the location draw, with new groups, and the reason is published.
 
-<a id="87-what-is-published"></a>
-#### 8.7 What Is Published
+<a id="88-what-is-published"></a>
+#### 8.8 What Is Published
 
 *In plain terms: anyone can follow each step afterward, and every candidate can confirm that their own number was in the draw.*
 
 The office publishes enough for anyone to confirm the result:
 
 - **Before the draw:** the method, the set of codes, the size of the groups, the list of entry numbers, and the date of the draw;
-- **After the draw:** the recordings, the code given to each entry number, the codes drawn, the facility used, the pool size, and the names of those drawn; and
+- **After the draw:** the facility certificates, the recordings, the code given to each entry number, the codes drawn, the facility used, the pool size, and the names of those drawn; and
 - **For each candidate:** a candidate can confirm that their own entry number was given a code. The names of candidates who were not drawn are not published.
 
 Each body keeps its own competency gate and conflict screen. The office does not change the pool that the body certifies. A draw may be challenged under [§9 Records, Audit, and Challenge](#9-records-audit-and-challenge).

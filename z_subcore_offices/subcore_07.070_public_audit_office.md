@@ -323,7 +323,7 @@ The office works with the other bodies as follows:
   - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), and funding floors, where a consequence turns on them, and publishes what it finds.
   - **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Subcore 7-I §10 Records, Audit, and Challenge](subcore_07.090_public_disclosure_office.md#10-records-audit-and-challenge).
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
-- **The Electoral Office:** it takes another body's part in a public draw that would fill that body's own seat, under [Subcore 7-A §8.6 Who Takes Part, and When a Draw Fails](subcore_07.010_electoral_office.md#86-who-takes-part-and-when-a-draw-fails).
+- **The Electoral Office:** it takes another body's part in a public draw that would fill that body's own seat, under [Subcore 7-A §8.7 Who Takes Part, and When a Draw Fails](subcore_07.010_electoral_office.md#87-who-takes-part-and-when-a-draw-fails). It also sends the auditors who certify each drawing facility before and after a draw, under [Subcore 7-A §8.6 Certifying the Facility](subcore_07.010_electoral_office.md#86-certifying-the-facility).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
