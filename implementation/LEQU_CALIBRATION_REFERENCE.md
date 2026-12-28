@@ -356,5 +356,6 @@ At 1% depth, full control of a body reaches `s` = 7 at 8,000 sentient-years, suc
 
 | Date | Version | Note |
 |---|---|---|
+| 2026-12-28 | v0.3 | §6.5 gaming a constitutional process: method, proposed depth values awaiting custodian approval, and worked examples W15–W18. Binding home Subcore 10-D §6.2.5. |
 | 2026-09-10 | v0.2 | §6.4 standard contribution measures (adopter-set schedules): six-step method, re-baselining rule, W14 worked schedule (litter pickup, 100 m restoration unit, 0.5 ha land recovery); two must-not-happen rows. Binding home Subcore 10-D §4.1. |
 | 2026-09-09 | v0.1 | Initial reference method: one shared LEQU unit; lifespan-equivalent without fixed mortality; harm on these substrates; Article III-A food/water equivalent for energy, hosting, weights, and saved-state checkpoints; six-step method; worked assignments W1–W13. Cannot narrow core. Does not drop **pre-release**. |

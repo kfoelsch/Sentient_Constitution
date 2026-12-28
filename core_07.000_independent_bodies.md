@@ -294,20 +294,21 @@ These protections apply without reduction:
 
 <br>
 
-*In plain terms: this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.*
+*In plain terms: this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.*
 
 An Independent Body's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the body can pick who sits on it.
 
 <a id="41-entering-the-pool"></a>
 #### 4.1 Entering the Pool
 
-Every candidate enters the sortition pool through an open, published competency gate and conflict screen:
+Every candidate enters the sortition pool through an open, published competency gate, an oath, and a conflict screen:
 
 - **Competency gate:** for each decision seat, the body publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
   - **Passing the competency gate:** a candidate passes by meeting the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) bar for that seat, applied after the standing-lock check that the same subsection requires;
   - **Readiness only:** the competency gate tests readiness only, and may not screen out by sponsorship, prestige, or anything else that [Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) bars; and
   - **Office-specific domains:** each Independent Body subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
-- **Open entry:** any sentient who passes the competency gate enters the pool by applying. No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge; and
+- **Open entry:** any sentient who passes the competency gate enters the pool by applying and taking the oath below. No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge;
+- **Oath before entry:** before entering the pool, each candidate swears or affirms the oath of office under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): to uphold this Constitution and, if drawn, to carry out the duties of the seat faithfully. It takes effect as the oath of that seat when they are seated. A sentient who declines does not enter the pool, with no other penalty; and
 - **Conflict screen:** before the draw, a candidate is set aside for a published reason if they:
   - **Conflicts:** have a conflict with the work or the seat, because they:
     - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the body's work;

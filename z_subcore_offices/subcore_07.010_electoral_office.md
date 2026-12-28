@@ -449,11 +449,11 @@ Every drawing facility has an on-site team of auditors and technical staff:
 These rules cover the bodies and groups that take part, and a draw that goes wrong:
 
 - **Who takes part:**
-  - **Oath first:** everyone who takes part in a draw first swears or affirms the oath of office under [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*):
+  - **Oath first:** everyone who takes part in a draw first swears or affirms the oath of office under [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*). No one who has not sworn may take part, and a sentient who declines is left out with no other penalty:
     - **Who swears:** the drawers, the observers, the on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility), the Integrity registrar, and the staff of the Electoral Office, the Public Archives Office, or any body that takes their part;
     - **When:** drawers and observers swear when they join the pool, and everyone else before their first work on a draw;
     - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
-    - **Without it:** no one who has not sworn may take part. A sentient who declines is left out, with no other penalty. Candidates swear when they take the seat;
+    - **Candidates:** they swear before they enter the pool, under [Chapter Seven §4.1 Entering the Pool](../core_07.000_independent_bodies.md#41-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
   - **No one runs its own draw:** where a seat to be filled is in the Electoral Office, an Integrity Forum, or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
   - **Sharing groups:** the same two groups may fill all the seats in one sitting of draws. Small adopters may share a pool of drawers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
   - **Fresh groups for the most sensitive seats:** each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has two groups of its own; and

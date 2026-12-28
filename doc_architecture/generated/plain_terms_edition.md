@@ -3418,7 +3418,7 @@ a small community may share or borrow such a body, but none of these protections
 
 #### 4. Appointment by Sortition
 
-this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.
+this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.
 
 [Source](../../core_07.000_independent_bodies.md#4-appointment-by-sortition)
 
