@@ -184,14 +184,16 @@ Training is open to every sentient on equal terms:
 Training runs as follows:
 
 - **Rotations:** with the agreement of host institutions, trainees rotate through their work under supervision, in roles that are not decision seats.
+- **Taught by those who have done it:** the office asks former members and staff of public institutions to teach what they know, so that new staff learn from experienced ones.
 - **Competence recorded:** the office records what each trainee has shown under [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), so it counts toward the competency gates of any institution.
 - **Kept current:** members of the reserve corps refresh their training on a published cycle, so that their recency meets the roles they may be called to.
 
 <a id="53-joining-the-reserve"></a>
 #### 5.3 Joining the Reserve
 
-A trainee may join the reserve corps on these terms:
+A trainee, or a sentient leaving another public institution, may join the reserve corps on these terms:
 
+- **Straight from another office:** a member or staff member leaving an Independent Body may join at once, on the terms of [Subcore 19-D §7.6 Moving to the Backup Office](../subcore_19.040_sortition_integrity.md#76-moving-to-the-backup-office). What they have already shown counts, and they train only in what they lack.
 - **By consent:** a trainee joins the reserve corps only by consent and may leave at any time. Declining a call, or leaving, carries no penalty and is never held against anyone, under [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
 - **Paid fairly:** a member who answers a call is paid for the work on the public pay schedule of [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
 

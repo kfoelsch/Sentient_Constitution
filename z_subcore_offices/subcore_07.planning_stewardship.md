@@ -145,7 +145,7 @@ These rules govern who may hold a seat on the office, for how long, and what its
 
 - **Competency gate:** the competency gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems. The members cover these fields together.
 - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
-- **Seats and terms:** members serve one **stewardship term**, which is eight years, not renewable, staggered so that no single selection cycle replaces a majority. Members of the Public Risk Office serve the same term.
+- **Seats and terms:** members serve the standard term of every Independent Body, under [Subcore 19-D §7.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#75-terms-and-limits).
 - **Named parties:** every planning body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
 - **Separate fund:** the office's running costs come under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding). The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
 
@@ -947,7 +947,7 @@ For this office:
 The *Scaling* rule in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies to this office in full. For this office it also means:
 
 - **Sharing:** a small adopter may share the office with other adopters by published agreement, pool its Stewardship Fund with theirs, and run its basic-research share through a shared review panel.
-- **Combining:** a small adopter may combine the office with its Public Policy Office, provided the long-term work keeps its own seats, its stewardship terms, and its own publications.
+- **Combining:** a small adopter may combine the office with its Public Policy Office, provided the long-term work keeps its own seats, its standard terms, and its own publications.
 - **Lighter forms:** a small adopter may publish a shorter outlook and use short-form plans and reports.
 - **Never scaled down:** the risk register, the plans and reports required under §7 (*Stewardship Plans and Progress Reports*), the alignment ratings, and the governing authority's duty to respond apply in full.
 

@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 19-D is the constitutional owner of the **standard detail of sortition integrity**: the institutions sortition may serve and the capture routes it guards against, the full list of integrity rules a sortition mechanism must publish, the operational safeguards that implementation text must cover, the added rules for lot drawn from an elected pool, how the seats of Independent Bodies are filled, and how every public draw is held. It is the only set of sortition rules: other files point here and add none of their own.
+Subcore 19-D is the constitutional owner of the **standard detail of sortition integrity**: the institutions sortition may serve and the capture routes it guards against, the full list of integrity rules a sortition mechanism must publish, the operational safeguards that implementation text must cover, the added rules for lot drawn from an elected pool, how the seats of Independent Bodies are filled and how long they are held, and how every public draw is held. It is the only set of sortition rules: other files point here and add none of their own.
 
 ---
 
@@ -274,9 +274,9 @@ Recorded votes, end-of-term review, removal for cause, affected-group representa
 
 <br>
 
-*In plain terms: anyone who passes the published test, has no conflict, and swears the oath can put their own name in for a seat on an independent body. A public draw picks from those names, and those drawn serve one fixed term.*
+*In plain terms: anyone who passes the published test, has no conflict, and swears the oath can put their own name in for a seat on an independent body. A public draw picks from those names, and those drawn serve one independent body term of ten years.*
 
-The decision seats of every [Independent Body](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) are filled under the four subsections below.
+The decision seats of every [Independent Body](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) are filled, and held, under the six subsections below.
 
 <a id="71-entering-the-pool"></a>
 #### 7.1 Entering the Pool
@@ -330,12 +330,45 @@ A pool is thin where fewer candidates pass than a published minimum (by default,
 <a id="74-once-drawn"></a>
 #### 7.4 Once Drawn
 
-Drawn members serve fixed, non-renewable terms without external veto:
+Once drawn, members serve without external veto:
 
-- **Terms:** terms are fixed, staggered so that only part of the Independent Body changes at once, and not renewable. A former holder may re-enter the pool only after one full term has passed;
-- **Vacancy:** a seat that falls vacant is filled by a fresh draw from the current pool, never by appointment;
+- **Vacancy:** a seat that falls vacant is filled by a fresh draw from the current pool, never by appointment, for the rest of its term, so that the staggering holds;
 - **No veto:** neither the governing authority nor any institution or party the Independent Body serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
 - **Leadership:** where the Independent Body has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
+
+<a id="75-terms-and-limits"></a>
+#### 7.5 Terms and Limits
+
+*In plain terms: every member of an independent body serves one independent body term of ten years there, and does not return to it. The seats turn over a fifth at a time. After the between-seats break of five years, a former member may be drawn for a different independent body.*
+
+One standard covers the decision seats of every Independent Body, however a seat is filled, and no designating text may change it:
+
+- **Length and staggering:**
+  - **One length:** each member serves one **independent body term**, which is ten years, and it is not renewable;
+  - **A fifth at a time:** a fifth of the seats, or as near to it as the number of seats allows, change every two years of the independent body term; and
+  - **Starting out:** when an Independent Body is first seated, its members draw lots for a first independent body term of two, four, six, eight, or ten years, in equal shares, so that the staggering starts at once.
+- **Limits on serving again:**
+  - **Same Independent Body:** a sentient holds a decision seat on the same Independent Body for one term in a lifetime;
+  - **A different Independent Body:** a former member may enter another Independent Body's pool once the **between-seats break** has passed, which is five years from the day they left the last seat; and
+  - **Short service:** a first term or a vacancy that lasted less than half of a full term does not count as the one term in a lifetime. The between-seats break still applies before they enter any pool, the same one included.
+- **Head or chair:** a head or chair serves in that role for one **leadership term**, which is five years, and the members may choose them once more. The role ends with their own seat, whichever comes first.
+- **Staff:** these limits cover decision seats only. They set no limit on how long staff may serve.
+
+<a id="76-moving-to-the-backup-office"></a>
+#### 7.6 Moving to the Backup Office
+
+*In plain terms: when their term ends, members may go straight to the Public Backup Office, so that what they know is passed on and their careers continue.*
+
+A member or staff member who leaves an Independent Body may move to the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office) at once, with no break:
+
+- **What it opens:**
+  - **The reserve corps:** they may join it under [Public Backup Office §5.3 Joining the Reserve](z_subcore_offices/subcore_07.planning_backup.md#53-joining-the-reserve), to train others and to be lent as staff to any public institution, the one they left included; and
+  - **Its own decision seats:** a former member may enter the Public Backup Office's pool without the between-seats break, by the same competency gate, oath, conflict screen, and draw as anyone else.
+- **What it does not open:**
+  - **Other decision seats:** time in the reserve corps neither shortens nor restarts the between-seats break for any other Independent Body;
+  - **A way back to power:** while lent to the Independent Body they left, they train and support. They decide nothing there, and do not check or review their own past decisions;
+  - **A favor returned:** a former member who took part in a decision about the Public Backup Office itself first waits out the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), or is cleared by an independent seat in a published decision; and
+  - **A way around removal:** a sentient removed for cause, or under a standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway, may not use this route.
 
 <a id="8-public-draws"></a>
 

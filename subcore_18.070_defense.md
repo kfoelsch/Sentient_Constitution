@@ -173,7 +173,7 @@ The Defense Commissioner holds office on these terms:
 
 - **Taking and leaving office:**
   - **Election:** the national assembly elects the Defense Commissioner by a recorded vote of at least two-thirds of its members, from candidates who meet a published competency standard;
-  - **Term:** the Commissioner serves for a defense commissioner term of up to 5 years;
+  - **Term:** the Commissioner serves for a defense commissioner term of up to 5 years. The assembly may elect the same sentient for one further term by the same two-thirds vote, consecutive or not, and no one serves more than two terms in all;
   - **Removal:** only the assembly may remove the Commissioner, at any time, by a recorded vote of a simple majority; and
   - **Deputy:** the assembly elects a deputy in the same way and on the same terms. The deputy takes over when the Commissioner is removed, resigns, or cannot serve, until the assembly elects a new Commissioner.
 - **Independence from politics and rank:** the Commissioner may not be a member of the executive or of any assembly, holds no rank in the forces, and has no stake in a defense supplier.

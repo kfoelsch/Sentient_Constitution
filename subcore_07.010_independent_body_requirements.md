@@ -613,7 +613,7 @@ No decision-maker, staff member, or contractor of the Independent Body may trade
 **Conflicts, gifts, and cooling-off:** its decision-makers and staff also keep these conflict floors:
 
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any institution or party that the Independent Body serves, funds, checks, measures, or decides about;
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every institution or party that a decision-maker's work in the Independent Body served, funded, checked, measured, or decided about during their term; and
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every institution or party that a decision-maker's work in the Independent Body served, funded, checked, measured, or decided about during their term. The Public Backup Office is the one exception, on the terms of [Subcore 19-D §7.6 Moving to the Backup Office](subcore_19.040_sortition_integrity.md#76-moving-to-the-backup-office); and
 - **Gifts and apparent conflicts:** its decision-makers and staff follow the gifts-and-benefits and apparent-conflict floors of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 ---

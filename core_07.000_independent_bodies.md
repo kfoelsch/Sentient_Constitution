@@ -166,7 +166,7 @@ Every Independent Body meets the standard requirements in full. This chapter sta
 
 <br>
 
-*In plain terms: this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve a fixed term that cannot be renewed.*
+*In plain terms: this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve one independent body term of ten years that cannot be renewed.*
 
 An Independent Body's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the Independent Body can pick who sits on it.
 
@@ -175,7 +175,10 @@ An Independent Body's decision-makers are chosen by lot from the sentients who p
 - **Who may be drawn:** open entry, the competency gate, the oath, and the conflict screen, under [Subcore 19-D §7.1 Entering the Pool](subcore_19.040_sortition_integrity.md#71-entering-the-pool);
 - **How they are drawn:** the three-round blind draw that fills every public seat filled by lot, under [Subcore 19-D §8 Public Draws](subcore_19.040_sortition_integrity.md#8-public-draws);
 - **When too few come forward:** the wider search and the narrow case for another method, under [Subcore 19-D §7.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#73-when-candidates-are-scarce); and
-- **How they serve:** fixed terms that cannot be renewed, with no veto over who was drawn, under [Subcore 19-D §7.4 Once Drawn](subcore_19.040_sortition_integrity.md#74-once-drawn).
+- **How they serve:**
+  - **No veto:** no one may veto who was drawn, under [Subcore 19-D §7.4 Once Drawn](subcore_19.040_sortition_integrity.md#74-once-drawn);
+  - **One term:** each serves one independent body term of ten years, staggered and never renewed, under [Subcore 19-D §7.5 Terms and Limits](subcore_19.040_sortition_integrity.md#75-terms-and-limits); and
+  - **What comes next:** they may move straight to the Public Backup Office, under [Subcore 19-D §7.6 Moving to the Backup Office](subcore_19.040_sortition_integrity.md#76-moving-to-the-backup-office).
 
 <a id="5-protected-funding"></a>
 ### 5. Protected Funding

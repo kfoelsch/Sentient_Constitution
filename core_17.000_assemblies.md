@@ -147,7 +147,8 @@ Each tier has an executive, under these rules:
 - **Chosen by the assembly:** the executive at each tier (local, regional, and national) is chosen directly by that tier's assembly.
 - **Answerable to it:** the executive answers the assembly's questions, appears before its inquiries, and carries out its rules and budget.
 - **Removable by it:** the assembly may remove the executive by a vote of no confidence. The vote need not name a replacement. The assembly chooses the replacement within one week, and until then the outgoing executive acts only as caretaker for routine business.
-- **Term:** an executive serves for up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
+- **Term:** an executive serves for one **executive term** of up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
+- **One more term:** the assembly may choose the same sentient for one further term, consecutive or not. No sentient serves in the executive of the same tier for more than two terms in all.
 - **No command of the defense forces:** the executive does not command the defense forces. They answer to the national assembly through the Defense Commissioner, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
 - **Separate seats:** the executive initiates and carries out acts; recording and challenge stay in separate seats under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 
