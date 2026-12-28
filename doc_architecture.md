@@ -1760,9 +1760,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2859:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2859_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2859_ARCHIVED_2026-12-28.md) (base commit `57c937d3`). Entries retain their original wording.
-
-**Two thousand eight hundred and sixtieth move (Keep definition translation inventory pointed at the shared source folder, custodian, asked in session, 2026-12-28).** Updated the definition translation inventory to use the shared English definitions folder name. Translation files and their own definitions folders are unchanged. The folder migration remains in progress.
+**Historical moves 2813–2860:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2860_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2860_ARCHIVED_2026-12-28.md) (base commit `cc9182e9`). Entries retain their original wording.
 
 **Two thousand eight hundred and sixty-first move (Move constitutional folders to the `z_` prefix, custodian, asked in session, 2026-12-28).** Moved the four adopted-implementation folders to `z_corpus_forum/`, `z_corpus_institutions/`, `z_corpus_joint_structure/`, and `z_corpus_systems/`; moved the Chapter Three definition files to `z_subcore_definitions/` and the 39 Chapter Seven office files to `z_subcore_offices/`. Updated paths, links, registries, front doors, tests, and generated outputs; corrected the README chapter range to 1 through 23. Against base commit `272df03d7d`, all 257 binding files retain their wording after link targets and folder names are normalized, and baseline entries were re-keyed without growth. Translation paths and fingerprints are handled in the following separate move.
 
@@ -1886,5 +1884,7 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and eighth move (Data types named in the information rules for Independent Bodies, custodian, asked in the project thread, 2026-12-28).** Chapter Seven §7 gains *Data types*: all the data an Independent Body handles is typed under Subcore 4-A, and the type decides who may see it, how it is stored, and whether it may be passed on. The opening of Subcore 7-AN §7 says the same and adds that its own rules never loosen the data-type rules. Subcore 4-A already applied to all data, so this adds no new duty; before, only data typed on intake was mentioned (§7.1.1).
 
 **Two thousand nine hundred and ninth move (Chapter Seven §8.1 chart names each office's subcore, custodian, asked in the project thread, 2026-12-28).** Each of the 39 boxes now shows the office's subcore and the start of its file name under the title. The notes below the chart cited §5, §5.2, §6, and §6.4 as if they were still in the chapter; they now link to Subcore 7-AN, completing move 2906.
+
+**Two thousand nine hundred and tenth move (Chapter Seven §8.1 chart drops the file numbers, custodian, asked in the project thread, 2026-12-28).** Each box keeps the office title and its subcore, such as "Subcore 7-H". The file numbers added in move 2909 are gone.
 
 **Next file:** [README.md](README.md)
