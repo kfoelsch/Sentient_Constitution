@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2853
+# Archived doc_architecture move history: moves 2813–2854
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -85,3 +85,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and fifty-second move (Tier 3 structure_density overlong-prose COMPLETE: split all 69 unsigned overlong prose paragraphs across 41 files — 100% of unsigned overlong prose now at 0, structure_density 1467 → 1398, reference_density 401 → 396, custodian, asked in session, 2026-12-27, layout only).** Split all 69 overlong (>100-word) prose paragraphs across all 41 unsigned files at natural sentence boundaries (and converted the 104-word packed cross-reference paragraph in `corpus_systems/cs_19.305_critical_system_stewardship.md` into a 2-group bulleted list), shrinking `tools/architecture/baselines/structure_density.json` by 69 (1467 → 1398; overlong prose paragraphs 89 → 20, leaving only 20 in signed-off files) and `tools/architecture/baselines/reference_density.json` by 5 (401 → 396) with zero new entries added to either baseline, and refreshed AI corpus indexes. No duty, scope, or signed-off file changed. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
 
 **Two thousand eight hundred and fifty-third move (Extend section-split coverage, custodian, asked in session, 2026-12-28).** Extended SECTION-SPLIT-01 and its audit to the full binding corpus, matching the audit scope registry. The 121 newly checked files have no findings; the shrink-only baseline remains unchanged. Added a test covering definitions and implementation files.
+
+**Two thousand eight hundred and fifty-fourth move (Prepare shared corpus paths, custodian, asked in session, 2026-12-28).** Centralized the current implementation and definition directory names and added shared numbered-subcore discovery that can include a separate office folder. Updated several audits and navigation tools to use it, and made the audit-scope gate fail when an implementation, definitions, or office family is missing or empty. Added tests for the guard and a separate office folder. No folder has moved; the remaining migration preparation is not complete.
