@@ -256,7 +256,8 @@ An Institution of Class A, B, or C waits to begin operations until it is found r
 **Go-live still gates the Systems.** A new System, or a material expansion of one, goes live only through its own certification, whatever the Institution's status. The Institution's status can inform that decision, but it can never make it:
 
 - **Evidence, not an outcome for the System:** When one of the Institution's Systems is up for certification, the Institution's status is one piece of evidence about how that System is run, what drives it, and whether sentients can challenge it ([Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline)). On its own it never certifies a System and never blocks one.
-- **A higher bar after a denial or revocation:** If the Institution has been denied or has lost its certification, anyone asking to launch a new System or make a major expansion that depends on it has more to prove. They have to show that what they are relying on about the Institution is still solid enough, even with that finding on record ([§4.5 Effects of Denial and Revocation for an Institution](#45-effects-of-denial-and-revocation-for-an-institution), effect item 3).
+- **A higher bar after a denial or revocation:** If the Institution has been denied or has lost its certification, anyone asking to launch a new System or make a major expansion that depends on it has more to prove:
+  - They have to show that what they are relying on about the Institution is still solid enough, even with that finding on record ([§4.5 Effects of Denial and Revocation for an Institution](#45-effects-of-denial-and-revocation-for-an-institution), effect item 3).
 
 <a id="411-certification-conditions"></a>
 
@@ -371,7 +372,8 @@ Single-System Institutions are evaluated on separate denial or revocation ground
 **Effects:** Because there is no formation gate ([Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running)), a denial or revocation has only these effects:
 
 1. **Status:** The Institution is published as Not Certified and may not describe itself as certified.
-2. **Notice:** Those who rely on the Institution are told, and so are the forums of each System in its portfolio. The lead forum that publishes the outcome sees that this is done. Where [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) applies, the same notice carries the request to reopen and runs on the giver, clock, and defaults of Subcore 9-F §4.6 Reopening the Institution's Systems, and the *Systems notified* entry of the Institutional Certification Record covers both.
+2. **Notice:** Those who rely on the Institution are told, and so are the forums of each System in its portfolio; the lead forum that publishes the outcome sees that this is done:
+   - Where [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) applies, the same notice carries the request to reopen and runs on the giver, clock, and defaults of that section, and the *Systems notified* entry of the Institutional Certification Record covers both.
 3. **Weight in its Systems' certifications:**
    - The status is adverse evidence under [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) when each System in its portfolio is certified.
    - For a new System's go-live or a material expansion, the proponent must show that the institutional facts it relies on are enough despite the finding.

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2822
+# Archived doc_architecture move history: moves 2813–2823
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -23,3 +23,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and twenty-first move (Draft signed Subcore 17-B spending sections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for §§3.1, 3.2 and 4.2 in all 19 languages against the source signed in move 2818. Updated coverage and the tracker. Other headings remain pending. Drafts are unpublished. Committed.
 
 **Two thousand eight hundred and twenty-second move (Reconcile citation titles in Chapters 5–21, custodian, asked in session, 2026-12-27).** Updated verified citation titles, link paths and navigation in Chapters 5, 12, 18, 19, 20 and 21 across 19 languages. Kept earlier pins for substantive changes and refreshed the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and twenty-third move (Split the Def.P-S4 Scope paragraph into sub-bullets, custodian, asked in session, 2026-12-27; layout only).** In [definitions/development_family_care.md](../z_subcore_definitions/development_family_care.md), the four subjects of the family group's **Scope** are now sub-bullets, and the sentences on ordinary pregnancy and childbirth and on developing sentients are now labeled sub-bullets under a new **Neighboring homes** bullet. No duty, scope, or citation changed. Committed.

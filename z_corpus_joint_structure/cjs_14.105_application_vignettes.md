@@ -524,7 +524,9 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Thirteen §5.1 Remediation Capacity and Funding](../core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding) (*successor and funding continuity*); and
   - [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](../core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (*look through shells, relabeling, and successor entities to who actually controls and benefits, on actor-specific evidence*).
 - **Related vignette:** [CJS-14.105 §3 Misaligned Business / Exit Lock-in and Externalized Harm (Tier B)](#cjs-14105-3-misaligned-business--exit-lock-in-and-externalized-harm-tier-b) shows look-through accountability on functional control in step 6.
-- **Rules applied:** Actor-specific proof remains required. Relabeling, shell substitution, and formal identity changes do not defeat a verified duty. Consequences may include suspension, receivership, structural separation, dissolution, and successor-control restrictions where the verified facts warrant. A verified violation finding that a sentient used the institution to carry out a violation triggers the Institutional Authority Standing Lock on that sentient's authority. The lock is separate from the institution-level consequences and does not replace them.
+- **Rules applied:** Actor-specific proof remains required; relabeling, shell substitution, and formal identity changes do not defeat a verified duty:
+  - Consequences may include suspension, receivership, structural separation, dissolution, and successor-control restrictions where the verified facts warrant.
+  - A verified violation finding that a sentient used the institution to carry out a violation triggers the Institutional Authority Standing Lock on that sentient's authority, which is separate from the institution-level consequences and does not replace them.
 
 ### 10.5 Misaligned Reward Retention
 
@@ -602,7 +604,9 @@ This situation is identified by the example below and governed by the sections l
 
 This situation is identified by the example below and governed by the sections listed:
 
-- **Example:** A fixed Violation Axis record shows verified **obstruction of accountability** — interference with answerability machinery such as evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths — including where Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) records **Accountability Obstruction Misconduct** or stacks obstruction as conduct character. In some cases the obstruction involves a forum's required recusal; in others the violation record is at slot 7–9 and anti-constitutional misconduct is materially alleged.
+- **Example:** A fixed Violation Axis record shows verified **obstruction of accountability** — interference with answerability machinery such as evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths:
+  - That includes where Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) records **Accountability Obstruction Misconduct** or stacks obstruction as conduct character.
+  - In some cases the obstruction involves a forum's required recusal; in others the violation record is at slot 7–9 and anti-constitutional misconduct is materially alleged.
 - **Routes through:**
   - [Chapter Twelve §3 Violation, Correction, and Prevention](../core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (*remedy, correction, and prevention*);
   - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*gated-pathway-scoped locks on the abused answerability, contest, evidence, standing, or remedy pathways*);
@@ -610,7 +614,9 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Twelve §4.5](../core_12.000_violation_consequences.md#45-special-locks) (*Forum-Service Standing Lock only when the forum-integrity / required-recusal trigger is met under [§10.1 Forum-Integrity Deception or Recusal Failure](#101-forum-integrity-deception-or-recusal-failure)*); and
   - [§10.6](#106-anti-constitutional-misconduct-allegation) (*Chapter Fourteen (Anti-Constitutional Misconduct Designation) gateway when slot 7–9 and anti-constitutional misconduct is materially alleged*).
 - **Related vignette:** [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) shows Capture of Resolution Pathways as a structural condition, in contrast to obstruction conduct.
-- **Rules applied:** This example does not create an Obstruction Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type. Ordinary gated pathway locks proceed from the fixed record at any slot. Criteria routing for the ACMD remains in [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation). Distinguish verified obstruction *conduct* from [Capture of Resolution Pathways](../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) as a structural condition.
+- **Rules applied:** This example does not create an Obstruction Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type; ordinary gated pathway locks proceed from the fixed record at any slot:
+  - Criteria routing for the ACMD remains in [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation).
+  - Distinguish verified obstruction *conduct* from [Capture of Resolution Pathways](../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) as a structural condition.
 
 ### 10.12 Verified Cruelty Character
 

@@ -388,7 +388,8 @@ The Public Backup Office publishes key performance indicators for the handovers 
 
 - **What is measured and accepted:**
   - **What is measured:** at least how often handovers start, and how long they last.
-  - **Tolerance:** each governing authority publishes, for each kind of public function, the range of these measures it accepts. The Public Backup Office proposes the tolerances from its register. Tolerances are reviewed by class: at each certification or recertification of the institution, on the certification interval its class sets under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*), so that the institutions that matter most are reviewed most often.
+  - **Tolerance:** each governing authority publishes, for each kind of public function, the range of these measures it accepts, proposed by the Public Backup Office from its register:
+    - Tolerances are reviewed by class at each certification or recertification of the institution, on the certification interval its class sets under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*), so that the institutions that matter most are reviewed most often.
 - **How it is read:**
   - **Method:** the Public Backup Office publishes the statistical method, including the control limits it uses, the signals it treats as special causes, and the confidence a finding needs. Every finding under this section states that confidence.
   - **Thin data:** until an institution has enough data of its own for a finding at that confidence, its figures are read against comparable institutions at the same adopter or under standing agreements. Where neither gives enough data, the count rule in §10.3 (*When Handovers Are Chronic*) applies.

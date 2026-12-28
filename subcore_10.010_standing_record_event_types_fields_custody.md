@@ -308,7 +308,8 @@ For Standing Records, this section adds:
   - **Declines the seat:** Having the access or technical ability to enter the Standing Record gives them no authority to enter it.
   - **Names the request and the gap:** They name both in the log.
   - **Sends the Standing Record on:** They send it by the route in *Where the Standing Record goes* above.
-  - **Keeps their other duties:** The duties they already have under [Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody) (*Stewards inside the subject*) continue: they halt what they control, log the reconstructable set, preserve the evidence they hold, notify, and escalate. None of those acts verifies the facts or enters the Standing Record. The log and the preserved evidence go with the Standing Record as inputs for the authority that verifies it; they are not an entry, and they do not decide the facts.
+  - **Keeps their other duties:** The duties they already have under [Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody) (*Stewards inside the subject*) continue: they halt what they control, log the reconstructable set, preserve the evidence they hold, notify, and escalate:
+    - None of those acts verifies the facts or enters the Standing Record; the log and preserved evidence go with the Standing Record as inputs for the verifying authority and do not decide the facts.
 
 <a id="6-informal-and-small-scope-records"></a>
 ### 6. Informal and Small-Scope Records

@@ -1659,7 +1659,7 @@
       "title": "Participation: Disclosure Sufficiency and Observability Terms",
       "file": "z_corpus_joint_structure/cjs_03.120_participation_operations.md",
       "start_line": 732,
-      "end_line": 905,
+      "end_line": 907,
       "read_with": [],
       "direct_ch1_refs": [
         "14",
@@ -1752,7 +1752,7 @@
         },
         {
           "label": "Verification and comparative interpretation enablement",
-          "line": 885,
+          "line": 887,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,

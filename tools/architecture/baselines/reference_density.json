@@ -427,20 +427,8 @@
       "snippet": "- An Institution that filed and cooperated inside the window has not missed it where the certification pass is incomplete because a forum overran its own time ("
     },
     {
-      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::f567215b1a81",
-      "snippet": "- **Reclassification for new material authority:** A Class P Institution that decides to take on new material authority is reclassified to at least Class L when"
-    },
-    {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::6715264115bf",
       "snippet": "- **Held by Institutional Forums:** Institutional Forums hold component authority for institutional mandate, supervised scope, institution class, institutional-"
-    },
-    {
-      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::a197a1f03227",
-      "snippet": "- Where the Institution holds no certification yet and the only denial ground is a System ground, the Institution's pass ends on its own institutional findings,"
-    },
-    {
-      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::cbdc25452b3d",
-      "snippet": "An institutional ground, one that rests only on the institutional items (items 1 to 5, 7, and 8 of [Subcore 9-B §4 Whole-Institution Certification Evaluation](s"
     },
     {
       "key": "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md::6af30f06a016",
@@ -633,10 +621,6 @@
     {
       "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::321e19b96e21",
       "snippet": "When **backlog**, **accessibility**, **accuracy**, **publication**, **forum-damage**, **constitutional-alignment**, or **remediation-closure** failures cross **"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::5e494edaede2",
-      "snippet": "- dissolution or disbandment trigger threshold requires suspension of ordinary forum authority, after a body outside the forum and its family has verified the f"
     },
     {
       "key": "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md::64ca882b787c",
@@ -927,10 +911,6 @@
       "snippet": "- section-identifier, **Def.*** / **oDef** home, and parse-mechanics rules for this corpus (**CJS-0.110 §1** (*Section Identifiers and Article References*), and"
     },
     {
-      "key": "z_corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md::4f71cf0bbd8a",
-      "snippet": "- cross-implementation topic routing and domain-specific joint rules (**CJS-0.105 §1** (*Cross-File Routing*), **CJS-23.105 §7** (*Intentional Overlap (Non-Dupl"
-    },
-    {
       "key": "z_corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md::803a8c2b986f",
       "snippet": "*In plain terms: every implementation file (**CJS**, **CS**, **CI**, **CF**) cites this section as the shared starting rulebook — honor constitutional meaning, "
     },
@@ -957,10 +937,6 @@
     {
       "key": "z_corpus_joint_structure/cjs_03.115_audit_process.md::148c0e838c99",
       "snippet": "The Rights Floor stays in **Article XVIII** (*Audit, Transparency, and Independent Verification*); the machine-facing checklists live in the **CJS-3.110 §3 (*Ov"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.120_participation_operations.md::29b84f728d1d",
-      "snippet": "Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option "
     },
     {
       "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::121debaff1f1",
@@ -1259,10 +1235,6 @@
       "snippet": "For **Class A** and **Class B** systems, recovery-path testing must include at least one scenario under each of **CJS-3.130 §19** (*Continuity: Graceful Degrada"
     },
     {
-      "key": "z_corpus_systems/cs_04.345_design_testing_verification_deployment.md::7e00053e25b2",
-      "snippet": "- Step-ups must be documented, completed within the outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 9"
-    },
-    {
       "key": "z_corpus_systems/cs_04.345_design_testing_verification_deployment.md::9604954b1c3f",
       "snippet": "- Rights Floors in **Article XIX** (*System Lifecycle, Environments, and Reversibility*), **Article XXIII** (*Innovation, Experimentation, and Creative Freedom*"
     },
@@ -1427,20 +1399,12 @@
       "snippet": "Read with **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*), **CJS-3.120 §8** (*Particip"
     },
     {
-      "key": "z_corpus_systems/cs_19.305_critical_system_stewardship.md::3541372d191b",
-      "snippet": "They must reconcile with the System Classification Record without violating **CJS-3.125 §11** (*distributed and proportional authority terms*), **CJS-3.120 §7**"
-    },
-    {
       "key": "z_corpus_systems/cs_19.305_critical_system_stewardship.md::3b83a88a1d40",
       "snippet": "Where they differ in stringency from the system's class profile, the stricter one governs, under the [Fullest Protective Effect](../z_subcore_definitions/interp"
     },
     {
       "key": "z_corpus_systems/cs_19.305_critical_system_stewardship.md::48671b7db196",
       "snippet": "- Require recusal when the conflict is clear and material (**CJS-3.125 §11** (*distributed and proportional authority terms*), **CJS-3.120 §7** (*quorum and par"
-    },
-    {
-      "key": "z_corpus_systems/cs_19.305_critical_system_stewardship.md::5724ab331cde",
-      "snippet": "- **What stewards must do:** [§5 Comprehensibility and Complexity Stewardship](#cs-19305-5-comprehensibility-and-complexity-stewardship), [§6 Failing Safely and"
     },
     {
       "key": "z_corpus_systems/cs_19.305_critical_system_stewardship.md::7e3409f32ceb",
@@ -1521,10 +1485,6 @@
     {
       "key": "z_subcore_definitions/markets_incentives_innovation.md::e650c984b694",
       "snippet": "- **Controlling principles:** The threshold remains subject to the [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-mark"
-    },
-    {
-      "key": "z_subcore_definitions/privacy_and_information.md::7234fad0668c",
-      "snippet": "- **Data types:** Logs, measurements, and monitoring information are [**Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-persona"
     },
     {
       "key": "z_subcore_definitions/sentience_and_personhood.md::7024a36559b4",

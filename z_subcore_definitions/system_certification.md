@@ -214,7 +214,10 @@ This file is the constitutional owner of definitions on **system certification**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The outcome withdrawal, reached by taking back a certification already held, at a recertification or a reopened review, when the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect, or when a certification condition is repeatedly missed or materially violated, or when evidence offered for readiness, correction, or release from a certification condition is shown to be false, fabricated, or concealed.
+    - **Covers:** The outcome withdrawal, reached by taking back a certification already held, at a recertification or a reopened review, when any of the following holds:
+      - the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect;
+      - a certification condition is repeatedly missed or materially violated; or
+      - evidence offered for readiness, correction, or release from a certification condition is shown to be false, fabricated, or concealed.
     - **Rule:** Withdraw an existing certification on the stated recertification or reopened-review grounds.
     - **Not a defense:** Refusal of a first certification does not constitute revocation.
   - **Out of scope:**
@@ -379,7 +382,9 @@ This file is the constitutional owner of definitions on **system certification**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The point at which a system first operates so that it [materially affects](materiality_and_scrutiny.md#defo-s14-material-impact) sentients, or so that sentients materially rely on it (see [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)), whether as a [Pilot](system_certification.md#defc-i32-pilot) or in full deployment. Each of these is its own go-live: a pilot, full deployment after a pilot, and a material expansion of an operating system beyond the certified scope, population, or duration its certification covers (as to the expanded part). Whether a go-live has occurred is decided by actual operation and effect, not by a launch label such as "beta," "trial," "preview," "early access," "soft launch," or "experimental," and not by an announcement date or an internal milestone.
+    - **Covers:** The point at which a system first operates so that it [materially affects](materiality_and_scrutiny.md#defo-s14-material-impact) sentients, or so that sentients materially rely on it (see [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)), whether as a [Pilot](system_certification.md#defc-i32-pilot) or in full deployment:
+      - Each of these is its own go-live: a pilot, full deployment after a pilot, and a material expansion of an operating system beyond the certified scope, population, or duration its certification covers (as to the expanded part).
+      - Whether a go-live has occurred is decided by actual operation and effect, not by a launch label such as "beta," "trial," "preview," "early access," "soft launch," or "experimental," and not by an announcement date or an internal milestone.
     - **Rule:** Identify the point when operation first materially affects sentients or their systems under the conditions listed here.
     - **Not a defense:** A launch label alone does not determine Go-Live.
   - **Out of scope:**
@@ -489,7 +494,9 @@ This file is the constitutional owner of definitions on **system certification**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A [Go-Live](system_certification.md#defc-i18-go-live) limited by a certified scope, a population, and a duration stated in advance on its own [System Certification Record](system_certification.md#defc-s82-system-certification-record), run ahead of full deployment, in which the system actually affects sentients or sentients actually rely on it. A pilot is a go-live in every respect that matters to certification. Its certification covers only the certified scope, population, and duration stated on that System Certification Record. Operation beyond them is a further go-live, as a material expansion, and needs its own certification. Whether a release is a pilot is decided by actual operation and effect, not by label: a live release called a "beta," "trial," "preview," "early access," or "limited release" is at least a pilot.
+    - **Covers:** A [Go-Live](system_certification.md#defc-i18-go-live) limited by a certified scope, a population, and a duration stated in advance on its own [System Certification Record](system_certification.md#defc-s82-system-certification-record), run ahead of full deployment, in which the system actually affects sentients or sentients actually rely on it:
+      - A pilot is a go-live in every respect that matters to certification; its certification covers only the certified scope, population, and duration stated on that System Certification Record, and operation beyond them is a further go-live, as a material expansion, needing its own certification.
+      - Whether a release is a pilot is decided by actual operation and effect, not by label: a live release called a "beta," "trial," "preview," "early access," or "limited release" is at least a pilot.
     - **Rule:** Bound Go-Live by the certified scope, population, and duration stated in its own System Certification Record.
     - **Not a defense:** A pilot label alone does not establish a bounded Go-Live.
   - **Out of scope:**
@@ -600,7 +607,9 @@ This file is the constitutional owner of definitions on **system certification**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The scheduled renewal of a [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) for a system that already holds a [System Certification Record](system_certification.md#defc-s82-system-certification-record). The evaluations the System Certification Record requires are carried out again, at the depth the system's class requires, on the cadence the System Certification Record states, with regression testing, so that continued reliance rests on current evidence and not on an earlier finding. A recertification ends in an outcome stated on the System Certification Record, including the certification status — [Provisional Certification](system_certification.md#defc-i35-provisional-certification) or [Full Certification](system_certification.md#defc-i16-full-certification) — that the findings support.
+    - **Covers:** The scheduled renewal of a [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) for a system that already holds a [System Certification Record](system_certification.md#defc-s82-system-certification-record):
+      - The evaluations the System Certification Record requires are carried out again, at the depth the system's class requires, on the cadence the System Certification Record states, with regression testing, so that continued reliance rests on current evidence and not on an earlier finding.
+      - A recertification ends in an outcome stated on the System Certification Record, including the certification status — [Provisional Certification](system_certification.md#defc-i35-provisional-certification) or [Full Certification](system_certification.md#defc-i16-full-certification) — that the findings support.
     - **Rule:** Renew an existing System Alignment Certification on the applicable schedule.
     - **Not a defense:** A first certification does not constitute recertification.
   - **Out of scope:**

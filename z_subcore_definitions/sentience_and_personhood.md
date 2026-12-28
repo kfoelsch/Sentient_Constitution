@@ -124,7 +124,9 @@ This file is the constitutional owner of definitions on **sentience and personho
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Life-supporting natural systems — including Earth's biosphere as described in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) — have continuity and integrity interests of their own. Interpretation and governance must weigh those interests alongside sentient interests, and must not treat natural systems only as raw materials to extract. Those continuity and integrity interests may be brought to an Environment Forum by a published representative acting for the system, not only as a private sentient harm claim.
+    - **Covers:** Life-supporting natural systems — including Earth's biosphere as described in **Article I-A** (*Environmental Preconditions and Ecological Integrity*) — have continuity and integrity interests of their own:
+      - Interpretation and governance must weigh those interests alongside sentient interests, and must not treat natural systems only as raw materials to extract.
+      - Those continuity and integrity interests may be brought to an Environment Forum by a published representative acting for the system, not only as a private sentient harm claim.
     - **Rule:** Interpretation and governance must weigh life-supporting systems’ continuity and integrity interests alongside sentient interests.
     - **Not a defense:** Private title or scenery alone does not establish a life-supporting continuity interest.
   - **Out of scope:** pretty scenery, raw-material stockpiles, or private land title alone — when no life-supporting continuity interest is at stake. This recognition does not make the system a sentient or a Chapter Four (*Foundational Rights*) rights-holder.

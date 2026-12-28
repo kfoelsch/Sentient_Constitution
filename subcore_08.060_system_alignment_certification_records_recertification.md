@@ -178,7 +178,9 @@ A **System Certification Record** is bounded, reviewable, scope-bound, time-boun
   - **material-impact profile:** how much the system can affect sentients.
   - **System Version:** which version of the system is being certified.
     - **Dependencies go with the System Version:** the System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance that sentients place on it (its dependency types, recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)). A material change in either can reopen review ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
-    - **Two kinds of versions:** the System Version is the one listed above. The System Certification Record has its own **Record Versions**. Correcting a finished System Certification Record adds a new Record Version of the same System Certification Record. It does not change the System Version, and it does not open a new System Certification Record, because the decision the System Certification Record supports is the same. The Record Version that was relied on stays on file, marked as corrected ([Record Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity)).
+    - **Two kinds of versions:** the System Version is the one listed above, while the System Certification Record has its own **Record Versions**:
+      - Correcting a finished System Certification Record adds a new Record Version of the same System Certification Record; it does not change the System Version and does not open a new System Certification Record, because the decision it supports is the same.
+      - The Record Version that was relied on stays on file, marked as corrected ([Record Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity)).
 - **Who and what:**
   - **operator or steward:** who runs or looks after the system.
   - **scope:** what the certification covers.
@@ -668,7 +670,9 @@ A System Certification Record must name the four challenge paths below, so anyon
   Internal operator review, vendor attestation, or technical sign-off is not this path.
 - **Component forum path** — for a challenge to one finding in the System Certification Record. It goes to the Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum family that has authority over that finding.
 - **Lead-integrity path** — for a challenge to how the lead forum ran the process, such as capture, hidden information, reviewing its own work, or calling certification finished too soon. It goes through Integrity routing, with a backup forum so the lead forum does not judge itself.
-- **Escalation path** — for a dispute that needs to move to a different forum or a higher one under Chapter Fifteen (*Standards, Routing, and Forum Cases*). That means transfer, sending a question to another forum for ruling, backup routing, or escalation from one forum family to another. It applies when the main stakes belong elsewhere, constitutional validity is in question, a structural fix is needed, two forum families are deadlocked, or a forum would otherwise be judging itself.
+- **Escalation path** — for a dispute that needs to move to a different forum or a higher one under Chapter Fifteen (*Standards, Routing, and Forum Cases*):
+  - That means transfer, sending a question to another forum for ruling, backup routing, or escalation from one forum family to another.
+  - It applies when the main stakes belong elsewhere, constitutional validity is in question, a structural fix is needed, two forum families are deadlocked, or a forum would otherwise be judging itself.
 
 Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration. Unfinished use of the published record challenge path must not stall those forum paths or use up [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
 
