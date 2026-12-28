@@ -218,6 +218,7 @@ These bodies rely on or feed the permanent historical record:
 
 - **Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) uses the multi-decade archive to evaluate long-term outcomes and keep institutional memory alive for future generations.
 - **All public bodies and forums:** every Independent Body, assembly, executive body, and forum family deposits its official public acts automatically, and [Subcore 16-D Forum Record Retention and Custody](../subcore_16.040_forum_record_retention_custody.md#subcore-16-d-forum-record-retention-and-custody) governs the handoff of permanent Forum Case Records.
+- **Electoral Office:** the archive holds the sealed results of every public draw that fills a seat and opens them together in public, under [Subcore 7-A §8.3 Keeping the Two Groups Apart](subcore_07.010_electoral_office.md#83-keeping-the-two-groups-apart).
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge

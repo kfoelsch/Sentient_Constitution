@@ -205,17 +205,20 @@ Every candidate enters the sortition pool through an open, published competency 
 <a id="332-running-the-draw"></a>
 ##### 3.3.2 Running the Draw
 
-The draw itself is conducted openly under published rules, with safeguards for stratification, thin pools, and rare fallback methods:
+The draw is a two-round blind draw under published rules, with safeguards for stratification, thin pools, and rare fallback methods:
 
-- **The draw:** a public draw that anyone can verify:
+- **The draw:** a two-round blind draw, set out in full in [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws):
+  - **How it works:**
+    - **Two groups:** one group gives each candidate a code by chance, while a second group draws the winning code by chance from an identical set;
+    - **The groups are drawn too:** both groups are picked by the same method just before the draw, so that no one knows in advance who will serve; and
+    - **No contact:** the groups have no contact with each other or with anyone outside until both results are sealed, and the results are opened together.
   - **Authority and integrity:**
-    - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, under [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws), and may not change the pool;
-    - **Other draws:** the Electoral Office's own draw, and any draw that a designating text gives to another body, is run as Subcore 7-A §3 *Independence and Placement* or that text says; and
+    - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, and may not change the pool. Another body takes its part where the seat is its own; and
     - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism).
   - **Openness and publication:**
-    - **Method published first:** its method and random source are published before the pool closes;
-    - **Open to watch and check:** anyone may watch the draw. Afterward, anyone can check it by repeating its steps with the same pool and the same random numbers, which must give the same names. Repeating the steps only confirms the result and is not a second draw; and
-    - **Result published:** the pool size and the result are published together.
+    - **Published first:** the method, and a list of the candidates by number and not by name, are published before the draw;
+    - **Watched and recorded:** independent observers watch each group, and the recordings are released once both results are opened; and
+    - **Result published:** the codes given, the codes drawn, the pool size, and the names of those drawn are published together, so that anyone can confirm the result.
 - **Balance:** the draw may be stratified so that the body reflects the fields or places it serves, but only by criteria published before the pool opens;
 - **Thin pool:** where fewer candidates pass than a published minimum (by default, three for each open seat):
   - **Wider call:** the body widens and reopens the call, including to the reserve corps of the [Subcore 7-M Public Backup Office](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;

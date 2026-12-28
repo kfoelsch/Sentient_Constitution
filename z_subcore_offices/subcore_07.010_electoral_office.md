@@ -49,7 +49,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
   - [§6 Emergencies](#6-emergencies): certifies when an emergency makes a fair election impossible in an area, and sets the new date;
 - **Money and lots:**
   - [§7 Selection-Funding Register](#7-selection-funding-register): keeps the selection-funding disclosure register and compares each gift with the caps;
-  - [§8 Public Draws](#8-public-draws): runs the public draws that fill seats by lot; and
+  - [§8 Public Draws](#8-public-draws): runs the public draws that fill seats by lot, by a two-round blind draw; and
 - **Its own accuracy** ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)): reports each year on turnout, access, errors found, and how each was corrected.
 
 **Out of scope:** The office does not:
@@ -68,7 +68,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 - the roll counts residence and subjects by one published rule for every kind of sentient;
 - every result can be checked by anyone, and every vote is followed by a public audit;
 - who funds a selection is published in a searchable register; and
-- no assembly, executive, or candidate chooses who is drawn by lot.
+- no assembly, executive, or candidate chooses who is drawn by lot, and no one body or group can decide a draw alone.
 
 <a id="2-why-the-electoral-office-exists"></a>
 
@@ -135,7 +135,7 @@ The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Ma
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** this competency gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
-- **Seats and terms:** the office does not run its own draw. An Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](../subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [§8.4 Who Takes Part, and When a Draw Fails](#84-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](../core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
 
@@ -321,20 +321,87 @@ The office's duties under the register are:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules).
+- Read with:
+  - [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules); and
+  - [Subcore 10-B §9.2 Integrity Registrar](../subcore_10.020_standing_assessment.md#92-integrity-registrar).
 
 </details>
 
 <br>
 
-*In plain terms: when a public seat is filled by lottery, the office runs the lottery, so no assembly or executive can choose who wins it.*
+*In plain terms: when a public seat is filled by lottery, one group gives every candidate a secret code and another group, which cannot talk to the first, draws the winning code. Both groups are themselves picked by the same kind of lottery just beforehand, so no one knows whom to bribe.*
 
-The office runs, by the published method of [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules):
+The office runs every public draw that fills a seat, as the five subsections below set out.
 
-- the draws that fill the seats of upper assemblies from the elected members of smaller ones, under [Subcore 19-D §6 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); and
-- the appointment draws of every Independent Body under *Appointment by sortition* in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent), including the forum families, except its own draw (§3 Independence and Placement) and where a designating text names another body.
+<a id="81-which-draws"></a>
+#### 8.1 Which Draws
 
-Each body keeps its own competency gate and conflict screen; the office runs the draw from the pool the body certifies, publishes the pool size and the result together, and does not change the pool.
+*In plain terms: every seat filled by lot is filled this way, from the smallest office to a national assembly.*
+
+The two-round blind draw fills every seat that this Constitution fills by lot, under the published rules of [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules):
+
+- **Assemblies:** the seats of upper assemblies drawn from the elected members of smaller ones, under [Subcore 19-D §6 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool);
+- **Independent Bodies:** the decision seats of every Independent Body, including the forum families, under [Chapter Seven §3.3 Appointment by Sortition](../core_07.000_independent_bodies.md#33-appointment-by-sortition); and
+- **Other seats:** any other seat filled by lot, even where a designating text names another body to run the draw.
+
+A draw that does not fill a seat, such as one that picks a sample for audit or assigns one matter, follows the rules of the text that calls for it.
+
+<a id="82-the-two-rounds"></a>
+#### 8.2 The Two Rounds
+
+*In plain terms: the first round picks the sentients who will do the drawing. The second round uses them to fill the seat. In each round, one side hands out codes, the other side draws codes, and neither knows what the other did.*
+
+Each round has two sides that work at the same time and apart. One side gives each entry number a code, by chance. The other side draws codes, by chance, from an identical set. An entry is chosen only when the two results are put together:
+
+- **Entry numbers, not names:** the body that certifies a pool gives each entrant a private entry number and publishes the list of numbers, without names, before the draw. No one who takes part in the draw is told whose number is whose;
+- **First round, picking the drawers:**
+  - **The two sides:** the Electoral Office gives the codes, and an Integrity registrar draws them;
+  - **The pool of drawers:** it holds sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body. It has a published minimum size, large enough that no one could realistically reach its members in advance. Whoever is a candidate in the draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out; and
+  - **The result:** the first codes drawn form the coding group and the next form the picking group, each of a published size of at least three; and
+- **Second round, filling the seat:**
+  - **Straight after:** it begins as soon as the first round has named the two groups;
+  - **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat; and
+  - **Strata:** where the draw is stratified, each stratum has its own set of codes.
+
+<a id="83-keeping-the-two-groups-apart"></a>
+#### 8.3 Keeping the Two Groups Apart
+
+*In plain terms: the two sides cannot talk to each other or to anyone outside until both results are sealed, and no one ever picks a code by choice.*
+
+These rules hold in both rounds:
+
+- **Chance, not choice:**
+  - **Physical method:** codes are given and drawn by a published physical method, tested before use, such as well-mixed tokens drawn from a container; and
+  - **No picking:** no one chooses, looks for, or puts back a code; and
+- **Secrecy until both results are sealed:**
+  - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
+  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public; and
+  - **Watched, with a delay:** independent observers stay with each side from start to seal, under the same bar on contact. Each room is recorded, and the recordings are released once both results are opened.
+
+<a id="84-who-takes-part-and-when-a-draw-fails"></a>
+#### 8.4 Who Takes Part, and When a Draw Fails
+
+*In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing groups, and a draw that goes wrong is held again from the start.*
+
+These rules cover the bodies and groups that take part, and a draw that goes wrong:
+
+- **No one runs its own draw:** where a seat to be filled is in the Electoral Office, an Integrity Forum, or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
+- **Sharing groups:** the same two groups may fill all the seats in one sitting of draws. Small adopters may share a pool of drawers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
+- **Fresh groups for the most sensitive seats:** each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has two groups of its own; and
+- **Void draw:** if a seal is broken, a bar on contact is not kept, or the two sets of codes do not match, the draw is void. It is held again from the first round, with new groups, and the reason is published.
+
+<a id="85-what-is-published"></a>
+#### 8.5 What Is Published
+
+*In plain terms: anyone can follow each step afterward, and every candidate can confirm that their own number was in the draw.*
+
+The office publishes enough for anyone to confirm the result:
+
+- **Before the draw:** the method, the set of codes, the size of the groups, the list of entry numbers, and the date of the draw;
+- **After the draw:** the recordings, the code given to each entry number, the codes drawn, the pool size, and the names of those drawn; and
+- **For each candidate:** a candidate can confirm that their own entry number was given a code. The names of candidates who were not drawn are not published.
+
+Each body keeps its own competency gate and conflict screen. The office does not change the pool that the body certifies. A draw may be challenged under [§9 Records, Audit, and Challenge](#9-records-audit-and-challenge).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
@@ -433,7 +500,7 @@ The office also monitors electorate-roll integrity, voter protections, and publi
 - **The roll:** access to the roll outside an assigned task, changes to entries that rest on no fact about that sentient and no forum decision, and unexplained clusters of new entries, removals, or changes, under [§4 The Electorate Roll](#4-the-electorate-roll);
 - **Double and false votes:** the same subject voting more than once, and votes cast in the name of a sentient who did not cast them;
 - **Secrecy and free choice:** lapses in the secrecy of a vote, and reports of coercion, intimidation, or payment for votes, under [§5.1 Before and During the Vote](#51-before-and-during-the-vote); and
-- **Draws:** a random source, seed, or pool for a public draw that was altered, predicted in advance, or not published, under [§8 Public Draws](#8-public-draws).
+- **Draws:** a pool, set of codes, or seal for a public draw that was altered, a drawing method that favors some codes, contact with a drawing group before the results were sealed, and drawers who are picked more often than chance explains, under [§8 Public Draws](#8-public-draws).
 
 <a id="1123-incident-review-security-details-and-reporting"></a>
 ##### 11.2.3 Incident Review, Security Details, and Reporting
