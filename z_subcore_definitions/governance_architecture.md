@@ -214,7 +214,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An attributable act, taken or given effect under constitutional, adopted, or delegated authority, that creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state of a sentient, system, institution, or shared resource, where that effect is [Material](materiality_and_scrutiny.md#defo-s12-material) in at least one domain under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and others must follow it or may rely on it as settled until it is corrected, superseded, or overturned. Covered acts include those listed in [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope):
+    - **Covers:** An attributable act, taken or given effect under constitutional, adopted, or delegated authority, that creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state of a sentient, system, institution, or shared resource:
+      - **Effect and reliance:** the effect is [Material](materiality_and_scrutiny.md#defo-s12-material) in at least one domain under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and others must follow it or may rely on it as settled until it is corrected, superseded, or overturned. Covered acts include those listed in [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope):
       - **Decisions and records:**
         - a decision, authorization, or certification;
         - a finding;
@@ -225,7 +226,9 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
         - a disposition of a challenge.
     - **Rule:** Identify attributable acts under authority that create, change, confirm, suspend, or end the listed rights or states.
     - **Not a defense:** A proposal that binds no one does not itself constitute a materially binding act.
-  - How strong the duties on a qualifying act are still follows [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). An act is materially binding because of what it does, not what it is called or who performs it. The same test applies whether a sentient, an office, an AI system, or an automated process takes the act, and whether it is taken under ordinary or emergency procedure. An output labeled advisory, provisional, or automated is a materially binding act when it is given effect without a separate adopting act, or when others must, or in practice do, act on it as settled.
+  - How strong the duties on a qualifying act are still follows [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and an act is materially binding because of what it does, not what it is called or who performs it:
+    - The same test applies whether a sentient, an office, an AI system, or an automated process takes the act, and whether it is taken under ordinary or emergency procedure.
+    - An output labeled advisory, provisional, or automated is a materially binding act when it is given effect without a separate adopting act, or when others must, or in practice do, act on it as settled.
   - Where one process step produces several materially binding acts, each is a separate act for seat placement and [Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) purposes. Where several steps together make one act, the act is the step that fixes its effect.
   - **Out of scope:**
     - deliberation, drafts, proposals, recommendations, analyses, and advisory opinions that bind no one until separately adopted (the adopting act is the materially binding act);
@@ -291,7 +294,9 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - **Covers:** The attributable, versioned official record for a particular [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act), maintained under the authority and responsibility of the [Record Seat](governance_architecture.md#defa-s37-record-seat). It identifies and preserves the act, governing authority, required seats, determination, material handoffs and departures, clocks, challenge route and status, and the links needed to reconstruct the act under [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs).
     - **Rule:** Maintain the attributable, versioned official record under the authority of the Record Seat.
     - **Not a defense:** Raw telemetry or an unverified claim alone does not establish an Act Record.
-  - An Act Record may be embodied in one applicable process-specific official record or in an attributable, integrity-preserving linked set of official records. A System Certification Record, Standing Record, Forum Case Record, or another named process record may satisfy or extend the Act Record requirements for the act it records. No duplicative standalone artifact is required where the required elements remain identifiable, linked, versioned, preserved, and accessible through the official record path.
+  - An Act Record may be embodied in one applicable process-specific official record or in an attributable, integrity-preserving linked set of official records:
+    - A System Certification Record, Standing Record, Forum Case Record, or another named process record may satisfy or extend the Act Record requirements for the act it records.
+    - No duplicative standalone artifact is required where the required elements remain identifiable, linked, versioned, preserved, and accessible through the official record path.
   - **Out of scope:** Raw telemetry, a self-generated log, signature, checklist, model trace, attestation, clerical copy, unverified claim, or evidence bundle alone is not an Act Record. Those materials may be inputs or links. An Act Record does not become a [Standing Record](standing.md#defa312-standing-record), merits determination, certification, or forum record unless the applicable process independently makes it one.
 <a id="materially-binding-act-record-a"></a>
 - **How to measure and assess**
@@ -945,15 +950,18 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** For a particular matter, a sentient, institution, or system that has a [material stake](../core_00.000_preamble.md#material-stake) in the outcome, together with anyone, or any system, acting for it or inside its [Material Control Line](governance_architecture.md#defa-s48-material-control-line). A matter is any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge. A material stake exists where the outcome could materially change the party's rights, duties, status, standing, resources, or position, whether directly or through ownership, funding, employment, contract, or comparable [dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Depending on the matter, interested parties include:
-      - the initiator, requester, claimant, subject, or challenger;
-      - a bidder, counterparty, funder, or beneficiary; and
-      - an affected sentient whose rights or position the outcome materially changes.
+    - **Covers:** For a particular matter (any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge), a sentient, institution, or system that has a [material stake](../core_00.000_preamble.md#material-stake) in the outcome, together with anyone, or any system, acting for it or inside its [Material Control Line](governance_architecture.md#defa-s48-material-control-line):
+      - **When a material stake exists:** where the outcome could materially change the party's rights, duties, status, standing, resources, or position, whether directly or through ownership, funding, employment, contract, or comparable [dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Depending on the matter, interested parties include:
+        - the initiator, requester, claimant, subject, or challenger;
+        - a bidder, counterparty, funder, or beneficiary; and
+        - an affected sentient whose rights or position the outcome materially changes.
 
       Interested-party status is decided matter by matter. A sentient can be interested in one matter and not in another.
     - **Rule:** Identify material stake in the particular outcome, including those acting for or within the party’s Material Control Line.
     - **Not a defense:** General public interest or expertise alone does not establish a material stake.
-  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter. Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold. Those rules are stated in [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party; the stake must be material to the particular matter:
+    - Interested-party status never removes a right to participate, be heard, or contest; it governs how the party may contact the sentients deciding the matter and which seats it may hold.
+    - Those rules are stated in [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three (*Foundational Definitions*) meaning only.
   - **Depends on:**
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
@@ -1000,7 +1008,9 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An [interested party](governance_architecture.md#defa-s46-interested-party) that, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries, spends more than the major-influencer spending threshold to influence [covered bodies](governance_architecture.md#defa-s41-covered-body), or uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact. The thresholds and their defaults are in Subcore 7-I §7.1 (*Who Is a Major Influencer*); an adopter may lower them and never raise them.
+    - **Covers:** An [interested party](governance_architecture.md#defa-s46-interested-party) that, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries:
+      - spends more than the major-influencer spending threshold to influence [covered bodies](governance_architecture.md#defa-s41-covered-body), or uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact;
+      - the thresholds and their defaults are in Subcore 7-I §7.1 (*Who Is a Major Influencer*); an adopter may lower them and never raise them.
     - **Rule:** Aggregate spending by parties acting together or through intermediaries across the gift-aggregation period against the stated thresholds.
     - **Not a defense:** Unpaid advocacy for one’s own stake alone does not establish major-influencer status.
   - **Out of scope:** A sentient who speaks only for their own stake, unpaid and for no one else. A party below every threshold for a full gift-aggregation period is no longer current, though its major-influencer record is kept.

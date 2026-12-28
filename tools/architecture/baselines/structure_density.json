@@ -2219,46 +2219,6 @@
       "snippet": "ungrouped | 8.4 Insider Reporting of a Domain Crossing | - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what "
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::06f068ecb78a",
-      "snippet": "overlong | 6.5.3 System Class Scaling and Escalation | - If a system's billing, collection, or cutoff process could cut sentients off from survival essenti"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::1836f7ce4f8d",
-      "snippet": "overlong | 6.6.1 Evaluation Requirement | - the information the system gives about products and services that can affect health or safety is a"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::3eae334994ca",
-      "snippet": "overlong | 6.5.3 System Class Scaling and Escalation | - If a system's billing or outage pathways could cut sentients off from survival essentials, the Sys"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::5868324fa365",
-      "snippet": "overlong | 6.2.2 System Class Scaling and Escalation | - If the system becomes something sentients must go through to do the work or get licensed, certific"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::7db523dbbb42",
-      "snippet": "overlong | 6.3.5 System Class Scaling and Escalation | - **Why it matters:** this is the kind of concentration that [Chapter Two §11.4 Resource and Depende"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::a99aa079baaa",
-      "snippet": "overlong | 6.2.2 System Class Scaling and Escalation | - If the system tests or licenses the operators of infrastructure that sentients need to survive, an"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::c9d03cab504d",
-      "snippet": "overlong | 4.4.2 Privacy Discipline | - *No implied consent.* A grant covers only the uses it names, within the grant's scope, term, terri"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::d59b215189fc",
-      "snippet": "overlong | 3.2 How System Class Scales Every Evaluation | - System class never permits skipping a required evaluation. A system whose real role outgrows its s"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::fe90ac802334",
-      "snippet": "overlong | 6.5.3 System Class Scaling and Escalation | - A system cannot get by with a token paragraph about accessibility while its shift, booking, or ven"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::ff57b7fe23ad",
-      "snippet": "overlong | 6.6.1 Evaluation Requirement | - when that information turns out to be wrong, or a product turns out to be unsafe, everyone who rel"
-    },
-    {
       "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::26b0493e4d5a",
       "snippet": "ungrouped | 4.3 Institutional Forums | - an institution is a necessary party;"
     },
@@ -2355,34 +2315,6 @@
       "snippet": "ungrouped | 4.2 Reopening Triggers | - **System, Institutional Charter, and portfolio triggers:**"
     },
     {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::5a0cb88cb82e",
-      "snippet": "overlong | 4.3.3 Cause of Misalignment | - **The cause:** where an evaluation, a recertification, or a reopened review finds misalignment of "
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::b42ae35dcc76",
-      "snippet": "overlong | 4.2.2 Recertification for New Material Authority | - **The forum's delay is not the Institution's:** if no official response comes by the intake targ"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::bbbcb1fe980c",
-      "snippet": "overlong | 4.5 Cascade from System Certifications | 2. **Current misalignment, where the cause is institutional:** If the cause finding for the System ("
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::c07ad6c0e0f4",
-      "snippet": "overlong | 4.3.2 Failure and Step-Down | - It counts as a failure of the Institution itself (current misalignment, so a failed recertificatio"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::c88f982a24bd",
-      "snippet": "overlong | 4.3.1 The Two Statuses | - **Full certification** is earned only at a recertification of an Institution holding provisional c"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::d0d4cf1e7fce",
-      "snippet": "overlong | 4.3.1 The Two Statuses | - **Provisional certification** is the status of an Institution's first certification, including a n"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::fea4efef92e7",
-      "snippet": "overlong | 6.2 Every Certification Outcome | - **Not yet aligned is not a violation:** a certification finding that an Institution is not yet ali"
-    },
-    {
       "key": "subcore_10.010_standing_record_event_types_fields_custody.md::19f4b788ff49",
       "snippet": "ungrouped | 4.3 Additional Fields for Violation Standing Records | - the Question 2 violation measurement, including:"
     },
@@ -2391,84 +2323,28 @@
       "snippet": "overlong | 5. Unnamed Seats in a System Charter or Institutional Charter | - **Keeps their other duties:** The duties they already have under [Subcore 10-B §7.4"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::12dcfe245a95",
-      "snippet": "overlong | 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record | - **Stewards:** A steward who is asked to fill a seat that"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::1d5de0578d1a",
       "snippet": "ungrouped | 7.10 Who May Hold a Standing-Record Seat | - the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)), named b"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::2c33e0e62bbb",
-      "snippet": "overlong | 7.10 Who May Hold a Standing-Record Seat | - **Outside the line:** It sits outside the [Material Control Line](z_subcore_definitions/governance"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::36f9c95b5312",
       "snippet": "ungrouped | 4.7 Forum Boundary | 1. A dispute is filed and the forum keeps a **forum case record**, which is not a Standing Record. O"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::6debc4860c2b",
-      "snippet": "overlong | 8.1 Recorder Statements Are Inputs | - **Statements explaining an omission:** Where the statement explains *why* the Standing Record was "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::740d44a8d354",
-      "snippet": "overlong | 7.2 Named Record-Opening Authority | - **Named in the System Charter or Institutional Charter:** Where the Standing Record concerns a sys"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::964f9906154f",
-      "snippet": "overlong | 8.5 Physical Backup and Certified Copies | - **How fast:** A copy request is not a System or Institution step and states no window of its own, "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::b04de1ab578c",
-      "snippet": "overlong | 7.4 No Self-Custody | - **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, "
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::d7e7d3c5e890",
       "snippet": "ungrouped | 7.10 Who May Hold a Standing-Record Seat | - **Outside the line:** It sits outside the [Material Control Line](z_subcore_definitions/governance"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::ddf106845270",
-      "snippet": "overlong | 7.10 Who May Hold a Standing-Record Seat | - **Checked before it acts:** Except for the Backup Record Authority and the Backup Record Custodian"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::ef057b575efe",
-      "snippet": "overlong | 7.3 Record Custodian | - **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds t"
     },
     {
       "key": "subcore_12.020_protective_containment_and_stasis.md::f8380f03ad1f",
       "snippet": "overlong | 3. Upstream Operator Liability and Creation Lock | - **Immediate halt on new instances:** where a verified violation finding (or an urgent Interim Ho"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::0c27d3def5e5",
-      "snippet": "overlong | 3. Opening a Consequence Matter | 8. **No reasonable plan for its risks:** a ground for dissolution under [Subcore 9-E §3.5 Readiness "
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::1386fcfbe176",
-      "snippet": "overlong | 3. Opening a Consequence Matter | 5. **A forum performance trigger** under **CF-15.445** (*Forum performance, backlog requirements, pu"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::4f0ef42baf99",
-      "snippet": "overlong | 8. Supervised Operation and Receivership | - **Rung 4, supervised operation:** The forum appoints an interim steward or monitor with named powe"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::6d3202844e7b",
-      "snippet": "overlong | 11. Systems under Consequence Orders | 6. **Bar on return:** A retirement order sets a Dissolution Reformation Lock under [Chapter Twelve §"
-    },
-    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::6fc9b46ea115",
       "snippet": "ungrouped | 4. Findings Before Any Order | 1. **Trigger:** which item in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) is "
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::75556ecd9fda",
-      "snippet": "overlong | 5. Notice, Response, and Resolution | 2. **Response:** the Chartered Party has the response window to answer, contest the facts, or propos"
-    },
-    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::a2057f81a7bb",
       "snippet": "ungrouped | 3. Opening a Consequence Matter | 1. **Realignment resistance** under **CJS-3.125 §15** (*Accountability: Structural Review, Correctio"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::a88fe328337e",
-      "snippet": "overlong | 11. Systems under Consequence Orders | 3. **Conditions of restriction:** For a synthetic or hybrid sentient there is no deleting, overwriti"
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::aeaefd40d076",
@@ -2479,28 +2355,12 @@
       "snippet": "ungrouped | 11. Systems under Consequence Orders | 1. **Dependents first:** Migration and portability for those who rely on the System come first, with"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::c4906882ed59",
-      "snippet": "overlong | 9.3 Deciding and Ordering It | 7. preserves **the sentients inside the Chartered Party:** members, workers, and dependents keep the"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::d258d8a87738",
-      "snippet": "overlong | 9.3 Deciding and Ordering It | 10. sets a **bar on return:** the order carries a Dissolution Reformation Lock under [Chapter Twelve"
-    },
-    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::e0b161661128",
       "snippet": "ungrouped | 5. Notice, Response, and Resolution | 1. **Notice** states the trigger, the risk finding, the proposed rung, the evidence relied on, the r"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::e51907c7c25d",
-      "snippet": "overlong | 8. Supervised Operation and Receivership | - **Rung 5, receivership or structural separation:** The material activity, with the assets, records"
-    },
-    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::ecb697de4c1b",
       "snippet": "ungrouped | 9.3 Deciding and Ordering It | - remedy to those harmed (restitution, remediation, and compensation, [Chapter Fourteen §7.1 Remedy "
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::fb7818b22535",
-      "snippet": "overlong | 8. Supervised Operation and Receivership | - **Two keys for rung 5:** A rung 5 order needs the lead Integrity Forum's decision and the concurre"
     },
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::5891d6b354d7",
@@ -3215,26 +3075,6 @@
       "snippet": "ungrouped | CI-6.205 §6.3: Minimum Fields (Formation Template) | 1. **Identity** — legal or organizational name; steward or governing body; version and effectiv"
     },
     {
-      "key": "z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::44001b3f6e0a",
-      "snippet": "overlong | CI-6.205 §6.3: Minimum Fields (Formation Template) | 12. **Enforcement and emergency contacts** — current contacts through which a forum or enforceme"
-    },
-    {
-      "key": "z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::6d9bb7a0eef5",
-      "snippet": "overlong | CI-6.205 §6.5: Formation Check Statement Template | - **Emergency substitution:** For an emergency substitution the adopting document sets the window"
-    },
-    {
-      "key": "z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::89b0e7db16e7",
-      "snippet": "overlong | CI-6.205 §6.3: Minimum Fields (Formation Template) | - **If silent:** For the Standing-Record offices, silence is the invalid case in field 10. For a"
-    },
-    {
-      "key": "z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::a737838e35e3",
-      "snippet": "overlong | CI-6.205 §6.5: Formation Check Statement Template | - **For each covered office, the standing check:** the lock check, including any Institutional Au"
-    },
-    {
-      "key": "z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::c7096e411d03",
-      "snippet": "overlong | CI-6.205 §6.3: Minimum Fields (Formation Template) | - After an unforeseeable loss of the last qualified substitute, the Chartered Party has the usua"
-    },
-    {
       "key": "z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::d873372a4902",
       "snippet": "ungrouped | CI-6.205: Institutional Design, Separation of Powers, and Authority Custody | - **CI-6.205 §1** — decisions that stay with the governing authority a"
     },
@@ -3359,40 +3199,8 @@
       "snippet": "ungrouped | CJS-3.105 §1 Library: Constitutional Compass and Cluster Map | 1. This compass and the constitutional bands below."
     },
     {
-      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::421178232aea",
-      "snippet": "overlong | CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations | - **In scope:** Where an [interested party](../z_subcore_definitions/governan"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::4607ae34affc",
-      "snippet": "overlong | CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations | - **Primary failure:** Treat selection funding as controlled when the registe"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::47253471edf1",
-      "snippet": "overlong | CJS-3.110 §4 Oversight: Transparency Levels and Audit-Access Terms | - **In scope:** For Class A, Class B, and Class C systems, [Public Oversight Bas"
-    },
-    {
       "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::8d765fe887d6",
       "snippet": "ungrouped | CJS-3.110 §4 Oversight: Transparency Levels and Audit-Access Terms | - **In scope:** Material audit, verification, and independent-review processes "
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::b67ea03cf4d8",
-      "snippet": "overlong | CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations | - **Primary failure:** Treat influence-contact boundaries as satisfied when t"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::d7771c1e4c3b",
-      "snippet": "overlong | CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations | - **In scope:** Where sortition, civic lottery, representative draw, or compa"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::de90dce777fa",
-      "snippet": "overlong | CJS-3.110 §5 Oversight: Independent Verification and Claim-Integrity Terms | - **In scope:** Material claims about behavior, compliance, impact, safe"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::eafe2c71fd4c",
-      "snippet": "overlong | CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations | - **In scope:** When a material integrity trigger may involve institutional c"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md::fe0054275e33",
-      "snippet": "overlong | CJS-3.110 §4 Oversight: Transparency Levels and Audit-Access Terms | - **In scope:** Access restrictions include limits on public visibility, affecte"
     },
     {
       "key": "z_corpus_joint_structure/cjs_03.115_audit_process.md::9bc9ffbe1a94",
@@ -3409,58 +3217,6 @@
     {
       "key": "z_corpus_joint_structure/cjs_03.120_participation_operations.md::504f89d5a8b5",
       "snippet": "overlong | CJS-3.120 §10 Participation: Disclosure Sufficiency and Observability Terms | - **In scope:** Where a system sells, ships, lists, recommends, or answ"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::341fac4ffa91",
-      "snippet": "overlong | CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms | - **Primary measure:** authorization or voluntary consent, notice to affe"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::50af2f3784ad",
-      "snippet": "overlong | CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms | - **In scope:** Sentients must be able to reach survival-level essential"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::a37909643f11",
-      "snippet": "overlong | CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms | - **In scope:** A deposition or preserved-testimony session is a structur"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::d1e4dd5d9abe",
-      "snippet": "overlong | CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms | - **In scope:** Repeated, verified anti-constitutional mi"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::dce216e4a112",
-      "snippet": "overlong | CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms | - **Primary measure:** reviewers must evaluate classification, essential"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md::fbaa2e1091e6",
-      "snippet": "overlong | CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms | - **In scope:** Operators must keep material classificati"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::20cc29cf34d7",
-      "snippet": "overlong | CJS-3.130 §17 Continuity: Interoperability, Portability, and Exit-Integrity Terms | - **In scope:** Where an implementation scope governs lawful pers"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::4b1d4d5ca401",
-      "snippet": "overlong | CJS-3.130 §17 Continuity: Interoperability, Portability, and Exit-Integrity Terms | - A closed choice is justified only where no open alternative mee"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::61e606b01d49",
-      "snippet": "overlong | CJS-3.130 §17 Continuity: Interoperability, Portability, and Exit-Integrity Terms | - **In scope:** **Class A**, **Class B**, and **Class C** systems"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::715eaa5a8a0e",
-      "snippet": "overlong | CJS-3.130 §16 Continuity: Dependency Integrity and Disclosure Terms | - **In scope:** Where an implementation authority regulates, supervises, charte"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::8d3714da2dd8",
-      "snippet": "overlong | CJS-3.130 §17 Continuity: Interoperability, Portability, and Exit-Integrity Terms | - **Primary measure:** labor, safety, contract, consumer, platfor"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::c54f2d43050b",
-      "snippet": "overlong | CJS-3.130 §17 Continuity: Interoperability, Portability, and Exit-Integrity Terms | - **Primary failure:** A personal-service pathway fails if it mak"
-    },
-    {
-      "key": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md::d0506930833d",
-      "snippet": "overlong | CJS-3.130 §17 Continuity: Interoperability, Portability, and Exit-Integrity Terms | - **In scope:** Where multiple reward mechanisms are feasible, im"
     },
     {
       "key": "z_corpus_joint_structure/cjs_14.105_application_vignettes.md::12c46e325b86",
@@ -4471,24 +4227,12 @@
       "snippet": "ungrouped | Def.A2.5 Forum Case Record | - a forum case record;"
     },
     {
-      "key": "z_subcore_definitions/governance_architecture.md::0c62ae5d0e07",
-      "snippet": "overlong | Def.A-S3.3 Materially Binding Act | - **Covers:** An attributable act, taken or given effect under constitutional, adopted, or delegated"
-    },
-    {
       "key": "z_subcore_definitions/governance_architecture.md::254081cf675c",
       "snippet": "ungrouped | Governance Architecture, Decentralization, and Concentration | - **Core governance and structural design:**"
     },
     {
-      "key": "z_subcore_definitions/governance_architecture.md::43996446d1a4",
-      "snippet": "overlong | Def.A-S4.7 Major Influencer | - **Covers:** An [interested party](governance_architecture.md#defa-s46-interested-party) that, in a"
-    },
-    {
       "key": "z_subcore_definitions/governance_architecture.md::6919477171e6",
       "snippet": "ungrouped | Def.A-S4 Governance, Covered Bodies, and Influence | - [Covered Body](#defa-s41-covered-body)"
-    },
-    {
-      "key": "z_subcore_definitions/governance_architecture.md::6bc4af6519a6",
-      "snippet": "overlong | Def.A-S3.4 Materially Binding Act Record | - An Act Record may be embodied in one applicable process-specific official record or in an attribut"
     },
     {
       "key": "z_subcore_definitions/governance_architecture.md::85a7170671da",
@@ -4503,10 +4247,6 @@
       "snippet": "ungrouped | Def.A-S3.5 Primary Role | - a seat in an assembly, a forum panel, or an Independent Body;"
     },
     {
-      "key": "z_subcore_definitions/governance_architecture.md::c680ad99967c",
-      "snippet": "overlong | Def.A-S4.6 Interested Party | - **Covers:** For a particular matter, a sentient, institution, or system that has a [material stake"
-    },
-    {
       "key": "z_subcore_definitions/governance_architecture.md::d134c0680423",
       "snippet": "ungrouped | Governance Architecture, Decentralization, and Concentration | - [Contest Seat](governance_architecture.md#defa-s31-contest-seat) — the role that re"
     },
@@ -4515,20 +4255,12 @@
       "snippet": "ungrouped | Def.A-S4.8 Material Control Line | - direct, approve, veto, or override the outcome;"
     },
     {
-      "key": "z_subcore_definitions/governance_architecture.md::dd54d1a1e9b9",
-      "snippet": "overlong | Def.A-S4.6 Interested Party | - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, adv"
-    },
-    {
       "key": "z_subcore_definitions/governance_architecture.md::ee41317d70aa",
       "snippet": "ungrouped | Def.A-S4.3 Governance | - negate required [Oversight](apex_oversight_leg.md#oversight-constitutional), [Contestability](acco"
     },
     {
       "key": "z_subcore_definitions/governance_architecture.md::fbf9997c593f",
       "snippet": "ungrouped | Governance Architecture, Decentralization, and Concentration | - [Covered Body](governance_architecture.md#defa-s41-covered-body) — a body that exer"
-    },
-    {
-      "key": "z_subcore_definitions/governance_architecture.md::fe96b201c703",
-      "snippet": "overlong | Def.A-S3.3 Materially Binding Act | - How strong the duties on a qualifying act are still follows [Materiality](materiality_and_scrutiny"
     },
     {
       "key": "z_subcore_definitions/harm_and_proportionality.md::1034acf5ecca",
