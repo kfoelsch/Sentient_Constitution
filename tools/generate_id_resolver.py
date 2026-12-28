@@ -6,6 +6,8 @@ Derived process support. Locators point; they do not restate duties.
 
 from __future__ import annotations
 
+from corpus_paths import DEFINITIONS_DIR
+
 import argparse
 import json
 import re
@@ -154,7 +156,7 @@ def scan_section_ids(root: Path) -> dict[str, dict[str, Any]]:
                 section_id = match.group(1)
                 if section_id.startswith("Def."):
                     # The worked examples repeat headings from their canonical sources.
-                    if not rel.startswith("definitions/"):
+                    if not rel.startswith(f"{DEFINITIONS_DIR}/"):
                         pending = []
                         continue
                     if section_id in found:

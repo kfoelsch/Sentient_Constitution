@@ -6,6 +6,8 @@ enforce all registry, file, and home invariants, including historical findings.
 """
 from __future__ import annotations
 
+from corpus_paths import DEFINITIONS_DIR
+
 
 
 from corpus_paths import numbered_subcore_paths, DEFINITIONS_DIR, FORUM_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, SYSTEMS_DIR
@@ -116,7 +118,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
                 continue
             if apex:
                 if (row["core_home"] != "03" or apex_homes.get(apex) != destination
-                        or not destination.startswith("definitions/apex_")):
+                        or not destination.startswith(f"{DEFINITIONS_DIR}/apex_")):
                     problems.append(f"{machine_id}: invalid apex home for {apex}")
                 registered.add(destination)
             elif not Path(destination).name.startswith(f"subcore_{number[:2]}.{number[2:]}_"):

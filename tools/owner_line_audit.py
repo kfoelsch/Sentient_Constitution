@@ -61,6 +61,8 @@ Two implementation files state their role another way and are listed in
 
 from __future__ import annotations
 
+from corpus_paths import JOINT_STRUCTURE_DIR, FORUM_DIR
+
 from corpus_paths import (DEFINITIONS_DIR, FORUM_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, SYSTEMS_DIR, is_numbered_subcore, numbered_subcore_paths)
 
 import argparse
@@ -94,11 +96,11 @@ LAYERS = {
 
 # path -> (regex a visible line must match, why the standard sentence is not used)
 IMPL_EXEMPT = {
-    "corpus_joint_structure/cjs_reader_guide.md": (
+    f"{JOINT_STRUCTURE_DIR}/cjs_reader_guide.md": (
         r"reader guidance only",
         "reader guide: says it adds no duty",
     ),
-    "corpus_forum/cf_15.475_sentience_status_record.md": (
+    f"{FORUM_DIR}/cf_15.475_sentience_status_record.md": (
         r"^This file is the designated implementation text for ",
         "Chapter Three's definition names it the designated implementation text",
     ),

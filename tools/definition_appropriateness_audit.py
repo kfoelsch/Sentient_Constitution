@@ -19,6 +19,8 @@ Usage:
 
 from __future__ import annotations
 
+from corpus_paths import JOINT_STRUCTURE_DIR
+
 import argparse
 import csv
 import hashlib
@@ -297,7 +299,7 @@ def run_cjs_placement(root: Path, findings: list[Finding]) -> int:
             line=line,
             message=message,
             severity="error",
-            expected_layer="corpus_joint_structure/cjs_03*.md",
+            expected_layer=f"{JOINT_STRUCTURE_DIR}/cjs_03*.md",
             action="relocate to CJS operational cluster",
         )
     return len(hits)
@@ -515,7 +517,7 @@ def run_impl_relocation(root: Path, findings: list[Finding]) -> int:
         if score < RELOCATION_MIN_SCORE:
             continue
         escalate = _escalate_to_ch5(operative_body)
-        expected = "core_05 band file" if escalate else "corpus_joint_structure/cjs_03*.md"
+        expected = "core_05 band file" if escalate else f"{JOINT_STRUCTURE_DIR}/cjs_03*.md"
         action = "escalate-to-Ch5" if escalate else "split-or-pointer-to-CJS"
         count += 1
         _add_finding(

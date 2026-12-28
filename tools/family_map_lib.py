@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import SYSTEMS_DIR, JOINT_STRUCTURE_DIR
+
 import json
 import re
 from pathlib import Path
@@ -11,8 +13,8 @@ FAMILY_MAP_REL = Path("tools/architecture/family_map.json")
 SECTION_ID_RE = re.compile(r"^(CJS|CS|CI|CF)-(\d+)(?:\.(\d+))?(?:\.(\d+))?", re.I)
 
 CS_PART_DEFAULTS = {
-    "CS-4.305": "corpus_systems/cs_04.305_information_types_and_handling.md",
-    "CS-8.305": "corpus_systems/cs_08.305_system_classification_machinery.md",
+    "CS-4.305": f"{SYSTEMS_DIR}/cs_04.305_information_types_and_handling.md",
+    "CS-8.305": f"{SYSTEMS_DIR}/cs_08.305_system_classification_machinery.md",
 }
 
 
@@ -42,11 +44,11 @@ def family_files(data: dict[str, Any]) -> dict[str, str]:
             mapping[token.group(0)] = file_rel
     mapping.setdefault(
         "CJS-0.105",
-        "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md",
+        f"{JOINT_STRUCTURE_DIR}/cjs_00.105_registry_and_reading_rules.md",
     )
     mapping.setdefault(
         "CJS-0.105 §1",
-        "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md",
+        f"{JOINT_STRUCTURE_DIR}/cjs_00.105_registry_and_reading_rules.md",
     )
     return mapping
 

@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, FORUM_DIR
+
 import argparse
 import datetime as dt
 import os
@@ -348,9 +350,9 @@ _CONSTITUTIONAL_GOVERNANCE_SAFEGUARDS = re.compile(
     re.IGNORECASE,
 )
 _IMPLEMENTATION_CORPUS_PREFIXES = (
-    "corpus_institutions/",
-    "corpus_joint_structure/",
-    "corpus_forum/",
+    f"{INSTITUTIONS_DIR}/",
+    f"{JOINT_STRUCTURE_DIR}/",
+    f"{FORUM_DIR}/",
 )
 
 _MALFORMED_CONSTITUTIONAL: list[tuple[str, re.Pattern[str]]] = [

@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import JOINT_STRUCTURE_DIR
+
 import argparse
 import json
 import os
@@ -136,7 +138,7 @@ def full_topic_router_payload(root: Path) -> dict:
     return {
         "status": "process_support_not_binding",
         "cannot_narrow_core": True,
-        "source": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md",
+        "source": f"{JOINT_STRUCTURE_DIR}/cjs_00.105_registry_and_reading_rules.md",
         "description": "Full CJS-0.105 §1 topic router with resolved owner and read-with files. Authoritative row table remains CJS-0.105 §1.",
         "rows": rows,
     }
@@ -244,7 +246,7 @@ def render_markdown(root: Path) -> str:
             "|-----------|-------|---------------|",
         ]
     )
-    src_dir = root / "corpus_joint_structure"
+    src_dir = root / JOINT_STRUCTURE_DIR
     out_dir = root / "doc_architecture" / "generated"
     for row in router:
         topic = rebase_relative_links(row["topic"], src_dir, out_dir)
