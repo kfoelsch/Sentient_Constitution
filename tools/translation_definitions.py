@@ -7,6 +7,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+from corpus_paths import DEFINITIONS_DIR
 
 DRAFTS = Path("project/translation_drafts")
 HERE = DRAFTS / "definitions"
@@ -77,7 +78,7 @@ def main():
     args = parser.parse_args()
     sources = {}
     aliases = defaultdict(set)
-    for path in sorted(Path("definitions").glob("*.md")):
+    for path in sorted(Path(DEFINITIONS_DIR).glob("*.md")):
         for key, body, line in entries(path):
             if key in sources:
                 raise ValueError(f"Duplicate English ID {key}")

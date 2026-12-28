@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2809:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2809_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2809_ARCHIVED_2026-12-27.md) (base commit `d5dbf1ec4d`). Entries retain their original wording.
-
-**Two thousand eight hundred and tenth move (Tier 3 section_split: clear all 12 Chapter Twelve entries — 100% of Chapter Twelve now at 0, 52 → 40, custodian, asked in session, 2026-12-27, layout only).** Split all 12 `SECTION-SPLIT-01` entries across Chapter Twelve into numbered subsections with lead-in prose (`subcore_12.010_special_locks.md` §3.1 → §§3.1.1–3.1.3, §3.2 → §§3.2.1–3.2.3, §3.3 → §§3.3.1–3.3.4, §3.4 → §§3.4.1–3.4.3, §3.5 → §§3.5.1–3.5.3, §3.6 → §§3.6.1–3.6.4, §3.7 → §§3.7.1–3.7.3, §3.8 → §§3.8.1–3.8.3, §3.9 → §§3.9.1–3.9.4, §3.10 → §§3.10.1–3.10.3; and `subcore_12.030_consequence_orders_dissolution.md` §7 → §§7.1–7.3, §12 → §§12.1–12.3), bringing **100% of Chapters One through Twelve** to **0** in `SECTION-SPLIT-01`. Also broke overlong bullets and grouped lists across those sections, shrinking `tools/architecture/baselines/structure_density.json` by 13 (1593 → 1580), shrank `tools/architecture/baselines/section_split.json` (52 → 40), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
+**Historical moves 2626–2810:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2810_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2810_ARCHIVED_2026-12-27.md) (base commit `19603e2795`). Entries retain their original wording.
 
 **Two thousand eight hundred and eleventh move (Draft Subcore 8-A classification subsections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.5.2 and 8.1.1–8.1.3 across 19 languages. Checked the historical signed text and current introductory framing after the section splits. Retained earlier parent drafts with their original pins and updated the tracker. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and fifty-eighth move (Prepare router index output and reference audit paths, custodian, asked in session, 2026-12-28).** Updated the router audit and generated-index descriptions to use the shared joint-structure folder name, and the corpus-reference audit to use the shared implementation folder names. Their output is unchanged on the present layout. The folder migration and its translation update remain outstanding.
 
 **Two thousand eight hundred and fifty-ninth move (Keep office translations visible after the planned folder move, custodian, asked in session, 2026-12-28).** Updated the translation status report to discover numbered subcore files through the shared path helper and identify them by repository-relative path. Added a test for an office in a separate folder. The current report is unchanged; no folder or translation moved.
+
+**Two thousand eight hundred and sixtieth move (Keep definition translation inventory pointed at the shared source folder, custodian, asked in session, 2026-12-28).** Updated the definition translation inventory to use the shared English definitions folder name. Translation files and their own definitions folders are unchanged. The folder migration remains in progress.
 
 **Next file:** [README.md](README.md)
