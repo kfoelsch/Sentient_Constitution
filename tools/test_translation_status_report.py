@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest import mock
 
 from translation_remap import sections
 from translation_status_report import collect, render_markdown, render_text
@@ -89,6 +90,14 @@ class TranslationStatusTests(unittest.TestCase):
         record["draft"] = "absent.md"
         self.save()
         self.assertEqual(self.report()["rows"][0]["counts"]["invalid"], 1)
+
+    def test_office_in_subfolder_remains_visible(self):
+        office = self.root / "offices/subcore_07.010_example.md"
+        office.parent.mkdir()
+        office.write_text('# Office\nText.\n')
+        with mock.patch('corpus_paths.OFFICES_DIR', 'offices'):
+            rows = self.report()['rows']
+        self.assertIn('offices/subcore_07.010_example.md', [row['source'] for row in rows])
 
 
 if __name__ == "__main__":

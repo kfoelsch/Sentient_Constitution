@@ -12,6 +12,7 @@ import re
 import sys
 
 from translation_remap import sections
+from corpus_paths import numbered_subcore_paths
 
 ROOT = Path(__file__).resolve().parents[1]
 DRAFTS = Path("project/translation_drafts")
@@ -48,15 +49,16 @@ def collect(root, locales=LOCALES):
             cache[path] = hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
         return cache[path]
 
-    for path in sorted(root.iterdir()):
+    for path in sorted([*root.glob("core_*.md"), *numbered_subcore_paths(root)]):
         match = SOURCE_NAME.fullmatch(path.name)
         if not match or not path.is_file():
             continue
-        heads = sections(path.name, path.read_text(encoding="utf-8"))
+        source_path = path.relative_to(root).as_posix()
+        heads = sections(source_path, path.read_text(encoding="utf-8"))
         anchors = defaultdict(list)
         for index, head in enumerate(heads):
             anchors[head.anchor.lstrip("#")].append(index)
-        sources[path.name] = {
+        sources[source_path] = {
             "chapter": int(match[2]), "kind": match[1], "heads": heads,
             "anchors": anchors, "records": defaultdict(list),
             "coverage": set(), "pin_changed": False, "unmatched": 0,
