@@ -251,7 +251,9 @@ Apply the special lock whose trigger is met. Unlike discretionary general locks 
   - It closes the attestation and verifying pathways only.
   - It restricts no testimony.
   - It attaches to a verified violation finding and never to a statement that is only doubted or contradicted.
-- **Anti-Constitutional Trust Lock:** the trigger is a final [Chapter Fourteen Anti-Constitutional Misconduct](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation.
+- **Anti-Constitutional Trust Lock:** the trigger is either of the following:
+  - a final [Chapter Fourteen Anti-Constitutional Misconduct](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation; or
+  - a verified violation finding of knowingly tampering with a public draw, at any slot, under [Subcore 14-A §5.3 Tampering with a Public Draw](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw).
   - It closes influence over Class A, B, and C systems, Constitutional Forums, alignment certification, critical-system stewardship, and accountability pathways until strict independent restoration is verified.
 - **Dissolution Reformation Lock:** the trigger is a final dissolution order that ends a Chartered Party (or a Class P Operating Party that held no System Charter or Institutional Charter).
   - It attaches to the dissolved Chartered Party and its successor entities and never to a sentient by reason of belonging to it.
@@ -956,11 +958,10 @@ These ten are the only special locks. The following fact families do not create 
 - Rights-Floor waiver or unconstitutional contract devices;
 - contest-pathway or info-sphere flooding;
 - infrastructure denial or dependency cutoff;
-- tampering with a public draw;
 - obstruction of accountability, apart from the forum-integrity and required-recusal trigger in [§4.5.1 Forum-Service Standing Lock](#451-forum-service-standing-lock); and
 - verified cruelty character, apart from the trigger in [§4.5.7 Care and Stewardship Lock](#457-care-and-stewardship-lock).
 
-For each of them, ordinary gated-pathway locks under [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks) proceed from the fixed violation record at any slot, whether or not an ACMD later attaches. Chapter Fourteen separately decides the ACMD criteria for these, for example under [Subcore 14-A — §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms), [Subcore 14-A — §4.2 Flooding the Zone and Contest-Pathway Denial](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial), [Subcore 14-A — §4.3 Info-Sphere Zone Flooding](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding), [Subcore 14-A — §7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct), and [Subcore 14-A — §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction). Only a final ACMD triggers the [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock). Verified obstruction *conduct* is different from [Capture of Resolution Pathways](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) as a structural condition.
+For each of them, ordinary gated-pathway locks under [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks) proceed from the fixed violation record at any slot, whether or not an ACMD later attaches. Chapter Fourteen separately decides the ACMD criteria for these, for example under [Subcore 14-A — §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms), [Subcore 14-A — §4.2 Flooding the Zone and Contest-Pathway Denial](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial), [Subcore 14-A — §4.3 Info-Sphere Zone Flooding](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding), [Subcore 14-A — §7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct](subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct), and [Subcore 14-A — §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction). None of them triggers the [§4.5.5 Anti-Constitutional Trust Lock](#455-anti-constitutional-trust-lock) without a final ACMD. Verified obstruction *conduct* is different from [Capture of Resolution Pathways](z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) as a structural condition.
 
 This subsection has ten locks:
 
@@ -1029,12 +1030,12 @@ The full terms are in [Subcore 12-A — §3.4 Perjury Standing Lock](subcore_12.
 <a id="455-anti-constitutional-trust-lock"></a>
 ##### 4.5.5 Anti-Constitutional Trust Lock
 
-*In plain terms: after a final anti-constitutional misconduct designation, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
+*In plain terms: after a final anti-constitutional misconduct designation, or a verified violation finding that a sentient knowingly tampered with a public draw, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
 
 The full terms are in [Subcore 12-A — §3.5 Anti-Constitutional Trust Lock](subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock). Its guarantees are:
 
-- **Trigger:** only a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation.
-- **What it closes:** direct or indirect influence over Class A, B, and C systems, Constitutional Forums, alignment certification, critical-system stewardship, and the audit, evidence, safety, enforcement, restitution, and protected-reporting pathways, and authority affecting those functions, with look-through to shells, nominees, and other means of functional control.
+- **Trigger:** only a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation, or a verified violation finding of knowingly tampering with a public draw, at any slot and without waiting for an ACMD.
+- **What it closes:** direct or indirect influence over Class A, B, and C systems, Constitutional Forums, public draws and the seats they fill, alignment certification, critical-system stewardship, and the audit, evidence, safety, enforcement, restitution, and protected-reporting pathways, and authority affecting those functions, with look-through to shells, nominees, and other means of functional control.
 - **What it leaves open:** the protections of [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict) in full; it never cuts off the challenge, review, appeal, and remedy pathways the Rights-Floor minimums require.
 - **Restoration is exceptional:** it requires verified restitution, structural correction, disclosure, anti-recurrence safeguards, monitoring, and a published finding of independent review. After a Grave or Catastrophic designation, covered-system and forum influence stays barred unless an independent reviewer publishes specific findings that reinstatement is necessary, proportionate, non-capturing, and safer than continued exclusion.
 

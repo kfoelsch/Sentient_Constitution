@@ -4170,7 +4170,7 @@ a sentient who knowingly lied on a material point under oath or attestation can 
 
 ###### 4.5.5 Anti-Constitutional Trust Lock
 
-after a final anti-constitutional misconduct designation, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.
+after a final anti-constitutional misconduct designation, or a verified violation finding that a sentient knowingly tampered with a public draw, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.
 
 [Source](../../core_12.000_violation_consequences.md#455-anti-constitutional-trust-lock)
 

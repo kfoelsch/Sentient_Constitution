@@ -440,7 +440,7 @@ Each step below states what the chapter owns and what it produces, filling in th
 **[Chapter Fourteen — Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)**
 
 - **What it owns:** Handles only the most serious verified violations — conduct that may have captured or hollowed out constitutional duties at scale. When Chapter Ten (*Standing Assessment*) has already measured a highest-impact violation finding, and anti-constitutional misconduct is materially alleged, this chapter runs designation review as a gateway track in parallel with ordinary Chapter Ten (*Standing Assessment*) standing effects.
-- **What it produces:** A final ACMD — or rejection — for that existing highest-impact finding, but only after the required criteria and due-process safeguards are met. Chapter Ten (*Standing Assessment*) still measures how serious the harm was. Only a final ACMD triggers the Chapter Ten **Anti-Constitutional Trust Lock**.
+- **What it produces:** A final ACMD — or rejection — for that existing highest-impact finding, but only after the required criteria and due-process safeguards are met. Chapter Ten (*Standing Assessment*) still measures how serious the harm was. A final ACMD triggers the **Anti-Constitutional Trust Lock**. The only other trigger is a verified violation finding of knowingly tampering with a public draw.
 
 **[Chapter Fifteen — Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)**
 

@@ -387,13 +387,16 @@ Lifting the lock requires correction, corroboration, and an independent restorat
 
 #### 3.5 Anti-Constitutional Trust Lock
 
-*In plain terms: after a final anti-constitutional misconduct designation, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
+*In plain terms: after a final anti-constitutional misconduct designation, or a verified violation finding that a sentient knowingly tampered with a public draw, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
 
 <a id="351-trigger-and-what-the-lock-closes"></a>
 
 ##### 3.5.1 Trigger and What the Lock Closes
 
-This lock is triggered by a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation for the responsible sentient, group, institution, successor entity, controlled entity, or materially coordinated proxy.
+This lock is triggered by either of the following, for the responsible sentient, group, institution, successor entity, controlled entity, or materially coordinated proxy:
+
+- **Final ACMD:** a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation; or
+- **Tampering with a public draw:** a verified violation finding of knowing conduct covered by [Subcore 14-A §5.3 Tampering with a Public Draw](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw), at any slot. An attempt that failed counts. The lock attaches without waiting for an ACMD, and whether or not one follows. This trigger is not itself an ACMD and brings no other consequence of one.
 
 It closes influence over covered systems, forums, and oversight pathways, including look-through control:
 
@@ -405,6 +408,7 @@ It closes influence over covered systems, forums, and oversight pathways, includ
     - Critical-system stewardship.
   - **Oversight and control roles:**
     - Audit, evidence, safety, access-continuity, investigation, enforcement, restitution, and protected-reporting pathways.
+    - Public draws, meaning any part in running, watching, or certifying one, and every seat filled by one.
     - Appointment, budget, ownership, voting, procurement, standards, ranking, access-allocation, model-governance, or policy authority affecting those functions.
   - **Look-through and protections:**
     - Look-through coverage also reaches:
@@ -420,7 +424,7 @@ It closes influence over covered systems, forums, and oversight pathways, includ
 
 The lock prevents renewed anti-constitutional influence and protects covered systems and accountability pathways:
 
-- **Risk:** renewed anti-constitutional influence, capture, or proxy control while ACMD consequences remain unresolved.
+- **Risk:** renewed anti-constitutional influence, capture, or proxy control while the consequences of the ACMD or of the tampering remain unresolved.
 - **Protected subjects or interests:** constitutional order, covered systems, the sentients who depend on those systems, forums, accountability pathways, and parties who would be exposed to renewed influence.
 
 <a id="353-correction-and-review"></a>

@@ -37,7 +37,7 @@
 >
 > Read **section 1** for what this chapter is for, then **sections 3 to 6** in order. **Section 4** (Decision Sequence) gives the order of work, including the **section 7** safeguards that come before any ACMD is final and the **sections 7.1 to 7.3** additions that follow it. Use **Subcore 14-A section 3** only to route named patterns into the same framework; named patterns are applications of that sequence, not separate shortcuts.
 >
-> **After final ACMD:** apply **sections 7.1 to 7.3**, then hand the ACMD to Chapter Ten (*Standing Assessment*) for standing-lock and final-standing-effect rules, including the **Anti-Constitutional Trust Lock** only on a **final** ACMD.
+> **After final ACMD:** apply **sections 7.1 to 7.3**, then hand the ACMD to Chapter Ten (*Standing Assessment*) for standing-lock and final-standing-effect rules, including the **Anti-Constitutional Trust Lock**, which an ACMD triggers only once it is **final**.
 >
 > Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together).
 

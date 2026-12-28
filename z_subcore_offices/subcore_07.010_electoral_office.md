@@ -470,8 +470,10 @@ These rules cover the bodies and groups that take part, and a draw that goes wro
 Knowingly tampering with a public draw, or trying to, is anti-constitutional misconduct under [Subcore 14-A §5.3 Tampering with a Public Draw](../subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw), whoever does it and whether or not it changed who was drawn:
 
 - **Sent to a forum:** the office, an observer, or anyone on the on-site team who finds signs of tampering reports them at once to an Integrity Forum, or to an independent backup forum where the draw was for an Integrity Forum's own seat. The tools, seals, and recordings are kept as evidence;
-- **The lock that follows:** a final designation under [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) brings the mandatory [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](../subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock). It never lifts on time alone, and restoration is exceptional;
-- **Lesser cases:** where no final anti-constitutional misconduct designation follows, a verified violation still carries ordinary locks under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks), which may close every role in a public draw and every seat filled by one; and
+- **The lock that follows:** a verified violation finding of knowing tampering brings the mandatory [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](../subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock), however small the seat:
+  - **What it closes:** among other things, every part in a public draw and every seat filled by one; and
+  - **How it ends:** never on time alone. Restoration is exceptional, and needs a published finding of independent review;
+- **For the most severe cases:** [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) also decides whether a final anti-constitutional misconduct designation attaches, with its further consequences; and
 - **Honest mistakes:** a dropped token, a misread code, or another honest mistake may void the draw, but it is not tampering.
 
 <a id="89-what-is-published"></a>

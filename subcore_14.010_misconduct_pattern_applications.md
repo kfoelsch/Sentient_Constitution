@@ -993,8 +993,10 @@ Evaluators assess this pattern as follows:
 - **Force and nullification:**
   - **Criterion 5** (*Insurrection or material forcible subversion*) — where unlawful force or coercion is used on the draw to take over constitutional authority.
   - **Criterion 6** (*Operative nullification*) — only where **Chapter Fourteen section 5** and **Chapter Fourteen section 7** substantiation shows that selection by lot became unusable in practice.
-- **Measured on what was at stake:** only Subcore 10-D sets the Violation Axis slot. The Standing Record it works from states which seat, and which body's power over sentients, the tampering put at risk.
-- **Not enough alone:** a broken rule of the draw, without knowledge or intent, is not sufficient for final ACMD.
+- **Slot, lock, and limits:**
+  - **Measured on what was at stake:** only Subcore 10-D sets the Violation Axis slot. The Standing Record it works from states which seat, and which body's power over sentients, the tampering put at risk.
+  - **Trust Lock at any slot:** a verified violation finding of this conduct brings the [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock) whether or not a final ACMD follows. The ACMD itself still needs slot 7, 8, or 9.
+  - **Not enough alone:** a broken rule of the draw, without knowledge or intent, is not sufficient for final ACMD.
 
 ### 6. Shielding Misconduct and Failing to Enforce
 <details>
@@ -1893,7 +1895,7 @@ A case does not have to fit one of the named modes above to count. If the verifi
 Two other chapters keep their own jobs:
 
 - Only Subcore 10-D sets the Violation Axis slot (see [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)).
-- Only Chapter Twelve (*Violation Consequences*) attaches the ordinary gated pathway locks and, after a final ACMD, the Anti-Constitutional Trust Lock.
+- Only Chapter Twelve (*Violation Consequences*) attaches the ordinary gated pathway locks and, after a final ACMD or a verified violation finding of tampering with a public draw, the Anti-Constitutional Trust Lock.
 
 This section does **not**:
 

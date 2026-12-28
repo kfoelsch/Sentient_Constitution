@@ -547,7 +547,7 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Twelve §4.5 Anti-Constitutional Trust Lock](../core_12.000_violation_consequences.md#45-special-locks); and
   - [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*designation only*).
 - **Related vignette:** [CJS-14.105 §3 Misaligned Business / Exit Lock-in and Externalized Harm (Tier B)](#cjs-14105-3-misaligned-business--exit-lock-in-and-externalized-harm-tier-b) shows in step 7 a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation added without assigning or moving the slot.
-- **Rules applied:** Ordinary Chapter Twelve (*Violation Consequences*) remedy, correction, and protective locks proceed from the fixed violation record. Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) separately decides the ACMD. Only a final ACMD triggers the Anti-Constitutional Trust Lock.
+- **Rules applied:** Ordinary Chapter Twelve (*Violation Consequences*) remedy, correction, and protective locks proceed from the fixed violation record. Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) separately decides the ACMD. On these facts, only a final ACMD triggers the Anti-Constitutional Trust Lock.
 
 ### 10.7 Rights-Floor Waiver or Unconstitutional Contract Devices
 
@@ -562,7 +562,7 @@ This situation is identified by the example below and governed by the sections l
 - **Rules applied:**
   - This example does not create a special lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
   - Term nullity and ACMD criteria remain in [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](../subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms).
-  - Subcore 10-F attaches ordinary gated pathway locks from the verified Standing Record; only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation).
+  - Subcore 10-F attaches ordinary gated pathway locks from the verified Standing Record; on these facts, only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation).
 
 ### 10.8 Contest-Pathway or Info-Sphere Flooding
 
@@ -615,7 +615,7 @@ This situation is identified by the example below and governed by the sections l
   - [§10.6](#106-anti-constitutional-misconduct-allegation) (*Chapter Fourteen (Anti-Constitutional Misconduct Designation) gateway when slot 7–9 and anti-constitutional misconduct is materially alleged*).
 - **Related vignette:** [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) shows Capture of Resolution Pathways as a structural condition, in contrast to obstruction conduct.
 - **Rules applied:** This example does not create an Obstruction Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type; ordinary gated pathway locks proceed from the fixed record at any slot:
-  - Criteria routing for the ACMD remains in [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation).
+  - Criteria routing for the ACMD remains in [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); on these facts, only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation).
   - Distinguish verified obstruction *conduct* from [Capture of Resolution Pathways](../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) as a structural condition.
 
 ### 10.12 Verified Cruelty Character
