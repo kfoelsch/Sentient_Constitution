@@ -1759,9 +1759,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2839:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2839_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2839_ARCHIVED_2026-12-28.md) (base commit `8cf57450`). Entries retain their original wording.
-
-**Two thousand eight hundred and fortieth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I45, Def.C-S10, Def.C-S10.3, Def.P-S3 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
+**Historical moves 2813–2840:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2840_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2840_ARCHIVED_2026-12-28.md) (base commit `8dd7122e`). Entries retain their original wording.
 
 **Two thousand eight hundred and forty-first move (Extend signed-baseline definition and preamble drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.P-S3.1, Def.P-S3.2, Def.C-S10.4 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Reused Preamble §2 drafts after confirming the unchanged signed heading. Published translations remain unchanged. Committed.
 
@@ -1875,5 +1873,7 @@ This replaces the three observer sets of move 2887. It also ends the part that E
 **Two thousand eight hundred and eighty-ninth move (Secure the recording equipment for public draws, and pick the first crew, custodian decision, asked in the project thread, 2026-12-28).** [Subcore 7-A](z_subcore_offices/subcore_07.010_electoral_office.md) §8.6 is split into three subsections, and §8.6.2 now requires three independent recorders in each room for each draw, with no wireless parts. They are kept sealed and logged between draws. The recordings are sealed with the results and held in three places until they are released and compared. Under §8.7, a draw is void where all three recorders in a room fail, so one broken device does not force a new draw. An altered recording is tampering, which already voids a draw once verified.
 
 §8.3 also closes a gap: the very first sitting had no earlier draw to pick its crew. A one-time draw run by the Public Audit Office now picks it, with an independent auditor as the other side.
+
+**Two thousand eight hundred and ninetieth move (Draw from other localities and regions when qualified candidates are scarce, custodian decision, asked in the project thread, 2026-12-28).** In [core_07.000_independent_bodies.md](core_07.000_independent_bodies.md) the thin-pool rules and *Other methods* move out of §4.2 into a new §4.3 *When Candidates Are Scarce*, and *Once Drawn* becomes §4.4. The new section opens the pool for any seat that is not an assembly seat to other localities in the same region, and then to other regions, when a wider call has not filled it. A candidate from elsewhere joins only after agreeing to take on the duties of the seat and to relocate if its work requires it. They meet the same competency gate, oath, and conflict screen as local candidates. *Other methods* may now rely on a small pool only where it is still too small after this step.
 
 **Next file:** [README.md](README.md)

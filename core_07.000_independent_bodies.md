@@ -265,7 +265,7 @@ A merged or shared body keeps its seats apart and its members drawn by lot:
 
 - **Verify-or-authorize seat:** the verify-or-authorize seat for the body's binding acts stays outside the body;
 - **Decision-makers:** its decision-makers stay separate from the bodies it serves, funds, checks, or measures, and from any Independent Body that funds, checks, or measures it; and
-- **Sortition:** [§4 Appointment by Sortition](#4-appointment-by-sortition) applies. Where the adopter's own pool is too thin, it draws from a pool shared with other adopters, or opens its pool to candidates from outside who pass the same competency gate, before it may use *Other methods* under [§4 Appointment by Sortition](#4-appointment-by-sortition).
+- **Sortition:** [§4 Appointment by Sortition](#4-appointment-by-sortition) applies. Where the adopter's own pool is too thin, it draws from a pool shared with other adopters, or opens its pool to candidates from outside who pass the same competency gate, before it may use *Other methods* under [§4.3 When Candidates Are Scarce](#43-when-candidates-are-scarce).
 
 <a id="383-protections-in-full"></a>
 ##### 3.8.3 Protections in Full
@@ -322,7 +322,7 @@ Every candidate enters the sortition pool through an open, published competency 
 <a id="42-running-the-draw"></a>
 #### 4.2 Running the Draw
 
-The draw is a three-round blind draw under published rules, with safeguards for stratification, thin pools, and rare fallback methods:
+The draw is a three-round blind draw under published rules, with a safeguard for stratification:
 
 - **The draw:** a three-round blind draw, set out in full in [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws):
   - **How it works:** three draws, one after the other, use the same method. One side gives each entrant a code by chance, while the other side draws the winning codes by chance from an identical set. The two sides have no contact with each other or with anyone outside until both results are sealed, and the results are opened together:
@@ -336,16 +336,29 @@ The draw is a three-round blind draw under published rules, with safeguards for 
     - **Published first:** the method, and a list of the candidates by number and not by name, are published before the draw;
     - **Watched and recorded:** each draw also picks, by lot from one pool, the crew of drawers and observers for the next draw. The observers watch both sides, and the recordings are released once both results are opened; and
     - **Result published:** the codes given, the codes drawn, the pool size, and the names of those drawn are published together, so that anyone can confirm the result.
-- **Balance:** the draw may be stratified so that the body reflects the fields or places it serves, but only by criteria published before the pool opens;
-- **Thin pool:** where fewer candidates pass than a published minimum (by default, three for each open seat):
-  - **Wider call:** the body widens and reopens the call, including to the reserve corps of the [Subcore 7-M Public Backup Office](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
-  - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Subcore 7-M §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.130_public_backup_office.md#54-thin-candidate-pools);
-  - **No shortcut:** the body may not lower the competency gate or appoint someone directly; and
-  - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution).
-- **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool too small to draw from, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
+- **Balance:** the draw may be stratified so that the body reflects the fields or places it serves, but only by criteria published before the pool opens.
 
-<a id="43-once-drawn"></a>
-#### 4.3 Once Drawn
+<a id="43-when-candidates-are-scarce"></a>
+#### 4.3 When Candidates Are Scarce
+
+*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that.*
+
+A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). These rules then apply:
+
+- **Finding more candidates:**
+  - **Wider call:** the body widens and reopens the call, including to the reserve corps of the [Subcore 7-M Public Backup Office](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
+  - **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
+    - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
+    - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool; and
+    - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
+  - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Subcore 7-M §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.130_public_backup_office.md#54-thin-candidate-pools);
+- **While the pool is thin:**
+  - **No shortcut:** the body may not lower the competency gate or appoint someone directly; and
+  - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution); and
+- **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool still too small after candidates from farther away have joined it, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
+
+<a id="44-once-drawn"></a>
+#### 4.4 Once Drawn
 
 Drawn members serve fixed, non-renewable terms without external veto:
 
