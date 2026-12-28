@@ -379,6 +379,8 @@ The offices in this category are:
 <a id="838-security"></a>
 ##### 8.3.8 Security
 
+All three report to the national assembly, never to the executive, in the same way as the Defense Office, under [Subcore 18-F §5.4 One Reporting Line for the Security Offices](subcore_18.060_exceptional_powers_oversight.md#54-one-reporting-line-for-the-security-offices).
+
 The offices in this category are:
 
 - **Defense Readiness Office** ([Defense Readiness Office](z_subcore_offices/subcore_07.security_defense_readiness.md#defense-readiness-office)): checks and publishes whether the defense forces are ready, whether defense spending keeps to plan, and whether major purchases match the assessed threat. *Works with:* External Intelligence, Audit, Contracting, Root-Cause Evaluation, and the Defense Office it checks.

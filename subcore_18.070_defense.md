@@ -134,7 +134,7 @@ Command is set under the three subsections below.
 One civilian office commands, and it stands outside the executive:
 
 - **Civilian command:** the Defense Office commands the forces. It is led by one civilian, the **Defense Commissioner**, who is the commanding authority under [Subcore 18-F §4.1 A Named, Accountable Authority](subcore_18.060_exceptional_powers_oversight.md#41-a-named-accountable-authority);
-- **Answers to the assembly:** the Defense Office answers to the national assembly alone, or, where an adopter has no national tier, to the assembly of its highest tier; and
+- **Answers to the assembly:** the Defense Office answers to the national assembly alone, or, where an adopter has no national tier, to the assembly of its highest tier. It reports under [Subcore 18-F §5.4 One Reporting Line for the Security Offices](subcore_18.060_exceptional_powers_oversight.md#54-one-reporting-line-for-the-security-offices); and
 - **No executive command:** the Defense Office is not part of the executive, and no member of the executive may give an order to it or to the forces.
 
 <a id="412-who-decides"></a>

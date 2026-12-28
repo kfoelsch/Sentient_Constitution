@@ -180,7 +180,7 @@ No member of a covered body may carry out an order that breaks the Articles on f
 
 *In plain terms: each assembly that commands a covered body seats a panel that can see everything the covered body does, including its secrets. Members who sit in opposition and members drawn by lot sit on it, so that the governing majority cannot keep it quiet.*
 
-Assembly oversight is set under the three subsections below.
+Assembly oversight is set under the four subsections below.
 
 <a id="51-who-sits"></a>
 #### 5.1 Who Sits
@@ -211,6 +211,17 @@ The panel watches and reports; it does not command:
 - **Referral:** it refers suspected misconduct to the Exceptional Powers Review Office and to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and suspected unlawful operations to the forum that authorized them;
 - **Minority reports:** any member may publish a dissent, subject to the same limits on details; and
 - **No command:** it directs no operation and approves no measure, so that it never oversees its own decisions.
+
+<a id="54-one-reporting-line-for-the-security-offices"></a>
+#### 5.4 One Reporting Line for the Security Offices
+
+The Defense Office, the [Defense Readiness Office](z_subcore_offices/subcore_07.security_defense_readiness.md#defense-readiness-office), the [External Intelligence Office](z_subcore_offices/subcore_07.security_external_intelligence.md#external-intelligence-office), and the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office) all report in the same way:
+
+- **To the national assembly:** each reports straight to the national assembly, or, where an adopter has no national tier, to the assembly of its highest tier. None of them reports to the executive, and none reports through another:
+  - **Same report, same time:** each publishes a yearly report and sends urgent findings to the whole assembly when they arise. Protected details go to the oversight panel in full, under §8 (*Act Records and Expiring Secrecy*); and
+  - **Answers questions:** the head of each office answers the assembly's questions, and answers the panel's where the matter is protected.
+- **Reporting is not control:** the assembly may question, inquire, and publish its view. It may not tell the three Independent Bodies what to find, whom to investigate, or how to rate. Only the Defense Office also acts on the assembly's votes, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
+- **Copies to the executive:** the executive may receive a report it needs for its own work, at the same time as the assembly and never before it.
 
 <a id="6-authorization-in-advance"></a>
 ### 6. Authorization in Advance

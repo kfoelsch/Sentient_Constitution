@@ -37,7 +37,7 @@ External Intelligence Office is the constitutional owner of **open-source intell
 **Role:** Where it sits:
 
 - **The limits:** [Article XXVII](../core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) (*Security, Intelligence, Covert Power, and Counter-Espionage*) sets the limits on intelligence and security work. The office works well inside them: it uses no covert measures.
-- **Oversight:** the office holds no exceptional power. The oversight panel of [Subcore 18-F §5 The Oversight Panel](../subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel) still watches its assessments, and takes the place of a commanding authority.
+- **Reporting:** the office reports to the national assembly under [Subcore 18-F §5.4 One Reporting Line for the Security Offices](../subcore_18.060_exceptional_powers_oversight.md#54-one-reporting-line-for-the-security-offices). It holds no exceptional power, but the oversight panel still watches its assessments.
 - **Threats inside:** spying, sabotage, and hostile infiltration inside the adopter are investigated by the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office), which also sets vetting standards and gives security advice. This office does neither.
 
 **Subcore scope:** The office:
@@ -167,7 +167,7 @@ The office publishes on these terms:
 
 - **Public by default:** each assessment is published, with only the details withheld that [Subcore 18-F §8 Act Records and Expiring Secrecy](../subcore_18.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows, each with a release date;
 - **Yearly threat outlook:** the office publishes a yearly outlook of threats from outside the adopter, with its confidence; and
-- **Same to all decision-makers:** the full assessment goes at the same time to the executive, the Defense Commissioner, the oversight panel, and the assembly's leaders from inside and outside the governing majority.
+- **To the assembly, never later than anyone else:** each assessment goes to the national assembly under Subcore 18-F §5.4 (*One Reporting Line for the Security Offices*). Its protected details go to the oversight panel and, at the same time, to the assembly's leaders from inside and outside the governing majority. The executive and the Defense Commissioner receive the full assessment no earlier.
 
 <a id="5-protecting-sentients-from-its-reach"></a>
 ### 5. Protecting Sentients from Its Reach

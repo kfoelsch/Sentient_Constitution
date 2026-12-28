@@ -38,6 +38,7 @@ Internal Intelligence Office is the constitutional owner of **counter-espionage 
 
 - **The limits:** [Article XXVII](../core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) (*Security, Intelligence, Covert Power, and Counter-Espionage*) sets what covert power and counter-espionage may and may not do. This office works inside those limits and does not widen them.
 - **Oversight:** the office is an exceptional-powers body, and [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) applies to it in full. The oversight panel takes the place of a commanding authority.
+- **Reporting:** the office reports to the national assembly under [Subcore 18-F §5.4 One Reporting Line for the Security Offices](../subcore_18.060_exceptional_powers_oversight.md#54-one-reporting-line-for-the-security-offices), and never to the executive.
 - **One home:** this office holds the adopter's counter-espionage function under **Article XXVII-B** (*Counter-Espionage Scope and Pre-Crisis Protocols*). No other public body runs its own counter-espionage investigations, except the limited checks the defense forces make on their own members under [Subcore 18-G Defense](../subcore_18.070_defense.md#subcore-18-g-defense).
 
 **Subcore scope:** The office:

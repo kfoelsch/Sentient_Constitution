@@ -180,12 +180,11 @@ The office checks major purchases on these terms:
 
 *In plain terms: the office tells the assembly and the public directly, and the Defense Commissioner must answer.*
 
-The office reports on these terms:
+The office reports to the national assembly under [Subcore 18-F §5.4 One Reporting Line for the Security Offices](../subcore_18.060_exceptional_powers_oversight.md#54-one-reporting-line-for-the-security-offices), and also on these terms:
 
-- **Yearly report:** it publishes a readiness report each year, before the assembly debates the defense budget;
-- **Straight to the assembly:** each report goes to the whole assembly and the oversight panel at the same time as the Defense Commissioner, who may add a reply but may not delay or change it;
-- **Answer required:** the Defense Commissioner publishes what will be done about each serious finding, or why nothing will; and
-- **Protected details:** a detail that would help an attacker goes to the oversight panel in full and to the public in summary, with a release date under [Subcore 18-F §8 Act Records and Expiring Secrecy](../subcore_18.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy).
+- **Before the budget:** it publishes its yearly readiness report before the assembly debates the defense budget;
+- **No delay:** the Defense Commissioner receives each report at the same time as the assembly and may add a reply, but may not delay or change it; and
+- **Answer required:** the Defense Commissioner publishes what will be done about each serious finding, or why nothing will.
 
 <a id="6-limits-and-separation"></a>
 ### 6. Limits and Separation
