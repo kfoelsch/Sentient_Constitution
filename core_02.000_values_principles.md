@@ -900,7 +900,7 @@ Risk is assessed against concrete criteria and monitored through public safety a
   - **Watched in public:** the [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) watches material risks to others from outside the institutions that carry them, publishes what it finds, and refers it to the institutions that can act:
     - It cannot restrict anyone, and its findings do not replace any actor's own assessment.
     - A practice license or practice clearance may be required only on its risk finding, which by itself requires nothing ([Subcore 11-A §4.5](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
-  - **Counted in public:** the [Public Safety Office](z_subcore_offices/subcore_07.oversight_safety.md#public-safety-office) records incidents, injuries, near misses, and outcomes in every field and publishes safety statistics, so that risk is judged on what actually happens. A sentient who reports a danger is protected.
+  - **Counted in public:** the [Public Safety Office](z_subcore_offices/subcore_07.oversight_safety.md#public-safety-office) records incidents, injuries, near misses, and outcomes in every field and publishes safety statistics, so that risk is judged on what actually happens. A sentient who reports a danger is protected, and the office cannot restrict anyone.
   - **Inspected before harm:** the [Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office) inspects for safety and may halt one immediate danger until it is made safe, with every stop reviewed by a forum. It may restrict nothing else.
 
 <a id="412-weighing-both-sides"></a>
