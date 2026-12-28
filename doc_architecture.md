@@ -1759,9 +1759,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2825:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2825_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2825_ARCHIVED_2026-12-28.md) (base commit `f76115ba`). Entries retain their original wording.
-
-**Two thousand eight hundred and twenty-sixth move (Extend signed Subcore 17-B spending drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts in all 19 languages for the verified signed spending headings, including §§1–8 and selected subsections. Other headings remain pending. Updated coverage and the tracker. Drafts remain unpublished. Committed.
+**Historical moves 2813–2826:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2826_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2826_ARCHIVED_2026-12-28.md) (base commit `9773137d`). Entries retain their original wording.
 
 **Two thousand eight hundred and twenty-seventh move (Complete participation definition draft coverage, custodian, asked in session, 2026-12-27).** Added the remaining 18 locales for Def.P-S1 and Def.P-S6, retaining the reconciled Spanish drafts. Verified the signed English entries, source links and draft hashes. All 19 locales await independent review. Published translations remain unchanged. Committed.
 
@@ -1871,5 +1869,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **No reward and protected reporting:** for a published period, drawers take no benefit from those they helped seat or their new body, and they can report any approach under Protected Reporting.
 
 A draw is also void where the tokens fail the second inspection.
+
+**Two thousand eight hundred and seventy-sixth move (Add a location draw that picks the facility for each public draw, custodian proposal, asked in the project thread, 2026-12-28).** A **location draw** now comes before the randomizer draw and the selection draw, so the procedure is a three-round blind draw with six blind sides. In [Subcore 7-A](z_subcore_offices/subcore_07.010_electoral_office.md) the new §8.3 *The Three Draws* sets it out. New duties: each region keeps a drawing facility to one published standard, in its capital unless the adopter publishes another place; the Electoral Office and an Integrity registrar assign each sitting of draws to a facility by the same blind method, for local, regional, and national seats alike; a facility is left out where the seat serves its own region; the choice is announced only when observers and drawers must set out; and an adopter with fewer than three facilities shares them. A void draw starts again from the location draw. §8.2 became §§8.2 and 8.3, and the old §§8.3 to 8.6 are now §§8.4 to 8.7, with their links. Matching edits: Chapter Seven §3.3.2, Subcore 19-D §§5.1 and 6.1, Subcore 10-B §9.2.2, Subcore 7-G §8, and Subcore 7-AL §7.2.
 
 **Next file:** [README.md](README.md)

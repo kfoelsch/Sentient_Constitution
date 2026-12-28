@@ -188,7 +188,7 @@ Operational safeguards for sortition integrity belong in designated implementati
 
 Verification and conflict checks guard the draw itself:
 
-- the two-round blind draw of [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws), for every draw that fills a seat;
+- the three-round blind draw of [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws), for every draw that fills a seat;
 - randomization verification; and
 - conflict screening.
 
@@ -237,12 +237,12 @@ The elections that form the pool remain subject to [Chapter Nineteen §3.2 Eligi
 
 #### 6.1 Pool and Draw
 
-Eligibility for the pool, area stratification, statistical sizing, and a two-round blind draw keep the draw fair and open to verification:
+Eligibility for the pool, area stratification, statistical sizing, and a three-round blind draw keep the draw fair and open to verification:
 
 - **The pool:** Only sentients elected to the smaller bodies are in the pool, drawn while they hold that seat or at the end of the term they were elected to. Candidates who stood and were not elected are not in the pool.
 - **A draw fair to every place:** The draw is stratified by area so that each area's share of the wider body's seats matches its share of the population that body serves, within a published tolerance. The mechanism publishes any further strata it uses and its reasons.
 - **Size against chance:** Before each draw, the mechanism publishes the chance that a bloc holding less than half of the pool wins a majority of the wider body. It sets the body's size or strata so that this chance stays below a bound it publishes with its reasons.
-- **A draw anyone can check:** The Electoral Office runs the draw under [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws) as a two-round blind draw. The method and the numbered list of entrants are published before the draw, and the codes and recordings after it, so that anyone can confirm the result.
+- **A draw anyone can check:** The Electoral Office runs the draw under [Subcore 7-A §8 Public Draws](z_subcore_offices/subcore_07.010_electoral_office.md#8-public-draws) as a three-round blind draw. The method and the numbered list of entrants are published before the draw, and the codes and recordings after it, so that anyone can confirm the result.
 
 <a id="62-accountability-and-representation"></a>
 
