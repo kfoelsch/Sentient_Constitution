@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2836
+# Archived doc_architecture move history: moves 2813–2837
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -51,3 +51,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and thirty-fifth move (Frame the separation labels in Def.P-S4.4 Non-Separation, custodian, asked in session, 2026-12-27; wording only).** In [definitions/development_family_care.md](../z_subcore_definitions/development_family_care.md), the bare list of labels (safety, risk management, deprecation, retirement, rollback, operational reconfiguration) now opens by saying that renaming a separation does not avoid the tests, groups the labels as *Protection* and *A routine change*, and gives each a short plain description. A new line points to **Article VIII-G** (*Non-Separation*), which states the same rule for derived sentients. The tests, burden, and evidence requirement are unchanged. Committed.
 
 **Two thousand eight hundred and thirty-sixth move (Extend signed contracting translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-R public contracting office headings 5. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and thirty-seventh move (Extend signed consular and treaty translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-O public consular and treaty office headings 5, 6. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.

@@ -372,7 +372,7 @@ The **location draw** picks the drawing facility where the other two draws are h
 - **Holding the draw:**
   - **The two sides:** the Electoral Office gives each facility a code, and an Integrity registrar draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named;
   - **Where:** this draw is held at the facility used for the sitting before; and
-  - **Observers:** two groups of observers, one for each side, watch this draw. They were picked by the randomizer draw of the sitting before;
+  - **Observers:** this draw has its own set of observers, picked by the randomizer draw of the sitting before;
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
 - **Announced late:** both sealed results stay with the Public Archives Office, unopened, until the observers and drawers must set out. Only then are they opened and the facility announced.
 
@@ -386,8 +386,10 @@ The **randomizer draw** picks the sentients who will do the drawing and the obse
   - **Who is in it:** it holds sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body;
   - **Size:** it has a published minimum size, large enough that no one could realistically reach its members in advance; and
   - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
-- **The result:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three; and
-- **Observers for this draw:** the two groups who watched the location draw also watch this one, because the new observers have not been picked yet.
+- **The result:** the first codes drawn form the coding group, the next form the picking group, and the rest form three sets of observers. Each drawing group, and each set's group for one side, has a published size of at least three; and
+- **A new set of observers for every draw:** each set has two groups, one for each side, and watches one draw only. No one serves in more than one set:
+  - **This sitting:** the first set watches the selection draw that follows; and
+  - **The next sitting:** the second set watches its location draw, and the third watches its randomizer draw, because those two draws come before new observers can be picked. In the same way, this draw is watched by the set picked for it in the sitting before.
 
 <a id="833-the-selection-draw"></a>
 ##### 8.3.3 The Selection Draw
@@ -396,7 +398,7 @@ The **selection draw** fills the seat:
 
 - **Straight after:** it begins as soon as the randomizer draw has named the two groups;
 - **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat;
-- **Observers:** the two groups of observers just picked by the randomizer draw watch this draw, one for each side; and
+- **Observers:** this draw has its own set of observers, just picked by the randomizer draw; and
 - **Strata:** where the draw is stratified, each stratum has its own set of codes.
 
 <a id="84-keeping-the-two-groups-apart"></a>
