@@ -22,7 +22,10 @@
     - [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; standing measurement and every slot*).
   - This file (Subcore 10-F): Question 3 purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization.
 - **Continues and downstream:**
-  - Continues in: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution consequences*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*remedy, correction, and locks*); [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect, restoration, and enforcement realism*).
+  - Continues in:
+    - [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution consequences*);
+    - [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*remedy, correction, and locks*); and
+    - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect, restoration, and enforcement realism*).
   - Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*); [CI-18.210](z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 - **Worked examples:**
   - Worked examples (they add no rule), within the [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes):

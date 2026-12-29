@@ -506,7 +506,10 @@ At every system class, continuity scales in these ways:
 
 - Keep running, degrade safely, or shut down safely — whichever fits the system class and the situation
 - Recover in timeframes that match the system class
-- Scale continuity with how much sentients, environments, and the info-sphere are affected; how much others depend on it; and whether harm could cascade or become permanent
+- Scale continuity with:
+  - how much sentients, environments, and the info-sphere are affected;
+  - how much others depend on it; and
+  - whether harm could cascade or become permanent
 
 <a id="10-shared-capacity"></a>
 ### 10. Shared Capacity

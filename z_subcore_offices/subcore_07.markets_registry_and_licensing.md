@@ -56,7 +56,7 @@ Public Registry and Licensing Office is the constitutional owner of **neutral in
 
 - **Certify constitutional alignment:** conduct System or Institutional Alignment Certification, which belongs to the forums;
 - **Cap market entry or protect incumbents:** limit the number of licenses in a trade to protect incumbent earnings, or delegate licensing gates to private trade associations;
-- **Adjudicate standing locks:** impose standing locks or revoke licenses for disputed misconduct on its own authority; contested revocations require forum review under [Article XIII-A](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*); or
+- **Adjudicate standing locks:** impose standing locks or revoke licenses for disputed misconduct on its own authority. Contested revocations require forum review under [Article XIII-A](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*); or
 - **Register natural sentients:** keep the civil or sentient registry, which belongs to the [Public Refuge and Civil Registry Office](subcore_07.services_refuge_and_civil_registry.md#public-refuge-and-civil-registry-office).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:

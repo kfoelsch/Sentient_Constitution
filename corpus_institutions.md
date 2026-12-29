@@ -15,7 +15,7 @@ This page is the non-operative navigation home for the Institutions layer. The s
 - **Domains, change, and the index:**
   - How institutional rules land in domain interfaces (care, health, markets, commons, place, science, and related)
   - How institutions coordinate, fail, correct, dissolve, or go through the Adoption Transition — and how remedy capacity is kept real
-  - The Institutions index below lists the authoritative files; **CI-2** (*reserved family ID*) remains retired, and its domain routing lives in the registry annex.
+  - The Institutions index below lists the authoritative files. **CI-2** (*reserved family ID*) remains retired, and its domain routing lives in the registry annex.
 
 **Does not:**
 
