@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T10:10:44+00:00",
+  "generated_at": "2026-12-29T10:14:58+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4739,28 +4739,28 @@
       ]
     },
     "z_subcore_definitions/forums_and_routing.md": {
-      "total_lines": 841,
+      "total_lines": 859,
       "sections": [
-        {"header":"DEFINITIONS: FORUMS AND ROUTING","level":1,"line_start":2,"line_end":841,"anchor":"#definitions-forums-and-routing"},
+        {"header":"DEFINITIONS: FORUMS AND ROUTING","level":1,"line_start":2,"line_end":859,"anchor":"#definitions-forums-and-routing"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.A2 Forum Families and Dispute Routing","level":3,"line_start":28,"line_end":741,"anchor":"#forum-families-and-dispute-routing-cluster"},
+        {"header":"Def.A2 Forum Families and Dispute Routing","level":3,"line_start":28,"line_end":759,"anchor":"#forum-families-and-dispute-routing-cluster"},
         {"header":"Def.A2.1 Constitutional Archive","level":4,"line_start":98,"line_end":142,"anchor":"#constitutional-archive"},
-        {"header":"Def.A2.2 Constitutional Library","level":4,"line_start":143,"line_end":185,"anchor":"#constitutional-library"},
-        {"header":"Def.A2.3 Direct Case","level":4,"line_start":186,"line_end":225,"anchor":"#direct-case"},
-        {"header":"Def.A2.4 Essential Record","level":4,"line_start":226,"line_end":271,"anchor":"#essential-record"},
-        {"header":"Def.A2.5 Forum Case Record","level":4,"line_start":272,"line_end":335,"anchor":"#forum-case-record"},
-        {"header":"Def.A2.6 Forum Family, Constitutional","level":4,"line_start":336,"line_end":377,"anchor":"#forum-family-constitutional"},
-        {"header":"Def.A2.7 Forum Family, Environment","level":4,"line_start":378,"line_end":410,"anchor":"#forum-family-environment"},
-        {"header":"Def.A2.8 Forum Family, Institutional","level":4,"line_start":411,"line_end":443,"anchor":"#forum-family-institutional"},
-        {"header":"Def.A2.9 Forum Family, Integrity","level":4,"line_start":444,"line_end":493,"anchor":"#forum-family-integrity"},
-        {"header":"Def.A2.10 Forum Family, Sentient","level":4,"line_start":494,"line_end":526,"anchor":"#forum-family-sentient"},
-        {"header":"Def.A2.11 Forum Family, Technical","level":4,"line_start":527,"line_end":567,"anchor":"#forum-family-technical"},
-        {"header":"Def.A2.12 Jurisdiction","level":4,"line_start":568,"line_end":625,"anchor":"#jurisdiction"},
-        {"header":"Def.A2.13 Non-Compliance Finding Profile","level":4,"line_start":626,"line_end":662,"anchor":"#non-compliance-finding-profile"},
-        {"header":"Def.A2.14 Primary-Stakes Routing","level":4,"line_start":663,"line_end":700,"anchor":"#primary-stakes-routing"},
-        {"header":"Def.A2.15 Review Case","level":4,"line_start":701,"line_end":741,"anchor":"#review-case"},
-        {"header":"Def.C-I10 Challenge Path","level":3,"line_start":742,"line_end":791,"anchor":"#challenge-path"},
-        {"header":"Def.C-I26 Lead Forum","level":3,"line_start":792,"line_end":841,"anchor":"#lead-forum"}
+        {"header":"Def.A2.2 Constitutional Library","level":4,"line_start":143,"line_end":186,"anchor":"#constitutional-library"},
+        {"header":"Def.A2.3 Direct Case","level":4,"line_start":187,"line_end":229,"anchor":"#direct-case"},
+        {"header":"Def.A2.4 Essential Record","level":4,"line_start":230,"line_end":277,"anchor":"#essential-record"},
+        {"header":"Def.A2.5 Forum Case Record","level":4,"line_start":278,"line_end":342,"anchor":"#forum-case-record"},
+        {"header":"Def.A2.6 Forum Family, Constitutional","level":4,"line_start":343,"line_end":385,"anchor":"#forum-family-constitutional"},
+        {"header":"Def.A2.7 Forum Family, Environment","level":4,"line_start":386,"line_end":418,"anchor":"#forum-family-environment"},
+        {"header":"Def.A2.8 Forum Family, Institutional","level":4,"line_start":419,"line_end":452,"anchor":"#forum-family-institutional"},
+        {"header":"Def.A2.9 Forum Family, Integrity","level":4,"line_start":453,"line_end":503,"anchor":"#forum-family-integrity"},
+        {"header":"Def.A2.10 Forum Family, Sentient","level":4,"line_start":504,"line_end":537,"anchor":"#forum-family-sentient"},
+        {"header":"Def.A2.11 Forum Family, Technical","level":4,"line_start":538,"line_end":578,"anchor":"#forum-family-technical"},
+        {"header":"Def.A2.12 Jurisdiction","level":4,"line_start":579,"line_end":636,"anchor":"#jurisdiction"},
+        {"header":"Def.A2.13 Non-Compliance Finding Profile","level":4,"line_start":637,"line_end":676,"anchor":"#non-compliance-finding-profile"},
+        {"header":"Def.A2.14 Primary-Stakes Routing","level":4,"line_start":677,"line_end":715,"anchor":"#primary-stakes-routing"},
+        {"header":"Def.A2.15 Review Case","level":4,"line_start":716,"line_end":759,"anchor":"#review-case"},
+        {"header":"Def.C-I10 Challenge Path","level":3,"line_start":760,"line_end":809,"anchor":"#challenge-path"},
+        {"header":"Def.C-I26 Lead Forum","level":3,"line_start":810,"line_end":859,"anchor":"#lead-forum"}
       ]
     },
     "z_subcore_definitions/governance_architecture.md": {
@@ -4793,22 +4793,22 @@
       ]
     },
     "z_subcore_definitions/harm_and_proportionality.md": {
-      "total_lines": 688,
+      "total_lines": 701,
       "sections": [
-        {"header":"DEFINITIONS: HARM AND PROPORTIONALITY","level":1,"line_start":2,"line_end":688,"anchor":"#definitions-harm-and-proportionality"},
+        {"header":"DEFINITIONS: HARM AND PROPORTIONALITY","level":1,"line_start":2,"line_end":701,"anchor":"#definitions-harm-and-proportionality"},
         {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
-        {"header":"Def.A-I3 Feasibility","level":3,"line_start":29,"line_end":67,"anchor":"#feasibility"},
-        {"header":"Def.A-I5 Harm Minimization (Tradeoff Selection)","level":3,"line_start":68,"line_end":102,"anchor":"#harm-minimization-tradeoff-selection"},
-        {"header":"Def.A-I6 Necessity","level":3,"line_start":103,"line_end":150,"anchor":"#necessity"},
-        {"header":"Def.A-I7 Proportionality","level":3,"line_start":151,"line_end":195,"anchor":"#proportionality"},
-        {"header":"Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying","level":3,"line_start":196,"line_end":688,"anchor":"#collective-harm-boundary-and-harm-cluster"},
-        {"header":"Def.A1.1 Animal Cruelty","level":4,"line_start":278,"line_end":357,"anchor":"#animal-cruelty"},
-        {"header":"Def.A1.2 Collective Harm Boundary","level":4,"line_start":358,"line_end":400,"anchor":"#collective-harm-boundary"},
-        {"header":"Def.A1.3 Cruelty","level":4,"line_start":401,"line_end":475,"anchor":"#cruelty"},
-        {"header":"Def.A1.4 Harassment and Bullying","level":4,"line_start":476,"line_end":563,"anchor":"#harassment-and-bullying"},
-        {"header":"Def.A1.5 Harm","level":4,"line_start":564,"line_end":611,"anchor":"#harm"},
-        {"header":"Def.A1.6 Irreversible Harm","level":4,"line_start":612,"line_end":654,"anchor":"#irreversible-harm"},
-        {"header":"Def.A1.7 Psychological Harm","level":4,"line_start":655,"line_end":688,"anchor":"#psychological-harm"}
+        {"header":"Def.A-I3 Feasibility","level":3,"line_start":29,"line_end":68,"anchor":"#feasibility"},
+        {"header":"Def.A-I5 Harm Minimization (Tradeoff Selection)","level":3,"line_start":69,"line_end":103,"anchor":"#harm-minimization-tradeoff-selection"},
+        {"header":"Def.A-I6 Necessity","level":3,"line_start":104,"line_end":151,"anchor":"#necessity"},
+        {"header":"Def.A-I7 Proportionality","level":3,"line_start":152,"line_end":199,"anchor":"#proportionality"},
+        {"header":"Def.A1 Collective Harm Boundary, Harm, and Harassment and Bullying","level":3,"line_start":200,"line_end":701,"anchor":"#collective-harm-boundary-and-harm-cluster"},
+        {"header":"Def.A1.1 Animal Cruelty","level":4,"line_start":283,"line_end":363,"anchor":"#animal-cruelty"},
+        {"header":"Def.A1.2 Collective Harm Boundary","level":4,"line_start":364,"line_end":406,"anchor":"#collective-harm-boundary"},
+        {"header":"Def.A1.3 Cruelty","level":4,"line_start":407,"line_end":484,"anchor":"#cruelty"},
+        {"header":"Def.A1.4 Harassment and Bullying","level":4,"line_start":485,"line_end":572,"anchor":"#harassment-and-bullying"},
+        {"header":"Def.A1.5 Harm","level":4,"line_start":573,"line_end":622,"anchor":"#harm"},
+        {"header":"Def.A1.6 Irreversible Harm","level":4,"line_start":623,"line_end":667,"anchor":"#irreversible-harm"},
+        {"header":"Def.A1.7 Psychological Harm","level":4,"line_start":668,"line_end":701,"anchor":"#psychological-harm"}
       ]
     },
     "z_subcore_definitions/institutional_certification.md": {
@@ -4882,30 +4882,30 @@
       ]
     },
     "z_subcore_definitions/markets_incentives_innovation.md": {
-      "total_lines": 1078,
+      "total_lines": 1088,
       "sections": [
-        {"header":"DEFINITIONS: MARKETS INCENTIVES INNOVATION","level":1,"line_start":2,"line_end":1078,"anchor":"#definitions-markets-incentives-innovation"},
+        {"header":"DEFINITIONS: MARKETS INCENTIVES INNOVATION","level":1,"line_start":2,"line_end":1088,"anchor":"#definitions-markets-incentives-innovation"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.A-S5 Market Structure and Concentration","level":3,"line_start":28,"line_end":276,"anchor":"#accountability-semi-independent-terms"},
+        {"header":"Def.A-S5 Market Structure and Concentration","level":3,"line_start":28,"line_end":282,"anchor":"#accountability-semi-independent-terms"},
         {"header":"Def.A-S5.1 Consolidation Ceiling","level":4,"line_start":41,"line_end":102,"anchor":"#consolidation-ceiling"},
-        {"header":"Def.A-S5.2 Market Concentration Threshold","level":4,"line_start":103,"line_end":203,"anchor":"#market-concentration-threshold-constitutional"},
-        {"header":"Def.A-S5.3 Market Structure","level":4,"line_start":204,"line_end":276,"anchor":"#market-structure-constitutional"},
-        {"header":"Def.A-S6 Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage","level":3,"line_start":277,"line_end":538,"anchor":"#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent"},
-        {"header":"Def.A-S6.1 Contingent Claim","level":4,"line_start":300,"line_end":342,"anchor":"#contingent-claim"},
-        {"header":"Def.A-S6.2 Event-Contract Market","level":4,"line_start":343,"line_end":396,"anchor":"#event-contract-market"},
-        {"header":"Def.A-S6.3 Game of Chance","level":4,"line_start":397,"line_end":437,"anchor":"#game-of-chance"},
-        {"header":"Def.A-S6.4 Insider Advantage","level":4,"line_start":438,"line_end":488,"anchor":"#insider-advantage"},
-        {"header":"Def.A-S6.5 Settlement Source","level":4,"line_start":489,"line_end":538,"anchor":"#settlement-source"},
-        {"header":"Def.I-I9 Innovation Reward and Anti-Enclosure","level":3,"line_start":539,"line_end":630,"anchor":"#innovation-reward-and-anti-enclosure"},
-        {"header":"Def.I-I12 Prior Art","level":3,"line_start":631,"line_end":675,"anchor":"#prior-art"},
-        {"header":"Def.I-S1 Incentive Alignment, Proxy Integrity, and Contingent Settlement","level":3,"line_start":676,"line_end":1078,"anchor":"#incentive-alignment-proxy-integrity-and-contingent-settlement"},
-        {"header":"Def.I-S1.1 Incentive Alignment","level":4,"line_start":704,"line_end":800,"anchor":"#incentive-alignment"},
-        {"header":"Def.I-S1.2 Incentive Alignment — Baseline Constitutional Alignment","level":4,"line_start":801,"line_end":842,"anchor":"#incentive-alignment-baseline-constitutional-alignment"},
-        {"header":"Def.I-S1.3 Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets","level":4,"line_start":843,"line_end":907,"anchor":"#incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets"},
-        {"header":"Def.I-S1.4 Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation","level":4,"line_start":908,"line_end":950,"anchor":"#incentive-alignment-strategic-scaled-and-adversarial-evaluation"},
-        {"header":"Def.I-S1.5 Misaligned Reward Correction","level":4,"line_start":951,"line_end":988,"anchor":"#misaligned-reward-correction"},
-        {"header":"Def.I-S1.6 Misalignment Detection","level":4,"line_start":989,"line_end":1034,"anchor":"#misalignment-detection"},
-        {"header":"Def.I-S1.7 Open Systems, Data, and Auditing","level":4,"line_start":1035,"line_end":1078,"anchor":"#open-systems-data-and-auditing"}
+        {"header":"Def.A-S5.2 Market Concentration Threshold","level":4,"line_start":103,"line_end":207,"anchor":"#market-concentration-threshold-constitutional"},
+        {"header":"Def.A-S5.3 Market Structure","level":4,"line_start":208,"line_end":282,"anchor":"#market-structure-constitutional"},
+        {"header":"Def.A-S6 Contingent Claim, Event-Contract Market, Game of Chance, and Insider Advantage","level":3,"line_start":283,"line_end":546,"anchor":"#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent"},
+        {"header":"Def.A-S6.1 Contingent Claim","level":4,"line_start":306,"line_end":349,"anchor":"#contingent-claim"},
+        {"header":"Def.A-S6.2 Event-Contract Market","level":4,"line_start":350,"line_end":403,"anchor":"#event-contract-market"},
+        {"header":"Def.A-S6.3 Game of Chance","level":4,"line_start":404,"line_end":444,"anchor":"#game-of-chance"},
+        {"header":"Def.A-S6.4 Insider Advantage","level":4,"line_start":445,"line_end":496,"anchor":"#insider-advantage"},
+        {"header":"Def.A-S6.5 Settlement Source","level":4,"line_start":497,"line_end":546,"anchor":"#settlement-source"},
+        {"header":"Def.I-I9 Innovation Reward and Anti-Enclosure","level":3,"line_start":547,"line_end":638,"anchor":"#innovation-reward-and-anti-enclosure"},
+        {"header":"Def.I-I12 Prior Art","level":3,"line_start":639,"line_end":683,"anchor":"#prior-art"},
+        {"header":"Def.I-S1 Incentive Alignment, Proxy Integrity, and Contingent Settlement","level":3,"line_start":684,"line_end":1088,"anchor":"#incentive-alignment-proxy-integrity-and-contingent-settlement"},
+        {"header":"Def.I-S1.1 Incentive Alignment","level":4,"line_start":712,"line_end":810,"anchor":"#incentive-alignment"},
+        {"header":"Def.I-S1.2 Incentive Alignment — Baseline Constitutional Alignment","level":4,"line_start":811,"line_end":852,"anchor":"#incentive-alignment-baseline-constitutional-alignment"},
+        {"header":"Def.I-S1.3 Incentive Alignment — Contingent Claims, Games of Chance, and Event-Contract Markets","level":4,"line_start":853,"line_end":917,"anchor":"#incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets"},
+        {"header":"Def.I-S1.4 Incentive Alignment — Strategic, Scaled, and Adversarial Evaluation","level":4,"line_start":918,"line_end":960,"anchor":"#incentive-alignment-strategic-scaled-and-adversarial-evaluation"},
+        {"header":"Def.I-S1.5 Misaligned Reward Correction","level":4,"line_start":961,"line_end":998,"anchor":"#misaligned-reward-correction"},
+        {"header":"Def.I-S1.6 Misalignment Detection","level":4,"line_start":999,"line_end":1044,"anchor":"#misalignment-detection"},
+        {"header":"Def.I-S1.7 Open Systems, Data, and Auditing","level":4,"line_start":1045,"line_end":1088,"anchor":"#open-systems-data-and-auditing"}
       ]
     },
     "z_subcore_definitions/materiality_and_scrutiny.md": {
@@ -5847,23 +5847,23 @@
       ]
     },
     "z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md": {
-      "total_lines": 447,
+      "total_lines": 454,
       "sections": [
-        {"header":"CI-6.205: Institutional Design, Separation of Powers, and Authority Custody","level":1,"line_start":1,"line_end":447,"anchor":null},
+        {"header":"CI-6.205: Institutional Design, Separation of Powers, and Authority Custody","level":1,"line_start":1,"line_end":454,"anchor":null},
         {"header":"CI-6.205 §1: Non-Delegable Governing Duties","level":2,"line_start":88,"line_end":100,"anchor":null},
         {"header":"CI-6.205 §2: Functional Separation and Seat Placement","level":2,"line_start":101,"line_end":133,"anchor":null},
         {"header":"CI-6.205 §3: Authority Chain and Delegation Controls","level":2,"line_start":134,"line_end":154,"anchor":null},
         {"header":"CI-6.205 §4: Emergency Delegation","level":2,"line_start":155,"line_end":160,"anchor":null},
         {"header":"CI-6.205 §5: Risk Profile Requirement","level":2,"line_start":161,"line_end":166,"anchor":null},
-        {"header":"CI-6.205 §6: System and Institutional Charter Contents, Review, and Formation Template","level":2,"line_start":167,"line_end":447,"anchor":null},
-        {"header":"CI-6.205 §6.1: Owner Boundary","level":3,"line_start":210,"line_end":233,"anchor":null},
-        {"header":"CI-6.205 §6.2: Who Must Publish","level":3,"line_start":234,"line_end":249,"anchor":null},
-        {"header":"CI-6.205 §6.3: Minimum Fields (Formation Template)","level":3,"line_start":250,"line_end":320,"anchor":null},
-        {"header":"CI-6.205 §6.4: Institutional Charter Additions","level":3,"line_start":321,"line_end":337,"anchor":null},
-        {"header":"CI-6.205 §6.5: Formation Check Statement Template","level":3,"line_start":338,"line_end":380,"anchor":null},
-        {"header":"CI-6.205 §6.6: Scheduled Review","level":3,"line_start":381,"line_end":402,"anchor":"#ci-6205-66-periodic-review"},
-        {"header":"CI-6.205 §6.7: Anti-Evasion","level":3,"line_start":403,"line_end":425,"anchor":null},
-        {"header":"CI-6.205 §6.8: Systems and Businesses","level":3,"line_start":426,"line_end":447,"anchor":null}
+        {"header":"CI-6.205 §6: System and Institutional Charter Contents, Review, and Formation Template","level":2,"line_start":167,"line_end":454,"anchor":null},
+        {"header":"CI-6.205 §6.1: Owner Boundary","level":3,"line_start":210,"line_end":234,"anchor":null},
+        {"header":"CI-6.205 §6.2: Who Must Publish","level":3,"line_start":235,"line_end":251,"anchor":null},
+        {"header":"CI-6.205 §6.3: Minimum Fields (Formation Template)","level":3,"line_start":252,"line_end":325,"anchor":null},
+        {"header":"CI-6.205 §6.4: Institutional Charter Additions","level":3,"line_start":326,"line_end":342,"anchor":null},
+        {"header":"CI-6.205 §6.5: Formation Check Statement Template","level":3,"line_start":343,"line_end":387,"anchor":null},
+        {"header":"CI-6.205 §6.6: Scheduled Review","level":3,"line_start":388,"line_end":409,"anchor":"#ci-6205-66-periodic-review"},
+        {"header":"CI-6.205 §6.7: Anti-Evasion","level":3,"line_start":410,"line_end":432,"anchor":null},
+        {"header":"CI-6.205 §6.8: Systems and Businesses","level":3,"line_start":433,"line_end":454,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md": {
