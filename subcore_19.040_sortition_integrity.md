@@ -395,6 +395,8 @@ For each draw from an elected pool, the published rules under [§5.1 Selection](
 
 ##### 7.1.2 Population Weighting for Assembly Draws
 
+**Rounding to 100 chances.** For each seat, the Electoral Office allocates 100 equally likely numbers using the sealed sequence after opening. Each area's allocation equals its percentage of the combined population of eligible areas, rounded up or down under [§9.3.3 The Selection Draw](#933-the-selection-draw). The allocations always total 100. Randomized rounding preserves each area’s exact chance on average, even when it is below 1%. The 100 tokens limit neither the number of areas nor the number of candidates.
+
 For each open seat, draw an area first, then a member from that area. Population determines the chance of drawing each area. Actual seat shares may vary.
 
 **Double-blind selection.** The same coding and picking groups drawn for [§9.3.3 The Selection Draw](#933-the-selection-draw) produce the two results. The coding group assigns codes to entry numbers. The picking group draws the codes in random order and records a separate sequence of random numbers. Neither group receives the geographic or priority assignments.
@@ -405,8 +407,6 @@ Only after the Public Archives Office holds both sealed results and opens them t
 - **National assembly:** Draw a region within the polity, then an eligible elected local member from that region. Apply the priority for prior regional service within the selected region.
 - **For each seat:** Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies). Each area's chance equals its population divided by the combined population of all areas with eligible members remaining. An area can be drawn again with its full population weight until it runs out of eligible members.
 - **Within the area:** Apply the priorities and shortfall rules in [§7.3.1 Choosing Members](#731-choosing-members). Give each member in the applicable pool an equal chance. Remove each selected member from the draw.
-
-**Rounding to 100 chances.** For each seat, the Electoral Office allocates 100 equally likely numbers using the sealed sequence after opening. Each area's allocation equals its percentage of the combined population of eligible areas, rounded up or down under [§9.3.3 The Selection Draw](#933-the-selection-draw). The allocations always total 100. Randomized rounding preserves each area’s exact chance on average, even when it is below 1%. The 100 tokens limit neither the number of areas nor the number of candidates.
 
 <a id="713-assembly-size-and-geographic-representation"></a>
 

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2971
+# Archived doc_architecture move history: moves 2891–2972
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -175,3 +175,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and seventieth move (Subcore 19-D §3 and generic uses of body, 2026-12-29).** At the custodian's request, the opening names public offices and explains the capture risks. Five numbered subsections describe the uses. BODY-QUALIFIED-01 and its tests now cover vague selection wording across the corpus. Chapter Nineteen names institutions and panels. No constitutional rule changed.
 
 **Two thousand nine hundred and seventy-first move (Clear all heavy-bullet and inline-list advisory findings in Subcore 10-B and Subcore 8-B — readability batch 1, antigravity, asked in session, 2026-12-29; formatting and readability only).** Split all 36 heavy bullets (>350 visible characters) and all 41 inline-list bullets across `subcore_10.020_standing_assessment.md` (20 heavy, 17 inline → 0/0) and `subcore_08.020_system_alignment_certification_evaluation.md` (16 heavy, 24 inline → 0/0), repairing malformed parenthetical splits in `subcore_08.020` Trace blocks while keeping all rules, duties, thresholds, clocks, and scope unchanged. Reduced corpus-wide `HEAVY-BULLET` from 980 → 944 (-36) and `INLINE-LIST` from 1,000 → 959 (-41), with zero signed-off files touched and zero new shrink-only baseline keys added; verified `make audit-report` passes 197/197 and `make corpus-markdown-audit` passes.
+
+**Two thousand nine hundred and seventy-second move (Mandatory tiered assemblies, 2026-12-29).** The custodian asked for the purpose of sortition up front and made the assembly design mandatory. Chapters Seventeen and Nineteen require every polity adopter to elect local assemblies and draw regional and national members separately from local members. Subcore 19-D §3 states the purpose and uses. The rules of CI-19.205 §8 move to binding §6.3 of Subcore 19-D, including the existing terms, shortfall procedure, service protections, and accountability rules. The assembly term registry follows the move.
