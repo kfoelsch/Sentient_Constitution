@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**, which follows Public Essentials Supply Office. Until 2026-12-28 its text was part of Chapter Seven §3 to §7, and its sections keep those numbers.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**, the first subcore of that chapter, read before the office subcores. Until 2026-12-28 its text was part of Chapter Seven §3 to §7, and its sections keep those numbers.
 >
 > **Upstream:** [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
 > **Downstream:** every Independent Body listed in [Chapter Seven §8 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates), and any other that designated implementation text names.
@@ -416,7 +416,7 @@ A surge starts and ends by verified figures, not by anyone's say-so:
 
 A surge is paid for from the reserve first, down to its minimum, then by the governing authority:
 
-- **Reserve draws:** the Independent Body draws its reserve for surge capacity under *What it may pay for* in [§5.2 The Reserve](#52-the-reserve), down to its minimum. Every draw is published and audited after the surge ends, and the reserve is restored under *Restored* in that subsection; and
+- **Reserve draws:** the Independent Body draws its reserve for surge capacity under [§5.2.4 What the Reserve May Pay For](#524-what-the-reserve-may-pay-for), down to its minimum. Every draw is published and audited after the surge ends, and the reserve is restored under *Restored* in [§5.2.2 Building and Restoring the Reserve](#522-building-and-restoring-the-reserve); and
 - **Reserve at its minimum:** when surge draws have brought the reserve to its minimum while the verified surge or emergency continues, the governing authority that funds the Independent Body must fund the needed surge capacity directly within the Tier A outer bound, and the [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#6-protected-commitments-paid-first) pays this funding first. Failing to fund is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*).
 
 <a id="64-staffing-a-surge"></a>
