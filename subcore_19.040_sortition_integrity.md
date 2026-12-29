@@ -116,11 +116,60 @@ The national draw gives priority to eligible local representatives who have expe
 
 #### 3.3 Public Decisions and Constitutional Participation
 
-A civic lottery can give affected sentients a role in public decisions.
+A public institution may use a civic lottery to hear from affected sentients or to appoint a special inspector, investigator, or oversight panel within its authority. A draw selects who serves. It does not confer power to decide the matter.
 
-- A draw may choose who will set agendas, decide procurement, conduct audits, oversee public work, or review decisions.
-- A deliberative assembly or panel drawn to consider an amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#45-youth-seat-in-constitutional-deliberation) by a separate draw.
-- A jurisdiction or polity may use sortition as its published check on affected sentients’ participation in adoption under [Chapter Twenty-One §12.1 Deliberate Adoption](core_21.000_amendment_ratification.md#121-deliberate-adoption).
+<a id="331-convening-a-panel"></a>
+
+##### 3.3.1 Convening a Panel
+
+An assembly, public office, or other institution responsible for a public decision may convene a panel to examine a proposal, hear objections, or review how a decision was carried out.
+
+- Before the draw, publish the question, who convened the panel, who will act on its report, and how affected sentients can submit evidence and objections.
+- Publish who is eligible, how the pool represents the affected communities, and how many seats are drawn. Preserve each materially affected class's right to representation under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
+- Apply [§4 Published Integrity Rules](#4-published-integrity-rules) and [§5 Operational Safeguards](#5-operational-safeguards). Give members independent briefings that present the evidence for competing positions and disclose conflicts of interest.
+- Fill public seats under [§8 Public Draws](#8-public-draws). Neither the institution under review nor an interested party may pick the reviewers or control what evidence reaches them.
+
+<a id="332-advice-and-public-response"></a>
+
+##### 3.3.2 Advice and Public Response
+
+A panel convened under this section is advisory unless it holds the express authority described in [§3.3.5 Binding Decisions and Forum Review](#335-binding-decisions-and-forum-review).
+
+The panel publishes its recommendations, supporting evidence, reasons, and any dissent, protecting information that must remain confidential. The institution responsible for the decision must publish which recommendations it accepts, changes, or rejects and why. That response forms part of the public record of the decision. If the panel reviews a past decision, the response states what action the institution will take and why.
+
+<a id="333-constitutional-deliberation-and-adoption"></a>
+
+##### 3.3.3 Constitutional Deliberation and Adoption
+
+A drawn panel gives affected sentients a way to take part in constitutional decisions.
+
+- **Deliberation:** An assembly or panel drawn to consider a proposed amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#45-youth-seat-in-constitutional-deliberation) by a separate draw.
+- **Amendment:** The panel submits its report and dissent to the Forum Case Record during the comment window. The Constitutional Forum addresses them in its published reasons under [Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window). The hearing requirements and the forum's power to decide remain in force.
+- **Adoption:** A jurisdiction or polity may use a drawn panel for the published participation check under [Chapter Twenty-One §12.1 Deliberate Adoption](core_21.000_amendment_ratification.md#121-deliberate-adoption). Its adoption record must show who was represented, which objections were raised, and how the adopter answered them. A panel recommendation alone cannot establish adoption.
+
+<a id="334-special-inspectors-and-investigators"></a>
+
+##### 3.3.4 Special Inspectors and Investigators
+
+An assembly or public office may commission a special inspection or investigation of a matter within its responsibilities without first creating a standing office or granting anyone binding authority. A panel under this section may do the same within its assigned question. [§8.1 Which Draws](#81-which-draws) distinguishes filling a public seat from assigning a single matter.
+
+- **Selection:** State what the inquiry will cover and what qualifications it requires. Draw the inspector or investigator from qualified candidates screened for conflicts. Follow [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), including its mandatory backup routes.
+- **Fact-finding:** Inspectors may examine work, sites, and records they may lawfully access. Investigators may interview willing witnesses, gather and preserve evidence, and test competing accounts. Appointment alone authorizes no forced entry, search, seizure, or compelled testimony.
+- **Findings:** Report the evidence, disputed facts, and recommended action to the commissioning institution. It publishes the findings and its reasoned response subject to protections for witnesses, confidential records, and ongoing proceedings. The inspector or investigator may refer a matter directly to the competent office or forum.
+- **Separation:** The fact-finder may not decide charges, sanctions, liability, or a binding order on the same matter. [Subcore 6-A §8 Investigation Roles and Required Separations](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) applies. An appointment cannot displace an investigation or referral this Constitution requires.
+
+<a id="335-binding-decisions-and-forum-review"></a>
+
+##### 3.3.5 Binding Decisions and Forum Review
+
+A special oversight panel may issue a binding decision only where this Constitution or a lawful rule made under it expressly grants that power. Before the draw, the published grant must identify the matters the panel may decide, whom it may bind, the orders it may issue, and the limits on those orders.
+
+- **Authority:** No institution may grant a power it lacks or transfer a decision reserved to another institution. The panel must respect [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and, where applicable, [Subcore 6-A §4 Composition of Delegated Binding Bodies](subcore_06.010_constitutional_lanes.md#4-composition-of-delegated-binding-bodies).
+- **Decision:** Give affected parties notice and a fair opportunity to answer the evidence. Record the decision, its authority, evidence, reasons, dissent, and route for challenge in the Act Record. Publish the decision and reasons subject to the applicable disclosure protections.
+- **Challenge:** Any affected sentient or institution may challenge the decision before an independent forum. The ordinary routing rules in [Chapter Fifteen §4.3 Default Venue](core_15.000_forum.md#43-default-venue) apply. No one who investigated the matter or made the decision may hear the challenge.
+- **Remedy:** The forum may pause the decision to prevent harm or preserve effective relief. It may overturn the decision and order a correction or a fresh decision if the panel exceeded its authority, violated a right, failed to follow required procedure, or lacked sufficient evidence.
+
+The limits on exceptional powers oversight panels in [Subcore 18-F §5.3 What It Does](subcore_18.060_exceptional_powers_oversight.md#53-what-it-does) still apply. Those panels may neither command operations nor approve measures.
 
 <a id="34-funding-evaluation-and-audit"></a>
 
@@ -206,7 +255,7 @@ Published contact bars and challenge routes protect drawn members and let anyone
 
 #### 4.5 Youth Seat in Constitutional Deliberation
 
-A sortition body drawn by lot to deliberate on a proposed amendment to this Constitution, or on a [Foundational Constitutional Choice](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
+An assembly or panel drawn by lot to deliberate on a proposed amendment to this Constitution, or on a [Foundational Constitutional Choice](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
 
 <a id="5-operational-safeguards"></a>
 
