@@ -330,7 +330,7 @@ Where no one will supply at the published price:
 
 *In plain terms: other offices supply figures, build works, run bidding, and check results. None is under another.*
 
-The office works with other institutions under the three subsections below.
+The office works with other institutions under the subsections below.
 
 <a id="101-supply-support-and-building"></a>
 #### 10.1 Supply, Support, and Building
@@ -369,6 +369,11 @@ These offices help it find skills and stay honest:
 - **For figures and checks:**
   - **Statistics:** [Public Information Office](subcore_07.records_information.md#public-information-office) publishes supply statistics; and
   - **Audit:** [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies its figures and the results of listed work.
+
+<a id="104-steward-of-the-civil-registry-network"></a>
+#### 10.4 Steward of the Civil Registry Network
+
+The office is steward of a shared record network, [Public Refuge and Civil Registry Office §6.1 The Civil Registry Network](subcore_07.services_refuge_and_civil_registry.md#61-the-civil-registry-network), under [Subcore 4-B §8.4 Someone Answers for It](../subcore_04.020_data_governance_and_control.md#84-someone-answers-for-it). It keeps the network secure and running, and cannot read, enter, or change what the network keeps. It asks nothing of the network for its own work.
 
 <a id="11-records-audit-and-challenge"></a>
 ### 11. Records, Audit, and Challenge

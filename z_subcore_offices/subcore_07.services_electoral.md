@@ -150,7 +150,7 @@ These rules are special to this office:
   - branches, merges, and deaths; and
   - sentience-status decisions and standing locks.
 
-  It obtains only what the roll needs, and uses it for nothing else.
+  It obtains only what the roll needs, and uses it for nothing else. What comes from the civil registry comes only through [§4.6 The Link to the Civil Registry](#46-the-link-to-the-civil-registry).
 
 <a id="4-the-electorate-roll"></a>
 
@@ -216,6 +216,52 @@ Before each vote, the office applies four roll safeguards — fair registration 
 - **Privacy:** the roll is **Type I** (*Personal Data*) under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications). The office publishes aggregate counts by tier, area, and kind of sentient as **Type O** (*Open Public Oversight Baseline Disclosure Data*), never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
 - **Growth of the roll:** before each vote on a **Foundational Constitutional Choice**, the office publishes how much the roll grew over the year before it closed, and whether [Subcore 19-C §7.2 Second Vote after Fast Growth (Adopter-Tunable)](../subcore_19.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable) calls for a second vote.
 - **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 19-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
+
+<a id="45-the-electorate-roll-network"></a>
+#### 4.5 The Electorate Roll Network
+
+*In plain terms: the list of who may vote is kept on a shared network, so no office can quietly add or drop a voter. It never knows how anyone voted.*
+
+The **Electorate Roll Network** is the [shared record network](../subcore_04.020_data_governance_and_control.md#8-shared-record-networks) for the electorate roll of every tier. Every rule of [Subcore 4-B §8 Shared Record Networks](../subcore_04.020_data_governance_and_control.md#8-shared-record-networks) applies to it.
+
+<a id="451-what-it-is"></a>
+##### 4.5.1 What It Is
+
+The network keeps who may vote, and never how they voted:
+
+- **What it holds:** each entry on the roll, its voting area, the date its residence period began, and any pending or paused status.
+- **What it never holds:** a vote, or how anyone voted.
+  - **Ballot-issued marks:** a mark that a ballot was issued stops a second ballot in the same vote. It is erased, from the trail as well, once the result can no longer be challenged.
+- **System class:** it is a Class A system.
+- **Steward:** the [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office).
+
+<a id="452-who-may-do-what"></a>
+##### 4.5.2 Who May Do What
+
+The office enters the roll, and others confirm what it enters:
+
+- **Never on the office's word alone:** the Electoral Office enters, changes, and removes entries. Each time, it relies on a fact confirmed from outside the office, by the civil registry, another public body, or a forum. Where a sentient brings their own proof, a second member of the office checks it.
+- **Pauses come only from forums:** the network refuses a pause or a restoration without the forum's decision.
+- **Voting goes on if the network fails:** each polling place has a sealed copy of its part of the closed roll. Voting and counting machines never connect to the network.
+
+<a id="453-starting-up"></a>
+##### 4.5.3 Starting Up
+
+The network starts by a published date:
+
+- **Before the network runs:** the office keeps the roll itself, with a second copy at an independent institution. It moves it onto the network by the date the adopter's [Adoption Transition Record](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) sets.
+
+<a id="46-the-link-to-the-civil-registry"></a>
+#### 4.6 The Link to the Civil Registry
+
+*In plain terms: the registry tells the roll only what the roll needs to know, and the roll tells the registry nothing.*
+
+This is the published rule that [Subcore 4-B §5.2 Constraint on cross-domain linkage](../subcore_04.020_data_governance_and_control.md#52-constraint-on-cross-domain-linkage) requires for a link between the Civil Registry Network ([Public Refuge and Civil Registry Office §6.1 The Civil Registry Network](subcore_07.services_refuge_and_civil_registry.md#61-the-civil-registry-network)) and the Electorate Roll Network:
+
+- **What the roll may learn:** only that a sentient is a distinct, registered subject, the date that began, and when a death or merge ends an entry.
+- **One way only:** nothing passes from the roll to the registry.
+- **Open to the sentient:** each message is logged, and the sentient it is about can see it.
+- **No link to standing:** the roll has no link to the Standing Network ([Subcore 10-B §7.11 The Standing Network](../subcore_10.020_standing_assessment.md#711-the-standing-network)). A forum that sets or lifts a voting lock tells the Electoral Office itself.
 
 <a id="5-running-and-counting-votes"></a>
 

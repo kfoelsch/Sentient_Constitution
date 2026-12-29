@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2936
+# Archived doc_architecture move history: moves 2891–2937
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -105,3 +105,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and thirty-fifth move (Chapter Two Part A sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_02.000_values_principles.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.
 
 **Two thousand nine hundred and thirty-sixth move (Chapter Four Part A sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_04.000_rights_part_a.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.
+
+**Two thousand nine hundred and thirty-seventh move (Chapter Four Part C sign-off renewed, custodian, asked in the project thread, 2026-12-28; wording and record only).** In `core_04.020_rights_part_c.md`, two citations that repeated the linked title in parentheses after the renaming of move 2919 now appear once. No rule changed. The custodian renewed sign-off for `core_04.020_rights_part_c.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.

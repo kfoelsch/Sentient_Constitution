@@ -198,6 +198,40 @@ The office maintains the neutral civil and sentient registry on these terms:
 - **Derived and newly recognized sentients:** where a Technical Forum Domain issues a positive sentience-status determination under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), or where a new sentient is lawfully created under [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*), this office records the registration and issues independent legal documentation separate from any parent system.
 - **Minimal disclosure:** civil-registry credentials prove only the specific attribute required for a transaction and never expose refuge history, origin, or sensitive personal data.
 
+<a id="61-the-civil-registry-network"></a>
+#### 6.1 The Civil Registry Network
+
+*In plain terms: the public record of who was born, created, recognized, or has died is kept on a shared network. The registry office has permission to enter it, never alone, and other offices get only the one answer they need.*
+
+The **Civil Registry Network** is the [shared record network](../subcore_04.020_data_governance_and_control.md#8-shared-record-networks) for civil and sentient registration. Every rule of [Subcore 4-B §8 Shared Record Networks](../subcore_04.020_data_governance_and_control.md#8-shared-record-networks) applies to it.
+
+<a id="611-what-it-is"></a>
+##### 6.1.1 What It Is
+
+The network keeps the public's civil and sentient registry, and nothing about refuge claims:
+
+- **What it holds:** births, creations, recognitions of sentience, branches that elect to be distinct, merges, deaths, names, and guardianship.
+- **What it never holds:** refuge claims, or any mark that a sentient made one. Those files stay apart, behind the claimant firewall.
+- **System class:** it is a Class A system.
+- **Steward:** the [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office).
+
+<a id="612-who-may-do-what"></a>
+##### 6.1.2 Who May Do What
+
+No one enters the registry alone, and no one sees more than they need:
+
+- **Two to make an entry:** someone who knows of the event reports it, such as the sentient, a family member, a birth attendant, or the forum that decided it. A registrar of the office checks it and enters it. No one enters an event they reported.
+- **Deaths and merges:** these also need a finding by someone qualified who gains nothing from it. A sentient wrongly entered as dead is restored the same day they show it, and any further checking follows.
+- **What other offices see:** the answer to one question, such as whether a sentient is registered. The Public Information Office gets only counts.
+- **Enforcement:** it sees nothing without a forum's order for one named matter.
+
+<a id="613-starting-up"></a>
+##### 6.1.3 Starting Up
+
+The network starts by a published date:
+
+- **Before the network runs:** the office keeps the civil and sentient registry itself, with a second copy at an independent institution. It moves it onto the network by the date the adopter's [Adoption Transition Record](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) sets.
+
 <a id="7-working-with-the-other-offices"></a>
 ### 7. Working with the Other Offices
 
@@ -229,8 +263,9 @@ These offices handle outbound travel credentials or immediate Rights-Floor servi
 
 These offices handle voting rolls, aggregate statistics, or privacy audits:
 
-- **Electoral Office and Public Information Office:** [Electoral Office](subcore_07.services_electoral.md#electoral-office) receives only minimum eligibility confirmations required by law for electorate-roll inclusion, and [Public Information Office](subcore_07.records_information.md#public-information-office) receives aggregate demographic counts without personal identifiers.
+- **Electoral Office and Public Information Office:** [Electoral Office](subcore_07.services_electoral.md#electoral-office) receives only the facts named in [Electoral Office §4.6 The Link to the Civil Registry](subcore_07.services_electoral.md#46-the-link-to-the-civil-registry), and [Public Information Office](subcore_07.records_information.md#public-information-office) receives aggregate demographic counts without personal identifiers.
 - **Public Data Protection Office:** [Public Data Protection Office](subcore_07.records_data_protection.md#public-data-protection-office) audits the technical firewalls protecting refuge-claim and civil-registry files.
+- **Public Essentials Supply Office:** [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) is steward of the network in [§6.1 The Civil Registry Network](#61-the-civil-registry-network). It cannot read, enter, or change what the network keeps.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge

@@ -555,7 +555,10 @@ Each refusal must state its basis, what is kept, and for how long. Kept data mus
 
 - Upstream: [Article XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*); [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 - Read with: [Subcore 8-G §9 Failure and Recovery](subcore_08.070_duties_by_system_class.md#9-failure-and-recovery); **CS-4.330** (*Decentralized continuity and partition resilience*).
-- Downstream: [Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network).
+- Downstream:
+  - [Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network);
+  - [Public Refuge and Civil Registry Office §6.1 The Civil Registry Network](z_subcore_offices/subcore_07.services_refuge_and_civil_registry.md#61-the-civil-registry-network); and
+  - [Electoral Office §4.5 The Electorate Roll Network](z_subcore_offices/subcore_07.services_electoral.md#45-the-electorate-roll-network).
 
 </details>
 

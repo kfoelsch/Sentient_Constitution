@@ -220,6 +220,11 @@ These institutions rely on or feed the permanent historical record:
 - **All public bodies and forums:** every Independent Office, assembly, executive body, and forum family deposits its official public acts automatically, and [Subcore 16-D Forum Record Retention and Custody](../subcore_16.040_forum_record_retention_custody.md#subcore-16-d-forum-record-retention-and-custody) governs the handoff of permanent Forum Case Records.
 - **Electoral Office:** the archive holds the sealed results of every public draw that fills a seat and opens them together in public, under [Subcore 19-D §8.4 Keeping the Two Groups Apart](../subcore_19.040_sortition_integrity.md#84-keeping-the-two-groups-apart).
 
+<a id="73-steward-of-the-standing-network"></a>
+#### 7.3 Steward of the Standing Network
+
+The office is steward of a shared record network, [Subcore 10-B §7.11 The Standing Network](../subcore_10.020_standing_assessment.md#711-the-standing-network), under [Subcore 4-B §8.4 Someone Answers for It](../subcore_04.020_data_governance_and_control.md#84-someone-answers-for-it). It keeps the network secure and running, and cannot read, enter, or change what the network keeps. Nothing on that network enters the public archive because of this role.
+
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge
 

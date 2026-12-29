@@ -388,7 +388,9 @@ The office collects only what this file requires, and keeps an ordinary entry fo
 
 The office works with the other institutions as follows:
 
-- **The Electoral Office:** it keeps the selection-funding register, and files with this office the entries that concern interested parties.
+- **The Electoral Office:**
+  - **Its filings:** it keeps the selection-funding register, and files with this office the entries that concern interested parties.
+  - **The roll's network:** this office is steward of a shared record network, [Electoral Office §4.5 The Electorate Roll Network](subcore_07.services_electoral.md#45-the-electorate-roll-network), under [Subcore 4-B §8.4 Someone Answers for It](../subcore_04.020_data_governance_and_control.md#84-someone-answers-for-it). It keeps the network secure and running, and cannot read, enter, or change what the network keeps. It uses nothing from the network in the influence register.
 - **The Public Audit Office:** it audits reconciliations under [Subcore 4-F §8 Disclosure Audits](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and audits this office as §10 (*Records, Audit, and Challenge*) provides.
 - **The Public Information Office:** it may use the register's published figures in its measures of constitutional results. It does not direct the register.
 - **Covered bodies and their integrity seats:** they keep their own copies of their influence records, and investigate the triggers this office refers, under Subcore 4-F §4 (*What a Trigger Sets Off*).

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T15:28:38+00:00",
+  "generated_at": "2026-12-29T15:32:34+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1339,9 +1339,9 @@
       ]
     },
     "subcore_04.020_data_governance_and_control.md": {
-      "total_lines": 642,
+      "total_lines": 645,
       "sections": [
-        {"header":"SUBCORE 4-B: DATA GOVERNANCE, TYPE O BASELINE, AND SENTIENT CONTROL","level":1,"line_start":2,"line_end":642,"anchor":"#subcore-4-b-data-governance-and-control"},
+        {"header":"SUBCORE 4-B: DATA GOVERNANCE, TYPE O BASELINE, AND SENTIENT CONTROL","level":1,"line_start":2,"line_end":645,"anchor":"#subcore-4-b-data-governance-and-control"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":42,"anchor":null},
         {"header":"2. Why Data Governance Is Shared","level":3,"line_start":43,"line_end":78,"anchor":null},
         {"header":"3. Proportional access and handling","level":3,"line_start":79,"line_end":111,"anchor":"#3-proportional-access-and-handling"},
@@ -1371,12 +1371,12 @@
         {"header":"7.3.1 Collection notice","level":5,"line_start":508,"line_end":522,"anchor":"#731-collection-notice"},
         {"header":"7.3.2 Deletion on request","level":5,"line_start":523,"line_end":537,"anchor":"#732-deletion-on-request"},
         {"header":"7.3.3 Grounds for keeping data","level":5,"line_start":538,"line_end":551,"anchor":"#733-grounds-for-keeping-data"},
-        {"header":"8. Shared Record Networks","level":3,"line_start":552,"line_end":642,"anchor":"#8-shared-record-networks"},
-        {"header":"8.1 Permission, Not Ownership","level":4,"line_start":572,"line_end":584,"anchor":"#81-permission-not-ownership"},
-        {"header":"8.2 Spread So That Nothing Is Lost","level":4,"line_start":585,"line_end":596,"anchor":"#82-spread-so-that-nothing-is-lost"},
-        {"header":"8.3 Private by Design","level":4,"line_start":597,"line_end":609,"anchor":"#83-private-by-design"},
-        {"header":"8.4 Someone Answers for It","level":4,"line_start":610,"line_end":621,"anchor":"#84-someone-answers-for-it"},
-        {"header":"8.5 No One Builds Up Access","level":4,"line_start":622,"line_end":642,"anchor":"#85-no-one-builds-up-access"}
+        {"header":"8. Shared Record Networks","level":3,"line_start":552,"line_end":645,"anchor":"#8-shared-record-networks"},
+        {"header":"8.1 Permission, Not Ownership","level":4,"line_start":575,"line_end":587,"anchor":"#81-permission-not-ownership"},
+        {"header":"8.2 Spread So That Nothing Is Lost","level":4,"line_start":588,"line_end":599,"anchor":"#82-spread-so-that-nothing-is-lost"},
+        {"header":"8.3 Private by Design","level":4,"line_start":600,"line_end":612,"anchor":"#83-private-by-design"},
+        {"header":"8.4 Someone Answers for It","level":4,"line_start":613,"line_end":624,"anchor":"#84-someone-answers-for-it"},
+        {"header":"8.5 No One Builds Up Access","level":4,"line_start":625,"line_end":645,"anchor":"#85-no-one-builds-up-access"}
       ]
     },
     "subcore_04.030_data_types_open_and_audit.md": {
@@ -3399,9 +3399,9 @@
       ]
     },
     "z_subcore_offices/subcore_07.living_essentials_supply.md": {
-      "total_lines": 453,
+      "total_lines": 458,
       "sections": [
-        {"header":"Public Essentials Supply Office","level":1,"line_start":2,"line_end":453,"anchor":"#public-essentials-supply-office"},
+        {"header":"Public Essentials Supply Office","level":1,"line_start":2,"line_end":458,"anchor":"#public-essentials-supply-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":75,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Essentials Supply Office Exists","level":3,"line_start":76,"line_end":110,"anchor":"#2-why-the-public-essentials-supply-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":111,"line_end":148,"anchor":"#3-independence-and-placement"},
@@ -3418,16 +3418,17 @@
         {"header":"9.1 The Supply Plan","level":4,"line_start":291,"line_end":299,"anchor":"#91-the-supply-plan"},
         {"header":"9.2 Buying Ahead and Backing Contributors","level":4,"line_start":300,"line_end":309,"anchor":"#92-buying-ahead-and-backing-contributors"},
         {"header":"9.3 Supplier of Last Resort","level":4,"line_start":310,"line_end":318,"anchor":"#93-supplier-of-last-resort"},
-        {"header":"10. Working with Other Institutions","level":3,"line_start":319,"line_end":373,"anchor":"#10-working-with-other-institutions"},
+        {"header":"10. Working with Other Institutions","level":3,"line_start":319,"line_end":378,"anchor":"#10-working-with-other-institutions"},
         {"header":"10.1 Supply, Support, and Building","level":4,"line_start":336,"line_end":349,"anchor":"#101-supply-support-and-building"},
         {"header":"10.2 Buying and Markets","level":4,"line_start":350,"line_end":359,"anchor":"#102-buying-and-markets"},
         {"header":"10.3 Skills, Figures, and Checks","level":4,"line_start":360,"line_end":373,"anchor":"#103-skills-figures-and-checks"},
-        {"header":"11. Records, Audit, and Challenge","level":3,"line_start":374,"line_end":401,"anchor":"#11-records-audit-and-challenge"},
-        {"header":"12. Statistical Process Control","level":3,"line_start":402,"line_end":453,"anchor":"#12-statistical-process-control"},
-        {"header":"12.1 Processes It Watches","level":4,"line_start":419,"line_end":428,"anchor":"#121-processes-it-watches"},
-        {"header":"12.2 Capacity","level":4,"line_start":429,"line_end":433,"anchor":"#122-capacity"},
-        {"header":"12.3 Security Incidents","level":4,"line_start":434,"line_end":444,"anchor":"#123-security-incidents"},
-        {"header":"12.4 Learning from Patterns","level":4,"line_start":445,"line_end":453,"anchor":"#124-learning-from-patterns"}
+        {"header":"10.4 Steward of the Civil Registry Network","level":4,"line_start":374,"line_end":378,"anchor":"#104-steward-of-the-civil-registry-network"},
+        {"header":"11. Records, Audit, and Challenge","level":3,"line_start":379,"line_end":406,"anchor":"#11-records-audit-and-challenge"},
+        {"header":"12. Statistical Process Control","level":3,"line_start":407,"line_end":458,"anchor":"#12-statistical-process-control"},
+        {"header":"12.1 Processes It Watches","level":4,"line_start":424,"line_end":433,"anchor":"#121-processes-it-watches"},
+        {"header":"12.2 Capacity","level":4,"line_start":434,"line_end":438,"anchor":"#122-capacity"},
+        {"header":"12.3 Security Incidents","level":4,"line_start":439,"line_end":449,"anchor":"#123-security-incidents"},
+        {"header":"12.4 Learning from Patterns","level":4,"line_start":450,"line_end":458,"anchor":"#124-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.living_health.md": {
@@ -3936,24 +3937,25 @@
       ]
     },
     "z_subcore_offices/subcore_07.records_archives.md": {
-      "total_lines": 302,
+      "total_lines": 307,
       "sections": [
-        {"header":"Public Archives Office","level":1,"line_start":2,"line_end":302,"anchor":"#public-archives-office"},
+        {"header":"Public Archives Office","level":1,"line_start":2,"line_end":307,"anchor":"#public-archives-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Archives Office Exists","level":3,"line_start":72,"line_end":105,"anchor":"#2-why-the-public-archives-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":106,"line_end":127,"anchor":"#3-independence-and-placement"},
         {"header":"4. Mandatory Archival Ingestion and Tamper-Evident Custody","level":3,"line_start":128,"line_end":148,"anchor":"#4-mandatory-archival-ingestion-and-tamper-evident-custody"},
         {"header":"5. Open Public Access and Durable Formats","level":3,"line_start":149,"line_end":168,"anchor":"#5-open-public-access-and-durable-formats"},
         {"header":"6. Scheduled Release of Delayed Records","level":3,"line_start":169,"line_end":188,"anchor":"#6-scheduled-release-of-delayed-records"},
-        {"header":"7. Working with the Other Offices","level":3,"line_start":189,"line_end":223,"anchor":"#7-working-with-the-other-offices"},
+        {"header":"7. Working with the Other Offices","level":3,"line_start":189,"line_end":228,"anchor":"#7-working-with-the-other-offices"},
         {"header":"7.1 Standards, Data Protection, and Information Offices","level":4,"line_start":206,"line_end":214,"anchor":"#71-standards-data-protection-and-information-offices"},
         {"header":"7.2 Stewardship and All Originating Bodies","level":4,"line_start":215,"line_end":223,"anchor":"#72-stewardship-and-all-originating-bodies"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":224,"line_end":251,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":252,"line_end":302,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":269,"line_end":277,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":278,"line_end":282,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":283,"line_end":293,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":294,"line_end":302,"anchor":"#94-learning-from-patterns"}
+        {"header":"7.3 Steward of the Standing Network","level":4,"line_start":224,"line_end":228,"anchor":"#73-steward-of-the-standing-network"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":229,"line_end":256,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":257,"line_end":307,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":274,"line_end":282,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":283,"line_end":287,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":288,"line_end":298,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":299,"line_end":307,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.records_creation_and_invention.md": {
@@ -4003,9 +4005,9 @@
       ]
     },
     "z_subcore_offices/subcore_07.records_disclosure.md": {
-      "total_lines": 477,
+      "total_lines": 479,
       "sections": [
-        {"header":"Public Disclosure Office","level":1,"line_start":2,"line_end":477,"anchor":"#public-disclosure-office"},
+        {"header":"Public Disclosure Office","level":1,"line_start":2,"line_end":479,"anchor":"#public-disclosure-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":78,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Disclosure Office Exists","level":3,"line_start":79,"line_end":123,"anchor":"#2-why-the-public-disclosure-office-exists"},
         {"header":"2.1 Gaps Without a Central Register","level":4,"line_start":94,"line_end":106,"anchor":"#21-gaps-without-a-central-register"},
@@ -4030,13 +4032,13 @@
         {"header":"8.1 Published or Not","level":4,"line_start":354,"line_end":361,"anchor":"#81-published-or-not"},
         {"header":"8.2 Whose Entries","level":4,"line_start":362,"line_end":369,"anchor":"#82-whose-entries"},
         {"header":"8.3 How Long","level":4,"line_start":370,"line_end":374,"anchor":"#83-how-long"},
-        {"header":"9. Working with the Other Offices","level":3,"line_start":375,"line_end":396,"anchor":"#9-working-with-the-other-offices"},
-        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":397,"line_end":427,"anchor":"#10-records-audit-and-challenge"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":428,"line_end":477,"anchor":"#11-statistical-process-control"},
-        {"header":"11.1 Processes It Watches","level":4,"line_start":444,"line_end":452,"anchor":"#111-processes-it-watches"},
-        {"header":"11.2 Capacity","level":4,"line_start":453,"line_end":457,"anchor":"#112-capacity"},
-        {"header":"11.3 Security Incidents","level":4,"line_start":458,"line_end":468,"anchor":"#113-security-incidents"},
-        {"header":"11.4 Learning from Patterns","level":4,"line_start":469,"line_end":477,"anchor":"#114-learning-from-patterns"}
+        {"header":"9. Working with the Other Offices","level":3,"line_start":375,"line_end":398,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":399,"line_end":429,"anchor":"#10-records-audit-and-challenge"},
+        {"header":"11. Statistical Process Control","level":3,"line_start":430,"line_end":479,"anchor":"#11-statistical-process-control"},
+        {"header":"11.1 Processes It Watches","level":4,"line_start":446,"line_end":454,"anchor":"#111-processes-it-watches"},
+        {"header":"11.2 Capacity","level":4,"line_start":455,"line_end":459,"anchor":"#112-capacity"},
+        {"header":"11.3 Security Incidents","level":4,"line_start":460,"line_end":470,"anchor":"#113-security-incidents"},
+        {"header":"11.4 Learning from Patterns","level":4,"line_start":471,"line_end":479,"anchor":"#114-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.records_information.md": {
@@ -4255,40 +4257,45 @@
       ]
     },
     "z_subcore_offices/subcore_07.services_electoral.md": {
-      "total_lines": 448,
+      "total_lines": 494,
       "sections": [
-        {"header":"Electoral Office","level":1,"line_start":2,"line_end":448,"anchor":"#electoral-office"},
+        {"header":"Electoral Office","level":1,"line_start":2,"line_end":494,"anchor":"#electoral-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":22,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Electoral Office Exists","level":3,"line_start":75,"line_end":115,"anchor":"#2-why-the-electoral-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":116,"line_end":156,"anchor":"#3-independence-and-placement"},
         {"header":"3.1 Who Sits","level":4,"line_start":133,"line_end":142,"anchor":"#31-who-sits"},
         {"header":"3.2 Also for This Office","level":4,"line_start":143,"line_end":156,"anchor":"#32-also-for-this-office"},
-        {"header":"4. The Electorate Roll","level":3,"line_start":157,"line_end":221,"anchor":"#4-the-electorate-roll"},
+        {"header":"4. The Electorate Roll","level":3,"line_start":157,"line_end":267,"anchor":"#4-the-electorate-roll"},
         {"header":"4.1 Eligibility and Entries","level":4,"line_start":174,"line_end":189,"anchor":"#41-eligibility-and-entries"},
         {"header":"4.2 Entries Not Yet Settled or Limited","level":4,"line_start":190,"line_end":202,"anchor":"#42-entries-not-yet-settled-or-limited"},
         {"header":"4.3 Access and Corrections","level":4,"line_start":203,"line_end":210,"anchor":"#43-access-and-corrections"},
-        {"header":"4.4 Voting and Safeguards","level":4,"line_start":211,"line_end":221,"anchor":"#44-voting-and-safeguards"},
-        {"header":"5. Running and Counting Votes","level":3,"line_start":222,"line_end":271,"anchor":"#5-running-and-counting-votes"},
-        {"header":"5.1 Before and During the Vote","level":4,"line_start":243,"line_end":251,"anchor":"#51-before-and-during-the-vote"},
-        {"header":"5.2 Counting and Results","level":4,"line_start":252,"line_end":259,"anchor":"#52-counting-and-results"},
-        {"header":"5.3 Checking the Result","level":4,"line_start":260,"line_end":271,"anchor":"#53-checking-the-result"},
-        {"header":"6. Emergencies","level":3,"line_start":272,"line_end":289,"anchor":"#6-emergencies"},
-        {"header":"7. Selection-Funding Register","level":3,"line_start":290,"line_end":317,"anchor":"#7-selection-funding-register"},
-        {"header":"8. Public Draws","level":3,"line_start":318,"line_end":334,"anchor":"#8-public-draws"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":335,"line_end":363,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Proportional Scaling","level":3,"line_start":364,"line_end":380,"anchor":"#10-proportional-scaling"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":381,"line_end":448,"anchor":"#11-statistical-process-control"},
-        {"header":"11.1 Processes It Watches","level":4,"line_start":397,"line_end":409,"anchor":"#111-processes-it-watches"},
-        {"header":"11.2 Security Incidents That Could Compromise the Vote","level":4,"line_start":410,"line_end":448,"anchor":"#112-security-incidents-that-could-compromise-the-vote"},
-        {"header":"11.2.1 Machines, Ballots, and Custody","level":5,"line_start":415,"line_end":423,"anchor":"#1121-machines-ballots-and-custody"},
-        {"header":"11.2.2 Roll, Voters, and Draws","level":5,"line_start":424,"line_end":433,"anchor":"#1122-roll-voters-and-draws"},
-        {"header":"11.2.3 Incident Review, Security Details, and Reporting","level":5,"line_start":434,"line_end":448,"anchor":"#1123-incident-review-security-details-and-reporting"}
+        {"header":"4.4 Voting and Safeguards","level":4,"line_start":211,"line_end":220,"anchor":"#44-voting-and-safeguards"},
+        {"header":"4.5 The Electorate Roll Network","level":4,"line_start":221,"line_end":254,"anchor":"#45-the-electorate-roll-network"},
+        {"header":"4.5.1 What It Is","level":5,"line_start":228,"line_end":238,"anchor":"#451-what-it-is"},
+        {"header":"4.5.2 Who May Do What","level":5,"line_start":239,"line_end":247,"anchor":"#452-who-may-do-what"},
+        {"header":"4.5.3 Starting Up","level":5,"line_start":248,"line_end":254,"anchor":"#453-starting-up"},
+        {"header":"4.6 The Link to the Civil Registry","level":4,"line_start":255,"line_end":267,"anchor":"#46-the-link-to-the-civil-registry"},
+        {"header":"5. Running and Counting Votes","level":3,"line_start":268,"line_end":317,"anchor":"#5-running-and-counting-votes"},
+        {"header":"5.1 Before and During the Vote","level":4,"line_start":289,"line_end":297,"anchor":"#51-before-and-during-the-vote"},
+        {"header":"5.2 Counting and Results","level":4,"line_start":298,"line_end":305,"anchor":"#52-counting-and-results"},
+        {"header":"5.3 Checking the Result","level":4,"line_start":306,"line_end":317,"anchor":"#53-checking-the-result"},
+        {"header":"6. Emergencies","level":3,"line_start":318,"line_end":335,"anchor":"#6-emergencies"},
+        {"header":"7. Selection-Funding Register","level":3,"line_start":336,"line_end":363,"anchor":"#7-selection-funding-register"},
+        {"header":"8. Public Draws","level":3,"line_start":364,"line_end":380,"anchor":"#8-public-draws"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":381,"line_end":409,"anchor":"#9-records-audit-and-challenge"},
+        {"header":"10. Proportional Scaling","level":3,"line_start":410,"line_end":426,"anchor":"#10-proportional-scaling"},
+        {"header":"11. Statistical Process Control","level":3,"line_start":427,"line_end":494,"anchor":"#11-statistical-process-control"},
+        {"header":"11.1 Processes It Watches","level":4,"line_start":443,"line_end":455,"anchor":"#111-processes-it-watches"},
+        {"header":"11.2 Security Incidents That Could Compromise the Vote","level":4,"line_start":456,"line_end":494,"anchor":"#112-security-incidents-that-could-compromise-the-vote"},
+        {"header":"11.2.1 Machines, Ballots, and Custody","level":5,"line_start":461,"line_end":469,"anchor":"#1121-machines-ballots-and-custody"},
+        {"header":"11.2.2 Roll, Voters, and Draws","level":5,"line_start":470,"line_end":479,"anchor":"#1122-roll-voters-and-draws"},
+        {"header":"11.2.3 Incident Review, Security Details, and Reporting","level":5,"line_start":480,"line_end":494,"anchor":"#1123-incident-review-security-details-and-reporting"}
       ]
     },
     "z_subcore_offices/subcore_07.services_refuge_and_civil_registry.md": {
-      "total_lines": 314,
+      "total_lines": 349,
       "sections": [
-        {"header":"Public Refuge and Civil Registry Office","level":1,"line_start":2,"line_end":314,"anchor":"#public-refuge-and-civil-registry-office"},
+        {"header":"Public Refuge and Civil Registry Office","level":1,"line_start":2,"line_end":349,"anchor":"#public-refuge-and-civil-registry-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Refuge and Civil Registry Office Exists","level":3,"line_start":72,"line_end":109,"anchor":"#2-why-the-public-refuge-and-civil-registry-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":110,"line_end":131,"anchor":"#3-independence-and-placement"},
@@ -4296,16 +4303,20 @@
         {"header":"4.1 Fair and Timely Refuge Intake","level":4,"line_start":147,"line_end":155,"anchor":"#41-fair-and-timely-refuge-intake"},
         {"header":"4.2 Reasoned Decisions and Appeal","level":4,"line_start":156,"line_end":160,"anchor":"#42-reasoned-decisions-and-appeal"},
         {"header":"5. Non-Statelessness and Interim Continuity","level":3,"line_start":161,"line_end":180,"anchor":"#5-non-statelessness-and-interim-continuity"},
-        {"header":"6. Neutral Civil and Sentient Registry","level":3,"line_start":181,"line_end":201,"anchor":"#6-neutral-civil-and-sentient-registry"},
-        {"header":"7. Working with the Other Offices","level":3,"line_start":202,"line_end":235,"anchor":"#7-working-with-the-other-offices"},
-        {"header":"7.1 Consular, Support, Housing, and Health Offices","level":4,"line_start":219,"line_end":227,"anchor":"#71-consular-support-housing-and-health-offices"},
-        {"header":"7.2 Electoral, Information, and Data Protection Offices","level":4,"line_start":228,"line_end":235,"anchor":"#72-electoral-information-and-data-protection-offices"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":236,"line_end":263,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":264,"line_end":314,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":281,"line_end":289,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":290,"line_end":294,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":295,"line_end":305,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":306,"line_end":314,"anchor":"#94-learning-from-patterns"}
+        {"header":"6. Neutral Civil and Sentient Registry","level":3,"line_start":181,"line_end":235,"anchor":"#6-neutral-civil-and-sentient-registry"},
+        {"header":"6.1 The Civil Registry Network","level":4,"line_start":202,"line_end":235,"anchor":"#61-the-civil-registry-network"},
+        {"header":"6.1.1 What It Is","level":5,"line_start":209,"line_end":218,"anchor":"#611-what-it-is"},
+        {"header":"6.1.2 Who May Do What","level":5,"line_start":219,"line_end":228,"anchor":"#612-who-may-do-what"},
+        {"header":"6.1.3 Starting Up","level":5,"line_start":229,"line_end":235,"anchor":"#613-starting-up"},
+        {"header":"7. Working with the Other Offices","level":3,"line_start":236,"line_end":270,"anchor":"#7-working-with-the-other-offices"},
+        {"header":"7.1 Consular, Support, Housing, and Health Offices","level":4,"line_start":253,"line_end":261,"anchor":"#71-consular-support-housing-and-health-offices"},
+        {"header":"7.2 Electoral, Information, and Data Protection Offices","level":4,"line_start":262,"line_end":270,"anchor":"#72-electoral-information-and-data-protection-offices"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":271,"line_end":298,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":299,"line_end":349,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":316,"line_end":324,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":325,"line_end":329,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":330,"line_end":340,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":341,"line_end":349,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.services_remedy_and_restoration.md": {
