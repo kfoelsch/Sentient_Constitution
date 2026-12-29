@@ -133,11 +133,9 @@ An assembly, public office, or other institution responsible for a public decisi
 
 ###### 3.3.1.1 Comments, Objections, and Evidence
 
-Panels and special inquiries under this section use the review submissions log and the procedures for sending, logging, and fairly handling submissions in [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review).
+Panels and special inquiries under this section follow [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions). Publish the submission routes for affected sentients. The competent independent forum acts as lead forum for requests for anonymity or confidentiality.
 
-- **Where to submit:** Publish accessible ways to send comments, objections, and evidence to the record seat holder, the panel, the inspector or investigator, or any assigned forum. Anyone else receiving a submission must pass it to the record seat holder within the matching intake target.
-- **One log:** The record seat holder acknowledges each submission, routes it without screening, and records how the recipient addressed it. The log belongs to the panel or inquiry record. Where a forum hears the matter, link the log to the Forum Case Record so no one needs to file twice.
-- **Protection:** The competent independent forum decides requests for anonymity or confidentiality under the same procedure. Publish the log with the report, protecting identities, restricted evidence, and ongoing proceedings. The right to answer evidence before a binding decision still applies.
+The log belongs to the panel or inquiry record. Where a forum hears the matter, link the log to the Forum Case Record so no one needs to file twice. Publish the log with the report, protecting identities, restricted evidence, and ongoing proceedings. The right to answer evidence before a binding decision still applies.
 
 <a id="332-advice-and-public-response"></a>
 

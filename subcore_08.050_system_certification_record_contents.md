@@ -267,11 +267,11 @@ The System Certification Record must identify, at minimum:
 
 The System Certification Record must identify, at minimum:
 
-- **Concerns raised in review and decision:** every objection, dissent, concern, and challenge raised during forum review or in reaching the outcome — from any forum component, deciding-body member, steward, operator, or affected party, via a challenge route or a review submission under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review). For each, the System Certification Record states:
+- **Concerns raised in review and decision:** every objection, dissent, concern, and challenge raised during forum review or in reaching the outcome — from any forum component, deciding-body member, steward, operator, or affected party, via a challenge route or a review submission under [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions). For each, the System Certification Record states:
   - who raised it (or that the submitter is anonymous or confidential) and what was raised;
   - how it was resolved, or why it remains open; and
   - any certification condition, reliance limit, or reopening trigger it produced;
-- **Review submissions log:** the log kept under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review), published with the System Certification Record;
+- **Review submissions log:** the log kept under [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions), published with the System Certification Record;
 - **Cause finding:** where the review, a recertification, a reopened review, or a fresh review found misalignment or a defect (see [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment)):
   - whether the misalignment or defect is design-caused, operating-caused, or not yet determined; and
   - the evidence relied on;

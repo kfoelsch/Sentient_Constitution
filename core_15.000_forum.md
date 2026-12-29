@@ -468,7 +468,8 @@ Three asymmetry rules keep routing available where the table assigns the stake:
   - [§5.4](#54-contests-of-certification-records) (*contests of Certification Records*);
   - [§5.5](#55-contests-of-standing-records) (*contests of Standing Records*);
   - [§5.6](#56-contests-of-adoption-transition-records) (*contests of Adoption Transition Records*);
-  - [§5.7](#57-keeping-forum-case-records) (*keeping Forum Case Records*).
+  - [§5.7](#57-keeping-forum-case-records) (*keeping Forum Case Records*); and
+  - [§5.8](#58-review-submissions) (*review submissions*).
 - Read with:
   - [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record), [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification), and [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing);
   - [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record), [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification), and [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing);
@@ -606,6 +607,26 @@ Forum Case Records are kept where the sentients who need them can reach them and
 - A custodian independent of the forum that made the entries keeps the Library and the Archive.
 - When a matter closes, each non-routine entry gets a physical backup, held offline and apart from the forum's own systems. Routine entries do not need one, and doubt resolves as non-routine.
 - An [Essential Record](z_subcore_definitions/forums_and_routing.md#defa24-essential-record) keeps its physical backup in at least three separate places in different regions. Standing Records at slot 5 and above are Essential Records ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
+
+<a id="58-review-submissions"></a>
+
+#### 5.8 Review Submissions
+
+System and institutional certification reviews, civic panels, and special inquiries use one **review submissions log** for each matter. The record seat holder keeps it as part of the record for that review. The rules for each review identify who may participate.
+
+**Receiving and answering submissions**
+
+- **Where to send them:** Provide accessible ways to send comments, objections, concerns, and evidence to the record seat holder or any assigned forum. A panel, inspector, or investigator conducting the review also accepts submissions.
+- **Forwarding:** Anyone receiving a submission for the record seat holder must pass it on within the [matching intake target](z_subcore_definitions/timing_and_urgency.md#defc-i41-tier-window) under [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- **One entry for each submission:** The record seat holder logs the date, source, and forum or reviewer concerned, acknowledges receipt to the submitter, forwards the submission to that forum or reviewer, and records how it was handled.
+- **No screening:** The record seat holder may not judge relevance or weight, refuse a submission, drop it, or delay it.
+
+**Protecting submitters and publishing the log**
+
+- **Anonymous or confidential submissions:** A submitter may request anonymity or confidentiality. The lead forum decides the request. Until it decides, withhold the submitter's identity and any identifying details from everyone, including the institution or operator under review.
+- **Decision:** If protection is warranted under [Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), keep the identity confidential while logging and forwarding the submission. Otherwise the forum must notify the submitter before disclosure and give them the opportunity to withdraw it.
+- **Retaliation:** Retaliating against a submitter or interfering with a submission is [Protected Reporting Retaliation and Access Interference](z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+- **Public access:** Publish the log with the System Certification Record, Institutional Certification Record, panel report, or inquiry report, as applicable. Anyone may read it, subject to the protections above and the disclosure rules for that review.
 
 <a id="6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture"></a>
 

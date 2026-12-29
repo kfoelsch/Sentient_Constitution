@@ -170,7 +170,7 @@ Forum leadership and party status follow these guarantees:
 System questions stay separate and affected sentients can participate safely:
 
 - **Systems are referred, not decided:** a component question that belongs to one System is decided in that System's own certification pass, never in the Institution's.
-- **Affected sentients are heard:** the Institution's affected members, workers, users, and communities have an accessible way to submit evidence, and a submitter, staff included, may stay anonymous until the lead forum decides.
+- **Affected sentients are heard:** the Institution's affected members, workers, users, and communities can submit evidence and request anonymity or confidentiality under [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions).
 
 <a id="323-protection"></a>
 

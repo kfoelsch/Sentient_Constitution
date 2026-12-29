@@ -3,7 +3,7 @@
   "effective_date": "2026-11-25",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
-  "heading_count": 976,
+  "heading_count": 977,
   "glossed_count": 532,
   "files": [
     {
@@ -933,7 +933,7 @@
     {
       "file": "core_15.000_forum.md",
       "title": "CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES",
-      "heading_count": 34,
+      "heading_count": 35,
       "glossed_count": 6,
       "sections": [
         {"file":"core_15.000_forum.md","level":1,"title":"CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES","anchor":"chapter-fifteen-standards-routing-and-forum-cases","line":1,"gloss":null,"gloss_line":null},
@@ -956,20 +956,21 @@
         {"file":"core_15.000_forum.md","level":4,"title":"4.4 Mixed Stakes and Routing Asymmetry","anchor":"44-mixed-stakes-and-routing-asymmetry","line":433,"gloss":null,"gloss_line":null},
         {"file":"core_15.000_forum.md","level":5,"title":"4.4.1 One Case Record, One Lead","anchor":"441-one-case-record-one-lead","line":437,"gloss":null,"gloss_line":null},
         {"file":"core_15.000_forum.md","level":5,"title":"4.4.2 Asymmetry","anchor":"442-asymmetry","line":445,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":3,"title":"5. Forum Cases: Intakes, Seats, Records, and Contests","anchor":"5-forum-cases-intakes-seats-records-and-contests","line":455,"gloss":"a case reaches a forum either as a direct case or as a review case that contests another process's Certification Record, Standing Record, or Adoption Transition Record. Who sits in each seat depends on how the case arrived and who is being heard, and no one who handled the earlier act may sit on its review. A forum keeps its own file on a dispute, a certification has its own Certification Record, and standing has its own Standing Record, and none of them changes anyone's standing by itself. A certification can be challenged along four paths, and this section says which forum takes each. A Standing Record can be contested too, and the forum reviews the Standing Record and how it is being used, not a sentient's whole reputation. An adopter's Adoption Transition Record can be contested, and the forum reviews the contested gate decision or entry, not the whole transition.","gloss_line":490},
-        {"file":"core_15.000_forum.md","level":4,"title":"5.1 Intakes","anchor":"51-intakes","line":494,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"5.2 Seats in a Forum Case","anchor":"52-seats-in-a-forum-case","line":506,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"5.3 Kinds of Records","anchor":"53-kinds-of-records","line":518,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"5.4 Contests of Certification Records","anchor":"54-contests-of-certification-records","line":563,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"5.5 Contests of Standing Records","anchor":"55-contests-of-standing-records","line":574,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"5.6 Contests of Adoption Transition Records","anchor":"56-contests-of-adoption-transition-records","line":587,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"5.7 Keeping Forum Case Records","anchor":"57-keeping-forum-case-records","line":599,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":3,"title":"6. Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture","anchor":"6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture","line":612,"gloss":"when many **affected** **parties** share the same underlying harm pattern, forums may widen the case fairly; and no forum family gets to be the only final word when the accusation is essentially that this same family is rigged, conflicted, or hiding the ball — the rules send that to a different lead track with written backups.","gloss_line":641},
-        {"file":"core_15.000_forum.md","level":4,"title":"6.1 Scope Expansion and Representative Treatment","anchor":"61-scope-expansion-and-representative-treatment","line":645,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"6.2 A Transfer Is One Step and Keeps the Case","anchor":"62-a-transfer-is-one-step-and-keeps-the-case","line":660,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"6.3 Cross-Forum Anti-Self-Judging Rule","anchor":"63-cross-forum-anti-self-judging-rule","line":669,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"6.4 Family-Level Capture","anchor":"64-family-level-capture","line":681,"gloss":null,"gloss_line":null},
-        {"file":"core_15.000_forum.md","level":4,"title":"6.5 Capacity Failure Is Heard Outside the Starved Body","anchor":"65-capacity-failure-is-heard-outside-the-starved-body","line":698,"gloss":null,"gloss_line":null}
+        {"file":"core_15.000_forum.md","level":3,"title":"5. Forum Cases: Intakes, Seats, Records, and Contests","anchor":"5-forum-cases-intakes-seats-records-and-contests","line":455,"gloss":"a case reaches a forum either as a direct case or as a review case that contests another process's Certification Record, Standing Record, or Adoption Transition Record. Who sits in each seat depends on how the case arrived and who is being heard, and no one who handled the earlier act may sit on its review. A forum keeps its own file on a dispute, a certification has its own Certification Record, and standing has its own Standing Record, and none of them changes anyone's standing by itself. A certification can be challenged along four paths, and this section says which forum takes each. A Standing Record can be contested too, and the forum reviews the Standing Record and how it is being used, not a sentient's whole reputation. An adopter's Adoption Transition Record can be contested, and the forum reviews the contested gate decision or entry, not the whole transition.","gloss_line":491},
+        {"file":"core_15.000_forum.md","level":4,"title":"5.1 Intakes","anchor":"51-intakes","line":495,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"5.2 Seats in a Forum Case","anchor":"52-seats-in-a-forum-case","line":507,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"5.3 Kinds of Records","anchor":"53-kinds-of-records","line":519,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"5.4 Contests of Certification Records","anchor":"54-contests-of-certification-records","line":564,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"5.5 Contests of Standing Records","anchor":"55-contests-of-standing-records","line":575,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"5.6 Contests of Adoption Transition Records","anchor":"56-contests-of-adoption-transition-records","line":588,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"5.7 Keeping Forum Case Records","anchor":"57-keeping-forum-case-records","line":600,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"5.8 Review Submissions","anchor":"58-review-submissions","line":613,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":3,"title":"6. Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture","anchor":"6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture","line":633,"gloss":"when many **affected** **parties** share the same underlying harm pattern, forums may widen the case fairly; and no forum family gets to be the only final word when the accusation is essentially that this same family is rigged, conflicted, or hiding the ball — the rules send that to a different lead track with written backups.","gloss_line":662},
+        {"file":"core_15.000_forum.md","level":4,"title":"6.1 Scope Expansion and Representative Treatment","anchor":"61-scope-expansion-and-representative-treatment","line":666,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"6.2 A Transfer Is One Step and Keeps the Case","anchor":"62-a-transfer-is-one-step-and-keeps-the-case","line":681,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"6.3 Cross-Forum Anti-Self-Judging Rule","anchor":"63-cross-forum-anti-self-judging-rule","line":690,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"6.4 Family-Level Capture","anchor":"64-family-level-capture","line":702,"gloss":null,"gloss_line":null},
+        {"file":"core_15.000_forum.md","level":4,"title":"6.5 Capacity Failure Is Heard Outside the Starved Body","anchor":"65-capacity-failure-is-heard-outside-the-starved-body","line":719,"gloss":null,"gloss_line":null}
       ]
     },
     {

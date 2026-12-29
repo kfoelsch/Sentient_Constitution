@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **532** of **976** headings carry a gloss (55%).
+Coverage: **532** of **977** headings carry a gloss (54%).
 
 ## Contents
 
@@ -36,7 +36,7 @@ Coverage: **532** of **976** headings carry a gloss (55%).
 - [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (46/54 glossed)
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/31 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
-- [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-fifteen-standards-routing-and-forum-cases) — `core_15.000_forum.md` (6/34 glossed)
+- [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-fifteen-standards-routing-and-forum-cases) — `core_15.000_forum.md` (6/35 glossed)
 - [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) — `core_16.000_forum_families_escalation_timeliness_support.md` (9/51 glossed)
 - [CHAPTER SEVENTEEN: ASSEMBLIES](#chapter-seventeen-assemblies) — `core_17.000_assemblies.md` (12/40 glossed)
 - [CHAPTER EIGHTEEN: ENFORCEMENT](#chapter-eighteen-enforcement) — `core_18.000_enforcement.md` (9/22 glossed)
@@ -4292,7 +4292,7 @@ a public apology in an anti-constitutional misconduct case must meet the general
 
 ## CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES
 
-Source file: [`core_15.000_forum.md`](../../core_15.000_forum.md) · 6/34 headings glossed
+Source file: [`core_15.000_forum.md`](../../core_15.000_forum.md) · 6/35 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4455,6 +4455,12 @@ a case reaches a forum either as a direct case or as a review case that contests
 *(no plain-terms gloss in source)*
 
 [Source](../../core_15.000_forum.md#57-keeping-forum-case-records)
+
+##### 5.8 Review Submissions
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_15.000_forum.md#58-review-submissions)
 
 #### 6. Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture
 

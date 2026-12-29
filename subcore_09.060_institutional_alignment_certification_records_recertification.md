@@ -175,7 +175,7 @@ The Institutional Certification Record must include challenge paths, review conc
 
 - **Challenge paths:** the published record challenge path, its receiver, how to file, and its clocks, as [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) provides;
 - **Concerns raised in review and decision**;
-- **Review submissions log:** the log kept by the record seat holder under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review), published with the Institutional Certification Record; and
+- **Review submissions log:** the log kept by the record seat holder under [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions), published with the Institutional Certification Record; and
 - **Cause finding** for any misalignment, as [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) states, including whether the cause lies in the Institution or in a System.
 
 <a id="314-outcome-and-follow-up"></a>

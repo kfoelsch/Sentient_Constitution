@@ -330,18 +330,7 @@ The assigned forums must give affected sentients practicable, accessible ways to
 - The component, lead-integrity, and escalation paths under [§3.3 Contestability Chain](#33-contestability-chain) stay available throughout review.
 - Opening the ordinary published record challenge path with the outcome does not postpone these participation and review paths.
 
-Every submission made during review goes into one **review submissions log**, kept by the record seat holder as part of the System Certification Record. The log works this way:
-
-- **Sending and logging:**
-  - **Where to send a submission:** to the record seat holder or to any assigned forum. A forum that receives one passes it to the record seat holder inside the [matching intake target](z_subcore_definitions/timing_and_urgency.md#defc-i41-tier-window) ([Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
-  - **What the record seat holder does:** it logs the submission with its date, its source, and the forum it bears on. It tells the submitter it was received, sends it to that forum, and later enters what the forum did with it.
-- **Fair handling:**
-  - **No gatekeeping:** the record seat holder does not judge a submission's relevance or weight, and may not refuse, drop, or delay it.
-  - **Anonymous and confidential submissions:** a submitter may ask to stay anonymous or confidential. Until the lead forum decides, the submitter's identity and anything in the submission that would reveal it are withheld from everyone, the operator included:
-    - If the lead forum finds confidentiality warranted, in the way [Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) protects a reporter, the identity stays withheld and the submission is still logged and sent on. If not warranted, it tells the submitter before anything is disclosed, and the submitter may withdraw the submission.
-    - Retaliation against a submitter, or interference with submitting, is [Protected Reporting Retaliation and Access Interference](z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
-- **Publication:**
-  - **Who can see the log:** anyone. The log is published with the System Certification Record, and the disclosure rules in [Subcore 8-F §3.2 Transparency and Auditability of the System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) apply, so only a limit justified by safety or security may keep an entry from view.
+Follow [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions) for every submission. The review submissions log forms part of the System Certification Record. Only a limit justified by safety or security may keep an entry from public view under [Subcore 8-F §3.2 Transparency and Auditability of the System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record).
 
 <a id="33-contestability-chain"></a>
 
