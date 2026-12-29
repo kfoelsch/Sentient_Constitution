@@ -131,7 +131,9 @@ Recognized mechanism families fall into three groups:
   - **treaty, compact, or Constitutional Charter** adoption with recorded assent.
 - **Combinations:**
   - hybrid or ordered designs that satisfy **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for **high-impact** decisions; and
-  - **lot drawn from an elected pool**, in which the seats of a wider body are filled by lot from the elected members of smaller bodies, under [Subcore 19-D §6 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool). A design of elected local assemblies with regional and national assemblies drawn by lot from local members is the recommended model for a polity's assemblies, set out in [CI-19.205 §8](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-8-reference-design-tiered-assemblies) (*Reference Design: Tiered Assemblies*). No adopter is required to use it.
+  - **lot drawn from an elected pool**, in which elected members of smaller institutions enter the draw for seats in a wider institution under [Subcore 19-D §6 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
+
+Every polity adopter must use the three tiers in [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). Voters elect local assemblies. Separate draws from local members fill the regional and national assemblies.
 
 <a id="312-sortition-integrity-and-anti-capture-use"></a>
 
@@ -179,7 +181,7 @@ Authorization can fail, and more than one legitimate arrangement can exist:
   - **Article XXIX-A** (*Justice Objective and Scope*); and
   - applicable procedural-integrity safeguards in adopted implementation text.
   Where feasible, systems should provide **peaceful succession or reauthorization** rather than unreviewable continuity of power.
-- **Pluralism:** This Constitution does **not** mandate a single global polity structure. Multiple mechanisms may coexist across federations if boundaries, **non-domination**, and Rights Floors in Chapter Four (*Foundational Rights*) remain satisfied.
+- **Pluralism:** Every polity adopter must keep the three assembly tiers and selection rules in [§3.1.1 Mechanism Families](#311-mechanism-families). Beyond those requirements, this Constitution does **not** mandate a single global polity structure. Multiple mechanisms may coexist across federations if boundaries, **non-domination**, and Rights Floors in Chapter Four (*Foundational Rights*) remain satisfied.
 
 #### 3.2 Eligibility, Contested Selection, and Democratic Minimums
 
@@ -192,7 +194,7 @@ Authorization can fail, and more than one legitimate arrangement can exist:
 The democratic-institution minimum checks in [§3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](#323-contested-selection-opposition-protection-and-peaceful-succession) reach every authorization and every design:
 
 - These minimum checks apply to [**Foundational Constitutional Choice**](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (Chapter Three (*Foundational Definitions*)) and to any other authorization action within the mechanism's scope.
-- The minimum checks are **mechanism-neutral**: they do not mandate a single polity type, and they apply across representative, sortition, federated-ratification, **treaty, compact, or Constitutional Charter** designs, and hybrid designs alike.
+- The minimum checks are **mechanism-neutral**: they apply across representative, sortition, federated-ratification, **treaty, compact, or Constitutional Charter** designs, and hybrid designs alike.
 - Dissenting from or peacefully protesting against those in power, as **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) protects ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)), must never cost anyone their part in governance. It must not:
     - reduce their right to vote in governance, run for office, hold office, serve on a forum, or take part in a recall; or
     - be used as a reason to remove them from a role.

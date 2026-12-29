@@ -85,11 +85,13 @@ Sortition protects against capture only while the draw is verifiable and the mem
 
 <br>
 
-*In plain terms: drawing names by lot can keep those with money or power from choosing who governs, who checks their work, or who hears a case against them.*
+*In plain terms: the point of drawing names by lot is to keep those with money or power from choosing who governs, who checks their work, or who hears a case against them.*
 
-Decision seats in every office listed in [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) are filled by lot under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies). These include the Electoral Office, the Public Archives Office, the Public Audit Office, the Public Standards Office, the Public Stewardship Office, and the Public Root-Cause Evaluation Office.
+The purpose of sortition is to prevent corruption and capture by limiting the influence of campaign money, incumbents, and patrons over who holds public power. A fair draw keeps factions from handpicking winners and candidates from buying seats in advance.
 
-Sortition may replace an election or appointment where a draw materially reduces a predictable risk of capture. A draw can reduce dependence on campaign money, incumbents, or patrons. It can also make it harder for a faction to control who gets a seat or for a candidate to buy one in advance.
+This Constitution therefore requires sortition for decision seats in every public office listed in [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) and for promotions from local assemblies to [regional and national assemblies](#32-from-local-elections-to-regional-and-national-assemblies).
+
+The offices covered by [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies) include the Electoral Office, the Public Archives Office, the Public Audit Office, the Public Standards Office, the Public Stewardship Office, and the Public Root-Cause Evaluation Office.
 
 <a id="31-public-office-seats-forums-and-oversight"></a>
 
@@ -106,12 +108,9 @@ The share of seats filled by lot depends on the institution.
 
 #### 3.2 From Local Elections to Regional and National Assemblies
 
-A polity may use a civic lottery to fill seats in an assembly or another governing institution. Where it draws a wider assembly from elected members of smaller assemblies, [§6 Lot Drawn from an Elected Pool](#6-lot-drawn-from-an-elected-pool) applies. The following steps describe the optional model in [CI-19.205 §8 Reference Design: Tiered Assemblies](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-8-reference-design-tiered-assemblies).
+Every polity adopter must have local, regional, and national assemblies. Voters elect the local assemblies. Separate draws fill both higher tiers directly from local members under [§6.3 Tiered Assemblies](#63-tiered-assemblies).
 
-- Local voters elect members by ranked voting in multi-member districts. Members enter the pool after serving a full two-year local assembly term and winning re-election. A partial term filling a vacancy does not count.
-- As second local terms begin each year, separate draws fill regional and national seats directly from the local pool. Regional service is no prerequisite for national service. If the pool falls short, the remaining seats are drawn from other sitting local members using the same strata.
-- Each member drawn leaves the local seat. The ranked ballots from the election just held are recounted without that member to find the successor.
-- The regional assembly term is three years, with a third of seats drawn each year. The national assembly term is five years, with a fifth drawn each year. A member may serve once at each higher tier in a lifetime, with at least one full local term between them.
+The ordinary pool consists of members re-elected after a full local term. If there are too few, the draw extends to other sitting local members. A member drawn for either higher tier leaves the local seat. Regional service is never a prerequisite for national service.
 
 <a id="33-public-decisions-and-constitutional-participation"></a>
 
@@ -269,9 +268,9 @@ Protected reporting and response procedures address suspected capture:
 
 <br>
 
-*In plain terms: when voters elect local members and a lottery among those members fills regional or national seats, the lottery must be fair to every place and group, and the members it picks must still answer for what they do.*
+*In plain terms: voters elect local members. Separate lotteries among those members fill regional and national seats. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
 
-A mechanism that fills the seats of a wider body by lot from the elected members of smaller bodies meets the rules in the subsections below together with:
+The pool and accountability rules below apply to every draw from an elected pool. The rules for tiered assemblies apply to every polity adopter. All these draws also follow:
 
 - [§3 Anti-Capture Uses](#3-anti-capture-uses);
 - [§4 Published Integrity Rules](#4-published-integrity-rules); and
@@ -302,6 +301,54 @@ Recorded votes, end-of-term review, removal for cause, affected-group representa
   - removal for cause is available under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Affected classes:** Where the draw leaves a materially affected class without the representation pathway that [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires for a high-impact decision, the mechanism adds one, by a further stratum, reserved seats, or another published route.
 - **Contact in a standing assembly:** Where the wider body sits as a standing assembly, the private-contact bar of [§4 Published Integrity Rules](#4-published-integrity-rules) applies to contact by an [**interested party**](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
+
+<a id="63-tiered-assemblies"></a>
+
+#### 6.3 Tiered Assemblies
+
+Every polity adopter uses the following three assembly tiers. The elections and draws follow [§6.1 Pool and Draw](#61-pool-and-draw) and [§6.2 Accountability and Representation](#62-accountability-and-representation).
+
+| Tier | How members are chosen | Assembly term | Renewal |
+| --- | --- | --- | --- |
+| Local assembly | Elected by the local authorizing community | 2 years; half the seats elected each year | Re-election allowed |
+| Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime |
+| National assembly | Drawn by lot from local members as their second local term begins | 5 years; a fifth of the seats drawn each year | One national term in a lifetime |
+
+The polity publishes any changes it makes within these rules and its reasons for each change.
+
+<a id="631-choosing-members"></a>
+
+##### 6.3.1 Choosing Members
+
+Local elections determine who enters both draws.
+
+- **Elections, eligibility, and shortfall:**
+  - **Local elections:** Local members are elected by ranked voting in multi-member districts, so that voters choose among several candidates and dispersed minorities are not left without seats. The adopter publishes its count rules.
+  - **Drawing after re-election:** Only local members who have completed a full local assembly term and then been re-elected are eligible. The regional and national draws are made each year, as those members begin their second local assembly term. Time served filling a local vacancy partway through a term does not count as a full term.
+  - **Shortfall:** If too few re-elected members are eligible to fill the seats, the remaining seats are drawn from the other sitting local members, by the same strata.
+- **Local seat, separate draws, and size:**
+  - **The local seat:** A drawn member leaves the local seat, so no one sits at two tiers at once. The seat passes to the next candidate in the election just held, found by recounting that election's ranked ballots without the drawn member.
+  - **Separate draws:** The regional and national draws are each made directly from the local pool, not one from the other. A sentient may serve one regional term and one national term, with at least one full local term between them.
+  - **Size:** Regional and national assemblies are large enough to meet the bound in [§6.1 Pool and Draw](#61-pool-and-draw). As a guide, 150 seats or more.
+
+<a id="632-serving"></a>
+
+##### 6.3.2 Serving
+
+Members drawn for regional or national service have the following duties and protections.
+
+- **Serving when drawn:** A drawn member serves unless one of the published grounds for declining applies, such as care duties, health, or a conflict that recusal cannot resolve. The adopter pays members in full and protects their job and income for the term.
+- **Vacancies:** A seat that falls vacant is filled by a draw from the current pool for the rest of its term.
+- **Orientation:** Newly drawn members receive paid orientation before they vote.
+
+<a id="633-briefing-and-accountability"></a>
+
+##### 6.3.3 Briefing and Accountability
+
+Drawn members receive independent advice and answer publicly for their decisions.
+
+- **Briefing and staff:** An independent briefing service serves the assembly. Each matter is briefed by at least two sources that hold different positions. Staff are rotated and are not chosen by members.
+- **Answering for the term:** Recorded votes, the published end-of-term review, and removal for cause apply as [§6.2 Accountability and Representation](#62-accountability-and-representation) requires. After the term, the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to any paid role with an interested party.
 
 <a id="7-seats-on-independent-bodies"></a>
 
