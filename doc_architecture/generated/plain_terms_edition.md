@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **531** of **969** headings carry a gloss (55%).
+Coverage: **532** of **974** headings carry a gloss (55%).
 
 ## Contents
 
@@ -28,11 +28,11 @@ Coverage: **531** of **969** headings carry a gloss (55%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/68 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/25 glossed)
-- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (8/22 glossed)
+- [CHAPTER SEVEN: INDEPENDENT OFFICES AND FORUMS](#chapter-seven-independent-offices-and-forums) — `core_07.000_independent_bodies.md` (8/22 glossed)
 - [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](#chapter-eight-system-alignment-certification) — `core_08.000_system_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
-- [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (6/15 glossed)
+- [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (7/20 glossed)
 - [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (46/54 glossed)
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/31 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
@@ -3328,63 +3328,63 @@ later chapters tell each process what to evaluate, record, decide, and remedy. T
 
 [Source](../../core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes)
 
-## CHAPTER SEVEN: INDEPENDENT BODIES
+## CHAPTER SEVEN: INDEPENDENT OFFICES AND FORUMS
 
 Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 8/22 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
-this chapter says what keeps certain public bodies free from pressure, and lists the independent bodies the Constitution creates, with what each one promises sentients.
+this chapter says what keeps certain public bodies free from pressure, and lists the independent offices and forums the Constitution creates, with what each one promises sentients.
 
 [Source](../../core_07.000_independent_bodies.md#1-purpose-role-and-scope)
 
-#### 2. Why Independent Bodies Exist
+#### 2. Why Independent Offices and Forums Exist
 
 some public jobs (keeping money sound, publishing honest findings, supervising banks) only work if the officials doing them cannot be leaned on. This chapter exists to make that independence real.
 
-[Source](../../core_07.000_independent_bodies.md#2-why-independent-bodies-exist)
+[Source](../../core_07.000_independent_bodies.md#2-why-independent-offices-and-forums-exist)
 
-#### 3. What Makes a Body Independent
+#### 3. What Makes an Office or Forum Independent
 
-some independent bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. The Constitution names each one, and every one of them must then keep the same protections. A chapter that creates an independent body cites this section and adds only what is special to it.
+some independent offices and forums exist to check, fund, measure, or judge others, so they only work if no one can lean on them. The Constitution names each one, and every one of them must then keep the same protections. A chapter that creates an independent office or forum cites this section and adds only what is special to it.
 
-[Source](../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent)
+[Source](../../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent)
 
 #### 4. Appointment by Sortition
 
-this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve one independent body term of ten years that cannot be renewed.
+this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve one office or forum term of ten years that cannot be renewed.
 
 [Source](../../core_07.000_independent_bodies.md#4-appointment-by-sortition)
 
 #### 5. Protected Funding
 
-whoever pays an independent body could steer it, so its funding is set by a published formula, backed by a reserve, and never cut to punish it.
+whoever pays an independent office or forum could steer it, so its funding is set by a published formula, backed by a reserve, and never cut to punish it.
 
 [Source](../../core_07.000_independent_bodies.md#5-protected-funding)
 
 #### 6. Emergency Capacity and Surge
 
-every independent body says in public how much work it can carry, and gets help by rule when it passes that limit.
+every independent office or forum says in public how much work it can carry, and gets help by rule when it passes that limit.
 
 [Source](../../core_07.000_independent_bodies.md#6-emergency-capacity-and-surge)
 
 #### 7. Information, Openness, and Accountability
 
-an independent body sorts its data by type, so that public records stay open and personal data stays protected. It can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.
+an independent office or forum sorts its data by type, so that public records stay open and personal data stays protected. It can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.
 
 [Source](../../core_07.000_independent_bodies.md#7-information-openness-and-accountability)
 
-#### 8. The Bodies This Constitution Creates
+#### 8. The Offices and Forums This Constitution Creates
 
-this is the map of the Independent Bodies every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which others it works with most closely.
+this is the map of the Independent Offices and Forums every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which others it works with most closely.
 
-[Source](../../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates)
+[Source](../../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates)
 
-##### 8.1 How the Bodies Connect
+##### 8.1 How the Offices and Forums Connect
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#81-how-the-bodies-connect)
+[Source](../../core_07.000_independent_bodies.md#81-how-the-offices-and-forums-connect)
 
 ##### 8.2 The Forum Families
 
@@ -3562,11 +3562,11 @@ Source file: [`core_10.000_standing_assessment.md`](../../core_10.000_standing_a
 
 ## CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES
 
-Source file: [`core_11.000_contribution_consequences.md`](../../core_11.000_contribution_consequences.md) · 6/15 headings glossed
+Source file: [`core_11.000_contribution_consequences.md`](../../core_11.000_contribution_consequences.md) · 7/20 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
-this chapter asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway. It also says what good work brings: pay, a share of lasting gains, training, and help to start.
+this chapter asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway. It also says what good work brings: pay, a share of lasting gains, training, help to start, and credit that moves a sentient ahead where there is a wait.
 
 [Source](../../core_11.000_contribution_consequences.md#1-purpose-role-and-scope)
 
@@ -3614,7 +3614,7 @@ a competency bar is the published standard for a gated pathway. Competency clear
 
 #### 4. What Contribution Brings
 
-good work should make a real difference to the sentient who did it: fair pay, a share of what it saves, training, help to start, and proof they can carry anywhere. What no one ever has to earn is food, a home, treatment, schooling, a vote, or a fair hearing.
+good work should make a real difference to the sentient who did it: fair pay, a share of what it saves, training, help to start, proof they can carry anywhere, and credit that moves them ahead where there is a wait. What no one ever has to earn is food, a home, treatment, schooling, a vote, or a fair hearing.
 
 [Source](../../core_11.000_contribution_consequences.md#4-what-contribution-brings)
 
@@ -3647,6 +3647,36 @@ good work should make a real difference to the sentient who did it: fair pay, a 
 *(no plain-terms gloss in source)*
 
 [Source](../../core_11.000_contribution_consequences.md#45-openness-and-challenge)
+
+##### 4.6 Contribution Credit
+
+good work earns credit. A sentient can spend it to move ahead in a line for something beyond what everyone is owed. Each use costs what it takes from others, so no one stays at the front for good.
+
+[Source](../../core_11.000_contribution_consequences.md#46-contribution-credit)
+
+###### 4.6.1 How Credit Is Earned
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#461-how-credit-is-earned)
+
+###### 4.6.2 What a Use Costs
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#462-what-a-use-costs)
+
+###### 4.6.3 How Credit Is Spent
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#463-how-credit-is-spent)
+
+###### 4.6.4 Limits on Credit
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_11.000_contribution_consequences.md#464-limits-on-credit)
 
 ## CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS
 
@@ -4784,7 +4814,7 @@ someone has to make the general rules and set the budget, in public, and answer 
 
 #### 3. What Assemblies Decide
 
-assemblies make the rules, set tax policy, pass the budget, choose and oversee the executive, and give the polity's consent to constitutional change. They do not judge cases or run the independent bodies.
+assemblies make the rules, set tax policy, pass the budget, choose and oversee the executive, and give the polity's consent to constitutional change. They do not judge cases or run the independent offices and forums.
 
 [Source](../../core_17.000_assemblies.md#3-what-assemblies-decide)
 

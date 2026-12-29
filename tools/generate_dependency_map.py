@@ -17,7 +17,7 @@ GROUPS = (
     ("Chapter Two values and principles", ("core_02",)),
     ("Chapter Three definition stack", ("core_03",)),
     ("Chapter Four Rights Floor", ("core_04",)),
-    ("Chapters Five to Seven: charters, separation of duties, Independent Bodies", ("core_05", "core_06", "core_07")),
+    ("Chapters Five to Seven: charters, separation of duties, Independent Offices and Forums", ("core_05", "core_06", "core_07")),
     (
         "Chapters Eight to Fifteen: certification and standing pipelines",
         ("core_08", "core_09", "core_10", "core_11", "core_12", "core_13", "core_14", "core_15", "core_16"),

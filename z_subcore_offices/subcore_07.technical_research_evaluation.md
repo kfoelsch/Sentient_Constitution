@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Research Evaluation Office**. It was added on 2026-12-08.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Research Evaluation Office**. It was added on 2026-12-08.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Research Evaluation Office*); [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Research Evaluation Office*); [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
 > **Read with:** [Public Information Office §5 The Confidence Ladder](subcore_07.records_information.md#5-the-confidence-ladder), [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), [Public Policy Office](subcore_07.planning_policy.md#public-policy-office), and [Public Risk Office](subcore_07.technical_risk.md#public-risk-office).
 > **Downstream:** adopted implementation text that sets the evaluation intake procedures, replication-call formats, and public registry schema; institutional local duties sit in [CI-4.270](../z_corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-scientific-publication-peer-review-replication-and-evidence-stewardship) (*Scientific publication, peer review, replication, and evidence stewardship*).
 
@@ -21,7 +21,7 @@ Public Research Evaluation Office is the constitutional owner of **independent p
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
 
 </details>
@@ -120,16 +120,16 @@ Public Research Evaluation Office is the constitutional owner of **independent p
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, is kept apart from institutions that fund research or make policy, and cannot be leaned on by authors, sponsors, journals, or officials.*
+*In plain terms: the office meets every test for an Independent Office, is kept apart from institutions that fund research or make policy, and cannot be leaned on by authors, sponsors, journals, or officials.*
 
-The Public Research Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+The Public Research Evaluation Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the two subsections below.
 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
@@ -174,7 +174,7 @@ The office evaluates external scientific and empirical claims under the two subs
 The office selects and rates claims on these terms:
 
 - **Priority and triggers:** the office publishes clear, neutral priority rules focused on [Material Impact](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) claims that are policy-relevant, safety-relevant, or dependency-relevant. Evaluations may be triggered by:
-  - a public body, Independent Body, or forum proposing to rely on a claim for a materially consequential decision;
+  - a public body, Independent Office, or forum proposing to rely on a claim for a materially consequential decision;
   - a request from one of these offices:
     - the [Public Policy Office](subcore_07.planning_policy.md#public-policy-office);
     - the [Public Risk Office](subcore_07.technical_risk.md#public-risk-office); or
@@ -250,7 +250,7 @@ Where a claim is relied on for a public decision or high-impact system and under
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
-- Read with: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 
 </details>
 
@@ -273,7 +273,7 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Information Office](subcore_07.records_information.md#public-information-office).
 
 </details>
@@ -282,7 +282,7 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 
 *In plain terms: this office shares the confidence ladder with the Public Information Office, stays strictly apart from the Stewardship Office that funds basic research, and supplies evaluated evidence to policy and risk offices without taking orders from any of them.*
 
-The office works with these offices, on the terms of [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies):
+The office works with these offices, on the terms of [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums):
 
 - **The Public Information Office:**
   - **Shared ladder:** this office uses the nine-rung confidence ladder maintained by [Public Information Office](subcore_07.records_information.md#public-information-office), so evidentiary ratings stay consistent across official statistics and external scientific claims.
@@ -296,7 +296,7 @@ The office works with these offices, on the terms of [Subcore 7-A §3.4 Equal an
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
 
 </details>
@@ -308,7 +308,7 @@ The office works with these offices, on the terms of [Subcore 7-A §3.4 Equal an
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

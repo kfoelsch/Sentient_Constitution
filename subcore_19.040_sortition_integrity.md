@@ -20,7 +20,7 @@ Subcore 19-D is the constitutional owner of the **standard detail of sortition i
   - the operational safeguards that implementation text must cover;
 - **Seats and draws:**
   - the added rules for lot drawn from an elected pool;
-  - how the seats of Independent Bodies are filled and how long they are held; and
+  - how the seats of Independent Offices and Forums are filled and how long they are held; and
   - how every public draw is held.
 
 ---
@@ -40,9 +40,9 @@ Subcore 19-D is the constitutional owner of the **standard detail of sortition i
 
 **Purpose:** Subcore 19-D states the published integrity rules and operational safeguards required whenever sortition fills public seats.
 
-**Role:** [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) states the guarantees: sortition may be used against capture, Independent Bodies must use it, a mechanism must publish its integrity rules, private contact with selected members is barred, and a lottery may not be used as legitimacy theater.
+**Role:** [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) states the guarantees: sortition may be used against capture, Independent Offices and Forums must use it, a mechanism must publish its integrity rules, private contact with selected members is barred, and a lottery may not be used as legitimacy theater.
 
-**Subcore scope:** This file covers anti-capture uses, published integrity rules, operational safeguards, lots drawn from an elected pool, the seats of Independent Bodies, and the public draw itself.
+**Subcore scope:** This file covers anti-capture uses, published integrity rules, operational safeguards, lots drawn from an elected pool, the seats of Independent Offices and Forums, and the public draw itself.
 
 ### 2. Why Sortition Rules Are the Same for Every Adopter
 <details>
@@ -91,7 +91,7 @@ The purpose of sortition is to prevent corruption and capture by limiting the in
 
 This Constitution therefore requires sortition for decision seats in every public office listed in [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) and for [promotions to regional and national assemblies](#32-from-local-elections-to-regional-and-national-assemblies). Draws for national service prioritize eligible representatives with prior regional service.
 
-The offices covered by [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies) include the Electoral Office, the Public Archives Office, the Public Audit Office, the Public Standards Office, the Public Stewardship Office, and the Public Root-Cause Evaluation Office.
+The offices covered by [§7 Seats in Independent Offices and Forums](#7-seats-in-independent-offices-and-forums) include the Electoral Office, the Public Archives Office, the Public Audit Office, the Public Standards Office, the Public Stewardship Office, and the Public Root-Cause Evaluation Office.
 
 <a id="31-public-office-seats-forums-and-oversight"></a>
 
@@ -100,8 +100,8 @@ The offices covered by [§7 Seats on Independent Bodies](#7-seats-on-independent
 The share of seats filled by lot depends on the institution.
 
 - Public office decision-makers are drawn from candidates who pass the office's competency gate. Temporary staff promotions cannot bypass the draw. Each technical division of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions) has its own panel drawn by lot.
-- All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies). Case panels come from those members.
-- A fresh draw fills a vacant Independent Body seat for the rest of its term. Members may also draw their head or chair from among themselves under [§7.4 Once Drawn](#74-once-drawn).
+- All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§7 Seats in Independent Offices and Forums](#7-seats-in-independent-offices-and-forums). Case panels come from those members.
+- A fresh draw fills a vacant decision seat in an independent office or forum for the rest of its term. Members may also draw their head or chair from among themselves under [§7.4 Once Drawn](#74-once-drawn).
 - At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
 
 <a id="32-from-local-elections-to-regional-and-national-assemblies"></a>
@@ -350,9 +350,9 @@ Drawn members receive independent advice and answer publicly for their decisions
 - **Briefing and staff:** An independent briefing service serves the assembly. Each matter is briefed by at least two sources that hold different positions. Staff are rotated and are not chosen by members.
 - **Answering for the term:** Recorded votes, the published end-of-term review, and removal for cause apply as [§6.2 Accountability and Representation](#62-accountability-and-representation) requires. After the term, the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to any paid role with an interested party.
 
-<a id="7-seats-on-independent-bodies"></a>
+<a id="7-seats-in-independent-offices-and-forums"></a>
 
-### 7. Seats on Independent Bodies
+### 7. Seats in Independent Offices and Forums
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -365,24 +365,24 @@ Drawn members receive independent advice and answer publicly for their decisions
 
 <br>
 
-*In plain terms: anyone who passes the published test, has no conflict, and swears the oath can put their own name in for a seat on an independent body. A public draw picks from those names, and those drawn serve one independent body term of ten years.*
+*In plain terms: anyone who passes the published test, has no conflict, and swears the oath can put their own name in for a seat on an independent office or forum. A public draw picks from those names, and those drawn serve one office or forum term of ten years.*
 
-The decision seats of every [Independent Body](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) are filled, and held, under the six subsections below.
+The decision seats of every [Independent Office or Forum](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) are filled, and held, under the six subsections below.
 
 <a id="71-entering-the-pool"></a>
 #### 7.1 Entering the Pool
 
 Every candidate enters the sortition pool through an open, published competency gate, an oath, and a conflict screen:
 
-- **Competency gate:** for each decision seat, the Independent Body publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
+- **Competency gate:** for each decision seat, the office or forum publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
   - **Passing the competency gate:** a candidate passes by meeting the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) bar for that seat, applied after the standing-lock check that the same subsection requires;
   - **Readiness only:** the competency gate tests readiness only, and may not screen out by sponsorship, prestige, or anything else that [Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) bars; and
-  - **Office-specific domains:** each Independent Body subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
+  - **Office-specific domains:** each independent office subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
 - **Open entry:** any sentient who passes the competency gate enters the pool by applying and taking the oath below. No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge;
 - **Oath before entry:** before entering the pool, each candidate swears or affirms the oath of office under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): to uphold this Constitution and, if drawn, to carry out the duties of the seat faithfully. It takes effect as the oath of that seat when they are seated. A sentient who declines does not enter the pool, with no other penalty; and
 - **Conflict screen:** before the draw, a candidate is set aside for a published reason if they:
   - **Conflicts:** have a conflict with the work or the seat, because they:
-    - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the Independent Body's work;
+    - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the institution's work;
     - **Barred seat:** hold a seat that *No dual roles* in [Subcore 7-A §3.5 Removal, Seats, and Dual Roles](subcore_07.010_independent_body_requirements.md#35-removal-seats-and-dual-roles) bars; or
     - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); or
   - **Locks and holds:** are kept out of the seat for now, because they:
@@ -395,26 +395,26 @@ Every candidate enters the sortition pool through an open, published competency 
 
 The members are drawn from the certified pool by the public draw:
 
-- **One kind of draw:** the Independent Body certifies its pool, and the seats are filled from it by the three-round blind draw of [§8 Public Draws](#8-public-draws); and
-- **Balance:** the draw may be stratified so that the Independent Body reflects the fields or places it serves, but only by criteria published before the pool opens.
+- **One kind of draw:** the office or forum certifies its pool, and the seats are filled from it by the three-round blind draw of [§8 Public Draws](#8-public-draws); and
+- **Balance:** the draw may be stratified so that the office or forum reflects the fields or places it serves, but only by criteria published before the pool opens.
 
 <a id="73-when-candidates-are-scarce"></a>
 #### 7.3 When Candidates Are Scarce
 
-*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent body pays for the move there and back.*
+*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent office or forum pays for the move there and back.*
 
 A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). These rules then apply:
 
 - **Finding more candidates:**
-  - **Wider call:** the Independent Body widens and reopens the call, including to the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
+  - **Wider call:** the office or forum widens and reopens the call, including to the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
   - **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
     - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
     - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool;
-    - **Moving costs paid:** the Independent Body pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, and of moving them back when their service ends, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
+    - **Moving costs paid:** the office or forum pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, and of moving them back when their service ends, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
     - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
   - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Public Backup Office §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.planning_backup.md#54-thin-candidate-pools);
 - **While the pool is thin:**
-  - **No shortcut:** the Independent Body may not lower the competency gate or appoint someone directly; and
+  - **No shortcut:** the office or forum may not lower the competency gate or appoint someone directly; and
   - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution); and
 - **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool still too small after candidates from farther away have joined it, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
 
@@ -424,23 +424,23 @@ A pool is thin where fewer candidates pass than a published minimum (by default,
 Once drawn, members serve without external veto:
 
 - **Vacancy:** a seat that falls vacant is filled by a fresh draw from the current pool, never by appointment, for the rest of its term, so that the staggering holds;
-- **No veto:** neither the governing authority nor any institution or party the Independent Body serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
-- **Leadership:** where the Independent Body has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
+- **No veto:** neither the governing authority nor any institution or party the office or forum serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
+- **Leadership:** where the office or forum has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
 
 <a id="75-terms-and-limits"></a>
 #### 7.5 Terms and Limits
 
-*In plain terms: every member of an independent body serves one independent body term of ten years there, and does not return to it. The seats turn over a fifth at a time. After the between-seats break of five years, a former member may be drawn for a different independent body.*
+*In plain terms: every member of an independent office or forum serves one office or forum term of ten years there, and does not return to it. The seats turn over a fifth at a time. After the between-seats break of five years, a former member may be drawn for a different independent office or forum.*
 
-One standard covers the decision seats of every Independent Body, however a seat is filled, and no designating text may change it:
+One standard covers the decision seats of every Independent Office or Forum, however a seat is filled, and no designating text may change it:
 
 - **Length and staggering:**
-  - **One length:** each member serves one **independent body term**, which is ten years, and it is not renewable;
-  - **A fifth at a time:** a fifth of the seats, or as near to it as the number of seats allows, change every two years of the independent body term; and
-  - **Starting out:** when an Independent Body is first seated, its members draw lots for a first independent body term of two, four, six, eight, or ten years, in equal shares, so that the staggering starts at once.
+  - **One length:** each member serves one **office or forum term**, which is ten years, and it is not renewable;
+  - **A fifth at a time:** a fifth of the seats, or as near to it as the number of seats allows, change every two years of the office or forum term; and
+  - **Starting out:** when an Independent Office or Forum is first seated, its members draw lots for a first office or forum term of two, four, six, eight, or ten years, in equal shares, so that the staggering starts at once.
 - **Limits on serving again:**
-  - **Same Independent Body:** a sentient holds a decision seat on the same Independent Body for one term in a lifetime;
-  - **A different Independent Body:** a former member may enter another Independent Body's pool once the **between-seats break** has passed, which is five years from the day they left the last seat; and
+  - **Same Independent Office or Forum:** a sentient holds a decision seat on the same Independent Office or Forum for one term in a lifetime;
+  - **A different Independent Office or Forum:** a former member may enter another Independent Office's or Forum's pool once the **between-seats break** has passed, which is five years from the day they left the last seat; and
   - **Short service:** a first term or a vacancy that lasted less than half of a full term does not count as the one term in a lifetime. The between-seats break still applies before they enter any pool, the same one included.
 - **Head or chair:** a head or chair serves in that role for one **leadership term**, which is five years, and the members may choose them once more. The role ends with their own seat, whichever comes first.
 - **Staff:** these limits cover decision seats only. They set no limit on how long staff may serve.
@@ -450,14 +450,14 @@ One standard covers the decision seats of every Independent Body, however a seat
 
 *In plain terms: when their term ends, members may go straight to the Public Backup Office, so that what they know is passed on and their careers continue.*
 
-A member or staff member who leaves an Independent Body may move to the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office) at once, with no break:
+A member or staff member who leaves an Independent Office or Forum may move to the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office) at once, with no break:
 
 - **What it opens:**
   - **The reserve corps:** they may join it under [Public Backup Office §5.3 Joining the Reserve](z_subcore_offices/subcore_07.planning_backup.md#53-joining-the-reserve), to train others and to be lent as staff to any public institution, the one they left included; and
   - **Its own decision seats:** a former member may enter the Public Backup Office's pool without the between-seats break, by the same competency gate, oath, conflict screen, and draw as anyone else.
 - **What it does not open:**
-  - **Other decision seats:** time in the reserve corps neither shortens nor restarts the between-seats break for any other Independent Body;
-  - **A way back to power:** while lent to the Independent Body they left, they train and support. They decide nothing there, and do not check or review their own past decisions;
+  - **Other decision seats:** time in the reserve corps neither shortens nor restarts the between-seats break for any other Independent Office or Forum;
+  - **A way back to power:** while lent to the office or forum they left, they train and support. They decide nothing there, and do not check or review their own past decisions;
   - **A favor returned:** a former member who took part in a decision about the Public Backup Office itself first waits out the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), or is cleared by an independent seat in a published decision; and
   - **A way around removal:** a sentient removed for cause, or under a standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway, may not use this route.
 
@@ -486,7 +486,7 @@ The Electoral Office runs every public draw that fills a seat, as the nine subse
 The three-round blind draw fills every seat that this Constitution fills by lot, under the published rules of [§4 Published Integrity Rules](#4-published-integrity-rules):
 
 - **Assemblies:** the seats of upper assemblies drawn from the elected members of smaller ones, under [§6 Lot Drawn from an Elected Pool](#6-lot-drawn-from-an-elected-pool);
-- **Independent Bodies:** the decision seats of every Independent Body, including the forum families, under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies); and
+- **Independent Offices and Forums:** the decision seats of every Independent Office or Forum, under [§7 Seats in Independent Offices and Forums](#7-seats-in-independent-offices-and-forums); and
 - **Other seats:** any other seat filled by lot, even where a designating text names another institution to run the draw.
 
 A draw that does not fill a seat, such as one that picks a sample for audit or assigns one matter, follows the rules of the text that calls for it.
@@ -526,7 +526,7 @@ Every seat is filled by three draws, one after the other. Each uses the method o
 
 The **location draw** picks the drawing facility where the other two draws are held, so that no one can prepare a place in advance:
 
-- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Bodies](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies);
+- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
 - **Holding the draw:**
   - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
   - **Where:** this draw is held at the facility used for the sitting before;
@@ -629,7 +629,7 @@ These rules cover the institutions and groups that take part, and a draw that go
     - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
     - **Candidates:** they swear before they enter the pool, under [§7.1 Entering the Pool](#71-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
   - **No one runs its own draw:** where a seat to be filled is in the Electoral Office or the Public Archives Office, the Public Audit Office takes that office's part in the draw;
-  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Bodies](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies);
+  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
   - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw; and
 - **Afterward:**
   - **No reward:** for the **no-reward period** after the draw (by default, five years), no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution;
@@ -664,7 +664,7 @@ The Electoral Office publishes enough for anyone to confirm the result:
 - **After the draw:** the facility certificates, the recordings, the code given to each entry number, the codes drawn, the facility used, the pool size, and the names of those drawn; and
 - **For each candidate:** a candidate can confirm that their own entry number was given a code. The names of candidates who were not drawn are not published.
 
-Each Independent Body keeps its own competency gate and conflict screen. The Electoral Office does not change the pool that the Independent Body certifies. A draw may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
+Each Independent Office or Forum keeps its own competency gate and conflict screen. The Electoral Office does not change the pool that the office or forum certifies. A draw may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
 
 ---
 

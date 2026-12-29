@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **353** registry terms carry a source gloss.
+Coverage: **0** of **357** registry terms carry a source gloss.
 
 ## Start here
 
@@ -41,6 +41,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Adoption Transition Gate | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate) |
 | Adoption Transition Gate Criteria | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) |
 | Adoption Transition Record | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) |
+| Advanced Education | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-i13-advanced-education) |
 | Adversarial, Scaled, and Exploited Conditions | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions) |
 | Animal Cruelty | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa11-animal-cruelty) |
 | Animal Life | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/sentience_and_personhood.md#defp11-animal-life) |
@@ -161,6 +162,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Forum Family, Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa210-forum-family-sentient) |
 | Forum Family, Technical | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa211-forum-family-technical) |
 | Foundational Constitutional Choice | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) |
+| Foundational Education | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education) |
 | Freedom (Bounded Agency) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency) |
 | Freeze | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/accountability_and_redress.md#defa-s112-freeze) |
 | Fresh Review | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/reopening_and_review.md#defc-i15-fresh-review) |
@@ -271,6 +273,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Primary-Stakes Routing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/forums_and_routing.md#defa214-primary-stakes-routing) |
 | Prior Art | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art) |
 | Privacy (Informational) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational) |
+| Privately Supplied | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i49-privately-supplied) |
 | Procedural Fairness | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness) |
 | Process | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/systems_institutions_charters.md#defc-s97-process) |
 | Productive Capacity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) |
@@ -292,6 +295,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Public Figure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s49-public-figure) |
 | Public Oversight Baseline Disclosure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) |
 | Publication Truthfulness and Recklessness Floor | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) |
+| Publicly Supplied | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i48-publicly-supplied) |
 | Reasonably Foreseeable | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo26-reasonably-foreseeable) |
 | Recertification | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/system_certification.md#defc-i36-recertification) |
 | Recognized Sentient | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) |

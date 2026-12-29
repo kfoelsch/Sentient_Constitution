@@ -273,7 +273,7 @@ def check_core(rel: str, text: str, subcore_id: str | None = None) -> list[str]:
     return findings
 
 
-# The institution files (the Chapter Seven Independent Bodies, Subcores 7-A
+# The institution files (the Chapter Seven Independent Offices and Forums, Subcores 7-A
 # to 7-AN) are never grandfathered: their owner line must sit at the opening,
 # after the Corpus placement widget and before section 1 (OWNER-OPENING-01).
 INSTITUTION_RE = re.compile(r"^subcore_07\.(?:\d{3}|[a-z]+)_")

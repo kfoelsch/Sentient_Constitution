@@ -34,12 +34,24 @@ class BodyQualifiedTests(unittest.TestCase):
             with self.subTest(line=line):
                 self.assertTrue(phrases(line))
         self.assertEqual(phrases("The selecting body checks eligibility."), [])
-        self.assertEqual(phrases("Members select an Independent Body chair."), [])
+        self.assertEqual(phrases("Members select an Independent Office chair."), [])
         self.assertEqual(phrases("They select a body of evidence."), [])
 
     def test_accepts_a_named_kind(self) -> None:
-        self.assertEqual(phrases("Each Independent Body and every public body publishes it."), [])
+        self.assertEqual(phrases("Each enforcement body and every public body publishes it."), [])
         self.assertEqual(phrases("The enforcement body reports to the governing body."), [])
+
+    def test_retired_name_in_headings_prose_and_links(self) -> None:
+        lines = [
+            "### 7. Seats on Independent Bodies",
+            "Each independent body's work is reviewed.",
+            "See [Independent Bodies](#section).",
+            "Each Independent Office or Forum publishes its work.",
+            "See [the register](independent_bodies.md).",
+            "Use `Independent Body` to search the archive.",
+            "```", "Independent Bodies", "```",
+        ]
+        self.assertEqual([f.line for f in scan_text("example.md", "\n".join(lines))], [1, 2, 3])
 
     def test_accepts_other_senses(self) -> None:
         self.assertEqual(phrases("A body of law is not a body weight."), [])
@@ -54,9 +66,9 @@ class BodyQualifiedTests(unittest.TestCase):
 
     def test_scan_skips_link_text_fences_and_exempt_file(self) -> None:
         name = "core_07.000_independent_bodies.md"
-        self.assertEqual(scan_text(name, "See [What Makes a Body Independent](#3-what).\n"), [])
+        self.assertEqual(scan_text(name, "See [What Makes an Office or Forum Independent](#3-what).\n"), [])
         text = "```\nThe body pays.\n```\nThe body pays.\n"
-        self.assertEqual(scan_text(name, "It works with others (§7 *Working with Other Bodies*).\n"), [])
+        self.assertEqual(scan_text(name, "It works with others (§7 *Working with Other Institutions*).\n"), [])
         self.assertEqual([f.line for f in scan_text(name, text)], [4])
         self.assertEqual(scan_text("doc_architecture.md", "The body pays.\n"), [])
 

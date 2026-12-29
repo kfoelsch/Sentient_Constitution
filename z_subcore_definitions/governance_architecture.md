@@ -340,7 +340,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - [Chapter Two §17.8 One Public Primary Role](../core_02.050_governance_incentive_application.md#178-one-public-primary-role) (2.050 §17.8);
   - [Chapter Two §17.9 Private Primary Roles](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Chapter Two §17.7 Disclosure and Recusal](../core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7);
-  - [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*No dual roles*).
+  - [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3) (*No dual roles*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat),
@@ -360,7 +360,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **In scope:**
     - **Covers:** A seat or office in an institution that decides, reviews, audits, certifies, or oversees matters on others' behalf, or exercises binding authority over others. It includes:
       - *Governing and executive seats:*
-        - a seat in an assembly, a forum panel, or an Independent Body; and
+        - a seat in an assembly, a forum panel, or an Independent Office; and
         - an executive office.
       - *Assurance, four-seat, and binding advisory seats:*
         - a certifier, auditor, or reviewer seat;

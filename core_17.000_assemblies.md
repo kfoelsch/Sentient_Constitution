@@ -63,7 +63,7 @@ Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assemb
 
 *In plain terms: someone has to make the general rules and set the budget, in public, and answer for it. An assembly does that, and keeps the executive in check.*
 
-General rules and budgets bind everyone, so they must be made in the open by an institution the community can see, question, and replace. Forums decide cases and Independent Bodies check and measure, but neither makes general rules. Without a standing assembly, that work drifts to executives and staff who answer to no one. This chapter puts it in an accountable body and fences it with the Rights Floor.
+General rules and budgets bind everyone, so they must be made in the open by an institution the community can see, question, and replace. Forums decide cases and Independent Offices check and measure, but neither makes general rules. Without a standing assembly, that work drifts to executives and staff who answer to no one. This chapter puts it in an accountable body and fences it with the Rights Floor.
 
 **Grounded in:**
 
@@ -85,7 +85,7 @@ General rules and budgets bind everyone, so they must be made in the open by an 
 <a id="3-what-assemblies-decide"></a>
 ### 3. What Assemblies Decide
 
-*In plain terms: assemblies make the rules, set tax policy, pass the budget, choose and oversee the executive, and give the polity's consent to constitutional change. They do not judge cases or run the independent bodies.*
+*In plain terms: assemblies make the rules, set tax policy, pass the budget, choose and oversee the executive, and give the polity's consent to constitutional change. They do not judge cases or run the independent offices and forums.*
 
 Within the matters assigned to its tier under section 4, an assembly:
 
@@ -101,7 +101,7 @@ Within the matters assigned to its tier under section 4, an assembly:
 An assembly does **not**:
 
 - decide individual disputes, which belong to the forums under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
-- appoint, confirm, veto, or remove the decision-makers of an Independent Body, or set its funding outside its published formula, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); or
+- appoint, confirm, veto, or remove the decision-makers of an Independent Office or Forum, or set its funding outside its published formula, under [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent); or
 - change how its own members are selected or drawn while they sit.
 
 <a id="4-dividing-work-between-tiers"></a>
@@ -287,16 +287,16 @@ Each tier builds and protects its emergency response reserve as follows:
 - **Held apart and never raided:** the [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office) holds it in the tier's name, under the rules of [Subcore 7-A §5.2.6 One Standard for Every Public Reserve](subcore_07.010_independent_body_requirements.md#526-one-standard-for-every-public-reserve). Outside an emergency it is not lent, pledged, or spent;
 - **Three-year minimum, five-year target:** it holds at least the **emergency reserve minimum**, which is three funding cycles of the tier's expected response costs. Its published target is, by default, five funding cycles of those costs. The tier may set a higher target, never a lower one;
 - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
-- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Subcore 7-A §5.2.2 Building and Restoring the Reserve](subcore_07.010_independent_body_requirements.md#522-building-and-restoring-the-reserve) sets for an Independent Body's reserve.
+- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Subcore 7-A §5.2.2 Building and Restoring the Reserve](subcore_07.010_independent_body_requirements.md#522-building-and-restoring-the-reserve) sets for an Independent Office's or Forum's reserve.
 
 <a id="862-unlocking-it"></a>
 ##### 8.6.2 Unlocking It
 
-Access to the reserve follows the type of emergency while leaving the Independent Bodies' reserves untouched:
+Access to the reserve follows the type of emergency while leaving the Independent Offices' and Forums' reserves untouched:
 
 - **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
 - **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
-- **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Subcore 7-A §6.3 Paying for a Surge](subcore_07.010_independent_body_requirements.md#63-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
+- **Other reserves:** an Independent Office or Forum pays for its own surge from its own reserve under [Subcore 7-A §6.3 Paying for a Surge](subcore_07.010_independent_body_requirements.md#63-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
 
 <a id="863-spending-it-and-when-it-runs-out"></a>
 ##### 8.6.3 Spending It and When It Runs Out

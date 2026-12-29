@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Creation and Invention Office**. It was added on 2026-12-08.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Creation and Invention Office**. It was added on 2026-12-08.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
 > **Read with:** [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office), [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office), and [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
 > **Downstream:** adopted implementation text that sets filing formats, prior-art search standards, and open-licensing fee tables; institutional local duties sit in [CI-4.265](../z_corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md#ci-4265-innovation-reward-disclosure-and-anti-enclosure) (*Innovation reward, disclosure, and anti-enclosure*).
 
@@ -21,7 +21,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
 
 </details>
@@ -35,7 +35,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 **Role:** Where it sits:
 
 - **What it does:**
-  - **One office, two registries:** holding both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*) inside one Independent Body stops claimants from gaming the boundary between creative works and functional works.
+  - **One office, two registries:** holding both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*) inside one Independent Office stops claimants from gaming the boundary between creative works and functional works.
   - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintains public expiry schedules, and publishes open-licensing fee schedules. Infringement disputes, injunctions, remedies, and misconduct proceedings belong to independent Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) forums.
 - **What it requires:**
   - **Voluntary for expressive works, disclosure-first for functional works:**
@@ -124,16 +124,16 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, is funded from protected public tracks rather than filing fees, and cannot be steered by big right-holders, industry lobbies, or officials.*
+*In plain terms: the office meets every test for an Independent Office, is funded from protected public tracks rather than filing fees, and cannot be steered by big right-holders, industry lobbies, or officials.*
 
-The Public Creation and Invention Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+The Public Creation and Invention Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the two subsections below.
 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
@@ -263,7 +263,7 @@ To administer [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office).
 
 </details>
@@ -272,7 +272,7 @@ To administer [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-
 
 *In plain terms: this office coordinates with the stewardship, research evaluation, audit, and system-certification bodies where their work meets, while staying independent of all of them.*
 
-The office works with these institutions, and with the Independent Bodies among them on the terms of [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies):
+The office works with these institutions, and with the Independent Offices and Forums among them on the terms of [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums):
 
 - **The Public Stewardship Office:** [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) may fund prizes, direct rewards, pooled access, or public buyouts for survival-critical, standards-like, or foundational domains under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
   - **Recorded here:** this office records any resulting public-access conversion in the registry.
@@ -286,7 +286,7 @@ The office works with these institutions, and with the Independent Bodies among 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*).
 
 </details>
@@ -298,7 +298,7 @@ The office works with these institutions, and with the Independent Bodies among 
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

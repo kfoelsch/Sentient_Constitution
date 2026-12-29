@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Ecology Office**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Ecology Office**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Ecology Office*); [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Ecology Office*); [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
 > **Read with:** [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Chapter Sixteen §3.4 Environment Forums](../core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), [Public Tax Office](subcore_07.finance_tax.md#public-tax-office), [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office), and [Subcore 17-A §4.3 Taxes on Harm](../subcore_17.010_taxation.md#43-taxes-on-harm).
 > **Downstream:** adopted implementation text that sets ecological monitoring protocols, restoration-shelf readiness checklists, the countercyclical throttle curve, harm-tax reserve shares, and local consultation rules.
 
@@ -21,7 +21,7 @@ Public Ecology Office is the constitutional owner of **public ecological baselin
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*); [Subcore 17-A §4.3 Taxes on Harm](../subcore_17.010_taxation.md#43-taxes-on-harm).
 
 </details>
@@ -52,7 +52,7 @@ Public Ecology Office is the constitutional owner of **public ecological baselin
   - verifies real ecological survival outcomes and upholds fair-pay, voluntary conservation work (§6 *Ecological Integrity, Local Consultation, and Fair Work*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other institutions (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office measures ecosystems and runs public restoration. It does not:
@@ -77,7 +77,7 @@ Public Ecology Office is the constitutional owner of **public ecological baselin
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](../core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
+- Upstream: [Chapter Seven §2 Why Independent Offices and Forums Exist](../core_07.000_independent_bodies.md#2-why-independent-offices-and-forums-exist) (7.000 §2); [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
 - Read with: [Public Infrastructure Office §2 Why the Public Infrastructure Office Exists](subcore_07.resilience_infrastructure.md#2-why-the-public-infrastructure-office-exists).
 
 </details>
@@ -108,16 +108,16 @@ Ecological restoration is a natural countercyclical partner to heavy public infr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, no official can raid its reserve in a boom or pressure it to soften ecological measurements, and no one with a financial stake in extractive industries or restoration contractors sits on its board.*
+*In plain terms: the office meets every Chapter Seven (Independent Offices and Forums) independence rule, no official can raid its reserve in a boom or pressure it to soften ecological measurements, and no one with a financial stake in extractive industries or restoration contractors sits on its board.*
 
-The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Ecology Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** its competency gate covers restoration ecology, watershed and soil science, biodiversity monitoring, place-based and indigenous stewardship, and countercyclical program management.
 - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), because ecological restoration plays out over decades and its results fall longest on the young. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
@@ -151,7 +151,7 @@ The office prepares ecological evidence and restoration work across all phases o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Infrastructure Office §5 Countercyclical Spending Throttle and Reserve](subcore_07.resilience_infrastructure.md#5-countercyclical-spending-throttle-and-reserve); [Subcore 17-A §4.3 Taxes on Harm](../subcore_17.010_taxation.md#43-taxes-on-harm).
 
 </details>
@@ -216,13 +216,13 @@ Every restoration project meets three substantive integrity floors:
 - **Local and indigenous consultation:** before a project enters the restoration shelf, the office consults affected local communities, assemblies at the lowest capable tier, and indigenous-continuity stewards under [CI-4.260](../z_corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md#ci-4260-place-based-stewardship-indigenous-continuity-and-consultation-routes) (*Place-Based Stewardship, Indigenous Continuity, and Consultation Routes*). Restoration never displaces local stewards without lawful consent and remedy.
 - **Voluntary, fair-pay work:** surge conservation and restoration work — whether run through open local grants, contracts, or a voluntary public conservation reserve — is always voluntary, provides safe training and equipment, and meets the Fair Compensation and Safe Working Conditions floors of [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and [Article III-D](../core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
 
-<a id="7-working-with-other-bodies"></a>
-### 7. Working with Other Bodies
+<a id="7-working-with-other-institutions"></a>
+### 7. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office); [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
 
 </details>
@@ -256,7 +256,7 @@ These institutions set its measuring standards, check its results, and route its
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3); [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 - Read with: [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -268,7 +268,7 @@ These institutions set its measuring standards, check its results, and route its
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

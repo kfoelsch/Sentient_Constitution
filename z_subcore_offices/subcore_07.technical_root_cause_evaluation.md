@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Root-Cause Evaluation Office**. It was added on 2026-12-18.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Root-Cause Evaluation Office**. It was added on 2026-12-18.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 > **Read with:** [Article XXI](../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §9 No Self-Investigation](../subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
 > **Downstream:** adopted implementation text that sets the roster's competency gate, the published rates, and the request forms.
 
@@ -23,7 +23,7 @@ Public Root-Cause Evaluation Office is the constitutional owner of the **indepen
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 2-B — Root-Cause Analysis and Corrective Action](../subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action).
 
 </details>
@@ -48,7 +48,7 @@ Public Root-Cause Evaluation Office is the constitutional owner of the **indepen
   - keeps the public lessons register and makes recommendations (§6 *Lessons Across Bodies*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other institutions (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office finds causes and says what would help. It does not:
@@ -59,7 +59,7 @@ Public Root-Cause Evaluation Office is the constitutional owner of the **indepen
 - **Order or sanction:** order any correction, or impose any penalty, lock, or restriction. A recommendation binds no one:
   - **Who orders corrections:** those with authority under Subcore 2-B §8 (*Corrective and Preventive Action*), and forums, which may act on the evidence the office publishes; and
   - **An auditor's verdict:** it has only the effect that Subcore 2-B §8 (*Corrective and Preventive Action*) gives it, and may be challenged there;
-- **Compel beyond access:** use any power to compel other than the access to information that [Subcore 7-A §7.2 Access to Information](../subcore_07.010_independent_body_requirements.md#72-access-to-information) gives an Independent Body; or
+- **Compel beyond access:** use any power to compel other than the access to information that [Subcore 7-A §7.2 Access to Information](../subcore_07.010_independent_body_requirements.md#72-access-to-information) gives an Independent Office or Forum; or
 - **Turn accounts against those who give them:** let an account given to it in good faith be used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, under [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -102,16 +102,16 @@ An institution that failed has every reason to find that the cause was bad luck 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, and its evaluators take no orders about their findings from it, from the institution under review, or from whoever pays.*
+*In plain terms: the office meets every test for an Independent Office, and its evaluators take no orders about their findings from it, from the institution under review, or from whoever pays.*
 
-The Public Root-Cause Evaluation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+The Public Root-Cause Evaluation Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the two subsections below.
 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
@@ -232,13 +232,13 @@ The office shares what analyses find on these terms:
 - **Public answer:** each institution that receives a recommendation publishes, within the time the office states, whether it accepts it, what it will do, and if it declines, why. The office publishes each answer and tracks whether accepted recommendations were carried out.
 - **Feedback to the text:** where a cause lies in this Constitution's own text, the office sends it to the amendment process under [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) as a proposal for change.
 
-<a id="7-working-with-other-bodies"></a>
-### 7. Working with Other Bodies
+<a id="7-working-with-other-institutions"></a>
+### 7. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Risk Office](subcore_07.technical_risk.md#public-risk-office).
 
 </details>
@@ -262,7 +262,7 @@ The office works with other institutions as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Subcore 2-B §12 Oversight, Challenge, and Escalation](../subcore_02.020_root_cause_analysis_and_corrective_action.md#12-oversight-challenge-and-escalation).
 
 </details>
@@ -274,7 +274,7 @@ The office works with other institutions as follows:
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

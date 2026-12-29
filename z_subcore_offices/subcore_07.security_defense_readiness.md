@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Defense Readiness Office**. It was added on 2026-12-28.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Defense Readiness Office**. It was added on 2026-12-28.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Defense Readiness Office*); [Article XXVI-A](../core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Defense Readiness Office*); [Article XXVI-A](../core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*).
 > **Read with:** [Subcore 18-G Defense](../subcore_18.070_defense.md#subcore-18-g-defense) and [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight).
 > **Downstream:** adopted implementation text that sets the rating methods, the size at which a purchase or program counts as major, and the inspection plan.
 
@@ -23,7 +23,7 @@ Defense Readiness Office is the constitutional owner of the **independent check 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 18-G §6 Readiness and Procurement](../subcore_18.070_defense.md#6-readiness-and-procurement).
 
 </details>
@@ -48,7 +48,7 @@ Defense Readiness Office is the constitutional owner of the **independent check 
   - checks purchases against the assessed threat (§4.3 *Purchases*);
 - **Its bounds:**
   - reports straight to the assembly and the public (§5 *Reporting*);
-  - uses other offices' findings and does not repeat their work (§6 *Limits and Separation* and §7 *Working with Other Bodies*); and
+  - uses other offices' findings and does not repeat their work (§6 *Limits and Separation* and §7 *Working with Other Institutions*); and
   - keeps records that can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office does not:
@@ -93,16 +93,16 @@ An assembly can control its forces only if it knows the truth about them. Comman
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body and has no tie to those who command, supply, or serve in the forces.*
+*In plain terms: the office meets every test for an Independent Office and has no tie to those who command, supply, or serve in the forces.*
 
-The Defense Readiness Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+The Defense Readiness Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the two subsections below.
 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
@@ -207,14 +207,14 @@ These limits keep the office a checker only:
 - **No lobbying for more or less:** the office states facts and options, and leaves the size of the forces to the assembly; and
 - **Apart from intelligence:** it keeps separate members, staff, budgets, systems, and files from the [External Intelligence Office](subcore_07.security_external_intelligence.md#external-intelligence-office) and the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office), and holds no information about sentients outside the forces and their suppliers.
 
-<a id="7-working-with-other-bodies"></a>
-### 7. Working with Other Bodies
+<a id="7-working-with-other-institutions"></a>
+### 7. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
-- Read with: [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies) (Subcore 7-A §3.8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
+- Read with: [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums) (Subcore 7-A §3.8).
 
 </details>
 
@@ -235,7 +235,7 @@ The office works with these institutions:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) (Subcore 7-A §7.4).
 
 </details>
@@ -247,7 +247,7 @@ The office works with these institutions:
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

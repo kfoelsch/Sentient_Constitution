@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Essentials Supply Office**, which follows Public Archives Office. It was added on 2026-12-27.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Essentials Supply Office**, which follows Public Archives Office. It was added on 2026-12-27.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Essentials Supply Office*); [Article III](../core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*); [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
 > **Read with:** [Subcore 4-H Securing Essentials](../subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials), for the five measures, the supply ladder, and the needed-work list; [Chapter Eleven §4 What Contribution Brings](../core_11.000_contribution_consequences.md#4-what-contribution-brings), for what listed work brings to those who do it.
@@ -13,7 +13,7 @@
 
 <br>
 
-Public Essentials Supply Office is the constitutional owner of the **Public Essentials Supply Office**: the Independent Body that makes sure there is enough food, water, power, connectivity, hosting, treatment places, and school places in every place.
+Public Essentials Supply Office is the constitutional owner of the **Public Essentials Supply Office**: the Independent Office that makes sure there is enough food, water, power, connectivity, hosting, treatment places, and school places in every place.
 
 ---
 
@@ -52,7 +52,7 @@ Public Essentials Supply Office is the constitutional owner of the **Public Esse
 - **Its action:** plans, buys ahead, backs those who take up needed work, and arranges a supplier of last resort (§9 *Acting on a Shortage*); and
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other institutions (§10 *Working with Other Bodies*); and
+  - works with other institutions (§10 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§11 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office measures, funds, arranges, and advises. It does not:
@@ -113,16 +113,16 @@ Rights and payments are not enough by themselves:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
+- Read with: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, and no one in it gains from food, power, treatment, or schooling being bought or sold.*
+*In plain terms: the office meets every test for an Independent Office, and no one in it gains from food, power, treatment, or schooling being bought or sold.*
 
-The Public Essentials Supply Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+The Public Essentials Supply Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the two subsections below.
 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
@@ -315,13 +315,13 @@ Where no one will supply at the published price:
 - **Same standards:** it meets the same safety, quality, labor, and openness rules as every other supplier.
 - **Room for others:** it does not undercut a willing supplier who meets the measures, and it hands over or closes when others can take its place, with no gap for those who use it.
 
-<a id="10-working-with-other-bodies"></a>
-### 10. Working with Other Bodies
+<a id="10-working-with-other-institutions"></a>
+### 10. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 - Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
@@ -376,7 +376,7 @@ These offices help it find skills and stay honest:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) (Subcore 7-A §7.4).
 
 </details>
@@ -388,7 +388,7 @@ These offices help it find skills and stay honest:
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies);
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
 - the publication and challenge rules of [Subcore 4-H §8 Records, Audit, and Challenge](../subcore_04.080_securing_essentials.md#8-records-audit-and-challenge); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 

@@ -984,7 +984,7 @@ These findings are cited here and not made again:
 
 Reuse of current independent audits, first-certification testing, lighter evidence for lower system classes, and defects follow these rules:
 
-- **Other audits are used, not repeated:** a current audit or verification by an independent body counts as evidence for the duty it covers. Certification does not rest on one that is out of date or that the operator made of itself.
+- **Other audits are used, not repeated:** a current audit or verification by an independent institution counts as evidence for the duty it covers. Certification does not rest on one that is out of date or that the operator made of itself.
 - **First certification:** a system not yet in operation shows each duty by testing, and by a monitoring plan that starts when it goes live. The next recertification tests the duty in operation.
 - **Class L and Class P:** a Class L system gives simpler evidence, in proportion to its limited effects. A Class P system is evaluated only where it seeks certification, and only on the duties [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) gives it.
 - **Defects:** each of these is a certification defect, with the consequences in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes):

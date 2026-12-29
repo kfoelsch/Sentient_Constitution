@@ -624,7 +624,7 @@ violation-finding-audit:
 violation-finding-audit-test:
 	$(PYTHON) tools/test_violation_finding_audit.py
 
-# BODY-QUALIFIED-01: a bare "body" (a, the, each, another, own, named, ...) names no kind; say Independent Body, enforcement body, governing body, or a plainer word such as institution, office, or forum.
+# BODY-QUALIFIED-01: a bare "body" (a, the, each, another, own, named, ...) names no kind; say enforcement body, governing body, or a plainer word such as institution, office, or forum.
 # Older uses sit in tools/architecture/baselines/body_qualified.json (shrink-only); `--ignore-baseline` lists them all.
 body-qualified-audit:
 	$(PYTHON) tools/body_qualified_audit.py --root .

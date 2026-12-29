@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Tax Office**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Tax Office**. It was added on 2026-12-06.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Tax Office*); [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*, *Adopts the budget*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Tax Office*); [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*, *Adopts the budget*).
 > **Read with:** [Subcore 17-A Taxation](../subcore_17.010_taxation.md#subcore-17-a-taxation), [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office), [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), and [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 > **Downstream:** adopted implementation text that sets the fiscal year, the published measure of trend output and of a recession, the first standby tax schedule, and the division of the debt ceiling among tiers.
 
@@ -21,7 +21,7 @@ Public Tax Office is the constitutional owner of **revenue administration**, **f
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 17-A Taxation](../subcore_17.010_taxation.md#subcore-17-a-taxation).
 
 </details>
@@ -74,7 +74,7 @@ Public Tax Office is the constitutional owner of **revenue administration**, **f
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (2.040 §15.7).
 
 </details>
@@ -94,7 +94,7 @@ Political control over tax administration and unchecked borrowing create recurri
   - **Collection bends to politics:** a revenue office under the executive can favor friends and pursue opponents;
   - **Forecasts flatter:** a governing authority that forecasts its own revenue has a reason to expect too much;
 - **In the budget:**
-  - **Protected commitments go unpaid:** when revenue falls short, the safeguards this Constitution funds, such as the floors of Independent Bodies and the emergency capacity reserves, are the easiest lines to delay;
+  - **Protected commitments go unpaid:** when revenue falls short, the safeguards this Constitution funds, such as the floors of Independent Offices and Forums and the emergency capacity reserves, are the easiest lines to delay;
   - **Debt leaves no room for a crisis:** debt that grows in ordinary times leaves too little room to borrow when a crisis comes, and high debt can spiral out of control once one starts; and
   - **The bill passes to those not yet here:** debt left unchecked is carried by later generations, who had no say in it.
 
@@ -126,16 +126,16 @@ The ceiling is not set where debt becomes dangerous. It is set far below that po
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body. No one in it may be paid by results, and it answers to no executive.*
+*In plain terms: the office meets every test for an Independent Office. No one in it may be paid by results, and it answers to no executive.*
 
-The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Tax Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** this competency gate covers tax law, public finance, economic forecasting, and the rights of taxpayers.
 - **Named parties:** every firm that advises taxpayers on tax.
@@ -184,7 +184,7 @@ Taxpayer protections and multi-tier collection follow these rules:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Audit Office §4 What It Verifies](subcore_07.oversight_audit.md#4-what-it-verifies).
 
 </details>
@@ -222,7 +222,7 @@ The office certifies these:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*).
-- Read with: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Read with: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 
 </details>
 
@@ -233,9 +233,9 @@ The office certifies these:
 The office pays revenue into the governing authority's accounts under the enacted budget. Where revenue falls short of what the budget commits, it pays in this order:
 
 1. **Survival and essential treatment:** payments that keep sentients at the [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and payments for the essential treatment that [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) guarantees. <!-- structure-density: keep -->
-2. **Protected floors and foundational education:** payments that keep [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education) under [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) open and free to every learner, the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding), and the funding of forums.
+2. **Protected floors and foundational education:** payments that keep [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education) under [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) open and free to every learner, the protected funding floors of Independent Offices and Forums, and the scheduled contributions and refills of their reserves, under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding), and the funding of forums.
 3. **Emergency capacity:** these three commitments:
-   - the surge funding that [Subcore 7-A §6 Emergency Capacity and Surge](../subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge) calls for once an Independent Body's reserve is at its minimum;
+   - the surge funding that [Subcore 7-A §6 Emergency Capacity and Surge](../subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge) calls for once an Independent Office's or Forum's reserve is at its minimum;
    - the reserves of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and
    - the scheduled contributions to and refills of each tier's emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding).
 4. **Debt service:** interest and repayment due on public debt.
@@ -251,11 +251,11 @@ The office pays revenue into the governing authority's accounts under the enacte
 Where a shortfall in the protected floors or reserve contributions of line 2 is not covered by measures the assembly enacts within the Tier A outer bound, the office acts without discretion:
 
 - *Activation, notice, and emergency pause:*
-  - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the Independent Bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
-  - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The Independent Bodies' reserves keep their floors paid until then, under [Subcore 7-A §5.3 Shortfalls](../subcore_07.010_independent_body_requirements.md#53-shortfalls).
+  - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the Independent Offices' and Forums' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
+  - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The Independent Offices' and Forums' reserves keep their floors paid until then, under [Subcore 7-A §5.3 Shortfalls](../subcore_07.010_independent_body_requirements.md#53-shortfalls).
   - **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the economic gauges allow.
 - *Scope cap and switch-off:*
-  - **No more than needed:** the office collects for an Independent Body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Subcore 7-A §5.2 The Reserve](../subcore_07.010_independent_body_requirements.md#52-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
+  - **No more than needed:** the office collects for an Independent Office's or Forum's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Subcore 7-A §5.2 The Reserve](../subcore_07.010_independent_body_requirements.md#52-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
   - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
 
 <a id="7-the-debt-ceiling-and-the-fiscal-brake"></a>
@@ -264,7 +264,7 @@ Where a shortfall in the protected floors or reserve contributions of line 2 is 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 17-A Taxation](../subcore_17.010_taxation.md#subcore-17-a-taxation).
 
 </details>
@@ -359,7 +359,7 @@ The office applies the schedule as written, without discretion:
 To meet the ceiling or the surplus, no assembly, executive, or office may:
 
 - reduce the Rights Floor of Chapter Four (*Foundational Rights*), or any payment that keeps a sentient at the survival floor of [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
-- reduce the protected funding floors or reserves of Independent Bodies or forums, or the emergency capacity reserves; or
+- reduce the protected funding floors or reserves of Independent Offices or forums, or the emergency capacity reserves; or
 - default on public debt without a general rule of the assembly.
 
 <a id="8-pause-in-an-emergency-or-recession"></a>
@@ -416,7 +416,7 @@ While the brake is paused or below full strength:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay) (17.000 §10).
 
 </details>
@@ -442,7 +442,7 @@ The office works with the other institutions as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
 
 </details>
@@ -454,7 +454,7 @@ The office works with the other institutions as follows:
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

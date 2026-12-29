@@ -347,7 +347,7 @@ Governance rules, participation mechanisms, weighting models, and funding struct
 Material governance and allocation mechanisms must be revalidated on published schedules with stakeholder-visible criteria for continuation or replacement, never left indefinite:
 
 - **Operational compliance:** checked on the class-scaled **review cadence** under [Chapter Sixteen §5 Review Cadence](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (certification interval of 3 months for Class A, 6 months for Class B, 1 year for Class C, 2 years for Class L, and 3 years for Class P, with an audit midpoint halfway through each cycle);
-- **Institutional design and methods:** for Independent Bodies, reviewed within each **method-review interval** under [Subcore 7-A §7.4 Audit and Challenge](subcore_07.010_independent_body_requirements.md#74-audit-and-challenge); and
+- **Institutional design and methods:** for Independent Offices and Forums, reviewed within each **method-review interval** under [Subcore 7-A §7.4 Audit and Challenge](subcore_07.010_independent_body_requirements.md#74-audit-and-challenge); and
 - **Transparent continuation criteria:** every mechanism publishes clear, stakeholder-visible criteria for continuation, revision, or replacement.
 
 **Accelerated review:**

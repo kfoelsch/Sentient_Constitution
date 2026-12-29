@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Stewardship Office**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Stewardship Office**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Stewardship Office*); [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](../core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Stewardship Office*); [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](../core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 > **Read with:** [Public Policy Office](subcore_07.planning_policy.md#public-policy-office); [Chapter Five §5.1 What a System Charter States](../core_05.000_charters.md#51-what-a-system-charter-states) (item 11, *Stewardship planning and evaluation*).
 > **Downstream:** adopted implementation text that sets the outlook template, the risk-register fields, the plan and report templates, the form of the strategic-development list, the fund's share of public spending, the incentive and grant rules, and the submission procedure; the templates, register fields, list form, and submission procedure are in [CI-7.210](../z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md) (*Public Stewardship Office templates and forms*).
 
@@ -25,7 +25,7 @@ Public Stewardship Office is the constitutional owner of the **Long-Term Outlook
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](../core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) (19.000 §5).
 
 </details>
@@ -128,16 +128,16 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Public Risk Office §3 Independence and Placement](subcore_07.technical_risk.md#3-independence-and-placement).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, and its members stay longer than any one government so that no one government can bend it.*
+*In plain terms: the office meets every test for an Independent Office, and its members stay longer than any one government so that no one government can bend it.*
 
-The Public Stewardship Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Stewardship Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 <a id="31-who-sits"></a>
 
@@ -148,7 +148,7 @@ These rules govern who may hold a seat on the office, for how long, and what its
 - *Competency, youth representation, and terms:*
   - **Competency gate:** the competency gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems. The members cover these fields together.
   - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
-  - **Seats and terms:** members serve the standard term of every Independent Body, under [Subcore 19-D §7.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#75-terms-and-limits).
+  - **Seats and terms:** members serve the standard term of every Independent Office or Forum, under [Subcore 19-D §7.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#75-terms-and-limits).
 - *Conflict scope and funding separation:*
   - **Named parties:** every planning body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
   - **Separate fund:** the office's running costs come under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding). The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
@@ -405,7 +405,7 @@ The duty to plan falls on every public body and on every system or institution l
 - **Who must submit a stewardship plan:**
     - **Public bodies:**
         - the governing authority and each public office, department, or agency acting under it;
-        - each Independent Body, for the risks in its own domain; and
+        - each Independent Office or Forum, for the risks in its own domain; and
         - any other public body that the outlook names as holding responsibility for a risk in the register;
     - **Systems and institutions:** every system or institution of Class A, Class B, or Class C under [Subcore 8-A §4 Finding the System Class](../subcore_08.010_system_classification.md#4-finding-the-system-class) or its institutional counterpart, whether public or private.
 - **Below Class C:** a Class L or Class P system or institution may plan against the outlook but is not required to.
@@ -437,7 +437,7 @@ Plans follow a yearly cascade, so that each layer can respond to the one before 
 The yearly planning cycle runs on three sequential default dates:
 
 - **April 1:** the office publishes its Yearly Stewardship Report under §4 (*Long-Term Outlook*), including its review of the previous cycle's plans and reports;
-- **July 1:** the governing authority, its offices, departments, and agencies, each Independent Body, and every other public body that must plan publish their plans and progress reports in response, and the governing authority publishes its response to the guidance under §6 (*Stewardship Guidance and the Governing Authority's Response*);
+- **July 1:** the governing authority, its offices, departments, and agencies, each Independent Office or Forum, and every other public body that must plan publish their plans and progress reports in response, and the governing authority publishes its response to the guidance under §6 (*Stewardship Guidance and the Governing Authority's Response*);
 - **October 1:** every other system or institution of Class C or higher publishes its plan and progress report, in response to both the office's report and the public plans.
 
 <a id="732-proportional-by-class"></a>
@@ -457,7 +457,7 @@ The planning burden rises with a planning body's effect on sentients, so it fall
     - **Plan:** a short-form plan in the published template after each full Long-Term Outlook, giving concrete steps for the first and second outlook horizons and a stated direction only where the planning body chooses;
     - **Every second planning cycle:** a short progress report, with an update only where something material has changed; and
     - **Rating:** rated on each plan and report it files;
-- **Public bodies:** the governing authority and each Independent Body follow the Class A tier. Any other public body follows the tier of its own class, or the Class B tier where it has none.
+- **Public bodies:** the governing authority and each Independent Office or Forum follow the Class A tier. Any other public body follows the tier of its own class, or the Class B tier where it has none.
 
 <a id="733-starting-and-adjusting"></a>
 ##### 7.3.3 Starting and Adjusting
@@ -498,7 +498,7 @@ The office reviews and publishes what it receives, but the plan stays the planni
       - the office may say that a plan falls short and why;
       - it may not rewrite a plan, approve or veto one, allocate resources, or impose a penalty. Its alignment rating under §8 (*Alignment Rating and Forum Contest*) is a published assessment, and any consequence of a low rating is decided by a forum, not by the office;
       - a plan is the planning body's own: the office may not use a plan or report to direct a planning body's lawful activity; and
-      - an Independent Body's plan never overrides that Independent Body's independent judgment within its own domain.
+      - an Independent Office's or Forum's plan never overrides that Independent Office's or Forum's independent judgment within its own domain.
   - **Use in the progress assessment:** plans and reports are the main evidence for the progress assessment in §6 (*Stewardship Guidance and the Governing Authority's Response*).
 
 <a id="75-failure-to-submit"></a>
@@ -590,7 +590,7 @@ A rating below 3 opens the planning body to forum contest:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (2.050 §19.1.1).
 
 </details>
@@ -719,7 +719,7 @@ The fund gives the office money to spend, not power over those it pays:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (2.050 §19.1.1).
 
 </details>
@@ -915,7 +915,7 @@ Incentives and guidance remain voluntary, with two narrow exceptions:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -927,7 +927,7 @@ Incentives and guidance remain voluntary, with two narrow exceptions:
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -943,7 +943,7 @@ For this office:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Public Policy Office §12 Proportional Scaling](subcore_07.planning_policy.md#12-proportional-scaling).
 
 </details>
@@ -952,7 +952,7 @@ For this office:
 
 *In plain terms: a small community still needs someone looking ahead, but can share the work.*
 
-The *Scaling* rule in [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) applies to this office in full. For this office it also means:
+The *Scaling* rule in [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) applies to this office in full. For this office it also means:
 
 - **Sharing:** a small adopter may share the office with other adopters by published agreement, pool its Stewardship Fund with theirs, and run its basic-research share through a shared review panel.
 - **Combining:** a small adopter may combine the office with its Public Policy Office, provided the long-term work keeps its own seats, its standard terms, and its own publications.

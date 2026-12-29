@@ -225,7 +225,7 @@ The lead must be outside the Operating Party's [Material Control Line](z_subcore
 
 Whatever the class, the Operating Party never chooses its own independent lead. It asks the [Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#4-the-evaluator-roster). An independent lead:
 
-- **Sees what it needs:** has the access to information, sites, and staff that an Independent Body has under [Subcore 7-A §7.2 Access to Information](subcore_07.010_independent_body_requirements.md#72-access-to-information);
+- **Sees what it needs:** has the access to information, sites, and staff that an Independent Office or Forum has under [Subcore 7-A §7.2 Access to Information](subcore_07.010_independent_body_requirements.md#72-access-to-information);
 - **Is paid at arm's length:** is paid by the office at its published rate. The Operating Party repays the office's cost and may not withhold or vary it because of the findings; and
 - **Controls the findings:** writes and publishes the findings. The Operating Party may answer, and its answer is published beside them, but it may not edit or delay them.
 

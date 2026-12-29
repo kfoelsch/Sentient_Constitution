@@ -109,7 +109,7 @@ Each institution publishes a standard governance report on a fixed schedule. At 
 <a id="31-public-institutions-yearly-report-and-reporting-section"></a>
 #### 3.1 Public Institutions: Yearly Report and Reporting Section
 
-*In plain terms: every public institution — whether an Independent Body, an executive agency, or a public service — must have a reporting section in its governing rules and publish a plain-language report every year showing what it did, what it spent, and what results it achieved.*
+*In plain terms: every public institution — whether an Independent Office or Forum, an executive agency, or a public service — must have a reporting section in its governing rules and publish a plain-language report every year showing what it did, what it spent, and what results it achieved.*
 
 In addition to the Governance Disclosure Report above, every public institution (as [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution) meets two standing reporting floors:
 
@@ -120,7 +120,7 @@ In addition to the Governance Disclosure Report above, every public institution 
   - its measured outcomes against published benchmarks, including material errors, delays, or unmet targets and how each was corrected; and
   - the results of independent financial and operational audits.
 
-Where the public institution is an Independent Body under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), it also presents its yearly report in open public session under *Reports and hearings* in [Subcore 7-A §7.5 Open Decisions](subcore_07.010_independent_body_requirements.md#75-open-decisions).
+Where the public institution is an Independent Office or Forum under [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent), it also presents its yearly report in open public session under *Reports and hearings* in [Subcore 7-A §7.5 Open Decisions](subcore_07.010_independent_body_requirements.md#75-open-decisions).
 
 <a id="32-public-institutions-open-basis-public-reply-and-track-record"></a>
 #### 3.2 Public Institutions: Open Basis, Public Reply, and Track Record
@@ -133,7 +133,7 @@ Every public institution that publishes findings, ratings, assessments, or warni
 - **Public reply when named:** when a public institution names an institution or sentient in an adverse finding, rating, or warning, it gives that named party the draft and a published window to respond — or invites a simultaneous reply where an urgent safety or continuity warning cannot wait — and publishes the reply alongside the finding.
 - **Open corrections and track record:** errors are corrected openly with the earlier version left visible, and any public institution that issues forecasts, warnings, ratings, or estimates scores its past work against what actually happened — including where it proved wrong in either direction — in its yearly report.
 
-For Independent Bodies, [Subcore 7-A §7.3 Open Work and Corrections](subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections) applies these floors alongside its independent-body audit and challenge rules.
+For Independent Offices and Forums, [Subcore 7-A §7.3 Open Work and Corrections](subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections) applies these floors alongside its audit and challenge rules for independent offices and forums.
 
 ---
 

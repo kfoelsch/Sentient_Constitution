@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Risk Office**. It was added on 2026-12-04.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Risk Office**. It was added on 2026-12-04.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Risk Office*); [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Risk Office*); [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk).
 > **Read with:** [Public Information Office](subcore_07.records_information.md#public-information-office), [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office), [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), [Public Policy Office](subcore_07.planning_policy.md#public-policy-office), [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office), [Public Standards Office](subcore_07.technical_standards.md#public-standards-office), [Public Root-Cause Evaluation Office](subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office), [Public Health Office](subcore_07.living_health.md#public-health-office), and [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
 > **Downstream:** adopted implementation text that sets the register fields, the warning and response templates, and the referral forms.
 
@@ -21,7 +21,7 @@ Public Risk Office is the constitutional owner of the **Public Risk Register**, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8); and
+  - [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8); and
   - [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
 - Downstream: [§3 Independence and Placement](#3-independence-and-placement) through [§9 Statistical Process Control](#9-statistical-process-control).
 - Read with:
@@ -67,7 +67,7 @@ Public Risk Office is the constitutional owner of the **Public Risk Register**, 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - **Openness and honesty:**
-  - [Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](../subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections): every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors;
+  - [Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](../subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections): every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Office or Forum openness floors;
   - each risk assessment maps root causes and interdependent risk factors and compares candidate mitigation strategies — including the risks of restricting, delaying, or not acting; and
   - the office says just as plainly when a feared risk is small.
 - **Protection and limits:**
@@ -122,19 +122,19 @@ Keeping risk assessment separate from official statistics protects both function
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with:
-  - [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4);
-  - [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies) (Subcore 7-A §3.8); and
+  - [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4);
+  - [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums) (Subcore 7-A §3.8); and
   - [Public Safety Office §3 Independence and Placement](subcore_07.oversight_safety.md#3-independence-and-placement).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body. It shares no decision-makers, money, or data about individuals with the Public Information Office, and its members hold no stake in the institutions they watch.*
+*In plain terms: the office meets every test for an Independent Office. It shares no decision-makers, money, or data about individuals with the Public Information Office, and its members hold no stake in the institutions they watch.*
 
-The Public Risk Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the three subsections below.
+The Public Risk Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the three subsections below.
 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
@@ -148,7 +148,7 @@ The competency gate, youth seat, and terms are set for risk assessment:
   The members cover these fields together, and the office adds a field to its published competency gate when it begins keeping risks in that field on the Public Risk Register.
 - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), because the risks the office watches fall longest on the young. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Named parties:** operators of high-risk systems and institutions, regulated industries whose hazards appear on the Public Risk Register, and trade associations or sponsors with a material stake in a risk rating.
-- **Seats and terms:** members serve the standard term of every Independent Body, under [Subcore 19-D §7.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#75-terms-and-limits). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed to the same office, no one has reason to seek favor for it.
+- **Seats and terms:** members serve the standard term of every Independent Office or Forum, under [Subcore 19-D §7.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#75-terms-and-limits). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed to the same office, no one has reason to seek favor for it.
 
 <a id="32-safeguards-and-separation"></a>
 #### 3.2 Safeguards and Separation
@@ -156,7 +156,7 @@ The competency gate, youth seat, and terms are set for risk assessment:
 The office adds these safeguards for warnings and separation from the statistics offices:
 
 - **Market-moving information:** [Subcore 7-A §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.010_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) applies in full, because a warning can move prices.
-- **Kept apart:** under [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies), its decision-makers stay separate from those of the Public Information Office and the Public Safety Office, whose outcome data scores its warnings, even where [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies) applies.
+- **Kept apart:** under [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums), its decision-makers stay separate from those of the Public Information Office and the Public Safety Office, whose outcome data scores its warnings, even where [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums) applies.
 
 <a id="33-limits-on-power-and-accuracy-incentives"></a>
 #### 3.3 Limits on Power and Accuracy Incentives
@@ -435,7 +435,7 @@ A referral sends the office's finding and evidence to the receiving body on thes
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with:
   - [Public Information Office](subcore_07.records_information.md#public-information-office);
   - [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office);
@@ -492,7 +492,7 @@ These four offices handle standards gaps, recurring root causes, audit verificat
 - Upstream:
   - [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections) (Subcore 7-A §7.3);
   - [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) (Subcore 7-A §7.4); and
-  - [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies) (Subcore 7-A §3.8).
+  - [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums) (Subcore 7-A §3.8).
 - Read with: [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 </details>
@@ -504,7 +504,7 @@ These four offices handle standards gaps, recurring root causes, audit verificat
 These apply in full:
 
 - [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections) and [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge);
-- [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

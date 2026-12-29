@@ -1009,7 +1009,7 @@ The full rules, with worked examples, are in [Subcore 10-A §6 Informal and Smal
 Informal work is recognized on equal standards and verified by any independent relying body:
 
 - **Informal work counts:** unpaid, peer-organized, mutual-aid, care, maintenance, repair, teaching, and community-stewardship work is recognized on equal standards.
-- **Any independent relying body may verify:** the verify seat is satisfied by any independent body with published authority to rely on the Standing Record, not by how formal it is. Where no such relying body is available, the Standing Record goes to a forum under [§4.7 Forum Boundary](#47-forum-boundary).
+- **Any independent relying body may verify:** the verify seat is satisfied by any independent institution with published authority to rely on the Standing Record, not by how formal it is. Where no such relying body is available, the Standing Record goes to a forum under [§4.7 Forum Boundary](#47-forum-boundary).
 - **No group needed:** a sentient acting alone may seek a Standing Record of their own contribution, and a group without a System Charter or Institutional Charter, or one that is not an Institution, does not block its members.
 
 <a id="792-inputs-and-seats"></a>
@@ -1108,7 +1108,7 @@ Custody of a Standing Record is a permission, not possession:
 The network adds to other copies and starts by a published date:
 
 - **Physical copies stay:** the backups in [§8.5 Physical Backup and Certified Copies](#85-physical-backup-and-certified-copies) are kept as well as the network.
-- **Before the network runs:** a new adopter's record custodians keep the Standing Records themselves, with a second copy at an independent body. They move them onto the network by the date the adopter's [Adoption Transition Record](core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) sets.
+- **Before the network runs:** a new adopter's record custodians keep the Standing Records themselves, with a second copy at an independent institution. They move them onto the network by the date the adopter's [Adoption Transition Record](core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) sets.
 
 
 <a id="8-handling-a-standing-record"></a>

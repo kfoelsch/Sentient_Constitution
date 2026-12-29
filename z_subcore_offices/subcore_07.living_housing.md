@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Housing Office**. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Housing Office**. It was added on 2026-12-26.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Housing Office*); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Housing Office*); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 > **Read with:** [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*); [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
 > **Downstream:** adopted implementation text that sets the affordability measure, the help and allocation rules, the action levels for home hazards, and the reporting formats.
 
@@ -23,7 +23,7 @@ Public Housing Office is the constitutional owner of **the public watch over hou
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 
 </details>
@@ -52,7 +52,7 @@ Public Housing Office is the constitutional owner of **the public watch over hou
   - closes homes that are too dangerous, and rules with a technical forum on whether homes in a place can last (§7 *Homes That Cannot Stay in Use*); and
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other institutions (§8 *Working with Other Bodies*); and
+  - works with other institutions (§8 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§9 *Records, Audit, and Challenge*).
 
 **Out of scope:** Apart from the two powers in §7 (*Homes That Cannot Stay in Use*), the office measures, funds, arranges, and advises. It does not:
@@ -120,16 +120,16 @@ It stands apart from the Public Standards Office for a reason. That office stays
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, and no one in it gains from rents, property sales, building, or pest control.*
+*In plain terms: the office meets every test for an Independent Office, and no one in it gains from rents, property sales, building, or pest control.*
 
-The Public Housing Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+The Public Housing Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the two subsections below.
 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
@@ -234,7 +234,7 @@ The office funds homes that others build, buy, repair, or run, on these terms:
   - **Affordable for the long run:** a home built or bought with this money stays affordable, by the published measure, for as long as it is used as a home. The duty passes to each later owner.
   - **Mixed and connected:** it does not concentrate poor households in one place, or fund homes cut off from work, care, learning, and transport.
 - **How they are supplied:**
-  - **Open buying:** providers are chosen in the open under §8 (*Working with Other Bodies*), and publicly funded homes meet the published standards for safe, healthy, accessible homes.
+  - **Open buying:** providers are chosen in the open under §8 (*Working with Other Institutions*), and publicly funded homes meet the published standards for safe, healthy, accessible homes.
   - **Who comes next:** need always comes first. Where sentients wait for a home beyond that need, such as a preferred area, a larger home, or a transfer, contribution credit may be used under [Chapter Eleven §4.6 Contribution Credit](../core_11.000_contribution_consequences.md#46-contribution-credit).
   - **By the supply ladder:** it measures supply, chooses how far to step in, and lists the building, repair, and other work it needs under [Subcore 4-H Securing Essentials](../subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials).
 
@@ -463,14 +463,14 @@ These powers protect sentients, and may never be used to clear them out:
   - **Kept apart inside the office:** staff who buy, sell, or fund homes take no part in an order or a ruling.
   - **Nothing lost while a challenge is open:** no home is torn down until the challenge is decided, unless it could fall on someone.
 
-<a id="8-working-with-other-bodies"></a>
-### 8. Working with Other Bodies
+<a id="8-working-with-other-institutions"></a>
+### 8. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
-- Read with: [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies) (Subcore 7-A §3.8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
+- Read with: [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums) (Subcore 7-A §3.8).
 
 </details>
 
@@ -505,7 +505,7 @@ These institutions help it build, buy, plan, measure, and respond:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) (Subcore 7-A §7.4).
 
 </details>
@@ -517,7 +517,7 @@ These institutions help it build, buy, plan, measure, and respond:
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

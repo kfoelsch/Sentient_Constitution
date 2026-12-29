@@ -1,12 +1,12 @@
-<a id="chapter-seven-independent-bodies"></a>
-# CHAPTER SEVEN: INDEPENDENT BODIES
+<a id="chapter-seven-independent-offices-and-forums"></a>
+# CHAPTER SEVEN: INDEPENDENT OFFICES AND FORUMS
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seven** (*Independent Bodies*): what makes an institution independent (§3), what that guarantees (§4 to §7), and the Independent Bodies this Constitution creates (§8). Until 2026-12-28 it also held the full requirements that are now in Subcore 7-A. Until 2026-11-20, §3 was Chapter Six §11.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seven** (*Independent Offices and Forums*): what makes an institution independent (§3), what that guarantees (§4 to §7), and the Independent Offices and Forums this Constitution creates (§8). Until 2026-12-28 it also held the full requirements that are now in Subcore 7-A. Until 2026-11-20, §3 was Chapter Six §11.
 >
 > **Upstream:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md) (Chapter Six (*Functional Independence and Separation of Duties*))
-> **Attached subcore files:** [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office), [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office), [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office), [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office), [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office), [Public Safety Office](z_subcore_offices/subcore_07.oversight_safety.md#public-safety-office), [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office), [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office), [Public Disclosure Office](z_subcore_offices/subcore_07.records_disclosure.md#public-disclosure-office), [Public Research Evaluation Office](z_subcore_offices/subcore_07.technical_research_evaluation.md#public-research-evaluation-office), [Public Creation and Invention Office](z_subcore_offices/subcore_07.records_creation_and_invention.md#public-creation-and-invention-office), [Public Remedy and Restoration Office](z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office), [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office), [Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office), [Public Infrastructure Office](z_subcore_offices/subcore_07.resilience_infrastructure.md#public-infrastructure-office), [Public Ecology Office](z_subcore_offices/subcore_07.resilience_ecology.md#public-ecology-office), [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office), [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#public-standards-office), [Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office), [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office), [Public Education Office](z_subcore_offices/subcore_07.living_education.md#public-education-office), [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office), [Defense Readiness Office](z_subcore_offices/subcore_07.security_defense_readiness.md#defense-readiness-office), [External Intelligence Office](z_subcore_offices/subcore_07.security_external_intelligence.md#external-intelligence-office), [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office), [Public Health Office](z_subcore_offices/subcore_07.living_health.md#public-health-office), [Public Housing Office](z_subcore_offices/subcore_07.living_housing.md#public-housing-office), [Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office), [Public Monetary Office](z_subcore_offices/subcore_07.finance_monetary.md#public-monetary-office), [Public Financial Supervision Office](z_subcore_offices/subcore_07.finance_financial_supervision.md#public-financial-supervision-office), [Public Market Integrity Office](z_subcore_offices/subcore_07.markets_market_integrity.md#public-market-integrity-office), [Public Data Protection Office](z_subcore_offices/subcore_07.records_data_protection.md#public-data-protection-office), [Public Support and Care Office](z_subcore_offices/subcore_07.living_support_and_care.md#public-support-and-care-office), [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office), [Public Refuge and Civil Registry Office](z_subcore_offices/subcore_07.services_refuge_and_civil_registry.md#public-refuge-and-civil-registry-office), [Public Emergency Management Office](z_subcore_offices/subcore_07.resilience_emergency_management.md#public-emergency-management-office), [Public Advocate Office](z_subcore_offices/subcore_07.services_advocate.md#public-advocate-office), [Public Registry and Licensing Office](z_subcore_offices/subcore_07.markets_registry_and_licensing.md#public-registry-and-licensing-office), [Public Archives Office](z_subcore_offices/subcore_07.records_archives.md#public-archives-office), and [Public Essentials Supply Office](z_subcore_offices/subcore_07.living_essentials_supply.md#public-essentials-supply-office) hold the operating rules of the offices listed in §8. [Subcore 7-A Independent Body Requirements](subcore_07.010_independent_body_requirements.md#subcore-7-a-independent-body-requirements) holds the full requirements that every Independent Body meets.
+> **Attached subcore files:** [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office), [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office), [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office), [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office), [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office), [Public Safety Office](z_subcore_offices/subcore_07.oversight_safety.md#public-safety-office), [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office), [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office), [Public Disclosure Office](z_subcore_offices/subcore_07.records_disclosure.md#public-disclosure-office), [Public Research Evaluation Office](z_subcore_offices/subcore_07.technical_research_evaluation.md#public-research-evaluation-office), [Public Creation and Invention Office](z_subcore_offices/subcore_07.records_creation_and_invention.md#public-creation-and-invention-office), [Public Remedy and Restoration Office](z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office), [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office), [Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office), [Public Infrastructure Office](z_subcore_offices/subcore_07.resilience_infrastructure.md#public-infrastructure-office), [Public Ecology Office](z_subcore_offices/subcore_07.resilience_ecology.md#public-ecology-office), [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office), [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#public-standards-office), [Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office), [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office), [Public Education Office](z_subcore_offices/subcore_07.living_education.md#public-education-office), [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office), [Defense Readiness Office](z_subcore_offices/subcore_07.security_defense_readiness.md#defense-readiness-office), [External Intelligence Office](z_subcore_offices/subcore_07.security_external_intelligence.md#external-intelligence-office), [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office), [Public Health Office](z_subcore_offices/subcore_07.living_health.md#public-health-office), [Public Housing Office](z_subcore_offices/subcore_07.living_housing.md#public-housing-office), [Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office), [Public Monetary Office](z_subcore_offices/subcore_07.finance_monetary.md#public-monetary-office), [Public Financial Supervision Office](z_subcore_offices/subcore_07.finance_financial_supervision.md#public-financial-supervision-office), [Public Market Integrity Office](z_subcore_offices/subcore_07.markets_market_integrity.md#public-market-integrity-office), [Public Data Protection Office](z_subcore_offices/subcore_07.records_data_protection.md#public-data-protection-office), [Public Support and Care Office](z_subcore_offices/subcore_07.living_support_and_care.md#public-support-and-care-office), [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office), [Public Refuge and Civil Registry Office](z_subcore_offices/subcore_07.services_refuge_and_civil_registry.md#public-refuge-and-civil-registry-office), [Public Emergency Management Office](z_subcore_offices/subcore_07.resilience_emergency_management.md#public-emergency-management-office), [Public Advocate Office](z_subcore_offices/subcore_07.services_advocate.md#public-advocate-office), [Public Registry and Licensing Office](z_subcore_offices/subcore_07.markets_registry_and_licensing.md#public-registry-and-licensing-office), [Public Archives Office](z_subcore_offices/subcore_07.records_archives.md#public-archives-office), and [Public Essentials Supply Office](z_subcore_offices/subcore_07.living_essentials_supply.md#public-essentials-supply-office) hold the operating rules of the offices listed in §8. [Subcore 7-A Requirements for Independent Offices and Forums](subcore_07.010_independent_body_requirements.md#subcore-7-a-requirements-for-independent-offices-and-forums) holds the full requirements that every Independent Office or Forum meets.
 > **Next:** [subcore_07.010_independent_body_requirements.md](subcore_07.010_independent_body_requirements.md) (Subcore 7-A)
 
 </details>
@@ -14,17 +14,17 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) (*the four seats, independence and conflicts, published placement, and proportional scaling that every Independent Body also meets*).
+- Upstream: [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000) (*the four seats, independence and conflicts, published placement, and proportional scaling that every Independent Office or Forum also meets*).
 - Subsections:
   - [§1](#1-purpose-role-and-scope);
-  - [§2](#2-why-independent-bodies-exist);
-  - [§3](#3-what-makes-a-body-independent);
+  - [§2](#2-why-independent-offices-and-forums-exist);
+  - [§3](#3-what-makes-an-office-or-forum-independent);
   - [§4](#4-appointment-by-sortition);
   - [§5](#5-protected-funding);
   - [§6](#6-emergency-capacity-and-surge);
   - [§7](#7-information-openness-and-accountability);
-  - [§8](#8-the-bodies-this-constitution-creates).
-- Downstream: each chapter, subcore file, or designated implementation text that names an institution as an Independent Body by citing §3.
+  - [§8](#8-the-offices-and-forums-this-constitution-creates).
+- Downstream: each chapter, subcore file, or designated implementation text that names an institution as an Independent Office or Forum by citing §3.
 - Attached subcores:
   - [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office).
   - [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office).
@@ -67,42 +67,41 @@
   - [Public Registry and Licensing Office](z_subcore_offices/subcore_07.markets_registry_and_licensing.md#public-registry-and-licensing-office);
   - [Public Archives Office](z_subcore_offices/subcore_07.records_archives.md#public-archives-office);
   - [Public Essentials Supply Office](z_subcore_offices/subcore_07.living_essentials_supply.md#public-essentials-supply-office); and
-  - [Subcore 7-A Independent Body Requirements](subcore_07.010_independent_body_requirements.md#subcore-7-a-independent-body-requirements).
+  - [Subcore 7-A Requirements for Independent Offices and Forums](subcore_07.010_independent_body_requirements.md#subcore-7-a-requirements-for-independent-offices-and-forums).
 </details>
 
 <br>
 
-Chapter Seven (*Independent Bodies*) is the constitutional owner of **what makes an institution an Independent Body** and of **the list of the Independent Bodies this Constitution creates**.
+Chapter Seven (*Independent Offices and Forums*) is the constitutional owner of **what makes an institution an Independent Office or Forum** and of **the list of the Independent Offices and Forums this Constitution creates**.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: this chapter says what keeps certain public bodies free from pressure, and lists the independent bodies the Constitution creates, with what each one promises sentients.*
+*In plain terms: this chapter says what keeps certain public bodies free from pressure, and lists the independent offices and forums the Constitution creates, with what each one promises sentients.*
 
-**Purpose:** Chapter Seven (*Independent Bodies*) settles which institutions count as independent, what each must be able to promise, and which of them every adopter needs.
+**Purpose:** Chapter Seven (*Independent Offices and Forums*) settles which institutions count as independent, what each must be able to promise, and which of them every adopter needs.
 
-**Role:** The chapter builds on [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties): an Independent Body meets every Chapter Six (*Functional Independence and Separation of Duties*) requirement, and this chapter adds the protections an Independent Body needs when its job is to check, fund, measure, or judge others.
+**Role:** The chapter builds on [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties): an Independent Office or Forum meets every Chapter Six (*Functional Independence and Separation of Duties*) requirement, and this chapter adds the protections an Independent Office or Forum needs when its job is to check, fund, measure, or judge others.
 
 **Chapter scope:** The chapter covers:
 
-- why independent bodies exist (**section 2**);
-- what makes an institution independent (**section 3**);
-- appointment by sortition, under the one set of rules in Subcore 19-D (**section 4**);
-- what is guaranteed about funding, capacity, and openness, with the full rules in Subcore 7-A (**sections 5 to 7**); and
-- the Independent Bodies this Constitution creates, each with its purpose, its subcore file, and the Independent Bodies it works with most closely, shown in a chart and a list (**section 8**).
+- why independent offices and forums exist and what makes them independent (**sections 2 and 3**);
+- appointment by sortition under Subcore 19-D (**section 4**);
+- the guarantees of funding, capacity, and openness, with the full rules in Subcore 7-A (**sections 5 to 7**); and
+- a chart and list of the offices and forums, their purposes, their operating rules, and which institutions they work with most closely (**section 8**).
 
-<a id="2-why-independent-bodies-exist"></a>
-### 2. Why Independent Bodies Exist
+<a id="2-why-independent-offices-and-forums-exist"></a>
+### 2. Why Independent Offices and Forums Exist
 
 *In plain terms: some public jobs (keeping money sound, publishing honest findings, supervising banks) only work if the officials doing them cannot be leaned on. This chapter exists to make that independence real.*
 
-Where an official's decision can be overturned by a phone call, the public gets the decision the caller wants. The jobs that most need to be trusted are the ones most tempting to capture. This chapter sets the rules every Independent Body follows (selection by lot, protected funding, open decisions, and no override) and lists the Independent Bodies this Constitution creates, with each one's promises to sentients. Each Independent Body's operating rules are in its subcore file.
+Where an official's decision can be overturned by a phone call, the public gets the decision the caller wants. The jobs that most need to be trusted are the ones most tempting to capture. This chapter sets the rules every Independent Office or Forum follows (selection by lot, protected funding, open decisions, and no override) and lists the Independent Offices and Forums this Constitution creates, with each one's promises to sentients. Each Independent Office's or Forum's operating rules are in its subcore file.
 
 **Grounded in:**
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): officials of an independent body still answer for how they use their office;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): officials of an independent office or forum still answer for how they use their office;
     - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): bodies that cannot be leaned on can check those who hold power;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients get honest findings and sound money they can rely on;
@@ -118,9 +117,9 @@ Where an official's decision can be overturned by a phone call, the public gets 
   - [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
   - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
-<a id="3-what-makes-a-body-independent"></a>
+<a id="3-what-makes-an-office-or-forum-independent"></a>
 
-### 3. What Makes a Body Independent
+### 3. What Makes an Office or Forum Independent
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -130,24 +129,24 @@ Where an official's decision can be overturned by a phone call, the public gets 
   - [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (19.000 §3.2)
   - [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2)
   - [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
-- Downstream: each chapter or designated implementation text that names an institution as an Independent Body by citing this section, including the forum families of [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (16.000 §3) and [Chapter Nineteen §3.2.5 Forum Appointment Independence Requirement](core_19.000_governance.md#325-forum-appointment-independence-requirement) (19.000 §3.2.5).
+- Downstream: each chapter or designated implementation text that names an institution as an Independent Office or Forum by citing this section, including the forum families of [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (16.000 §3) and [Chapter Nineteen §3.2.5 Forum Appointment Independence Requirement](core_19.000_governance.md#325-forum-appointment-independence-requirement) (19.000 §3.2.5).
 - Read with: [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways); [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*).
 </details>
 
 <br>
 
-*In plain terms: some independent bodies exist to check, fund, measure, or judge others, so they only work if no one can lean on them. The Constitution names each one, and every one of them must then keep the same protections. A chapter that creates an independent body cites this section and adds only what is special to it.*
+*In plain terms: some independent offices and forums exist to check, fund, measure, or judge others, so they only work if no one can lean on them. The Constitution names each one, and every one of them must then keep the same protections. A chapter that creates an independent office or forum cites this section and adds only what is special to it.*
 
-An institution is an **Independent Body** when this Constitution, or designated implementation text, names it as one by citing this section. The designating text states what the Independent Body does. It may add stronger requirements. It may not narrow the standard requirements.
+An institution is an **Independent Office** or **Independent Forum** when this Constitution, or designated implementation text, names it as one by citing this section. Each forum family qualifies as a whole. The designating text states what the office or forum does. It may add stronger requirements. It may not narrow the standard requirements.
 
-Every Independent Body meets the standard requirements in full. This chapter states what they guarantee, and [Subcore 7-A Independent Body Requirements](subcore_07.010_independent_body_requirements.md#subcore-7-a-independent-body-requirements) holds the full rules:
+Every Independent Office or Forum meets the standard requirements in full. This chapter states what they guarantee, and [Subcore 7-A Requirements for Independent Offices and Forums](subcore_07.010_independent_body_requirements.md#subcore-7-a-requirements-for-independent-offices-and-forums) holds the full rules:
 
 - **Free of outside control:**
-  - **No direction:** no one may direct an Independent Body's work, under [Subcore 7-A §3.3 Independence from Control](subcore_07.010_independent_body_requirements.md#33-independence-from-control);
+  - **No direction:** no one may direct an Independent Office's or Forum's work, under [Subcore 7-A §3.3 Independence from Control](subcore_07.010_independent_body_requirements.md#33-independence-from-control);
   - **No override:** no one may suspend these requirements, even in an emergency; and
   - **Protected members:** its decision-makers may be removed only for a published cause, never for their decisions, under [Subcore 7-A §3.5 Removal, Seats, and Dual Roles](subcore_07.010_independent_body_requirements.md#35-removal-seats-and-dual-roles);
-- **Equal and separate:** Independent Bodies work together as equals and share no decision-makers or money, under [Subcore 7-A §3.4 Equal and Separate Bodies](subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies); and
-- **Never less in another form:** the protections hold in full for forum families, under [Subcore 7-A §3.7 Forum Families](subcore_07.010_independent_body_requirements.md#37-forum-families), and for an Independent Body that small adopters use together or borrow, under [Subcore 7-A §3.8 Scaling and Shared Bodies](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies).
+- **Equal and separate:** Independent Offices and Forums work together as equals and share no decision-makers or money, under [Subcore 7-A §3.4 Equal and Separate Offices and Forums](subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums); and
+- **Never less in another form:** the protections hold in full for forum families, under [Subcore 7-A §3.7 Forum Families](subcore_07.010_independent_body_requirements.md#37-forum-families), and for an Independent Office or Forum that small adopters use together or borrow, under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums).
 
 <a id="4-appointment-by-sortition"></a>
 ### 4. Appointment by Sortition
@@ -166,9 +165,9 @@ Every Independent Body meets the standard requirements in full. This chapter sta
 
 <br>
 
-*In plain terms: this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve one independent body term of ten years that cannot be renewed.*
+*In plain terms: this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve one office or forum term of ten years that cannot be renewed.*
 
-An Independent Body's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the Independent Body can pick who sits on it.
+An Independent Office's or Forum's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the office or forum can pick who sits on it.
 
 [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds the one set of rules for this. Neither this chapter nor any subcore of it adds to them or changes them, except to name the fields its competency gate covers:
 
@@ -177,15 +176,15 @@ An Independent Body's decision-makers are chosen by lot from the sentients who p
 - **When too few come forward:** the wider search and the narrow case for another method, under [Subcore 19-D §7.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#73-when-candidates-are-scarce); and
 - **How they serve:**
   - **No veto:** no one may veto who was drawn, under [Subcore 19-D §7.4 Once Drawn](subcore_19.040_sortition_integrity.md#74-once-drawn);
-  - **One term:** each serves one independent body term of ten years, staggered and never renewed, under [Subcore 19-D §7.5 Terms and Limits](subcore_19.040_sortition_integrity.md#75-terms-and-limits); and
+  - **One term:** each serves one office or forum term of ten years, staggered and never renewed, under [Subcore 19-D §7.5 Terms and Limits](subcore_19.040_sortition_integrity.md#75-terms-and-limits); and
   - **What comes next:** they may move straight to the Public Backup Office, under [Subcore 19-D §7.6 Moving to the Backup Office](subcore_19.040_sortition_integrity.md#76-moving-to-the-backup-office).
 
 <a id="5-protected-funding"></a>
 ### 5. Protected Funding
 
-*In plain terms: whoever pays an independent body could steer it, so its funding is set by a published formula, backed by a reserve, and never cut to punish it.*
+*In plain terms: whoever pays an independent office or forum could steer it, so its funding is set by a published formula, backed by a reserve, and never cut to punish it.*
 
-An Independent Body's funding is adequate to its duties and is protected so that whoever pays it cannot steer it. The full rules are in [Subcore 7-A §5 Protected Funding](subcore_07.010_independent_body_requirements.md#5-protected-funding):
+An Independent Office's or Forum's funding is adequate to its duties and is protected so that whoever pays it cannot steer it. The full rules are in [Subcore 7-A §5 Protected Funding](subcore_07.010_independent_body_requirements.md#5-protected-funding):
 
 - **A protected floor:** a published formula sets its funding, no one it checks or decides about may set or delay it, and it is never cut in response to its work;
 - **A reserve:** it has one reserve, held in trust by the [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office) out of reach of whoever pays it; and
@@ -194,38 +193,38 @@ An Independent Body's funding is adequate to its duties and is protected so that
 <a id="6-emergency-capacity-and-surge"></a>
 ### 6. Emergency Capacity and Surge
 
-*In plain terms: every independent body says in public how much work it can carry, and gets help by rule when it passes that limit.*
+*In plain terms: every independent office or forum says in public how much work it can carry, and gets help by rule when it passes that limit.*
 
-An Independent Body publishes how much work it can carry. When an emergency or a rise in work passes that limit, added capacity starts by a published rule, without waiting for the assembly, and never as a way around the draw for decision seats. The full rules are in [Subcore 7-A §6 Emergency Capacity and Surge](subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge).
+An Independent Office or Forum publishes how much work it can carry. When an emergency or a rise in work passes that limit, added capacity starts by a published rule, without waiting for the assembly, and never as a way around the draw for decision seats. The full rules are in [Subcore 7-A §6 Emergency Capacity and Surge](subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge).
 
 <a id="7-information-openness-and-accountability"></a>
 ### 7. Information, Openness, and Accountability
 
-*In plain terms: an independent body sorts its data by type, so that public records stay open and personal data stays protected. It can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.*
+*In plain terms: an independent office or forum sorts its data by type, so that public records stay open and personal data stays protected. It can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.*
 
-An Independent Body is free from control, but not from scrutiny. The full rules are in [Subcore 7-A §7 Information, Openness, and Accountability](subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability):
+An Independent Office or Forum is free from control, but not from scrutiny. The full rules are in [Subcore 7-A §7 Information, Openness, and Accountability](subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability):
 
 - **Data types:** all the data it handles is typed under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types), by what the data is for and what it lets someone do. The type decides who may see the data, how it is stored, and whether it may be passed on. Public oversight records (**Type O**) are open to everyone, for example, while personal data (**Type I**) is restricted;
 - **Information:** it can obtain what its duties need, and never turns data gathered for statistics against anyone it describes;
 - **Openness:** it publishes its decisions with their reasons and votes, and corrects its errors in public; and
 - **Accountability:** independent auditors check it, no one in it may profit from its work, and anyone its acts affect may challenge them before a forum that is not itself involved.
 
-<a id="8-the-bodies-this-constitution-creates"></a>
-### 8. The Bodies This Constitution Creates
+<a id="8-the-offices-and-forums-this-constitution-creates"></a>
+### 8. The Offices and Forums This Constitution Creates
 
-*In plain terms: this is the map of the Independent Bodies every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which others it works with most closely.*
+*In plain terms: this is the map of the Independent Offices and Forums every adopter must have: what each one does in a line, where its full rules and its promises to sentients are, and which others it works with most closely.*
 
-Each entry below names an Independent Body that this Constitution requires of every adopter, says in one line what it does, and links the file that holds its operating rules and the guarantees it gives every sentient directly. For an office, that file is a subcore attached to this chapter, which states its guarantees at the end of its §1 (*Purpose, Role, and Scope*).
+Each entry below names an Independent Office or Forum that this Constitution requires of every adopter, says in one line what it does, and links the file that holds its operating rules and the guarantees it gives every sentient directly. For an office, that file is a subcore attached to this chapter, which states its guarantees at the end of its §1 (*Purpose, Role, and Scope*).
 
-For the forum families, the guarantees are stated here. Each office entry also names the Independent Bodies it works with most closely, as that office's subcore sets out. Each listed Independent Body meets [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) in full.
+For the forum families, the guarantees are stated here. Each office entry also names the Independent Offices and Forums it works with most closely, as that office's subcore sets out. Each listed Independent Office or Forum meets [§3 What Makes an Office or Forum Independent](#3-what-makes-an-office-or-forum-independent) in full.
 
-**Adding bodies:**
+**Adding offices and forums:**
 
-- **Adding an Independent Body every adopter must have:** by amendment under [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), with an entry here and a subcore file attached to this chapter.
-- **An Independent Body one adopter creates for itself:** it follows [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) when it is named as an Independent Body, and its operating rules are adopted implementation text.
+- **Adding an Independent Office or Forum every adopter must have:** by amendment under [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), with an entry here and a subcore file attached to this chapter.
+- **An Independent Office or Forum one adopter creates for itself:** it follows [§3 What Makes an Office or Forum Independent](#3-what-makes-an-office-or-forum-independent) when it is named as an Independent Office or Forum, and its operating rules are adopted implementation text.
 
-<a id="81-how-the-bodies-connect"></a>
-#### 8.1 How the Bodies Connect
+<a id="81-how-the-offices-and-forums-connect"></a>
+#### 8.1 How the Offices and Forums Connect
 
 The chart shows the ten office categories of [§8.3 The Offices](#83-the-offices), with the offices of each in alphabetical order. The categories only help readers find an office. They give no office authority over another. Planning is at the top because it looks furthest ahead, and Oversight is at the center because it checks the work of the rest. Each line shows the main thing two categories exchange, and lighter links are left off to keep the chart readable. Each office's own links are under *Works with:* in that section.
 
@@ -269,22 +268,22 @@ flowchart TB
     style DO fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
 
-The Defense Office is not an Independent Body. It commands the defense forces and answers to the national assembly under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment). No office in this chapter takes direction from it.
+The Defense Office is not an Independent Office. It commands the defense forces and answers to the national assembly under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment). No office in this chapter takes direction from it.
 
-Three offices serve every Independent Body, so the chart does not draw their link to each Independent Body:
+Three offices serve all independent offices and forums, so the chart omits those links:
 
-- **Audit:** the Public Audit Office verifies the figures of every Independent Body, under [Subcore 7-A §5 Protected Funding](subcore_07.010_independent_body_requirements.md#5-protected-funding) and [Subcore 7-A §6 Emergency Capacity and Surge](subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge).
-- **Reserve:** the Public Reserve Office holds the reserve of every Independent Body, under [Subcore 7-A §5.2 The Reserve](subcore_07.010_independent_body_requirements.md#52-the-reserve).
-- **Backup:** the Public Backup Office keeps a staffing view of every Independent Body and lends it trained staff, under [Subcore 7-A §6.4 Staffing a Surge](subcore_07.010_independent_body_requirements.md#64-staffing-a-surge).
+- **Audit:** the Public Audit Office verifies the figures of every Independent Office or Forum, under [Subcore 7-A §5 Protected Funding](subcore_07.010_independent_body_requirements.md#5-protected-funding) and [Subcore 7-A §6 Emergency Capacity and Surge](subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge).
+- **Reserve:** the Public Reserve Office holds the reserve of every Independent Office or Forum, under [Subcore 7-A §5.2 The Reserve](subcore_07.010_independent_body_requirements.md#52-the-reserve).
+- **Backup:** the Public Backup Office keeps a staffing view of every Independent Office or Forum and lends it trained staff, under [Subcore 7-A §6.4 Staffing a Surge](subcore_07.010_independent_body_requirements.md#64-staffing-a-surge).
 
-The Public Tax Office pays every Independent Body's funding floor, and the Public Root-Cause Evaluation Office may lead the analysis of any institution's failure.
+The Public Tax Office pays the funding floor of every Independent Office and Forum, and the Public Root-Cause Evaluation Office may lead the analysis of any institution's failure.
 
 <a id="82-the-forum-families"></a>
 #### 8.2 The Forum Families
 
 The forum families have no subcore of their own, so their guarantees are stated here:
 
-- **The forum families:** the six forum families of [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) are each an Independent Body: [Sentient Forums](core_16.000_forum_families_escalation_timeliness_support.md#31-sentient-forums), [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Institutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Environment Forums](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and [Constitutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums).
+- **The forum families:** the six forum families of [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) are each an Independent Forum: [Sentient Forums](core_16.000_forum_families_escalation_timeliness_support.md#31-sentient-forums), [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Institutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Environment Forums](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums), [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and [Constitutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums).
   - **Purpose:** to decide disputes and review acts under this Constitution, each family for the primary stakes that [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) assigns it.
   - **Operating rules:** [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), Chapter Sixteen (*Forum Families, Escalation, Timeliness, and Support*), and the Corpus Forum files that start from [CF-15.405](z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*).
   - **Guarantees:** they guarantee every sentient:
@@ -314,8 +313,8 @@ The offices in this category are:
 
 - **Monetary to Tax:**
   - **Public Monetary Office** ([Public Monetary Office](z_subcore_offices/subcore_07.finance_monetary.md#public-monetary-office)): keeps the currency sound on an open calendar, runs open public payment rails, and provides bounded emergency liquidity to solvent institutions while barring monetary financing of deficits. *Works with:* Information, Tax, Policy, Reserve, Financial Supervision, Risk, Standards, Audit.
-  - **Public Reserve Office** ([Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office)): holds every Independent Body's reserve in its own account and releases funds by rule. *Works with:* Tax, Audit, Backup, Monetary, and every Independent Body whose reserve it holds.
-  - **Public Tax Office** ([Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office)): assesses and collects the taxes assemblies enact, forecasts revenue and debt, pays protected commitments first, and runs the fiscal brake. *Works with:* Policy, Stewardship, Infrastructure, Ecology, Reserve, Monetary, Financial Supervision, Support and Care, and every Independent Body whose floor it pays.
+  - **Public Reserve Office** ([Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office)): holds every Independent Office's or Forum's reserve in its own account and releases funds by rule. *Works with:* Tax, Audit, Backup, Monetary, and every Independent Office or Forum whose reserve it holds.
+  - **Public Tax Office** ([Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office)): assesses and collects the taxes assemblies enact, forecasts revenue and debt, pays protected commitments first, and runs the fiscal brake. *Works with:* Policy, Stewardship, Infrastructure, Ecology, Reserve, Monetary, Financial Supervision, Support and Care, and every Independent Office or Forum whose floor it pays.
 
 <a id="832-living-needs"></a>
 ##### 8.3.2 Living Needs
@@ -345,7 +344,7 @@ The offices in this category are:
 
 The offices in this category are:
 
-- **Public Audit Office** ([Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office)): verifies the figures this Constitution attaches consequences to, and is the auditor of last resort. *Works with:* every Independent Body.
+- **Public Audit Office** ([Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office)): verifies the figures this Constitution attaches consequences to, and is the auditor of last resort. *Works with:* every Independent Office or Forum.
 - **Exceptional Powers Review Office** ([Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office)): reviews every use of force, detention, and covert measures by an exceptional-powers body, conducts routine unannounced inspections of custodial and involuntary-care facilities, and investigates deaths, serious injuries, and complaints of abuse. *Works with:* Audit, Remedy and Restoration, Root-Cause Evaluation, Internal Intelligence, Data Protection, Advocate, and every exceptional-powers body.
 - **Public Inspection Office** ([Public Inspection Office](z_subcore_offices/subcore_07.oversight_inspection.md#public-inspection-office)): inspects workplaces, public places, food and drinking-water facilities, and product recalls for safety, by risk and by random draw, and can stop an immediate danger until it is made safe, with every stop reviewed by a technical forum. *Works with:* Safety, Risk, Audit, Standards, Housing, Health, Labor.
 - **Public Safety Office** ([Public Safety Office](z_subcore_offices/subcore_07.oversight_safety.md#public-safety-office)): collects and publishes incident, injury, near-miss, and outcome data, and runs the public incident-reporting route, which passes every immediate danger to the inspectors automatically. *Works with:* Audit, Inspection, Stewardship, Information, Risk, Research Evaluation, Remedy and Restoration, Standards, Root-Cause Evaluation, Health, Housing, Labor.
@@ -393,7 +392,7 @@ The offices in this category are:
 - **External Intelligence Office** ([External Intelligence Office](z_subcore_offices/subcore_07.security_external_intelligence.md#external-intelligence-office)): assesses threats from outside the adopter using open sources only. *Works with:* Risk, Consular and Treaty, Disclosure, Internal Intelligence, Defense Readiness, and the Defense Office.
 - **Internal Intelligence Office** ([Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office)): investigates spying, sabotage, and hostile infiltration on facts about conduct, with a forum's approval for each covert measure, and sets vetting standards and gives security advice to public bodies. *Works with:* External Intelligence, Exceptional Powers Review, Data Protection, Remedy and Restoration.
 
-**The Defense Office is not listed here.** It commands the defense forces, so the national assembly directs it, elects its Defense Commissioner, and may remove the Commissioner at any time. An Independent Body is free of all three, under [§3 What Makes a Body Independent](#3-what-makes-a-body-independent), and an armed force that no assembly could direct or dismiss would be a danger to everyone. Its rules are in [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
+**The Defense Office is not listed here.** It commands the defense forces, so the national assembly directs it, elects its Defense Commissioner, and may remove the Commissioner at any time. An Independent Office is free of all three, under [§3 What Makes an Office or Forum Independent](#3-what-makes-an-office-or-forum-independent), and an armed force that no assembly could direct or dismiss would be a danger to everyone. Its rules are in [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
 
 <a id="839-services-to-sentients"></a>
 ##### 8.3.9 Services to Sentients

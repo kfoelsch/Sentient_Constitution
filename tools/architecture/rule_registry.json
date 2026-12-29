@@ -609,7 +609,7 @@
     {
       "id": "BODY-QUALIFIED-01",
       "legacy_ref": "body wording",
-      "summary": "The noun \"body\" says which kind of body it is (Independent Body, public body, enforcement body, governing body, covered body), or a plainer word takes its place; a bare \"the body\", \"a body\", \"each body\" or \"another body\" fails. Headings and link text are not matched. Older uses sit in a shrink-only baseline.",
+      "summary": "The noun \"body\" says which kind of body it is (public body, enforcement body, governing body, covered body), or a plainer word takes its place; a bare \"the body\", \"a body\", \"each body\" or \"another body\" fails. Use independent offices and forums for the shared category and independent offices for offices alone, including in headings and link labels. Older uses sit in a shrink-only baseline.",
       "make_target": "body-qualified-audit",
       "status": "blocking"
     },

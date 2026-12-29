@@ -117,7 +117,7 @@
       "href": "../../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 353,
+  "term_count": 357,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -174,6 +174,13 @@
       "anchor": "#adoption-transition-record",
       "plain_terms": null,
       "href": "../../z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record"
+    },
+    {
+      "term": "Advanced Education",
+      "file": "z_subcore_definitions/development_family_care.md",
+      "anchor": "#advanced-education",
+      "plain_terms": null,
+      "href": "../../z_subcore_definitions/development_family_care.md#defp-i13-advanced-education"
     },
     {
       "term": "Adversarial, Scaled, and Exploited Conditions",
@@ -1016,6 +1023,13 @@
       "href": "../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice"
     },
     {
+      "term": "Foundational Education",
+      "file": "z_subcore_definitions/development_family_care.md",
+      "anchor": "#foundational-education",
+      "plain_terms": null,
+      "href": "../../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education"
+    },
+    {
       "term": "Freedom (Bounded Agency)",
       "file": "z_subcore_definitions/agency_consent_expression.md",
       "anchor": "#freedom-bounded-agency",
@@ -1786,6 +1800,13 @@
       "href": "../../z_subcore_definitions/privacy_and_information.md#defc22-privacy-informational"
     },
     {
+      "term": "Privately Supplied",
+      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "anchor": "#privately-supplied",
+      "plain_terms": null,
+      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i49-privately-supplied"
+    },
+    {
       "term": "Procedural Fairness",
       "file": "z_subcore_definitions/community_and_fairness.md",
       "anchor": "#procedural-fairness-constitutional",
@@ -1931,6 +1952,13 @@
       "anchor": "#publication-truthfulness-and-recklessness-floor",
       "plain_terms": null,
       "href": "../../z_subcore_definitions/truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor"
+    },
+    {
+      "term": "Publicly Supplied",
+      "file": "z_subcore_definitions/efficiency_capacity_dependency.md",
+      "anchor": "#publicly-supplied",
+      "plain_terms": null,
+      "href": "../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i48-publicly-supplied"
     },
     {
       "term": "Reasonably Foreseeable",

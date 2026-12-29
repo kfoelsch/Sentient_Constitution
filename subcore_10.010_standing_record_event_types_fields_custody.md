@@ -333,7 +333,7 @@ Separation of duties scales with material stake, not with formality, as [Subcore
   - **What it looks like locally:** Each of the following is its own kind of contribution:
     - **Mutual aid and care:** neighbors sharing food and tools (mutual aid), and looking after a sick or aging neighbor (care);
     - **Stewardship, repair, and teaching:** keeping a shared garden or creek in good shape (maintenance and community stewardship), fixing a neighbor's pipes (repair), and tutoring or showing someone a skill (teaching).
-- **Who fills the verify seat:** For that work, the verify seat is satisfied by **any independent body with published authority to rely on the Standing Record**, which then acts as the verifying authority.
+- **Who fills the verify seat:** For that work, the verify seat is satisfied by **any independent institution with published authority to rely on the Standing Record**, which then acts as the verifying authority.
   - **Who that usually is:** Often the relying body, the one that will use on the Standing Record: a local group such as a watershed council, an organization that funds the work or keeps it going, the **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*) records-recognition authority (an institution that recognizes records of community work like this), or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
 - **What does not count:** The verify seat is not satisfied by the formality of the verifying authority.
 
@@ -347,7 +347,7 @@ An individual sentient or a collective participant may initiate a Standing Recor
   - **Seats:**
     - **Who asks:** They hold the initiating seat on their own request, as subject and claimant.
     - **Their own materials:** Their own account, logs, and photos are inputs and never verification.
-    - **Verify seat:** Any independent body with published authority to rely on the Standing Record (the verifying authority).
+    - **Verify seat:** Any independent institution with published authority to rely on the Standing Record (the verifying authority).
     - **Entry and custody:** A separate record custodian enters and holds the Standing Record.
   - **Contest and fallback:**
     - **If someone contests it:** The contest goes to the Contest Seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
@@ -394,7 +394,7 @@ Informal group status never blocks an individual claim, and violation Standing R
       - **The video is an input:** The sentient who filmed is a witness. The footage is an input and never verification by itself, and its existence opens nothing on its own ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
       - **The sentient on the video:** They are the subject. They are told when a Standing Record opens, and they may not fill any seat ([Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody)).
     - **The seats:**
-      - **Verify seat:** An independent body with published authority to rely on the Standing Record, such as a local licensing or safety body, or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary). The sentient who filmed and the bar's owner are excluded from it if either is a claimant or in a claimant's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
+      - **Verify seat:** An independent institution with published authority to rely on the Standing Record, such as a local licensing or safety body, or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary). The sentient who filmed and the bar's owner are excluded from it if either is a claimant or in a claimant's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
       - **Entry, custody, and contest:** A separate record custodian enters and holds the Standing Record, and a contest goes to the Contest Seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not back to the verifying body.
 
 <a id="64-gatekeeping"></a>

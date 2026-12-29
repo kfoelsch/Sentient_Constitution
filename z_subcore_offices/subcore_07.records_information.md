@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Information Office**.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Information Office**.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Information Office*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Information Office*).
 > **Read with:** [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) and [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office).
 
 </details>
@@ -20,7 +20,7 @@ Public Information Office is the constitutional owner of **public constitutional
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Preamble §2 Measurements Overview](../core_00.000_preamble.md#2-measurements-overview).
 
 </details>
@@ -35,13 +35,13 @@ Public Information Office is the constitutional owner of **public constitutional
 
 - **Rules it applies:**
   - [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance) assigns shared technical standards to Technical Forum Domains and case decisions to the responsible forum. The office applies those standards where required. Its public measurement does not decide a case or replace another institution’s specific measurement duties.
-  - [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) protects the office from direction and sets its funding, privacy, and review safeguards.
+  - [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) protects the office from direction and sets its funding, privacy, and review safeguards.
 - **Offices that use its figures:**
   - The [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) evaluates policies, and the [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) looks ahead. Both may use this office's published statistics.
   - The [Public Risk Office](subcore_07.technical_risk.md#public-risk-office) may use its published statistics, and its past warnings are scored against this office's outcome data.
   - The [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office) evaluates external scientific and empirical claims on this office's nine-rung confidence ladder ([§5 The Confidence Ladder](#5-the-confidence-ladder)).
 - **Figures it uses:** it may use the published safety statistics of the [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office).
-- **Kept apart:** each of these offices is a separate Independent Body, kept apart from this one under [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies).
+- **Kept apart:** each of these offices is a separate Independent Office, kept apart from this one under [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums).
 
 **Subcore scope:** The office:
 
@@ -76,7 +76,7 @@ The census is not a condition of rights or standing.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -110,23 +110,23 @@ The Constitution must be judged by what happens in the world, not only by what i
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, sets its own competency gate for statistics, and houses the Office of the Census under those same safeguards.*
+*In plain terms: the office meets every test for an Independent Office, sets its own competency gate for statistics, and houses the Office of the Census under those same safeguards.*
 
-The Public Information Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Information Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** the competency gate covers:
   - **Methods:** statistics, survey and census design, research methods, and data protection; and
   - **Fields measured:** the fields its official statistics describe, such as labor and employment, economics, agriculture and food, industry, technology and information technology, health, housing, education, and ecology, so that those who measure a field understand what its figures mean and where they mislead.
 
   The members cover these fields together, and the office adds a field to its published competency gate when it begins producing official statistics on it.
-- **Office of the Census:** the Office of the Census works within the office under the same safeguards. It is not a separate Independent Body.
+- **Office of the Census:** the Office of the Census works within the office under the same safeguards. It is not a separate Independent Office.
 - **Named parties:** governing authorities, public institutions whose outcomes or metrics the office measures, commercial data vendors, and private statistical or polling contractors.
 
 <a id="4-public-statistics-and-methods"></a>
@@ -135,7 +135,7 @@ The Public Information Office is an Independent Body and meets [Chapter Seven §
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance).
 
 </details>
@@ -188,7 +188,7 @@ The office includes the program's results, material gaps, and changes in its yea
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*); [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office).
 
 </details>
@@ -284,14 +284,14 @@ The rung accompanies the office's figure or finding when it is published, along 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
 <br>
 
-*In plain terms: every Independent Body privacy and One-Way Statistics safeguard applies to the census as well as the office's other work, and census answers are never used to change anyone's entry on the electorate roll.*
+*In plain terms: every privacy and One-Way Statistics safeguard for independent offices applies to the census as well as the office's other work, and census answers are never used to change anyone's entry on the electorate roll.*
 
 [Subcore 7-A §7.1 Information Handling and Privacy](../subcore_07.010_independent_body_requirements.md#71-information-handling-and-privacy) (including [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) applies in full to the census as well as the office's other work. In addition:
 
@@ -303,7 +303,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Electoral Office §4 The Electorate Roll](subcore_07.services_electoral.md#4-the-electorate-roll).
 
 </details>
@@ -326,7 +326,7 @@ The Office of the Census plans and conducts the adopter's census on a published 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -338,7 +338,7 @@ The Office of the Census plans and conducts the adopter's census on a published 
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

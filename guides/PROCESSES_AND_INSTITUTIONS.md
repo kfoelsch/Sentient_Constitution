@@ -358,7 +358,7 @@ Small and informal groups may share or merge seats, but only with safeguards tha
 
 - [Chapter Six §7 Proportional Scaling and Merged Hosting](../core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting): small groups need a real independent check, a usable record, and a challenge path; scale changes the staffing, not the separation.
 - [Chapter Six §7.2 Merging Two Seats in One Office](../core_06.000_functional_independence_separation_of_duties.md#72-merging-two-seats-in-one-office): a small adopter may place two seats in one office only where every listed safeguard holds.
-- [Chapter Six §7.3 Seats Held in Common](../core_06.000_functional_independence_separation_of_duties.md#73-seats-held-in-common): a single-sentient or small business may place a seat with a cooperative, association, or other independent body.
+- [Chapter Six §7.3 Seats Held in Common](../core_06.000_functional_independence_separation_of_duties.md#73-seats-held-in-common): a single-sentient or small business may place a seat with a cooperative, association, or other independent institution.
 - [Chapter Six §7.4 Joint Professional Practice](../core_06.000_functional_independence_separation_of_duties.md#74-joint-professional-practice): a small practice may place its seats with a host and adopt the host's documents.
 - [Chapter Six §7.6 Stake, Class, and What Does Not Justify a Merger](../core_06.000_functional_independence_separation_of_duties.md#76-stake-class-and-what-does-not-justify-a-merger): the higher the stakes, the stronger the expectation of separate offices and a qualified backup for each job.
 
@@ -376,7 +376,7 @@ Stewards run processes for the sentients those processes touch. These set what t
 A process must leave room for new work to begin, for disagreement to be heard, and for each adopter to fill in its own details.
 
 - [Chapter Two §16.4 Aligned Self-Organization](../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization): credible work gets a real procedural path to start without a sponsor, but the path is not power over others.
-- [Chapter Two §7.3 Dissent and Peaceful Protest](../core_02.000_values_principles.md#73-dissent-and-peaceful-protest): a single-sentient or small business may place a seat with a cooperative, association, or other independent body.
+- [Chapter Two §7.3 Dissent and Peaceful Protest](../core_02.000_values_principles.md#73-dissent-and-peaceful-protest): a single-sentient or small business may place a seat with a cooperative, association, or other independent institution.
 - [Chapter Two §3.2 Recognition, Reinforcement, and Aspiration](../core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration): ceremonies, curricula, budgets, programs, and metrics are set in each adopter's implementation, not in this Constitution.
 
 ### Reading the text

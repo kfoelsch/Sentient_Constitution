@@ -83,7 +83,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
       - the adopter's Technical Forum Domain whose advice on privacy and security, including custody practice, key handling, and audit, reaches that Institutional Forum; and
       - the adopter's Integrity Forum that reviews a decision that departs from that advice.
     - **Rule:** Every forum named belongs to the adopter. The deciding Institutional Forum is never the same seat as the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) for the Standing Records it decides about.
-    - **Shared forums:** A forum the adopter shares with other adopters under [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*) belongs to the adopter only where the published sharing agreement says so. It never decides, advises on, or reviews the level of trust toward an adopter it also serves.
+    - **Shared forums:** A forum the adopter shares with other adopters under [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (*Scaling*) belongs to the adopter only where the published sharing agreement says so. It never decides, advises on, or reviews the level of trust toward an adopter it also serves.
   - **Out of scope:**
     - the routing of other disputes, which [Primary-Stakes Routing](forums_and_routing.md#defa214-primary-stakes-routing) governs;
     - the levels of trust themselves, which are [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust); and

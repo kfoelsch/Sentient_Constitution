@@ -368,7 +368,7 @@ It is permitted **only if** all of the following are true:
 
 *In plain terms: public institutions learn from each other's published numbers. They do not pass around files about you unless you agree, or a published rule or a forum's order allows it.*
 
-This is the default for every public institution, including every Independent Body, forum, and enforcement office:
+This is the default for every public institution, including every Independent Office, forum, and enforcement office:
 
 - **Published statistics are open to all:** any public institution may use what another publishes, without asking.
 - **Identifiable data stays where it is:** no public institution passes another any data that identifies a sentient, or could, unless one of these allows it:

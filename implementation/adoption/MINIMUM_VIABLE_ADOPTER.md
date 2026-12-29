@@ -160,7 +160,7 @@ Do not skip a row because it is expensive. Skipping a row and still claiming the
    amendment admin, certification steward) — same institution kit
         ↓
 7. Forum Track B: CF-15.405 §4 map for all six families
-   (hosted/mapped onto existing independent bodies, or in-house)
+   (hosted/mapped onto existing independent offices and forums, or in-house)
         ↓
 8. CF-15.410 panels · CF-15.415 intake · CF-15.470 staffing · CF-15.450–14 continuity
    CI-18.210 remedy capacity at Chapter Thirteen §5.2 parity
@@ -336,13 +336,13 @@ Step-by-step version of this profile: [`SMALL_GROUP_GUIDE.md`](SMALL_GROUP_GUIDE
 | **Typical *N*** | 40–200 (in-house) plus **named external** adjudicative capacity |
 | **Typical class** | **L** or **C**. **B** only if the hosted bodies can actually hear Class B stakes |
 | **Mode** | Full adoption |
-| **Required bodies** | Recorded §10.1–§10.2 adoption document. Forum Track A naming on that adoption document. CF-15.405 §4 map that gives operational effect to **all six** families, mapped onto existing independent bodies. Institution Track B functions at class-scaled depth. **CI-18.210** remedy capacity at §9.2 parity. CS-8.305 and Subcore 8-A (and CS-19.305 if Class B) |
+| **Required bodies** | Recorded §10.1–§10.2 adoption document. Forum Track A naming on that adoption document. CF-15.405 §4 map that gives operational effect to **all six** families, mapped onto existing independent offices and forums. Institution Track B functions at class-scaled depth. **CI-18.210** remedy capacity at §9.2 parity. CS-8.305 and Subcore 8-A (and CS-19.305 if Class B) |
 | **Optional** | In-house specialist CF-15.430, CF-15.435, and CF-15.440 if caseload needs them; otherwise contracted through the hosted bodies. Domain CI-4.220–CI-4.270 |
 | **Order** | Steps 1–9, with step 7 as **hosted/mapped**, not in-house benches |
 | **Staff** | 8–25 FTE in-house (adoption document custody, Track B functions, remedy file, classification, CS-4.350) **plus** contracted or statutory hosted-forum capacity that is not the founding crew |
 | **Funding** | Order 10⁶–10⁷ currency-units / year in-house, plus whatever the hosted bodies cost, with remedy ≥ lock spend per class |
 | **Intake ceiling and overflow** | One remedy FTE at 70% utilization carries about 42 Tier C matters a year (about 1,500 productive hours, 70% of them on matters, at about 25 hours a Tier C matter: the planning figures in the [remedy-capacity desk test](../../project/reviews/remedy_capacity_desk_test_2026-11-23.md)). Publish the ceiling for the in-house remedy file. Name, in advance, the hosted body or [CF-15.470](../../z_corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md) reserve that takes overflow once published intake passes about 70% of that ceiling, so overflow moves before the Chapter Sixteen windows break rather than after a [Chapter Fifteen §6.5](../../core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body) finding |
-| **Honest claim** | “This body adopted, for these systems, and these named independent bodies do the family work.” The map must be usable by a filer |
+| **Honest claim** | “This body adopted, for these systems, and these named independent offices and forums do the family work.” The map must be usable by a filer |
 | **Does not fit** | Mapping all six families onto the same founding crew. Class A survival-critical systems with only hosted, untested capacity. A forty-person lab that also tries to staff Track B and remedy from the same forty |
 
 ### 6.4 Profile 4 — Adoption document plus in-house six families

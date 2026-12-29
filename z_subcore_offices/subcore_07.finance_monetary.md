@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Monetary Office**, which follows Public Inspection Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Monetary Office**, which follows Public Inspection Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Monetary Office*); [Chapter Two §9.1 Productive Capacity](../core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1).
 > **Read with:** [Public Tax Office](subcore_07.finance_tax.md#public-tax-office), [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office), and [Public Information Office](subcore_07.records_information.md#public-information-office).
@@ -24,7 +24,7 @@ Public Monetary Office is the constitutional owner of **monetary stability**, **
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
-- Read with: [Chapter Seven §2 Why Independent Bodies Exist](../core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Article XXIV-C](../core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*).
+- Read with: [Chapter Seven §2 Why Independent Offices and Forums Exist](../core_07.000_independent_bodies.md#2-why-independent-offices-and-forums-exist) (7.000 §2); [Article XXIV-C](../core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*).
 
 </details>
 
@@ -39,7 +39,7 @@ Public Monetary Office is the constitutional owner of **monetary stability**, **
 - **The target:** the governing authority sets the broad monetary mandate and target range in enacted law; this office chooses the instruments and timing to meet it without direction.
 - **The numbers:** the [Public Information Office](subcore_07.records_information.md#public-information-office) produces the official inflation, price, and employment statistics. This office never compiles the figures by which its own performance is judged.
 - **The fiscal line:** assemblies enact taxes and spending, and the [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) collects revenue and runs the fiscal brake. This office never finances government deficits directly.
-- **The reserves of Independent Bodies:** the [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office) holds and releases every Independent Body's reserve. This office provides neutral settlement access and never controls those reserves.
+- **The reserves of Independent Offices and Forums:** the [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office) holds and releases every Independent Office's or Forum's reserve. This office provides neutral settlement access and never controls those reserves.
 
 **Subcore scope:** The office:
 
@@ -74,7 +74,7 @@ Public Monetary Office is the constitutional owner of **monetary stability**, **
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](../core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2).
+- Upstream: [Chapter Seven §2 Why Independent Offices and Forums Exist](../core_07.000_independent_bodies.md#2-why-independent-offices-and-forums-exist) (7.000 §2).
 - Read with: [Chapter Two §17.3 Separation of Duties](../core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3); [Chapter Two §19 Incentive Alignment and System Capture](../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19).
 
 </details>
@@ -83,7 +83,7 @@ Public Monetary Office is the constitutional owner of **monetary stability**, **
 
 *In plain terms: when the same authority that spends public money also controls the printing press, inflation becomes a hidden tax on the sentients least able to bear it. And when private networks control every way to pay, anyone they dislike can be cut off from daily life.*
 
-An unstable currency erodes savings, wages, and the survival floor fastest for sentients with the least margin. Keeping monetary policy and public payment rails in an Independent Body solves three structural failure modes:
+An unstable currency erodes savings, wages, and the survival floor fastest for sentients with the least margin. Keeping monetary policy and public payment rails in an Independent Office solves three structural failure modes:
 
 - **Hidden taxation through inflation:** short-term political pressure tempts governing authorities to monetize deficits or loosen policy before elections, shifting costs onto future sentients.
 - **Private payment lock-in:** when payment rails are owned only by private intermediaries, fees climb and lawful sentients can be cut off from basic commerce without due process.
@@ -113,16 +113,16 @@ An unstable currency erodes savings, wages, and the survival floor fastest for s
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Subcore 7-A §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.010_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) (Subcore 7-A §7.6).
-- Read with: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3); [Subcore 7-A §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.010_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) (Subcore 7-A §7.6).
+- Read with: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every Independent Body rule, enforces strict quiet periods and trading bars because its decisions move markets, and never takes orders from the treasury or banks.*
+*In plain terms: the office meets every rule for independent offices, enforces strict quiet periods and trading bars because its decisions move markets, and never takes orders from the treasury or banks.*
 
-The Public Monetary Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Monetary Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** the competency gate covers monetary economics, macroeconomics, payment-system engineering and settlement, financial-market liquidity, collateral valuation, and public-finance accounting.
 - **Named parties:** banks, credit unions, payment networks, clearing houses, investment funds, financial-market intermediaries, and the governing authority's treasury or borrowing authority.
@@ -232,7 +232,7 @@ The office is strictly barred from financing public budgets:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 - Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
@@ -250,7 +250,7 @@ These offices supply official statistics or coordinate open fiscal and reserve r
 
 - **Public Information Office:** [Public Information Office](subcore_07.records_information.md#public-information-office) supplies the official price, inflation, output, and labor statistics that this office uses and is measured against.
 - **Public Tax Office and Public Policy Office:** [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) and [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) share published fiscal forecasts and receive this office's published macroeconomic projections so fiscal and monetary outlooks use transparent, consistent assumptions without compromising independence.
-- **Public Reserve Office:** [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office) may hold safe settlement accounts on this office's rails on neutral terms, with zero discretion by this office over any Independent Body's reserve draws.
+- **Public Reserve Office:** [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office) may hold safe settlement accounts on this office's rails on neutral terms, with zero discretion by this office over any Independent Office's or Forum's reserve draws.
 
 <a id="72-risk-standards-and-audit-offices"></a>
 #### 7.2 Risk, Standards, and Audit Offices
@@ -280,7 +280,7 @@ These apply in full:
 
 - [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
 - [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) and [Subcore 7-A §7.5 Open Decisions](../subcore_07.010_independent_body_requirements.md#75-open-decisions);
-- [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies), including where a small adopter shares a currency union or adopts an external anchor; and
+- [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums), including where a small adopter shares a currency union or adopts an external anchor; and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

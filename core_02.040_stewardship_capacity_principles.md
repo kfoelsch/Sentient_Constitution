@@ -749,7 +749,7 @@ This principle does not:
 
 *In plain terms: a missed deadline never settles anything by itself. When a responsible body that must review, find, or decide something misses its window, what stands keeps standing, the matter goes at once to a backup that must act quickly, the miss is published, and where neglect or other misconduct is found, those responsible answer for it on their standing. A sentient waiting for a go-ahead waits through that first escalation; if the backup misses too, the sentient may go ahead, the matter escalates again, and those who failed twice answer more heavily.*
 
-**Missed windows escalate** is the rule that a responsible body's failure to act on time is a failure to be corrected, never a decision. It binds every responsible body this Constitution or adopted implementation gives a window to review, find, renew, or decide: forums, Independent Bodies, certifiers, governing authorities, and the Institutions and Systems that run them.
+**Missed windows escalate** is the rule that a responsible body's failure to act on time is a failure to be corrected, never a decision. It binds every responsible body this Constitution or adopted implementation gives a window to review, find, renew, or decide: forums, Independent Offices and Forums, certifiers, governing authorities, and the Institutions and Systems that run them.
 
 <a id="1571-what-a-missed-window-never-does"></a>
 ##### 15.7.1 What a Missed Window Never Does
@@ -860,7 +860,7 @@ This principle does not:
 <a id="1581-who-keeps-a-roster-and-who-may-be-listed"></a>
 ##### 15.8.1 Who Keeps a Roster and Who May Be Listed
 
-Public bodies, forums, Independent Bodies, and Institutions of Class C or higher keep a roster. Other institutions are encouraged to keep one in proportion to their size and the harm a breakdown would cause. Eligibility requires prior service, good standing, and ongoing voluntary consent:
+Public bodies, forums, Independent Offices and Forums, and Institutions of Class C or higher keep a roster. Other institutions are encouraged to keep one in proportion to their size and the harm a breakdown would cause. Eligibility requires prior service, good standing, and ongoing voluntary consent:
 
 - **Former members:** sentients who held a role in the institution and left it.
 - **Good standing:** no open violation finding, and no standing lock, bears on the role they would fill.

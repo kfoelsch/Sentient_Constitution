@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore. It is **Subcore 2-A** under Chapter Two (*Values and Principles*).
 >
 > **Upstream:** [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
-> **Downstream:** [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Monitoring its own work*).
+> **Downstream:** [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class); the *Statistical Process Control* section of each institution this Constitution creates, listed in [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (*Monitoring its own work*).
 
 </details>
 
@@ -36,7 +36,7 @@ Subcore 2-A is the constitutional owner of the **general rules for process monit
 
 **Institutions' own sections:** each institution this Constitution creates has a *Statistical Process Control* section in its own text that names the processes it watches and any rules it adds:
 
-- **Independent Bodies:** each office subcore of [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), under [Subcore 7-A §3.6 Monitoring Its Own Work](subcore_07.010_independent_body_requirements.md#36-monitoring-its-own-work);
+- **Independent Offices and Forums:** each office subcore of [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), under [Subcore 7-A §3.6 Monitoring Its Own Work](subcore_07.010_independent_body_requirements.md#36-monitoring-its-own-work);
 - **Forums:** [Subcore 16-B §5 Statistical Process Control in Forums](subcore_16.020_stage_targets_outer_bounds.md#5-statistical-process-control-in-forums);
 - **Assemblies:** [Chapter Seventeen §12 Statistical Process Control in Assemblies](core_17.000_assemblies.md#12-statistical-process-control-in-assemblies); and
 - **Enforcement:** [Chapter Eighteen §9 Statistical Process Control in Enforcement](core_18.000_enforcement.md#9-statistical-process-control-in-enforcement), with the special-enforcement and handover rules it names.

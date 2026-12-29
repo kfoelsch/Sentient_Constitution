@@ -39,7 +39,7 @@ Subcore 19-B is the constitutional owner of the **standard detail of the selecti
   - every donor is capped; and
 - **Disclosure and enforcement:**
   - support is disclosed before the selection is decided; and
-  - an independent body enforces the rules.
+  - an independent institution enforces the rules.
 
 **Subcore scope:** This file covers the disclosure register and protected-identity route, anti-circumvention, contribution caps, third-party spending limits, public support default design, and outcome review measures.
 
