@@ -762,6 +762,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 - Canonical owner: [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (16.000 §4).
 - Downstream:
+  - [**Article III-C** (*Labor and Economic Floor*)](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor), for a member of a worker union;
   - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority);
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](../core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.6 Interim Holds and Locks](../core_12.000_violation_consequences.md#46-interim-holds-and-locks) (12.000 §4.6);
@@ -800,7 +801,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - A [Standing Lock](standing.md#defa311-standing-lock), which attaches only to a verified violation finding.
     - A [Freeze](accountability_and_redress.md#defa-s112-freeze), which is condition-bound and pauses a process, action, reliance, or outcome until a named review or finding finishes rather than limiting a sentient's role or authority on a hard clock.
     - An emergency measure under Chapter Twenty-One §5.1 Emergency measures and continuation burden, taken by a containment seat.
-    - Liberty restriction, separation of a protected care relationship, a limit on governance voting, speech, assembly, dissent, protected reporting, survival access, or the Rights Floor, suspension of a whole institution, and seizure of general property.
+    - Liberty restriction, including a suspension under [Article XXIX-E](../core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*), separation of a protected care relationship, a limit on governance voting, speech, assembly, dissent, protected reporting, survival access, or the Rights Floor, suspension of a whole institution, and seizure of general property.
 <a id="interim-hold-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*

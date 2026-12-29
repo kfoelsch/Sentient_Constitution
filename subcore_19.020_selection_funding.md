@@ -119,6 +119,8 @@ The eligible-source rules and the cap apply to gifts in every form:
 
 - Gifts from owners, officers, or employees that an institution directs or reimburses count as gifts from that institution.
 - Bundling, reimbursed gifts, and gifts made in another's name are barred.
+  - A gift that a [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) openly passes on is not bundling. It counts as a gift from its original donor.
+  - The party keeps these gifts in a separate account, reports each donor to the register, and may not hide who gave. Membership dues count as gifts when they are used this way.
 - Loans must be on ordinary commercial terms. Forgiving a loan counts as a gift when it is forgiven.
 - In-kind support includes compute, data, ad placement, generated campaign content, and the paid or directed time of an institution's staff or systems.
 
@@ -159,6 +161,7 @@ The adopter's published mechanism must set a cap on what one donor may give in a
 
 Anyone other than a candidate or nominee who spends to influence the selection must register before spending and identify themselves in what they publish. They must also report their sources and spending, stay within a published limit during the selection period, and not coordinate their spending with a candidate, nominee, or appointer. Every funder of a third party is bound by the eligible-source rules of [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) and the cap in [§5 Contribution Caps](#5-contribution-caps).
 
+- **Political parties:** A [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) that spends with its own candidates or nominees is not a third party, because that spending counts as theirs under [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries). Any other spending it makes to influence a selection follows this section.
 - **Default limit:** ten percent of the spending limit that applies to the candidate or nominee the spending targets.
 - Where the adopter sets no such spending limit, it must set a third-party limit itself and publish its reasons. There is no default in that case.
 

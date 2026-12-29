@@ -440,7 +440,7 @@ For this section, a **bloc** is a group of candidates or serving members whose v
 
 **Membership is not control**
 
-- **What members may do:** A candidate or serving member may belong to a political party, support its program, meet and plan with its other members, and choose to vote with them.
+- **What members may do:** A candidate or serving member may belong to a [political party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party), support its program, meet and plan with its other members, and choose to vote with them.
 - **What proves nothing alone:** Party membership, shared residence, profession, beliefs, or similar votes alone do not show that a bloc exists. Neither does one party's members holding a majority of seats.
 - **Expulsion from a party:** A party may expel a member for how they vote, under [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*). The member keeps the public seat, its pay, and its protections. Expulsion, or the prospect of it, is not by itself a sign of control.
 - **No sorting by party:** The Electoral Office must not classify candidates by political allegiance to administer the draw.
@@ -455,6 +455,7 @@ Evidence of any of these may show that a party or anyone else controls a member'
 
 **What follows from control**
 
+- **Never allowed:** No party or anyone else may control how a member votes. A party that disagrees with a member's votes may expel the member, but may not direct the seat.
 - **Same test for everyone:** These rules apply equally to every party, employer, funder, association, and other organization.
 - **Review:** Evidence that a bloc controls the draw or compromises members' independent judgment triggers the safeguards in [§6.3 Escalation and Response](#63-escalation-and-response). Anyone may contest suspected capture under [§5.4 Lobbying and Contest](#54-lobbying-and-contest).
 

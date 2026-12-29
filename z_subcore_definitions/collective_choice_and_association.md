@@ -45,12 +45,15 @@ This file is the constitutional owner of definitions on **collective choice and 
   - can they form new institutions and enterprises; and
   - on what conditions may they offer products, services, or systems that carry risk to others?
 
-**Topic group members.** This group comprises six definitions across two areas:
+**Topic group members.** This group comprises eight definitions across three areas:
 
 - **Gathering and organizing:**
   - [Assembly](collective_choice_and_association.md#defp-s21-assembly) — gathering and association for expressive, political, and community purposes.
   - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) — worker organizing and collective bargaining within productive activity.
   - [Public and Shared Spaces](collective_choice_and_association.md#defp-s26-public-and-shared-spaces) — the three access regimes (public spaces and commons, open and dependency-bearing spaces, and private/closed spaces) across physical, digital, and shared-compute media.
+- **Lasting member organizations:**
+  - [Worker Union](collective_choice_and_association.md#defp-s27-worker-union) — an Institution that workers form and control to bargain over the terms of their work.
+  - [Political Party](collective_choice_and_association.md#defp-s28-political-party) — an Institution that members form and control around shared political aims, and that supports candidates.
 - **Forming and offering:**
   - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) — entrepreneurial and commercial enterprise formation.
   - [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance) — conditions a party accepts by offering others something that can injure them, distinct from compelled speech.
@@ -69,7 +72,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
 - **Gates on authority:** The only gates on forming or running an institution or enterprise are the three narrow locks and holds in [**Article XIII-A**](../core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*); they do not narrow creation rights outside their named scope.
 - **Separate operational requirements:** Three separate requirements attach to specific operational steps, never to forming:
   - [**Article XIII-B**](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*): the pre-operations readiness wait for Class A–C Institutions;
-  - [**Article XIII-C**](../core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*): the recertification wait for new material authority; and
+  - [**Article XIII-C**](../core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority) (*Recertification for New Material Authority*): the recertification wait for new material authority, which does not apply to the union work of a [Worker Union](collective_choice_and_association.md#defp-s27-worker-union) or the political work of a [Political Party](collective_choice_and_association.md#defp-s28-political-party); and
   - [**Article XIII-D**](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*): practice licenses or clearances for named acts.
 
 **Operational mechanics.** The implementation owners listed above govern operational mechanics under [Chapter Twenty-Three Incorporation Bridge](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) incorporation discipline, and none of them may narrow these floors:
@@ -81,7 +84,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
 *Measurements (family routing):* Find the concrete measures on the member definitions below:
 
 - **Participation measurement family:**
-  - *Gathering and organizing:* [Assembly](collective_choice_and_association.md#defp-s21-assembly), [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization), and [Public and Shared Spaces](collective_choice_and_association.md#defp-s26-public-and-shared-spaces);
+  - *Gathering and organizing:* [Assembly](collective_choice_and_association.md#defp-s21-assembly), [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization), [Public and Shared Spaces](collective_choice_and_association.md#defp-s26-public-and-shared-spaces), [Worker Union](collective_choice_and_association.md#defp-s27-worker-union), and [Political Party](collective_choice_and_association.md#defp-s28-political-party);
   - *Forming:* [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) and [System Creation](collective_choice_and_association.md#defp-s25-system-creation).
 - **Continuity measurement family:** [Commercial Compliance](collective_choice_and_association.md#defp-s24-commercial-compliance).
 
@@ -320,6 +323,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
         - comparable arrangements.
     - **Aligned self-organization:** Under [Chapter Two §16.4 Aligned Self-Organization](../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization), sentients and communities may self-organize around productive, care, repair, mutual-aid, or stewardship work without an incumbent sponsor or formal credential — while self-organizing confers no governing, enforcement, or coercive authority over non-consenting others.
     - **Not a defense:** Neither calling collective organization ordinary social gathering nor substituting an employer- or operator-controlled council for a genuinely member-aligned organization satisfies the floor.
+  - A union that meets the tests of [Worker Union](collective_choice_and_association.md#defp-s27-worker-union) is also an Institution. No group has to become one to use this right.
   - Ordinary social or purely civic association outside productive-activity scope is governed by [Assembly](collective_choice_and_association.md#defp-s21-assembly) and [Article X-C](../core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) (*Stakeholder Role and Participation Rights*), and is not narrowed here.
   - **Out of scope:** this entry does not govern:
     - ordinary social or civic gathering outside productive-activity organizing, which sits under [Assembly](collective_choice_and_association.md#defp-s21-assembly).
@@ -424,6 +428,64 @@ The right is for a sentient who is authentically aligned with the stated purpose
 
 ---
 
+
+<a id="political-party"></a>
+
+#### Def.P-S2.8 Political Party
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
+    - [Chapter Two §7.2 Assembly, Collective Organization, and Institutional Formation](../core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (2.000 §7.2).
+- Owner floor:
+  - [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*);
+  - [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), for forming one.
+- Read with:
+  - Organizing and selection:
+    - [Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation);
+    - [Assembly](collective_choice_and_association.md#defp-s21-assembly);
+    - [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](../core_19.000_governance.md#324-selection-funding-boundaries) (19.000 §3.2.4);
+    - [Subcore 19-D §7.1.4 Risk of Coordinated Control](../subcore_19.040_sortition_integrity.md#714-risk-of-coordinated-control).
+  - Institutions and review:
+    - [High Scrutiny](materiality_and_scrutiny.md#defo-i6-high-scrutiny);
+    - [Institution](systems_institutions_charters.md#defc-s95-institution);
+    - [Material Control Line](governance_architecture.md#defa-s48-material-control-line).
+
+</details>
+
+<br>
+
+*In plain terms: a political party is a lasting organization that its members run around shared political aims, and that puts forward or supports candidates for public office. It is a special type of institution. Sentients can still act together politically without setting one up.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** An [Institution](systems_institutions_charters.md#defc-s95-institution) that meets both of these tests:
+      1. its members join and control it around shared political aims; and
+      2. its main purpose is to shape how the community is governed, including by putting forward or supporting candidates for public office.
+    - **Rule:** Apply the two tests to what the organization does and who controls it, whatever it is called. A federation that political parties form and control for the same purpose is also a political party. Winning no seats, or holding unpopular aims, does not take an organization outside this entry.
+    - **Not a defense:** Calling an organization a party does not make it one where a company, a single funder, or an outside government controls it.
+  - The rules on forming, limiting, and running a political party, including expulsion, are in [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
+  - **Out of scope:** this entry does not govern:
+    - informal or short-lived political groups, and advocacy groups that support no candidates, which [Assembly](collective_choice_and_association.md#defp-s21-assembly) protects;
+    - a campaign for one candidate, or a group of assembly members who work together; or
+    - a separate enterprise that a party owns or runs, such as a publisher or a shop.
+<a id="political-party-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the members themselves control the party.
+
+    **Primary assessment:** Look at who holds control in practice:
+    - whether members choose and can remove its leaders, and have a say in its program and candidates;
+    - whether any company, funder, or government directs those who run it; and
+    - whether the party can organize and compete on the same terms as those in power.
+<a id="political-party-c"></a>
+- **What must hold**
+  - **Primary failure:** those in power use approvals, limits, or funding rules to keep a party from organizing or competing.
+  - **Secondary failure:** a company, funder, or government controls an organization that claims to speak for its members.
+
+---
 
 <a id="public-and-shared-spaces"></a>
 
@@ -585,6 +647,64 @@ The right is for a sentient who is authentically aligned with the stated purpose
     - retaliation, surveillance, or targeting against sentients engaged in constitutionally protected system creation;
     - authorization regimes whose primary effect is to privilege incumbent institutions while chilling novel or dissenting organizational forms; or
     - denial of access to essential infrastructure, financial products, or legal personality necessary for institutional operation where such access is provided to comparable institutions serving similar purposes.
+
+---
+
+
+<a id="worker-union"></a>
+
+#### Def.P-S2.7 Worker Union
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - Principles:
+    - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
+    - [Chapter Two §7.2 Assembly, Collective Organization, and Institutional Formation](../core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (2.000 §7.2).
+- Owner floor:
+  - [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*);
+  - [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*), for forming one.
+- Read with:
+  - Organizing and association:
+    - [Assembly, Collective Organization, and Institutional Formation cluster](collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation);
+    - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization);
+    - [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
+  - Institutions and review:
+    - [High Scrutiny](materiality_and_scrutiny.md#defo-i6-high-scrutiny);
+    - [Institution](systems_institutions_charters.md#defc-s95-institution);
+    - [Material Control Line](governance_architecture.md#defa-s48-material-control-line).
+
+</details>
+
+<br>
+
+*In plain terms: a worker union is a lasting organization that workers form and run themselves, free of any employer's control, to bargain over their pay and conditions. It is a special type of institution. Workers can still organize informally without setting one up.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** An [Institution](systems_institutions_charters.md#defc-s95-institution) that meets both of these tests:
+      1. workers form and control it, independent of every employer or operator it bargains with; and
+      2. its main purpose is to bargain over and shape the terms of its members' work.
+    - **Rule:** Apply the two tests to what the organization does and who controls it, whatever it is called. A federation that worker unions form and control for the same purpose is also a worker union.
+    - **Not a defense:** Calling an organization a union does not make it one where an employer or operator controls it.
+  - The rules on forming, limiting, and running a worker union, including expulsion, are in [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
+  - **Out of scope:** this entry does not govern:
+    - informal or short-lived worker groups, which [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization) protects;
+    - credit unions, political parties (see [Political Party](collective_choice_and_association.md#defp-s28-political-party)), and offices or associations that license a profession; or
+    - a separate enterprise that a union owns or runs, such as a clinic or a pension fund.
+<a id="worker-union-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the workers themselves control the union.
+
+    **Primary assessment:** Look at who holds control in practice:
+    - whether members choose and can remove its leaders, and approve its main decisions;
+    - whether any employer or operator funds, directs, or can reward or punish those who run it; and
+    - whether members can disagree openly without losing membership or work.
+<a id="worker-union-c"></a>
+- **What must hold**
+  - **Primary failure:** an employer or operator controls an organization that claims to bargain for workers.
+  - **Secondary failure:** a union's leaders use membership or expulsion to silence members or cost them their work.
 
 ---
 

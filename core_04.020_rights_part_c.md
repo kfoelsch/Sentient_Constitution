@@ -613,7 +613,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
   No institution may offer recognition, reward, favorable standing, or favorable assignment in exchange for abandoning, renouncing, or refraining from lawful dissent.
 - <a id="xi-d-dissent-burden-and-pretext"></a>**Burden and pretext:** No one may punish protected dissent or protest by presenting the punishment as something else. Where an unfavorable action follows protected dissent or protest and could reasonably be linked to it, whoever took the action must prove that it rests on independent grounds verified under **Subcores 3-A to 3-C**. The sentient does not have to prove retaliation.
-  - Unfavorable actions are those on standing, governance, certification, access, or a role, such as a suspension, the loss of voting rights, a failed certification, a denied service, or removal from a role.
+  - Unfavorable actions are those on standing, governance, certification, access, or a role, such as a hold on a role, the loss of voting rights, a failed certification, a denied service, or removal from a role.
   - If the proof is made, the action may stand. If it is not, the action is non-compliant.
   - Labels such as "disruption," "instability," "extremism," "disloyalty," "non-cooperation," or "misalignment" do not convert protected dissent or peaceful protest into a violation.
   - For example, a sentient organizes a protest and then loses a professional certification. The certifying body must show independent grounds for it, such as a verified failed competency review.
@@ -637,6 +637,8 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 - [Consent](z_subcore_definitions/agency_consent_expression.md#defp-s12-consent) · [O](z_subcore_definitions/agency_consent_expression.md#defp-s12-consent) · [M](z_subcore_definitions/agency_consent_expression.md#consent-constitutional-a) · [A](z_subcore_definitions/agency_consent_expression.md#consent-constitutional-a) · [C](z_subcore_definitions/agency_consent_expression.md#consent-constitutional-c)
 - [Meaningful Agency](z_subcore_definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](z_subcore_definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [A](z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [C](z_subcore_definitions/agency_consent_expression.md#meaningful-agency-c)
 - [Harm](z_subcore_definitions/harm_and_proportionality.md#defa15-harm) · [O](z_subcore_definitions/harm_and_proportionality.md#defa15-harm) · [M](z_subcore_definitions/harm_and_proportionality.md#harm-a) · [A](z_subcore_definitions/harm_and_proportionality.md#harm-a) · [C](z_subcore_definitions/harm_and_proportionality.md#harm-c)
+- [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) · [O](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) · [M](z_subcore_definitions/collective_choice_and_association.md#political-party-a) · [A](z_subcore_definitions/collective_choice_and_association.md#political-party-a) · [C](z_subcore_definitions/collective_choice_and_association.md#political-party-c)
+- [High Scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](z_subcore_definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](z_subcore_definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](z_subcore_definitions/materiality_and_scrutiny.md#high-scrutiny-c)
 - [Necessity](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 - [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
@@ -644,7 +646,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
 <br>
 
-*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. A political party may expel a member, but that never costs the member a public seat. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
+*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. A political party may organize and campaign without waiting for approval. It may expel a member, including for their votes, but it may not control how they use a public seat or take the seat away. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
 
 This Article sets out the floors for non-imposition and consent in association:
 
@@ -667,12 +669,29 @@ This Article sets out the floors for non-imposition and consent in association:
   - Leaving may not be met with retaliation, loss of rights, or penalties beyond settling obligations fairly incurred before leaving.
   - Leaving does not end duties owed to dependents under **Article VIII** (*Family, Care, and Developing Sentients*), or the duties of an office until it is handed over.
   - Where leaving an association also means leaving a system, **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) applies.
-- **Political parties and expulsion:** A political party is an association for political purposes, protected as [Assembly](z_subcore_definitions/collective_choice_and_association.md#defp-s21-assembly). It may set its own membership terms and expel a member under them, including for how the member votes in public office.
-  - Expulsion ends party membership only. It does not remove the member from a public seat or reduce the pay, protections, or powers that come with it.
-  - The terms are published to members in advance, and may not discriminate contrary to **Article VI-C** (*Nondiscrimination*).
+- **Worker unions and expulsion:** A [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) may expel a member only as [**Article III-C** (*Labor and Economic Floor*)](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) allows.
 - **No surrender of rights through general terms:** No system, institution, or association may require a sentient to give up or waive a right as part of its general terms of service, user agreement, membership rules, or similar standard terms, or as the price of using it or belonging to it.
   - Agreeing to those terms, by clicking "I agree" or by joining, does not count as giving up a right. A sentient who licenses or shares something of their own, such as their work, data, or likeness, must agree to that separately and knowingly under **Chapter Three** (*Consent*). That agreement cannot be folded into the terms they accept to get access or to join.
   - A term that purports to waive a Rights-Floor protection is not binding under [Chapter Twenty-Two §6.2 Preserved Internal Review Pathways](core_22.000_expansion_supremacy.md#62-preserved-internal-review-pathways) and may be anti-constitutional misconduct under [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms).
+
+**Political parties:**
+
+A [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) is a special type of Institution. Sentients who act together politically without forming one keep every right under [Assembly](z_subcore_definitions/collective_choice_and_association.md#defp-s21-assembly) and **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*). These rules apply to political parties in addition to those rights:
+
+- **No waiting for approval:** Whatever its class, a political party may organize, recruit, publish its views, choose candidates, and campaign without waiting for a forum. This lifts the wait for approval of its risk plan under **Article XIII-B** (*Institutional Formation and Business Creation*) and the wait for new material authority under **Article XIII-C** (*Recertification for New Material Authority*).
+  - **New political work:** A party that takes on new material authority for this work still amends its Institutional Charter and gives notice. Its recertification runs while the work goes on.
+  - **What it still needs:** It keeps a risk plan in proportion to its class, and publishes a System Charter or Institutional Charter where [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) calls for one.
+  - **Separate enterprises:** A separate enterprise that a party owns or runs follows the ordinary rules.
+- **Limits on parties:** Any limit that an assembly, executive, public office, forum, or employer places on forming or joining a political party, or on its political work, must pass [high scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+  - **Never for opposition:** No limit may be placed because a party opposes those in power or their policies.
+  - **Doubt favors the party:** An organization that claims to be a political party is treated as one until a forum finds that it is not.
+  - **Funding rules stand:** The limits in [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) apply as written.
+- **Public seats belong to members:** The authority of a public seat belongs to the member who holds it, and it never counts toward a party's class or its material authority. A party may not control how a member uses the seat, as [Subcore 19-D §7.1.4 Risk of Coordinated Control](subcore_19.040_sortition_integrity.md#714-risk-of-coordinated-control) describes control.
+  - **What a party may do:** It may state its positions, try to persuade the member, expel a member who votes against the party, and choose not to support them in a later selection.
+  - **What it may not do:** It may not give a binding order, or make the member's seat, pay, job, or safety depend on a vote. A pledge or agreement to vote as told has no effect.
+- **Membership and expulsion:** A party may set its own membership terms and expel a member under them, including for dissent or for how the member votes in public office.
+  - Expulsion ends party membership only. It does not remove the member from a public seat or reduce the pay, protections, or powers that come with it.
+  - The terms are published to members in advance, and may not discriminate contrary to **Article VI-C** (*Nondiscrimination*).
 
 #### Article XII-C: Collective Harm Boundary and Enforcement Interface
 <details>
@@ -954,6 +973,8 @@ This Article sets out the right to form institutions and enterprises, the authen
   - the recertification wait for new material authority in **Article XIII-C** (*Recertification for New Material Authority*); and
   - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
 - **Planning for risks is not a gate on forming:** Forming and getting ready always stay open, including acquiring, installing, and testing equipment. An Institution must have a reasonable plan for its risks, scaled to its class and to the harm at stake, before it begins to exercise material authority over others. In Class A, B, or C it waits until a forum finds the plan adequate, and silence never counts as approval. This wait is not one of the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*). A plan found to fall short, after notice and a hearing, must be fixed by a deadline, and a plan left unfixed can be grounds for dissolution, ordered only by a forum and only where lighter measures would not protect others. [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations) sets out the rules, and [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states) (item 12) says what the plan states.
+  - **Worker unions:** A [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) does not wait, under [**Article III-C** (*Labor and Economic Floor*)](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor).
+  - **Political parties:** A [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) does not wait, under [**Article XII-B** (*Non-Imposition and Consent in Association*)](#article-xii-b-non-imposition-and-consent-in-association).
 - **Any other limit must be justified:** Any other limit must satisfy [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline): necessary, proportionate, reversible where possible, and subject to oversight. So must each of these:
   - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
   - the readiness wait before operations above;
@@ -1022,7 +1043,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 <br>
 
-*In plain terms: an institution that takes on new material authority changes its Institutional Charter to say so, and waits for recertification before it uses that authority. Everything else it does goes on, and the wait cannot stop anyone from starting or running an institution or business.*
+*In plain terms: an institution that takes on new material authority changes its Institutional Charter to say so, and waits for recertification before it uses that authority. A worker union does not wait to do its union work, and a political party does not wait to do its political work. Everything else an institution does goes on, and the wait cannot stop anyone from starting or running an institution or business.*
 
 [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) states the right to form and run institutions and enterprises. This Article sets out one wait, for new material authority. It is not a gate on forming or running one:
 
@@ -1032,6 +1053,9 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 - **New and material:** The authority is over others, is material under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and is not covered by the Institution's [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter) and current Institutional Certification Record. The Institution takes it on by amending its Institutional Charter, and publishing the amendment does not by itself let it exercise the authority. [Subcore 9-E §3.1 What Counts as New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority) defines it.
 - **Every class waits:** No class is exempt, and neither emergency nor urgency lifts the wait.
+- **Union and political work do not wait:** This holds whatever the class:
+  - **Worker unions:** A [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) does not wait to take on new material authority for organizing, bargaining, representing workers, or striking, under [**Article III-C** (*Labor and Economic Floor*)](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor). Any other new material authority waits, including that of a separate enterprise the union owns or runs.
+  - **Political parties:** A [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) does not wait to take on new material authority for its political work, under [**Article XII-B** (*Non-Imposition and Consent in Association*)](#article-xii-b-non-imposition-and-consent-in-association). Any other new material authority waits, including that of a separate enterprise the party owns or runs.
 - **Only that authority waits:** The Institution keeps forming, publishing its Institutional Charter, and running everything it already does. The wait never stops anyone from forming, running, joining, working in, or being served by an Operating Party, and it never bars a sentient from forming a different Operating Party.
 
 **How the authority is cleared:**

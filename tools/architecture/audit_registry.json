@@ -1178,6 +1178,186 @@
       "run": "auto",
       "writes": false
     },
+    "corpus-paths-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "archive-logs-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "scoring-v1-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "definition-index-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "heading-anchor-href-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "definition-separator-format-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "cjs-odef-format-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-paths-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-section-manifest-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-definition-registry-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-crossref-matrix-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-section-crossref-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "emit-architecture-index-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch1-principle-definition-map-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "measurement-rollout-status-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "load-config-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "router-table-lib-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "family-map-lib-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-hierarchy-map-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "chapter-number-helpers-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ai-alignment-eval-score-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-dependency-map-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "impl-link-report-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "principle-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "add-section-anchors-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "router-bidirectional-sync-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "trace-widget-numbering-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "rewrite-adopted-implementation-cites-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "chapter-insertion-diff-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "core-numbering-content-proof-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "renumber-corpus-chapters-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "inventory-doc-architecture-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-link-repair-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-preannouncement-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-translation-definition-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
