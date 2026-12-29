@@ -378,11 +378,13 @@ Identifier rule: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#
 
 **Reading order**
 
-1. This compass and the constitutional bands below.
-2. The Chapter Three (*Foundational Definitions*) topic files for the relevant Tetrad leg, **Continuity** band, or **Integrative** band (the letter in each definition ID names its band).
-3. **CJS-0.105 §1** (*Cross-File Routing*) mandatory read-with when a topic-router row applies.
-4. Individual **oDef** OP terms (pinned cluster minimum first, then sub-rules).
-5. Where a finding is **non-compliant** against an **oDef** rule that applies, optional [Non-Compliance Finding Profile](../z_subcore_definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) metadata attaches **to that finding** (not to a sentient). Start from the cluster map's **Default profile** for the cluster that applies. Change it only when the facts of the case call for it, and record any change in the profile's Assessment part. Constitutional frame: [Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles).
+- *Compass, definitions, and routing (steps 1–3):*
+  - **Step 1:** This compass and the constitutional bands below.
+  - **Step 2:** The Chapter Three (*Foundational Definitions*) topic files for the relevant Tetrad leg, **Continuity** band, or **Integrative** band (the letter in each definition ID names its band).
+  - **Step 3:** **CJS-0.105 §1** (*Cross-File Routing*) mandatory read-with when a topic-router row applies.
+- *Operational terms and finding profiles (steps 4–5):*
+  - **Step 4:** Individual **oDef** OP terms (pinned cluster minimum first, then sub-rules).
+  - **Step 5:** Where a finding is **non-compliant** against an **oDef** rule that applies, optional [Non-Compliance Finding Profile](../z_subcore_definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) metadata attaches **to that finding** (not to a sentient). Start from the cluster map's **Default profile** for the cluster that applies. Change it only when the facts of the case call for it, and record any change in the profile's Assessment part. Constitutional frame: [Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles).
 
 **Constitutional bands**
 

@@ -12,7 +12,16 @@
 
 <br>
 
-Subcore 19-D is the constitutional owner of the **standard detail of sortition integrity**: the institutions sortition may serve and the capture routes it guards against, the full list of integrity rules a sortition mechanism must publish, the operational safeguards that implementation text must cover, the added rules for lot drawn from an elected pool, how the seats of Independent Bodies are filled and how long they are held, and how every public draw is held. It is the only set of sortition rules: other files point here and add none of their own.
+Subcore 19-D is the constitutional owner of the **standard detail of sortition integrity**. It is the only set of sortition rules: other files point here and add none of their own. This detail covers:
+
+- **Scope and safeguards:**
+  - the institutions sortition may serve and the capture routes it guards against;
+  - the full list of integrity rules a sortition mechanism must publish;
+  - the operational safeguards that implementation text must cover;
+- **Seats and draws:**
+  - the added rules for lot drawn from an elected pool;
+  - how the seats of Independent Bodies are filled and how long they are held; and
+  - how every public draw is held.
 
 ---
 
@@ -163,7 +172,7 @@ Published contact bars and challenge routes protect drawn members and let anyone
 
 #### 4.5 Youth Seat in Constitutional Deliberation
 
-A sortition body drawn by lot to deliberate on a proposed amendment to this Constitution, or on [Foundational Constitutional Choice](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
+A sortition body drawn by lot to deliberate on a proposed amendment to this Constitution, or on a [Foundational Constitutional Choice](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
 
 <a id="5-operational-safeguards"></a>
 
@@ -242,8 +251,8 @@ The elections that form the pool remain subject to [Chapter Nineteen §3.2 Eligi
 Eligibility for the pool, area stratification, statistical sizing, and a three-round blind draw keep the draw fair and open to verification:
 
 - **The pool:** Only sentients elected to the smaller bodies are in the pool, drawn while they hold that seat or at the end of the term they were elected to. Candidates who stood and were not elected are not in the pool.
-- **A draw fair to every place:** The draw is stratified by area so that each area's share of the wider body's seats matches its share of the population that sortition body serves, within a published tolerance. The mechanism publishes any further strata it uses and its reasons.
-- **Size against chance:** Before each draw, the mechanism publishes the chance that a bloc holding less than half of the pool wins a majority of the wider body. It sets the sortition body's size or strata so that this chance stays below a bound it publishes with its reasons.
+- **A draw fair to every place:** The draw is stratified by area so that each area's share of the wider body's seats matches its share of the population that the wider body serves, within a published tolerance. The mechanism publishes any further strata it uses and its reasons.
+- **Size against chance:** Before each draw, the mechanism publishes the chance that a bloc holding less than half of the pool wins a majority of the wider body. It sets the wider body's size or strata so that this chance stays below a bound it publishes with its reasons.
 - **A draw anyone can check:** The Electoral Office runs the draw under [§8 Public Draws](#8-public-draws) as a three-round blind draw. The method and the numbered list of entrants are published before the draw, and the codes and recordings after it, so that anyone can confirm the result.
 
 <a id="62-accountability-and-representation"></a>
@@ -418,8 +427,8 @@ Each draw has two sides that work at the same time and apart. One side gives eac
 Every seat is filled by three draws, one after the other. Each uses the method of [§8.2 How Each Draw Works](#82-how-each-draw-works), and each has its own crew, picked by the draw before it:
 
 - **One pool:**
-  - **Who is in it:** drawers and observers come from one pool of sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one institution;
-  - **Size:** the pool has a published minimum size, large enough that no one could realistically reach its members in advance; and
+  - **Who is in it:** drawers and observers come from one pool of sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
+  - **Size:** the pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
   - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
 - **One crew for each draw:**
   - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three;
@@ -541,7 +550,7 @@ These rules cover the institutions and groups that take part, and a draw that go
   - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Bodies](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies);
   - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw; and
 - **Afterward:**
-  - **No reward:** for a published period after the draw, no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution;
+  - **No reward:** for the **no-reward period** after the draw (by default, five years), no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution;
   - **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
   - **Void draw:** a void draw is held again from the location draw, with new crews, and the reason is published. A draw is void where:
     - **A safeguard fails:** a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, or all three recorders in a room fail;

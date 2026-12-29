@@ -119,15 +119,17 @@ Depth and frequency scale with [material stake](../core_00.000_preamble.md#mater
 
 A working audit process follows this chain:
 
-1. **Preserve evidence:** Keep records sufficient to reconstruct material behavior, decisions, effects, and claims (see the [CJS-3.110 §3 Auditability and reconstructability terms (annex)](cjs_03.110_oversight_operations.md#cjs-3110-3-oversight-auditability-and-reconstructability-terms-annex); **Article XVIII-A** (*Auditability and Observable Evidence*)).
-2. **Choose the access path:** Use the access level that fits the data and the question:
-   - **public baseline** where [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) or other public duties apply (**Type O** under **Subcore 4-A** (*Data Types*))
-   - **qualified / structured audit access** to non-public source (**Type G** or other non-public typing) when raw public release is inappropriate
-   - **forensic depth** when harm, dispute, or credible risk requires full reconstruction
-   - Access-level mechanics live in **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**; typing lives in **Subcore 4-A** (*Data Types*).
-3. **Run an independent check:** Someone who is not captured by the operator or the claim under review must be able to test the evidence (**CJS-3.110 §5** (*independent verification and claim-integrity terms*); **Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*) / **XVIII-C**).
-4. **Publish usable outputs:** Findings, reports, eligibility rules for deeper access, and related artifacts must exist and remain reachable. Disclose them at the **most open feasible** level: **Type O** (including strongest feasible public substitute) where feasible; otherwise qualified **Type G** or other non-public source; forensic or more-restricted levels only as justified — see **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**.
-5. **Leave challenge and correction open:** Audit supports contest under **Article XVII-A** (*Reliability and Trustworthiness Baseline*); it does not replace it. Material findings must be correctable and reviewable.
+- *Evidence, access, and independent verification (steps 1–3):*
+  - **Step 1 — Preserve evidence:** Keep records sufficient to reconstruct material behavior, decisions, effects, and claims (see the [CJS-3.110 §3 Auditability and reconstructability terms (annex)](cjs_03.110_oversight_operations.md#cjs-3110-3-oversight-auditability-and-reconstructability-terms-annex); **Article XVIII-A** (*Auditability and Observable Evidence*)).
+  - **Step 2 — Choose the access path:** Use the access level that fits the data and the question:
+    - **public baseline** where [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) or other public duties apply (**Type O** under **Subcore 4-A** (*Data Types*))
+    - **qualified / structured audit access** to non-public source (**Type G** or other non-public typing) when raw public release is inappropriate
+    - **forensic depth** when harm, dispute, or credible risk requires full reconstruction
+    - Access-level mechanics live in **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**; typing lives in **Subcore 4-A** (*Data Types*).
+  - **Step 3 — Run an independent check:** Someone who is not captured by the operator or the claim under review must be able to test the evidence (**CJS-3.110 §5** (*independent verification and claim-integrity terms*); **Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*) / **XVIII-C**).
+- *Open outputs and contestability (steps 4–5):*
+  - **Step 4 — Publish usable outputs:** Findings, reports, eligibility rules for deeper access, and related artifacts must exist and remain reachable. Disclose them at the **most open feasible** level: **Type O** (including strongest feasible public substitute) where feasible; otherwise qualified **Type G** or other non-public source; forensic or more-restricted levels only as justified — see **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**.
+  - **Step 5 — Leave challenge and correction open:** Audit supports contest under **Article XVII-A** (*Reliability and Trustworthiness Baseline*); it does not replace it. Material findings must be correctable and reviewable.
 
 Privacy and internal-state protections (**Article VII-B** (*Self-Ownership of Mind*)) limit what may be exposed. They do **not** excuse hiding what was done, why it mattered, who or what was responsible, or what external effects followed.
 

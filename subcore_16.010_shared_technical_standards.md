@@ -93,13 +93,7 @@ A repeated, unexplained refusal to recognize materially applicable shared standa
 
 *In plain terms: A specialist body may commission research, but only after publishing a finding that the existing uncertainty is actually blocking reliable decisions.*
 
-Technical specialist forums may commission or fund the following only after they publish a finding that existing uncertainty materially blocks reliable adjudication, classification, safety evaluation, or regulatory integrity:
-
-- independent research;
-- replication and testing;
-- field study;
-- standards development;
-- evidence synthesis.
+Technical specialist forums may commission or fund independent research, replication and testing, field study, standards development, or evidence synthesis only after they publish a finding that existing uncertainty materially blocks reliable adjudication, classification, safety evaluation, or regulatory integrity.
 
 Scope orders, selection criteria, conflicts, funding terms, and outputs must be public unless a narrower lawful exception applies.
 

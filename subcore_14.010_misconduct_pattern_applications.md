@@ -1139,26 +1139,28 @@ because an actor did any of the following regarding anti-constitutional conduct:
 ##### 6.1.2 Actors in Scope
 
 The conduct is in scope whichever of the following roles the actor holds, as long as the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), and the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
-- **Givers and receivers:**
-  - the **reward grantor**;
-  - the **beneficiary**;
-  - the **supervisor**;
-  - the **sponsor**;
-- **Gatekeepers of money and metrics:**
-  - the **intermediary**;
-  - the **metric owner**;
-  - the **funding authority**;
-  - the **settlement authority**;
-- **Appointment, reputation, and cover:**
-  - the **appointment authority**;
-  - the **reputation custodian**;
-  - the **insurer**;
-  - the **indemnifier**;
-- **Contracts, access, and equivalents:**
-  - the **contracting party**;
-  - the **access gatekeeper**;
-  - the **coordinating sponsor**; or
-  - any other role functionally equivalent to any of the above.
+- *Grantors, beneficiaries, and financial gatekeepers:*
+  - **Givers and receivers:**
+    - the **reward grantor**;
+    - the **beneficiary**;
+    - the **supervisor**;
+    - the **sponsor**;
+  - **Gatekeepers of money and metrics:**
+    - the **intermediary**;
+    - the **metric owner**;
+    - the **funding authority**;
+    - the **settlement authority**;
+- *Appointment, cover, and access roles:*
+  - **Appointment, reputation, and cover:**
+    - the **appointment authority**;
+    - the **reputation custodian**;
+    - the **insurer**;
+    - the **indemnifier**;
+  - **Contracts, access, and equivalents:**
+    - the **contracting party**;
+    - the **access gatekeeper**;
+    - the **coordinating sponsor**; or
+    - any other role functionally equivalent to any of the above.
 
 <a id="613-reward-and-protection-forms"></a>
 

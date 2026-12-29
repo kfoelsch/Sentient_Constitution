@@ -369,18 +369,21 @@ Every certification pass evaluates these eight items, which are the institutiona
 
 The full tests for each item, and for the two further parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), are in [Subcore 9-A — §4 The Eight Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#4-the-eight-evaluation-items). Each item's guarantee is:
 
-1. **Institutional Charter against practice:** the Institutional Charter is tested against observed operation, and a gap either way is a finding.
-2. **Portfolio and aggregate effect:** each System traces to the Institution's stated purpose, and the evaluation looks across its Systems for shared dependencies, aggregate reliance, cumulative extraction, and splitting one function to escape a class or a duty.
-3. **Accountable authority:** every authority over others traces to a named, answerable office, and a change of ownership, control, or structure does not release responsibility.
-4. **Rewards and incentives:** what the Institution rewards is put to the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions); rewarding misalignment, hiding it, or short-horizon results at long-horizon cost is a finding even where every System is certified.
-5. **Role Map and custody:** the Charter Role Map names real offices, independent of the Institution for its own certification, and the independent route works in fact.
-6. **Currency of each cited System certification:** each System it runs has a certification in force or inside its Adoption Transition window, and the Institution meets what that certification requires of it.
-7. **Office-holder standing and authenticity:**
-   - the formation check statement is tested against observed operation, not taken on attestation;
-   - staff without a covered office are covered by the staff safeguards check;
-   - findings attach to a named sentient only through the verified-input gate; and
-   - the formation check is never a test of belief.
-8. **The Institution's own institutional duties:** its oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer within stated times no longer than the floor timing for its class. Its own processes are monitored as Subcore 2-A (*Process Monitoring and Statistical Process Control*) requires, and where it is a Critical System Steward, it meets those duties in practice.
+- *Practice, portfolio, and authority (items 1–3):*
+  - **Item 1 — Institutional Charter against practice:** the Institutional Charter is tested against observed operation, and a gap either way is a finding.
+  - **Item 2 — Portfolio and aggregate effect:** each System traces to the Institution's stated purpose, and the evaluation looks across its Systems for shared dependencies, aggregate reliance, cumulative extraction, and splitting one function to escape a class or a duty.
+  - **Item 3 — Accountable authority:** every authority over others traces to a named, answerable office, and a change of ownership, control, or structure does not release responsibility.
+- *Incentives, custody, and System currency (items 4–6):*
+  - **Item 4 — Rewards and incentives:** what the Institution rewards is put to the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions); rewarding misalignment, hiding it, or short-horizon results at long-horizon cost is a finding even where every System is certified.
+  - **Item 5 — Role Map and custody:** the Charter Role Map names real offices, independent of the Institution for its own certification, and the independent route works in fact.
+  - **Item 6 — Currency of each cited System certification:** each System it runs has a certification in force or inside its Adoption Transition window, and the Institution meets what that certification requires of it.
+- *Office-holders and institutional duties (items 7–8):*
+  - **Item 7 — Office-holder standing and authenticity:**
+    - the formation check statement is tested against observed operation, not taken on attestation;
+    - staff without a covered office are covered by the staff safeguards check;
+    - findings attach to a named sentient only through the verified-input gate; and
+    - the formation check is never a test of belief.
+  - **Item 8 — The Institution's own institutional duties:** its oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer within stated times no longer than the floor timing for its class. Its own processes are monitored as Subcore 2-A (*Process Monitoring and Statistical Process Control*) requires, and where it is a Critical System Steward, it meets those duties in practice.
 
 **Two more parts.** Systemic scope and risk factors, and data types and handling, are evaluated on the Institution's own conduct where each one's trigger is met, under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), and an evaluation already made on a cited System Certification Record is not made again.
 

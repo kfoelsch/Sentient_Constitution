@@ -252,53 +252,55 @@ The completed Institutional Certification Record is preserved as it stood and st
 
 Each Institution's class sets its recertification interval under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence). Conduct an audit midway through that interval. Review also reopens when any of the following is material:
 
-- **System, Institutional Charter, and portfolio triggers:**
-  - **System triggers,** as [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) lists them, applied to the Institution:
-    - **Change and reports:**
-      - **Change:**
-        - material change in its activity or context;
-        - dependency growth, including a significant fall in what it puts back into shared foundations;
-      - **Non-compliance and concealment:**
-        - verified non-compliance under Subcores 3-A to 3-C on the certified scope;
-        - concealed behavior;
-      - **Risk and history:**
-        - new risk;
-        - incident history;
-      - **Evidence and challenge:**
-        - stakeholder evidence;
-        - an ecological objection;
-        - a credible challenge;
-    - **Classification and evaluation:**
-      - misclassification or overdue reassessment of its class;
-      - data-type or handling misalignment, or an overdue or skipped re-evaluation of its data types; and
-      - misalignment or a defect found under any evaluation that applied;
-  - **Institutional Charter events:**
-    - an Institutional Charter amendment;
-    - a mismatch between the Institutional Charter and observed operation;
-    - operation materially outside chartered scope; or
-    - an overdue scheduled Institutional Charter review;
-  - **Portfolio change:**
-    - a System added, retired, merged, split, or transferred to or from the Institution; or
-    - a change in who controls one;
-- **Authority, control, and rewards:**
-  - **New material authority:** the Institution takes on authority over others that is material under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and that its Institutional Charter and current Institutional Certification Record do not cover (defined in [§4.2.1 What Counts as New Material Authority](#421-what-counts-as-new-material-authority); the recertification it requires is in [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority));
-  - **Change of ownership, control, or structure,** including any change that moves authority outside the line that was evaluated ([Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes));
-  - **Reward and incentive change:** a material change to the Institution's pay, promotion, target, or reward structure;
-- **Offices and readiness:**
-  - **Role Map or custody defect:**
-    - a seat unplaced;
-    - an office vacant without substitution; or
-    - a custodian brought inside the Institution's control line;
-  - **Office-holder events:**
-    - a change of holder in a covered office;
-    - a change in who controls one;
-    - a verified standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) on a holder; or
-    - a finding that the formation check statement was false or incomplete;
-  - **Readiness events,** under [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct):
-    - a missed proof step or certification condition deadline; or
-    - false readiness evidence; and
-- **Cited Systems:**
-  - **Cited System events:** a cited System Certification Record failed, withdrawn, or expired, which also triggers [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications); or reopened for a reason other than [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems). A reopening under §4.6 Reopening the Institution's Systems follows from the Institution's own determination and does not reopen the Institution's review again.
+- *System, Institutional Charter, authority, and incentive triggers:*
+  - **System, Institutional Charter, and portfolio triggers:**
+    - **System triggers,** as [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) lists them, applied to the Institution:
+      - **Change and reports:**
+        - **Change:**
+          - material change in its activity or context;
+          - dependency growth, including a significant fall in what it puts back into shared foundations;
+        - **Non-compliance and concealment:**
+          - verified non-compliance under Subcores 3-A to 3-C on the certified scope;
+          - concealed behavior;
+        - **Risk and history:**
+          - new risk;
+          - incident history;
+        - **Evidence and challenge:**
+          - stakeholder evidence;
+          - an ecological objection;
+          - a credible challenge;
+      - **Classification and evaluation:**
+        - misclassification or overdue reassessment of its class;
+        - data-type or handling misalignment, or an overdue or skipped re-evaluation of its data types; and
+        - misalignment or a defect found under any evaluation that applied;
+    - **Institutional Charter events:**
+      - an Institutional Charter amendment;
+      - a mismatch between the Institutional Charter and observed operation;
+      - operation materially outside chartered scope; or
+      - an overdue scheduled Institutional Charter review;
+    - **Portfolio change:**
+      - a System added, retired, merged, split, or transferred to or from the Institution; or
+      - a change in who controls one;
+  - **Authority, control, and rewards:**
+    - **New material authority:** the Institution takes on authority over others that is material under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and that its Institutional Charter and current Institutional Certification Record do not cover (defined in [§4.2.1 What Counts as New Material Authority](#421-what-counts-as-new-material-authority); the recertification it requires is in [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority));
+    - **Change of ownership, control, or structure,** including any change that moves authority outside the line that was evaluated ([Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes));
+    - **Reward and incentive change:** a material change to the Institution's pay, promotion, target, or reward structure;
+- *Offices, readiness, and cited-System triggers:*
+  - **Offices and readiness:**
+    - **Role Map or custody defect:**
+      - a seat unplaced;
+      - an office vacant without substitution; or
+      - a custodian brought inside the Institution's control line;
+    - **Office-holder events:**
+      - a change of holder in a covered office;
+      - a change in who controls one;
+      - a verified standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) on a holder; or
+      - a finding that the formation check statement was false or incomplete;
+    - **Readiness events,** under [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct):
+      - a missed proof step or certification condition deadline; or
+      - false readiness evidence; and
+  - **Cited Systems:**
+    - **Cited System events:** a cited System Certification Record failed, withdrawn, or expired, which also triggers [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications); or reopened for a reason other than [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems). A reopening under §4.6 Reopening the Institution's Systems follows from the Institution's own determination and does not reopen the Institution's review again.
 
 A material and timely trigger requires timely forum review and does not wait for the next scheduled pass. The tier windows and materiality tiers of [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) apply, with the tier presumptively matching the institution class.
 

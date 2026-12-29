@@ -67,11 +67,13 @@ Public Remedy and Restoration Office is the constitutional owner of **public adm
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- ordered remedies and restitution are tracked through to actual delivery without shifting administrative fees onto harmed sentients, with survivor-safe handling under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](../subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors);
-- locked sentients have an accessible, free intake route to verify completed corrective conditions and coordinate required staged re-entry for independent forum review;
-- lock-to-remedy parity funding ratios and backlog tripwires are published openly by system class, and shortfalls are formally referred to forums and the Public Audit Office;
-- it serves as public baseline and fallback alongside domain-specific remedy systems rather than a single-office monopoly; and
-- it decides no case, imposes or lifts no standing lock on its own, exercises no coercive force, and shares no budget or decision-makers with enforcement or adjudicative benches.
+- *Delivery tracking, free intake, and parity visibility:*
+  - ordered remedies and restitution are tracked through to actual delivery without shifting administrative fees onto harmed sentients, with survivor-safe handling under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](../subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors);
+  - locked sentients have an accessible, free intake route to verify completed corrective conditions and coordinate required staged re-entry for independent forum review; and
+  - lock-to-remedy parity funding ratios and backlog tripwires are published openly by system class, and shortfalls are formally referred to forums and the Public Audit Office;
+- *Fallback role and separation of powers:*
+  - it serves as public baseline and fallback alongside domain-specific remedy systems rather than a single-office monopoly; and
+  - it decides no case, imposes or lifts no standing lock on its own, exercises no coercive force, and shares no budget or decision-makers with enforcement or adjudicative benches.
 
 <a id="2-why-the-public-remedy-and-restoration-office-exists"></a>
 ### 2. Why the Public Remedy and Restoration Office Exists
@@ -321,13 +323,15 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable. Individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](../subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
-- **Yearly report:** its milestone compliance against [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), the share of ordered remedies verified delivered on time, and reassessment intake wait times.
-- **Audit:** the reviewer audits its escrow accounts, verification accuracy, survivor-privacy controls, conflict screening, and parity reporting.
-- **Challenge:** any harmed sentient, locked sentient, Chartered Party, or affected community may challenge administrative delay, refusal of intake, disbursement error, inaccurate completion verification, or parity-funding shortfalls:
-  - **Usual route:** before the supervising [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) or the primary-stakes forum family; or
-  - **Technical disputes:** before a [Technical Forum Domain](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
-- **Scaling:** a small adopter may use a federated office, which keeps its parity-funding floor.
+- *Public trail, reporting, and audit:*
+  - **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable. Individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](../subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+  - **Yearly report:** its milestone compliance against [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), the share of ordered remedies verified delivered on time, and reassessment intake wait times.
+  - **Audit:** the reviewer audits its escrow accounts, verification accuracy, survivor-privacy controls, conflict screening, and parity reporting.
+- *Challenge and scaling:*
+  - **Challenge:** any harmed sentient, locked sentient, Chartered Party, or affected community may challenge administrative delay, refusal of intake, disbursement error, inaccurate completion verification, or parity-funding shortfalls:
+    - **Usual route:** before the supervising [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) or the primary-stakes forum family; or
+    - **Technical disputes:** before a [Technical Forum Domain](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely technical.
+  - **Scaling:** a small adopter may use a federated office, which keeps its parity-funding floor.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control

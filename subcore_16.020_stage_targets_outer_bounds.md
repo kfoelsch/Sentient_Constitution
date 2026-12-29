@@ -153,11 +153,13 @@ Restricted-evidence matters under **CF-15.445 §4.3** (*Minimum urgency categori
 
 For such matters, systems must separately track:
 
-- time to secure authorized access;
-- time to create reviewable summaries where lawful;
-- time to resolve secrecy-related scope disputes, including the time the restricted information authority took to answer;
-- who asserted the restriction (party, holder, forum, or another authority);
-- whether delay from restricted-access process is materially impairing remedy or review.
+- *Access, summary, and dispute durations:*
+  - time to secure authorized access;
+  - time to create reviewable summaries where lawful; and
+  - time to resolve secrecy-related scope disputes, including the time the restricted information authority took to answer;
+- *Restriction source and impairment check:*
+  - who asserted the restriction (party, holder, forum, or another authority); and
+  - whether delay from restricted-access process is materially impairing remedy or review.
 
 <a id="5-statistical-process-control-in-forums"></a>
 ### 5. Statistical Process Control in Forums

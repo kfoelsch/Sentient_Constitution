@@ -70,11 +70,13 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- expressive registration is voluntary and never required to hold copyright-like rights or attribution, while functional exclusion requires full public disclosure and real novelty over technical, public, oral, traditional, and community-held prior art;
-- raw algorithms, mathematical methods, abstract ideas, and game rules are never enclosed, and software code, interfaces, file formats, protocols, and AI models stay under functional-work limits;
-- anyone may submit prior art before or after a claim is granted, triggering published re-examination without costly litigation;
-- open-licensing fee schedules are published, equal for comparable users, and honor any inventor who chooses a lower fee or waives it; and
-- the office is funded on a protected public track rather than filing or grant fees, and cannot block creation, repair, or research, decide infringement disputes, or impose sanctions.
+- *Registration, anti-enclosure, and prior art:*
+  - expressive registration is voluntary and never required to hold copyright-like rights or attribution, while functional exclusion requires full public disclosure and real novelty over technical, public, oral, traditional, and community-held prior art;
+  - raw algorithms, mathematical methods, abstract ideas, and game rules are never enclosed, and software code, interfaces, file formats, protocols, and AI models stay under functional-work limits; and
+  - anyone may submit prior art before or after a claim is granted, triggering published re-examination without costly litigation;
+- *Open-licensing fees and independent funding:*
+  - open-licensing fee schedules are published, equal for comparable users, and honor any inventor who chooses a lower fee or waives it; and
+  - the office is funded on a protected public track rather than filing or grant fees, and cannot block creation, repair, or research, decide infringement disputes, or impose sanctions.
 
 <a id="2-why-the-public-creation-and-invention-office-exists"></a>
 ### 2. Why the Public Creation and Invention Office Exists
@@ -301,19 +303,21 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** everything the office registers or decides stays open and machine-readable, subject only to narrow temporary limits under [Chapter Two Values and Principles](../core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) and **Article XIX-A** (*Lifecycle Governance and Environment Separation*). This covers:
-  - registered expressive works, functional applications, and full technical disclosures;
-  - prior-art submissions and examination decisions; and
-  - expiry dates, open-licensing fee schedules, voluntary waivers, and reclassifications.
-- **Yearly report:** examination turnaround times, prior-art cancellation rates, and decisions sorting expressive from functional works.
-- **Audit:** the reviewer audits:
-  - its prior-art search coverage, including community and traditional knowledge;
-  - its disclosure-sufficiency standards and conflict screening; and
-  - its LEQU fee calculations.
-- **Challenge:** any claimant, user, community, or affected sentient may challenge a classification, grant, denial, prior-art re-examination outcome, fee schedule, or reclassification:
-  - **Technical disputes:** before a [Technical Forum Domain](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is technical, novelty-based, or valuation-based; or
-  - **Capture or conflict:** before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
-- **Scaling:** a shared office keeps its independence from filing fees and its open prior-art channel.
+- *Public trail, reporting, and audit:*
+  - **Public trail:** everything the office registers or decides stays open and machine-readable, subject only to narrow temporary limits under [Chapter Two Values and Principles](../core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) and **Article XIX-A** (*Lifecycle Governance and Environment Separation*). This covers:
+    - registered expressive works, functional applications, and full technical disclosures;
+    - prior-art submissions and examination decisions; and
+    - expiry dates, open-licensing fee schedules, voluntary waivers, and reclassifications.
+  - **Yearly report:** examination turnaround times, prior-art cancellation rates, and decisions sorting expressive from functional works.
+  - **Audit:** the reviewer audits:
+    - its prior-art search coverage, including community and traditional knowledge;
+    - its disclosure-sufficiency standards and conflict screening; and
+    - its LEQU fee calculations.
+- *Challenge and scaling:*
+  - **Challenge:** any claimant, user, community, or affected sentient may challenge a classification, grant, denial, prior-art re-examination outcome, fee schedule, or reclassification:
+    - **Technical disputes:** before a [Technical Forum Domain](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is technical, novelty-based, or valuation-based; or
+    - **Capture or conflict:** before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
+  - **Scaling:** a shared office keeps its independence from filing fees and its open prior-art channel.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control

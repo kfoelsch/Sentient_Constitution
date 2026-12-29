@@ -233,43 +233,45 @@ Every Standing Record must state its challenge path and, once measured, its axis
 
 **Violation Standing Records** must also state:
 
-- the Question 2 violation measurement, including:
-  - **Basis and size:**
-    - the finding authority or record basis;
-    - LEQU impact;
-    - slot `s` where assigned (see [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling));
-  - **Process character and misconduct designation:**
-    - process / response character where applicable; and
-    - any [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) misconduct designation status;
-- where several actors share or divide responsibility for a violation, the verified reasons for any adverse standing recorded against one particular actor, including:
-  - **Role and duty:**
-    - causal role;
-    - duty;
-  - **Authority and control:**
-    - authority;
-    - control;
-  - **Foresight and benefit:**
-    - foreseeability;
-    - benefit;
-  - **Concealment and prevention:**
-    - concealment; or
-    - feasible prevention capacity;
-- where the violation finding involves a forum disclosure omission or intentional recusal-process failure (read [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) for measurement discipline):
-  - the verified basis for the omission or failure;
-  - the unmet disclosure or recusal duty;
-  - the actor's knowledge, recklessness, or intent where found; and
-  - whether the conduct materially affected:
-    - **The panel:**
-      - panel lawfulness;
-      - independence;
-      - recusal challenge;
-    - **Evidence and remedy:**
-      - evidence integrity;
-      - remedy timing;
-    - **Routing and contest:**
-      - backup routing; or
-      - practical contestability;
-- the violation measurement, as recorded here, that any later Subcore 10-F standing effect must be based on.
+- *Measurement and shared-responsibility attribution:*
+  - the Question 2 violation measurement, including:
+    - **Basis and size:**
+      - the finding authority or record basis;
+      - LEQU impact;
+      - slot `s` where assigned (see [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling));
+    - **Process character and misconduct designation:**
+      - process / response character where applicable; and
+      - any [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) misconduct designation status;
+  - where several actors share or divide responsibility for a violation, the verified reasons for any adverse standing recorded against one particular actor, including:
+    - **Role and duty:**
+      - causal role;
+      - duty;
+    - **Authority and control:**
+      - authority;
+      - control;
+    - **Foresight and benefit:**
+      - foreseeability;
+      - benefit;
+    - **Concealment and prevention:**
+      - concealment; or
+      - feasible prevention capacity;
+- *Forum-disclosure failures and integration basis:*
+  - where the violation finding involves a forum disclosure omission or intentional recusal-process failure (read [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) for measurement discipline):
+    - the verified basis for the omission or failure;
+    - the unmet disclosure or recusal duty;
+    - the actor's knowledge, recklessness, or intent where found; and
+    - whether the conduct materially affected:
+      - **The panel:**
+        - panel lawfulness;
+        - independence;
+        - recusal challenge;
+      - **Evidence and remedy:**
+        - evidence integrity;
+        - remedy timing;
+      - **Routing and contest:**
+        - backup routing; or
+        - practical contestability; and
+  - the violation measurement, as recorded here, that any later Subcore 10-F standing effect must be based on.
 
 <a id="5-unnamed-seats-in-a-system-charter-or-institutional-charter"></a>
 ### 5. Unnamed Seats in a System Charter or Institutional Charter
