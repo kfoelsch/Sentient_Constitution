@@ -322,8 +322,8 @@ The elections and draws follow [§6.1 Pool and Draw](#61-pool-and-draw) and [§6
 | Tier | How members are chosen | Regular assembly term | Renewal |
 | --- | --- | --- | --- |
 | Local assembly | Elected by the local authorizing community | 2 years; half the seats elected each year | Re-election allowed |
-| Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime |
-| National assembly | Drawn by lot from eligible local members, with priority for those who have served regionally | 5 years; a fifth of the seats drawn each year | One national term in a lifetime |
+| Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime, subject to the short-service rule in [§6.3.1 Choosing Members](#631-choosing-members) |
+| National assembly | Drawn by lot from eligible local members, with priority for those who have served regionally | 5 years; a fifth of the seats drawn each year | One national term in a lifetime, subject to the short-service rule in [§6.3.1 Choosing Members](#631-choosing-members) |
 
 The polity publishes any changes it makes within these rules and its reasons for each change.
 
@@ -338,7 +338,9 @@ The first annual draw fills every seat in each new assembly at the regional or n
 
 At each subsequent annual draw, the seats of the group whose terms expire are filled for a full assembly term. This keeps annual turnover as close as possible to one third of each regional assembly and one fifth of the national assembly.
 
-A sentient may serve at most one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
+**Lifetime limit.** A sentient may serve one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
+
+**Short service.** A member who serves less than half the regular assembly term for that tier in a staggered initial term or while filling a vacancy does not use up that tier's lifetime term. Service of exactly half a regular term or more counts. All other eligibility rules still apply.
 
 - **Local elections and eligibility:**
   - **Local elections:** Local members are elected by ranked voting in multi-member districts, so that voters choose among several candidates and dispersed minorities are not left without seats. The adopter publishes its count rules.
