@@ -1138,6 +1138,26 @@
       "run": "auto",
       "writes": false
     },
+    "family-map-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "plain-terms-edition-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "reader-accessibility-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "boundary-chunks-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
