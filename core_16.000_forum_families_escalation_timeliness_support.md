@@ -564,6 +564,7 @@ This subsection sets out the [Interim Hold](z_subcore_definitions/accountability
   - protected reporting; or
   - dissent that does not itself call for harm or discriminatory treatment of others.
 - **Issuer:** The forum with jurisdiction under this chapter issues the hold. The subject's own institution, appointing authority, family, or control line may not issue it, and an institution never holds its own member out on its own view. An institution that holds the facts refers them to the forum. Where the only forum is the subject's own, the cross-forum anti-self-judging rule in [Chapter Fifteen section 6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and backup routing apply.
+  - **Worker unions:** The same rule covers a [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) and its members, as [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) states.
 - **Record:** Each hold states, in operative form:
   - the named sentient;
   - the named role, authority, gated pathway, or matter, and nothing wider;
