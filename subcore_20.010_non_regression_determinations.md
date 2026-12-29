@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 20-A is the constitutional owner of **how a non-regression determination is made**: how a change that helps one class and costs another is judged, who decides whether a change fails Substantive Test 1, when replacing a mechanism or correcting a protection is not a weakening, the protective steps available while a change is in doubt, and the work [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) leaves to other chapters.
+Subcore 20-A is the constitutional owner of **how a non-regression determination is made**. It explains how a change that helps one class and costs another is judged, who decides whether a change fails Substantive Test 1, and when replacing a mechanism or correcting a protection is not a weakening. It also covers the protective steps available while a change is in doubt, and the work [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) leaves to other chapters.
 
 ---
 

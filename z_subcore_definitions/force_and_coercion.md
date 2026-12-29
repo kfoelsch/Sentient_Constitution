@@ -554,7 +554,7 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: **Exceptional Powers Oversight** is the one set of rules that every public body able to use force, hold sentients, or work in secret must live under: a civilian in command, an assembly panel that sees everything, approval before intrusive steps, review by an office the public body does not control, records that cannot be erased, secrets that run out, safe reporting, and a remedy for those harmed. An organized body that holds such powers is an **exceptional-powers body**, whatever it is called.*
+*In plain terms: **Exceptional Powers Oversight** is the one set of rules that every public body able to use force, hold sentients, or work in secret must live under. It requires a civilian in command, an assembly panel that sees everything, approval before intrusive steps, and review by an office the public body does not control. It also requires records that cannot be erased, secrets that run out, safe reporting, and a remedy for those harmed. An organized body that holds such powers is an **exceptional-powers body**, whatever it is called.*
 
 - **What it is**
   - **In scope:**

@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 11-A is the constitutional owner of the **detail of contribution consequences**: the currentness formula and what the integration record shows for each weight, and the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, what the clearance record must say, and how a practice license or practice clearance under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is earned and used.
+Subcore 11-A is the constitutional owner of the **detail of contribution consequences**. It covers the currentness formula and what the integration record shows for each weight. It also sets the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, what the clearance record must say, and how a practice license or practice clearance under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is earned and used.
 
 ---
 

@@ -1132,7 +1132,7 @@ Selection-funding integrity controls
     - time from gift to public register entry, aggregation of related donors, and protected-identity requests and their verification; and
     - audit, clawback, and disqualification outcomes, and the outcome review, including any shift of funding into channels the rules do not cover.
 
-    **Primary assessment:** Evaluation must verify the share of selection funds by source type and from the largest donors, the donor cap and third-party limit against their defaults with published reasons for any departure, time from gift to public register entry, aggregation of related donors, protected-identity requests and their verification, audit, clawback, and disqualification outcomes, and the outcome review, including any shift of funding into channels the rules do not cover.
+    **Primary assessment:** Evaluation must verify the share of selection funds by source type and from the largest donors, plus the donor cap and third-party limit against their defaults with published reasons for any departure. It must also check the time from gift to public register entry, aggregation of related donors, and protected-identity requests and their verification. Finally, it must verify audit, clawback, and disqualification outcomes, along with the outcome review, including any shift of funding into channels the rules do not cover.
 <a id="selection-funding-integrity-controls-c"></a>
 - **What must hold**
   - **Primary failure:** Treat selection funding as controlled when:

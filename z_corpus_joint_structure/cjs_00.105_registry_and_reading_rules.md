@@ -380,7 +380,7 @@ Owners:
 | **Challenge extension** | window | Extends the resolution window while a classification challenge is pending | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*) |
 | **Good-faith extension** | window | One extension of the resolution window on a showing of good-faith progress and no continuing harm | Subcore 12-C §5 (*Notice, Response, and Resolution*) |
 
-Both windows take the Tier that matches the Chartered Party's class: Class A, B, C, or L takes Tier A, B, C, or L, and a class in question counts at the Tier of the more critical of the class the Chartered Party holds on its System Classification Record and any class shown on a prima facie basis, until it is settled, or at Tier C where it holds none or holds Class P. Class P takes Tier P where [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution) applies to it.
+Both windows take the Tier that matches the Chartered Party's class: Class A, B, C, or L takes Tier A, B, C, or L. Until a class in question is settled, it counts at the Tier of the more critical of the class the Chartered Party holds on its System Classification Record and any class shown on a prima facie basis. Where it holds no class or holds Class P, it counts at Tier C, except that Class P takes Tier P where [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution) applies to it.
 
 The two extensions are different rules in different owners. Neither stands in for the other.
 
