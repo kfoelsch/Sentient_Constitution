@@ -397,16 +397,16 @@ For each draw from an elected pool, the published rules under [§5.1 Selection](
 
 For each open seat, draw an area first, then a member from that area. Population determines the chance of drawing each area. Actual seat shares may vary.
 
-**Double-blind selection.** The same coding and picking groups drawn for [§9.3.3 The Selection Draw](#933-the-selection-draw) conduct both steps. The coding group assigns codes to entry numbers within each anonymously labeled area and priority group. The picking group draws the population-weighted area by label and then a member’s code from that area.
+**Double-blind selection.** The same coding and picking groups drawn for [§9.3.3 The Selection Draw](#933-the-selection-draw) produce the two results. The coding group assigns codes to entry numbers. The picking group draws the codes in random order and records a separate sequence of random numbers. Neither group receives the geographic or priority assignments.
 
-Neither group is told which areas the labels represent or whose entry numbers are in the draw. Each group works without seeing the other’s result until both results are sealed and opened together under [§9.4 Keeping the Two Groups Apart](#94-keeping-the-two-groups-apart).
+Only after the Public Archives Office holds both sealed results and opens them together with the sealed area and eligibility assignments does the Electoral Office apply the population weights and identify the selected members in public.
 
 - **Regional assembly:** Draw a locality within the region, then an eligible elected local member from that locality.
 - **National assembly:** Draw a region within the polity, then an eligible elected local member from that region. Apply the priority for prior regional service within the selected region.
 - **For each seat:** Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies). Each area's chance equals its population divided by the combined population of all areas with eligible members remaining. An area can be drawn again with its full population weight until it runs out of eligible members.
 - **Within the area:** Apply the priorities and shortfall rules in [§7.3.1 Choosing Members](#731-choosing-members). Give each member in the applicable pool an equal chance. Remove each selected member from the draw.
 
-**Rounding to 100 chances.** For each seat, the picking group uses 100 equally likely area tokens. Each area receives a number of tokens equal to its percentage of the combined population of eligible areas, rounded up or down under [§9.3.3 The Selection Draw](#933-the-selection-draw). The allocations always total 100. Randomized rounding preserves each area’s exact chance on average, even when it is below 1%. The 100 tokens limit neither the number of areas nor the number of candidates.
+**Rounding to 100 chances.** For each seat, the Electoral Office allocates 100 equally likely numbers using the sealed sequence after opening. Each area's allocation equals its percentage of the combined population of eligible areas, rounded up or down under [§9.3.3 The Selection Draw](#933-the-selection-draw). The allocations always total 100. Randomized rounding preserves each area’s exact chance on average, even when it is below 1%. The 100 tokens limit neither the number of areas nor the number of candidates.
 
 <a id="713-assembly-size-and-geographic-representation"></a>
 
@@ -448,7 +448,7 @@ For this section, a **bloc** is a group of candidates or serving members who act
 The Electoral Office runs every draw from an elected pool as a three-round blind draw under [§9 Public Draws](#9-public-draws).
 
 - **Before the draw:** Publish the method, the numbered list of entrants, the population counts, how they determine each area's chances or seat share, and any further strata and the reasons for them.
-- **After the draw:** Publish the codes and recordings so anyone can confirm the result.
+- **After the draw:** Publish the codes and recordings so anyone can confirm the result. For regional and national assemblies, disclose the assignments and calculations only after opening under [§9.3.3 The Selection Draw](#933-the-selection-draw).
 
 <a id="72-accountability-and-representation"></a>
 
@@ -725,28 +725,37 @@ The **randomizer draw** picks the crew for the selection draw, just before that 
 The **selection draw** fills the seat:
 
 - **Straight after:** it begins as soon as the randomizer draw has named its crew;
-- **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat, using the area rule below for regional and national assemblies;
-- **Strata:** where the draw is stratified, each stratum has its own set of codes; and
+- **The two sides:** the coding group gives each candidate's entry number a code. The picking group draws one code for each open seat except in the regional and national assembly draws described below;
+- **Strata:** each stratum has its own set of codes except in those assembly draws, which use one set across all areas and priority groups; and
 - **Last of the sitting:** where a sitting has more than one selection draw, only the last one picks the crew for the next sitting.
 
-**Regional and national assembly seats**
+**Regional and national assemblies before the draw**
 
-The picking group applies [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws) within the selection draw. The two groups use matching sets of codes for each area and priority group. The sets carry anonymous labels until both results are opened.
+The Electoral Office publishes the population counts by place, the weighting and rounding rules, the order for processing seats, and the exact procedure for reading the random numbers. It fixes these inputs before either group starts.
 
-**Assigning the 100 area tokens**
+- **Sealed assignments:** The institution certifying the pool assigns anonymous labels to areas. It records the label order, the area behind each label, and each private entry number's area, priority group, and any further stratum. The Public Archives Office independently seals this list and records receipt before the draw. No assignment may then change.
+- **One pool:** Give the coding group a single shuffled list of entry numbers. Neither numbers nor ordering may encode geography or priority. Neither group receives names, area labels, counts by label, weights, or candidate breakdowns. Public census figures remain available without the sealed links.
 
-The picking group uses one set of equally likely tokens numbered 00 through 99. These tokens generate numbers only. Restore the full set and mix it after each number drawn. The rule against returning a candidate code still applies.
+**What the groups seal**
 
-- **Population totals:** For each open seat, list the anonymous area labels in their published order. Omit areas with no eligible members left. Let *T* be the total resident population of the remaining areas.
-- **Random offset:** Draw a fresh whole number uniformly from 0 through *T* − 1. To do this, draw enough two-digit tokens in sequence to cover that range, using the fewest possible draws. Read the digits together, keeping leading zeros. If the number is at least *T*, discard that sequence and repeat.
-- **Cumulative counts:** Start at zero. For each label in order, let *C* be the population up to and including that label. Multiply *C* by 100, add the same random offset, divide by *T*, and round down. The result is the number of tokens assigned so far.
-- **Allocation:** Assign each area the increase in the cumulative count, using consecutive token numbers starting at 00. The last cumulative count is always 100. An area assigned zero tokens remains eligible for the next seat.
+- **Coding group:** Assign one distinct code at random to each entry number. Seal the complete pairing of numbers and codes.
+- **Picking group:** Draw the entire matching set of codes in random order without replacement. Separately, record a sequence of numbers drawn from 100 equally likely tokens numbered 00 through 99. Restore all 100 number tokens and mix them after each pick. Seal the code order and number sequence together.
+- **Joint opening:** The Public Archives Office opens both results and the sealed assignments together in public under [§9.4 Keeping the Two Groups Apart](#94-keeping-the-two-groups-apart). No one may apply weights to the results, match codes to areas, or determine winners before this opening.
 
-**Choosing and verifying the result**
+**Applying the population weights after opening**
 
-- **Area:** Make a separate, independent draw from the full set of 100 tokens. The area assigned the drawn number wins this step.
-- **Member:** Draw one unused candidate code from that area's highest remaining priority group. Repeat the entire allocation and selection procedure for each remaining seat.
-- **Verification:** Publish the counts by label before the draw. When the results open, publish the areas behind the labels, all number sequences including discarded ones, each allocation, and the tokens drawn alongside the codes under [§9.9 What Is Published](#99-what-is-published).
+The Electoral Office follows [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws) in public. For each seat in the published order, use the following steps. Read the number sequence strictly in order, continuing where the previous seat left off.
+
+1. **Population totals:** In the sealed label order, omit areas with no eligible members left. Let *T* be the total resident population of the remaining areas.
+2. **Random offset:** Read the fewest consecutive two-digit numbers needed to cover 0 through *T* − 1. Join the digits, keeping leading zeros. If the result is at least *T*, record the rejection and repeat with the next numbers. Use the first accepted result as the offset for this seat.
+3. **Allocation:** Start at zero. For each area, let *C* be the population through that area in label order. Round (100 × *C* + offset) / *T* down to a whole number. The increase over the previous total gives that area its count of consecutive numbers, starting at 00 and ending collectively at 99.
+4. **Area:** Read the next two-digit number. Select the area whose range contains it. An area allocated zero numbers remains eligible for the next seat.
+
+**Selecting the member and checking the draw**
+
+- **Member:** In the sealed code order, take the first unselected eligible candidate in the selected area's highest applicable priority group and stratum. Skip other codes without removing them. Remove only the selected member and repeat for the next seat.
+- **Reserve numbers:** Publish the batch size before the draw. Keep the same picking group isolated from the opening and the calculation until enough numbers are available. If the sequence runs out, the group seals another batch of that size. The Public Archives Office opens it in public. Append it in order and resume at the first missing number without repeating any selection.
+- **Public verification:** Publish the opened assignments by entry number, the full code order and number sequence, and each calculation, rejection, allocation, and selection under [§9.9 What Is Published](#99-what-is-published). Anyone must be able to reproduce the result without access to the names of unselected candidates.
 
 <a id="94-keeping-the-two-groups-apart"></a>
 #### 9.4 Keeping the Two Groups Apart
