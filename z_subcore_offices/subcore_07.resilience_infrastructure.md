@@ -40,9 +40,9 @@ Public Infrastructure Office is the constitutional owner of the **public asset-c
   - [Public Tax Office §8 Pause in an Emergency or Recession](subcore_07.finance_tax.md#8-pause-in-an-emergency-or-recession) preserves fiscal headroom for downturns.
 - **What stays elsewhere:**
   - deciding strategic infrastructure priorities, approving the ranked project pipeline, and enacting the baseline funding formula belong to assemblies at the lowest capable tier under [Chapter Seventeen §4 Dividing Work Between Tiers](../core_17.000_assemblies.md#4-dividing-work-between-tiers);
-  - [Public Policy Office — Predicting What a Policy Will Do](subcore_07.planning_policy.md#public-policy-office): evaluating the material effects of major project proposals belongs to the Public Policy Office;
+  - [Public Policy Office](subcore_07.planning_policy.md#public-policy-office): evaluating the material effects of major project proposals belongs to the Public Policy Office;
   - [Public Information Office](subcore_07.records_information.md#public-information-office): publishing official labor, output, and median-income statistics belongs to the Public Information Office; and
-  - verifying economic triggers, debt headroom, and accounts belongs to the Public Audit Office ([Public Audit Office](subcore_07.oversight_audit.md#public-audit-office)) and the Public Tax Office ([Public Tax Office](subcore_07.finance_tax.md#public-tax-office)).
+  - verifying economic triggers, debt headroom, and accounts belongs to the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) and the [Public Tax Office](subcore_07.finance_tax.md#public-tax-office).
 
 **Subcore scope:** The office:
 
@@ -141,7 +141,7 @@ The Public Infrastructure Office is an Independent Body and meets [Chapter Seven
 The office prepares projects continuously across all phases of the economic cycle:
 
 - **Public asset-condition register:** the office maintains an open register of public physical infrastructure (transport, water, energy grids, flood protection, communications conduits, and civic facilities), grading each asset's physical condition, remaining service life, safety risk, and deferred-maintenance backlog.
-- **Shovel-ready project shelf:** working from the ranked project pipelines enacted by assemblies under §6 (*Assembly Priorities and Anti-Capture Procurement*), the office completes engineering design, environmental and accessibility checks, land or right-of-way clearance, and [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) impact evaluations in advance so that projects sit ready for immediate release.
+- **Shovel-ready project shelf:** working from the ranked project pipelines enacted by assemblies under §6 (*Assembly Priorities and Anti-Capture Procurement*), the office completes engineering design, environmental and accessibility checks, land or right-of-way clearance, and the [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) impact evaluations in advance so that projects sit ready for immediate release.
 - **Shelf depth and currency:** the office keeps a published minimum shelf depth scaled to expected downturn capacity and refreshes permits and cost estimates regularly so shelf projects do not go stale before release.
 
 <a id="5-countercyclical-spending-throttle-and-reserve"></a>
@@ -240,10 +240,10 @@ The office works with other institutions as follows.
 
 For economic data, audit verification, fiscal headroom, and project evaluation, the office coordinates with:
 
-- **The Public Information Office:** [Public Information Office](subcore_07.records_information.md#public-information-office) publishes the official labor, output, and median-income figures that drive the countercyclical throttle.
-- **The Public Audit Office:** [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies the throttle triggers, reserve balances, unit-cost benchmarks, and post-completion project audits.
-- **The Public Tax Office:** [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) coordinates reserve accounts, debt-ceiling compliance, and recession-pause borrowing headroom.
-- **The Public Policy Office and Public Stewardship Office:** [Public Policy Office — Predicting What a Policy Will Do](subcore_07.planning_policy.md#public-policy-office) evaluates material shelf projects before approval, and the office's asset-condition register feeds the long-term productive-capacity outlook of [Public Stewardship Office — Looking Ahead for Those Not yet Here](subcore_07.planning_stewardship.md#public-stewardship-office).
+- **The Public Information Office:** the [Public Information Office](subcore_07.records_information.md#public-information-office) publishes the official labor, output, and median-income figures that drive the countercyclical throttle.
+- **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies the throttle triggers, reserve balances, unit-cost benchmarks, and post-completion project audits.
+- **The Public Tax Office:** the [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) coordinates reserve accounts, debt-ceiling compliance, and recession-pause borrowing headroom.
+- **The Public Policy Office and Public Stewardship Office:** the [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) evaluates material shelf projects before approval, and the office's asset-condition register feeds the long-term productive-capacity outlook of the [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office).
 
 <a id="72-contracting-housing-and-standards"></a>
 
@@ -253,8 +253,8 @@ For procurement, residential viability, supply needs, and engineering benchmarks
 
 - **The Public Contracting Office:** material construction and engineering contracts are competed, scored, and tracked through [Public Contracting Office](subcore_07.finance_contracting.md#public-contracting-office). Repeated and urgent work may use [Public Contracting Office §4.1 Standing Contracts](subcore_07.finance_contracting.md#41-standing-contracts).
 - **The Public Housing Office:** the office plans water, power, and transport works with the housing needs that [Public Housing Office](subcore_07.living_housing.md#public-housing-office) publishes in view. It plans no new works for homes where a ruling under [Public Housing Office §7.2 Ruling on Long-Term Viability](subcore_07.living_housing.md#72-ruling-on-long-term-viability) finds the place not viable.
-- **The Public Essentials Supply Office:** [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) shows which places lack water, power, or connection, and the office brings those needs to the assemblies that rank its pipeline.
-- **The Public Standards Office:** shelf project designs are verified against open civil-engineering standards and reference designs maintained by [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
+- **The Public Essentials Supply Office:** the [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) shows which places lack water, power, or connection, and the office brings those needs to the assemblies that rank its pipeline.
+- **The Public Standards Office:** shelf project designs are verified against open civil-engineering standards and reference designs maintained by the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge

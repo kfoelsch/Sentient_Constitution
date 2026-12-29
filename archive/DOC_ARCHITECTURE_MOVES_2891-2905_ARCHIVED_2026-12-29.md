@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2904
+# Archived doc_architecture move history: moves 2891–2905
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -39,3 +39,5 @@ It also completes move 2896. Chapter Seven §5.2.2 now says that the change to o
 Chapter Nineteen §3.1.2 gains *One set of rules*: every draw that fills a public seat is held under Subcore 19-D §8, and no other text may set a different method. Chapter Nineteen §3.1.2, Subcore 19-D §5, and CJS-3.110 now say that implementation text carries out or checks the sortition safeguards and may not change them.
 
 **Two thousand nine hundred and fourth move (Unpack 60 packed cross-reference sentences in 21 unsigned files — REF-DENSITY-01 Batch 4, antigravity, asked in session, 2026-12-28; layout only).** Unpacked 60 `REF-DENSITY-01` packed cross-reference sentences into concise bulleted lists (≤2 references per bullet) across 21 unsigned files (`z_subcore_definitions/system_certification.md`, `labor_and_economic_floor.md`, `sentience_and_personhood.md`, `subcore_08.050`, `subcore_09.020`, `subcore_09.040`, `subcore_10.040`, `subcore_12.030`, `corpus_joint_structure.md`, `z_corpus_forum/cf_15.415`, `z_corpus_institutions/ci_00.205`, `ci_04.205`, `ci_04.225`, `ci_04.240`, `ci_04.250`, `ci_04.270`, `ci_06.205`, `z_corpus_joint_structure/cjs_03.105`, `cjs_06.105`, `cjs_14.105`, and `z_corpus_systems/cs_00.310`), preserving every duty, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/reference_density.json` by 60 entries (198 → 138, leaving only 61 unsigned across 47 files) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 195/195.
+
+**Two thousand nine hundred and fifth move (Moving costs cover the move home, custodian, asked in the project thread, 2026-12-28; wider duty).** Subcore 19-D §7.3 *Moving costs paid* now also covers moving a member and their household back when their service ends, by the same published schedule.

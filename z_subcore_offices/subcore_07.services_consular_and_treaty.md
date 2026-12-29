@@ -40,7 +40,7 @@ Public Consular and Treaty Office is the constitutional owner of **neutral consu
   - [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](../core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) requires documenting and mitigating conflicts with external legal orders.
 - **What stays elsewhere:**
   - foreign-policy direction, alliances, diplomatic recognition, and treaty negotiation belong to the national executive, answerable to the national assembly under [Chapter Seventeen §11.1 Conduct of Foreign Policy and Diplomatic Service](../core_17.000_assemblies.md#111-conduct-of-foreign-policy-and-diplomatic-service);
-  - [Public Policy Office — Predicting What a Policy Will Do](subcore_07.planning_policy.md#public-policy-office): pre-ratification impact evaluation belongs to the Public Policy Office;
+  - [Public Policy Office](subcore_07.planning_policy.md#public-policy-office): pre-ratification impact evaluation belongs to the Public Policy Office;
   - disputes over rights, standing, or treaty validity belong to the forums under [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen Forum Families, Escalation, and Timeliness](../core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support); and
   - [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office): foreign-influence contact records belong to the Public Disclosure Office.
 
@@ -164,7 +164,7 @@ The office administers neutral consular services and travel or identity credenti
 
 The office maintains the public **Treaty and External-Obligations Register** as an Essential Record:
 
-- **Complete public record:** every negotiated treaty or binding international agreement submitted for ratification, every ratified text, every reservation, amendment, renewal, or withdrawal, and every linked Public Policy Office ([Public Policy Office](subcore_07.planning_policy.md#public-policy-office)) evaluation and assembly ratification vote is published in one searchable register.
+- **Complete public record:** every negotiated treaty or binding international agreement submitted for ratification, every ratified text, every reservation, amendment, renewal, or withdrawal, and every linked [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) evaluation and assembly ratification vote is published in one searchable register.
 - **Operational annexes reviewed:** where the national executive withholds a narrow, time-limited operational annex under [Chapter Seventeen §11.2 Treaties and International Agreements](../core_17.000_assemblies.md#112-treaties-and-international-agreements), the office receives the full annex, publishes that an annex exists together with its category, expiry date, and legal basis, and verifies that it contains no hidden Rights-Floor waiver or undisclosed binding commitment.
 - **Unregistered agreements do not bind:** an executive agreement or side letter omitted from the register has no domestic legal force under this Constitution, and the office publishes any omitted agreement brought to its notice and refers the omission to an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 - **External-law conflict log:** the register publishes each documented conflict between an external legal order or treaty obligation and this Constitution under [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](../core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation), together with the adopter's mitigation measures and harmonization steps, redacting personal data where exposure risk requires it.
@@ -207,9 +207,9 @@ The office supports transparency across borders without setting political policy
 The office works with other institutions as follows:
 
 - **National executive and diplomatic service:** coordinates on physical security, host-state diplomatic accreditation, and logistics for consular staff abroad, while keeping credential decisions, case files, and treaty registration independent.
-- **The Public Policy Office:** links every pre-ratification evaluation and post-adoption review of a treaty by [Public Policy Office — Predicting What a Policy Will Do](subcore_07.planning_policy.md#public-policy-office) directly to the treaty's entry in the register.
-- **The Public Disclosure Office:** cross-links treaty entries with foreign-influence contact records maintained by [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office).
-- **The Public Audit Office:** [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies the office's consular service-level figures, register completeness, and operational-annex review counts.
+- **The Public Policy Office:** links every pre-ratification evaluation and post-adoption review of a treaty by the [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) directly to the treaty's entry in the register.
+- **The Public Disclosure Office:** cross-links treaty entries with foreign-influence contact records maintained by the [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office).
+- **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies the office's consular service-level figures, register completeness, and operational-annex review counts.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge

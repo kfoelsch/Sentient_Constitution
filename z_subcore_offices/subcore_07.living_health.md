@@ -627,13 +627,13 @@ The office works with other institutions under the two subsections below.
 The office draws on these institutions:
 
 - **For data and evidence:**
-  - **Safety data:** [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office) shares adverse-event and incident data;
-  - **Exposures:** [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office) shares data on environmental exposures; and
-  - **Evidence:** [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office) rates the evidence behind its guidance and its medicines list; and
+  - **Safety data:** the [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office) shares adverse-event and incident data;
+  - **Exposures:** the [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office) shares data on environmental exposures; and
+  - **Evidence:** the [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office) rates the evidence behind its guidance and its medicines list; and
 - **For standards and supply:**
-  - **Standards:** [Public Standards Office](subcore_07.technical_standards.md#public-standards-office) sets the standards for medicines, vaccines, and medical products;
-  - **Buying:** [Public Contracting Office](subcore_07.finance_contracting.md#public-contracting-office) runs its purchases; and
-  - **Licenses:** [Public Creation and Invention Office](subcore_07.records_creation_and_invention.md#public-creation-and-invention-office) makes functional-work exclusions on medicines available at published fees.
+  - **Standards:** the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office) sets the standards for medicines, vaccines, and medical products;
+  - **Buying:** the [Public Contracting Office](subcore_07.finance_contracting.md#public-contracting-office) runs its purchases; and
+  - **Licenses:** the [Public Creation and Invention Office](subcore_07.records_creation_and_invention.md#public-creation-and-invention-office) makes functional-work exclusions on medicines available at published fees.
 
 <a id="102-who-it-supplies"></a>
 #### 10.2 Who It Supplies
@@ -641,12 +641,12 @@ The office draws on these institutions:
 It supplies and shares with these:
 
 - **For figures and risk:**
-  - **Statistics:** [Public Information Office](subcore_07.records_information.md#public-information-office) publishes health statistics from the office's data.
-  - **Risk:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office) takes its warnings into the Public Risk Register.
+  - **Statistics:** the [Public Information Office](subcore_07.records_information.md#public-information-office) publishes health statistics from the office's data.
+  - **Risk:** the [Public Risk Office](subcore_07.technical_risk.md#public-risk-office) takes its warnings into the Public Risk Register.
 - **For learning and homes:**
-  - **Learning:** [Public Education Office](subcore_07.living_education.md#public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §9 (*Mental Health Education*).
-  - **Healthy homes:** [Public Housing Office](subcore_07.living_housing.md#public-housing-office) takes its warnings of illness linked to homes, and its advice on when a home hazard needs action. That office arranges the treatment, and the cost is divided under [Public Housing Office §6.4 Who Pays](subcore_07.living_housing.md#64-who-pays).
-- **Treatment places:** [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) takes its figures on illness and unmet need, and makes sure there are enough clinics, beds, and staff. This office neither funds nor runs them.
+  - **Learning:** the [Public Education Office](subcore_07.living_education.md#public-education-office) may carry its health guidance into learning frameworks, and builds the mental-health learning framework with it under §9 (*Mental Health Education*).
+  - **Healthy homes:** the [Public Housing Office](subcore_07.living_housing.md#public-housing-office) takes its warnings of illness linked to homes, and its advice on when a home hazard needs action. That office arranges the treatment, and the cost is divided under [Public Housing Office §6.4 Who Pays](subcore_07.living_housing.md#64-who-pays).
+- **Treatment places:** the [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) takes its figures on illness and unmet need, and makes sure there are enough clinics, beds, and staff. This office neither funds nor runs them.
 - **Other adopters:** adopters may share one office under [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies), and offices may pool purchasing and share warnings.
 
 <a id="11-records-audit-and-challenge"></a>

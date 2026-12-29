@@ -41,9 +41,9 @@ Public Risk Office is the constitutional owner of the **Public Risk Register**, 
 - [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) states how every actor engages risk. Each actor still assesses its own risks, as [Subcore 9-E §3.4 Risks of New Material Authority](../subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority) and its own governing text require. This office watches from outside and does not take over that duty.
 - [Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep the shared standards for measuring risk and decide technical questions. The office applies those standards and refers questions to those forums. It does not set standards or decide.
 - Other offices work beside it, as [§7 Working with the Other Offices](#7-working-with-the-other-offices) sets out:
-  - the Public Information Office ([Public Information Office](subcore_07.records_information.md#public-information-office)) produces official statistics and measures constitutional results;
-  - the Public Stewardship Office ([Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office)) keeps the Long-Term Risk Register;
-  - the Public Policy Office ([Public Policy Office](subcore_07.planning_policy.md#public-policy-office)) evaluates proposals; and
+  - the [Public Information Office](subcore_07.records_information.md#public-information-office) produces official statistics and measures constitutional results;
+  - the [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) keeps the Long-Term Risk Register;
+  - the [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) evaluates proposals; and
   - the Public Safety, Research Evaluation, Standards, Root-Cause Evaluation, and Public Health offices exchange safety data, research ratings, standards gaps, root causes, and health warnings.
 
 **Subcore scope:** The office:
@@ -173,7 +173,7 @@ The office informs and refers; it holds no coercive or adjudicative power, and i
   - **Accuracy:** members and staff may be rewarded for the accuracy of the forecasts they sign, scored by a proper scoring rule — where stating one's honest probability always scores best — against the outcome data of [§7 Working with the Other Offices](#7-working-with-the-other-offices). Correctly finding a risk small earns credit, and a missed risk counts against.
   - **Deferred:** rewards are paid as forecasts resolve, including after the term ends. The Public Compensation Office scores them and holds them until then, under [Public Compensation Office §6 Deferred Rewards](subcore_07.finance_compensation.md#6-deferred-rewards).
   - **Never volume:** no one is paid or ranked by the number of warnings, referrals, or restrictions that follow from the office's work, or by whether a finding is welcome, and a low score is never a cause for removal.
-  - **Checked:** the Public Audit Office ([Public Audit Office](subcore_07.oversight_audit.md#public-audit-office)) verifies the scoring method and the scores.
+  - **Checked:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies the scoring method and the scores.
 
 <a id="4-watching-and-assessing-risk"></a>
 ### 4. Watching and Assessing Risk
@@ -306,7 +306,7 @@ The office publishes an annual environmental stress report, limit and permit-mar
 
 The office coordinates with the Public Ecology Office and long-term risk tracking without setting or adjudicating limits:
 
-- **The Public Ecology Office:** [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office) measures the condition of ecosystems on the ground. This office uses those measurements, adds up the stress from all sources, and judges the risk. Neither directs the other
+- **The Public Ecology Office:** the [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office) measures the condition of ecosystems on the ground. This office uses those measurements, adds up the stress from all sources, and judges the risk. Neither directs the other
 - **Slow dangers stay in view:** the office keeps monitoring stress that builds slowly, even where the worst harm would arrive after the first outlook horizon, and links its entries to the Long-Term Risk Register
 - **No power to set limits:** assemblies set the limits, and forums decide whether one was broken
 
@@ -462,7 +462,7 @@ These three offices supply outcome data, long-horizon coordination, and safety r
   - **Environmental stress:** this office monitors it at every horizon, under [§4.5 Environmental Stress](#45-environmental-stress); and
   - **Shared risks:** where a risk is in both registers, each entry links the other, and each office keeps its own findings. A risk that moves from one horizon to the other is passed on with its history.
 - **The Public Safety Office:**
-  - **Different work:** [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office) records what happened, and this office judges what may happen.
+  - **Different work:** the [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office) records what happened, and this office judges what may happen.
   - **Safety data:** this office uses that office's safety data, in totals unless that office's rules allow more, for its findings and for practice-license and clearance reviews, and may score its past warnings against that office's outcome data.
 - **The Public Inspection Office:** the two offices prepare the yearly safety-inspection program and its random sample together under [Public Inspection Office §4 Choosing What to Inspect](subcore_07.oversight_inspection.md#4-choosing-what-to-inspect). This office supplies its view of where risk is highest, uses the results to correct its ratings, and directs no inspection.
 
@@ -472,7 +472,7 @@ These four offices exchange proposal inputs, scientific evaluations, health warn
 
 - **The Public Policy Office:** where a proposal bears on a risk in the register — or where the Public Policy Office, an assembly, or a governing authority requests a risk analysis — this office provides an open, independent risk finding for that evaluation ([Public Policy Office](subcore_07.planning_policy.md#public-policy-office)). It does not replace the Public Policy Office's overall evaluation of the proposal.
 - **The Public Research Evaluation Office:** this office may ask [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office) for priority evaluations of scientific claims material to its findings, and may use that office's published ratings and registry, as [Public Research Evaluation Office §7 Working with the Other Offices](subcore_07.technical_research_evaluation.md#7-working-with-the-other-offices) provides. It does not direct that office's methods or findings.
-- **The Public Health Office:** [Public Health Office](subcore_07.living_health.md#public-health-office) notifies this office when it publishes public-health warnings so this office can record cross-domain health risks in the Public Risk Register without duplicating health-specific alerts.
+- **The Public Health Office:** the [Public Health Office](subcore_07.living_health.md#public-health-office) notifies this office when it publishes public-health warnings so this office can record cross-domain health risks in the Public Risk Register without duplicating health-specific alerts.
 - **The Public Housing Office:** this office supplies its forecasts of flood, wildfire, and similar dangers for rulings under [Public Housing Office §7.2 Ruling on Long-Term Viability](subcore_07.living_housing.md#72-ruling-on-long-term-viability). It does not make the ruling.
 
 #### 7.3 Standards, Root-Cause, Audit, and Compensation Offices
@@ -481,8 +481,8 @@ These four offices handle standards gaps, recurring root causes, audit verificat
 
 - **The Public Standards Office:** where a risk assessment surfaces a missing or outdated technical standard, this office notifies [Public Standards Office](subcore_07.technical_standards.md#public-standards-office). That office sets baseline standards while this office issues cross-domain risk warnings and practice-license risk findings.
 - **The Public Root-Cause Evaluation Office:** [Public Root-Cause Evaluation Office](subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office) sends this office root causes that point to recurring or systemic risk across institutions, and this office shares recurring risk patterns for root-cause evaluation.
-- **The Public Audit Office:** the Public Audit Office ([Public Audit Office](subcore_07.oversight_audit.md#public-audit-office)) verifies this office's forecast scoring and methods under [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives).
-- **The Public Compensation Office:** the Public Compensation Office ([Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office)) scores and holds deferred forecast rewards under [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives).
+- **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies this office's forecast scoring and methods under [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives).
+- **The Public Compensation Office:** the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office) scores and holds deferred forecast rewards under [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives).
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge
