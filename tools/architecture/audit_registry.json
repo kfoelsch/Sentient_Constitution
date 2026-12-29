@@ -1298,6 +1298,26 @@
       "run": "auto",
       "writes": false
     },
+    "add-section-anchors-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "router-bidirectional-sync-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "trace-widget-numbering-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "rewrite-adopted-implementation-cites-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
