@@ -119,8 +119,9 @@ The eligible-source rules and the cap apply to gifts in every form:
 
 - Gifts from owners, officers, or employees that an institution directs or reimburses count as gifts from that institution.
 - Bundling, reimbursed gifts, and gifts made in another's name are barred.
-  - A gift that a [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) openly passes on is not bundling. It counts as a gift from its original donor.
-  - The party keeps these gifts in a separate account, reports each donor to the register, and may not hide who gave. Membership dues count as gifts when they are used this way.
+  - A gift that a [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) passes on is not bundling. It is the donor's own gift to the candidate or nominee the donor names. The party forwards it in full within the register entry period of [Electoral Office §7 Selection-Funding Register](z_subcore_offices/subcore_07.services_electoral.md#7-selection-funding-register).
+  - A gift belongs to the party itself only where the donor says so explicitly, as with membership dues. Where the donor names no recipient, the party asks the donor or returns the gift.
+  - The party reports to the register the donor of each gift it passes on, and of its own funds that it spends to influence a selection.
 - Loans must be on ordinary commercial terms. Forgiving a loan counts as a gift when it is forgiven.
 - In-kind support includes compute, data, ad placement, generated campaign content, and the paid or directed time of an institution's staff or systems.
 
