@@ -1273,7 +1273,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution),
   - [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm),
   - [Accountability](apex_accountability_leg.md#accountability), **Article XVII-B** (*Right to Redress and Remedy*),
-  - [Public Remedy and Restoration Office — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (*public baseline and fallback coordinator for post-order remedy delivery, restoration intake, and parity reporting*), and
+  - [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (*public baseline and fallback coordinator for post-order remedy delivery, restoration intake, and parity reporting*), and
   - [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*primary-stakes forum supervision*).
 
 </details>
@@ -1290,7 +1290,7 @@ This file is the constitutional owner of definitions on **accountability and red
         - **Repair and recovery:** repair, compensation, trauma resolution, and physical trauma recovery; and
         - **Ongoing enforcement and prevention:** monitoring, safeguard enforcement, lock review, and prevention of repeat harm;
       - *Institutional scope and boundary:*
-        - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-sensitive administrative systems, and the [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) ([Public Remedy and Restoration Office — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) — serving as the public baseline and fallback coordinator alongside domain-specific remedy systems, administering post-order remedy delivery, restoration verification, and parity reporting without adjudicating cases or holding a monopoly) when those institutions must make redress real — the machinery that makes [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) executable; and
+        - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-sensitive administrative systems, and the [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (serving as the public baseline and fallback coordinator alongside domain-specific remedy systems, administering post-order remedy delivery, restoration verification, and parity reporting without adjudicating cases or holding a monopoly) when those institutions must make redress real — the machinery that makes [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) executable; and
         - **What it is not:** a dignity rank, a reputation score, a forum family, or a replacement for primary-stakes jurisdiction.
     - **Rule:** Maintain the lasting capacity for practical challenge and remedy described here.
     - **Not a defense:** An isolated remedy does not by itself establish lasting capacity.
@@ -1332,7 +1332,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation)
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness)
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)
-  - [Public Remedy and Restoration Office — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (*public administration of restitution, restoration-readiness verification, and staged re-entry coordination*)
+  - [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (*public administration of restitution, restoration-readiness verification, and staged re-entry coordination*)
 
 </details>
 
@@ -1361,7 +1361,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - [Necessity](harm_and_proportionality.md#defa-i6-necessity); and
     - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
 
-    **Article XVII-B** (*Right to Redress and Remedy*), [Public Remedy and Restoration Office — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (public administration of ordered restitution, restoration intake, and staged re-entry coordination), and designated incorporated implementation text may set procedures, but those procedures must preserve this restorative priority.
+    **Article XVII-B** (*Right to Redress and Remedy*), [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (public administration of ordered restitution, restoration intake, and staged re-entry coordination), and designated incorporated implementation text may set procedures, but those procedures must preserve this restorative priority.
 <a id="restorative-justice-c"></a>
 - **What must hold**
   - **Primary failure:** When binding documents require restorative pathways, it is non-compliant to:
