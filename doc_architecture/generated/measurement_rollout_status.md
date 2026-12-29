@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-29T22:01:50+00:00
+Generated: 2026-12-29T22:13:59+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **357/357** terms pass tier audit.
+Approved progress: **358/358** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -192,6 +192,7 @@ Approved progress: **357/357** terms pass tier audit.
 | Parent-System Relationship | approved | primary_only | cluster_member | `z_subcore_definitions/development_family_care.md` | yes | pass |
 | Participation | approved | primary_only | tetrad_leg_head | `z_subcore_definitions/apex_participation_leg.md` | yes | pass |
 | Personhood | approved | primary_only | independent | `z_subcore_definitions/sentience_and_personhood.md` | yes | pass |
+| Political Party | approved | primary_only | cluster_member | `z_subcore_definitions/collective_choice_and_association.md` | yes | pass |
 | Privacy (Informational) | approved | full | cluster_member | `z_subcore_definitions/privacy_and_information.md` | yes | pass |
 | Procedural Fairness | approved | primary_secondary | cluster_member | `z_subcore_definitions/community_and_fairness.md` | yes | pass |
 | Protected Characteristic Proxying and Unequal Impact | approved | full | cluster_member | `z_subcore_definitions/community_and_fairness.md` | yes | pass |

@@ -228,6 +228,7 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
                                                                                  'Organization',
                                                                                  'Def.P-S2.4 Commercial '
                                                                                  'Compliance',
+                                                                                 'Def.P-S2.8 Political Party',
                                                                                  'Def.P-S2.6 Public and Shared '
                                                                                  'Spaces',
                                                                                  'Def.P-S2.5 System '

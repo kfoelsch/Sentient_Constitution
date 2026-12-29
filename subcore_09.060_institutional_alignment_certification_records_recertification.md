@@ -326,7 +326,7 @@ An Institution that decides to take on new material authority must be recertifie
 **Opening and waiting:**
 
 - **Notice opens it:** notice of the Institutional Charter amendment to the lead forum opens the recertification, or, for an Institution with no Institutional Certification Record, a first certification limited to the new authority. The lead forum publishes the notice and gives it to affected sentients, who may put risks to it before it decides.
-- **Every class waits, nothing else stops:** no class is exempt and no emergency lifts the wait. What the Institution already does continues, and urgent protection of affected sentients never waits. Only a [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) does not wait, and only for its union work, as [Subcore 9-E §3.2.3 Waiting and Publication](subcore_09.050_new_material_authority_system_reopening.md#323-waiting-and-publication) states.
+- **Every class waits, nothing else stops:** no class is exempt and no emergency lifts the wait. What the Institution already does continues, and urgent protection of affected sentients never waits. Only a [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) or a [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) does not wait, and only for its union or political work, as [Subcore 9-E §3.2.3 Waiting and Publication](subcore_09.050_new_material_authority_system_reopening.md#323-waiting-and-publication) states.
 
 **How the authority is cleared:**
 
