@@ -1218,6 +1218,26 @@
       "run": "auto",
       "writes": false
     },
+    "generate-section-manifest-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-definition-registry-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-crossref-matrix-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-section-crossref-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
