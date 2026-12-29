@@ -442,6 +442,7 @@ For this section, a **bloc** is a group of candidates or serving members whose v
 
 - **What members may do:** A candidate or serving member may belong to a political party, support its program, meet and plan with its other members, and choose to vote with them.
 - **What proves nothing alone:** Party membership, shared residence, profession, beliefs, or similar votes alone do not show that a bloc exists. Neither does one party's members holding a majority of seats.
+- **Expulsion from a party:** A party may expel a member for how they vote, under [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*). The member keeps the public seat, its pay, and its protections. Expulsion, or the prospect of it, is not by itself a sign of control.
 - **No sorting by party:** The Electoral Office must not classify candidates by political allegiance to administer the draw.
 
 **Signs of control**
