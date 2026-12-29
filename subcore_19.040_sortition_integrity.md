@@ -12,7 +12,16 @@
 
 <br>
 
-Subcore 19-D is the constitutional owner of the **standard detail of sortition integrity**: the institutions sortition may serve and the capture routes it guards against, the full list of integrity rules a sortition mechanism must publish, the operational safeguards that implementation text must cover, the added rules for lot drawn from an elected pool, how the seats of Independent Bodies are filled and how long they are held, and how every public draw is held. It is the only set of sortition rules: other files point here and add none of their own.
+Subcore 19-D is the constitutional owner of the **standard detail of sortition integrity**. It is the only set of sortition rules: other files point here and add none of their own. This detail covers:
+
+- **Scope and safeguards:**
+  - the institutions sortition may serve and the capture routes it guards against;
+  - the full list of integrity rules a sortition mechanism must publish;
+  - the operational safeguards that implementation text must cover;
+- **Seats and draws:**
+  - the added rules for lot drawn from an elected pool;
+  - how the seats of Independent Bodies are filled and how long they are held; and
+  - how every public draw is held.
 
 ---
 
