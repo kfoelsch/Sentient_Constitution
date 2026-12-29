@@ -1018,6 +1018,26 @@
       "run": "auto",
       "writes": false
     },
+    "footer-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "primitive-retirement-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "cjs-operational-cluster-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "cjs3-cluster-term-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",

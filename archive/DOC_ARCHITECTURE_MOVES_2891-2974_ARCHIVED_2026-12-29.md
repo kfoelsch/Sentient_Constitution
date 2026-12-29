@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2973
+# Archived doc_architecture move history: moves 2891–2974
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -179,3 +179,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and seventy-second move (Mandatory tiered assemblies, 2026-12-29).** The custodian asked for the purpose of sortition up front and made the assembly design mandatory. Chapters Seventeen and Nineteen require every polity adopter to elect local assemblies and draw regional and national members separately from local members. Subcore 19-D §3 states the purpose and uses. The rules of CI-19.205 §8 move to binding §6.3 of Subcore 19-D, including the existing terms, shortfall procedure, service protections, and accountability rules. The assembly term registry follows the move.
 
 **Two thousand nine hundred and seventy-third move (Regional service before national service, 2026-12-29).** At the custodian's request, Chapters Seventeen and Nineteen, Subcore 19-D §§3 and 6, and CI-19.205 §8 now put regional service first. National draws, including shortfalls and vacancies, require prior regional service followed by the existing full local term between tiers. The local seat recount uses the election that filled that seat.
+
+**Two thousand nine hundred and seventy-fourth move (Clear all heavy-bullet and non-router inline-list advisory findings in CJS-3.110 and CJS-3.130 — readability batch 2, antigravity, asked in session, 2026-12-29; formatting and readability only).** Split all 38 heavy bullets (>350 visible characters) and all 29 non-router inline-list bullets across `z_corpus_joint_structure/cjs_03.110_oversight_operations.md` (19 heavy → 0, 21 inline → 3 auto-generated Topic routing lines) and `z_corpus_joint_structure/cjs_03.130_continuity_operations.md` (19 heavy → 0, 16 inline → 5 auto-generated Topic routing lines), preserving all rules, duties, thresholds, clocks, and scope unchanged. Reduced corpus-wide `HEAVY-BULLET` by 38 and `INLINE-LIST` by 29, with zero signed-off files touched and zero new shrink-only baseline keys added; verified `make audit-report` passes 197/197 and `make corpus-markdown-audit` passes.
