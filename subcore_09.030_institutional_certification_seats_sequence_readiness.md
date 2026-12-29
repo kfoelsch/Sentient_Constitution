@@ -135,7 +135,9 @@ An Integrity Forum leads each certification pass, and Institutional Forums hold 
   - **Record seat:** the lead forum directs the record seat holder and does not hold the record seat on the same act.
 - **Institutional Forums hold the core components:**
   - **Necessary party:** an Institution is always a necessary party to its own certification.
-  - **What a component is:** a component is one part of the certification, and a forum that holds **component authority** over it checks the evidence and authority on that part against the governing standard and issues its own finding, within that authority. That forum's part of the certification pass is a **component evaluation** ([Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
+  - **What a component is:** a component is one part of the certification, and a forum that holds **component authority** over it checks the evidence and authority on that part against the governing standard and issues its own finding, within that authority.
+
+    That forum's part of the certification pass is a **component evaluation** ([Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
   - **Held by Institutional Forums:** Institutional Forums hold component authority for institutional mandate, supervised scope, institution class, institutional-duty compliance ([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 8), and the Rights Floor component for the Institution's own conduct:
     - [Chapter Sixteen §3.3 Institutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) and [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums).
 
@@ -213,7 +215,7 @@ Subcore 8-D applies in full to an Institution's certification pass, with the Sys
     - [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications): answering for any System whose cause finding traced back to the Institution.
 - **Capacity:** In addition to the factors in [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), the forums look at whether:
   - **CI-6.205 §3** (*Authority Chain and Delegation Controls*): the offices that must act have the authority to do so;
-  - **CI-19.205 §1** (*Shared Staffing and Competency Requirement*); **CI-18.210** (*Remedy systems and institutional redress capacity*): the Institution has the funds, staff, and succession plan for the work; and
+  - **CI-19.205 §1** (*Shared Staffing and Competency Requirement*) and **CI-18.210** (*Remedy systems and institutional redress capacity*): the Institution has the funds, staff, and succession plan for the work; and
   - an independent verifying authority can test the correction, with the access and the time it is actually given ([Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *Verifiability*). A correction nobody can verify is not capacity.
 - **One System:** An Institution that runs exactly one System gets one readiness check, in the one-System evaluation. The readiness check states its denial grounds separately for the System and for the Institution, as [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) requires.
 
@@ -237,7 +239,10 @@ Subcore 8-D applies in full to an Institution's certification pass, with the Sys
 - *Adopted denial or revocation rules and substitutions:*
   - **Grounds and process:** Subcore 8-D §4.4 Denial and Revocation supplies these, unchanged:
     - **Grounds** ([Subcore 8-D §4.4.2 When Denial or Revocation Is Required](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#442-when-denial-or-revocation-is-required)):
-      - **Denial,** where no certification is held: the readiness check finds the Institution unwilling, or neither willing nor able; or willing but not able, with no narrower certified scope, support, or handover that closes the gap in time; or the one deferral has run and readiness is still not shown.
+      - **Denial,** where no certification is held:
+        - the readiness check finds the Institution unwilling, or neither willing nor able;
+        - the readiness check finds it willing but not able, with no narrower certified scope, support, or handover that closes the gap in time; or
+        - the one deferral has run and readiness is still not shown.
       - **Revocation,** where certification is held: the same readiness findings, after notice and a chance to answer. Also a certification condition missed twice or materially violated, evidence shown to be false, fabricated, or concealed, or a required proof step not done in its window.
       - **No conditional certification instead:** when one of these denial or revocation grounds is met, the forum must deny or revoke. It may not answer the denial or revocation ground by granting or continuing certification with certification conditions attached.
     - **Protection first** ([Subcore 8-D §4.4.3 Protection First](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#443-protection-first)):
@@ -260,7 +265,7 @@ Subcore 8-D applies in full to an Institution's certification pass, with the Sys
     - **The Institution:** it is published as Not Certified, with the effects in [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution), only on an institutional ground, one that rests on the institutional findings.
       - A System ground leaves the Institution's status as it stood, unless the cause finding places the cause in the Institution ([Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment)).
       - The test is the one in [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications), rule 2, which calls such a cause an *institutional cause*.
-      - Rules 1 and 2 of Subcore 9-F §4.5 Cascade from System Certifications apply to a one-System evaluation as this section states; the rest of that section does not.
+      - Rules 1 and 2 of Subcore 9-F §4.5 Cascade from System Certifications apply to a one-System evaluation as this section states. The rest of that section does not.
     - **Both:** a joint ground, one that rests on both, produces both outcomes, and the Institutional Certification Record states which denial or revocation ground supports which outcome:
       - A denial or revocation ground is joint where it is the conduct of the Institution's governing authority (unwillingness, evidence shown to be false, fabricated, or concealed, a certification condition missed twice or materially violated, or a required proof step not done).
       - It is also joint where it rests on a fact that [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) attributes to the System itself, and not a fact the System takes by link from the Institution's record.

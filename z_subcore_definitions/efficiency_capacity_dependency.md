@@ -57,7 +57,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - the amount of any funding floor or reserve, which [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding) and adopted text set —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The rule is stated in [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="funding-cycle-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -77,7 +77,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (S9-B §4) (*whole-Institution certification evaluation and the portfolio test*); read with [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents) (S9-F §3.1) (*minimum record contents*).
+- Canonical owner: [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (S9-B §4) (*whole-Institution certification evaluation and the portfolio test*). Read with [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents) (S9-F §3.1) (*minimum record contents*).
 - Cluster component: none.
 - Read with:
   - [Institution](systems_institutions_charters.md#defc-s95-institution), and
@@ -101,7 +101,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - **Depends on:**
     - [Institution](systems_institutions_charters.md#defc-s95-institution)
     - [System](systems_institutions_charters.md#defc-s98-system)
-  - The portfolio test is stated in [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and the entries for the portfolio in [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The portfolio test is stated in [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and the entries for the portfolio in [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="portfolio-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -146,7 +146,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - the staffing alert thresholds that the Public Backup Office sets for its own staffing view —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds); this entry gives only the meaning of the term.
+  - The rule is stated in [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). This entry gives only the meaning of the term.
 <a id="capacity-threshold-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -188,7 +188,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - the state of one region, which its [Regional Economic Gauge](efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) shows; and
     - what a sentient is owed, which never depends on a gauge.
   - **Depends on:** none.
-  - The rules for setting, reading, and following it are stated in [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges); this entry gives only the meaning of the term.
+  - The rules for setting, reading, and following it are stated in [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges). This entry gives only the meaning of the term.
 <a id="national-economic-gauge-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -238,7 +238,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - the debt brake, which follows only the National Economic Gauge; and
     - lasting differences in income between regions, which belong to the regional formula.
   - **Depends on:** [National Economic Gauge](efficiency_capacity_dependency.md#defc-i46-national-economic-gauge).
-  - The rules for reading and following it are stated in [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges); this entry gives only the meaning of the term.
+  - The rules for reading and following it are stated in [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges). This entry gives only the meaning of the term.
 <a id="regional-economic-gauge-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -801,7 +801,9 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 - **Scope:** where joint invocation is met, shared reliance and return-flow adequacy — the Continuity home for how much sentients and systems rely on one another, and what systems drawing value from shared foundations must put back.
 - **Owner floor:** implements [Article V](../core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*):
   - typically [Article V-A](../core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) read with [Article V-B](../core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*Cross-System Fairness and Sustainability*).
-- **Cluster boundary:** [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](system_certification.md#defc-s8-system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record) remains outside this cluster — it is the Chapter Eight (*System Alignment Certification*) gate that may *check* these duties when shared-infrastructure reliance is in scope, not a member of the **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
+- **Cluster boundary:** [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](system_certification.md#defc-s8-system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record) remains outside this cluster.
+
+  It is the Chapter Eight (*System Alignment Certification*) gate that may *check* these duties when shared-infrastructure reliance is in scope, not a member of the **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
 
 **Topic group members.** This group comprises:
 - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) — how much a sentient or system relies on another for survival, function, stability, or participation, including chained, asymmetric, and hard-to-see relationships;

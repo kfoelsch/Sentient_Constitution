@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T16:45:34+00:00",
+  "generated_at": "2026-12-29T16:47:25+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2058,19 +2058,19 @@
       ]
     },
     "subcore_09.030_institutional_certification_seats_sequence_readiness.md": {
-      "total_lines": 276,
+      "total_lines": 281,
       "sections": [
-        {"header":"SUBCORE 9-C: INSTITUTIONAL CERTIFICATION SEATS, SEQUENCE, AND READINESS","level":1,"line_start":2,"line_end":276,"anchor":"#subcore-9-c-institutional-certification-seats-sequence-and-readiness"},
+        {"header":"SUBCORE 9-C: INSTITUTIONAL CERTIFICATION SEATS, SEQUENCE, AND READINESS","level":1,"line_start":2,"line_end":281,"anchor":"#subcore-9-c-institutional-certification-seats-sequence-and-readiness"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":38,"anchor":null},
         {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":39,"line_end":71,"anchor":null},
         {"header":"3. Four Seats in an Institutional Certification","level":3,"line_start":72,"line_end":110,"anchor":"#3-four-seats-in-an-institutional-certification"},
-        {"header":"4. Forum Roles and Sequence","level":3,"line_start":111,"line_end":184,"anchor":"#4-forum-roles-and-sequence"},
-        {"header":"4.1 Lead Forum and Institutional Forums","level":4,"line_start":129,"line_end":143,"anchor":"#41-lead-forum-and-institutional-forums"},
-        {"header":"4.2 Other Components","level":4,"line_start":144,"line_end":157,"anchor":"#42-other-components"},
-        {"header":"4.3 Systems Are Referred, Not Decided","level":4,"line_start":158,"line_end":170,"anchor":"#43-systems-are-referred-not-decided"},
-        {"header":"4.4 Participation, Urgent Protection, and Contest","level":4,"line_start":171,"line_end":184,"anchor":"#44-participation-urgent-protection-and-contest"},
-        {"header":"5. Remediation Readiness Factors","level":3,"line_start":185,"line_end":220,"anchor":"#5-remediation-readiness-factors"},
-        {"header":"6. Denial and Revocation Grounds and the One-System Rule","level":3,"line_start":221,"line_end":276,"anchor":"#6-denial-and-revocation-grounds-and-the-one-system-rule"}
+        {"header":"4. Forum Roles and Sequence","level":3,"line_start":111,"line_end":186,"anchor":"#4-forum-roles-and-sequence"},
+        {"header":"4.1 Lead Forum and Institutional Forums","level":4,"line_start":129,"line_end":145,"anchor":"#41-lead-forum-and-institutional-forums"},
+        {"header":"4.2 Other Components","level":4,"line_start":146,"line_end":159,"anchor":"#42-other-components"},
+        {"header":"4.3 Systems Are Referred, Not Decided","level":4,"line_start":160,"line_end":172,"anchor":"#43-systems-are-referred-not-decided"},
+        {"header":"4.4 Participation, Urgent Protection, and Contest","level":4,"line_start":173,"line_end":186,"anchor":"#44-participation-urgent-protection-and-contest"},
+        {"header":"5. Remediation Readiness Factors","level":3,"line_start":187,"line_end":222,"anchor":"#5-remediation-readiness-factors"},
+        {"header":"6. Denial and Revocation Grounds and the One-System Rule","level":3,"line_start":223,"line_end":281,"anchor":"#6-denial-and-revocation-grounds-and-the-one-system-rule"}
       ]
     },
     "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md": {
@@ -3379,32 +3379,32 @@
       ]
     },
     "z_subcore_offices/subcore_07.living_education.md": {
-      "total_lines": 367,
+      "total_lines": 369,
       "sections": [
-        {"header":"Public Education Office","level":1,"line_start":2,"line_end":367,"anchor":"#public-education-office"},
+        {"header":"Public Education Office","level":1,"line_start":2,"line_end":369,"anchor":"#public-education-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":75,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Education Office Exists","level":3,"line_start":76,"line_end":101,"anchor":"#2-why-the-public-education-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":102,"line_end":136,"anchor":"#3-independence-and-placement"},
         {"header":"3.1 Who Sits","level":4,"line_start":119,"line_end":127,"anchor":"#31-who-sits"},
         {"header":"3.2 Also for This Office","level":4,"line_start":128,"line_end":136,"anchor":"#32-also-for-this-office"},
-        {"header":"4. Learning Guidance","level":3,"line_start":137,"line_end":181,"anchor":"#4-learning-guidance"},
-        {"header":"4.1 Open Frameworks","level":4,"line_start":154,"line_end":163,"anchor":"#41-open-frameworks"},
-        {"header":"4.2 For Group Settings","level":4,"line_start":164,"line_end":172,"anchor":"#42-for-group-settings"},
-        {"header":"4.3 For Self-Paced Learners","level":4,"line_start":173,"line_end":181,"anchor":"#43-for-self-paced-learners"},
-        {"header":"5. Competency Testing","level":3,"line_start":182,"line_end":227,"anchor":"#5-competency-testing"},
-        {"header":"5.1 One Test, Any Path","level":4,"line_start":199,"line_end":208,"anchor":"#51-one-test-any-path"},
-        {"header":"5.2 Sound and Fair Tests","level":4,"line_start":209,"line_end":218,"anchor":"#52-sound-and-fair-tests"},
-        {"header":"5.3 Results for Group Settings","level":4,"line_start":219,"line_end":227,"anchor":"#53-results-for-group-settings"},
-        {"header":"6. The Learner's Record","level":3,"line_start":228,"line_end":249,"anchor":"#6-the-learners-record"},
-        {"header":"7. Working with Other Institutions","level":3,"line_start":250,"line_end":286,"anchor":"#7-working-with-other-institutions"},
-        {"header":"7.1 Evidence, Health, and Standards","level":4,"line_start":267,"line_end":276,"anchor":"#71-evidence-health-and-standards"},
-        {"header":"7.2 Statistics, Stewardship, Training, and Other Adopters","level":4,"line_start":277,"line_end":286,"anchor":"#72-statistics-stewardship-training-and-other-adopters"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":287,"line_end":317,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":318,"line_end":367,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":334,"line_end":343,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":344,"line_end":348,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":349,"line_end":358,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":359,"line_end":367,"anchor":"#94-learning-from-patterns"}
+        {"header":"4. Learning Guidance","level":3,"line_start":137,"line_end":183,"anchor":"#4-learning-guidance"},
+        {"header":"4.1 Open Frameworks","level":4,"line_start":154,"line_end":165,"anchor":"#41-open-frameworks"},
+        {"header":"4.2 For Group Settings","level":4,"line_start":166,"line_end":174,"anchor":"#42-for-group-settings"},
+        {"header":"4.3 For Self-Paced Learners","level":4,"line_start":175,"line_end":183,"anchor":"#43-for-self-paced-learners"},
+        {"header":"5. Competency Testing","level":3,"line_start":184,"line_end":229,"anchor":"#5-competency-testing"},
+        {"header":"5.1 One Test, Any Path","level":4,"line_start":201,"line_end":210,"anchor":"#51-one-test-any-path"},
+        {"header":"5.2 Sound and Fair Tests","level":4,"line_start":211,"line_end":220,"anchor":"#52-sound-and-fair-tests"},
+        {"header":"5.3 Results for Group Settings","level":4,"line_start":221,"line_end":229,"anchor":"#53-results-for-group-settings"},
+        {"header":"6. The Learner's Record","level":3,"line_start":230,"line_end":251,"anchor":"#6-the-learners-record"},
+        {"header":"7. Working with Other Institutions","level":3,"line_start":252,"line_end":288,"anchor":"#7-working-with-other-institutions"},
+        {"header":"7.1 Evidence, Health, and Standards","level":4,"line_start":269,"line_end":278,"anchor":"#71-evidence-health-and-standards"},
+        {"header":"7.2 Statistics, Stewardship, Training, and Other Adopters","level":4,"line_start":279,"line_end":288,"anchor":"#72-statistics-stewardship-training-and-other-adopters"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":289,"line_end":319,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":320,"line_end":369,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":336,"line_end":345,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":346,"line_end":350,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":351,"line_end":360,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":361,"line_end":369,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.living_essentials_supply.md": {
@@ -4720,9 +4720,9 @@
       ]
     },
     "z_subcore_definitions/efficiency_capacity_dependency.md": {
-      "total_lines": 1070,
+      "total_lines": 1072,
       "sections": [
-        {"header":"DEFINITIONS: EFFICIENCY CAPACITY DEPENDENCY","level":1,"line_start":2,"line_end":1070,"anchor":"#definitions-efficiency-capacity-dependency"},
+        {"header":"DEFINITIONS: EFFICIENCY CAPACITY DEPENDENCY","level":1,"line_start":2,"line_end":1072,"anchor":"#definitions-efficiency-capacity-dependency"},
         {"header":"Contents","level":3,"line_start":14,"line_end":32,"anchor":null},
         {"header":"Def.C-I17 Funding Cycle","level":3,"line_start":33,"line_end":74,"anchor":"#funding-cycle"},
         {"header":"Def.C-I33 Portfolio","level":3,"line_start":75,"line_end":121,"anchor":"#portfolio"},
@@ -4737,10 +4737,10 @@
         {"header":"Def.C-S2.3 Constitutional Efficiency","level":4,"line_start":548,"line_end":638,"anchor":"#constitutional-efficiency"},
         {"header":"Def.C-S2.4 Productive Capacity","level":4,"line_start":639,"line_end":716,"anchor":"#productive-capacity-constitutional"},
         {"header":"Def.C-S2.5 Shared-System Capacity","level":4,"line_start":717,"line_end":795,"anchor":"#shared-system-capacity-constitutional"},
-        {"header":"Def.C-S3 Dependency and Cross-System Support","level":3,"line_start":796,"line_end":1070,"anchor":"#dependency-and-cross-system-support-semi-independent"},
-        {"header":"Def.C-S3.1 Cross-System Extraction","level":4,"line_start":818,"line_end":890,"anchor":"#cross-system-extraction"},
-        {"header":"Def.C-S3.2 Dependency","level":4,"line_start":891,"line_end":975,"anchor":"#dependency"},
-        {"header":"Def.C-S3.3 Proportionate Cross-System Support","level":4,"line_start":976,"line_end":1070,"anchor":"#proportionate-cross-system-support-constitutional"}
+        {"header":"Def.C-S3 Dependency and Cross-System Support","level":3,"line_start":796,"line_end":1072,"anchor":"#dependency-and-cross-system-support-semi-independent"},
+        {"header":"Def.C-S3.1 Cross-System Extraction","level":4,"line_start":820,"line_end":892,"anchor":"#cross-system-extraction"},
+        {"header":"Def.C-S3.2 Dependency","level":4,"line_start":893,"line_end":977,"anchor":"#dependency"},
+        {"header":"Def.C-S3.3 Proportionate Cross-System Support","level":4,"line_start":978,"line_end":1072,"anchor":"#proportionate-cross-system-support-constitutional"}
       ]
     },
     "z_subcore_definitions/force_and_coercion.md": {
@@ -5055,23 +5055,23 @@
       ]
     },
     "z_subcore_definitions/stewardship_and_trust.md": {
-      "total_lines": 1021,
+      "total_lines": 1023,
       "sections": [
-        {"header":"DEFINITIONS: STEWARDSHIP AND TRUST","level":1,"line_start":2,"line_end":1021,"anchor":"#definitions-stewardship-and-trust"},
+        {"header":"DEFINITIONS: STEWARDSHIP AND TRUST","level":1,"line_start":2,"line_end":1023,"anchor":"#definitions-stewardship-and-trust"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity","level":3,"line_start":28,"line_end":722,"anchor":"#stewardship-governance-discipline-and-shared-system-capacity-cluster"},
-        {"header":"Def.C3.1 Distributed Understanding","level":4,"line_start":125,"line_end":213,"anchor":"#distributed-understanding-constitutional"},
-        {"header":"Def.C3.2 Institutional Development","level":4,"line_start":214,"line_end":304,"anchor":"#institutional-development-constitutional"},
-        {"header":"Def.C3.3 Openness Aspiration","level":4,"line_start":305,"line_end":378,"anchor":"#openness-aspiration-constitutional"},
-        {"header":"Def.C3.4 Review and Correction Duty","level":4,"line_start":379,"line_end":434,"anchor":"#review-and-correction-duty-constitutional"},
-        {"header":"Def.C3.5 Short-Horizon Governance Failure","level":4,"line_start":435,"line_end":496,"anchor":"#short-horizon-governance-defect"},
-        {"header":"Def.C3.6 Stewardship","level":4,"line_start":497,"line_end":566,"anchor":"#stewardship-constitutional"},
-        {"header":"Def.C3.7 Stewardship Failure","level":4,"line_start":567,"line_end":650,"anchor":"#stewardship-defect"},
-        {"header":"Def.C3.8 Strategic Stewardship Obligation","level":4,"line_start":651,"line_end":722,"anchor":"#strategic-stewardship-obligation-constitutional"},
-        {"header":"Def.C4 Trust and Trustworthiness","level":3,"line_start":723,"line_end":1021,"anchor":"#trust-and-trustworthiness-cluster"},
-        {"header":"Def.C4.1 Trust","level":4,"line_start":776,"line_end":818,"anchor":"#trust"},
-        {"header":"Def.C4.2 Trust Degradation and Misleading Reliance","level":4,"line_start":819,"line_end":941,"anchor":"#trust-degradation-and-misleading-reliance"},
-        {"header":"Def.C4.3 Trustworthiness","level":4,"line_start":942,"line_end":1021,"anchor":"#trustworthiness"}
+        {"header":"Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity","level":3,"line_start":28,"line_end":724,"anchor":"#stewardship-governance-discipline-and-shared-system-capacity-cluster"},
+        {"header":"Def.C3.1 Distributed Understanding","level":4,"line_start":125,"line_end":215,"anchor":"#distributed-understanding-constitutional"},
+        {"header":"Def.C3.2 Institutional Development","level":4,"line_start":216,"line_end":306,"anchor":"#institutional-development-constitutional"},
+        {"header":"Def.C3.3 Openness Aspiration","level":4,"line_start":307,"line_end":380,"anchor":"#openness-aspiration-constitutional"},
+        {"header":"Def.C3.4 Review and Correction Duty","level":4,"line_start":381,"line_end":436,"anchor":"#review-and-correction-duty-constitutional"},
+        {"header":"Def.C3.5 Short-Horizon Governance Failure","level":4,"line_start":437,"line_end":498,"anchor":"#short-horizon-governance-defect"},
+        {"header":"Def.C3.6 Stewardship","level":4,"line_start":499,"line_end":568,"anchor":"#stewardship-constitutional"},
+        {"header":"Def.C3.7 Stewardship Failure","level":4,"line_start":569,"line_end":652,"anchor":"#stewardship-defect"},
+        {"header":"Def.C3.8 Strategic Stewardship Obligation","level":4,"line_start":653,"line_end":724,"anchor":"#strategic-stewardship-obligation-constitutional"},
+        {"header":"Def.C4 Trust and Trustworthiness","level":3,"line_start":725,"line_end":1023,"anchor":"#trust-and-trustworthiness-cluster"},
+        {"header":"Def.C4.1 Trust","level":4,"line_start":778,"line_end":820,"anchor":"#trust"},
+        {"header":"Def.C4.2 Trust Degradation and Misleading Reliance","level":4,"line_start":821,"line_end":943,"anchor":"#trust-degradation-and-misleading-reliance"},
+        {"header":"Def.C4.3 Trustworthiness","level":4,"line_start":944,"line_end":1023,"anchor":"#trustworthiness"}
       ]
     },
     "z_subcore_definitions/system_certification.md": {
@@ -5121,15 +5121,15 @@
       ]
     },
     "z_subcore_definitions/timing_and_urgency.md": {
-      "total_lines": 297,
+      "total_lines": 299,
       "sections": [
-        {"header":"DEFINITIONS: TIMING AND URGENCY","level":1,"line_start":2,"line_end":297,"anchor":"#definitions-timing-and-urgency"},
+        {"header":"DEFINITIONS: TIMING AND URGENCY","level":1,"line_start":2,"line_end":299,"anchor":"#definitions-timing-and-urgency"},
         {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
         {"header":"Def.C-I13 Correction Urgency","level":3,"line_start":29,"line_end":89,"anchor":"#correction-urgency"},
         {"header":"Def.C-I24 Intake Target","level":3,"line_start":90,"line_end":135,"anchor":"#intake-target"},
-        {"header":"Def.C-I29 Notification Urgency","level":3,"line_start":136,"line_end":198,"anchor":"#notification-urgency"},
-        {"header":"Def.C-I34 Promptly","level":3,"line_start":199,"line_end":246,"anchor":"#promptly"},
-        {"header":"Def.C-I41 Tier Window","level":3,"line_start":247,"line_end":297,"anchor":"#tier-window"}
+        {"header":"Def.C-I29 Notification Urgency","level":3,"line_start":136,"line_end":200,"anchor":"#notification-urgency"},
+        {"header":"Def.C-I34 Promptly","level":3,"line_start":201,"line_end":248,"anchor":"#promptly"},
+        {"header":"Def.C-I41 Tier Window","level":3,"line_start":249,"line_end":299,"anchor":"#tier-window"}
       ]
     },
     "z_subcore_definitions/transparency_and_audit.md": {
@@ -5232,14 +5232,14 @@
       ]
     },
     "z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md": {
-      "total_lines": 457,
+      "total_lines": 459,
       "sections": [
-        {"header":"CJS-0.105: Registry and Reading Rules","level":1,"line_start":1,"line_end":457,"anchor":null},
+        {"header":"CJS-0.105: Registry and Reading Rules","level":1,"line_start":1,"line_end":459,"anchor":null},
         {"header":"CJS-0.105 §1: Cross-File Routing","level":2,"line_start":80,"line_end":186,"anchor":"#cross-file-routing"},
         {"header":"Maintainer-Only Detail: Authoritative Topic Router","level":3,"line_start":137,"line_end":186,"anchor":"#cjs-01-topic-router-stable-ids"},
         {"header":"CJS-0.105 §2: Joint Structure Registry","level":2,"line_start":187,"line_end":236,"anchor":null},
         {"header":"CJS-0.105 §3: Stable Identifiers, Edition Alignment, and Drafting Notes","level":2,"line_start":237,"line_end":294,"anchor":null},
-        {"header":"CJS-0.105 §4: Time-Window Names","level":2,"line_start":295,"line_end":457,"anchor":null}
+        {"header":"CJS-0.105 §4: Time-Window Names","level":2,"line_start":295,"line_end":459,"anchor":null}
       ]
     },
     "z_corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md": {
@@ -5792,23 +5792,23 @@
       ]
     },
     "z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md": {
-      "total_lines": 132,
+      "total_lines": 135,
       "sections": [
-        {"header":"CI-4.245: Relational Coercive Control, Intimate Power, and Anti-Domination Routing","level":1,"line_start":1,"line_end":132,"anchor":null},
-        {"header":"CI-4.245 §1: Purpose, Role, and Scope","level":2,"line_start":48,"line_end":65,"anchor":null},
-        {"header":"CI-4.245 §2: Why Coercive-Control Routes Exist","level":2,"line_start":66,"line_end":78,"anchor":null},
-        {"header":"CI-4.245 §3: Institutional Interfaces and Local Duties","level":2,"line_start":79,"line_end":132,"anchor":null}
+        {"header":"CI-4.245: Relational Coercive Control, Intimate Power, and Anti-Domination Routing","level":1,"line_start":1,"line_end":135,"anchor":null},
+        {"header":"CI-4.245 §1: Purpose, Role, and Scope","level":2,"line_start":48,"line_end":68,"anchor":null},
+        {"header":"CI-4.245 §2: Why Coercive-Control Routes Exist","level":2,"line_start":69,"line_end":81,"anchor":null},
+        {"header":"CI-4.245 §3: Institutional Interfaces and Local Duties","level":2,"line_start":82,"line_end":135,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md": {
-      "total_lines": 188,
+      "total_lines": 190,
       "sections": [
-        {"header":"CI-4.250: Community Life, Voluntary Association, and Non-Instrumental Time","level":1,"line_start":1,"line_end":188,"anchor":null},
+        {"header":"CI-4.250: Community Life, Voluntary Association, and Non-Instrumental Time","level":1,"line_start":1,"line_end":190,"anchor":null},
         {"header":"CI-4.250 §1: Purpose, Role, and Scope","level":2,"line_start":53,"line_end":92,"anchor":null},
         {"header":"CI-4.250 §2: Why Community and Voluntary Association Matter","level":2,"line_start":93,"line_end":105,"anchor":null},
         {"header":"CI-4.250 §3: Civic Infrastructure and Non-Instrumental Time","level":2,"line_start":106,"line_end":126,"anchor":null},
-        {"header":"CI-4.250 §4: Voluntary Association and Anti-Coercion Guardrails","level":2,"line_start":127,"line_end":151,"anchor":null},
-        {"header":"CI-4.250 §5: Referral and Escalation Interfaces","level":2,"line_start":152,"line_end":188,"anchor":null}
+        {"header":"CI-4.250 §4: Voluntary Association and Anti-Coercion Guardrails","level":2,"line_start":127,"line_end":153,"anchor":null},
+        {"header":"CI-4.250 §5: Referral and Escalation Interfaces","level":2,"line_start":154,"line_end":190,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md": {
@@ -5821,12 +5821,12 @@
       ]
     },
     "z_corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md": {
-      "total_lines": 116,
+      "total_lines": 118,
       "sections": [
-        {"header":"CI-4.260: Place-Based Stewardship, Indigenous Continuity, and Consultation Routes","level":1,"line_start":1,"line_end":116,"anchor":null},
+        {"header":"CI-4.260: Place-Based Stewardship, Indigenous Continuity, and Consultation Routes","level":1,"line_start":1,"line_end":118,"anchor":null},
         {"header":"CI-4.260 §1: Purpose, Role, and Scope","level":2,"line_start":45,"line_end":64,"anchor":null},
         {"header":"CI-4.260 §2: Why Place-Based Consultation Matters","level":2,"line_start":65,"line_end":77,"anchor":null},
-        {"header":"CI-4.260 §3: Institutional Interfaces and Local Duties","level":2,"line_start":78,"line_end":116,"anchor":null}
+        {"header":"CI-4.260 §3: Institutional Interfaces and Local Duties","level":2,"line_start":78,"line_end":118,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md": {
@@ -5992,18 +5992,18 @@
       ]
     },
     "z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md": {
-      "total_lines": 229,
+      "total_lines": 231,
       "sections": [
-        {"header":"CI-19.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":229,"anchor":null},
-        {"header":"CI-19.205 §1: Shared Staffing and Competency Requirement","level":2,"line_start":93,"line_end":112,"anchor":null},
-        {"header":"CI-19.205 §2: Role Criteria, Appointment Standards, and Removal Pathways","level":2,"line_start":113,"line_end":118,"anchor":null},
-        {"header":"CI-19.205 §3: Periodic Performance and Capability Review","level":2,"line_start":119,"line_end":136,"anchor":null},
-        {"header":"CI-19.205 §4: Interpretive-Body Composition Controls","level":2,"line_start":137,"line_end":142,"anchor":null},
-        {"header":"CI-19.205 §5: Authorized Roles and Accountability Chains","level":2,"line_start":143,"line_end":200,"anchor":null},
-        {"header":"CI-19.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":201,"line_end":206,"anchor":null},
-        {"header":"CI-19.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":207,"line_end":212,"anchor":null},
-        {"header":"CI-19.205 §8: Tiered Assemblies","level":2,"line_start":213,"line_end":218,"anchor":null},
-        {"header":"CI-19.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":219,"line_end":229,"anchor":null}
+        {"header":"CI-19.205: Appointment, Competency, Rotation, and Removal","level":1,"line_start":1,"line_end":231,"anchor":null},
+        {"header":"CI-19.205 §1: Shared Staffing and Competency Requirement","level":2,"line_start":95,"line_end":114,"anchor":null},
+        {"header":"CI-19.205 §2: Role Criteria, Appointment Standards, and Removal Pathways","level":2,"line_start":115,"line_end":120,"anchor":null},
+        {"header":"CI-19.205 §3: Periodic Performance and Capability Review","level":2,"line_start":121,"line_end":138,"anchor":null},
+        {"header":"CI-19.205 §4: Interpretive-Body Composition Controls","level":2,"line_start":139,"line_end":144,"anchor":null},
+        {"header":"CI-19.205 §5: Authorized Roles and Accountability Chains","level":2,"line_start":145,"line_end":202,"anchor":null},
+        {"header":"CI-19.205 §6: Seat Catalog — Process-Role Archetypes and Operational Boundaries","level":2,"line_start":203,"line_end":208,"anchor":null},
+        {"header":"CI-19.205 §7: Practice License, Practice Clearance, and Joint Professional Practice","level":2,"line_start":209,"line_end":214,"anchor":null},
+        {"header":"CI-19.205 §8: Tiered Assemblies","level":2,"line_start":215,"line_end":220,"anchor":null},
+        {"header":"CI-19.205 §9: Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":2,"line_start":221,"line_end":231,"anchor":null}
       ]
     },
     "z_corpus_forum/cf_00.405_registry_and_reading_rules.md": {

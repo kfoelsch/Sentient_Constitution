@@ -72,7 +72,7 @@ Scope, boundary, and the shared implementation-corpus contract live in [cjs_00.1
 
 How to enter the layer: [joint-structure reader guide](cjs_reader_guide.md).
 
-- **CJS-0.105 §1** — cross-file routing: human path in the [non-binding support index: topic router reader index](../doc_architecture/generated/topic_router_reader_index.md); maintainer table in this file.
+- **CJS-0.105 §1** — cross-file routing: human path in the [non-binding support index: topic router reader index](../doc_architecture/generated/topic_router_reader_index.md), with the maintainer table in this file.
 - **CJS-0.105 §2** — the joint-structure family registry, with the purpose and entry point for each family.
 - **CJS-0.105 §3** — stable identifiers, edition alignment, operational-cluster citation hygiene, and maintainer drafting notes.
 - **CJS-0.105 §4** — time-window names: the list of named windows and where each owner sets it (non-operative; no lengths).
@@ -113,7 +113,7 @@ Do not open the full router table below for ordinary reading. Stay in the primar
 Apply topics within the default reading stack named in [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations).
 
 - **Start here (primary owner)** — the section that owns the topic's operative rules. A primary owner may be **CJS**, **CS**, **CI**, or **CF**.
-- **Also read (mandatory read-with)** — adopted implementation text sections (and core hooks where listed) that must also be satisfied when the topic materially applies. They complete the topic; they do not replace the primary owner's operative scope.
+- **Also read (mandatory read-with)** — adopted implementation text sections (and core hooks where listed) that must also be satisfied when the topic materially applies. They complete the topic and do not replace the primary owner's operative scope.
 
 If a matter triggers more than one cross-layer topic, apply **every** triggered topic whose scope is materially true.
 
@@ -251,7 +251,7 @@ For sequential reading, follow the previous and next links from the [Joint Struc
   - **Seams and interlocks:**
     - **CJS-23.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*);
     - [CJS-23.105 §8.1](cjs_23.105_drafting_contracts.md#cjs-23105-81-implementation-boundary-primary-owner-to-cjs-seam) (*Implementation boundary (primary owner to CJS seam)*);
-    - **CJS-23.110** (*Specific joint interlocks and shared abstractions*); [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
+    - **CJS-23.110** (*Specific joint interlocks and shared abstractions*) and [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 </details>
 
 <details>
@@ -343,7 +343,9 @@ The [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_comp
   - **Promptly is not a length:** The meaning of "promptly" where owner text names no window is the Chapter Three (*Foundational Definitions*) definition [Promptly](../z_subcore_definitions/timing_and_urgency.md#defc-i34-promptly). It is a duty of diligence, not a length.
 - **Named windows:**
   - **Declaration window means the NU-1 incident declaration only:** The enforceability declaration under [Article XXXIII-B](../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) is not a declaration window. It is bounded directly by the outer bound of a Tier, as [Subcore 4-G §12.1 Enforcement-Readiness Declarations](../subcore_04.070_adoption_transition_architecture.md#121-enforcement-readiness-declarations) states.
-  - **Response window means the Chartered Party's window to answer:** It answers a request, a notice, a failed finding, or a classification challenge, and it takes the length of the matching tier's intake target. It is never the time for reviewing a hold or an order. The time to begin that review is the **prompt-review window**, and the time to finish a matter is the matching **tier window**.
+  - **Response window means the Chartered Party's window to answer:** It answers a request, a notice, a failed finding, or a classification challenge, and it takes the length of the matching tier's intake target.
+
+    It is never the time for reviewing a hold or an order. The time to begin that review is the **prompt-review window**, and the time to finish a matter is the matching **tier window**.
 
 **A. The tier scale** (owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); table: [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds))
 
