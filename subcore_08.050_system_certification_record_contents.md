@@ -120,7 +120,9 @@ The System Certification Record must identify, at minimum:
     - uncertainty;
     - the certification interval scaled to system class, stated for each certification status; and
     - where classification is uncertain or contested, the precautionary system class relied on and any certification conditions pending resolution;
-- **Whole-system evaluation findings:** the material findings under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) and [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated), including findings on systemic scope, privacy joint-invocation, exit, assembly and dissent, time-consistency, governance, incentive, and contestability where implicated (where systemic risk is in scope, these findings must include):
+- **Whole-system evaluation findings:** the material findings under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) and [Subcore 8-B §5 Evaluations Where Implicated](subcore_08.020_system_alignment_certification_evaluation.md#5-evaluations-where-implicated).
+
+  This includes findings on systemic scope, privacy joint-invocation, exit, assembly and dissent, time-consistency, governance, incentive, and contestability where implicated (where systemic risk is in scope, these findings must include):
   - [Risk Evaluation](z_subcore_definitions/safety_resilience_emergency.md#defc-s66-risk-evaluation) findings and the assumptions relied on;
   - [Risk Disclosure](z_subcore_definitions/transparency_and_audit.md#defo16-risk-disclosure) posture: who the disclosure is meant for or how it is routed, its timing relative to material decisions, and any justified hold-backs paired with usable substitutes; and
   - defects or certification conditions where evaluation or disclosure remains incomplete.
@@ -199,7 +201,7 @@ Each triggered protection requires its materiality trigger, evaluation scope, an
     - **educational capability** ([Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation)) — capability-building and retraining findings, assessment-transparency and contestability findings, and anti-proxy and anti-manipulation findings where material;
     - **material stewardship and durable use** ([Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation)) — lifecycle-honesty, repair-access, designed-obsolescence, post-sale-access, network-dependency, and continuity and shutdown findings;
   - **Trust and safety:**
-    - **trustworthiness** ([Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation)) — trustworthiness and false-trust findings; and perverse-incentive, challenge-path, and recovery-integrity findings where material;
+    - **trustworthiness** ([Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation)) — trustworthiness and false-trust findings, along with perverse-incentive, challenge-path, and recovery-integrity findings where material;
     - **safe products and health information** (**Article III-F** (*Safe Products and Health Information*)) — the Technical Forums' findings under [Subcore 8-C §4.1 Technical Forums](subcore_08.030_certification_seats_forum_roles_sequence.md#41-technical-forums) on whether warnings, health claims, and product information are accurate, backed by evidence, and current.
 
 <a id="342-uncertainty-and-components"></a>
@@ -267,11 +269,13 @@ The System Certification Record must identify, at minimum:
 
 The System Certification Record must identify, at minimum:
 
-- **Concerns raised in review and decision:** every objection, dissent, concern, and challenge raised during forum review or in reaching the outcome — from any forum component, deciding-body member, steward, operator, or affected party, via a challenge route or a review submission under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review). For each, the System Certification Record states:
+- **Concerns raised in review and decision:** every objection, dissent, concern, and challenge raised during forum review or in reaching the outcome — from any forum component, deciding-body member, steward, operator, or affected party.
+
+  This covers concerns raised via a challenge route or a review submission under [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions). For each, the System Certification Record states:
   - who raised it (or that the submitter is anonymous or confidential) and what was raised;
   - how it was resolved, or why it remains open; and
   - any certification condition, reliance limit, or reopening trigger it produced;
-- **Review submissions log:** the log kept under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review), published with the System Certification Record;
+- **Review submissions log:** the log kept under [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions), published with the System Certification Record;
 - **Cause finding:** where the review, a recertification, a reopened review, or a fresh review found misalignment or a defect (see [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment)):
   - whether the misalignment or defect is design-caused, operating-caused, or not yet determined; and
   - the evidence relied on;

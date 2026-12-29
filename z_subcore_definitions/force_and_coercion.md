@@ -28,7 +28,7 @@ This file is the constitutional owner of definitions on **force and coercion** u
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Accountability** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Accountability** leg, **Continuity** aim (primary). Scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Cross-leg note: integrative with **Continuity** where irreversible harm is implicated.
 - Continuity disambiguation: Distinguish constitutional **Continuity** aim from operational force protocols.
 - Chapter Two (*Values and Principles*) basis: Chapter Two §14.1, §17.1, §19.1, §15 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
@@ -239,7 +239,7 @@ See **Anti-Segmentation Principle**.
   - Principles:
     - [12.1.3 Proportionality](../core_02.020_interaction_interpretation.md#1213-proportionality)
     - [Chapter Two §12.1.5 Rights-Collision Decision Test](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (combatant-status doubt and non-combatant protection).
-- Owner floor: [Article XXVI-A](../core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*); interacts with [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) on autonomous-targeting compliance.
+- Owner floor: [Article XXVI-A](../core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Interacts with [Article XXVI-B](../core_04.040_rights_part_e.md#article-xxvi-b-autonomous-lethal-systems-and-autonomous-coercion-tools) (*Autonomous Lethal Systems and Autonomous Coercion Tools*) on autonomous-targeting compliance.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](force_and_coercion.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Use of Force](force_and_coercion.md#defa45-use-of-force),
@@ -311,7 +311,12 @@ See **Anti-Segmentation Principle**.
   - Principles:
     - [3. Foundational Objective: Wellbeing](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)
     - [13. Prohibition on Absolute Override](../core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override) (non-trivial restriction and dignity floor read-with **Article XXIX-B** (*Restriction Floors*)).
-- Owner floor: [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Categorical prohibition of irreversible deprivation of life as a justice measure*). Interaction pointers: the least-restrictive and time-bounded floor in the same Article (durable-containment discipline); [Article XXXII](../core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) (*Constitutional Evolution and Non-Entrenchment*) non-entrenchment; [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance and "no durable exception authority" rule.
+- Owner floor: [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Categorical prohibition of irreversible deprivation of life as a justice measure*).
+
+  Interaction pointers:
+  - the least-restrictive and time-bounded floor in the same Article (durable-containment discipline);
+  - [Article XXXII](../core_04.060_rights_part_g.md#article-xxxii-constitutional-evolution-and-non-entrenchment) (*Constitutional Evolution and Non-Entrenchment*) non-entrenchment; and
+  - [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance and "no durable exception authority" rule.
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](force_and_coercion.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility),
@@ -344,7 +349,9 @@ See **Anti-Segmentation Principle**.
   - **Out of scope:**
     - durable but reversible containment under [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*), subject to its duration-limit, review-cadence, and restoration discipline;
     - [Voluntary Discontinuation](system_certification.md#defc-i43-voluntary-discontinuation) (the sentient's own freely-formed decision under [Article VII-D](../core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) (*Voluntary Discontinuation of One's Own Existence*)); and
-    - overt [Use of Force](force_and_coercion.md#defa45-use-of-force), [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm), and [Autonomous Lethal System](force_and_coercion.md#defa42-autonomous-lethal-system) or [Autonomous Coercion Tool](force_and_coercion.md#defa41-autonomous-coercion-tool) operation governed by **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) under their own owner-floor discipline even where effects are irreversible, without read-across authorizing a deprivation measure.
+    - overt [Use of Force](force_and_coercion.md#defa45-use-of-force) and [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm), along with [Autonomous Lethal System](force_and_coercion.md#defa42-autonomous-lethal-system) or [Autonomous Coercion Tool](force_and_coercion.md#defa41-autonomous-coercion-tool) operation.
+
+      These are governed by **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) under their own owner-floor discipline even where effects are irreversible, without read-across authorizing a deprivation measure.
 <a id="irreversible-deprivation-measure-measurements"></a>
 <a id="irreversible-deprivation-measure-constitutional-a"></a>
 - **How to measure and assess**
@@ -395,7 +402,9 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream: Principles: [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) (**Necessity**, **Proportionality**, high scrutiny); [12. Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (emergency / escalation read-with **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*)).
-- Owner floor: [Article XXVI-A](../core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Overt-power counterpart to the covert-power limits of [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*). Non-conflation: this entry does not authorize, extend, or predicate involuntary deprivation of life under **Article XXIX-B** (*Categorical prohibition of irreversible deprivation of life as a justice measure*, as revised); read with [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure).
+- Owner floor: [Article XXVI-A](../core_04.040_rights_part_e.md#article-xxvi-a-use-of-force-armed-conflict-and-military-power-limits) (*Use of Force, Armed Conflict, and Military-Power Limits*). Overt-power counterpart to the covert-power limits of [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+
+  Non-conflation: this entry does not authorize, extend, or predicate involuntary deprivation of life under **Article XXIX-B** (*Categorical prohibition of irreversible deprivation of life as a justice measure*, as revised). Read with [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure).
 - Cluster component: [Def.A4 *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](force_and_coercion.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm).
 - Read with:
   - [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm),
@@ -556,7 +565,7 @@ See **Anti-Segmentation Principle**.
     - the limits on the powers themselves, which the Articles on force and covert power in Chapter Four, Part E, set;
     - each covered body's own duties, which its own subcore sets.
   - **Depends on:** [Use of Force](force_and_coercion.md#defa45-use-of-force).
-  - The rules are stated in [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight); this entry gives only the meaning of the term.
+  - The rules are stated in [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight). This entry gives only the meaning of the term.
 <a id="exceptional-powers-oversight-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

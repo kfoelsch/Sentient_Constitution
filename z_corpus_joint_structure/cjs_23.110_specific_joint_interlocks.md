@@ -128,7 +128,9 @@ A hybrid design that names home and rotating roles but omits **CJS-23.110 §1.2*
 
 **Who this covers:**
 
-- **Institution decision bodies** — committees, divisions, and similar bodies below a parent institution that make binding decisions, within the **Class C and above** applicability of **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*). Owner detail: **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*). Router topic: **CJS-R01** in **CJS-0.105 §1** (*Cross-File Routing*).
+- **Institution decision bodies** — committees, divisions, and similar bodies below a parent institution that make binding decisions, within the **Class C and above** applicability of **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
+
+  Owner detail: **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*). Router topic: **CJS-R01** in **CJS-0.105 §1** (*Cross-File Routing*).
 - **Forum chambers and panels** — chambers, divisions, and designated panels under **CF-15.405 §7** (*Chamber Creation, Identification, and Family Boundary*) through **CF-15.405 §10** (*Specialist and Technical Chamber Discipline*):
   - **CJS-0.105 §1** (*Cross-File Routing*): router topic **CJS-R02**.
   - **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*): the **Class C** institutional design minimum applies even where other governed systems are below Class C.

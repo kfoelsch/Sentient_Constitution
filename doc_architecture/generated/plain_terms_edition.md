@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **532** of **976** headings carry a gloss (55%).
+Coverage: **532** of **977** headings carry a gloss (54%).
 
 ## Contents
 
@@ -36,7 +36,7 @@ Coverage: **532** of **976** headings carry a gloss (55%).
 - [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (46/54 glossed)
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/31 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
-- [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-fifteen-standards-routing-and-forum-cases) — `core_15.000_forum.md` (6/34 glossed)
+- [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-fifteen-standards-routing-and-forum-cases) — `core_15.000_forum.md` (6/35 glossed)
 - [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) — `core_16.000_forum_families_escalation_timeliness_support.md` (9/51 glossed)
 - [CHAPTER SEVENTEEN: ASSEMBLIES](#chapter-seventeen-assemblies) — `core_17.000_assemblies.md` (12/40 glossed)
 - [CHAPTER EIGHTEEN: ENFORCEMENT](#chapter-eighteen-enforcement) — `core_18.000_enforcement.md` (9/22 glossed)
@@ -4292,7 +4292,7 @@ a public apology in an anti-constitutional misconduct case must meet the general
 
 ## CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES
 
-Source file: [`core_15.000_forum.md`](../../core_15.000_forum.md) · 6/34 headings glossed
+Source file: [`core_15.000_forum.md`](../../core_15.000_forum.md) · 6/35 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4455,6 +4455,12 @@ a case reaches a forum either as a direct case or as a review case that contests
 *(no plain-terms gloss in source)*
 
 [Source](../../core_15.000_forum.md#57-keeping-forum-case-records)
+
+##### 5.8 Review Submissions
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_15.000_forum.md#58-review-submissions)
 
 #### 6. Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture
 
@@ -5478,7 +5484,7 @@ one procedure amends the core files, the subcore, and the implementation text, a
 
 ##### 3.2 Proposal, Hearing, and Comment Window
 
-anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the stewards of a Class A, B, or C system or institution does, or the institution that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.
+anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the decision-makers of any one Independent Office does, every steward of a Class A, B, or C system or institution agrees, or the institution that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.
 
 [Source](../../core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)
 
@@ -5500,11 +5506,11 @@ anyone can put a change to this Constitution on the Forum Case Record. To get th
 
 [Source](../../core_21.000_amendment_ratification.md#323-counting-sign-off)
 
-###### 3.2.4 Counting a Forum or Steward Majority
+###### 3.2.4 Counting a Forum, Office, or Steward Decision
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_21.000_amendment_ratification.md#324-counting-a-forum-or-steward-majority)
+[Source](../../core_21.000_amendment_ratification.md#324-counting-a-forum-office-or-steward-decision)
 
 ###### 3.2.5 Amendment Comment Window
 
@@ -5538,7 +5544,7 @@ if you are changing something that touches rights, forums' paths, or integrity r
 
 #### 5. Burden of Justification and Public Traceability
 
-proposals have to show their work — who is affected, what might go wrong, and why the change still clears the non-regression bar — vague hand-waving about "necessity" is not enough. For any significant amendment, the independent Public Policy Office checks that work in public before the decision.
+proposals have to show their work — who is affected, what might go wrong, and why the change still clears the non-regression bar — vague hand-waving about "necessity" is not enough. For any significant amendment, the independent Public Policy Office checks that work in public before the decision. If that office is the one proposing, someone independent of it does the evaluation instead.
 
 [Source](../../core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)
 

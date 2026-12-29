@@ -38,7 +38,7 @@ Public Support and Care Office is the constitutional owner of **survival-floor d
 
 - **The floor and funding:** assemblies enact benefit levels above the constitutional floor, and the [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) pays survival-floor commitments first before discretionary spending. This office delivers those entitlements neutrally and without delay.
 - **Health and housing:** the [Public Health Office](subcore_07.living_health.md#public-health-office) handles population health and medicines, and the [Public Housing Office](subcore_07.living_housing.md#public-housing-office) handles housing access and healthy homes. This office delivers food, subsistence, care, and accessibility support alongside them.
-- **Data and needs:** the [Public Information Office](subcore_07.records_information.md#public-information-office) publishes cost-of-living and poverty measures; this office uses those published baselines to flag adequacy shortfalls.
+- **Data and needs:** the [Public Information Office](subcore_07.records_information.md#public-information-office) publishes cost-of-living and poverty measures. This office uses those published baselines to flag adequacy shortfalls.
 - **Family protection:** any coercive intervention or removal of a developing sentient requires a forum order under [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*). This office provides support, never punitive family separation.
 
 **Subcore scope:** The office:
@@ -63,7 +63,7 @@ Public Support and Care Office is the constitutional owner of **survival-floor d
 
 - **No one falls through paperwork:**
   - survival-floor support uses plain, accessible, trauma-informed intake with automatic enrollment wherever lawful records show eligibility; and
-  - benefits never terminate abruptly over an administrative error or pending appeal; interim support continues until a challenge is decided; and
+  - benefits never terminate abruptly over an administrative error or pending appeal. Interim support continues until a challenge is decided; and
 - **Care and dignity stay intact:**
   - poverty or disability is never treated as neglect or a basis to separate a family; and
   - caregivers and disabled sentients receive reliable, portable support and respite without arbitrary stigma.
@@ -86,7 +86,7 @@ Public Support and Care Office is the constitutional owner of **survival-floor d
 Survival, care, and accessibility are Rights-Floor guarantees, not political favors. Placing their administration in an Independent Office prevents three chronic failures:
 
 - **Administrative rationing:** politically directed agencies often cut spending quietly by adding paperwork hurdles, steep benefit cliffs, and arbitrary disqualifications that push eligible sentients out.
-- **Invisible care collapse:** unpaid family and community caregivers sustain developing and disabled sentients; without dependable respite and support, burnout triggers preventable crises and institutionalization.
+- **Invisible care collapse:** unpaid family and community caregivers sustain developing and disabled sentients. Without dependable respite and support, burnout triggers preventable crises and institutionalization.
 - **Patronage and stigma:** neutral, rule-based delivery outside political control ensures that receiving support never depends on political loyalty or degrading scrutiny.
 
 **Grounded in:**
@@ -150,7 +150,7 @@ The office delivers the statutory survival and economic floor on these terms:
 
 - **Low-friction access:** intake is available face to face, by voice, on paper, and digitally in plain language and accessible formats. Where a sentient faces immediate hunger or destitution, same-day emergency subsistence relief issues on self-attestation, verified afterward without humiliating intrusion.
 - **No punitive cliffs:** where a benefit phases out as earned income rises, the office administers smooth, gradual tapers enacted in statute and flags any statutory cliff that creates a net loss from working to the governing authority and the [Public Policy Office](subcore_07.planning_policy.md#public-policy-office).
-- **Continuation during review:** an existing survival-floor payment is never halted without advance plain-language written notice and an opportunity to contest; if challenged, payment continues until a Sentient Forum decides the matter.
+- **Continuation during review:** an existing survival-floor payment is never halted without advance plain-language written notice and an opportunity to contest. If challenged, payment continues until a Sentient Forum decides the matter.
 
 <a id="42-adequacy-monitoring"></a>
 #### 4.2 Adequacy Monitoring
@@ -177,7 +177,7 @@ Where sentients have the money but find nothing to buy, the office tells the one
 The office supports care relationships on three principles:
 
 - **Caregiver recognition and respite:** family and community caregivers providing intensive care for developing, elderly, or disabled sentients qualify for direct care stipends, scheduled respite care, and emergency backup care so caregivers can rest under [Article III-E](../core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
-- **Non-separation first:** when a household with developing or dependent sentients faces material strain, the office supplies material, housing-linked, and respite support first; lack of income or disability is never treated as a basis to separate a family.
+- **Non-separation first:** when a household with developing or dependent sentients faces material strain, the office supplies material, housing-linked, and respite support first. Lack of income or disability is never treated as a basis to separate a family.
 - **Graduated voice:** support plans for developing sentients involve them directly in proportion to their growing capability under [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
 
 <a id="6-accessibility-and-disability-support"></a>

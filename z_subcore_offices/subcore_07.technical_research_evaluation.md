@@ -138,7 +138,9 @@ These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** its published competency gate covers:
   - **Methods:** scientific methodology, experimental and observational design, statistical inference, replication, and research integrity; and
-  - **Fields evaluated:** the fields whose claims the office evaluates, such as medicine and health, the life sciences, the physical sciences and engineering, ecology and the earth sciences, agriculture and food, labor and economics and the other social sciences, and computing and information technology, so that those who rate a claim know how evidence is made and where it misleads in that field.
+  - **Fields evaluated:** the fields whose claims the office evaluates, such as medicine and health, the life sciences, the physical sciences and engineering, ecology and the earth sciences, agriculture and food, labor and economics and the other social sciences, and computing and information technology.
+
+    This ensures those who rate a claim know how evidence is made and where it misleads in that field.
 
   The members cover these fields together, and the office adds a field to its published competency gate when it begins evaluating claims in that field. The competency gate is set under [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Subcore 11-A §4.2 Guarding against Gatekeeping](../subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
 - **Named parties:** every author, sponsor, and publisher whose claim the office evaluates.
@@ -180,7 +182,9 @@ The office selects and rates claims on these terms:
     - the [Public Risk Office](subcore_07.technical_risk.md#public-risk-office); or
     - the [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office), on a research request under [Public Safety Office §11.6 Research Requests](subcore_07.oversight_safety.md#116-research-requests); or
   - a public request or discrepancy in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*) that meets the office's published priority rules.
-- **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Public Information Office §5 The Confidence Ladder](subcore_07.records_information.md#5-the-confidence-ladder), assessing confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
+- **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Public Information Office §5 The Confidence Ladder](subcore_07.records_information.md#5-the-confidence-ladder).
+
+  It assesses confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XXII-D](../core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
 - **Lower rungs are not violations:** early, exploratory, preliminary, or single-study work is labeled accurately on Rungs 1 to 4 with its limitations stated. A low rung reflects the current state of evidence, never a finding of misconduct or violation.
 
 <a id="42-publishing-and-updating"></a>
@@ -228,7 +232,9 @@ To fulfill the strong presumption of independent replication and adversarial rev
 Replication funding and selection follow these rules:
 
 - **Dedicated replication budget:** the office's protected funding track includes a published allocation for commissioning independent replications, reanalyses, and adversarial reviews of Material Impact policy-relevant, safety-relevant, or dependency-relevant claims.
-- **Open, conflict-screened calls:** replication and adversarial-review awards are made through published, open calls to qualified teams that are independent of the original authors, sponsors, and interested parties. Shared data, methods, funding, or institutional ties are disclosed and screened under [Public Information Office §5.2.1 Assessing the Evidence](subcore_07.records_information.md#521-assessing-the-evidence).
+- **Open, conflict-screened calls:** replication and adversarial-review awards are made through published, open calls to qualified teams that are independent of the original authors, sponsors, and interested parties.
+
+  Shared data, methods, funding, or institutional ties are disclosed and screened under [Public Information Office §5.2.1 Assessing the Evidence](subcore_07.records_information.md#521-assessing-the-evidence).
 
 <a id="52-doing-and-publishing-the-work"></a>
 #### 5.2 Doing and Publishing the Work
@@ -261,7 +267,9 @@ Where a claim is relied on for a public decision or high-impact system and under
 The office maintains a public, machine-readable, prestige-free registry linking scientific and empirical claims to their verification history:
 
 - **What the registry holds:** links between original claims and independent replications, adversarial reviews, null results, reanalyses, author corrections, expressions of concern, supersessions, and retractions, together with any office confidence rating.
-- **Open submission without prestige gates:** any sentient or institution may submit a good-faith replication, null result, reanalysis, or correction request without journal-brand or affiliation barriers. The registry clearly distinguishes office-evaluated findings from unrated external submissions, as [Public Information Office §5 The Confidence Ladder](subcore_07.records_information.md#5-the-confidence-ladder) requires.
+- **Open submission without prestige gates:** any sentient or institution may submit a good-faith replication, null result, reanalysis, or correction request without journal-brand or affiliation barriers.
+
+  The registry clearly distinguishes office-evaluated findings from unrated external submissions, as [Public Information Office §5 The Confidence Ladder](subcore_07.records_information.md#5-the-confidence-ladder) requires.
 - **Permanent correction trail:** earlier versions, ratings, and claims remain visible beside later corrections, amendments, and supersessions so the scientific record cannot be quietly altered or erased.
 - **Privacy and safety limits:** the registry respects [Subcore 7-A §7.1 Information Handling and Privacy](../subcore_07.010_independent_body_requirements.md#71-information-handling-and-privacy) and the narrow privacy, biosafety, and security limits of **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*).
 

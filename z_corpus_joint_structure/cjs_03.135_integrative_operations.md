@@ -53,14 +53,14 @@ This family holds clusters that require simultaneous satisfaction across Tetrad 
     - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*)
   - **Oversight, participation and accountability:**
     - **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
-    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*) and **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
     - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
     - **CJS-3.125 §12** (*Accountability: Burden-of-Justification and Constraint Terms*);
   - **Accountability:**
     - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) — Distributed and Proportional Authority
     - **CJS-3.125 §13 — Procedural Integrity and Adjudication**
 - Constitutional basis:
-  - Constitutional frame: **Integrative** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Integrative** leg, **Flourishing** aim (primary). Scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Cross-leg note: **Oversight** and **Accountability** — secrecy limits must remain auditable and challengeable.
   - Chapter Two (*Values and Principles*) basis: §14.2, §17.2, §17, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
@@ -201,14 +201,14 @@ No permanent secrecy and anti-normalization discipline
     - **[Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)**
     - Constitutional hooks in **Articles X** (*Self-Determination, Agency, and Participation*), **XVII** (*Right to Reliable and Trustworthy Systems*), **XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*), and **XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)
   - **Joint Structure:**
-    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*) and **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
     - **CJS-3.130 §21** (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*);
     - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
     - **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*).
   - **Other corpora:**
     - [CF-15.450](../z_corpus_forum/cf_15.450_forum_continuity.md#cf-15450-forum-continuity) (*Forum continuity*) through [CF-15.460](../z_corpus_forum/cf_15.460_emergency_adjudication.md#cf-15460-emergency-adjudication) (*Emergency adjudication*) — Forum continuity, fallback operation, and emergency adjudication.
 - Constitutional basis:
-  - Constitutional frame: **Integrative** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Integrative** leg, **Continuity** aim (primary). Scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Cross-leg note: **Accountability** and **Continuity** — technical complement to **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*) governance authorization.
   - Continuity disambiguation: Distinguish technical intervention integrity from constitutional **Continuity** aim language.
   - Chapter Two (*Values and Principles*) basis: §14.1, §17.1, §17, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -273,7 +273,9 @@ Attribution, records, and transparency defaults
 *In plain terms: interventions must be attributable, documented, reconstructable, and transparent by default.*
 
 - **What it is**
-  - **In scope:** Interventions must be attributable, documented, reconstructable, and transparent by default. Any temporary restriction on notice, disclosure, participation, audit access, restoration, exit, interoperability, governance authority, or review materials must be narrow, justified, time-bound, and subject to mandatory forum review while it persists where it materially affects rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues.
+  - **In scope:** Interventions must be attributable, documented, reconstructable, and transparent by default.
+
+    Any temporary restriction on notice, disclosure, participation, audit access, restoration, exit, interoperability, governance authority, or review materials must be narrow, justified, time-bound, and subject to mandatory forum review while it persists where it materially affects rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in attribution, records, and transparency defaults.
 <a id="attribution-records-and-transparency-defaults-a"></a>
 - **How to measure and assess**
@@ -307,7 +309,9 @@ Emergency technical-coupling discipline
 *In plain terms: emergency technical interventions must be minimal, proportionate, time-bounded, subject to mandatory forum review that starts inside the prompt-review window where they materially affect rights or governance authority, and rolled back or restored where feasible.*
 
 - **What it is**
-  - **In scope:** Emergency technical interventions must be minimal, proportionate, time-bounded, subject to mandatory forum review begun inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)) where they materially affect rights or governance authority, and rolled back or restored where feasible.
+  - **In scope:** Emergency technical interventions must be minimal, proportionate, time-bounded, and rolled back or restored where feasible.
+
+    Where they materially affect rights or governance authority, they are subject to mandatory forum review begun inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in emergency technical-coupling discipline.
 <a id="emergency-technical-coupling-discipline-a"></a>
 - **How to measure and assess**

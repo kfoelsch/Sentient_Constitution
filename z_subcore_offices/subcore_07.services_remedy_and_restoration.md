@@ -189,7 +189,9 @@ The office tracks milestones, holds escrow, and bridges urgent insolvency gaps:
 
 Delivery protects survivors and escalates defaults:
 
-- **Survivor-safe delivery:** apply [Subcore 18-E — Trauma-Informed Participation, Safe Contact, and Data Protection](../subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection) during intake, contact, and remedy delivery. In cases involving domestic violence, coercive control, or violence risk, keep survivor locations, accounts, and protective details strictly shielded from the liable party under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](../subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+- **Survivor-safe delivery:** apply [Subcore 18-E — Trauma-Informed Participation, Safe Contact, and Data Protection](../subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection) during intake, contact, and remedy delivery.
+
+  In cases involving domestic violence, coercive control, or violence risk, keep survivor locations, accounts, and protective details strictly shielded from the liable party under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](../subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
 - **Default escalation:** where a liable party misses a milestone, conceals assets, or attempts evasion through restructuring, the office documents the default and refers it to the supervising forum and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](../core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) processes.
 
 <a id="5-restoration-reassessment-intake-and-staged-re-entry-administration"></a>
@@ -324,7 +326,9 @@ These apply in full:
 For this office:
 
 - *Public trail, reporting, and audit:*
-  - **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable. Individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](../subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+  - **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributions, insolvency-bridge accounting, and remedy-parity ratios stay open and machine-readable.
+
+    Individual case files, survivor locations, and protected personal data stay restricted under [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](../subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
   - **Yearly report:** its milestone compliance against [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), the share of ordered remedies verified delivered on time, and reassessment intake wait times.
   - **Audit:** the reviewer audits its escrow accounts, verification accuracy, survivor-privacy controls, conflict screening, and parity reporting.
 - *Challenge and scaling:*

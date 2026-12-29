@@ -1687,7 +1687,7 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 - **Sortition bodies:** Selected members of a sortition body get the strictest level of these floors.
   - **Private contact barred:** Private contact with them about the matter is barred except through the open briefing record, as [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) requires.
-  - **Lot drawn from an elected pool:** In a standing assembly drawn from an elected pool, the bar applies to contact by an **interested party**. A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record ([Subcore 19-D §6 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool)).
+  - **Lot drawn from an elected pool:** In a standing assembly drawn from an elected pool, the bar applies to contact by an **interested party**. A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record ([Subcore 19-D §7 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#7-lot-drawn-from-an-elected-pool)).
 - **Later roles and post-service conflicts:** Discussing or taking a later role, employment, contract, or benefit with an **interested party** is governed by [**Article XVI-B**](#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), including its cooling-off period.
 
 #### Article XVI-B: Conflicts of Interest, Gifts, and Benefits

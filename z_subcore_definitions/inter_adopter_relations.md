@@ -57,7 +57,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight** and **accountability**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight** and **accountability** — and [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
 - Downstream:
   - [Subcore 13-A §3 Gatekeeper Checks Across Adopters](../subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters) (*who sets a level of trust, the technical advice, and the review of a departure from it*); and
   - [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) (*the forum authority assignment is carried provisionally in the Adoption Transition Record and settled in the Adoption Charter*).
@@ -120,7 +120,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness** — and [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
 - Downstream:
   - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (*who may ask, what the answer says, the check-answer window, and what no one may do with the answer*);
   - [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](../core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust); and
@@ -183,7 +183,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight** and **accountability**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight** and **accountability** — and [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
 - Downstream:
   - [Subcore 13-A §3 Gatekeeper Checks Across Adopters](../subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters) (*adopters may agree common standards, and levels of trust between adopters that follow one may follow it*); and
   - [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) (*the Adoption Charter lists the standards the adopter has agreed with other adopters*).
@@ -232,7 +232,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness** — and [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
 - Downstream:
   - [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](../core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust);
   - [Subcore 13-A §3 Gatekeeper Checks Across Adopters](../subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters) (*the four levels of trust, the lock floor, who sets a level of trust, lowering, and keys*); and

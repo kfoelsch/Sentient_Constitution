@@ -41,7 +41,7 @@ Public Housing Office is the constitutional owner of **the public watch over hou
 - **The right:** [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) guarantees stable shelter and protects against arbitrary eviction. The office serves that right and does not narrow it.
 - **The standards:** the Public Standards Office writes the technical standards for safe and healthy homes, and an assembly decides which of them bind owners and builders.
 - **The inspector:** the Public Safety Office counts harm, and the Public Inspection Office inspects. The office that arranges or helps pay for the repair is never the one that judges whether it was done safely.
-- **The builders and owners:** builders, owners, cooperatives, and community associations build and run homes. The office funds and arranges; it is not a landlord.
+- **The builders and owners:** builders, owners, cooperatives, and community associations build and run homes. The office funds and arranges. It is not a landlord.
 
 **Subcore scope:** The office:
 

@@ -81,7 +81,7 @@ The system tags each Forum Case Record entry with a retention class when the ent
 - *Sentience status, offline operation, and pending review:*
   - Sentience-Status adjudication records;
   - records made on paper or offline during degraded operation under **CF-15.465 §7** (*Publication, Retention, and Reconciliation*); and
-  - an entry recording an earlier disposition or closure while contest, appeal, or secondary review remains pending; the matter closes for physical backup only at final disposition with no review pending.
+  - an entry recording an earlier disposition or closure while contest, appeal, or secondary review remains pending. The matter closes for physical backup only at final disposition with no review pending.
 
 **Physical backup.** A physical backup is a durable copy held offline and apart from the forum's own systems, on paper or write-once offline media, so that a capture, outage, or ransomware event cannot reach it.
 - *Timing and integrity tie:*
@@ -126,7 +126,9 @@ The two shelves divide public-facing entries from restricted or sealed material:
 - **Library:** It holds every entry tagged public-facing, published when the action is taken under **CF-15.445 §5.2** (*Publication Timeliness*):
   - It also holds a status marker for each item in the Archive: the fact of action taken, the restriction basis, and the later publication or reconstruction path.
   - Where a specific lawful order bars even the marker, the forum records the order and its basis, and the marker appears when the bar ends under **CF-15.445 §5.2** (*Publication Timeliness*).
-- **Archive:** It holds every entry and evidence artifact tagged restricted or sealed, whole and hashed. Access follows the published terms or a lawful order, under **CF-15.415 §10** (*Restricted Information Authority*), and the audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as [§3 Access Classes](#3-access-classes) allows. Sealing never ends the review or reconstruction path, and an item is released to the Library when its restriction ends.
+- **Archive:** It holds every entry and evidence artifact tagged restricted or sealed, whole and hashed. Access follows the published terms or a lawful order, under **CF-15.415 §10** (*Restricted Information Authority*).
+
+  The audit-facing, contest-integrity-facing, and external-assurance-facing access classes reach it as [§3 Access Classes](#3-access-classes) allows. Sealing never ends the review or reconstruction path, and an item is released to the Library when its restriction ends.
 
 <a id="52-custody-backups-and-scope"></a>
 

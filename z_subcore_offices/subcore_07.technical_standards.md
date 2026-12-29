@@ -157,7 +157,9 @@ Every published standard stays open and brand-neutral:
 Every division handles proprietary checks, adoption, and updates on these terms:
 
 - **Confidential formula verification, public hazards:** where a party submits proprietary manufacturing or formula details under [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*), the division verifies them confidentially while publishing every hazard, persistence risk, allergen, and untested gap openly.
-- **Baseline for public works, model codes for assemblies:** published standards govern publicly funded infrastructure and public systems automatically unless an assembly explicitly overrides a standard with published reasons and a [Public Risk Office](subcore_07.technical_risk.md#public-risk-office) review. For private activity, the office's standards serve as open model codes that assemblies may enact into binding general rules under [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide).
+- **Baseline for public works, model codes for assemblies:** published standards govern publicly funded infrastructure and public systems automatically unless an assembly explicitly overrides a standard with published reasons and a [Public Risk Office](subcore_07.technical_risk.md#public-risk-office) review.
+
+  For private activity, the office's standards serve as open model codes that assemblies may enact into binding general rules under [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide).
 - **Scheduled review:** every standard states its review cycle and is updated openly when real-world safety or durability evidence changes.
 
 <a id="5-nine-core-technical-divisions"></a>

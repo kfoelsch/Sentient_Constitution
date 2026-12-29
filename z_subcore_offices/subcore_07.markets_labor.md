@@ -38,7 +38,7 @@ Public Labor Office is the constitutional owner of **labor-standards investigati
 
 - **Physical safety:** the [Public Inspection Office](subcore_07.oversight_inspection.md#public-inspection-office) inspects workplaces for physical hazards and issues danger stops, and the [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office) counts injuries and near misses. This office investigates wages, hours, rest, misclassification, discrimination, and coercion.
 - **Public pay and survival support:** the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office) sets pay formulas for public roles, and the [Public Support and Care Office](subcore_07.living_support_and_care.md#public-support-and-care-office) delivers survival and care entitlements. This office checks employer compliance across both private and public workplaces.
-- **Market collusion:** the [Public Market Integrity Office](subcore_07.markets_market_integrity.md#public-market-integrity-office) investigates inter-firm wage-fixing cartels and non-compete market restraints; this office investigates employer-level labor violations and coordinates where the two overlap.
+- **Market collusion:** the [Public Market Integrity Office](subcore_07.markets_market_integrity.md#public-market-integrity-office) investigates inter-firm wage-fixing cartels and non-compete market restraints. This office investigates employer-level labor violations and coordinates where the two overlap.
 - **Binding orders:** Sentient Forums and Institutional Forums adjudicate labor violations and order back pay, reinstatement, and structural remedies.
 
 **Subcore scope:** The office:
@@ -54,7 +54,7 @@ Public Labor Office is the constitutional owner of **labor-standards investigati
 
 **Out of scope:** The office investigates labor compliance and runs neutral association votes. It does not:
 
-- **Impose unilateral fines or adjudicate disputes:** issue binding violation findings, fines, or damages on its own authority; binding remedies require a forum order;
+- **Impose unilateral fines or adjudicate disputes:** issue binding violation findings, fines, or damages on its own authority. Binding remedies require a forum order;
 - **Set general private wages:** set statutory minimum wages, which assemblies enact under [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), or set public-role pay schedules (`Public Compensation Office`);
 - **Conduct physical safety inspections:** issue physical danger stops, which belongs to the Public Inspection Office; or
 - **Compel union membership:** force any sentient to join or leave a worker association, respecting consent in association under [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
@@ -219,7 +219,7 @@ No other office directs a labor audit, association ballot, or forum referral.
 
 These offices handle physical hazards, injury data, and household subsistence:
 
-- **Public Inspection Office and Public Safety Office:** whenever a labor investigator encounters an immediate physical hazard, it notifies the [Public Inspection Office](subcore_07.oversight_inspection.md#public-inspection-office) at once; aggregate fatigue and hours trends are shared with the [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office) without personal identifiers.
+- **Public Inspection Office and Public Safety Office:** whenever a labor investigator encounters an immediate physical hazard, it notifies the [Public Inspection Office](subcore_07.oversight_inspection.md#public-inspection-office) at once. Aggregate fatigue and hours trends are shared with the [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office) without personal identifiers.
 - **Public Support and Care Office:** [Public Support and Care Office](subcore_07.living_support_and_care.md#public-support-and-care-office) coordinates warm, consent-based emergency relief for workers escaping coercive labor or sudden retaliatory job loss.
 
 <a id="72-market-contracting-information-and-remedy-offices"></a>

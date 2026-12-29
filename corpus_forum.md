@@ -37,7 +37,9 @@ This page is the non-operative navigation home for the Forums layer. The substan
     - [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*); and
     - [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) where forums support the Adoption Transition
 - Chapter Fifteen (*Standards, Routing, and Forum Cases*) owns [supervision, routing, forum cases, and transfer](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), and [forum-family definitions, escalation, timeliness, and support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)
-- [The certification and standing tracks](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together): Chapters Eight (*System Alignment, Certification, and Evaluation*) through Thirteen (*Final Effect, Restoration, and Enforcement*) cover system and institutional certification; Chapters Ten (*Standing Assessment*) through Fourteen (*Anti-Constitutional Misconduct Designation*) cover standing. Forums supervise, hear, and route matters without replacing standing measurement owners
+- [The certification and standing tracks](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together): Chapters Eight (*System Alignment, Certification, and Evaluation*) through Thirteen (*Final Effect, Restoration, and Enforcement*) cover system and institutional certification.
+
+  Chapters Ten (*Standing Assessment*) through Fourteen (*Anti-Constitutional Misconduct Designation*) cover standing. Forums supervise, hear, and route matters without replacing standing measurement owners.
 
 **Siblings:**
 

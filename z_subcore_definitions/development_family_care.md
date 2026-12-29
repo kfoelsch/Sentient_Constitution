@@ -137,7 +137,7 @@ This file is the constitutional owner of definitions on **development, family, a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Owner floor: [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*).
-- Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation); read with [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) where derivation or parent-system care is materially implicated.
+- Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation). Read with [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) where derivation or parent-system care is materially implicated.
 </details>
 
 <br>
@@ -181,7 +181,7 @@ This file is the constitutional owner of definitions on **development, family, a
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Owner floor: [Article VIII-C: Creating New Sentients](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) and [Article VIII-D: Large-Scale Creation](../core_04.010_rights_part_b.md#article-viii-d-large-scale-creation).
 - Cluster component: [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) nested sub-block within [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation).
-- Boundary: ordinary biological conception, pregnancy, gestation, and childbirth route to [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy); care after a child exists routes to [**Def.P3** *Best-Interest Standard*](development_family_care.md#defp31-best-interest-standard) / [Developing Sentient](development_family_care.md#defp32-developing-sentient).
+- Boundary: ordinary biological conception, pregnancy, gestation, and childbirth route to [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy). Care after a child exists routes to [**Def.P3** *Best-Interest Standard*](development_family_care.md#defp31-best-interest-standard) / [Developing Sentient](development_family_care.md#defp32-developing-sentient).
 </details>
 
 <br>
@@ -251,7 +251,10 @@ This file is the constitutional owner of definitions on **development, family, a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Owner floor: [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*).
-- Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation); [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) where developing-sentient separation is materially implicated; [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) where derived-sentient separation is materially implicated.
+- Cluster component:
+  - [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation);
+  - [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) where developing-sentient separation is materially implicated; and
+  - [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) where derived-sentient separation is materially implicated.
 </details>
 
 <br>
@@ -364,8 +367,8 @@ This file is the constitutional owner of definitions on **development, family, a
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*); read with **Article VIII-C** (*Creating New Sentients*) and **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) where derivation, instantiation, or parent-system relationships are materially implicated.
-- Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation); [**Def.P4** *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)* where autonomy and agency routing materially applies.
+- Owner floor: [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*). Read with **Article VIII-C** (*Creating New Sentients*) and **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*) where derivation, instantiation, or parent-system relationships are materially implicated.
+- Cluster component: [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation). Also [**Def.P4** *Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity](agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)* where autonomy and agency routing materially applies.
 - Read with:
   - [Consent](agency_consent_expression.md#defp-s12-consent),
   - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency),
@@ -447,7 +450,7 @@ This file is the constitutional owner of definitions on **development, family, a
   - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient);
   - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent);
   - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship).
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Participation** leg, **Flourishing** aim (primary). Scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Chapter Two (*Values and Principles*) basis: Chapter Two §7, §7.1, §14.1 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 
 </details>
@@ -473,7 +476,7 @@ It prevents status, best-interest, and scaling framings from being separated in 
 **Cluster members.** This cluster comprises:
 
 - **Developing-sentient definitions:**
-  - [Developing Sentient](development_family_care.md#defp32-developing-sentient) — who counts as still emerging in capability; full Rights Floor attaches;
+  - [Developing Sentient](development_family_care.md#defp32-developing-sentient) — who counts as still emerging in capability (full Rights Floor attaches);
   - [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) — how decisions about them must be made;
   - [Graduated Capability](development_family_care.md#defp33-graduated-capability) — how participation and rights-exercise scale as capability develops; and
   - [Youth Seat](development_family_care.md#defp34-youth-seat) — a reserved seat on an organized body for a sentient who is, or recently was, developing.
@@ -497,7 +500,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Owner floor: [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*) — *Best-interest standard* provision.
-- Cluster component: [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability); [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) where care, derivation, or instantiation contexts invoke best-interest.
+- Cluster component: [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability). Also [Family, Care, Reproductive Autonomy, and Instantiation](development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) where care, derivation, or instantiation contexts invoke best-interest.
 - Read with:
   - [Developing Sentient](development_family_care.md#defp32-developing-sentient),
   - [Graduated Capability](development_family_care.md#defp33-graduated-capability),
@@ -511,7 +514,9 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The substantive standard for decisions that materially affect a [Developing Sentient](development_family_care.md#defp32-developing-sentient). Those decisions must reflect the developing sentient's own interests and preferences to the extent ascertainable under their capability profile, consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Self-Determination](agency_consent_expression.md#defp44-self-determination). It binds decisions made by:
+    - **Covers:** The substantive standard for decisions that materially affect a [Developing Sentient](development_family_care.md#defp32-developing-sentient).
+
+      Those decisions must reflect the developing sentient's own interests and preferences to the extent ascertainable under their capability profile, consistent with [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Self-Determination](agency_consent_expression.md#defp44-self-determination). It binds decisions made by:
       - *Family, care, and parent-system actors:*
         - parents and other family members;
         - caretakers; and
@@ -677,8 +682,10 @@ See **Anti-Segmentation Principle**.
   - [Public Risk Office §3 Independence and Placement](../z_subcore_offices/subcore_07.technical_risk.md#3-independence-and-placement);
   - [Public Ecology Office §3 Independence and Placement](../z_subcore_offices/subcore_07.resilience_ecology.md#3-independence-and-placement);
   - [Article XIV-A](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), where it is the default representation pathway; and
-  - [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules), for constitutional deliberation drawn by lot.
-- Boundary: this entry defines who may hold a youth seat. Which organized bodies must have one is set by the file that creates each organized body, or by **Article XIV-A** (*Stakeholder System Participation and Representation*) where the youth seat is the representation pathway. Whether and when a sentient is or stopped being a developing sentient is assessed under [Developing Sentient](development_family_care.md#defp32-developing-sentient).
+  - [Subcore 19-D §5 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#5-published-integrity-rules), for constitutional deliberation drawn by lot.
+- Boundary: this entry defines who may hold a youth seat. Which organized bodies must have one is set by the file that creates each organized body, or by **Article XIV-A** (*Stakeholder System Participation and Representation*) where the youth seat is the representation pathway.
+
+  Whether and when a sentient is or stopped being a developing sentient is assessed under [Developing Sentient](development_family_care.md#defp32-developing-sentient).
 </details>
 
 <br>

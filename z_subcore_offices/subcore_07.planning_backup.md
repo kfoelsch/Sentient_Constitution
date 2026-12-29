@@ -193,7 +193,7 @@ Training runs as follows:
 
 A trainee, or a sentient leaving another public institution, may join the reserve corps on these terms:
 
-- **Straight from another office:** a member or staff member leaving an Independent Office or Forum may join at once, on the terms of [Subcore 19-D §7.6 Moving to the Backup Office](../subcore_19.040_sortition_integrity.md#76-moving-to-the-backup-office). What they have already shown counts, and they train only in what they lack.
+- **Straight from another office:** a member or staff member leaving an Independent Office or Forum may join at once, on the terms of [Subcore 19-D §8.6 Moving to the Backup Office](../subcore_19.040_sortition_integrity.md#86-moving-to-the-backup-office). What they have already shown counts, and they train only in what they lack.
 - **By consent:** a trainee joins the reserve corps only by consent and may leave at any time. Declining a call, or leaving, carries no penalty and is never held against anyone, under [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
 - **Paid fairly:** a member who answers a call is paid for the work on the public pay schedule of [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
 
@@ -202,7 +202,7 @@ A trainee, or a sentient leaving another public institution, may join the reserv
 
 When an Independent Office or Forum runs short of candidates, the office trains more:
 
-- **Seen without waiting:** the office learns that an Independent Office's or Forum's candidate pool has fallen below its published minimum under [Subcore 19-D §7.3 When Candidates Are Scarce](../subcore_19.040_sortition_integrity.md#73-when-candidates-are-scarce) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the Independent Office or Forum, and publishes that the pool is thin.
+- **Seen without waiting:** the office learns that an Independent Office's or Forum's candidate pool has fallen below its published minimum under [Subcore 19-D §8.3 When Candidates Are Scarce](../subcore_19.040_sortition_integrity.md#83-when-candidates-are-scarce) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the Independent Office or Forum, and publishes that the pool is thin.
 - **Training directed to the gap:** the office at once directs training resources to the competency domains of that Independent Office's or Forum's competency gate, under a published plan with a target date, so that more sentients can prepare to meet it.
 - **No shortcut to a seat:** the training prepares sentients to meet the competency gate and never lowers it. Finishing a course gives no place in the pool and no seat by itself: a trainee enters the pool by applying and passing the competency gate, and is seated only if drawn by lot.
 - **Results reported:** each yearly report lists every thin pool it found, the training given, and how many trainees then passed the competency gate.
@@ -237,8 +237,12 @@ Before any handover, the office helps institutions prepare:
 
 The office watches the staffing of every public institution so that it can act before staff runs short:
 
-- **Staffing view:** every public institution, each Independent Office or Forum included, gives the office standing access to its staffing figures, kept current on a published cycle: filled and open decision seats and staff posts, candidate pool sizes against their published minimums, upcoming term ends, and workload against published capacity. The figures are counts, never personal data about any sentient;
-- **Acting early:** the office publishes alert thresholds for these figures and acts when a figure crosses one, without waiting to be asked: it directs training to the gap under [§5.4 Thin Candidate Pools](#54-thin-candidate-pools) and lends members of the reserve corps under §4 (*General Reserve Capacity*), so that the institution's work stays where it is and no handover is needed; and
+- **Staffing view:** every public institution, each Independent Office or Forum included, gives the office standing access to its staffing figures, kept current on a published cycle: filled and open decision seats and staff posts, candidate pool sizes against their published minimums, upcoming term ends, and workload against published capacity.
+
+  The figures are counts, never personal data about any sentient;
+- **Acting early:** the office publishes alert thresholds for these figures and acts when a figure crosses one, without waiting to be asked.
+
+  It directs training to the gap under [§5.4 Thin Candidate Pools](#54-thin-candidate-pools) and lends members of the reserve corps under §4 (*General Reserve Capacity*), so that the institution's work stays where it is and no handover is needed; and
 - **Sight without control:** the staffing view gives the office no power to direct any institution, as §1 (*Purpose, Role, and Scope*) states.
 
 <a id="63-watching-handovers"></a>

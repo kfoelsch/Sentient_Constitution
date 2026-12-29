@@ -47,11 +47,13 @@ This file is the constitutional owner of definitions on **truth and publication*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts. It may be required only under [**Article XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
+    - **Covers:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts.
+
+      It may be required only under [**Article XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
     - **Rule:** Required testimony carries the immunity specified by [Article XI-D](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
     - **Not a defense:** An official duty to answer does not remove the immunity.
   - **Out of scope:**
-    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](agency_consent_expression.md#defp42-expression) and **Article XI-D** (*Right of Silence*); Compelled Testimony gives facts and is not compelled speech;
+    - compelled speech, which is any requirement to state, endorse, or carry a message of opinion, belief, identity, or affiliation, and is judged under [Expression](agency_consent_expression.md#defp42-expression) and **Article XI-D** (*Right of Silence*). Compelled Testimony gives facts and is not compelled speech;
     - records already kept and other evidence that exists apart from the sentient's own words;
     - disclosures and responses this Constitution requires, which follow their own rules under **Article XVIII-D** (*Duties to Give Facts*); and
     - statements a sentient chooses to give, including under a valid waiver of the right of silence.
@@ -75,7 +77,9 @@ This file is the constitutional owner of definitions on **truth and publication*
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Cluster component: [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)*](privacy_and_information.md#defp-i5-info-sphere) (*Publication- and info-sphere–aligned predicates only — residual **Good Faith** in audits and [Oversight](apex_oversight_leg.md#oversight-constitutional) contexts without Chapter Two §14.22 publication hooks routes to [**Def.O2** *Truth and Epistemic Integrity*](truth_and_publication.md#defo2-truth-and-epistemic-integrity) where truthful disclosure and epistemic integrity requirements materially apply.*
+- Cluster component: [*Info-Sphere, Expression, Press and Journalistic Activity, and Good Faith (Publication-Scoped Integrity)*](privacy_and_information.md#defp-i5-info-sphere) (*Publication- and info-sphere–aligned predicates only*).
+
+  *Residual **Good Faith** in audits and [Oversight](apex_oversight_leg.md#oversight-constitutional) contexts without Chapter Two §14.22 publication hooks routes to [**Def.O2** *Truth and Epistemic Integrity*](truth_and_publication.md#defo2-truth-and-epistemic-integrity) where truthful disclosure and epistemic integrity requirements materially apply.*
 
 </details>
 
@@ -85,7 +89,9 @@ This file is the constitutional owner of definitions on **truth and publication*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Honest purpose in the constitutional settings where Good Faith is required: publication under [**Article IX-C**](../core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) (*Truthful Publication and High-Impact Publication Limits*), participation in audits, and cooperation with [Oversight](apex_oversight_leg.md#oversight-constitutional). It means sincerely trying to align conduct with stated facts, applicable rules, and [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity). It excludes deliberate deception, reckless indifference to falsehood, and compliance used as a pretext.
+    - **Covers:** Honest purpose in the constitutional settings where Good Faith is required: publication under [**Article IX-C**](../core_04.010_rights_part_b.md#article-ix-c-truthful-publication-and-high-impact-publication-limits) (*Truthful Publication and High-Impact Publication Limits*), participation in audits, and cooperation with [Oversight](apex_oversight_leg.md#oversight-constitutional).
+
+      It means sincerely trying to align conduct with stated facts, applicable rules, and [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity). It excludes deliberate deception, reckless indifference to falsehood, and compliance used as a pretext.
     - **Rule:** Require honest purpose and conduct in the constitutional settings listed here.
     - **Not a defense:** A Good Faith label is insufficient where conduct involves material falsehood, reckless disregard, or sham compliance.
   - **Out of scope:** ordinary social courtesy without constitutional conduct stake in publication, audit, or oversight.
@@ -96,7 +102,9 @@ This file is the constitutional owner of definitions on **truth and publication*
     **Primary assessment:** Use [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Risk](safety_resilience_emergency.md#defc-s65-risk) to distinguish Good Faith from negligent error. Apply [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint) when statements materially affect others' decisions.
 <a id="good-faith-c"></a>
 - **What must hold**
-  - **Primary failure:** Material falsehoods, reckless disregard, or a pattern of fake compliance in these settings are non-compliant. A Good Faith label that does not affect conduct in the matter this Constitution governs is also non-compliant. This is especially true when the conduct defeats [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), or [Oversight](apex_oversight_leg.md#oversight-constitutional).
+  - **Primary failure:** Material falsehoods, reckless disregard, or a pattern of fake compliance in these settings are non-compliant. A Good Faith label that does not affect conduct in the matter this Constitution governs is also non-compliant.
+
+    This is especially true when the conduct defeats [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), or [Oversight](apex_oversight_leg.md#oversight-constitutional).
 
 ---
 
@@ -109,7 +117,7 @@ This file is the constitutional owner of definitions on **truth and publication*
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Oversight** leg, **Flourishing** aim (primary). Scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Downstream: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - Cross-leg note: integrative with **Accountability** where contest and correction are implicated.
 - Chapter Two (*Values and Principles*) basis: Chapter Two §14.2, §5.1, §6, §19.1, §19.2 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
@@ -204,7 +212,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 
 - whether outcomes, risks, harms, misuse pathways, or operating conditions were reasonably identifiable before action;
 - whether “we could not have foreseen it” claims are justified;
-- whether analysis depth, scope, and scaling match [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), [Material Risk](materiality_and_scrutiny.md#defo-s15-material-risk), [Risk](safety_resilience_emergency.md#defc-s65-risk), and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); or
+- whether analysis depth, scope, and scaling match [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact) and [Material Risk](materiality_and_scrutiny.md#defo-s15-material-risk), along with [Risk](safety_resilience_emergency.md#defc-s65-risk) and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); or
 - whether evaluation was incomplete in a way that defeats [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Risk](safety_resilience_emergency.md#defc-s65-risk) assessment, or [Foreseeability](truth_and_publication.md#defo22-foreseeability).
 
 Outside that cluster's scope, individual entries may still apply on their own without importing the full compound.
@@ -308,7 +316,9 @@ See **Anti-Segmentation Principle**.
 <a id="foreseeability-scope-a"></a>
 <a id="foreseeability-diligence-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the depth of analysis matches the impact, risk, and dependency, whether the required boundaries were covered, whether the evaluation was actually carried out, and whether claims that something was unforeseeable have justification that can be audited.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
+
+    Use it here to ask whether the depth of analysis matches the impact, risk, and dependency, whether the required boundaries were covered, whether the evaluation was actually carried out, and whether claims that something was unforeseeable have justification that can be audited.
 
     **Primary assessment:**
     - **methods:** include the known methods and patterns for what is [Reasonably Foreseeable](truth_and_publication.md#defo26-reasonably-foreseeable), scaled to [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), [Risk](safety_resilience_emergency.md#defc-s65-risk), and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);

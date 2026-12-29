@@ -30,7 +30,7 @@ This file is the constitutional owner of definitions on **stewardship and trust*
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Continuity** band; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Continuity** band, **Continuity** aim (primary). Scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Cross-leg note: integrative with **Accountability** where review and correction duties apply.
 - Continuity disambiguation: Constitutional **Continuity** aim — durable governance discipline.
 - Chapter Two (*Values and Principles*) basis: Chapter Two §14.1, §17.1, §19.1, §14 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
@@ -172,7 +172,9 @@ See **Anti-Segmentation Principle**.
           - comprehensibility stewardship.
 
         The obligation stands whether or not every sentient uses every path.
-      - **Online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](transparency_and_audit.md#defo17-transparency) and [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
+      - **Online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule.
+
+        [Transparency](transparency_and_audit.md#defo17-transparency) and [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) govern that baseline. **[Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
       - **What the access supports:**
         - the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) **participation** leg — informed [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability); and
         - the **oversight** leg — auditing under [Auditability](transparency_and_audit.md#defo11-auditability) and **Article XVIII** (*Audit, Transparency, and Independent Verification*), of which [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) is one especially large process among sibling audit modes.
@@ -725,7 +727,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Continuity** band; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Continuity** band, **Flourishing** aim (primary). Scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Chapter Two (*Values and Principles*) basis: §7, §19.1, §14 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with:
   - [Transparency](transparency_and_audit.md#defo17-transparency),
@@ -990,7 +992,7 @@ See **Anti-Segmentation Principle**.
     - *Transparency and independent verification:*
       - decision-usable transparency; and
       - [Auditability](transparency_and_audit.md#defo11-auditability) with independent verification.
-  - **Secondary measure:** [Trust](stewardship_and_trust.md#defc41-trust), [Auditability](transparency_and_audit.md#defo11-auditability), [Transparency](transparency_and_audit.md#defo17-transparency), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — co-measures that can defeat trustworthiness even when reputation or history appear favorable.
+  - **Secondary measure:** [Trust](stewardship_and_trust.md#defc41-trust) and [Auditability](transparency_and_audit.md#defo11-auditability), paired with [Transparency](transparency_and_audit.md#defo17-transparency) and [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity) as well as [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — co-measures that can defeat trustworthiness even when reputation or history appear favorable.
 
     **Secondary assessment:** When evaluating the primary trace, include degradation that would defeat justified reliance under:
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);

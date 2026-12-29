@@ -55,7 +55,7 @@ Expand **Joint structure index** below or open [CJS-0.105 §1 Cross-File Routing
   - [Institutions](corpus_institutions.md) — start here for forming an institution, oversight, and institutional remedy
   - [Forums](corpus_forum.md) — start here for panels, routing, appeals, and hearing operations
 - **Topic entry:**
-  - [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) and [CJS-0.105 §1 Cross-File Routing](z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) — topic-driven entry when you already know the subject; this router table is integrator/maintainer detail.
+  - [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) and [CJS-0.105 §1 Cross-File Routing](z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) — topic-driven entry when you already know the subject. This router table is integrator/maintainer detail.
 
 **Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 

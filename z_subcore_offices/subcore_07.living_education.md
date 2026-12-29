@@ -37,7 +37,7 @@ Public Education Office is the constitutional owner of **public learning guidanc
 **Role:** Where it sits:
 
 - **The rights:** Articles IV through IV-C set what education every sentient is owed. This office serves those rights and does not narrow them.
-- **The providers:** schools, teachers, training programs, workplaces, platforms, and community groups provide education. The office guides and tests; it does not provide schooling or replace them.
+- **The providers:** schools, teachers, training programs, workplaces, platforms, and community groups provide education. The office guides and tests. It does not provide schooling or replace them.
 - **Competency bars:** an institution that sets a competency bar under [Subcore 11-A §4 Competency Bars and Clearances in Detail](../subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail) decides the bar. The office may supply a test that measures it, and does not set the bar.
 
 **Subcore scope:** The office:
@@ -155,7 +155,9 @@ The office publishes guidance under the three subsections below.
 
 The office publishes learning frameworks that every guide and test builds on:
 
-- **What they cover:** what a learner should be able to do, stage by stage, for the core capabilities of [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) and for any other field the office's published plan takes up. One framework, built with the Public Health Office, covers mental health, relationships, and environments under [Public Health Office §9 Mental Health Education](subcore_07.living_health.md#9-mental-health-education);
+- **What they cover:** what a learner should be able to do, stage by stage, for the core capabilities of [Article IV-B](../core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) and for any other field the office's published plan takes up.
+
+  One framework, built with the Public Health Office, covers mental health, relationships, and environments under [Public Health Office §9 Mental Health Education](subcore_07.living_health.md#9-mental-health-education);
 - **Evidence and confidence:** each framework and method it recommends states its evidence and how sure the office is, using the ratings of the Public Research Evaluation Office where they exist;
 - **Open to all:** every framework, guide, and practice material is free and open for anyone to use, adapt, translate, and share; and
 - **Revised in public:** a draft change is published for comment before it takes effect, with a reasoned answer to the comments.
@@ -210,7 +212,7 @@ Each test is open to every learner on the same terms:
 
 Each test must measure what it claims to measure, for every learner:
 
-- **Published specification:** what each test covers and how it is graded is published in advance; only the items themselves are kept back;
+- **Published specification:** what each test covers and how it is graded is published in advance. Only the items themselves are kept back;
 - **Checked for soundness:** each test is checked in public for whether it measures the competency, not test-taking skill or background, and for bias between groups of learners;
 - **Accommodations:** a learner who needs it gets an adjusted format, time, or means of answering, under [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*), without any change to what is tested; and
 - **Shown in practice:** where a competency can only be shown by doing, the test includes a practical task or accepts a verified record of work.

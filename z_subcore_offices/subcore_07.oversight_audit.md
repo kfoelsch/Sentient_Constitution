@@ -330,7 +330,7 @@ The office works with the other institutions as follows:
   - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Public Tax Office](subcore_07.finance_tax.md#public-tax-office), and funding floors, where a consequence turns on them, and publishes what it finds.
   - **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Public Disclosure Office §10 Records, Audit, and Challenge](subcore_07.records_disclosure.md#10-records-audit-and-challenge).
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
-- **The Electoral Office:** it takes another institution's part in a public draw that would fill that institution's own seat, under [Subcore 19-D §8.7 Who Takes Part, and When a Draw Fails](../subcore_19.040_sortition_integrity.md#87-who-takes-part-and-when-a-draw-fails). It also sends the auditors who certify each drawing facility before and after a draw, under [Subcore 19-D §8.6 Certifying the Facility](../subcore_19.040_sortition_integrity.md#86-certifying-the-facility).
+- **The Electoral Office:** it takes another institution's part in a public draw that would fill that institution's own seat, under [Subcore 19-D §9.7 Who Takes Part, and When a Draw Fails](../subcore_19.040_sortition_integrity.md#97-who-takes-part-and-when-a-draw-fails). It also sends the auditors who certify each drawing facility before and after a draw, under [Subcore 19-D §9.6 Certifying the Facility](../subcore_19.040_sortition_integrity.md#96-certifying-the-facility).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
@@ -357,7 +357,9 @@ For this office:
 
 - **Public trail:** its methods, verification calendar, findings, flags, corrections, and referrals.
 - **Yearly report:** the figures it verified, the flags it raised, the corrections made, the referrals and their outcomes, and the audits of last resort it carried out.
-- **Audit of the auditor:** within each method-review interval, the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its own decision-makers and staff are audited by a panel drawn by lot from every sentient who holds a [competency clearance](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The office does not choose its auditors. These sentients are left out of the draw:
+- **Audit of the auditor:** within each method-review interval, the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its own decision-makers and staff are audited by a panel drawn by lot from every sentient who holds a [competency clearance](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing.
+
+  The office does not choose its auditors. These sentients are left out of the draw:
   - anyone with a conflict of interest in the office or its findings;
   - the office's decision-makers and staff, during their term and the cooling-off period of [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
   - anyone who works for, or holds a material stake in, an institution whose figures the office has verified or audited within the interval, or is verifying or auditing now.

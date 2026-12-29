@@ -54,7 +54,7 @@ Public Market Integrity Office is the constitutional owner of **market-concentra
 
 **Out of scope:** The office investigates market structure and conduct and refers cases to forums. It does not:
 
-- **Impose unilateral sanctions or breakups:** fine, dissolve, or break up an enterprise on its own authority; binding remedies require a forum order;
+- **Impose unilateral sanctions or breakups:** fine, dissolve, or break up an enterprise on its own authority. Binding remedies require a forum order;
 - **Set general prices or allocate market shares:** act as a central price-setter or pick winning firms;
 - **Supervise bank solvency:** conduct prudential financial supervision, which belongs to the [Public Financial Supervision Office](subcore_07.finance_financial_supervision.md#public-financial-supervision-office), though it may investigate anti-competitive collusion in financial markets; or
 - **Run public procurement:** conduct public bidding, which belongs to the Public Contracting Office.
@@ -85,7 +85,7 @@ Public Market Integrity Office is the constitutional owner of **market-concentra
 
 Market concentration and lock-in erode freedom of choice and inflate waste. Placing market-integrity investigation in an Independent Office addresses three structural problems:
 
-- **Collective-action asymmetry:** a dominant firm spreads small harms across millions of sentients; no single sentient can afford to investigate hidden algorithms, parts-pairing locks, or supply-chain collusion.
+- **Collective-action asymmetry:** a dominant firm spreads small harms across millions of sentients. No single sentient can afford to investigate hidden algorithms, parts-pairing locks, or supply-chain collusion.
 - **Political capture of antitrust:** politically appointed enforcers face pressure to bless mergers backed by major donors or to target political rivals.
 - **Pre-lock-in prevention:** once an ecosystem or info-sphere platform locks users in, unwinding it is far harder than stopping consolidation before the ceiling is crossed.
 

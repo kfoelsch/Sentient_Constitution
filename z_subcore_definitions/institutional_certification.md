@@ -30,7 +30,7 @@ This file is the constitutional owner of definitions on **institutional certific
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 9-B §3.1 Institution Class](../subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*how an Institution's class is determined*); read with [CS-8.305 (*System classification machinery*)](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) and [Subcore 8-A (*System Classification*)](../subcore_08.010_system_classification.md#subcore-8-a-system-classification).
+- Canonical owner: [Subcore 9-B §3.1 Institution Class](../subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class) (S9-B §3.1) (*how an Institution's class is determined*). Read with [CS-8.305 (*System classification machinery*)](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) and [Subcore 8-A (*System Classification*)](../subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - Cluster component: none.
 - Read with:
   - [Institution](systems_institutions_charters.md#defc-s95-institution),
@@ -53,7 +53,7 @@ This file is the constitutional owner of definitions on **institutional certific
     - [Institution](systems_institutions_charters.md#defc-s95-institution)
     - [Portfolio](efficiency_capacity_dependency.md#defc-i33-portfolio)
     - [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record)
-  - The classification factors, common-control rule, and reclassification triggers are stated in [Subcore 9-B §3.1 Institution Class](../subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The classification factors, common-control rule, and reclassification triggers are stated in [Subcore 9-B §3.1 Institution Class](../subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="institution-class-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -120,7 +120,7 @@ This file is the constitutional owner of definitions on **institutional certific
     - [Institution](systems_institutions_charters.md#defc-s95-institution)
     - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter)
     - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification)
-  - Who must be certified, what is evaluated, who holds each seat, how a failed System certification reaches the Institution, and when review reopens are stated in [Subcore 9-B Institutional Alignment Certification — Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - Who must be certified, what is evaluated, who holds each seat, how a failed System certification reaches the Institution, and when review reopens are stated in [Subcore 9-B Institutional Alignment Certification — Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="institutional-alignment-certification-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -139,7 +139,9 @@ This file is the constitutional owner of definitions on **institutional certific
     - using institutional alignment certification as a license, gate, or authorization threshold on forming or running an Institution;
     - re-evaluating a System, or changing the outcome of its certification, inside an institutional pass; or
     - an Institution operating with an Institutional Charter, portfolio, or incentive structure that the certification pass never tested while the Institution presents itself as certified;
-  - **Secondary failure:** a certification pass that reads only the Institutional Charter text and not observed operation, a failed System certification that never reaches the Institution's status, a lead forum or record office that is inside the Institution's own control line, or an Institutional Certification Record that is not time-bound, not contestable, or concealed;
+  - **Secondary failure:** a certification pass that reads only the Institutional Charter text and not observed operation, or a failed System certification that never reaches the Institution's status.
+
+    Also a lead forum or record office that is inside the Institution's own control line, or an Institutional Certification Record that is not time-bound, not contestable, or concealed;
   - **Tertiary failure:** splitting an Institution, or its portfolio, so that no part reaches the class that requires certification.
 
 ---
@@ -171,7 +173,9 @@ This file is the constitutional owner of definitions on **institutional certific
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The bounded, reviewable Institutional Certification Record produced by [Institutional Alignment Certification](institutional_certification.md#defc-i21-institutional-alignment-certification). It is the [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) for the institutional certification act. It identifies the Institution, the version of its Institutional Charter and Charter Role Map in force, its class, its findings, the System Certification Records it cites, the outcome and any certification conditions, and the challenge paths. It is scope-bound, time-bound, and contestable.
+    - **Covers:** The bounded, reviewable Institutional Certification Record produced by [Institutional Alignment Certification](institutional_certification.md#defc-i21-institutional-alignment-certification). It is the [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) for the institutional certification act.
+
+      It identifies the Institution, the version of its Institutional Charter and Charter Role Map in force, its class, its findings, the System Certification Records it cites, the outcome and any certification conditions, and the challenge paths. It is scope-bound, time-bound, and contestable.
     - **Rule:** Maintain the bounded, reviewable Institutional Certification Record produced by Institutional Alignment Certification.
     - **Not a defense:** An unreviewable summary does not establish an Institutional Certification Record.
   - **Out of scope:**
@@ -182,7 +186,7 @@ This file is the constitutional owner of definitions on **institutional certific
   - **Depends on:**
     - [Institutional Alignment Certification](institutional_certification.md#defc-i21-institutional-alignment-certification)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The minimum contents and the integrity rules are stated in [Subcore 9-F §3 Institutional Certification Record](../subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The minimum contents and the integrity rules are stated in [Subcore 9-F §3 Institutional Certification Record](../subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="institutional-certification-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -209,7 +213,7 @@ This file is the constitutional owner of definitions on **institutional certific
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (S9-B §4), item 8 (*data types and handling*), and [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents); read with [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4).
+- Canonical owner: [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (S9-B §4), item 8 (*data types and handling*), and [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents). Read with [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4).
 - Cluster component: none.
 - Read with:
   - [Institutional Alignment Certification](institutional_certification.md#defc-i21-institutional-alignment-certification),
@@ -224,7 +228,7 @@ This file is the constitutional owner of definitions on **institutional certific
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Evaluation of data types materially in scope that an Institution handles outside any System, including how each type is handled under the most restrictive applicable classification. The findings appear in the data-types section of the Institutional Certification Record; they do not form a separate Institutional Certification Record.
+    - **Covers:** Evaluation of data types materially in scope that an Institution handles outside any System, including how each type is handled under the most restrictive applicable classification. The findings appear in the data-types section of the Institutional Certification Record. They do not form a separate Institutional Certification Record.
     - **Rule:** Evaluate materially in-scope data handled by the Institution outside its Systems under the most restrictive applicable handling rules.
     - **Not a defense:** System-level evaluation alone does not cover the Institution’s separate handling.
   - **Out of scope:** data handled inside a System, which is evaluated and recorded once under the [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) and cited in the Institutional Certification Record.

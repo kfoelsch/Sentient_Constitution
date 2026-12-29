@@ -240,7 +240,9 @@ The register is indexed so readers can look up any party, body, or matter:
 Each entry shows effort, publishes in time for response, and labels flags clearly:
 
 - **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
-- **In time to answer:** an entry is published within the seven-day **register entry period** of [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period, and before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
+- **In time to answer:** an entry is published within the seven-day **register entry period** of [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period.
+
+  It is published before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
 - **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
 
 <a id="6-reconciliation-and-pattern-flags"></a>

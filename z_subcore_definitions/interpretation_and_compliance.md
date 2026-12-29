@@ -359,7 +359,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
     - how serious a verified violation is, which [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) rates on its Violation Axis. That rating comes after a finding of non-compliance and does not decide it.
 <a id="non-compliance-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** Integrative Materiality — [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) scales duty intensity under [material stake](../core_00.000_preamble.md#material-stake); not a separate measurement category.
+  - **Primary measure:** Integrative Materiality — [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) scales duty intensity under [material stake](../core_00.000_preamble.md#material-stake), and is not a separate measurement category.
 
     **Primary assessment:**
     - **what to judge by:**

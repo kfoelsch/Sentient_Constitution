@@ -156,6 +156,7 @@ Every such change follows this chapter in full, including high scrutiny under **
 - Downstream: [§10](#10-provisional-effect-rule) provisional effect; [§3.3](#33-recorded-effectiveness) recorded effectiveness.
 - Read with:
   - [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) for materially high-impact changes;
+  - [Chapter Seven §3](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3) what makes an office independent;
   - [Chapter Nineteen §6.1](core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1)and [§6.2](core_19.000_governance.md#62-records-gates-and-method-neutrality) (27.000 §6.2) electorate and records;
   - [Chapter Sixteen §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)Tier C outer bound;
   - [CJS-0.105 §4 Time-Window Names](z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names);
@@ -164,7 +165,7 @@ Every such change follows this chapter in full, including high scrutiny under **
 
 <br>
 
-*In plain terms: anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the stewards of a Class A, B, or C system or institution does, or the institution that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.*
+*In plain terms: anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the decision-makers of any one Independent Office does, every steward of a Class A, B, or C system or institution agrees, or the institution that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.*
 
 This subsection sets out how a proposed change to the text of this Constitution is put forward, reaches the **Constitutional** forum, and is open to public response:
 
@@ -176,10 +177,14 @@ Any sentient, group, or institution may put a proposed change on the Forum Case 
 ##### 3.2.2 Hearing Gate
 
 The **Constitutional Forum** takes up a proposal for determination when it has any one of these:
-- sign-off by at least 1% of the electorate for governance voting under [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility), counted for the community that adopted the text the change would alter;
-- a vote in favor by a majority of the members then seated of any forum, taken in a recorded decision of that forum;
-- a recorded decision in favor by a majority of the stewards then holding the role in one Class A, Class B, or Class C system or institution, made under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests); or
-- the institution that holds [governing authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) for the community that adopted the text the change would alter, including an assembly where it holds that authority, puts the change forward by a recorded decision taken under its [documented legitimacy mechanism](z_subcore_definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) and entered on the Forum Case Record.
+
+- **From the community:**
+  - sign-off by at least 1% of the electorate for governance voting under [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility), counted for the community that adopted the text the change would alter; or
+  - the institution that holds [governing authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) for the community that adopted the text the change would alter, including an assembly where it holds that authority, puts the change forward by a recorded decision taken under its [documented legitimacy mechanism](z_subcore_definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) and entered on the Forum Case Record;
+- **From a forum, office, or steward group:**
+  - a vote in favor by a majority of the members then seated of any forum, taken in a recorded decision of that forum;
+  - a vote in favor by a majority of the decision-makers then seated of any one [Independent Office](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent), taken in a recorded decision of that office; or
+  - a recorded decision in favor by all of the stewards then holding the role in one Class A, Class B, or Class C system or institution, made under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests).
 
 ##### 3.2.3 Counting Sign-Off
 
@@ -188,12 +193,17 @@ Sign-off is counted from the electorate record published under [Chapter Nineteen
 - Creating sentients, or inducing branches to elect to be distinct, in order to reach the required share of signatures is non-compliant conduct by the creator.
 - Signing and responding are open petition and public comment on the Forum Case Record, and are protected as such under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
-##### 3.2.4 Counting a Forum or Steward Majority
+##### 3.2.4 Counting a Forum, Office, or Steward Decision
 
 The vote or decision is recorded on the Forum Case Record, with dissent recorded.
-- Each distinct subject counts once toward a majority, as with one subject, one vote under **Chapter Nineteen §6.1** (*Entitlement and Eligibility*).
-- Creating, appointing, or seating members or stewards in order to form a majority is non-compliant conduct by whoever does it.
-- A **Constitutional Forum** panel that voted to bring a proposal to hearing does not decide it. The determination is made by a panel with no overlapping decision-makers, drawn from the constitutional-review reserve roster maintained under **CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
+
+- **How it is counted:**
+  - Each distinct subject counts once, as with one subject, one vote under **Chapter Nineteen §6.1** (*Entitlement and Eligibility*).
+  - A steward decision needs the recorded agreement of every steward then holding the role. An abstention or a missing vote is not agreement.
+- **No manufactured result:**
+  - Creating, appointing, or seating members, decision-makers, or stewards in order to form a majority or a unanimous decision is non-compliant conduct by whoever does it.
+  - Removing, suspending, or replacing a steward in order to reach a unanimous decision is also non-compliant conduct by whoever does it, and a decision reached that way does not meet the hearing gate.
+- **Separate decision:** A **Constitutional Forum** panel that voted to bring a proposal to hearing does not decide it. The determination is made by a panel with no overlapping decision-makers, drawn from the constitutional-review reserve roster maintained under **CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 
 ##### 3.2.5 Amendment Comment Window
 
@@ -255,7 +265,7 @@ Any proposed amendment that materially affects Chapter Four Rights Floors, adjud
 
 <br>
 
-*In plain terms: proposals have to show their work — who is affected, what might go wrong, and why the change still clears the non-regression bar — vague hand-waving about "necessity" is not enough. For any significant amendment, the independent Public Policy Office checks that work in public before the decision.*
+*In plain terms: proposals have to show their work — who is affected, what might go wrong, and why the change still clears the non-regression bar — vague hand-waving about "necessity" is not enough. For any significant amendment, the independent Public Policy Office checks that work in public before the decision. If that office is the one proposing, someone independent of it does the evaluation instead.*
 
 Proposed amendments must provide publicly auditable justification, including expected effects, affected populations, foreseeable risks, and compatibility with **Chapter Twenty** (*Non-Regression*) non-regression constraints. Unsupported claims of necessity or feasibility are insufficient.
 
@@ -263,8 +273,9 @@ The proposer's claims are tested independently, not taken on trust:
 
 - **Independent evaluation:**
   - A proposed amendment that meets the materiality threshold of [Public Policy Office §4.1 The Materiality Threshold](z_subcore_offices/subcore_07.planning_policy.md#41-the-materiality-threshold), or whose evaluation is asked for under Public Policy Office §4.2 (*Evaluation on Request*), is evaluated by the **Public Policy Office** under [Public Policy Office §4.6 Proposed Amendments](z_subcore_offices/subcore_07.planning_policy.md#46-proposed-amendments) before the adoption decision.
+  - Where the **Public Policy Office** itself brought the amendment to hearing or proposed it, the office does not evaluate it. The **Constitutional Forum** names an evaluator independent of the office, as Public Policy Office §4.6 (*Proposed Amendments*) sets out.
   - The proposer's justification serves as the sponsor's impact statement under Public Policy Office §6.2 (*The Sponsor's Impact Statement*).
-- **Part of the publication record:** the evaluation, the office's rating of the proposer's justification, and the adopting body's reasoned response to each material finding are published with the justification and form part of the publication record under [§6 Procedural Test 2](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity).
+- **Part of the publication record:** the evaluation, its rating of the proposer's justification, and the adopting body's reasoned response to each material finding are published with the justification and form part of the publication record under [§6 Procedural Test 2](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity).
 - **Evidence, not a ruling:** the evaluation informs the justification and any review of it. It does not decide whether the amendment is valid under **Chapter Twenty** (*Non-Regression*) or this chapter.
 
 

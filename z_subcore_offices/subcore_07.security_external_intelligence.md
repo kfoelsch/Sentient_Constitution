@@ -167,7 +167,9 @@ The office publishes on these terms:
 
 - **Public by default:** each assessment is published, with only the details withheld that [Subcore 18-F §8 Act Records and Expiring Secrecy](../subcore_18.060_exceptional_powers_oversight.md#8-act-records-and-expiring-secrecy) allows, each with a release date;
 - **Yearly threat outlook:** the office publishes a yearly outlook of threats from outside the adopter, with its confidence; and
-- **To the assembly, never later than anyone else:** each assessment goes to the national assembly under Subcore 18-F §5.4 (*One Reporting Line for the Security Offices*). Its protected details go to the oversight panel and, at the same time, to the assembly's leaders from inside and outside the governing majority. The executive and the Defense Commissioner receive the full assessment no earlier.
+- **To the assembly, never later than anyone else:** each assessment goes to the national assembly under Subcore 18-F §5.4 (*One Reporting Line for the Security Offices*).
+
+  Its protected details go to the oversight panel and, at the same time, to the assembly's leaders from inside and outside the governing majority. The executive and the Defense Commissioner receive the full assessment no earlier.
 
 <a id="5-protecting-sentients-from-its-reach"></a>
 ### 5. Protecting Sentients from Its Reach
@@ -201,7 +203,9 @@ The office does none of the following:
 What the office meets by chance, and its distance from the other security offices, follow these rules:
 
 - **Incidental information:** information about one of the adopter's own sentients that the office meets by chance is not kept, searched, or shared, unless it shows an imminent threat to life, in which case it goes at once to the institution that can act and is recorded;
-- **Suspicion passed on:** where it learns of facts that may show spying, sabotage, or hostile infiltration inside the adopter, it passes them to the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) in a specific, logged referral, tells its oversight panel, and takes no further step itself. Any information crossing between the intelligence offices travels only in a specific, logged referral visible to both offices' oversight panels; and
+- **Suspicion passed on:** where it learns of facts that may show spying, sabotage, or hostile infiltration inside the adopter, it passes them to the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) in a specific, logged referral, tells its oversight panel, and takes no further step itself.
+
+  Any information crossing between the intelligence offices travels only in a specific, logged referral visible to both offices' oversight panels; and
 - **Kept apart:** it has separate members, staff, budgets, systems, and files from the Internal Intelligence Office and the [Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office), and none of them may ask another to do what it may not do itself.
 
 <a id="6-working-with-other-institutions"></a>

@@ -38,7 +38,7 @@ Public Advocate Office is the constitutional owner of **free forum-navigation as
 
 - **Before and during forum cases:** the six forum families adjudicate disputes neutrally, and the [Public Remedy and Restoration Office](subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) tracks ordered remedies *after* a ruling. This office helps sentients navigate intake, prepare filings, and obtain representation *before and during* proceedings.
 - **Exceptional powers:** the [Exceptional Powers Review Office](subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office) investigates uses of force, detention, and covert measures. This office helps affected sentients file complaints, access counsel, and pursue remedies alongside that review.
-- **Specialized oversight:** sector offices such as Labor, Housing, Data Protection, and Market Integrity investigate their domains; this office helps sentients reach the right office or forum without bouncing between agencies.
+- **Specialized oversight:** sector offices such as Labor, Housing, Data Protection, and Market Integrity investigate their domains. This office helps sentients reach the right office or forum without bouncing between agencies.
 - **Systemic maladministration:** where repeated complaints show an institution stalling, misrouting, or ignoring sentients, this office publishes a systemic maladministration report and refers patterns to Integrity Forums and the [Public Root-Cause Evaluation Office](subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office).
 
 **Subcore scope:** The office:
@@ -190,7 +190,9 @@ The office provides specialized advocacy where vulnerability is highest:
 
 Beyond individual help, the office acts as an independent public ombudsman:
 
-- **Pattern detection:** when complaints show recurring delay, misrouting, inaccessible procedures, or non-compliance by any public institution or major Operating Party, the office conducts a systemic maladministration inquiry, gives the named institution a reply window under [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections), and publishes its report and recommendations.
+- **Pattern detection:** when complaints show recurring delay, misrouting, inaccessible procedures, or non-compliance by any public institution or major Operating Party, the office conducts a systemic maladministration inquiry.
+
+  It gives the named institution a reply window under [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections), and publishes its report and recommendations.
 - **Escalation:** if a public body ignores published recommendations for systemic maladministration, the office refers the pattern to an Integrity Forum and the [Public Root-Cause Evaluation Office](subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office).
 
 <a id="7-working-with-the-other-offices"></a>

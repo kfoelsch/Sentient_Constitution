@@ -39,6 +39,10 @@
   ],
   "fixed_periods": [
     {
+      "name": "special inquiry period",
+      "owner": "Subcore 19-D §4.4"
+    },
+    {
       "name": "handover payment window",
       "owner": "Subcore 19-G §7"
     },
@@ -160,7 +164,7 @@
     },
     {
       "name": "assembly term",
-      "owner": "Subcore 19-D §6.3"
+      "owner": "Subcore 19-D §7.3"
     },
     {
       "name": "tax-break lapse period",
@@ -240,19 +244,19 @@
     },
     {
       "name": "office or forum term",
-      "owner": "Subcore 19-D §7.5"
+      "owner": "Subcore 19-D §8.5"
     },
     {
       "name": "between-seats break",
-      "owner": "Subcore 19-D §7.5"
+      "owner": "Subcore 19-D §8.5"
     },
     {
       "name": "no-reward period",
-      "owner": "Subcore 19-D §8.7"
+      "owner": "Subcore 19-D §9.7"
     },
     {
       "name": "leadership term",
-      "owner": "Subcore 19-D §7.5"
+      "owner": "Subcore 19-D §8.5"
     },
     {
       "name": "executive term",

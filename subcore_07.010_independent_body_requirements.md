@@ -225,7 +225,7 @@ A merged or shared office or forum keeps its seats apart and its members drawn b
 
 - **Verify-or-authorize seat:** the verify-or-authorize seat for the institution's binding acts stays outside the Independent Office or Forum;
 - **Decision-makers:** its decision-makers stay separate from the institutions it serves, funds, checks, or measures, and from any Independent Office or Forum that funds, checks, or measures it; and
-- **Sortition:** [§4 Appointment by Sortition](#4-appointment-by-sortition) applies. Where the adopter's own pool is too thin, it draws from a pool shared with other adopters, or opens its pool to candidates from outside who pass the same competency gate, before it may use *Other methods* under [Subcore 19-D §7.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#73-when-candidates-are-scarce).
+- **Sortition:** [§4 Appointment by Sortition](#4-appointment-by-sortition) applies. Where the adopter's own pool is too thin, it draws from a pool shared with other adopters, or opens its pool to candidates from outside who pass the same competency gate, before it may use *Other methods* under [Subcore 19-D §8.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#83-when-candidates-are-scarce).
 
 <a id="383-protections-in-full"></a>
 ##### 3.8.3 Protections in Full
@@ -625,7 +625,7 @@ No decision-maker, staff member, or contractor of the office or forum may trade 
 **Conflicts, gifts, and cooling-off:** its decision-makers and staff also keep these conflict floors:
 
 - **No stake:** no decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise any institution or party that the office or forum serves, funds, checks, measures, or decides about;
-- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every institution or party that a decision-maker's work in the office or forum served, funded, checked, measured, or decided about during their term. The Public Backup Office is the one exception, on the terms of [Subcore 19-D §7.6 Moving to the Backup Office](subcore_19.040_sortition_integrity.md#76-moving-to-the-backup-office); and
+- **After leaving:** the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to every institution or party that a decision-maker's work in the office or forum served, funded, checked, measured, or decided about during their term. The Public Backup Office is the one exception, on the terms of [Subcore 19-D §8.6 Moving to the Backup Office](subcore_19.040_sortition_integrity.md#86-moving-to-the-backup-office); and
 - **Gifts and apparent conflicts:** its decision-makers and staff follow the gifts-and-benefits and apparent-conflict floors of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 ---

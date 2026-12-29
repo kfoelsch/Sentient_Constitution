@@ -278,7 +278,9 @@ Lifting or narrowing the lock requires structural change, verified authenticity,
       - cooperation with review;
     - **Proof of change:**
       - a demonstrated period of compliant service without governing, controlling, or owning authority, where lawful;
-      - an independently verified authenticity finding on the four parts in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity), shown in conduct, control, and rewards and not in profession of belief, where a continuing statement that others deserve harm or discriminatory treatment counts against restoration under [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line); and
+      - an independently verified authenticity finding on the four parts in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity), shown in conduct, control, and rewards and not in profession of belief.
+
+        A continuing statement that others deserve harm or discriminatory treatment counts against restoration under [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line); and
       - an independent finding that recurrence risk has been materially reduced.
   - Founder status, capital contributed, indispensability to the institution, prior contribution, reputation, or apology cannot lift the lock by itself.
 - **Review route and reassessment:**
@@ -678,7 +680,7 @@ Lifting the lock requires verified accounting and closed control gaps, and hones
   - **Reassessment point:** at the intervals stated on the integration record, and on new verified evidence. The lock does not lift on time alone.
 - **Effect and limits:**
   - **Gate effect:**
-    - While the lock is outstanding, the gated pathway is closed to the subject and no further. The institution or enterprise is not stopped; it must fill the authority again with another lawful holder.
+    - While the lock is outstanding, the gated pathway is closed to the subject and no further. The institution or enterprise is not stopped. It must fill the authority again with another lawful holder.
     - An institution that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). An institution filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
   - **Honest error:** A statement or account that is wrong without the subject's knowledge is a defect to log and correct. It is not a trigger. Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from a shortfall alone.
 
@@ -722,7 +724,7 @@ A risk is *at scale* when it is material to others under [Domain-Specific Materi
 - **Reduction by default:** what the subject runs is brought down to a scale at which its risks are no longer material risks at scale, or under another lawful holder who is shown ready for them by the test in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) (blocker 6, *Not ready for the risks*).
   - **Safe handover first:** the reduction is staged so that those who depend on the activity are not cut off before substitutes are in place.
   - **On an Operating Party:** it is carried out as a contraction order under [Subcore 12-C §7 Contraction Order](subcore_12.030_consequence_orders_dissolution.md#7-contraction-order). It reduces the activity and does not dissolve the Operating Party.
-  - **A forum may reverse it:** on verified evidence of diligent behavior, shown in conduct and not in assurances, the forum may reverse or soften the reduction, in whole or in part, with reasons. It may not return the subject to a closed position that way; only *Early easing, in steps* below or the end of the lock can.
+  - **A forum may reverse it:** on verified evidence of diligent behavior, shown in conduct and not in assurances, the forum may reverse or soften the reduction, in whole or in part, with reasons. It may not return the subject to a closed position that way. Only *Early easing, in steps* below or the end of the lock can.
 - **Does not by itself restrict:**
   - **Ordinary work and lesser risks:**
     - ordinary work, or being paid for it, in a role that does not influence how material risks at scale are managed;
@@ -743,7 +745,9 @@ The lock's base term scales with the criticality of the risk mishandled and doub
 
 - **How long it lasts:**
   - **Setting the term:**
-    - **The base term follows the class:** it is five times a certification interval of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class, so that the more critical the system or Institution that carried the risk, the longer the term. A shorter certification interval that an adopter sets does not shorten it:
+    - **The base term follows the class:** it is five times a certification interval of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class, so that the more critical the system or Institution that carried the risk, the longer the term.
+
+      A shorter certification interval that an adopter sets does not shorten it:
       - **Classes A, B, and C:**
         - **Class A:** five Class P certification intervals;
         - **Class B:** five Class L certification intervals;
@@ -806,7 +810,7 @@ The lock denies outside means for unlawful or negligently unsafe instantiation w
     - **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); or
   - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3 Upstream Operator Liability and Creation Lock](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock)).
 - **Who:** the creating sentient, the Operating Party, its successors and affiliates, and the decision-makers who drove or approved the instantiation. It does not attach to sentients who raised the risk or lacked authority to refuse.
-- **Body-and-mind limit** ([Chapter Twelve §4.4.7 Body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit)): enforced only by denying or conditioning outside means (compute, facilities, authorizations, funding, and institutional authority); never by intruding into any sentient's body or mind.
+- **Body-and-mind limit** ([Chapter Twelve §4.4.7 Body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit)): enforced only by denying or conditioning outside means (compute, facilities, authorizations, funding, and institutional authority), never by intruding into any sentient's body or mind.
 
 <a id="3102-risk-correction-and-review"></a>
 

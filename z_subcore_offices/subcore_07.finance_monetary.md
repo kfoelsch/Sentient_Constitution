@@ -36,7 +36,7 @@ Public Monetary Office is the constitutional owner of **monetary stability**, **
 
 **Role:** Where it sits:
 
-- **The target:** the governing authority sets the broad monetary mandate and target range in enacted law; this office chooses the instruments and timing to meet it without direction.
+- **The target:** the governing authority sets the broad monetary mandate and target range in enacted law. This office chooses the instruments and timing to meet it without direction.
 - **The numbers:** the [Public Information Office](subcore_07.records_information.md#public-information-office) produces the official inflation, price, and employment statistics. This office never compiles the figures by which its own performance is judged.
 - **The fiscal line:** assemblies enact taxes and spending, and the [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) collects revenue and runs the fiscal brake. This office never finances government deficits directly.
 - **The reserves of Independent Offices and Forums:** the [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office) holds and releases every Independent Office's or Forum's reserve. This office provides neutral settlement access and never controls those reserves.
@@ -126,8 +126,12 @@ The Public Monetary Office is an Independent Office and meets [Chapter Seven §3
 
 - **Competency gate:** the competency gate covers monetary economics, macroeconomics, payment-system engineering and settlement, financial-market liquidity, collateral valuation, and public-finance accounting.
 - **Named parties:** banks, credit unions, payment networks, clearing houses, investment funds, financial-market intermediaries, and the governing authority's treasury or borrowing authority.
-- **Market-moving information:** [Subcore 7-A §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.010_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) applies in full to every decision-maker, staff member, and contractor with access to policy deliberations, balance-sheet operations, or liquidity facilities, including the pre-release quiet period and the bar on holding or trading individual financial assets.
-- **Structural separations:** its decision-makers and staff never compile official price or employment statistics and never exercise day-to-day prudential supervision over individual financial institutions; any net operating surplus after funding the office's floor, reserve, and published capital buffer remits automatically to the public treasury by published formula, never by discretion.
+- **Market-moving information:** [Subcore 7-A §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.010_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) applies in full to every decision-maker, staff member, and contractor with access to policy deliberations, balance-sheet operations, or liquidity facilities.
+
+  This includes the pre-release quiet period and the bar on holding or trading individual financial assets.
+- **Structural separations:** its decision-makers and staff never compile official price or employment statistics and never exercise day-to-day prudential supervision over individual financial institutions.
+
+  Any net operating surplus after funding the office's floor, reserve, and published capital buffer remits automatically to the public treasury by published formula, never by discretion.
 
 <a id="4-keeping-money-sound"></a>
 ### 4. Keeping Money Sound
@@ -287,7 +291,9 @@ For this office:
 
 - **Public trail:** policy calendar, votes, dissents, minutes, transcripts, weekly balance-sheet summaries, collateral schedules, payment-rail access rules, and delayed emergency-liquidity disclosures.
 - **Yearly report:** inflation and stability outcomes against the published target range, forecast accuracy scores in both directions, payment-rail uptime and access denials, emergency facilities opened and closed, and audited financial statements.
-- **Challenge:** any sentient or institution denied access to the public payment rail, subjected to discriminatory collateral or settlement terms, or affected by an unlawful violation of the monetary-financing bar may challenge the act before an Integrity Forum or Technical Forum Domain. Policy-rate choices made within the office's published mandate and rules are not overruled on the merits under [Subcore 7-A §7.4.3 Outcome of a Challenge](../subcore_07.010_independent_body_requirements.md#743-outcome-of-a-challenge).
+- **Challenge:** any sentient or institution denied access to the public payment rail, subjected to discriminatory collateral or settlement terms, or affected by an unlawful violation of the monetary-financing bar may challenge the act before an Integrity Forum or Technical Forum Domain.
+
+  Policy-rate choices made within the office's published mandate and rules are not overruled on the merits under [Subcore 7-A §7.4.3 Outcome of a Challenge](../subcore_07.010_independent_body_requirements.md#743-outcome-of-a-challenge).
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control
