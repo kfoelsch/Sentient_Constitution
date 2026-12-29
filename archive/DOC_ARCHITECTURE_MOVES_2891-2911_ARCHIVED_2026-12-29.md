@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2910
+# Archived doc_architecture move history: moves 2891–2911
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -53,3 +53,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and ninth move (Chapter Seven §8.1 chart names each office's subcore, custodian, asked in the project thread, 2026-12-28).** Each of the 39 boxes now shows the office's subcore and the start of its file name under the title. The notes below the chart cited §5, §5.2, §6, and §6.4 as if they were still in the chapter; they now link to Subcore 7-AN, completing move 2906.
 
 **Two thousand nine hundred and tenth move (Chapter Seven §8.1 chart drops the file numbers, custodian, asked in the project thread, 2026-12-28).** Each box keeps the office title and its subcore, such as "Subcore 7-H". The file numbers added in move 2909 are gone.
+
+**Two thousand nine hundred and eleventh move (Group all 68 ungrouped lists in CS-8.320 — STRUCTURE-DENSITY-01 Batch 1, antigravity, asked in session, 2026-12-28; layout only).** Grouped all 68 `STRUCTURE-DENSITY-01` ungrouped lists in `z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md` (§§4–11) under concise semantic sub-group headings (≤4 items per group), preserving every duty, example, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/structure_density.json` by 68 entries (1,262 → 1,194; ungrouped lists 1,083 → 1,015; unsigned ungrouped lists 591 → 523) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 195/195.

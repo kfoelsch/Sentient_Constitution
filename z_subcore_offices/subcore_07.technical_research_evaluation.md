@@ -69,11 +69,13 @@ Public Research Evaluation Office is the constitutional owner of **independent p
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- every evaluation is published with its confidence rung, evidence, contrary findings, conflict disclosures, and author response, and the office scores its own past ratings against later replications;
-- Material Impact policy-, safety-, and dependency-relevant claims can receive funded, conflict-screened independent replication and adversarial review, with every confirming, mixed, or null outcome published in full;
-- anyone may submit good-faith replications, null results, reanalyses, or corrections to the public registry without prestige-gate barriers, and earlier versions stay visible beside corrections;
-- honest mistakes and preliminary work are labeled accurately on lower rungs rather than treated as violations; and
-- the office cannot block publication, license or sanction researchers, declare official scientific truth, or share decision-makers or funding with the Public Stewardship Office.
+- *Open evaluations, funded replication, and barrier-free registry:*
+  - every evaluation is published with its confidence rung, evidence, contrary findings, conflict disclosures, and author response, and the office scores its own past ratings against later replications;
+  - Material Impact policy-, safety-, and dependency-relevant claims can receive funded, conflict-screened independent replication and adversarial review, with every confirming, mixed, or null outcome published in full; and
+  - anyone may submit good-faith replications, null results, reanalyses, or corrections to the public registry without prestige-gate barriers, and earlier versions stay visible beside corrections;
+- *Good-faith labeling and non-gatekeeping limits:*
+  - honest mistakes and preliminary work are labeled accurately on lower rungs rather than treated as violations; and
+  - the office cannot block publication, license or sanction researchers, declare official scientific truth, or share decision-makers or funding with the Public Stewardship Office.
 
 <a id="2-why-the-public-research-evaluation-office-exists"></a>
 ### 2. Why the Public Research Evaluation Office Exists
@@ -311,14 +313,16 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** its priority rules, evaluation methods, replication calls, conflict disclosures, ratings, and author responses.
-- **Yearly report:** replication awards, null results published, and material access gaps.
-- **Track record:** it scores its past evaluations against later replications, corrections, and empirical outcomes, including where its earlier ratings proved too high or too low.
-- **Audit:** the reviewer covers its evaluation methods, conflict screening, and replication selection.
-- **Challenge:** any author, institution, or affected sentient may challenge an evaluation, conflict screen, registry entry, or procedural failure, and a successful challenge may also lead to a re-evaluation:
-  - **Technical disputes:** before a [Technical Forum Domain](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely methodological or technical; and
-  - **Capture or conflict:** before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
-- **Scaling:** a shared office keeps its separation from research funders and its non-gatekeeping limits.
+- *Public trail, reporting, and track record:*
+  - **Public trail:** its priority rules, evaluation methods, replication calls, conflict disclosures, ratings, and author responses.
+  - **Yearly report:** replication awards, null results published, and material access gaps.
+  - **Track record:** it scores its past evaluations against later replications, corrections, and empirical outcomes, including where its earlier ratings proved too high or too low.
+- *Audit, challenge, and scaling:*
+  - **Audit:** the reviewer covers its evaluation methods, conflict screening, and replication selection.
+  - **Challenge:** any author, institution, or affected sentient may challenge an evaluation, conflict screen, registry entry, or procedural failure, and a successful challenge may also lead to a re-evaluation:
+    - **Technical disputes:** before a [Technical Forum Domain](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the dispute is purely methodological or technical; and
+    - **Capture or conflict:** before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) where capture, conflict, or procedural violation is alleged.
+  - **Scaling:** a shared office keeps its separation from research funders and its non-gatekeeping limits.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control

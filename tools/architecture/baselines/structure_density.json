@@ -2179,14 +2179,6 @@
       "snippet": "ungrouped | 8.4 Insider Reporting of a Domain Crossing | - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what "
     },
     {
-      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::3d88c1e51c92",
-      "snippet": "ungrouped | 4.4.2 When Denial or Revocation Is Required | 1. the readiness check finds the operator able and not willing, or neither willing nor able, after n"
-    },
-    {
-      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::55712c5ba738",
-      "snippet": "ungrouped | 3.2.2 Default Sequence | 1. **Integrity leads:** an Integrity Forum leads each certification pass, including one that ends in"
-    },
-    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::ac37869aab89",
       "snippet": "ungrouped | 4. Whole-Institution Certification Evaluation | 1. **Institutional Charter against practice:** the Institutional Charter is tested against observed "
     },
@@ -2271,80 +2263,16 @@
       "snippet": "overlong | 6.3 Statistical Process Control and Correction | - **Security incidents:** count, for its own cases, the exposures of protection data, unsafe contact"
     },
     {
-      "key": "subcore_18.070_defense.md::799258275f83",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **Mission:** what the forces are for and what they may never do (§3 *Mission and Limits*);"
-    },
-    {
-      "key": "subcore_18.070_defense.md::ccb35f61aef8",
-      "snippet": "ungrouped | 5. Service | - **Volunteers first:** the forces are staffed by volunteers. Compulsory service is allowed only as "
-    },
-    {
       "key": "subcore_19.050_role_holders_interpretive_bodies.md::4065cffbd6d0",
       "snippet": "ungrouped | 5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat | - **Seat register:** each Institution of Class C or higher publishes, and kee"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md::53ad5db8c6b6",
-      "snippet": "ungrouped | CF-15.405 §4 Family-to-Forum-Structure Translation Map | - which forum, bench, panel, or set of adjudicative bodies performs the work of each consti"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md::99fcaec78d97",
-      "snippet": "ungrouped | CF-15.405 §3 Core Structural Rule | - **Sentient** forums."
     },
     {
       "key": "z_corpus_forum/cf_15.475_sentience_status_record.md::5aef5918332b",
       "snippet": "ungrouped | 3. Record Format and Boundaries | - the subject entity;"
     },
     {
-      "key": "z_corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md::2b3e11621ba3",
-      "snippet": "ungrouped | CI-0.210: Scope, Purpose, and Legitimacy Interface | - institutional formation, design, appointment, conflict integrity, and procedure (**CI-6.205**"
-    },
-    {
-      "key": "z_corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md::df97dc191444",
-      "snippet": "ungrouped | CI-0.210: Scope, Purpose, and Legitimacy Interface | - constitutional term meaning and O/M/A/C definition mechanics — those remain in the Sentient C"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md::215befe54a57",
-      "snippet": "ungrouped | CI-4.210: Public Revenue, Fees, Recurring Charges, and Billing Integrity | - **What this file covers** — class-aligned fiscal orientation and superv"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md::ec3b7534cf70",
-      "snippet": "ungrouped | CI-4.210 §2: Recurring Charges, Renewals, and Commercial Billing Integrity | - charge type and supervised scope;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::95bdb674e0a4",
-      "snippet": "ungrouped | CI-4.225: Care Labor, Dependent Support, Respite, and Care-Economy Fairness | - **The basic idea** — care labor is operational capacity; institution"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::da244626dce6",
-      "snippet": "ungrouped | CI-4.225: Care Labor, Dependent Support, Respite, and Care-Economy Fairness | - **respite pathway** — who routes substitution care, crisis coverage,"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md::0b53fa48bd61",
-      "snippet": "ungrouped | CI-4.230: End-of-Life Continuity, Memorial Dignity, and Posthumous-Data Stewardship | - **advance-instruction custody** — who receives, stores, trac"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md::8e79f536c199",
-      "snippet": "ungrouped | CI-4.230: End-of-Life Continuity, Memorial Dignity, and Posthumous-Data Stewardship | - **The basic idea** — dying, mourning, and post-death steward"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md::d0126ac9716f",
-      "snippet": "ungrouped | CI-4.235: Collective Public Health, Epidemic Response, and Addiction-Informed Care | - **collective-health pathway** — who owns the official public-"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md::d2ae472ca86b",
-      "snippet": "ungrouped | CI-4.235: Collective Public Health, Epidemic Response, and Addiction-Informed Care | - **The basic idea** — public-health and collective-care restri"
-    },
-    {
       "key": "z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::5a2a6882e274",
       "snippet": "ungrouped | CI-4.245 §1: Purpose, Role, and Scope | - **The basic idea** — when dependency chokepoints can defeat exit, reporting, or remedy, institutio"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::9447ee4c7d1a",
-      "snippet": "ungrouped | CI-4.255 §1: Purpose, Role, and Scope | - **The basic idea** — commons and mutual-aid pathways must stay legible enough for funding, continu"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::f3162cbe132f",
-      "snippet": "ungrouped | CI-4.255 §3: Institutional Interfaces and Local Duties | - **commons-governance records recognition** — who accepts legible records of stewardship r"
     },
     {
       "key": "z_corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md::de13709d4de3",
@@ -2353,22 +2281,6 @@
     {
       "key": "z_corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::e75b4c4c619e",
       "snippet": "ungrouped | CI-8.210 §1: Formation Proportionality | - the authorization path — who approves formation and on what basis;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_12.210_institutional_failure_dissolution.md::5bf73b28e1d9",
-      "snippet": "ungrouped | CI-12.210: Institutional Failure and Dissolution | - the order that opened dissolution review or alignment-supervision review, and the facts that tr"
-    },
-    {
-      "key": "z_corpus_institutions/ci_12.210_institutional_failure_dissolution.md::a176c64cd740",
-      "snippet": "ungrouped | CI-12.210: Institutional Failure and Dissolution | - a designated **consequence liaison**, who is a contact and not the sole owner of the Forum Case"
-    },
-    {
-      "key": "z_corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md::18436f5788b5",
-      "snippet": "ungrouped | CI-15.205: Procedure Integrity, Contestability, and Secondary Review | - **What a procedure map is** — a published guide to how the institution make"
-    },
-    {
-      "key": "z_corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md::97875444f05f",
-      "snippet": "ungrouped | CI-15.205: Procedure Integrity, Contestability, and Secondary Review | - who owns the procedure map;"
     },
     {
       "key": "z_corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md::a84f7ce3b952",
@@ -2651,14 +2563,6 @@
       "snippet": "ungrouped | Def.I-I4 Constitutional Contract Layer | - **use it here to ask:** whether claimed governing power rests on a real Constitutional Contract, w"
     },
     {
-      "key": "z_subcore_definitions/institutional_certification.md::1075042362b5",
-      "snippet": "ungrouped | Def.C-I21 Institutional Alignment Certification | - whether its practice matches its [Institutional Charter](systems_institutions_charters.md#defc-s"
-    },
-    {
-      "key": "z_subcore_definitions/institutional_certification.md::25e87b501aed",
-      "snippet": "ungrouped | Def.C-I21 Institutional Alignment Certification | 1. an Institution of Class L or higher holds a current Institutional Certification Record, or is i"
-    },
-    {
       "key": "z_subcore_definitions/timing_and_urgency.md::0f21487e65b2",
       "snippet": "ungrouped | Def.C-I13 Correction Urgency | - **Categories:** **CU-1** takes the column of Tier A, **CU-2** Tier B, **CU-3** Tier C, and **CU-4*"
     },
@@ -2743,22 +2647,6 @@
       "snippet": "overlong-prose | 2. Why the Public Stewardship Office Exists | Those who govern answer to the sentients alive and able to vote now, over terms of a few years. C"
     },
     {
-      "key": "z_subcore_offices/subcore_07.records_creation_and_invention.md::203cb24e5afe",
-      "snippet": "ungrouped | 8. Records, Audit, and Challenge | - **Public trail:** everything the office registers or decides stays open and machine-readable, subj"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.records_creation_and_invention.md::99fc0f4eef5d",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - expressive registration is voluntary and never required to hold copyright-like rights or attributi"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.records_disclosure.md::380930ef3d09",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every influence contact, campaign, gift, funding change, selection-funding entry, and later role t"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.records_disclosure.md::67121d708e5d",
-      "snippet": "ungrouped | 10. Records, Audit, and Challenge | - **Public trail:** its methods, filing calendar, reconciliations, flags, referrals, and corrections"
-    },
-    {
       "key": "z_subcore_offices/subcore_07.records_information.md::b1ba39597d1f",
       "snippet": "ungrouped | 7. Office of the Census | - **Design:** publishes in advance the population, reference date, questions, collection methods, ac"
     },
@@ -2789,22 +2677,6 @@
     {
       "key": "z_subcore_offices/subcore_07.services_electoral.md::e0c187771ffb",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every sentient who meets the entitlement rules is on the roll, and can see and correct its own ent"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.services_remedy_and_restoration.md::358604fb6a31",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - ordered remedies and restitution are tracked through to actual delivery without shifting administr"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.services_remedy_and_restoration.md::8a74942904db",
-      "snippet": "ungrouped | 8. Records, Audit, and Challenge | - **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributio"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.technical_research_evaluation.md::09a472c6b673",
-      "snippet": "ungrouped | 8. Records, Audit, and Challenge | - **Public trail:** its priority rules, evaluation methods, replication calls, conflict disclosures,"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.technical_research_evaluation.md::f8e6d92adaa5",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every evaluation is published with its confidence rung, evidence, contrary findings, conflict disc"
     }
   ]
 }

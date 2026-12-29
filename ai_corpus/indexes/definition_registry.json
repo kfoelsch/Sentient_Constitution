@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/definition_registry.schema.json",
-  "generated_at": "2026-12-29T07:36:20+00:00",
+  "generated_at": "2026-12-29T08:30:33+00:00",
   "source": "authoritative Chapter Three core files and Chapter Two principle-layer anchors (preamble + Part A)",
   "definition_count": 357,
   "definitions": [
@@ -170,11 +170,11 @@
     {"term":"Instantiation Consent","source_file":"z_subcore_definitions/development_family_care.md","anchor":"#instantiation-consent-constitutional","line_start":178,"line_end":248,"category":"semi_independent","cluster_membership":null},
     {"term":"Institution","source_file":"z_subcore_definitions/systems_institutions_charters.md","anchor":"#institution","line_start":428,"line_end":489,"category":"semi_independent","cluster_membership":null},
     {"term":"Institution Class","source_file":"z_subcore_definitions/institutional_certification.md","anchor":"#institution-class","line_start":28,"line_end":71,"category":"independent","cluster_membership":null},
-    {"term":"Institutional Alignment Certification","source_file":"z_subcore_definitions/institutional_certification.md","anchor":"#institutional-alignment-certification","line_start":72,"line_end":145,"category":"independent","cluster_membership":null},
+    {"term":"Institutional Alignment Certification","source_file":"z_subcore_definitions/institutional_certification.md","anchor":"#institutional-alignment-certification","line_start":72,"line_end":149,"category":"independent","cluster_membership":null},
     {"term":"Institutional Authority Standing Lock","source_file":"z_subcore_definitions/standing.md","anchor":"#institutional-authority-standing-lock","line_start":498,"line_end":531,"category":"dependent_cluster","cluster_membership":null},
-    {"term":"Institutional Certification Record","source_file":"z_subcore_definitions/institutional_certification.md","anchor":"#institutional-certification-record","line_start":146,"line_end":202,"category":"independent","cluster_membership":null},
+    {"term":"Institutional Certification Record","source_file":"z_subcore_definitions/institutional_certification.md","anchor":"#institutional-certification-record","line_start":150,"line_end":206,"category":"independent","cluster_membership":null},
     {"term":"Institutional Charter","source_file":"z_subcore_definitions/systems_institutions_charters.md","anchor":"#institutional-charter","line_start":490,"line_end":563,"category":"semi_independent","cluster_membership":null},
-    {"term":"Institutional Data Types and Handling","source_file":"z_subcore_definitions/institutional_certification.md","anchor":"#institutional-data-types-and-handling","line_start":203,"line_end":249,"category":"independent","cluster_membership":null},
+    {"term":"Institutional Data Types and Handling","source_file":"z_subcore_definitions/institutional_certification.md","anchor":"#institutional-data-types-and-handling","line_start":207,"line_end":253,"category":"independent","cluster_membership":null},
     {"term":"Institutional Development","source_file":"z_subcore_definitions/stewardship_and_trust.md","anchor":"#institutional-development-constitutional","line_start":214,"line_end":304,"category":"dependent_cluster","cluster_membership":{"cluster":"Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity","cluster_file":"z_subcore_definitions/stewardship_and_trust.md","line":107}},
     {"term":"Intake Target","source_file":"z_subcore_definitions/timing_and_urgency.md","anchor":"#intake-target","line_start":88,"line_end":133,"category":"independent","cluster_membership":null},
     {"term":"Integrity Trigger","source_file":"z_subcore_definitions/governance_architecture.md","anchor":"#integrity-trigger","line_start":882,"line_end":935,"category":"semi_independent","cluster_membership":null},

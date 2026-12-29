@@ -99,11 +99,13 @@ This file is the constitutional owner of definitions on **institutional certific
 - **What it is**
   - **In scope:**
     - **Covers:** The forum-supervised process, and the bounded [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record) it produces, by which an [Institution](systems_institutions_charters.md#defc-s95-institution), within a stated scope, class, record span, and review cadence, shows that it is aligned with the Constitution as an Institution. It covers the matters that exist only at the level of the Institution:
-      - whether its practice matches its [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), and whether the portfolio rationale still explains the Systems it actually runs;
-      - whether the authority it exercises is attributable to accountable offices;
-      - whether its own reward structures, targets, and incentives reward alignment and not misalignment;
-      - whether its [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) and Standing-Record custody work in practice, with an independent route that can be used; and
-      - whether the System Alignment Certification of each System it runs is current, and what that means for the Institution.
+      - *Practice, authority, and incentives:*
+        - whether its practice matches its [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), and whether the portfolio rationale still explains the Systems it actually runs;
+        - whether the authority it exercises is attributable to accountable offices; and
+        - whether its own reward structures, targets, and incentives reward alignment and not misalignment;
+      - *Custody and system portfolio status:*
+        - whether its [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) and Standing-Record custody work in practice, with an independent route that can be used; and
+        - whether the System Alignment Certification of each System it runs is current, and what that means for the Institution.
 
       It cites each System's own certification by link, and it uses the same outcomes, statuses, and reopening discipline as System Alignment Certification.
     - **Rule:** Use forum-supervised certification to assess the Institution within its stated scope, class, record span, and review cadence.
@@ -124,11 +126,13 @@ This file is the constitutional owner of definitions on **institutional certific
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. an Institution of Class L or higher holds a current Institutional Certification Record, or is inside the window the Institutional Certification Record states for a first certification;
-    2. each finding about a System the Institution runs rests on that System's own System Certification Record, cited by link, and not on a second evaluation of the System;
-    3. the evaluation tested the Institutional Charter against observed operation and not only against the text of the Institutional Charter;
-    4. a failed, withdrawn, or expired System certification was carried into the Institution's status as the cascade rule requires; and
-    5. no part of the process worked as a precondition to forming or running the Institution.
+    - *Current status and non-duplication:*
+      - an Institution of Class L or higher holds a current Institutional Certification Record, or is inside the window the Institutional Certification Record states for a first certification;
+      - each finding about a System the Institution runs rests on that System's own System Certification Record, cited by link, and not on a second evaluation of the System; and
+      - the evaluation tested the Institutional Charter against observed operation and not only against the text of the Institutional Charter;
+    - *Cascade and non-licensing floor:*
+      - a failed, withdrawn, or expired System certification was carried into the Institution's status as the cascade rule requires; and
+      - no part of the process worked as a precondition to forming or running the Institution.
 <a id="institutional-alignment-certification-c"></a>
 - **What must hold**
   - **Primary failure:**

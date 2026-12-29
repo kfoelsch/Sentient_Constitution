@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T07:49:02+00:00",
+  "generated_at": "2026-12-29T08:30:33+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1852,12 +1852,12 @@
       ]
     },
     "subcore_08.040_system_alignment_certification_forum_process_outcomes.md": {
-      "total_lines": 857,
+      "total_lines": 861,
       "sections": [
-        {"header":"SUBCORE 8-D: SYSTEM ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES","level":1,"line_start":1,"line_end":857,"anchor":null},
+        {"header":"SUBCORE 8-D: SYSTEM ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES","level":1,"line_start":1,"line_end":861,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":45,"line_end":88,"anchor":null},
         {"header":"2. Why Forum Review of Certification Exists","level":3,"line_start":89,"line_end":125,"anchor":"#2-why-forum-review-of-certification-exists"},
-        {"header":"3. Forum Process","level":3,"line_start":126,"line_end":401,"anchor":null},
+        {"header":"3. Forum Process","level":3,"line_start":126,"line_end":403,"anchor":null},
         {"header":"3.1 Forum Supervision and Component Roles","level":4,"line_start":205,"line_end":281,"anchor":"#31-forum-supervision-and-component-roles"},
         {"header":"3.1.1 Four Seats in a Certification","level":5,"line_start":221,"line_end":234,"anchor":"#311-four-seats-in-a-certification"},
         {"header":"3.1.2 Technical Forums","level":5,"line_start":235,"line_end":244,"anchor":"#312-technical-forums"},
@@ -1866,34 +1866,34 @@
         {"header":"3.1.5 Sentient Forums","level":5,"line_start":264,"line_end":269,"anchor":"#315-sentient-forums"},
         {"header":"3.1.6 Institutional Forums","level":5,"line_start":270,"line_end":275,"anchor":"#316-institutional-forums"},
         {"header":"3.1.7 Constitutional and Other Regular Forum Families","level":5,"line_start":276,"line_end":281,"anchor":"#317-constitutional-and-other-regular-forum-families"},
-        {"header":"3.2 Supervisory Sequence","level":4,"line_start":282,"line_end":344,"anchor":"#32-supervisory-sequence"},
+        {"header":"3.2 Supervisory Sequence","level":4,"line_start":282,"line_end":346,"anchor":"#32-supervisory-sequence"},
         {"header":"3.2.1 Challenge Path First","level":5,"line_start":288,"line_end":295,"anchor":"#321-challenge-path-first"},
-        {"header":"3.2.2 Default Sequence","level":5,"line_start":296,"line_end":308,"anchor":"#322-default-sequence"},
-        {"header":"3.2.3 Urgent Protection","level":5,"line_start":309,"line_end":321,"anchor":"#323-urgent-protection"},
-        {"header":"3.2.4 Participation during Review","level":5,"line_start":322,"line_end":344,"anchor":"#324-participation-during-review"},
-        {"header":"3.3 Contestability Chain","level":4,"line_start":345,"line_end":387,"anchor":"#33-contestability-chain"},
-        {"header":"3.4 Anti-Bypass","level":4,"line_start":388,"line_end":401,"anchor":"#34-anti-bypass"},
-        {"header":"4. Certification Outcomes","level":3,"line_start":402,"line_end":857,"anchor":"#4-certification-outcomes"},
-        {"header":"4.1 Go-Live Gate","level":4,"line_start":542,"line_end":619,"anchor":"#41-go-live-gate"},
-        {"header":"4.1.1 Systems Already Operating","level":5,"line_start":600,"line_end":613,"anchor":"#411-systems-already-operating"},
-        {"header":"4.1.2 Pilots","level":5,"line_start":614,"line_end":619,"anchor":"#412-pilots"},
-        {"header":"4.2 Certification Defects and Correction","level":4,"line_start":620,"line_end":664,"anchor":"#42-certification-defects-and-correction"},
-        {"header":"4.3 Remediation Readiness: Willingness and Capacity to Correct","level":4,"line_start":665,"line_end":751,"anchor":"#43-remediation-readiness-willingness-and-capacity-to-correct"},
-        {"header":"4.3.1 Willingness","level":5,"line_start":683,"line_end":699,"anchor":"#431-willingness"},
-        {"header":"4.3.2 Capacity","level":5,"line_start":700,"line_end":715,"anchor":"#432-capacity"},
-        {"header":"4.3.3 Proof Step","level":5,"line_start":716,"line_end":724,"anchor":"#433-proof-step"},
-        {"header":"4.3.4 Findings","level":5,"line_start":725,"line_end":742,"anchor":"#434-findings"},
-        {"header":"4.3.5 Same Terms for Every Operator","level":5,"line_start":743,"line_end":751,"anchor":"#435-same-terms-for-every-operator"},
-        {"header":"4.4 Denial and Revocation","level":4,"line_start":752,"line_end":816,"anchor":"#44-denial-and-revocation"},
-        {"header":"4.4.1 What Denial and Revocation Are","level":5,"line_start":758,"line_end":763,"anchor":"#441-what-denial-and-revocation-are"},
-        {"header":"4.4.2 When Denial or Revocation Is Required","level":5,"line_start":764,"line_end":783,"anchor":"#442-when-denial-or-revocation-is-required"},
-        {"header":"4.4.3 Protection First","level":5,"line_start":784,"line_end":792,"anchor":"#443-protection-first"},
-        {"header":"4.4.4 Process","level":5,"line_start":793,"line_end":804,"anchor":"#444-process"},
-        {"header":"4.4.5 Not a Permanent Bar","level":5,"line_start":805,"line_end":816,"anchor":"#445-not-a-permanent-bar"},
-        {"header":"4.5 Effects of Denial and Revocation","level":4,"line_start":817,"line_end":857,"anchor":"#45-effects-of-denial-and-revocation"},
-        {"header":"4.5.1 Status and Notice","level":5,"line_start":824,"line_end":831,"anchor":"#451-status-and-notice"},
-        {"header":"4.5.2 Operation and Institution","level":5,"line_start":832,"line_end":839,"anchor":"#452-operation-and-institution"},
-        {"header":"4.5.3 Referral and Standing","level":5,"line_start":840,"line_end":857,"anchor":"#453-referral-and-standing"}
+        {"header":"3.2.2 Default Sequence","level":5,"line_start":296,"line_end":310,"anchor":"#322-default-sequence"},
+        {"header":"3.2.3 Urgent Protection","level":5,"line_start":311,"line_end":323,"anchor":"#323-urgent-protection"},
+        {"header":"3.2.4 Participation during Review","level":5,"line_start":324,"line_end":346,"anchor":"#324-participation-during-review"},
+        {"header":"3.3 Contestability Chain","level":4,"line_start":347,"line_end":389,"anchor":"#33-contestability-chain"},
+        {"header":"3.4 Anti-Bypass","level":4,"line_start":390,"line_end":403,"anchor":"#34-anti-bypass"},
+        {"header":"4. Certification Outcomes","level":3,"line_start":404,"line_end":861,"anchor":"#4-certification-outcomes"},
+        {"header":"4.1 Go-Live Gate","level":4,"line_start":544,"line_end":621,"anchor":"#41-go-live-gate"},
+        {"header":"4.1.1 Systems Already Operating","level":5,"line_start":602,"line_end":615,"anchor":"#411-systems-already-operating"},
+        {"header":"4.1.2 Pilots","level":5,"line_start":616,"line_end":621,"anchor":"#412-pilots"},
+        {"header":"4.2 Certification Defects and Correction","level":4,"line_start":622,"line_end":666,"anchor":"#42-certification-defects-and-correction"},
+        {"header":"4.3 Remediation Readiness: Willingness and Capacity to Correct","level":4,"line_start":667,"line_end":753,"anchor":"#43-remediation-readiness-willingness-and-capacity-to-correct"},
+        {"header":"4.3.1 Willingness","level":5,"line_start":685,"line_end":701,"anchor":"#431-willingness"},
+        {"header":"4.3.2 Capacity","level":5,"line_start":702,"line_end":717,"anchor":"#432-capacity"},
+        {"header":"4.3.3 Proof Step","level":5,"line_start":718,"line_end":726,"anchor":"#433-proof-step"},
+        {"header":"4.3.4 Findings","level":5,"line_start":727,"line_end":744,"anchor":"#434-findings"},
+        {"header":"4.3.5 Same Terms for Every Operator","level":5,"line_start":745,"line_end":753,"anchor":"#435-same-terms-for-every-operator"},
+        {"header":"4.4 Denial and Revocation","level":4,"line_start":754,"line_end":820,"anchor":"#44-denial-and-revocation"},
+        {"header":"4.4.1 What Denial and Revocation Are","level":5,"line_start":760,"line_end":765,"anchor":"#441-what-denial-and-revocation-are"},
+        {"header":"4.4.2 When Denial or Revocation Is Required","level":5,"line_start":766,"line_end":787,"anchor":"#442-when-denial-or-revocation-is-required"},
+        {"header":"4.4.3 Protection First","level":5,"line_start":788,"line_end":796,"anchor":"#443-protection-first"},
+        {"header":"4.4.4 Process","level":5,"line_start":797,"line_end":808,"anchor":"#444-process"},
+        {"header":"4.4.5 Not a Permanent Bar","level":5,"line_start":809,"line_end":820,"anchor":"#445-not-a-permanent-bar"},
+        {"header":"4.5 Effects of Denial and Revocation","level":4,"line_start":821,"line_end":861,"anchor":"#45-effects-of-denial-and-revocation"},
+        {"header":"4.5.1 Status and Notice","level":5,"line_start":828,"line_end":835,"anchor":"#451-status-and-notice"},
+        {"header":"4.5.2 Operation and Institution","level":5,"line_start":836,"line_end":843,"anchor":"#452-operation-and-institution"},
+        {"header":"4.5.3 Referral and Standing","level":5,"line_start":844,"line_end":861,"anchor":"#453-referral-and-standing"}
       ]
     },
     "subcore_08.050_system_certification_record_contents.md": {
@@ -2996,27 +2996,27 @@
       ]
     },
     "subcore_18.070_defense.md": {
-      "total_lines": 283,
+      "total_lines": 287,
       "sections": [
-        {"header":"SUBCORE 18-G: DEFENSE","level":1,"line_start":2,"line_end":283,"anchor":"#subcore-18-g-defense"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":53,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Defense Has Its Own Subcore","level":3,"line_start":54,"line_end":75,"anchor":"#2-why-defense-has-its-own-subcore"},
-        {"header":"3. Mission and Limits","level":3,"line_start":76,"line_end":110,"anchor":"#3-mission-and-limits"},
-        {"header":"3.1 What the Forces Are For","level":4,"line_start":92,"line_end":100,"anchor":"#31-what-the-forces-are-for"},
-        {"header":"3.2 What the Forces May Never Do","level":4,"line_start":101,"line_end":110,"anchor":"#32-what-the-forces-may-never-do"},
-        {"header":"4. Command and Deployment","level":3,"line_start":111,"line_end":181,"anchor":"#4-command-and-deployment"},
-        {"header":"4.1 Command","level":4,"line_start":127,"line_end":157,"anchor":"#41-command"},
-        {"header":"4.1.1 Who Commands","level":5,"line_start":132,"line_end":140,"anchor":"#411-who-commands"},
-        {"header":"4.1.2 Who Decides","level":5,"line_start":141,"line_end":149,"anchor":"#412-who-decides"},
-        {"header":"4.1.3 Officers and Rules of Engagement","level":5,"line_start":150,"line_end":157,"anchor":"#413-officers-and-rules-of-engagement"},
-        {"header":"4.2 Deployment","level":4,"line_start":158,"line_end":169,"anchor":"#42-deployment"},
-        {"header":"4.3 The Defense Commissioner","level":4,"line_start":170,"line_end":181,"anchor":"#43-the-defense-commissioner"},
-        {"header":"5. Service","level":3,"line_start":182,"line_end":203,"anchor":"#5-service"},
-        {"header":"6. Readiness and Procurement","level":3,"line_start":204,"line_end":237,"anchor":"#6-readiness-and-procurement"},
-        {"header":"6.1 Judging Need and Readiness","level":4,"line_start":220,"line_end":229,"anchor":"#61-judging-need-and-readiness"},
-        {"header":"6.2 Buying and Transferring Arms","level":4,"line_start":230,"line_end":237,"anchor":"#62-buying-and-transferring-arms"},
-        {"header":"7. Oversight","level":3,"line_start":238,"line_end":258,"anchor":"#7-oversight"},
-        {"header":"8. Statistical Process Control","level":3,"line_start":259,"line_end":283,"anchor":"#8-statistical-process-control"}
+        {"header":"SUBCORE 18-G: DEFENSE","level":1,"line_start":2,"line_end":287,"anchor":"#subcore-18-g-defense"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":55,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Defense Has Its Own Subcore","level":3,"line_start":56,"line_end":77,"anchor":"#2-why-defense-has-its-own-subcore"},
+        {"header":"3. Mission and Limits","level":3,"line_start":78,"line_end":112,"anchor":"#3-mission-and-limits"},
+        {"header":"3.1 What the Forces Are For","level":4,"line_start":94,"line_end":102,"anchor":"#31-what-the-forces-are-for"},
+        {"header":"3.2 What the Forces May Never Do","level":4,"line_start":103,"line_end":112,"anchor":"#32-what-the-forces-may-never-do"},
+        {"header":"4. Command and Deployment","level":3,"line_start":113,"line_end":183,"anchor":"#4-command-and-deployment"},
+        {"header":"4.1 Command","level":4,"line_start":129,"line_end":159,"anchor":"#41-command"},
+        {"header":"4.1.1 Who Commands","level":5,"line_start":134,"line_end":142,"anchor":"#411-who-commands"},
+        {"header":"4.1.2 Who Decides","level":5,"line_start":143,"line_end":151,"anchor":"#412-who-decides"},
+        {"header":"4.1.3 Officers and Rules of Engagement","level":5,"line_start":152,"line_end":159,"anchor":"#413-officers-and-rules-of-engagement"},
+        {"header":"4.2 Deployment","level":4,"line_start":160,"line_end":171,"anchor":"#42-deployment"},
+        {"header":"4.3 The Defense Commissioner","level":4,"line_start":172,"line_end":183,"anchor":"#43-the-defense-commissioner"},
+        {"header":"5. Service","level":3,"line_start":184,"line_end":207,"anchor":"#5-service"},
+        {"header":"6. Readiness and Procurement","level":3,"line_start":208,"line_end":241,"anchor":"#6-readiness-and-procurement"},
+        {"header":"6.1 Judging Need and Readiness","level":4,"line_start":224,"line_end":233,"anchor":"#61-judging-need-and-readiness"},
+        {"header":"6.2 Buying and Transferring Arms","level":4,"line_start":234,"line_end":241,"anchor":"#62-buying-and-transferring-arms"},
+        {"header":"7. Oversight","level":3,"line_start":242,"line_end":262,"anchor":"#7-oversight"},
+        {"header":"8. Statistical Process Control","level":3,"line_start":263,"line_end":287,"anchor":"#8-statistical-process-control"}
       ]
     },
     "subcore_19.010_governance_disclosure.md": {
@@ -3946,26 +3946,26 @@
       ]
     },
     "z_subcore_offices/subcore_07.records_creation_and_invention.md": {
-      "total_lines": 368,
+      "total_lines": 372,
       "sections": [
-        {"header":"Public Creation and Invention Office","level":1,"line_start":2,"line_end":368,"anchor":"#public-creation-and-invention-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":79,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Creation and Invention Office Exists","level":3,"line_start":80,"line_end":119,"anchor":"#2-why-the-public-creation-and-invention-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":120,"line_end":157,"anchor":"#3-independence-and-placement"},
-        {"header":"3.1 Who Sits","level":4,"line_start":137,"line_end":148,"anchor":"#31-who-sits"},
-        {"header":"3.2 Also for This Office","level":4,"line_start":149,"line_end":157,"anchor":"#32-also-for-this-office"},
-        {"header":"4. Expressive Works Registry","level":3,"line_start":158,"line_end":185,"anchor":"#4-expressive-works-registry"},
-        {"header":"5. Functional Works Examination, Prior Art, and Disclosure Registry","level":3,"line_start":186,"line_end":226,"anchor":"#5-functional-works-examination-prior-art-and-disclosure-registry"},
-        {"header":"5.1 Examining a Claim","level":4,"line_start":203,"line_end":213,"anchor":"#51-examining-a-claim"},
-        {"header":"5.2 After Grant","level":4,"line_start":214,"line_end":226,"anchor":"#52-after-grant"},
-        {"header":"6. Open-Licensing Fee Schedules","level":3,"line_start":227,"line_end":258,"anchor":"#6-open-licensing-fee-schedules"},
-        {"header":"7. Working with the Other Offices","level":3,"line_start":259,"line_end":281,"anchor":"#7-working-with-the-other-offices"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":282,"line_end":318,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":319,"line_end":368,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":335,"line_end":343,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":344,"line_end":348,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":349,"line_end":359,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":360,"line_end":368,"anchor":"#94-learning-from-patterns"}
+        {"header":"Public Creation and Invention Office","level":1,"line_start":2,"line_end":372,"anchor":"#public-creation-and-invention-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":81,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Creation and Invention Office Exists","level":3,"line_start":82,"line_end":121,"anchor":"#2-why-the-public-creation-and-invention-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":122,"line_end":159,"anchor":"#3-independence-and-placement"},
+        {"header":"3.1 Who Sits","level":4,"line_start":139,"line_end":150,"anchor":"#31-who-sits"},
+        {"header":"3.2 Also for This Office","level":4,"line_start":151,"line_end":159,"anchor":"#32-also-for-this-office"},
+        {"header":"4. Expressive Works Registry","level":3,"line_start":160,"line_end":187,"anchor":"#4-expressive-works-registry"},
+        {"header":"5. Functional Works Examination, Prior Art, and Disclosure Registry","level":3,"line_start":188,"line_end":228,"anchor":"#5-functional-works-examination-prior-art-and-disclosure-registry"},
+        {"header":"5.1 Examining a Claim","level":4,"line_start":205,"line_end":215,"anchor":"#51-examining-a-claim"},
+        {"header":"5.2 After Grant","level":4,"line_start":216,"line_end":228,"anchor":"#52-after-grant"},
+        {"header":"6. Open-Licensing Fee Schedules","level":3,"line_start":229,"line_end":260,"anchor":"#6-open-licensing-fee-schedules"},
+        {"header":"7. Working with the Other Offices","level":3,"line_start":261,"line_end":283,"anchor":"#7-working-with-the-other-offices"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":284,"line_end":322,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":323,"line_end":372,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":339,"line_end":347,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":348,"line_end":352,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":353,"line_end":363,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":364,"line_end":372,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.records_data_protection.md": {
@@ -3992,40 +3992,40 @@
       ]
     },
     "z_subcore_offices/subcore_07.records_disclosure.md": {
-      "total_lines": 473,
+      "total_lines": 477,
       "sections": [
-        {"header":"Public Disclosure Office","level":1,"line_start":2,"line_end":473,"anchor":"#public-disclosure-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":76,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Disclosure Office Exists","level":3,"line_start":77,"line_end":121,"anchor":"#2-why-the-public-disclosure-office-exists"},
-        {"header":"2.1 Gaps Without a Central Register","level":4,"line_start":92,"line_end":104,"anchor":"#21-gaps-without-a-central-register"},
-        {"header":"2.2 Constitutional Grounding","level":4,"line_start":105,"line_end":121,"anchor":"#22-constitutional-grounding"},
-        {"header":"3. Independence and Placement","level":3,"line_start":122,"line_end":145,"anchor":"#3-independence-and-placement"},
-        {"header":"4. What It Collects","level":3,"line_start":146,"line_end":210,"anchor":"#4-what-it-collects"},
-        {"header":"4.1 Filing Windows and Closing Window","level":4,"line_start":161,"line_end":167,"anchor":"#41-filing-windows-and-closing-window"},
-        {"header":"4.2 Filed by Covered Bodies, Funders, and the Electoral Office","level":4,"line_start":168,"line_end":181,"anchor":"#42-filed-by-covered-bodies-funders-and-the-electoral-office"},
-        {"header":"4.3 Declared by Interested Parties","level":4,"line_start":182,"line_end":201,"anchor":"#43-declared-by-interested-parties"},
-        {"header":"4.4 Power to Require, Exemptions, and Scaling","level":4,"line_start":202,"line_end":210,"anchor":"#44-power-to-require-exemptions-and-scaling"},
-        {"header":"5. The Influence Register","level":3,"line_start":211,"line_end":244,"anchor":"#5-the-influence-register"},
-        {"header":"5.1 How It Is Organized","level":4,"line_start":228,"line_end":235,"anchor":"#51-how-it-is-organized"},
-        {"header":"5.2 What It Shows, and When","level":4,"line_start":236,"line_end":244,"anchor":"#52-what-it-shows-and-when"},
-        {"header":"6. Reconciliation and Pattern Flags","level":3,"line_start":245,"line_end":288,"anchor":"#6-reconciliation-and-pattern-flags"},
-        {"header":"6.1 Reconciliation","level":4,"line_start":260,"line_end":269,"anchor":"#61-reconciliation"},
-        {"header":"6.2 Pattern Flags","level":4,"line_start":270,"line_end":279,"anchor":"#62-pattern-flags"},
-        {"header":"6.3 Referral, Notice, and Safeguards","level":4,"line_start":280,"line_end":288,"anchor":"#63-referral-notice-and-safeguards"},
-        {"header":"7. Major Influencers","level":3,"line_start":289,"line_end":334,"anchor":"#7-major-influencers"},
-        {"header":"7.1 Who Is a Major Influencer","level":4,"line_start":304,"line_end":315,"anchor":"#71-who-is-a-major-influencer"},
-        {"header":"7.2 The Major-Influencer Record","level":4,"line_start":316,"line_end":334,"anchor":"#72-the-major-influencer-record"},
-        {"header":"8. Privacy and What It Keeps","level":3,"line_start":335,"line_end":372,"anchor":"#8-privacy-and-what-it-keeps"},
-        {"header":"8.1 Published or Not","level":4,"line_start":352,"line_end":359,"anchor":"#81-published-or-not"},
-        {"header":"8.2 Whose Entries","level":4,"line_start":360,"line_end":367,"anchor":"#82-whose-entries"},
-        {"header":"8.3 How Long","level":4,"line_start":368,"line_end":372,"anchor":"#83-how-long"},
-        {"header":"9. Working with the Other Offices","level":3,"line_start":373,"line_end":394,"anchor":"#9-working-with-the-other-offices"},
-        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":395,"line_end":423,"anchor":"#10-records-audit-and-challenge"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":424,"line_end":473,"anchor":"#11-statistical-process-control"},
-        {"header":"11.1 Processes It Watches","level":4,"line_start":440,"line_end":448,"anchor":"#111-processes-it-watches"},
-        {"header":"11.2 Capacity","level":4,"line_start":449,"line_end":453,"anchor":"#112-capacity"},
-        {"header":"11.3 Security Incidents","level":4,"line_start":454,"line_end":464,"anchor":"#113-security-incidents"},
-        {"header":"11.4 Learning from Patterns","level":4,"line_start":465,"line_end":473,"anchor":"#114-learning-from-patterns"}
+        {"header":"Public Disclosure Office","level":1,"line_start":2,"line_end":477,"anchor":"#public-disclosure-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":78,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Disclosure Office Exists","level":3,"line_start":79,"line_end":123,"anchor":"#2-why-the-public-disclosure-office-exists"},
+        {"header":"2.1 Gaps Without a Central Register","level":4,"line_start":94,"line_end":106,"anchor":"#21-gaps-without-a-central-register"},
+        {"header":"2.2 Constitutional Grounding","level":4,"line_start":107,"line_end":123,"anchor":"#22-constitutional-grounding"},
+        {"header":"3. Independence and Placement","level":3,"line_start":124,"line_end":147,"anchor":"#3-independence-and-placement"},
+        {"header":"4. What It Collects","level":3,"line_start":148,"line_end":212,"anchor":"#4-what-it-collects"},
+        {"header":"4.1 Filing Windows and Closing Window","level":4,"line_start":163,"line_end":169,"anchor":"#41-filing-windows-and-closing-window"},
+        {"header":"4.2 Filed by Covered Bodies, Funders, and the Electoral Office","level":4,"line_start":170,"line_end":183,"anchor":"#42-filed-by-covered-bodies-funders-and-the-electoral-office"},
+        {"header":"4.3 Declared by Interested Parties","level":4,"line_start":184,"line_end":203,"anchor":"#43-declared-by-interested-parties"},
+        {"header":"4.4 Power to Require, Exemptions, and Scaling","level":4,"line_start":204,"line_end":212,"anchor":"#44-power-to-require-exemptions-and-scaling"},
+        {"header":"5. The Influence Register","level":3,"line_start":213,"line_end":246,"anchor":"#5-the-influence-register"},
+        {"header":"5.1 How It Is Organized","level":4,"line_start":230,"line_end":237,"anchor":"#51-how-it-is-organized"},
+        {"header":"5.2 What It Shows, and When","level":4,"line_start":238,"line_end":246,"anchor":"#52-what-it-shows-and-when"},
+        {"header":"6. Reconciliation and Pattern Flags","level":3,"line_start":247,"line_end":290,"anchor":"#6-reconciliation-and-pattern-flags"},
+        {"header":"6.1 Reconciliation","level":4,"line_start":262,"line_end":271,"anchor":"#61-reconciliation"},
+        {"header":"6.2 Pattern Flags","level":4,"line_start":272,"line_end":281,"anchor":"#62-pattern-flags"},
+        {"header":"6.3 Referral, Notice, and Safeguards","level":4,"line_start":282,"line_end":290,"anchor":"#63-referral-notice-and-safeguards"},
+        {"header":"7. Major Influencers","level":3,"line_start":291,"line_end":336,"anchor":"#7-major-influencers"},
+        {"header":"7.1 Who Is a Major Influencer","level":4,"line_start":306,"line_end":317,"anchor":"#71-who-is-a-major-influencer"},
+        {"header":"7.2 The Major-Influencer Record","level":4,"line_start":318,"line_end":336,"anchor":"#72-the-major-influencer-record"},
+        {"header":"8. Privacy and What It Keeps","level":3,"line_start":337,"line_end":374,"anchor":"#8-privacy-and-what-it-keeps"},
+        {"header":"8.1 Published or Not","level":4,"line_start":354,"line_end":361,"anchor":"#81-published-or-not"},
+        {"header":"8.2 Whose Entries","level":4,"line_start":362,"line_end":369,"anchor":"#82-whose-entries"},
+        {"header":"8.3 How Long","level":4,"line_start":370,"line_end":374,"anchor":"#83-how-long"},
+        {"header":"9. Working with the Other Offices","level":3,"line_start":375,"line_end":396,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":397,"line_end":427,"anchor":"#10-records-audit-and-challenge"},
+        {"header":"11. Statistical Process Control","level":3,"line_start":428,"line_end":477,"anchor":"#11-statistical-process-control"},
+        {"header":"11.1 Processes It Watches","level":4,"line_start":444,"line_end":452,"anchor":"#111-processes-it-watches"},
+        {"header":"11.2 Capacity","level":4,"line_start":453,"line_end":457,"anchor":"#112-capacity"},
+        {"header":"11.3 Security Incidents","level":4,"line_start":458,"line_end":468,"anchor":"#113-security-incidents"},
+        {"header":"11.4 Learning from Patterns","level":4,"line_start":469,"line_end":477,"anchor":"#114-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.records_information.md": {
@@ -4298,56 +4298,56 @@
       ]
     },
     "z_subcore_offices/subcore_07.services_remedy_and_restoration.md": {
-      "total_lines": 384,
+      "total_lines": 388,
       "sections": [
-        {"header":"Public Remedy and Restoration Office","level":1,"line_start":2,"line_end":384,"anchor":"#public-remedy-and-restoration-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":76,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Remedy and Restoration Office Exists","level":3,"line_start":77,"line_end":117,"anchor":"#2-why-the-public-remedy-and-restoration-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":118,"line_end":154,"anchor":"#3-independence-and-placement"},
-        {"header":"3.1 Who Sits","level":4,"line_start":135,"line_end":146,"anchor":"#31-who-sits"},
-        {"header":"3.2 Also for This Office","level":4,"line_start":147,"line_end":154,"anchor":"#32-also-for-this-office"},
-        {"header":"4. Post-Order Remedy Execution and Restitution Administration","level":3,"line_start":155,"line_end":193,"anchor":"#4-post-order-remedy-execution-and-restitution-administration"},
-        {"header":"4.1 Tracking and Paying","level":4,"line_start":172,"line_end":185,"anchor":"#41-tracking-and-paying"},
-        {"header":"4.2 Keeping It Safe and on Time","level":4,"line_start":186,"line_end":193,"anchor":"#42-keeping-it-safe-and-on-time"},
-        {"header":"5. Restoration, Reassessment Intake, and Staged Re-Entry Administration","level":3,"line_start":194,"line_end":237,"anchor":"#5-restoration-reassessment-intake-and-staged-re-entry-administration"},
-        {"header":"5.1 Getting to a Decision","level":4,"line_start":211,"line_end":228,"anchor":"#51-getting-to-a-decision"},
-        {"header":"5.2 After the Decision","level":4,"line_start":229,"line_end":237,"anchor":"#52-after-the-decision"},
-        {"header":"6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination","level":3,"line_start":238,"line_end":277,"anchor":"#6-remedy-parity-reporting-backlog-tracking-and-anti-monopoly-coordination"},
-        {"header":"6.1 Parity Reporting and Shortfall Referral","level":4,"line_start":255,"line_end":268,"anchor":"#61-parity-reporting-and-shortfall-referral"},
-        {"header":"6.2 Non-Monopolistic Backup and Federation","level":4,"line_start":269,"line_end":277,"anchor":"#62-non-monopolistic-backup-and-federation"},
-        {"header":"7. Working with the Other Offices and Forums","level":3,"line_start":278,"line_end":301,"anchor":"#7-working-with-the-other-offices-and-forums"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":302,"line_end":332,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":333,"line_end":384,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":349,"line_end":359,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":360,"line_end":364,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":365,"line_end":375,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":376,"line_end":384,"anchor":"#94-learning-from-patterns"}
+        {"header":"Public Remedy and Restoration Office","level":1,"line_start":2,"line_end":388,"anchor":"#public-remedy-and-restoration-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":78,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Remedy and Restoration Office Exists","level":3,"line_start":79,"line_end":119,"anchor":"#2-why-the-public-remedy-and-restoration-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":120,"line_end":156,"anchor":"#3-independence-and-placement"},
+        {"header":"3.1 Who Sits","level":4,"line_start":137,"line_end":148,"anchor":"#31-who-sits"},
+        {"header":"3.2 Also for This Office","level":4,"line_start":149,"line_end":156,"anchor":"#32-also-for-this-office"},
+        {"header":"4. Post-Order Remedy Execution and Restitution Administration","level":3,"line_start":157,"line_end":195,"anchor":"#4-post-order-remedy-execution-and-restitution-administration"},
+        {"header":"4.1 Tracking and Paying","level":4,"line_start":174,"line_end":187,"anchor":"#41-tracking-and-paying"},
+        {"header":"4.2 Keeping It Safe and on Time","level":4,"line_start":188,"line_end":195,"anchor":"#42-keeping-it-safe-and-on-time"},
+        {"header":"5. Restoration, Reassessment Intake, and Staged Re-Entry Administration","level":3,"line_start":196,"line_end":239,"anchor":"#5-restoration-reassessment-intake-and-staged-re-entry-administration"},
+        {"header":"5.1 Getting to a Decision","level":4,"line_start":213,"line_end":230,"anchor":"#51-getting-to-a-decision"},
+        {"header":"5.2 After the Decision","level":4,"line_start":231,"line_end":239,"anchor":"#52-after-the-decision"},
+        {"header":"6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination","level":3,"line_start":240,"line_end":279,"anchor":"#6-remedy-parity-reporting-backlog-tracking-and-anti-monopoly-coordination"},
+        {"header":"6.1 Parity Reporting and Shortfall Referral","level":4,"line_start":257,"line_end":270,"anchor":"#61-parity-reporting-and-shortfall-referral"},
+        {"header":"6.2 Non-Monopolistic Backup and Federation","level":4,"line_start":271,"line_end":279,"anchor":"#62-non-monopolistic-backup-and-federation"},
+        {"header":"7. Working with the Other Offices and Forums","level":3,"line_start":280,"line_end":303,"anchor":"#7-working-with-the-other-offices-and-forums"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":304,"line_end":336,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":337,"line_end":388,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":353,"line_end":363,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":364,"line_end":368,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":369,"line_end":379,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":380,"line_end":388,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.technical_research_evaluation.md": {
-      "total_lines": 372,
+      "total_lines": 376,
       "sections": [
-        {"header":"Public Research Evaluation Office","level":1,"line_start":2,"line_end":372,"anchor":"#public-research-evaluation-office"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":78,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Public Research Evaluation Office Exists","level":3,"line_start":79,"line_end":115,"anchor":"#2-why-the-public-research-evaluation-office-exists"},
-        {"header":"3. Independence and Placement","level":3,"line_start":116,"line_end":152,"anchor":"#3-independence-and-placement"},
-        {"header":"3.1 Who Sits","level":4,"line_start":133,"line_end":145,"anchor":"#31-who-sits"},
-        {"header":"3.2 Also for This Office","level":4,"line_start":146,"line_end":152,"anchor":"#32-also-for-this-office"},
-        {"header":"4. Evaluating Research Claims","level":3,"line_start":153,"line_end":206,"anchor":"#4-evaluating-research-claims"},
-        {"header":"4.1 Choosing and Rating","level":4,"line_start":170,"line_end":184,"anchor":"#41-choosing-and-rating"},
-        {"header":"4.2 Publishing and Updating","level":4,"line_start":185,"line_end":206,"anchor":"#42-publishing-and-updating"},
-        {"header":"5. Commissioning Independent Replication and Adversarial Review","level":3,"line_start":207,"line_end":244,"anchor":"#5-commissioning-independent-replication-and-adversarial-review"},
-        {"header":"5.1 Funding and Calls","level":4,"line_start":224,"line_end":231,"anchor":"#51-funding-and-calls"},
-        {"header":"5.2 Doing and Publishing the Work","level":4,"line_start":232,"line_end":239,"anchor":"#52-doing-and-publishing-the-work"},
-        {"header":"5.3 Missing Materials","level":4,"line_start":240,"line_end":244,"anchor":"#53-missing-materials"},
-        {"header":"6. Public Registry of Replications, Null Results, and Corrections","level":3,"line_start":245,"line_end":268,"anchor":"#6-public-registry-of-replications-null-results-and-corrections"},
-        {"header":"7. Working with the Other Offices","level":3,"line_start":269,"line_end":291,"anchor":"#7-working-with-the-other-offices"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":292,"line_end":323,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":324,"line_end":372,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":340,"line_end":348,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":349,"line_end":353,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":354,"line_end":363,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":364,"line_end":372,"anchor":"#94-learning-from-patterns"}
+        {"header":"Public Research Evaluation Office","level":1,"line_start":2,"line_end":376,"anchor":"#public-research-evaluation-office"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":80,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Public Research Evaluation Office Exists","level":3,"line_start":81,"line_end":117,"anchor":"#2-why-the-public-research-evaluation-office-exists"},
+        {"header":"3. Independence and Placement","level":3,"line_start":118,"line_end":154,"anchor":"#3-independence-and-placement"},
+        {"header":"3.1 Who Sits","level":4,"line_start":135,"line_end":147,"anchor":"#31-who-sits"},
+        {"header":"3.2 Also for This Office","level":4,"line_start":148,"line_end":154,"anchor":"#32-also-for-this-office"},
+        {"header":"4. Evaluating Research Claims","level":3,"line_start":155,"line_end":208,"anchor":"#4-evaluating-research-claims"},
+        {"header":"4.1 Choosing and Rating","level":4,"line_start":172,"line_end":186,"anchor":"#41-choosing-and-rating"},
+        {"header":"4.2 Publishing and Updating","level":4,"line_start":187,"line_end":208,"anchor":"#42-publishing-and-updating"},
+        {"header":"5. Commissioning Independent Replication and Adversarial Review","level":3,"line_start":209,"line_end":246,"anchor":"#5-commissioning-independent-replication-and-adversarial-review"},
+        {"header":"5.1 Funding and Calls","level":4,"line_start":226,"line_end":233,"anchor":"#51-funding-and-calls"},
+        {"header":"5.2 Doing and Publishing the Work","level":4,"line_start":234,"line_end":241,"anchor":"#52-doing-and-publishing-the-work"},
+        {"header":"5.3 Missing Materials","level":4,"line_start":242,"line_end":246,"anchor":"#53-missing-materials"},
+        {"header":"6. Public Registry of Replications, Null Results, and Corrections","level":3,"line_start":247,"line_end":270,"anchor":"#6-public-registry-of-replications-null-results-and-corrections"},
+        {"header":"7. Working with the Other Offices","level":3,"line_start":271,"line_end":293,"anchor":"#7-working-with-the-other-offices"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":294,"line_end":327,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":328,"line_end":376,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":344,"line_end":352,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":353,"line_end":357,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":358,"line_end":367,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":368,"line_end":376,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.technical_risk.md": {
@@ -4801,14 +4801,14 @@
       ]
     },
     "z_subcore_definitions/institutional_certification.md": {
-      "total_lines": 249,
+      "total_lines": 253,
       "sections": [
-        {"header":"DEFINITIONS: INSTITUTIONAL CERTIFICATION","level":1,"line_start":2,"line_end":249,"anchor":"#definitions-institutional-certification"},
+        {"header":"DEFINITIONS: INSTITUTIONAL CERTIFICATION","level":1,"line_start":2,"line_end":253,"anchor":"#definitions-institutional-certification"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
         {"header":"Def.C-I20 Institution Class","level":3,"line_start":28,"line_end":71,"anchor":"#institution-class"},
-        {"header":"Def.C-I21 Institutional Alignment Certification","level":3,"line_start":72,"line_end":145,"anchor":"#institutional-alignment-certification"},
-        {"header":"Def.C-I22 Institutional Certification Record","level":3,"line_start":146,"line_end":202,"anchor":"#institutional-certification-record"},
-        {"header":"Def.C-I23 Institutional Data Types and Handling","level":3,"line_start":203,"line_end":249,"anchor":"#institutional-data-types-and-handling"}
+        {"header":"Def.C-I21 Institutional Alignment Certification","level":3,"line_start":72,"line_end":149,"anchor":"#institutional-alignment-certification"},
+        {"header":"Def.C-I22 Institutional Certification Record","level":3,"line_start":150,"line_end":206,"anchor":"#institutional-certification-record"},
+        {"header":"Def.C-I23 Institutional Data Types and Handling","level":3,"line_start":207,"line_end":253,"anchor":"#institutional-data-types-and-handling"}
       ]
     },
     "z_subcore_definitions/inter_adopter_relations.md": {
@@ -5682,11 +5682,11 @@
       ]
     },
     "z_corpus_institutions/ci_00.210_scope_purpose_legitimacy_interface.md": {
-      "total_lines": 155,
+      "total_lines": 159,
       "sections": [
-        {"header":"CI-0.210: Scope, Purpose, and Legitimacy Interface","level":1,"line_start":1,"line_end":155,"anchor":null},
-        {"header":"CI-0.210 §1: Anti-Constitutional Misconduct Usage","level":2,"line_start":91,"line_end":120,"anchor":null},
-        {"header":"CI-0.210 §2: Proportionality Rule","level":2,"line_start":121,"line_end":155,"anchor":null}
+        {"header":"CI-0.210: Scope, Purpose, and Legitimacy Interface","level":1,"line_start":1,"line_end":159,"anchor":null},
+        {"header":"CI-0.210 §1: Anti-Constitutional Misconduct Usage","level":2,"line_start":95,"line_end":124,"anchor":null},
+        {"header":"CI-0.210 §2: Proportionality Rule","level":2,"line_start":125,"line_end":159,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_00.215_compliance_mapping_stable_registry.md": {
@@ -5710,11 +5710,11 @@
       ]
     },
     "z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md": {
-      "total_lines": 120,
+      "total_lines": 124,
       "sections": [
-        {"header":"CI-4.210: Public Revenue, Fees, Recurring Charges, and Billing Integrity","level":1,"line_start":1,"line_end":120,"anchor":null},
-        {"header":"CI-4.210 §1: Public Revenue, User Fees, and Class-Aligned Burden","level":2,"line_start":69,"line_end":86,"anchor":null},
-        {"header":"CI-4.210 §2: Recurring Charges, Renewals, and Commercial Billing Integrity","level":2,"line_start":87,"line_end":120,"anchor":null}
+        {"header":"CI-4.210: Public Revenue, Fees, Recurring Charges, and Billing Integrity","level":1,"line_start":1,"line_end":124,"anchor":null},
+        {"header":"CI-4.210 §1: Public Revenue, User Fees, and Class-Aligned Burden","level":2,"line_start":71,"line_end":88,"anchor":null},
+        {"header":"CI-4.210 §2: Recurring Charges, Renewals, and Commercial Billing Integrity","level":2,"line_start":89,"line_end":124,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md": {
@@ -5734,21 +5734,21 @@
       ]
     },
     "z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md": {
-      "total_lines": 111,
+      "total_lines": 115,
       "sections": [
-        {"header":"CI-4.225: Care Labor, Dependent Support, Respite, and Care-Economy Fairness","level":1,"line_start":1,"line_end":111,"anchor":null}
+        {"header":"CI-4.225: Care Labor, Dependent Support, Respite, and Care-Economy Fairness","level":1,"line_start":1,"line_end":115,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md": {
-      "total_lines": 93,
+      "total_lines": 97,
       "sections": [
-        {"header":"CI-4.230: End-of-Life Continuity, Memorial Dignity, and Posthumous-Data Stewardship","level":1,"line_start":1,"line_end":93,"anchor":null}
+        {"header":"CI-4.230: End-of-Life Continuity, Memorial Dignity, and Posthumous-Data Stewardship","level":1,"line_start":1,"line_end":97,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md": {
-      "total_lines": 86,
+      "total_lines": 90,
       "sections": [
-        {"header":"CI-4.235: Collective Public Health, Epidemic Response, and Addiction-Informed Care","level":1,"line_start":1,"line_end":86,"anchor":null}
+        {"header":"CI-4.235: Collective Public Health, Epidemic Response, and Addiction-Informed Care","level":1,"line_start":1,"line_end":90,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md": {
@@ -5781,12 +5781,12 @@
       ]
     },
     "z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md": {
-      "total_lines": 135,
+      "total_lines": 140,
       "sections": [
-        {"header":"CI-4.255: Commons, Cooperatives, Mutual Aid, and Non-Market Community Governance","level":1,"line_start":1,"line_end":135,"anchor":null},
-        {"header":"CI-4.255 §1: Purpose, Role, and Scope","level":2,"line_start":51,"line_end":69,"anchor":null},
-        {"header":"CI-4.255 §2: Why Commons and Mutual-Aid Pathways Matter","level":2,"line_start":70,"line_end":82,"anchor":null},
-        {"header":"CI-4.255 §3: Institutional Interfaces and Local Duties","level":2,"line_start":83,"line_end":135,"anchor":null}
+        {"header":"CI-4.255: Commons, Cooperatives, Mutual Aid, and Non-Market Community Governance","level":1,"line_start":1,"line_end":140,"anchor":null},
+        {"header":"CI-4.255 §1: Purpose, Role, and Scope","level":2,"line_start":51,"line_end":71,"anchor":null},
+        {"header":"CI-4.255 §2: Why Commons and Mutual-Aid Pathways Matter","level":2,"line_start":72,"line_end":84,"anchor":null},
+        {"header":"CI-4.255 §3: Institutional Interfaces and Local Duties","level":2,"line_start":85,"line_end":140,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md": {
@@ -5914,19 +5914,19 @@
       ]
     },
     "z_corpus_institutions/ci_12.210_institutional_failure_dissolution.md": {
-      "total_lines": 151,
+      "total_lines": 156,
       "sections": [
-        {"header":"CI-12.210: Institutional Failure and Dissolution","level":1,"line_start":1,"line_end":151,"anchor":null},
-        {"header":"CI-12.210 §1: Opening a Consequence Matter","level":2,"line_start":123,"line_end":128,"anchor":null},
-        {"header":"CI-12.210 §2: Findings Before Any Order","level":2,"line_start":129,"line_end":134,"anchor":null},
-        {"header":"CI-12.210 §3: Notice, Response, and Resolution","level":2,"line_start":135,"line_end":140,"anchor":null},
-        {"header":"CI-12.210 §4: Dissolution","level":2,"line_start":141,"line_end":151,"anchor":null}
+        {"header":"CI-12.210: Institutional Failure and Dissolution","level":1,"line_start":1,"line_end":156,"anchor":null},
+        {"header":"CI-12.210 §1: Opening a Consequence Matter","level":2,"line_start":128,"line_end":133,"anchor":null},
+        {"header":"CI-12.210 §2: Findings Before Any Order","level":2,"line_start":134,"line_end":139,"anchor":null},
+        {"header":"CI-12.210 §3: Notice, Response, and Resolution","level":2,"line_start":140,"line_end":145,"anchor":null},
+        {"header":"CI-12.210 §4: Dissolution","level":2,"line_start":146,"line_end":156,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md": {
-      "total_lines": 82,
+      "total_lines": 86,
       "sections": [
-        {"header":"CI-15.205: Procedure Integrity, Contestability, and Secondary Review","level":1,"line_start":1,"line_end":82,"anchor":null}
+        {"header":"CI-15.205: Procedure Integrity, Contestability, and Secondary Review","level":1,"line_start":1,"line_end":86,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md": {
@@ -5998,19 +5998,19 @@
       ]
     },
     "z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md": {
-      "total_lines": 323,
+      "total_lines": 328,
       "sections": [
-        {"header":"CF-15.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":323,"anchor":null},
+        {"header":"CF-15.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":328,"anchor":null},
         {"header":"CF-15.405 §1 Purpose, Role, and Scope","level":2,"line_start":70,"line_end":91,"anchor":null},
         {"header":"CF-15.405 §2 Why Forum Structure Exists","level":2,"line_start":92,"line_end":105,"anchor":null},
-        {"header":"CF-15.405 §3 Core Structural Rule","level":2,"line_start":106,"line_end":134,"anchor":null},
-        {"header":"CF-15.405 §4 Family-to-Forum-Structure Translation Map","level":2,"line_start":135,"line_end":158,"anchor":null},
-        {"header":"CF-15.405 §5 Family Distinction and Non-Collapse Rule","level":2,"line_start":159,"line_end":176,"anchor":null},
-        {"header":"CF-15.405 §6 Minimum Structural Availability by Family","level":2,"line_start":177,"line_end":196,"anchor":null},
-        {"header":"CF-15.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":197,"line_end":227,"anchor":null},
-        {"header":"CF-15.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":228,"line_end":266,"anchor":null},
-        {"header":"CF-15.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":267,"line_end":290,"anchor":null},
-        {"header":"CF-15.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":291,"line_end":323,"anchor":null}
+        {"header":"CF-15.405 §3 Core Structural Rule","level":2,"line_start":106,"line_end":136,"anchor":null},
+        {"header":"CF-15.405 §4 Family-to-Forum-Structure Translation Map","level":2,"line_start":137,"line_end":163,"anchor":null},
+        {"header":"CF-15.405 §5 Family Distinction and Non-Collapse Rule","level":2,"line_start":164,"line_end":181,"anchor":null},
+        {"header":"CF-15.405 §6 Minimum Structural Availability by Family","level":2,"line_start":182,"line_end":201,"anchor":null},
+        {"header":"CF-15.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":202,"line_end":232,"anchor":null},
+        {"header":"CF-15.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":233,"line_end":271,"anchor":null},
+        {"header":"CF-15.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":272,"line_end":295,"anchor":null},
+        {"header":"CF-15.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":296,"line_end":328,"anchor":null}
       ]
     },
     "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md": {

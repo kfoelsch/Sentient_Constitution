@@ -67,11 +67,13 @@ Public Disclosure Office is the constitutional owner of **the influence register
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- every influence contact, campaign, gift, funding change, selection-funding entry, and later role that covered bodies record about an interested party can be seen in one place, keyed by that party;
-- what a party declares is checked against what the covered bodies recorded, and a mismatch or a pattern of hidden or coordinated influence goes to the integrity process as an integrity trigger;
-- a sentient who speaks only for their own stake never has to file anything, and no one's private contact details are published;
-- the record of every major influencer is an Essential Record, with physical backups in several regions that no one disaster, seizure, or capture can reach; and
-- the office collects, publishes, and refers only: it decides no case and sanctions no one.
+- *Unified visibility, reconciliation, and privacy:*
+  - every influence contact, campaign, gift, funding change, selection-funding entry, and later role that covered bodies record about an interested party can be seen in one place, keyed by that party;
+  - what a party declares is checked against what the covered bodies recorded, and a mismatch or a pattern of hidden or coordinated influence goes to the integrity process as an integrity trigger; and
+  - a sentient who speaks only for their own stake never has to file anything, and no one's private contact details are published;
+- *Essential durability and non-adjudicative boundary:*
+  - the record of every major influencer is an Essential Record, with physical backups in several regions that no one disaster, seizure, or capture can reach; and
+  - the office collects, publishes, and refers only: it decides no case and sanctions no one.
 
 <a id="2-why-the-public-disclosure-office-exists"></a>
 ### 2. Why the Public Disclosure Office Exists
@@ -414,11 +416,13 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** its methods, filing calendar, reconciliations, flags, referrals, and corrections, subject to §8 (*Privacy and What It Keeps*).
-- **Yearly report:** the filings received and missed, the mismatches and flags raised, the referrals and their outcomes, and the major influencers listed and no longer current.
-- **Audit:** the Public Audit Office audits the office's methods, reconciliations, and listings, and the disclosures of its decision-makers and staff. The office does not choose its auditors.
-- **Challenge:** any party named in an entry, a flag, or a listing, and any sentient affected by one, may challenge it before an [**Integrity**](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum. A published correction leaves out private details that §8 (*Privacy and What It Keeps*) forbids publishing.
-- **Scaling:** a shared office keeps the reach of the register across every covered body.
+- *Public trail, reporting, and audit:*
+  - **Public trail:** its methods, filing calendar, reconciliations, flags, referrals, and corrections, subject to §8 (*Privacy and What It Keeps*).
+  - **Yearly report:** the filings received and missed, the mismatches and flags raised, the referrals and their outcomes, and the major influencers listed and no longer current.
+  - **Audit:** the Public Audit Office audits the office's methods, reconciliations, and listings, and the disclosures of its decision-makers and staff. The office does not choose its auditors.
+- *Challenge and scaling:*
+  - **Challenge:** any party named in an entry, a flag, or a listing, and any sentient affected by one, may challenge it before an [**Integrity**](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forum. A published correction leaves out private details that §8 (*Privacy and What It Keeps*) forbids publishing.
+  - **Scaling:** a shared office keeps the reach of the register across every covered body.
 
 <a id="11-statistical-process-control"></a>
 ### 11. Statistical Process Control

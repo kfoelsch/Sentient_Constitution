@@ -297,12 +297,14 @@ Where the system is already operating, it is already open (see [Subcore 8-F §5.
 
 The **supervisory sequence** is the step-by-step order in which forums supervise a System Certification Record. Chapter Fifteen (*Standards, Routing, and Forum Cases*) may require a different lawful order when primary stakes, anti-self-judging protection, or certification routing applies. Otherwise the default sequence applies; its six steps are set out in full in [Subcore 8-C §5 Default Sequence](subcore_08.030_certification_seats_forum_roles_sequence.md#5-default-sequence). Its guarantees are:
 
-1. **Integrity leads:** an Integrity Forum leads each certification pass, including one that ends in withdrawal or non-certification, unless Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lead for the primary stake, and one coordinated System Certification Record is opened for that pass.
-2. **Bounded component findings:** each assigned forum family gives its findings only within its lawful jurisdiction.
-3. **Nothing authorized before the work is done:** the lead forum refers, sends for ruling, or stays any component question that belongs mainly to another family, and it cannot authorize an affected scope, or remove or significantly loosen its certification conditions, until the required component work is finished. Limited operation needs a completed finding, and silence is never approval.
-4. **Everything stated at decision:** the System Certification Record states who gave each component finding, what it says, and every unresolved item, certification condition, and reliance limit.
-5. **Constitutional points ruled first:** where constitutional meaning, validity, or class-wide structural remedy is materially at issue, the question is sent for ruling or escalated before the matter is treated as finally resolved on that point.
-6. **One System Certification Record:** the outcome is entered in the System Certification Record opened at step 1, and no second one is opened for the decision.
+- *Lead coordination, component findings, and holds (steps 1–3):*
+  - **Step 1 — Integrity leads:** an Integrity Forum leads each certification pass, including one that ends in withdrawal or non-certification, unless Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lead for the primary stake, and one coordinated System Certification Record is opened for that pass.
+  - **Step 2 — Bounded component findings:** each assigned forum family gives its findings only within its lawful jurisdiction.
+  - **Step 3 — Nothing authorized before the work is done:** the lead forum refers, sends for ruling, or stays any component question that belongs mainly to another family, and it cannot authorize an affected scope, or remove or significantly loosen its certification conditions, until the required component work is finished. Limited operation needs a completed finding, and silence is never approval.
+- *Decision transparency, constitutional rulings, and single file (steps 4–6):*
+  - **Step 4 — Everything stated at decision:** the System Certification Record states who gave each component finding, what it says, and every unresolved item, certification condition, and reliance limit.
+  - **Step 5 — Constitutional points ruled first:** where constitutional meaning, validity, or class-wide structural remedy is materially at issue, the question is sent for ruling or escalated before the matter is treated as finally resolved on that point.
+  - **Step 6 — One System Certification Record:** the outcome is entered in the System Certification Record opened at step 1, and no second one is opened for the decision.
 
 <a id="323-urgent-protection"></a>
 
@@ -771,11 +773,13 @@ The readiness check measures the correction needed. It does not measure the size
 
 **Revocation is required** for a system that holds certification, at a recertification, a reopened review, or a fresh review, when:
 
-1. the readiness check finds the operator able and not willing, or neither willing nor able, after notice and the chance to answer;
-2. a certification condition's deadline has passed unmet twice, or a continuing certification condition has been materially violated, and the operator cannot show a verified cause outside its control;
-3. evidence offered for readiness, for correction, or for fulfillment of or release from a certification condition is shown to be false, fabricated, or concealed;
-4. a proof step the forum required was not done inside its window while the misalignment is current; or
-5. the readiness check finds the operator willing and not able, and the gap is not closed inside the window the forum set after interim protection took effect.
+- *Unwillingness, unmet certification conditions, or falsified evidence:*
+  - the readiness check finds the operator able and not willing, or neither willing nor able, after notice and the chance to answer;
+  - a certification condition's deadline has passed unmet twice, or a continuing certification condition has been materially violated, and the operator cannot show a verified cause outside its control; or
+  - evidence offered for readiness, for correction, or for fulfillment of or release from a certification condition is shown to be false, fabricated, or concealed;
+- *Missed proof steps or unclosed capacity gaps:*
+  - a proof step the forum required was not done inside its window while the misalignment is current; or
+  - the readiness check finds the operator willing and not able, and the gap is not closed inside the window the forum set after interim protection took effect.
 
 The forum may not meet any of these by certifying, or by continuing certification, subject to certification conditions.
 

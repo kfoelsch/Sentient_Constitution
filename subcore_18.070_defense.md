@@ -42,11 +42,13 @@ Subcore 18-G is the constitutional owner of **the defense forces**: their missio
 
 **Subcore scope:** This Subcore sets:
 
-- **Mission:** what the forces are for and what they may never do (§3 *Mission and Limits*);
-- **Command:** command and deployment (§4 *Command and Deployment*);
-- **Service:** service in the forces (§5 *Service*);
-- **Capability:** readiness and procurement (§6 *Readiness and Procurement*); and
-- **Accountability:** oversight and monitoring (§7 *Oversight* and §8 *Statistical Process Control*).
+- *Mission, command, and service:*
+  - **Mission:** what the forces are for and what they may never do (§3 *Mission and Limits*);
+  - **Command:** command and deployment (§4 *Command and Deployment*); and
+  - **Service:** service in the forces (§5 *Service*);
+- *Capability and accountability:*
+  - **Capability:** readiness and procurement (§6 *Readiness and Procurement*); and
+  - **Accountability:** oversight and monitoring (§7 *Oversight* and §8 *Statistical Process Control*).
 
 **Out of scope:** This Subcore does not require an adopter to keep defense forces, set their size or structure, or decide any dispute about their acts, which belongs to a forum.
 
@@ -194,11 +196,13 @@ The Defense Commissioner holds office on these terms:
 
 Service in the forces is on these terms:
 
-- **Volunteers first:** the forces are staffed by volunteers. Compulsory service is allowed only as **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-C (*Conscription, Emergency-Force Normalization, and Force Accountability*) allows, with conscientious objection protected and a civilian alternative offered;
-- **Rights kept:** members keep their Foundational Rights, limited only as far as the duties of service strictly need, by published rules;
-- **Pay and promotion:** pay is set by the Public Compensation Office, and promotion follows published competency standards;
-- **No political role:** members may vote and hold views, but may not take part in politics in uniform or on duty; and
-- **Misconduct heard outside the chain:** an allegation of a serious offense by a member is heard by the forums, never only within the chain of command.
+- *Volunteers, rights, and compensation:*
+  - **Volunteers first:** the forces are staffed by volunteers. Compulsory service is allowed only as **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-C (*Conscription, Emergency-Force Normalization, and Force Accountability*) allows, with conscientious objection protected and a civilian alternative offered;
+  - **Rights kept:** members keep their Foundational Rights, limited only as far as the duties of service strictly need, by published rules; and
+  - **Pay and promotion:** pay is set by the Public Compensation Office, and promotion follows published competency standards;
+- *Political neutrality and external accountability:*
+  - **No political role:** members may vote and hold views, but may not take part in politics in uniform or on duty; and
+  - **Misconduct heard outside the chain:** an allegation of a serious offense by a member is heard by the forums, never only within the chain of command.
 
 <a id="6-readiness-and-procurement"></a>
 ### 6. Readiness and Procurement
