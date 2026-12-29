@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2975
+# Archived doc_architecture move history: moves 2891–2976
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -183,3 +183,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and seventy-fourth move (Clear all heavy-bullet and non-router inline-list advisory findings in CJS-3.110 and CJS-3.130 — readability batch 2, antigravity, asked in session, 2026-12-29; formatting and readability only).** Split all 38 heavy bullets (>350 visible characters) and all 29 non-router inline-list bullets across `z_corpus_joint_structure/cjs_03.110_oversight_operations.md` (19 heavy → 0, 21 inline → 3 auto-generated Topic routing lines) and `z_corpus_joint_structure/cjs_03.130_continuity_operations.md` (19 heavy → 0, 16 inline → 5 auto-generated Topic routing lines), preserving all rules, duties, thresholds, clocks, and scope unchanged. Reduced corpus-wide `HEAVY-BULLET` by 38 and `INLINE-LIST` by 29, with zero signed-off files touched and zero new shrink-only baseline keys added; verified `make audit-report` passes 197/197 and `make corpus-markdown-audit` passes.
 
 **Two thousand nine hundred and seventy-fifth move (Priority for prior regional service, 2026-12-29).** At the custodian's request, Subcore 19-D §§3 and 6, Chapters Seventeen and Nineteen, and CI-19.205 §8 give eligible former regional representatives priority in national draws. Other eligible local members may fill remaining seats within each stratum. The intervening full local term still applies to those who serve at both tiers.
+
+**Two thousand nine hundred and seventy-sixth move (Independent offices and forums, 2026-12-29).** The custodian chose independent offices and forums for the shared category and independent offices for offices alone. The English corpus, headings, citations, guides, and BODY-QUALIFIED-01 now use that distinction. The six forum families retain all Chapter Seven protections. File paths stay stable. No rule of governance changed.

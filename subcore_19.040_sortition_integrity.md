@@ -395,8 +395,6 @@ For each draw from an elected pool, the published rules under [§5.1 Selection](
 
 ##### 7.1.2 Population Weighting for Assembly Draws
 
-**Rounding to 100 chances.** For each seat, the Electoral Office allocates 100 equally likely numbers using the sealed sequence after opening. Each area's allocation equals its percentage of the combined population of eligible areas, rounded up or down under [§9.3.3 The Selection Draw](#933-the-selection-draw). The allocations always total 100. Randomized rounding preserves each area’s exact chance on average, even when it is below 1%. The 100 tokens limit neither the number of areas nor the number of candidates.
-
 For each open seat, draw an area first, then a member from that area. Population determines the chance of drawing each area. Actual seat shares may vary.
 
 **Double-blind selection.** The same coding and picking groups drawn for [§9.3.3 The Selection Draw](#933-the-selection-draw) produce the two results. The coding group assigns codes to entry numbers. The picking group draws the codes in random order and records a separate sequence of random numbers. Neither group receives the geographic or priority assignments.
@@ -405,7 +403,7 @@ Only after the Public Archives Office holds both sealed results and opens them t
 
 - **Regional assembly:** Draw a locality within the region, then an eligible elected local member from that locality.
 - **National assembly:** Draw a region within the polity, then an eligible elected local member from that region. Apply the priority for prior regional service within the selected region.
-- **For each seat:** Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies). Each area's chance equals its population divided by the combined population of all areas with eligible members remaining. An area can be drawn again with its full population weight until it runs out of eligible members.
+- **For each seat:** Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies). Each area's chance equals its population divided by the combined population of all areas with eligible members remaining. An area can be drawn again with its full population weight until it runs out of eligible members. [§9.3.3 The Selection Draw](#933-the-selection-draw) sets how these chances are rounded.
 - **Within the area:** Apply the priorities and shortfall rules in [§7.3.1 Choosing Members](#731-choosing-members). Give each member in the applicable pool an equal chance. Remove each selected member from the draw.
 
 <a id="713-assembly-size-and-geographic-representation"></a>
@@ -743,6 +741,10 @@ The Electoral Office publishes the population counts by place, the weighting and
 - **Joint opening:** The Public Archives Office opens both results and the sealed assignments together in public under [§9.4 Keeping the Two Groups Apart](#94-keeping-the-two-groups-apart). No one may apply weights to the results, match codes to areas, or determine winners before this opening.
 
 **Applying the population weights after opening**
+
+For each seat, the Electoral Office divides 100 equally likely numbers among the areas by population. A random number decides whether each area's percentage is rounded up or down, so rounding does not change any area's overall chance of being drawn. The 100 numbers limit neither the number of areas nor the number of candidates.
+
+For example, an area with 0.4% of the combined population has a 40% chance of receiving one number and a 60% chance of receiving none. Its overall chance is still 0.4%.
 
 The Electoral Office follows [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws) in public. For each seat in the published order, use the following steps. Read the number sequence strictly in order, continuing where the previous seat left off.
 
