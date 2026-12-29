@@ -1198,6 +1198,26 @@
       "run": "auto",
       "writes": false
     },
+    "heading-anchor-href-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "definition-separator-format-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "cjs-odef-format-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-paths-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
