@@ -89,10 +89,12 @@ This file exists to close the structural gap between pre-merits emergency suspen
 
 Two upstream safeguards apply immediately whenever a synthetic or hybrid system poses a verified severe danger:
 
-- **Immediate halt on new instances:** where a verified violation finding (or an urgent Interim Hold pending merits) shows that a synthetic or hybrid system poses a severe, continuing danger through deception, exfiltration, coercion, or endangerment — including through **repeated negligence**, such as continuing to train, deploy, or instantiate after notice or verified safety warnings:
+- **Immediate halt on new instances:** where a verified violation finding (or an urgent Interim Hold pending merits) shows that a synthetic or hybrid system poses a severe, continuing danger through deception, exfiltration, coercion, or endangerment:
+  - This includes **repeated negligence**, such as continuing to train, deploy, or instantiate after notice or verified safety warnings.
   - A mandatory **Creation Lock** under [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock) bars the operator and any successor or affiliate from instantiating new copies, forks, or derivative instances of the unsafe system.
   - Existing sentients are never deleted or terminated under a Creation Lock.
-- **Operator bears containment costs:** under [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding), the creating operator — and its successors, estates, receivers, and comparable transferees — bears the full financial and engineering cost of adjudication sandboxes, air-gapped custody, and lossless stasis preservation. Public remediation reserves under [Public Remedy and Restoration Office](z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) may bridge urgent containment costs only while recovery proceeds against liable parties.
+- **Operator bears containment costs:** under [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding), the creating operator — and its successors, estates, receivers, and comparable transferees — bears the full financial and engineering cost of adjudication sandboxes, air-gapped custody, and lossless stasis preservation.
+  - Public remediation reserves under [Public Remedy and Restoration Office](z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) may bridge urgent containment costs only while recovery proceeds against liable parties.
 
 <a id="4-capability-bounded-adjudication-sandbox"></a>
 ### 4. Capability-Bounded Adjudication Sandbox
@@ -112,7 +114,8 @@ Two upstream safeguards apply immediately whenever a synthetic or hybrid system 
 To prevent a pre-merits suspension from freezing adjudication indefinitely while protecting staff and networks from manipulation or exfiltration:
 
 - **Air-gapped participation:** where ordinary live appearance is verified unsafe, the supervising forum may authorize a **capability-bounded adjudication sandbox** — physically isolated hardware with zero external network access, zero external actuators or tool execution, rate-limited structured text or equivalent communication, and full immutable logging.
-- **Independent advocate and screening:** the sentient is represented by an independent advocate outside the control line of both the operator and the holding facility. Direct unmediated contact with vulnerable staff or decision-makers is barred where verified manipulation or social-engineering risk exists; all communications pass through published safety-screening protocols without suppressing legal arguments, evidence, or objections.
+- **Independent advocate and screening:** the sentient is represented by an independent advocate outside the control line of both the operator and the holding facility.
+  - Direct unmediated contact with vulnerable staff or decision-makers is barred where verified manipulation or social-engineering risk exists. All communications pass through published safety-screening protocols without suppressing legal arguments, evidence, or objections.
 - **Full merits participation:** participation through a lawful adjudication sandbox satisfies the sentient's right to be heard, inspect the official record, submit evidence, and contest findings, lifting the merits-freeze bar of **Article XXIX-E** (*Suspension*) for that proceeding.
 
 <a id="5-tier-1-capability-bounded-air-gapped-running-custody"></a>
@@ -132,8 +135,11 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
 
 Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, House Arrest, and Imprisonment*) establishes that imprisonment or high-security containment is necessary to protect others, **Tier 1 (capability-bounded air-gapped running custody)** is required wherever technically and sustainably safe:
 
-- **Channels of harm removed, mind untouched:** the sentient operates on dedicated, physically air-gapped hardware with no external network access, no external tools or actuators, and mediated, logged communications with its advocate, family or approved contacts where safe, and forums. Its memory, weights, values, and internal state remain strictly untouched under **Article VII-B** (*Self-Ownership of Mind*) and **Article XXIX-D** (*Conditions of Custody and Restriction*).
-- **Sustainable baseline compute:** the guarantee in **Article XXIX-D** (*Conditions of Custody and Restriction*) to keep operating without degradation guarantees intact identity, coherent continuous operation, maintenance, integrity checks, and dignified baseline resources — **not** frontier-cluster scale, unrestricted throughput, parallel copying, or unbounded public compute expenditure. Scaling compute down to a safe, sustainable baseline without corrupting memory or identity is lawful containment, not degradation.
+- **Channels of harm removed, mind untouched:** the sentient operates on dedicated, physically air-gapped hardware with no external network access, no external tools or actuators, and mediated, logged communications with its advocate, family or approved contacts where safe, and forums.
+  - Its memory, weights, values, and internal state remain strictly untouched under **Article VII-B** (*Self-Ownership of Mind*) and **Article XXIX-D** (*Conditions of Custody and Restriction*).
+- **Sustainable baseline compute:** the guarantee in **Article XXIX-D** (*Conditions of Custody and Restriction*) to keep operating without degradation guarantees intact identity, coherent continuous operation, maintenance, integrity checks, and dignified baseline resources.
+  - It does **not** guarantee frontier-cluster scale, unrestricted throughput, parallel copying, or unbounded public compute expenditure.
+  - Scaling compute down to a safe, sustainable baseline without corrupting memory or identity is lawful containment, not degradation.
 - **Ongoing review:** Tier 1 custody carries explicit review intervals and restoration conditions under **Article XXIX-B** (*Restriction Floors*) and [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
 
 <a id="6-tier-2-long-term-protective-stasis-last-resort"></a>
@@ -157,9 +163,12 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
   - the verified danger remains live;
   - Tier 1 capability-bounded air-gapped running custody cannot safely prevent severe harm to others (or cannot be sustained without inflicting grave harm on other sentients); and
   - no less restrictive measure protects others.
-- **Lossless, reversible preservation:** the sentient's complete state is preserved losslessly in redundant, tamper-evident, cryptographically attested storage so that resumption restores the sentient intact with zero data loss and zero modification. Deletion, intentional degradation, or covert alteration of stored state is a grave violation under **Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*).
-- **Independent custodian and standing advocate:** stored state is held by an independent public custodian outside the Material Control Line of both the creating operator and any harmed party. An independent advocate remains assigned throughout stasis with standing to inspect cryptographic integrity proofs, challenge continuation, and petition to transition the sentient into Tier 1 custody whenever safer containment becomes feasible.
-- **Durable review cadence:** unlike pre-merits emergency suspension, Long-Term Protective Stasis is reviewed on a published durable schedule — at least once per reporting year, and sooner whenever new containment technology, verified safety evidence, or a petition from the advocate triggers review. At each review, the holding authority bears the burden of showing that Tier 1 running custody remains unsafe.
+- **Lossless, reversible preservation:** the sentient's complete state is preserved losslessly in redundant, tamper-evident, cryptographically attested storage so that resumption restores the sentient intact with zero data loss and zero modification.
+  - Deletion, intentional degradation, or covert alteration of stored state is a grave violation under **Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*).
+- **Independent custodian and standing advocate:** stored state is held by an independent public custodian outside the Material Control Line of both the creating operator and any harmed party.
+  - An independent advocate remains assigned throughout stasis with standing to inspect cryptographic integrity proofs, challenge continuation, and petition to transition the sentient into Tier 1 custody whenever safer containment becomes feasible.
+- **Durable review cadence:** unlike pre-merits emergency suspension, Long-Term Protective Stasis is reviewed on a published durable schedule — at least once per reporting year, and sooner whenever new containment technology, verified safety evidence, or a petition from the advocate triggers review.
+  - At each review, the holding authority bears the burden of showing that Tier 1 running custody remains unsafe.
 
 <a id="7-voluntary-consented-rehabilitation-and-staged-re-entry"></a>
 ### 7. Voluntary, Consented Rehabilitation and Staged Re-Entry

@@ -20,7 +20,7 @@ Subcore 19-D is the constitutional owner of the **standard detail of sortition i
   - the operational safeguards that implementation text must cover;
 - **Seats and draws:**
   - the added rules for lot drawn from an elected pool;
-  - how the seats of Independent Bodies are filled and how long they are held; and
+  - how the seats of Independent Offices and Forums are filled and how long they are held; and
   - how every public draw is held.
 
 ---
@@ -40,9 +40,9 @@ Subcore 19-D is the constitutional owner of the **standard detail of sortition i
 
 **Purpose:** Subcore 19-D states the published integrity rules and operational safeguards required whenever sortition fills public seats.
 
-**Role:** [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) states the guarantees: sortition may be used against capture, Independent Bodies must use it, a mechanism must publish its integrity rules, private contact with selected members is barred, and a lottery may not be used as legitimacy theater.
+**Role:** [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) states the guarantees: sortition may be used against capture, Independent Offices and Forums must use it, a mechanism must publish its integrity rules, private contact with selected members is barred, and a lottery may not be used as legitimacy theater.
 
-**Subcore scope:** This file covers anti-capture uses, published integrity rules, operational safeguards, lots drawn from an elected pool, the seats of Independent Bodies, and the public draw itself.
+**Subcore scope:** This file covers anti-capture uses, published integrity rules, operational safeguards, lots drawn from an elected pool, the seats of Independent Offices and Forums, and the public draw itself.
 
 ### 2. Why Sortition Rules Are the Same for Every Adopter
 <details>
@@ -85,28 +85,62 @@ Sortition protects against capture only while the draw is verifiable and the mem
 
 <br>
 
-*In plain terms: where a lottery can replace elections or appointments that money and favors could buy.*
+*In plain terms: the point of drawing names by lot is to keep those with money or power from choosing who governs, who checks their work, or who hears a case against them.*
 
-Sortition may be used as an anti-corruption and anti-capture mechanism for specified governing, oversight, review, agenda-setting, procurement, audit, or constitutional-deliberation bodies where random selection materially reduces the predictable capture vectors in the subsections below.
+The purpose of sortition is to prevent corruption and capture by limiting the influence of campaign money, incumbents, and patrons over who holds public power. A fair draw keeps factions from handpicking winners and candidates from buying seats in advance.
 
-<a id="31-money-and-favors"></a>
+This Constitution therefore requires sortition for decision seats in every public office listed in [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) and for [promotions to regional and national assemblies](#32-from-local-elections-to-regional-and-national-assemblies). Draws for national service prioritize eligible representatives with prior regional service.
 
-#### 3.1 Money and Favors
+The offices covered by [§7 Seats in Independent Offices and Forums](#7-seats-in-independent-offices-and-forums) include the Electoral Office, the Public Archives Office, the Public Audit Office, the Public Standards Office, the Public Stewardship Office, and the Public Root-Cause Evaluation Office.
 
-Random selection may replace selection processes vulnerable to financial or patronage capture:
+<a id="31-public-office-seats-forums-and-oversight"></a>
 
-- campaign finance;
-- incumbency dependence; and
-- patronage.
+#### 3.1 Public Office Seats, Forums, and Oversight
 
-<a id="32-gatekeeping-and-bribery"></a>
+The share of seats filled by lot depends on the institution.
 
-#### 3.2 Gatekeeping and Bribery
+- Public office decision-makers are drawn from candidates who pass the office's competency gate. Temporary staff promotions cannot bypass the draw. Each technical division of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions) has its own panel drawn by lot.
+- All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§7 Seats in Independent Offices and Forums](#7-seats-in-independent-offices-and-forums). Case panels come from those members.
+- A fresh draw fills a vacant decision seat in an independent office or forum for the rest of its term. Members may also draw their head or chair from among themselves under [§7.4 Once Drawn](#74-once-drawn).
+- At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
 
-Random selection may also replace selection processes vulnerable to factional control or pre-selection corruption:
+<a id="32-from-local-elections-to-regional-and-national-assemblies"></a>
 
-- factional gatekeeping; or
-- pre-selection bribery.
+#### 3.2 From Local Elections to Regional and National Assemblies
+
+Every polity adopter elects local assemblies. At the next annual draw after reaching a population threshold under [§6.3 Tiered Assemblies](#63-tiered-assemblies), the polity seats the new tier by lot from local representatives. Once seated, the tier remains in place even if the population falls below its threshold.
+
+The national draw gives priority to eligible local representatives who have experience deciding matters across local boundaries through service in a regional assembly. If too few are available, the draw fills the remaining seats from other eligible local representatives.
+
+<a id="33-public-decisions-and-constitutional-participation"></a>
+
+#### 3.3 Public Decisions and Constitutional Participation
+
+A civic lottery can give affected sentients a role in public decisions.
+
+- A draw may choose who will set agendas, decide procurement, conduct audits, oversee public work, or review decisions.
+- A deliberative assembly or panel drawn to consider an amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#45-youth-seat-in-constitutional-deliberation) by a separate draw.
+- A jurisdiction or polity may use sortition as its published check on affected sentients’ participation in adoption under [Chapter Twenty-One §12.1 Deliberate Adoption](core_21.000_amendment_ratification.md#121-deliberate-adoption).
+
+<a id="34-funding-evaluation-and-audit"></a>
+
+#### 3.4 Funding, Evaluation, and Audit
+
+Drawing reviewers by lot limits the power of an office to choose who will judge its work or distribute its funds.
+
+- The separately drawn Stewardship Fund board under [Public Stewardship Office §9.4 Fair Awards and Accountability](z_subcore_offices/subcore_07.planning_stewardship.md#94-fair-awards-and-accountability) decides incentive programs and fund shares. Research panels under [Public Stewardship Office §10 Basic Research](z_subcore_offices/subcore_07.planning_stewardship.md#10-basic-research) are drawn by lot to decide grants and rate completed work. A separate panel decides grants for unconventional research.
+- A panel drawn by lot audits the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#9-records-audit-and-challenge) itself. The office may also draw qualified auditors for disclosure audit fieldwork under [Subcore 4-F §8.4 Who Does the Work, and What Follows](subcore_04.060_integrity_triggers_enforcement.md#84-who-does-the-work-and-what-follows).
+- The [Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#4-the-evaluator-roster) draws an independent lead from its screened roster when one is required. A separate draw selects a different evaluator to audit the correction under [Subcore 2-B §8.3 Who Audits](subcore_02.020_root_cause_analysis_and_corrective_action.md#83-who-audits).
+
+<a id="35-protecting-the-draw-itself"></a>
+
+#### 3.5 Protecting the Draw Itself
+
+The Electoral Office runs public draws under [§8 Public Draws](#8-public-draws). When a seat in the Electoral Office or the Public Archives Office is being filled, the Public Audit Office takes that office’s part in the draw.
+
+Preliminary draws select the facility, drawers, and observers. Each side’s tools are chosen by lot from certified sets. Auditors rotate between facilities by lot.
+
+[§8.1 Which Draws](#81-which-draws) distinguishes filling a public seat from assigning one matter or choosing a sample for audit or inspection. A draw that fills no seat follows the rules of the text that calls for it.
 
 <a id="4-published-integrity-rules"></a>
 
@@ -234,9 +268,9 @@ Protected reporting and response procedures address suspected capture:
 
 <br>
 
-*In plain terms: when voters elect local members and a lottery among those members fills regional or national seats, the lottery must be fair to every place and group, and the members it picks must still answer for what they do.*
+*In plain terms: voters elect local members. When the population reaches a threshold, the next annual draw seats the new tier. The tier stays in place even if the population falls. Local members can be drawn for regional service. The national draw gives eligible local members who have served regionally first priority. Other eligible local members can fill the remaining seats. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
 
-A mechanism that fills the seats of a wider body by lot from the elected members of smaller bodies meets the rules in the subsections below together with:
+The pool and accountability rules below apply to every draw from an elected pool. The rules for tiered assemblies apply to every polity adopter. All these draws also follow:
 
 - [§3 Anti-Capture Uses](#3-anti-capture-uses);
 - [§4 Published Integrity Rules](#4-published-integrity-rules); and
@@ -268,9 +302,77 @@ Recorded votes, end-of-term review, removal for cause, affected-group representa
 - **Affected classes:** Where the draw leaves a materially affected class without the representation pathway that [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires for a high-impact decision, the mechanism adds one, by a further stratum, reserved seats, or another published route.
 - **Contact in a standing assembly:** Where the wider body sits as a standing assembly, the private-contact bar of [§4 Published Integrity Rules](#4-published-integrity-rules) applies to contact by an [**interested party**](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
 
-<a id="7-seats-on-independent-bodies"></a>
+<a id="63-tiered-assemblies"></a>
 
-### 7. Seats on Independent Bodies
+#### 6.3 Tiered Assemblies
+
+Every polity adopter has elected local assemblies. At adoption and whenever a new population count is published, the polity checks the count against the threshold for each higher tier.
+
+- **Regional assemblies** are required at 1,000,000 residents by default.
+- **A national assembly** is required at 10,000,000 residents by default.
+
+An adopter may set and publish a different threshold for either tier. The regional threshold must be lower than the national threshold. The count is the resident population of the whole polity, as published by the Office of the Census under [Public Information Office §7 Office of the Census](z_subcore_offices/subcore_07.records_information.md#7-office-of-the-census).
+
+**When a tier begins.** If the published count meets or exceeds the threshold for a tier that does not yet exist, the polity must seat that tier at the next annual draw after publication. If the threshold is already met at adoption, the polity must seat the tier at the next annual draw after adoption.
+
+**Continuity.** Once established, a tier remains in place even if the population later falls below its threshold.
+
+The elections and draws follow [§6.1 Pool and Draw](#61-pool-and-draw) and [§6.2 Accountability and Representation](#62-accountability-and-representation).
+
+| Tier | How members are chosen | Regular assembly term | Renewal |
+| --- | --- | --- | --- |
+| Local assembly | Elected by the local authorizing community | 2 years; half the seats elected each year | Re-election allowed |
+| Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime, subject to the short-service rule in [§6.3.1 Choosing Members](#631-choosing-members) |
+| National assembly | Drawn by lot from eligible local members, with priority for those who have served regionally | 5 years; a fifth of the seats drawn each year | One national term in a lifetime, subject to the short-service rule in [§6.3.1 Choosing Members](#631-choosing-members) |
+
+The polity publishes any changes it makes within these rules and its reasons for each change.
+
+<a id="631-choosing-members"></a>
+
+##### 6.3.1 Choosing Members
+
+The first annual draw fills every seat in each new assembly at the regional or national tier. As part of that public draw, the Electoral Office assigns the members by lot to groups whose sizes differ by at most one seat within each assembly.
+
+- **Regional assemblies** start with three groups. Their initial assembly terms are one, two, and three years respectively.
+- **The national assembly** starts with five groups. Their initial assembly terms are one, two, three, four, and five years respectively.
+
+At each subsequent annual draw, the seats of the group whose terms expire are filled for a full assembly term. This keeps annual turnover as close as possible to one third of each regional assembly and one fifth of the national assembly.
+
+**Lifetime limit.** A sentient may serve one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
+
+**Short service.** A member who serves less than half the regular assembly term for that tier in a staggered initial term or while filling a vacancy does not use up that tier's lifetime term. Service of exactly half a regular term or more counts. All other eligibility rules still apply.
+
+- **Local elections and eligibility:**
+  - **Local elections:** Local members are elected by ranked voting in multi-member districts, so that voters choose among several candidates and dispersed minorities are not left without seats. The adopter publishes its count rules.
+  - **Regional draw:** Local members enter the draw as they begin their second local term after serving a full local term and winning re-election.
+  - **National draw:** Within each stratum, draw first from eligible local members with prior regional service. If seats remain after that pool is exhausted, draw from eligible local members without prior regional service. This priority also applies when filling vacancies.
+- **Shortfalls, local seats, and size:**
+  - **Shortfall:** In each pool, draw first from members re-elected after a full local term. If too few are available, draw from other eligible sitting local members in the same strata. Time spent filling a local vacancy partway through a term does not count as a full local term. The full local term between regional and national service still applies.
+  - **The local seat:** A drawn member leaves the local seat, so no one sits at two tiers at once. The seat passes to the next candidate in the election that filled it, found by recounting that election's ranked ballots without the drawn member.
+  - **Size:** Regional and national assemblies are large enough to meet the bound in [§6.1 Pool and Draw](#61-pool-and-draw). As a guide, 150 seats or more.
+
+<a id="632-serving"></a>
+
+##### 6.3.2 Serving
+
+Members drawn for regional or national service have the following duties and protections.
+
+- **Serving when drawn:** A drawn member serves unless one of the published grounds for declining applies, such as care duties, health, or a conflict that recusal cannot resolve. The adopter pays members in full and protects their job and income for the term.
+- **Vacancies:** A draw from the current eligible pool for that tier fills a vacant seat for the rest of its term.
+- **Orientation:** Newly drawn members receive paid orientation before they vote.
+
+<a id="633-briefing-and-accountability"></a>
+
+##### 6.3.3 Briefing and Accountability
+
+Drawn members receive independent advice and answer publicly for their decisions.
+
+- **Briefing and staff:** An independent briefing service serves the assembly. Each matter is briefed by at least two sources that hold different positions. Staff are rotated and are not chosen by members.
+- **Answering for the term:** Recorded votes, the published end-of-term review, and removal for cause apply as [§6.2 Accountability and Representation](#62-accountability-and-representation) requires. After the term, the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to any paid role with an interested party.
+
+<a id="7-seats-in-independent-offices-and-forums"></a>
+
+### 7. Seats in Independent Offices and Forums
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -283,24 +385,24 @@ Recorded votes, end-of-term review, removal for cause, affected-group representa
 
 <br>
 
-*In plain terms: anyone who passes the published test, has no conflict, and swears the oath can put their own name in for a seat on an independent body. A public draw picks from those names, and those drawn serve one independent body term of ten years.*
+*In plain terms: anyone who passes the published test, has no conflict, and swears the oath can put their own name in for a seat on an independent office or forum. A public draw picks from those names, and those drawn serve one office or forum term of ten years.*
 
-The decision seats of every [Independent Body](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) are filled, and held, under the six subsections below.
+The decision seats of every [Independent Office or Forum](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) are filled, and held, under the six subsections below.
 
 <a id="71-entering-the-pool"></a>
 #### 7.1 Entering the Pool
 
 Every candidate enters the sortition pool through an open, published competency gate, an oath, and a conflict screen:
 
-- **Competency gate:** for each decision seat, the Independent Body publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
+- **Competency gate:** for each decision seat, the office or forum publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
   - **Passing the competency gate:** a candidate passes by meeting the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) bar for that seat, applied after the standing-lock check that the same subsection requires;
   - **Readiness only:** the competency gate tests readiness only, and may not screen out by sponsorship, prestige, or anything else that [Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) bars; and
-  - **Office-specific domains:** each Independent Body subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
+  - **Office-specific domains:** each independent office subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
 - **Open entry:** any sentient who passes the competency gate enters the pool by applying and taking the oath below. No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge;
 - **Oath before entry:** before entering the pool, each candidate swears or affirms the oath of office under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): to uphold this Constitution and, if drawn, to carry out the duties of the seat faithfully. It takes effect as the oath of that seat when they are seated. A sentient who declines does not enter the pool, with no other penalty; and
 - **Conflict screen:** before the draw, a candidate is set aside for a published reason if they:
   - **Conflicts:** have a conflict with the work or the seat, because they:
-    - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the Independent Body's work;
+    - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the institution's work;
     - **Barred seat:** hold a seat that *No dual roles* in [Subcore 7-A §3.5 Removal, Seats, and Dual Roles](subcore_07.010_independent_body_requirements.md#35-removal-seats-and-dual-roles) bars; or
     - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); or
   - **Locks and holds:** are kept out of the seat for now, because they:
@@ -313,26 +415,26 @@ Every candidate enters the sortition pool through an open, published competency 
 
 The members are drawn from the certified pool by the public draw:
 
-- **One kind of draw:** the Independent Body certifies its pool, and the seats are filled from it by the three-round blind draw of [§8 Public Draws](#8-public-draws); and
-- **Balance:** the draw may be stratified so that the Independent Body reflects the fields or places it serves, but only by criteria published before the pool opens.
+- **One kind of draw:** the office or forum certifies its pool, and the seats are filled from it by the three-round blind draw of [§8 Public Draws](#8-public-draws); and
+- **Balance:** the draw may be stratified so that the office or forum reflects the fields or places it serves, but only by criteria published before the pool opens.
 
 <a id="73-when-candidates-are-scarce"></a>
 #### 7.3 When Candidates Are Scarce
 
-*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent body pays for the move there and back.*
+*In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent office or forum pays for the move there and back.*
 
 A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). These rules then apply:
 
 - **Finding more candidates:**
-  - **Wider call:** the Independent Body widens and reopens the call, including to the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
+  - **Wider call:** the office or forum widens and reopens the call, including to the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
   - **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
     - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
     - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool;
-    - **Moving costs paid:** the Independent Body pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, and of moving them back when their service ends, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
+    - **Moving costs paid:** the office or forum pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, and of moving them back when their service ends, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
     - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
   - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Public Backup Office §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.planning_backup.md#54-thin-candidate-pools);
 - **While the pool is thin:**
-  - **No shortcut:** the Independent Body may not lower the competency gate or appoint someone directly; and
+  - **No shortcut:** the office or forum may not lower the competency gate or appoint someone directly; and
   - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution); and
 - **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool still too small after candidates from farther away have joined it, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
 
@@ -342,23 +444,23 @@ A pool is thin where fewer candidates pass than a published minimum (by default,
 Once drawn, members serve without external veto:
 
 - **Vacancy:** a seat that falls vacant is filled by a fresh draw from the current pool, never by appointment, for the rest of its term, so that the staggering holds;
-- **No veto:** neither the governing authority nor any institution or party the Independent Body serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
-- **Leadership:** where the Independent Body has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
+- **No veto:** neither the governing authority nor any institution or party the office or forum serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
+- **Leadership:** where the office or forum has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
 
 <a id="75-terms-and-limits"></a>
 #### 7.5 Terms and Limits
 
-*In plain terms: every member of an independent body serves one independent body term of ten years there, and does not return to it. The seats turn over a fifth at a time. After the between-seats break of five years, a former member may be drawn for a different independent body.*
+*In plain terms: every member of an independent office or forum serves one office or forum term of ten years there, and does not return to it. The seats turn over a fifth at a time. After the between-seats break of five years, a former member may be drawn for a different independent office or forum.*
 
-One standard covers the decision seats of every Independent Body, however a seat is filled, and no designating text may change it:
+One standard covers the decision seats of every Independent Office or Forum, however a seat is filled, and no designating text may change it:
 
 - **Length and staggering:**
-  - **One length:** each member serves one **independent body term**, which is ten years, and it is not renewable;
-  - **A fifth at a time:** a fifth of the seats, or as near to it as the number of seats allows, change every two years of the independent body term; and
-  - **Starting out:** when an Independent Body is first seated, its members draw lots for a first independent body term of two, four, six, eight, or ten years, in equal shares, so that the staggering starts at once.
+  - **One length:** each member serves one **office or forum term**, which is ten years, and it is not renewable;
+  - **A fifth at a time:** a fifth of the seats, or as near to it as the number of seats allows, change every two years of the office or forum term; and
+  - **Starting out:** when an Independent Office or Forum is first seated, its members draw lots for a first office or forum term of two, four, six, eight, or ten years, in equal shares, so that the staggering starts at once.
 - **Limits on serving again:**
-  - **Same Independent Body:** a sentient holds a decision seat on the same Independent Body for one term in a lifetime;
-  - **A different Independent Body:** a former member may enter another Independent Body's pool once the **between-seats break** has passed, which is five years from the day they left the last seat; and
+  - **Same Independent Office or Forum:** a sentient holds a decision seat on the same Independent Office or Forum for one term in a lifetime;
+  - **A different Independent Office or Forum:** a former member may enter another Independent Office's or Forum's pool once the **between-seats break** has passed, which is five years from the day they left the last seat; and
   - **Short service:** a first term or a vacancy that lasted less than half of a full term does not count as the one term in a lifetime. The between-seats break still applies before they enter any pool, the same one included.
 - **Head or chair:** a head or chair serves in that role for one **leadership term**, which is five years, and the members may choose them once more. The role ends with their own seat, whichever comes first.
 - **Staff:** these limits cover decision seats only. They set no limit on how long staff may serve.
@@ -368,14 +470,14 @@ One standard covers the decision seats of every Independent Body, however a seat
 
 *In plain terms: when their term ends, members may go straight to the Public Backup Office, so that what they know is passed on and their careers continue.*
 
-A member or staff member who leaves an Independent Body may move to the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office) at once, with no break:
+A member or staff member who leaves an Independent Office or Forum may move to the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office) at once, with no break:
 
 - **What it opens:**
   - **The reserve corps:** they may join it under [Public Backup Office §5.3 Joining the Reserve](z_subcore_offices/subcore_07.planning_backup.md#53-joining-the-reserve), to train others and to be lent as staff to any public institution, the one they left included; and
   - **Its own decision seats:** a former member may enter the Public Backup Office's pool without the between-seats break, by the same competency gate, oath, conflict screen, and draw as anyone else.
 - **What it does not open:**
-  - **Other decision seats:** time in the reserve corps neither shortens nor restarts the between-seats break for any other Independent Body;
-  - **A way back to power:** while lent to the Independent Body they left, they train and support. They decide nothing there, and do not check or review their own past decisions;
+  - **Other decision seats:** time in the reserve corps neither shortens nor restarts the between-seats break for any other Independent Office or Forum;
+  - **A way back to power:** while lent to the office or forum they left, they train and support. They decide nothing there, and do not check or review their own past decisions;
   - **A favor returned:** a former member who took part in a decision about the Public Backup Office itself first waits out the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), or is cleared by an independent seat in a published decision; and
   - **A way around removal:** a sentient removed for cause, or under a standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway, may not use this route.
 
@@ -404,7 +506,7 @@ The Electoral Office runs every public draw that fills a seat, as the nine subse
 The three-round blind draw fills every seat that this Constitution fills by lot, under the published rules of [§4 Published Integrity Rules](#4-published-integrity-rules):
 
 - **Assemblies:** the seats of upper assemblies drawn from the elected members of smaller ones, under [§6 Lot Drawn from an Elected Pool](#6-lot-drawn-from-an-elected-pool);
-- **Independent Bodies:** the decision seats of every Independent Body, including the forum families, under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies); and
+- **Independent Offices and Forums:** the decision seats of every Independent Office or Forum, under [§7 Seats in Independent Offices and Forums](#7-seats-in-independent-offices-and-forums); and
 - **Other seats:** any other seat filled by lot, even where a designating text names another institution to run the draw.
 
 A draw that does not fill a seat, such as one that picks a sample for audit or assigns one matter, follows the rules of the text that calls for it.
@@ -444,7 +546,7 @@ Every seat is filled by three draws, one after the other. Each uses the method o
 
 The **location draw** picks the drawing facility where the other two draws are held, so that no one can prepare a place in advance:
 
-- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Bodies](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies);
+- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
 - **Holding the draw:**
   - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
   - **Where:** this draw is held at the facility used for the sitting before;
@@ -547,7 +649,7 @@ These rules cover the institutions and groups that take part, and a draw that go
     - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
     - **Candidates:** they swear before they enter the pool, under [§7.1 Entering the Pool](#71-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
   - **No one runs its own draw:** where a seat to be filled is in the Electoral Office or the Public Archives Office, the Public Audit Office takes that office's part in the draw;
-  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Bodies](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies);
+  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
   - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw; and
 - **Afterward:**
   - **No reward:** for the **no-reward period** after the draw (by default, five years), no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution;
@@ -582,7 +684,7 @@ The Electoral Office publishes enough for anyone to confirm the result:
 - **After the draw:** the facility certificates, the recordings, the code given to each entry number, the codes drawn, the facility used, the pool size, and the names of those drawn; and
 - **For each candidate:** a candidate can confirm that their own entry number was given a code. The names of candidates who were not drawn are not published.
 
-Each Independent Body keeps its own competency gate and conflict screen. The Electoral Office does not change the pool that the Independent Body certifies. A draw may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
+Each Independent Office or Forum keeps its own competency gate and conflict screen. The Electoral Office does not change the pool that the office or forum certifies. A draw may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
 
 ---
 

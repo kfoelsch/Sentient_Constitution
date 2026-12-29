@@ -15,7 +15,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*how governing authority is authorized and how assembly members are selected*); [CI-19.205 §8 Reference Design: Tiered Assemblies](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-8-reference-design-tiered-assemblies) (*the tiered local, regional, and national design*).
+- Upstream: [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*how governing authority is authorized and how assembly members are selected*); [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies) (*the tiered local, regional, and national design*).
 - Subsections:
   - [§1](#1-purpose-role-and-scope);
   - [§2](#2-why-assemblies-exist);
@@ -46,7 +46,7 @@ Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assemb
 
 **Role:** [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
 
-**Chapter scope:** The chapter applies to every assembly that holds governing authority for a polity adopter, whatever its selection method. Where the adopter uses the tiered reference design of [CI-19.205 §8 Reference Design: Tiered Assemblies](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-8-reference-design-tiered-assemblies), the tier rules of section 4 apply as written. An adopter with another structure applies them to its own levels of government. The chapter covers:
+**Chapter scope:** Every polity adopter elects local assemblies. It seats each higher tier at the next annual draw after reaching the applicable population threshold under [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). This chapter applies to every assembly that holds governing authority for the polity. It covers:
 
 - what assemblies decide (**section 3**);
 - how work is divided between local, regional, and national tiers (**section 4**);
@@ -63,7 +63,7 @@ Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assemb
 
 *In plain terms: someone has to make the general rules and set the budget, in public, and answer for it. An assembly does that, and keeps the executive in check.*
 
-General rules and budgets bind everyone, so they must be made in the open by an institution the community can see, question, and replace. Forums decide cases and Independent Bodies check and measure, but neither makes general rules. Without a standing assembly, that work drifts to executives and staff who answer to no one. This chapter puts it in an accountable body and fences it with the Rights Floor.
+General rules and budgets bind everyone, so they must be made in the open by an institution the community can see, question, and replace. Forums decide cases and Independent Offices check and measure, but neither makes general rules. Without a standing assembly, that work drifts to executives and staff who answer to no one. This chapter puts it in an accountable body and fences it with the Rights Floor.
 
 **Grounded in:**
 
@@ -85,7 +85,7 @@ General rules and budgets bind everyone, so they must be made in the open by an 
 <a id="3-what-assemblies-decide"></a>
 ### 3. What Assemblies Decide
 
-*In plain terms: assemblies make the rules, set tax policy, pass the budget, choose and oversee the executive, and give the polity's consent to constitutional change. They do not judge cases or run the independent bodies.*
+*In plain terms: assemblies make the rules, set tax policy, pass the budget, choose and oversee the executive, and give the polity's consent to constitutional change. They do not judge cases or run the independent offices and forums.*
 
 Within the matters assigned to its tier under section 4, an assembly:
 
@@ -101,13 +101,15 @@ Within the matters assigned to its tier under section 4, an assembly:
 An assembly does **not**:
 
 - decide individual disputes, which belong to the forums under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
-- appoint, confirm, veto, or remove the decision-makers of an Independent Body, or set its funding outside its published formula, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); or
+- appoint, confirm, veto, or remove the decision-makers of an Independent Office or Forum, or set its funding outside its published formula, under [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent); or
 - change how its own members are selected or drawn while they sit.
 
 <a id="4-dividing-work-between-tiers"></a>
 ### 4. Dividing Work Between Tiers
 
 *In plain terms: each matter is decided as close to the community as it can be. Higher tiers take only what lower tiers cannot handle, and must say why.*
+
+Until a higher tier is seated, its duties and powers fall to the highest existing tier. Throughout this Constitution, references to the higher assembly and its executive then apply to the assembly and executive of that tier. The same limits, voting thresholds, and oversight apply.
 
 Matters are divided between tiers by these rules:
 
@@ -131,7 +133,7 @@ Every assembly decides by these rules:
   - any assent under [Chapter Twenty-One §12 Ratification and Adoption](core_21.000_amendment_ratification.md#12-ratification-and-adoption);
   - a declaration of war by the national assembly, beyond responding to an armed attack under the war-or-armed-attack emergency of section 8;
   - ratification of a treaty or binding international agreement that touches rights, defense, or long-term binding commitments under section 11;
-  - a change to the election method or the draw rules, which takes effect only for future terms; and
+  - a change to the election method or the draw rules within the limits of this Constitution, which takes effect only for future terms; and
   - acting on a matter outside the tier's published list under section 4.
 - **Legitimacy gate:** a high-impact act passes the gate of [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
 - **Shared agenda:** no officer, faction, or staff member controls the agenda alone. A published share of members can place a matter on it.
@@ -142,11 +144,22 @@ Every assembly decides by these rules:
 
 *In plain terms: each assembly picks its own executive, and can remove it.*
 
-Each tier has an executive, under these rules:
+Each established tier has an executive chosen by its assembly.
 
-- **Chosen by the assembly:** the executive at each tier (local, regional, and national) is chosen directly by that tier's assembly.
+<a id="61-appointment-and-removal"></a>
+#### 6.1 Appointment and Removal
+
+The executive answers directly to the assembly that chooses it.
+
+- **Chosen by the assembly:** the executive at each established tier is chosen directly by that tier's assembly.
 - **Answerable to it:** the executive answers the assembly's questions, appears before its inquiries, and carries out its rules and budget.
 - **Removable by it:** the assembly may remove the executive by a vote of no confidence. The vote need not name a replacement. The assembly chooses the replacement within one week, and until then the outgoing executive acts only as caretaker for routine business.
+
+<a id="62-term-limits-and-separation-of-powers"></a>
+#### 6.2 Term Limits and Separation of Powers
+
+The following limits apply at every established tier.
+
 - **Term:** an executive serves for one **executive term** of up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
 - **One more term:** the assembly may choose the same sentient for one further term, consecutive or not. No sentient serves in the executive of the same tier for more than two terms in all.
 - **No command of the defense forces:** the executive does not command the defense forces. They answer to the national assembly through the Defense Commissioner, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
@@ -287,16 +300,16 @@ Each tier builds and protects its emergency response reserve as follows:
 - **Held apart and never raided:** the [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office) holds it in the tier's name, under the rules of [Subcore 7-A §5.2.6 One Standard for Every Public Reserve](subcore_07.010_independent_body_requirements.md#526-one-standard-for-every-public-reserve). Outside an emergency it is not lent, pledged, or spent;
 - **Three-year minimum, five-year target:** it holds at least the **emergency reserve minimum**, which is three funding cycles of the tier's expected response costs. Its published target is, by default, five funding cycles of those costs. The tier may set a higher target, never a lower one;
 - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
-- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Subcore 7-A §5.2.2 Building and Restoring the Reserve](subcore_07.010_independent_body_requirements.md#522-building-and-restoring-the-reserve) sets for an Independent Body's reserve.
+- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Subcore 7-A §5.2.2 Building and Restoring the Reserve](subcore_07.010_independent_body_requirements.md#522-building-and-restoring-the-reserve) sets for an Independent Office's or Forum's reserve.
 
 <a id="862-unlocking-it"></a>
 ##### 8.6.2 Unlocking It
 
-Access to the reserve follows the type of emergency while leaving the Independent Bodies' reserves untouched:
+Access to the reserve follows the type of emergency while leaving the Independent Offices' and Forums' reserves untouched:
 
 - **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
 - **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
-- **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Subcore 7-A §6.3 Paying for a Surge](subcore_07.010_independent_body_requirements.md#63-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
+- **Other reserves:** an Independent Office or Forum pays for its own surge from its own reserve under [Subcore 7-A §6.3 Paying for a Surge](subcore_07.010_independent_body_requirements.md#63-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
 
 <a id="863-spending-it-and-when-it-runs-out"></a>
 ##### 8.6.3 Spending It and When It Runs Out

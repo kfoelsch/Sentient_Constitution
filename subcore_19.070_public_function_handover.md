@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-G**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover); [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
-> **Read with:** [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*).
+> **Read with:** [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (*Scaling*).
 > **Downstream:** adopted implementation text that sets the handover line forms, the standing agreement templates, the handover package checklist, and the cost schedules.
 
 </details>
@@ -53,7 +53,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 
 **Out of scope:** this file does not govern:
 
-- standing arrangements in which adopters share an Independent Body or use another adopter's body, which follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*);
+- standing arrangements in which adopters share an Independent Office or Forum or use another adopter's office or forum, which follow [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (*Scaling*);
 - merged hosting and delegation inside one party, which follow [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting);
 - whether an institution is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
 - the powers of an emergency panel, which [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) sets.
@@ -154,7 +154,7 @@ Handover triggers, proactive backup lending, automatic transfer, overflow checks
 <a id="41-capacity-publication-and-triggers"></a>
 #### 4.1 Capacity Publication and Triggers
 
-Every public institution this subcore covers publishes its capacity figures, capacity threshold, and lower alert threshold, set and verified as [Subcore 7-A §6.1 Capacity Figures and Thresholds](subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds) provides for Independent Bodies.
+Every public institution this subcore covers publishes its capacity figures, capacity threshold, and lower alert threshold, set and verified as [Subcore 7-A §6.1 Capacity Figures and Thresholds](subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds) provides for Independent Offices and Forums.
 
 A handover starts automatically, by rule, where the institution:
 
@@ -173,7 +173,7 @@ Lent members work inside the institution under its rules, take no direction from
 <a id="43-automatic-transfer-and-receiver-selection"></a>
 #### 4.3 Automatic Transfer and Receiver Selection
 
-The work goes to the first receiver in the published line that has capacity and no conflict. No party chooses, and the work never goes to a less independent body. A receiver is skipped where it has a conflict in the matter or sits in the chain where capture is credibly alleged.
+The work goes to the first receiver in the published line that has capacity and no conflict. No party chooses, and the work never goes to a less independent institution. A receiver is skipped where it has a conflict in the matter or sits in the chain where capture is credibly alleged.
 
 Automatic transfer follows these rules:
 
@@ -197,7 +197,7 @@ The capacity rules that [Chapter Sixteen §7 Escalation Chain, Capacity, and Eme
 
 A capacity emergency begins automatically, as it does for forums under Chapter Sixteen §7 (*Escalation Chain, Capacity, and Emergency Succession*):
 
-- **Surge first:** the Public Backup Office and the institutions in the line draw on their reserves and surge capacity, under [Subcore 7-A §5 Protected Funding](subcore_07.010_independent_body_requirements.md#5-protected-funding) where they are Independent Bodies.
+- **Surge first:** the Public Backup Office and the institutions in the line draw on their reserves and surge capacity, under [Subcore 7-A §5 Protected Funding](subcore_07.010_independent_body_requirements.md#5-protected-funding) where they are Independent Offices and Forums.
 - **Preliminary steps only:** until ordinary capacity returns, those who act in the emergency take only preliminary and protective steps, such as interim protection and steps that cannot wait. The final act on each matter is left to an ordinary holder of the function.
 - **Automatic end:** the emergency ends automatically when the verified figures fall below the receivers' lower alert thresholds. No one may prolong it.
 - **Too long:** an emergency that continues past three consecutive reviews is a capacity failure of whoever funds the line, heard under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
@@ -282,7 +282,7 @@ Handover funding, receiver protections, and remedies for non-payment are governe
 The institution whose function it is bears the cost of the handover, as [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) provides. It pays:
 
 1. from its own funding;
-2. then from its reserve, down to its minimum, under [Subcore 7-A §5.2 The Reserve](subcore_07.010_independent_body_requirements.md#52-the-reserve) where it is an Independent Body; and
+2. then from its reserve, down to its minimum, under [Subcore 7-A §5.2 The Reserve](subcore_07.010_independent_body_requirements.md#52-the-reserve) where it is an Independent Office or Forum; and
 3. then, where both fall short, from the governing authority that funds it.
 
 Payment amounts and timing follow three rules:
@@ -314,7 +314,7 @@ Non-payment and underfunding trigger escalation and independent dispute resoluti
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) (11.000 §3.2).
 
 </details>

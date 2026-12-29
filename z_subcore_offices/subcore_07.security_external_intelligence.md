@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **External Intelligence Office**. It was added on 2026-12-21.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **External Intelligence Office**. It was added on 2026-12-21.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*External Intelligence Office*); [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*External Intelligence Office*); [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 > **Read with:** [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) and [Article XXVII-C](../core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*).
 > **Downstream:** adopted implementation text that sets the assessment topics and the publication schedule.
 
@@ -23,7 +23,7 @@ External Intelligence Office is the constitutional owner of **open-source intell
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article XXVII-B](../core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*).
 
 </details>
@@ -45,7 +45,7 @@ External Intelligence Office is the constitutional owner of **open-source intell
 - **Its work:** assesses threats from outside the adopter from open sources (§4 *Open-Source Assessment*);
 - **Its bounds:**
   - protects the adopter's own sentients from its own reach, and stays apart from the other security offices (§5 *Protecting Sentients from Its Reach*);
-  - works with other institutions (§6 *Working with Other Bodies*); and
+  - works with other institutions (§6 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§7 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office informs and advises. It does not:
@@ -95,16 +95,16 @@ An adopter needs to know what threats it faces to defend itself and to avoid nee
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body and is never part of the defense forces or the executive.*
+*In plain terms: the office meets every test for an Independent Office and is never part of the defense forces or the executive.*
 
-The External Intelligence Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+The External Intelligence Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the two subsections below.
 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
@@ -204,14 +204,14 @@ What the office meets by chance, and its distance from the other security office
 - **Suspicion passed on:** where it learns of facts that may show spying, sabotage, or hostile infiltration inside the adopter, it passes them to the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) in a specific, logged referral, tells its oversight panel, and takes no further step itself. Any information crossing between the intelligence offices travels only in a specific, logged referral visible to both offices' oversight panels; and
 - **Kept apart:** it has separate members, staff, budgets, systems, and files from the Internal Intelligence Office and the [Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office), and none of them may ask another to do what it may not do itself.
 
-<a id="6-working-with-other-bodies"></a>
-### 6. Working with Other Bodies
+<a id="6-working-with-other-institutions"></a>
+### 6. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
-- Read with: [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies) (Subcore 7-A §3.8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
+- Read with: [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums) (Subcore 7-A §3.8).
 
 </details>
 
@@ -238,7 +238,7 @@ For foreign influence, defense readiness, threats inside, and shared offices, th
 - **Influence:** [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office) receives its assessments of foreign influence campaigns, and shares its register with the office.
 - **Readiness:** the [Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office) checks major defense purchases against its published assessments.
 - **Threats inside:** the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) receives the referrals of §5 (*Protecting Sentients from Its Reach*).
-- **Other adopters:** adopters may share one office under [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies), and may exchange assessments openly.
+- **Other adopters:** adopters may share one office under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums), and may exchange assessments openly.
 
 <a id="7-records-audit-and-challenge"></a>
 ### 7. Records, Audit, and Challenge
@@ -246,7 +246,7 @@ For foreign influence, defense readiness, threats inside, and shared offices, th
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) (Subcore 7-A §7.4).
 
 </details>
@@ -258,7 +258,7 @@ For foreign influence, defense readiness, threats inside, and shared offices, th
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

@@ -174,7 +174,7 @@ The Institutional Certification Record must record non-System data handling, ins
 The Institutional Certification Record must include challenge paths, review concerns, submissions, and cause findings:
 
 - **Challenge paths:** the published record challenge path, its receiver, how to file, and its clocks, as [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) provides;
-- **Concerns raised in review and decision;**
+- **Concerns raised in review and decision**;
 - **Review submissions log:** the log kept by the record seat holder under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review), published with the Institutional Certification Record; and
 - **Cause finding** for any misalignment, as [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) states, including whether the cause lies in the Institution or in a System.
 
@@ -282,7 +282,8 @@ Each Institution's class sets its recertification interval under [Chapter Sixtee
       - a System added, retired, merged, split, or transferred to or from the Institution; or
       - a change in who controls one;
   - **Authority, control, and rewards:**
-    - **New material authority:** the Institution takes on authority over others that is material under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and that its Institutional Charter and current Institutional Certification Record do not cover (defined in [§4.2.1 What Counts as New Material Authority](#421-what-counts-as-new-material-authority); the recertification it requires is in [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority));
+    - **New material authority:** the Institution takes on authority over others that is material under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and that its Institutional Charter and current Institutional Certification Record do not cover:
+      - defined in [§4.2.1 What Counts as New Material Authority](#421-what-counts-as-new-material-authority), with the recertification it requires in [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority);
     - **Change of ownership, control, or structure,** including any change that moves authority outside the line that was evaluated ([Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes));
     - **Reward and incentive change:** a material change to the Institution's pay, promotion, target, or reward structure;
 - *Offices, readiness, and cited-System triggers:*
@@ -300,7 +301,8 @@ Each Institution's class sets its recertification interval under [Chapter Sixtee
       - a missed proof step or certification condition deadline; or
       - false readiness evidence; and
   - **Cited Systems:**
-    - **Cited System events:** a cited System Certification Record failed, withdrawn, or expired, which also triggers [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications); or reopened for a reason other than [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems). A reopening under §4.6 Reopening the Institution's Systems follows from the Institution's own determination and does not reopen the Institution's review again.
+    - **Cited System events:** a cited System Certification Record failed, withdrawn, or expired (which also triggers [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications)), or reopened for a reason other than [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems).
+      - A reopening under §4.6 Reopening the Institution's Systems follows from the Institution's own determination and does not reopen the Institution's review again.
 
 A material and timely trigger requires timely forum review and does not wait for the next scheduled pass. The tier windows and materiality tiers of [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) apply, with the tier presumptively matching the institution class.
 
@@ -311,7 +313,7 @@ A material and timely trigger requires timely forum review and does not wait for
 What counts as new material authority is set out in full in [Subcore 9-E §3.1 What Counts as New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority). Its guarantees are:
 
 - **Both tests:** authority is new material authority only when it is material to others under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and neither the Institutional Charter nor the current Institutional Certification Record covers it.
-- **Counted together, pilots included:** reach that is material only when counted with Operating Parties under common control, or with others on the same shared system, counts; and a pilot that is itself material waits like the full authority.
+- **Counted together, pilots included:** reach that is material only when counted with Operating Parties under common control, or with others on the same shared system, counts, and a pilot that is itself material waits like the full authority.
 - **No gate on forming or growing:** authority stated in the first Institutional Charter, growth within the scope its Institutional Certification Record already evaluated, and a new System going live on its own certification are not new material authority.
 - **No splitting:** splitting or staging an authority into parts does not avoid the wait, and where it is unclear the Institution gives notice and the lead forum decides.
 
@@ -324,13 +326,13 @@ An Institution that decides to take on new material authority must be recertifie
 **Opening and waiting:**
 
 - **Notice opens it:** notice of the Institutional Charter amendment to the lead forum opens the recertification, or, for an Institution with no Institutional Certification Record, a first certification limited to the new authority. The lead forum publishes the notice and gives it to affected sentients, who may put risks to it before it decides.
-- **Every class waits, nothing else stops:** no class is exempt and no emergency lifts the wait; what the Institution already does continues; and urgent protection of affected sentients never waits.
+- **Every class waits, nothing else stops:** no class is exempt and no emergency lifts the wait. What the Institution already does continues, and urgent protection of affected sentients never waits.
 
 **How the authority is cleared:**
 
 - **Who clears:**
   - **Presumed cleared:** the lead forum declines to clear only on a blocker in [§4.2.3 Blockers to Clearing New Material Authority](#423-blockers-to-clearing-new-material-authority) shown on evidence, and where certification conditions could contain the blocker, it clears with them.
-  - **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker; in Classes A, B, and C a sentient reviewer confirms every clearance.
+  - **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker. In Classes A, B, and C a sentient reviewer confirms every clearance.
 - **Delays, challenge, and first use:**
   - **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the overrun is a forum defect and the request goes to another forum:
     - If that forum misses too, the authority is cleared for the time being with interim protection, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
@@ -376,7 +378,7 @@ How the risks of new material authority are handled is stated in full in [Subcor
 
 #### 4.3 Provisional and Full Certification
 
-*In plain terms: an institution earns trust in steps, as a system does. A new institution, or one that has failed a review, starts on a short leash and is re-checked often. Only an institution with nothing wrong now, and nothing heading that way, graduates to full certification and a longer interval. Failing a review sends it back to the short leash.*
+*In plain terms: institutional status follows the same two-tier ladder as Subcore 8-F — new institutions and those returning from a failed review begin on shorter provisional intervals, and move to full certification only after clean reviews with no open defects or warning signs.*
 
 The status rules of [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) apply to an Institutional Certification Record, with the substitutions in [§4.1 Monitoring, Recertification, and Status](#41-monitoring-recertification-and-status). This subsection summarizes them and sets out what is specific to an Institution.
 
@@ -404,7 +406,8 @@ A cited System's failed or missing regression testing is treated as the event in
 
 [Subcore 8-F §4.3.2 Failure and Step-Down](subcore_08.060_system_alignment_certification_records_recertification.md#432-failure-and-step-down) applies, reading Institution for System. In short, what a recertification or a reopened review finds decides what happens to the Institution's status:
 
-- **Current misalignment:** a recertification or a reopened review that finds it is a **failed** recertification. The consequences in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) apply, as [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) states for an Institution. The next certification the Institution can earn is provisional certification, however clean the next check is, and its count of clean recertifications restarts at zero.
+- **Current misalignment:** a recertification or a reopened review that finds it is a **failed** recertification. The consequences in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) apply, as [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) states for an Institution.
+  - The next certification the Institution can earn is provisional certification, however clean the next check is, and its count of clean recertifications restarts at zero.
 - **An indicator only:** under [Subcore 8-F §4.3.2 Failure and Step-Down](subcore_08.060_system_alignment_certification_records_recertification.md#432-failure-and-step-down), an indicator without current misalignment is neither a failure nor clean: provisional status holds with no count advance, and full certification steps down to provisional.
 
 Specific to an Institution, a failed, withdrawn, or expired System certification that the Institution cites is not a recertification of the Institution, and it does not fail the Institution by itself. [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications) sets its effect in two steps:
@@ -423,13 +426,14 @@ Specific to an Institution, a failed, withdrawn, or expired System certification
   - **design-caused** (built so that it produces misaligned results even when run as intended);
   - **operating-caused** (sound on its face, but the way the Institution is run, resourced, or maintained makes its results misaligned); or
   - **not yet determined** (the remedies for both stay open until the forum finds the cause).
-- **The limits:** as [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) sets out, both recurring misaligned outcomes and a design that would produce them are misalignment; the cause finding governs remedy and reopening scope, not whether misalignment exists.
-- **If design-caused:** under [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment), clean recertifications do not accrue until the verified redesign is in place; operational tweaks and prior component evaluations do not satisfy this step, which supplements [§4.3.2 Failure and Step-Down](#432-failure-and-step-down).
+- **The limits:** as [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) sets out, both recurring misaligned outcomes and a design that would produce them are misalignment. The cause finding governs remedy and reopening scope, not whether misalignment exists.
+- **If design-caused:** under [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment), clean recertifications do not accrue until the verified redesign is in place. Operational tweaks and prior component evaluations do not satisfy this step, which supplements [§4.3.2 Failure and Step-Down](#432-failure-and-step-down).
 
 Specific to an Institution:
 
-- **Who verifies:** the redesign is verified by the forum that found the cause, or by the next forum assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence), inside the matching intake target; it may be verified at the first provisional recertification. A component evaluation is one component's part of a certification pass, as [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) defines it.
-- **Review of the cause:** the Institution or an affected sentient may seek forum review of the cause finding; revising the cause lifts these design-caused restrictions.
+- **Who verifies:** the redesign is verified by the forum that found the cause, or by the next forum assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence), inside the matching intake target. It may be verified at the first provisional recertification.
+  - A component evaluation is one component's part of a certification pass, as [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) defines it.
+- **Review of the cause:** the Institution or an affected sentient may seek forum review of the cause finding. Revising the cause lifts these design-caused restrictions.
 
 <a id="434-tier-windows"></a>
 
@@ -492,7 +496,7 @@ When a System Certification Record the Institution cites **fails** (a recertific
   1. **Indicator, always:** The event counts as an indicator of impending misalignment under [§4.3.2 Failure and Step-Down](#432-failure-and-step-down) (provisional status holds with no count advance; full certification steps down to provisional), with no further penalty from the event alone.
   2. **Current misalignment, where the cause is institutional:** If the cause finding for the System ([Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment)) traces the misalignment to the Institution's own governance, incentives, resourcing, Institutional Charter, or portfolio, the cause is an **institutional cause**:
      - The Institution then has current misalignment, and the certification pass is a failed one with the consequences of [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
-     - The lead forum cites the System's cause finding; it does not make a new one about the System, and it decides only whether the cause lies in the Institution.
+     - The lead forum cites the System's cause finding. It does not make a new one about the System, and it decides only whether the cause lies in the Institution.
   3. **Expiry without a reason:** A cited certification that has expired, with no recorded reason and no Adoption Transition window running, is an overdue check of the Institution under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 6), and counts as an indicator under rule 1.
 - **Boundary and record:**
   4. **No re-judging the System:** The cascade from System certifications runs one way. It never changes the System's outcome, status, certification conditions, or clocks, and a finding that the cause is not institutional leaves the Institution's status as rule 1 sets it. The reopening in [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems) changes none of those either. It only opens the System's own review.
@@ -510,8 +514,8 @@ When an Institution has a **governance violation**, review of each System in its
   - **What reopens the Systems:** a material determination that the Institution's own governance failed, a denial or revocation that rests on such a failure or on the conduct of its governing authority, or an institutional cause found under rule 2 of [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications).
   - **Material only, and once:** only a material determination reopens, and each determination reopens each System once.
 - **Notice, effect, and record:**
-  - **Notice at once:** the Institution's governing authority gives notice at once to the lead forum of each System's certification pass; if it does not, the forum that made the determination gives it inside the matching intake target, and the failure is a defect of accountable authority.
-  - **A review, not an outcome:** reopening changes no System's outcome, status, or certification condition; neither the Institution nor any System is stopped; and urgent protection of affected sentients does not wait.
+  - **Notice at once:** the Institution's governing authority gives notice at once to the lead forum of each System's certification pass. If it does not, the forum that made the determination gives it inside the matching intake target, and the failure is a defect of accountable authority.
+  - **A review, not an outcome:** reopening changes no System's outcome, status, or certification condition. Neither the Institution nor any System is stopped, and urgent protection of affected sentients does not wait.
   - **Written down:** the Institutional Certification Record names each System notified and the date of the notice.
 
 <a id="5-challenging-a-certification"></a>
@@ -535,7 +539,7 @@ When an Institution has a **governance violation**, review of each System in its
 
 <br>
 
-*In plain terms: an Institutional Certification Record only works if sentients can push back when it is wrong. A challenge has to be real: able to reopen review, pause reliance, and reach the forum with authority over the point in dispute. A complaints box that changes nothing does not count.*
+*In plain terms: affected sentients need working ways to contest an Institutional Certification Record — routes that can trigger fresh review, suspend reliance on disputed findings, and reach the forum family with jurisdiction rather than ending in a dead-letter inbox.*
 
 This section covers **Phase VI, Operate** challenges to an Institutional Certification Record. Reading Institution for system and the Institution's governing authority for operator, the rules of [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) apply.
 
@@ -551,12 +555,13 @@ In short, as Subcore 8-F §5 Challenging a Certification states it:
 
 #### 5.1 When the Path Opens
 
-*In plain terms: the challenge path has to be open before anyone is asked to rely on a certification. For an Institution that already has stakeholders, it is already open, or opens when the Institutional Certification Record opens. For an Institution with no stakeholders yet, it opens with the first outcome.*
+*In plain terms: stakeholders must have an active contest route before reliance begins — immediately for institutions that already serve stakeholders, and upon publication of the first certification outcome for new institutions without stakeholders yet.*
 
 [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) applies, reading Institution for system. Timing for an Institution:
 
 - **An Institution that already has stakeholders:** the challenge path is already open, or opens with the Institutional Certification Record, including during an Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*) or a [later certification pass](z_subcore_definitions/system_certification.md#defc-i8-certification-pass).
-- **An Institution with no stakeholders yet:** the published record challenge path opens when its first certification outcome is published, whatever the outcome. That lets a challenge be filed, and reliance stayed, from the start. Until then the Institutional Certification Record still names the path ([Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)), and the other paths in [§5.2 Contestability Paths](#52-contestability-paths) are available throughout review.
+- **An Institution with no stakeholders yet:** the published record challenge path opens when its first certification outcome is published, whatever the outcome, letting a challenge be filed and reliance stayed from the start.
+  - Until then the Institutional Certification Record still names the path ([Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)), and the other paths in [§5.2 Contestability Paths](#52-contestability-paths) are available throughout review.
 
 These two provisions replace the go-live timing in Subcore 8-F §5.1 When the Path Opens; its remaining rules apply unchanged (evaluation—not the Institution—identifies stakeholders, the path stays open while stakeholders exist, gaining stakeholders later reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening), and alignment claims are unsupported without an open challenge path).
 
@@ -564,7 +569,7 @@ These two provisions replace the go-live timing in Subcore 8-F §5.1 When the Pa
 
 #### 5.2 Contestability Paths
 
-*In plain terms: an Institutional Certification Record has to say where to push back. There is one ordinary first step, then routes to the forum that owns a disputed finding, to a backup when the lead forum itself is in question, and to escalation. Where waiting would do harm, a challenger can go straight to a forum.*
+*In plain terms: every Institutional Certification Record publishes all four Subcore 8-F contest routes — ordinary intake, component-forum review, backup integrity review of the lead forum, and inter-forum escalation — with immediate forum access whenever delay would cause harm.*
 
 An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)—routes into Chapter Fifteen (*Standards, Routing, and Forum Cases*) forums under its [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) and authority rules, ordered by [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). In short:
 
@@ -573,7 +578,8 @@ An Institutional Certification Record must name the four challenge paths of [Sub
   - an internal review by the Institution, or its own report or attestation, is not this path.
 - **Component forum path** — a challenge to one finding goes to the Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum family that has authority over it.
 - **Lead-integrity path** — a challenge to how the lead forum ran the process, such as capture, hidden information, reviewing its own work, or calling certification finished too soon, goes through Integrity routing, with a backup forum so the lead forum does not judge itself.
-- **Escalation path** — a dispute that needs to move to a different or a higher forum under Chapter Fifteen (*Standards, Routing, and Forum Cases*) goes by transfer, a question for ruling, backup routing, or escalation between forum families. It applies where the main stakes lie in another forum family, constitutional validity is in question, a structural fix is needed, two families are deadlocked, or a forum would be judging itself.
+- **Escalation path** — a dispute that needs to move to a different or a higher forum under Chapter Fifteen (*Standards, Routing, and Forum Cases*) goes by transfer, a question for ruling, backup routing, or escalation between forum families.
+  - It applies where the main stakes lie in another forum family, constitutional validity is in question, a structural fix is needed, two families are deadlocked, or a forum would be judging itself.
 
 Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration, and unfinished use of the published record challenge path may not stall it or use up [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
 
@@ -626,9 +632,10 @@ This bridge covers only what the Institutional Certification Record can pass on.
 
 [Subcore 8-F §6.2 Every Certification Outcome](subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) applies to the Institutional Certification Record, with the Institution as the actor. In short:
 
-- **Every outcome counts:** certification (provisional or full, with or without certification conditions), conditional or deferred certification, denial, withdrawal, expiration, or any other result supplies standing input, including for an Institution in its first certification and one that has never held certification, on the same terms. Loss of certification does not exclude verified facts that arose while the Institution held it. Every input still clears [§6.3 Verified-Input Gate](#63-verified-input-gate).
+- **Every outcome counts:** certification (provisional or full, with or without certification conditions), conditional or deferred certification, denial, withdrawal, expiration, or any other result supplies standing input, including for an Institution in its first certification and one that has never held certification, on the same terms.
+  - Loss of certification does not exclude verified facts that arose while the Institution held it. Every input still clears [§6.3 Verified-Input Gate](#63-verified-input-gate).
 - **Not yet aligned is not a violation:** a certification finding that an Institution is not yet aligned is not a violation by itself, because a certification pass is where problems are meant to be found and fixed:
-  - Consistent, good-faith effort without negligence rarely yields a violation finding; violation input requires verified adverse facts attributable to the Institution ([§6.5 Violation Standing Record](#65-violation-standing-record)), which a willing-but-unable readiness finding does not supply ([Subcore 8-D §4.5 Effects of Denial and Revocation](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation)).
+  - Consistent, good-faith effort without negligence rarely yields a violation finding. Violation input requires verified adverse facts attributable to the Institution ([§6.5 Violation Standing Record](#65-violation-standing-record)), which a willing-but-unable readiness finding does not supply ([Subcore 8-D §4.5 Effects of Denial and Revocation](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation)).
   - Negligence, concealment, and false evidence are excluded from this protection.
 
 <a id="63-verified-input-gate"></a>
@@ -685,7 +692,9 @@ Out-of-scope operation, inappropriate fragility, and material defects in require
 - a material defect found under an evaluation that was required of the Institution's own conduct:
   - under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation);
   - under [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
-  - including each kind of defect that [Subcore 8-F §6.5 Violation Standing Record](subcore_08.060_system_alignment_certification_records_recertification.md#65-violation-standing-record) lists: data handling, risk evaluation or risk disclosure where systemic risk was in scope, ecological-footprint misrepresentation where disclosure was required, nondiscrimination or proxy discrimination, accessibility or substantive participation, educational capability, and trustworthiness.
+  - including each kind of defect that [Subcore 8-F §6.5 Violation Standing Record](subcore_08.060_system_alignment_certification_records_recertification.md#65-violation-standing-record) lists:
+    - data handling, risk evaluation or risk disclosure where systemic risk was in scope, and ecological-footprint misrepresentation where disclosure was required; and
+    - nondiscrimination or proxy discrimination, accessibility or substantive participation, educational capability, and trustworthiness.
 
 ---
 

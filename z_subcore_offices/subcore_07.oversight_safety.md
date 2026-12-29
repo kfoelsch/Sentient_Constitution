@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Safety Office**. It was added on 2026-12-05.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Safety Office**. It was added on 2026-12-05.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Safety Office*); [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
 > **Read with:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), [Public Information Office](subcore_07.records_information.md#public-information-office), and [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](../subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
@@ -148,16 +148,16 @@ The office's duties rest on these provisions.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Public Risk Office §3 Independence and Placement](subcore_07.technical_risk.md#3-independence-and-placement).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body. It shares no decision-makers or money with the risk office, the statistics office, or the inspection office, and its members hold no stake in the institutions whose safety it records.*
+*In plain terms: the office meets every test for an Independent Office. It shares no decision-makers or money with the risk office, the statistics office, or the inspection office, and its members hold no stake in the institutions whose safety it records.*
 
-The Public Safety Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Safety Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** the competency gate covers safety engineering, occupational and public health, epidemiology, criminology, violence and abuse, data protection, and statistical method, so that no single field sets how the office counts.
 - **Named parties:** employers, product manufacturers, facility operators, insurers, and public bodies whose safety incidents or injury outcomes the office counts and publishes.
@@ -484,7 +484,7 @@ Safety inspections and danger stops belong to [Public Inspection Office](subcore
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
-- Read with: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Read with: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 
 </details>
 
@@ -550,7 +550,7 @@ These apply in full:
 
 - [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
 - [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge);
-- [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

@@ -33,7 +33,10 @@ This file is the constitutional owner of definitions on **privacy and informatio
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Participation measurement family (*Privacy and data stewardship as constitutional measurement*); Principles: [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [2.1. Non-Negotiable Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth), [Chapter Two §12.2.3 Privacy and Informational Self-Determination](../core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3), and Chapter Four (*Foundational Rights*) privacy-distribution articles where informational handling affects agency, dignity, security, or truth.
+- Downstream:
+  - Participation measurement family (*Privacy and data stewardship as constitutional measurement*);
+  - Principles: [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [2.1. Non-Negotiable Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth), and [Chapter Two §12.2.3 Privacy and Informational Self-Determination](../core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3);
+  - Chapter Four (*Foundational Rights*) privacy-distribution articles where informational handling affects agency, dignity, security, or truth.
 - Downstream:
   - [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*self-ownership of body*);
   - [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*self-ownership of mind*);
@@ -52,7 +55,7 @@ This file is the constitutional owner of definitions on **privacy and informatio
   - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary), and **
   - [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** where Type H, Type I, Type N, Type S, Type Y, or comparable handling is implicated.
 
-- Constitutional frame: **Continuity** band; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Continuity** band, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Cross-leg note: integrative with **Participation** and **Oversight**.
 - Chapter Two (*Values and Principles*) basis: Chapter Two §14.2, §6, §19.1, §19.2 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 </details>
@@ -62,13 +65,15 @@ This file is the constitutional owner of definitions on **privacy and informatio
 **Dependent cluster context** (joint invocation under admission scope):
 
 - **Admission scope:** privacy matters that materially implicate more than one article-level locus in the members list, or where informational handling, internal-state protection, or surveillance-boundary analysis is materially interdependent. Outside that cluster's scope, individual definitions may operate alone.
-- **Scope:** where admission scope is met, the canonical O/M/A/C home for **Privacy (Informational)**, **Protected Internal-State Boundary**, **Identity Data Protection**, and **Surveillance Boundary**, and the peer-level joint-invocation home for distributed privacy coverage across Chapter Four (*Foundational Rights*) articles under [§4.1 Joint Invocation and Satisfaction](../core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction).
+- **Scope:** where admission scope is met, this is the canonical O/M/A/C home for **Privacy (Informational)**, **Protected Internal-State Boundary**, **Identity Data Protection**, and **Surveillance Boundary**.
+  - It is also the peer-level joint-invocation home for distributed privacy coverage across Chapter Four (*Foundational Rights*) articles under [§4.1 Joint Invocation and Satisfaction](../core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction).
 - **Operational alignment:** data handling must align with **[Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*), which is the systems-layer rulebook for this cluster (see the [privacy paragraph](../subcore_04.010_data_types.md#privacy-owner-link) in its purpose and scope).
   - The restricted and non-accessible types name their privacy homes in the [Subcore 4-A privacy link](../subcore_04.010_data_types.md#74-privacy-link):
     - **Personal and identity types:** **Type I** for personal, relational, behavioral, likeness, and metadata information (with **Type H** for non-personal system history), and **Type K** for identity and verification information (which is also **Type I** where it concerns a sentient);
     - **Internal, investigation, and creator types:** **Type N** for internal states, **Type S** for protected-party data during justified investigations, and **Type Y** for a creator's private and shared works, whose protections carry into **Type W**, **Type U**, and **Type T**.
   - Proportional safeguards apply to all [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data types, and personal content inside open or audit-accessible material keeps its protective type.
-- **Anti-bypass:** privacy analysis must not be separated across articles or definitions, or from internal-state-boundary or surveillance-boundary assessment, where that satisfies one standard while evading another materially implicated discipline (see [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)). No member's standard is loosened by importing a laxer standard from another member (same section, *No relaxation by read-across*).
+- **Anti-bypass:** privacy analysis must not be separated across articles or definitions, or from internal-state-boundary or surveillance-boundary assessment, where that satisfies one standard while evading another materially implicated discipline (see [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)).
+  - No member's standard is loosened by importing a laxer standard from another member (same section, *No relaxation by read-across*).
 
 See **Anti-Segmentation Principle**.
 
@@ -130,8 +135,8 @@ See **Anti-Segmentation Principle**.
   - **Data types:** Each category above is typed under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications). Where more than one type fits, the most protective governs ([Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification)):
     - *Personal, relational, experiential, and likeness data:*
       - personal — **Type I** where it concerns an identified or reasonably identifiable sentient;
-      - relational and metadata — **Type I** where personal; non-personal system history may be **Type H**;
-      - experiential and behavioral — **Type I** where personal; also **Type N** where it can reconstruct or infer internal states; and
+      - relational and metadata — **Type I** where personal (non-personal system history may be **Type H**);
+      - experiential and behavioral — **Type I** where personal (also **Type N** where it can reconstruct or infer internal states); and
       - likeness — **Type I**.
     - *Credentials, internal-state-adjacent, and comparable data:*
       - identity, credential, and verification material — **Type K**, and also **Type I** where it concerns an identified or reasonably identifiable sentient;
@@ -161,7 +166,9 @@ See **Anti-Segmentation Principle**.
       - model training;
       - reconstruction; and
       - cross-context combination.
-  - **Secondary measure:** [Consent](agency_consent_expression.md#defp-s12-consent), [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary), [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary), and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — co-measures that can defeat privacy even when nominal consent or segmentation exists.
+  - **Secondary measure:** co-measures that can defeat privacy even when nominal consent or segmentation exists:
+    - [Consent](agency_consent_expression.md#defp-s12-consent) and [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary);
+    - [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary) and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency).
 
     **Secondary assessment:** When evaluating the primary trace, apply, scaled with sensitivity, dependency, material impact, and risk:
     - *Authorization and proportionality:*
@@ -212,7 +219,9 @@ See **Anti-Segmentation Principle**.
       - scoring intimate signals (emotion, stress, arousal, and comparable scores);
       - forcing sentients to report their own inner states; and
       - security or productivity tools that expose those states.
-  - **Secondary measure:** [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational), [Identity Data Protection](privacy_and_information.md#defc21-identity-data-protection), [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary), [Consent](agency_consent_expression.md#defp-s12-consent), and [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) — co-measures that can defeat boundary protection even when direct recording is avoided.
+  - **Secondary measure:** co-measures that can defeat boundary protection even when direct recording is avoided:
+    - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational), [Identity Data Protection](privacy_and_information.md#defc21-identity-data-protection), and [Surveillance Boundary](privacy_and_information.md#defc24-surveillance-boundary);
+    - [Consent](agency_consent_expression.md#defp-s12-consent) and [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation).
 
     **Secondary assessment:** When evaluating the primary trace, evaluate whether:
     - the practice reconstructs or pressures protected states even if it avoids direct recording; and
@@ -245,7 +254,9 @@ See **Anti-Segmentation Principle**.
   - **Data types:**
     - **Type I** ([Subcore 4-D §5 Type I: Personal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)): logs, measurements, and monitoring information where they concern an identified or reasonably identifiable sentient.
     - **Type H** ([Subcore 4-D §4 Type H: Non-Personal System and Operational History](../subcore_04.040_data_types_restricted_and_non_accessible.md#4-type-h-non-personal-system-and-operational-history)): non-personal system history.
-    - **Type N** ([Subcore 4-D §7 Type N: Neurocognitive and Internal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)) and **Type S** ([Subcore 4-D §8 Type S: Safety, Security, and Restricted Investigation Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data)): monitoring that infers or reconstructs internal states is **Type N**; security monitoring and investigation material is **Type S** while restricted, and its personal components keep their **I** or **N** type (and non-personal system history keeps its **H** type) when that restriction ends.
+    - **Type N** ([Subcore 4-D §7 Type N: Neurocognitive and Internal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)) and **Type S** ([Subcore 4-D §8 Type S: Safety, Security, and Restricted Investigation Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data)):
+      - Monitoring that infers or reconstructs internal states is **Type N**.
+      - Security monitoring and investigation material is **Type S** while restricted, and its personal components keep their **I** or **N** type (and non-personal system history keeps its **H** type) when that restriction ends.
     - Ordinary logging outside this boundary still produces typed data and stays under its type's handling rules.
   - **Out of scope:**
     - ordinary measurement, security logging, or evidence gathering that does not chill, coerce, manipulate, expose, reconstruct, or control agency, privacy, or internal state; and
@@ -272,7 +283,7 @@ See **Anti-Segmentation Principle**.
       - access;
       - alternatives; and
       - dependency.
-  - **Secondary measure:** [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational), [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation) — co-measures that can defeat boundary discipline even when monitoring is formally authorized.
+  - **Secondary measure:** co-measures that can defeat boundary discipline even when monitoring is formally authorized: [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) and [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary), along with [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation).
 
     **Secondary assessment:** When evaluating the primary trace, assess whether a monitoring practice crosses the boundary because:
     - less intrusive means were feasible;
@@ -396,7 +407,9 @@ See **Anti-Segmentation Principle**.
 - **What must hold**
   - **Primary failure:** state or operator actions meant to impair journalistic activity that fail the high-scrutiny test.
   - **Secondary failure:** stretching [Good Faith](truth_and_publication.md#defa-i4-good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so that they block lawful critical reporting, investigative publication, or dissent.
-  - **Tertiary failure:** misapplying the test for journalism in either direction — denying press protection to real newsgathering, investigation, or journalistic publication because a sentient lacks a press pass or institutional title, or stretching press protection to cover ordinary commercial speech (such as advertising or marketing) that does no journalistic work.
+  - **Tertiary failure:** misapplying the test for journalism in either direction:
+    - denying press protection to real newsgathering, investigation, or journalistic publication because a sentient lacks a press pass or institutional title; or
+    - stretching press protection to cover ordinary commercial speech (such as advertising or marketing) that does no journalistic work.
 
 ---
 

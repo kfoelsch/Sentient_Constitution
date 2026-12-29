@@ -90,7 +90,7 @@ Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bar
 
 - [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 
-**Independent Bodies.** For a decision seat in an Independent Body, the role criteria and qualification standards published under this section are the competency gate for the draw under [Chapter Seven §4 Appointment by Sortition](core_07.000_independent_bodies.md#4-appointment-by-sortition). Everyone who passes the competency gate and clears the conflict screen enters the pool, and the seat is filled by lot, not by choice among them.
+**Independent Offices and Forums.** For a decision seat in an Independent Office or Forum, the role criteria and qualification standards published under this section are the competency gate for the draw under [Chapter Seven §4 Appointment by Sortition](core_07.000_independent_bodies.md#4-appointment-by-sortition). Everyone who passes the competency gate and clears the conflict screen enters the pool, and the seat is filled by lot, not by choice among them.
 
 **Oath of office.** For each public office, the role criteria include the oath of office under [**Article XV-D**](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): the holder swears or affirms, before using any power of the office, to uphold this Constitution and faithfully carry out its duties. No one holds the office before the oath, so nothing done before it is done in the office, as that Article states.
 

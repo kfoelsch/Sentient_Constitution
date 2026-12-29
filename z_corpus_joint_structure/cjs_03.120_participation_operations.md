@@ -50,13 +50,13 @@ This family operationalizes the **Participation** leg of the [Constitutional Tet
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*); **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*).
+  - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*), **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*), and **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*).
   - [Chapter Nineteen §6 Voting and Binding Collective Choice Protocols](../core_19.000_governance.md#6-voting-and-binding-collective-choice-protocols) (19.000 §6).
   - [Article X-B Governance Participation and Voting Entitlement](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
   - [Article XIV Stakeholder System Participation, Representation, and Due Process](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process).
 - Constitutional basis:
-  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Constitutional frame: **Participation** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Chapter Two (*Values and Principles*) basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -101,16 +101,21 @@ Commons, cooperative, and mutual-aid pathway integrity
 *In plain terms: commons and mutual-aid arrangements need understandable records of stewardship, obligations, conflict handling, and resource allocation without being forced into a single institutional form.*
 
 - **What it is**
-  - **In scope:** Where an implementation scope relies on commons governance, cooperative stewardship, mutual aid, participatory budgeting, community-managed resources, or non-market reciprocity, records of stewardship rotation, mutual obligation, conflict handling, and resource allocation must be legible enough for funding, continuity, audit, fraud-control, and participation review without forcing the commons, cooperative, or mutual-aid pathway into only state, corporate, or adversarial-forum forms.
+  - **In scope:** Where an implementation scope relies on commons governance, cooperative stewardship, mutual aid, participatory budgeting, community-managed resources, or non-market reciprocity:
+    - records of stewardship rotation, mutual obligation, conflict handling, and resource allocation must be legible enough for funding, continuity, audit, fraud-control, and participation review without forcing the commons, cooperative, or mutual-aid pathway into only state, corporate, or adversarial-forum forms.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in commons, cooperative, and mutual-aid pathway integrity.
 <a id="commons-cooperative-and-mutual-aid-pathway-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** non-market reciprocity, fiscal treatment, access rules, exclusion decisions, informal power, and independent-review routes are assessed together, including whether tax, zoning, funding, eligibility, or continuity rules accidentally criminalize or disable solidarity mechanisms that satisfy necessity, proportionality, and dependency-integrity requirements
+  - **Primary measure:** non-market reciprocity, fiscal treatment, access rules, exclusion decisions, informal power, and independent-review routes are assessed together:
+    - this includes whether tax, zoning, funding, eligibility, or continuity rules accidentally criminalize or disable solidarity mechanisms that satisfy necessity, proportionality, and dependency-integrity requirements.
 
     **Primary assessment:** Evaluation must verify that non-market reciprocity, fiscal treatment, access rules, exclusion decisions, informal power, and independent-review routes are assessed together, including whether tax, zoning, funding, eligibility, or continuity rules accidentally criminalize or disable solidarity mechanisms that satisfy necessity, proportionality, and dependency-integrity requirements.
 <a id="commons-cooperative-and-mutual-aid-pathway-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A commons, cooperative, or mutual-aid pathway if it uses informality to hide exclusion, coercion, fraud, capture, or appeal denial; if ordinary fiscal or licensing treatment functionally prohibits lawful solidarity without proportionate justification; or if romanticized community process blocks independent review for sentients harmed by informal power.
+  - **Primary failure:** A commons, cooperative, or mutual-aid pathway fails if:
+    - it uses informality to hide exclusion, coercion, fraud, capture, or appeal denial;
+    - ordinary fiscal or licensing treatment functionally prohibits lawful solidarity without proportionate justification; or
+    - romanticized community process blocks independent review for sentients harmed by informal power.
 
 <a id="community-and-associational-pathway-integrity"></a>
 Community and associational pathway integrity
@@ -118,7 +123,8 @@ Community and associational pathway integrity
 *In plain terms: rules for shared spaces and association must preserve practical participation, the freedom not to associate or to leave coercive settings, and protection from exclusion by hostile design.*
 
 - **What it is**
-  - **In scope:** Where an implementation scope controls shared spaces, civic infrastructure, cultural gathering, peaceable assembly, recreation, non-instrumental time, or comparable association pathways, access rules must preserve practical participation, freedom not to associate, freedom to leave coercive group settings, and protection against hostile-design exclusion.
+  - **In scope:** Where an implementation scope controls shared spaces, civic infrastructure, cultural gathering, peaceable assembly, recreation, non-instrumental time, or comparable association pathways:
+    - access rules must preserve practical participation, freedom not to associate, freedom to leave coercive group settings, and protection against hostile-design exclusion.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in community and associational pathway integrity.
 <a id="community-and-associational-pathway-integrity-a"></a>
 - **How to measure and assess**
@@ -136,7 +142,7 @@ Eligibility and engagement pathway check
 
 - **What it is**
   - **In scope:** Apply [Participation](../z_subcore_definitions/apex_participation_leg.md#participation-constitutional) by publishing and retaining eligibility routing and engagement records for the decision scope so eligible actors can be reached and ineligible actors are not counted.
-  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in eligibility and engagement pathway checks; the constitutional meaning of Participation itself.
+  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in eligibility and engagement pathway checks, as well as the constitutional meaning of Participation itself.
 <a id="eligibility-and-engagement-pathway-check-a"></a>
 - **How to measure and assess**
   - **Primary measure:** eligibility routing and engagement records for the decision scope
@@ -156,7 +162,9 @@ Foundational constitutional choice equality floor
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in foundational constitutional choice equality floor.
 <a id="foundational-constitutional-choice-equality-floor-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** equal-weight treatment, substrate-agnostic and age-neutral eligibility, standing-lock or restitution predicates where invoked, contestability, opposition protection, peaceful-succession or reauthorization pathways, and compliance with [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) and **Article X-B** (*Governance Participation and Voting Entitlement*)
+  - **Primary measure:**
+    - equal-weight treatment, substrate-agnostic and age-neutral eligibility, standing-lock or restitution predicates where invoked, contestability, opposition protection, and peaceful-succession or reauthorization pathways; and
+    - compliance with [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) and **Article X-B** (*Governance Participation and Voting Entitlement*).
 
     **Primary assessment:** Evaluation must verify equal-weight treatment, substrate-agnostic and age-neutral eligibility, standing-lock or restitution predicates where invoked, contestability, opposition protection, peaceful-succession or reauthorization pathways, and compliance with [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) and **Article X-B** (*Governance Participation and Voting Entitlement*).
 <a id="foundational-constitutional-choice-equality-floor-c"></a>
@@ -221,7 +229,7 @@ Participation-window timing
 
 - **What it is**
   - **In scope:** Apply [Timeliness](../z_subcore_definitions/apex_timeliness_leg.md#timeliness-constitutional) to participation pathways by sizing notice, engagement, challenge, and escalation windows to the decision's impact, scope, and reversibility.
-  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in participation-window timing; the constitutional meaning of Timeliness itself.
+  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in participation-window timing, as well as the constitutional meaning of Timeliness itself.
 <a id="participation-window-timing-a"></a>
 - **How to measure and assess**
   - **Primary measure:** time for practical notice, engagement, challenge, and escalation
@@ -241,7 +249,9 @@ Quorum source and binding-effect gate
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in quorum source and binding-effect gate.
 <a id="quorum-source-and-binding-effect-gate-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, emergency sequencing, and whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation
+  - **Primary measure:**
+    - the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, and emergency sequencing; and
+    - whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
 
     **Primary assessment:** Evaluation must verify the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, emergency sequencing, and whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
 <a id="quorum-source-and-binding-effect-gate-c"></a>
@@ -254,7 +264,8 @@ Stakeholder oversight and binding-governance pathway integrity
 *In plain terms: when a materially affected stakeholder channel is used, publish who qualifies, what rights and challenge paths follow, and whether the participation is advisory, binding, or otherwise used for governance.*
 
 - **What it is**
-  - **In scope:** Where a materially affected stakeholder channel is used for governance, review, consultation, notice, or binding input, the implementation scope must publish how stakeholder status is identified, what participation or review rights follow, which challenge and correction paths exist, and whether the resulting participation pathway is advisory, binding, or otherwise relied on for governance effect.
+  - **In scope:** Where a materially affected stakeholder channel is used for governance, review, consultation, notice, or binding input, the implementation scope must publish:
+    - how stakeholder status is identified, what participation or review rights follow, which challenge and correction paths exist, and whether the resulting participation pathway is advisory, binding, or otherwise relied on for governance effect.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in stakeholder oversight and binding-governance pathway integrity.
 <a id="stakeholder-oversight-and-binding-governance-pathway-integrity-a"></a>
 - **How to measure and assess**
@@ -271,11 +282,14 @@ Stakeholder System Participation floor
 *In plain terms: within already-authorized governance, stakeholder identification, participation pathways, and any stakeholder weight must be proportionate to material impact and dependency and meet the applicable constitutional rules.*
 
 - **What it is**
-  - **In scope:** Where the decision occurs inside already-authorized governance for a specified system, institution, or bounded decision domain, **Stakeholder** identification, stakeholder-participation pathways, and any **Stakeholder Weight** must be proportionate to material impact and dependency and must satisfy **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - **In scope:** Where the decision occurs inside already-authorized governance for a specified system, institution, or bounded decision domain, **Stakeholder** identification, stakeholder-participation pathways, and any **Stakeholder Weight** must be proportionate to material impact and dependency:
+    - They must satisfy **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in the Stakeholder System Participation floor.
 <a id="stakeholder-governance-participation-floor-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, representation and weighting limits, rights-collision records, dissent or alternative records, reopening paths, and **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice
+  - **Primary measure:**
+    - stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, and representation and weighting limits; and
+    - rights-collision records, dissent or alternative records, reopening paths, and **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice.
 
     **Primary assessment:** Evaluation must verify stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, representation and weighting limits, rights-collision records, dissent or alternative records, reopening paths, and **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice.
 <a id="stakeholder-governance-participation-floor-c"></a>
@@ -307,8 +321,8 @@ Weighted participation
 
 - Read with: [Chapter Two §5.2 Plain-Language Accessibility](../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) (2.000 §5.2), [Article VI-D Accessibility](../core_04.010_rights_part_b.md#article-vi-d-accessibility), and [Article XX Comprehensibility and Complexity Stewardship](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship).
 - Read with: [**CS-4.315**](../z_corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-- Chapter Two basis: §5.2, §12.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+- Constitutional frame: **Participation** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+- Chapter Two (*Values and Principles*) basis: §5.2, §12.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -473,7 +487,7 @@ Meaningful transparency minimum
 
 - **What it is**
   - **In scope:** Apply [Transparency](../z_subcore_definitions/transparency_and_audit.md#defo17-transparency) by testing whether disclosed materials let qualified stakeholders understand purpose, operation, impact, and key decision paths for the system, institution, or decision domain concerned.
-  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in meaningful transparency minimum; the constitutional meaning of Transparency itself.
+  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in meaningful transparency minimum, as well as the constitutional meaning of Transparency itself.
 <a id="meaningful-transparency-minimum-a"></a>
 - **How to measure and assess**
   - **Primary measure:** whether qualified stakeholders can understand purpose, operation, impact, and key decision paths from the disclosed materials
@@ -533,8 +547,8 @@ Summary integrity
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Constitutional frame: **Participation** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Chapter Two (*Values and Principles*) basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -743,8 +757,8 @@ User agency and control
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Constitutional frame: **Participation** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Chapter Two (*Values and Principles*) basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -841,14 +855,15 @@ Product and service health and safety information
 *In plain terms: when a system sells, ships, lists, recommends, or answers questions about products and services that can affect health or safety, what it says about safety, health, nutrition, ingredients, and allergens must be true, backed up, kept current, and usable by the sentients who need it.*
 
 - **What it is**
-  - **In scope:** Where a system sells, ships, lists, recommends, or answers about products or services affecting health or safety, its safety warnings, health claims, nutrition facts, ingredients, and allergen information (on labels, listings, apps, voice answers, or recommendations) must be accurate and actionable, stating plainly when anything is unknown, untested, or possibly present from shared production rather than leaving a gap reading as safe.
+  - **In scope:** Where a system sells, ships, lists, recommends, or answers about products or services affecting health or safety, its safety warnings, health claims, nutrition facts, ingredients, and allergen information (on labels, listings, apps, voice answers, or recommendations) must be accurate and actionable:
+    - It must state plainly when anything is unknown, untested, or possibly present from shared production rather than leaving a gap reading as safe.
     - *Substantiation, verification, and accessibility:*
       - Health, nutrition, and "free-from" claims must be backed by evidence.
       - Supplier and other third-party claims must be checked before they are passed on when health or safety depends on them.
       - The information must stay current when ingredients, suppliers, or processes change, and must be usable in forms that sentients with different sensory, cognitive, and language needs can use at the point of decision (**Article VI-D** (*Accessibility*)).
     - *Tailored profiles and commercial-compliance floor:*
       - Where the system uses a sentient's own health, allergy, or dietary information to tailor what it says, it must apply that information correctly and use it only for that purpose ([Chapter Two §14.1.2 Derived-Information Principle](../core_02.030_constitutional_interpretation.md#1412-derived-information-principle)). Those profiles are **Type I** data ([Subcore 4-D §5 Type I: Personal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)).
-      - **Article III-F** (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).
+      - **Article III-F** (*Safe Products and Health Information*) sets the floor, and this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in product and service health and safety information.
 <a id="product-and-service-health-and-safety-information-a"></a>
 - **How to measure and assess**
@@ -872,7 +887,7 @@ Ratings, rankings, and paid promotion
 *In plain terms: reviews, ratings, rankings, and recommendations must be genuine, and paid or incentive-driven placement must be disclosed, so that sentients are not steered toward a product by what the system earns.*
 
 - **What it is**
-  - **In scope:** Reviews, ratings, and endorsements the system shows must be real and must not be written, bought, or filtered to look better than the experience behind them; paid placement and commercial relationships must be disclosed to the sentients relying on the result:
+  - **In scope:** Reviews, ratings, and endorsements the system shows must be real and must not be written, bought, or filtered to look better than the experience behind them. Paid placement and commercial relationships must be disclosed to the sentients relying on the result:
     - Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option is available (**Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVII-D** (*Incentive-Alignment Constraint*)).
     - This is part of the information floor in **Article III-F** (*Safe Products and Health Information*).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in ratings, rankings, and paid promotion.
@@ -883,7 +898,10 @@ Ratings, rankings, and paid promotion
     **Primary assessment:** Reviewers must compare how reviews are collected and filtered, how rankings and recommendations are produced, and what commercial terms apply with what the system discloses, and must check whether health or safety information is outranked by commercial interest.
 <a id="ratings-rankings-and-paid-promotion-c"></a>
 - **What must hold**
-  - **Primary failure:** Presenting fabricated, bought, or selectively filtered reviews as genuine; hiding paid placement; or, where health or safety is at stake, ranking a product above a safer or more suitable option because of what the system earns.
+  - **Primary failure:**
+    - Presenting fabricated, bought, or selectively filtered reviews as genuine;
+    - hiding paid placement; or
+    - where health or safety is at stake, ranking a product above a safer or more suitable option because of what the system earns.
 
 <a id="verification-and-comparative-interpretation-enablement"></a>
 Verification and comparative interpretation enablement

@@ -21,7 +21,7 @@ title and keep the gloss form.
 ``--fix`` moves the gloss into the link text (``[Subcore 19-C Voting Entitlement](…)``),
 or drops it when the link text already contains it. A gloss beside a link that already
 carries a different title names an item inside the cited part (``[Chapter Seven §4 The
-Bodies This Constitution Creates](…) (*Public Policy Office*)``) and passes.
+Offices and Forums This Constitution Creates](…) (*Public Policy Office*)``) and passes.
 
 The corpus was brought into line when the rule was added (908 cites moved), so the
 shrink-only baseline ``tools/architecture/baselines/cite_title_in_link.json`` is not

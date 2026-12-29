@@ -297,7 +297,7 @@ Mapping never locks in legacy holders or shuts out everyone else:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) (7.000).
+- Upstream: [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums) (7.000).
 
 </details>
 
@@ -310,7 +310,7 @@ Mapping never locks in legacy holders or shuts out everyone else:
 <a id="61-enablers-first"></a>
 #### 6.1 Enablers First
 
-The adopter prioritizes building the independent public offices in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and the six forum families in [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
+The adopter prioritizes building the independent public offices in [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums) and the six forum families in [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
 
 - **challenges and checks:**
   - contest and review intake and interim restraint enforcement;
@@ -327,7 +327,7 @@ The adopter prioritizes building the independent public offices in [Chapter Seve
 From their first day of operation, newly built public institutions must meet:
 
 - the separation-of-duties floors of [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties);
-- the structural independence and reserve-funding protections of [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies); and
+- the structural independence and reserve-funding protections of [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums); and
 - the anti-capture safeguards of **Article XV-A** (*Non-Capture Structure*).
 
 <a id="63-phased-capacity-honest-scope"></a>

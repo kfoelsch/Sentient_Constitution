@@ -94,7 +94,7 @@ The defined [Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus
 
 Chapters **Two through Four** supply the values, vocabulary, verification machinery, and Rights Floor that everything later must respect, including:
 
-- [Chapter Five's System Charter or Institutional Charter requirement, Chapter Six's separation-of-duties requirement, and Chapter Seven's Independent Bodies](#7-system-and-institutional-charters-functional-independence-and-separation-of-duties) in Section 7;
+- [Chapter Five's System Charter or Institutional Charter requirement, Chapter Six's separation-of-duties requirement, and Chapter Seven's Independent Offices and Forums](#7-system-and-institutional-charters-functional-independence-and-separation-of-duties) in Section 7;
 - the [Key Practical Process Pipelines](#8-key-practical-process-pipelines) in Section 8;
 - [process ownership and outputs](#9-process-ownership-and-outputs) in Section 9;
 - the governance and change-path chapters in Section 10; and
@@ -232,10 +232,10 @@ This section summarizes the requirements for System Charters, Institutional Char
   - attributable handoffs and wrong-seat routing.
 - **What it produces:** A reusable four-seat and Act Record architecture. Every later certification, standing, forum, governance, and incorporated implementation process must instantiate it before its result can count as independently checked, reliably recorded, and genuinely contestable.
 
-**[Chapter Seven — Independent Bodies](core_07.000_independent_bodies.md)**
+**[Chapter Seven — Independent Offices and Forums](core_07.000_independent_bodies.md)**
 
-- **What it owns:** What makes an institution independent, the rule for naming an institution as an Independent Body, and the list of Independent Bodies every adopter must have, each with its guarantees to sentients in one line.
-- **What it produces:** One standard that every Independent Body meets, so an Independent Body's independence is checked the same way wherever it sits. Each listed Independent Body's full operating rules sit in its own subcore file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
+- **What it owns:** What makes an institution independent, the rule for naming an institution as an Independent Office or Forum, and the list of Independent Offices and Forums every adopter must have, each with its guarantees to sentients in one line.
+- **What it produces:** One standard that every Independent Office or Forum meets, so an Independent Office's or Forum's independence is checked the same way wherever it sits. Each listed Independent Office's or Forum's full operating rules sit in its own subcore file attached to [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums).
 
 #### 7.1 Four-Seat Separation Map
 

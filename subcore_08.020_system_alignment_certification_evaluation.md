@@ -43,8 +43,8 @@ Subcore 8-B is the constitutional owner of **system alignment certification eval
     - [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
   - **Defined terms:**
     - [material stake](core_00.000_preamble.md#material-stake);
-    - [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) and
-    - [Substantive Fairness](z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) (Chapter Three (*Foundational Definitions*)); Participation measurement family (*voice, access, and contest paths*);
+    - [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) and [Substantive Fairness](z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) (Chapter Three (*Foundational Definitions*));
+    - Participation measurement family (*voice, access, and contest paths*);
   - **Core chapters:**
     - [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15);
     - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*canonical definitions*);
@@ -94,11 +94,13 @@ Subcore 8-B is the constitutional owner of **system alignment certification eval
     - **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**, and
     - **CS-4.345** (*System lifecycle*);
   - **Forum corpus:**
-    - **CF-15.415** (*Routing operations, transfer, questions for ruling, and representative treatment*) and
-    - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*); **Article XVIII** (*Audit, Transparency, and Independent Verification*) and
+    - **CF-15.415** (*Routing operations, transfer, questions for ruling, and representative treatment*);
+    - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*);
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*);
   - **Auditing and verification:**
-    - [Auditability](z_subcore_definitions/transparency_and_audit.md#defo11-auditability) (*auditing floors — SAC is one especially large audit process under oversight, not the sole auditing home*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)–
-    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
+    - [Auditability](z_subcore_definitions/transparency_and_audit.md#defo11-auditability) (*auditing floors — SAC is one especially large audit process under oversight, not the sole auditing home*);
+    - **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*) through **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
+    - **CJS-3.115 §3** (*Audit process home*).
 
 </details>
 
@@ -152,7 +154,7 @@ This Subcore leaves:
 
 - A certification is not a popularity score, a forever pass, or a way to skip rights review.
 - It is a time-bound, challengeable statement of what is known about the system's alignment right now.
-- Under the **oversight** Tetrad leg, oversight requires auditing; system alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](z_subcore_definitions/transparency_and_audit.md#defo11-auditability)).
+- Under the **oversight** Tetrad leg, oversight requires auditing. System alignment certification is one especially large, high-stakes audit process among others — not the sole home of auditing (**Article XVIII** (*Audit, Transparency, and Independent Verification*), [Auditability](z_subcore_definitions/transparency_and_audit.md#defo11-auditability)).
 
 Certification implements the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
 
@@ -161,7 +163,7 @@ Certification implements the [Two Constitutional Aims](core_00.000_preamble.md#t
   - **[Continuity](core_00.000_preamble.md#continuity)** — certification verifies durable, non-regressive supply that sustains rather than depletes healthy natural systems ([Ecological Integrity](z_subcore_definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity), including [Ecological Recovery Capacity](z_subcore_definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)), and system-class-scaled recertification where shared systems gate or sustain delivery;
 - **The tetrad:**
   - **Participation** — affected sentients and communities can understand, contest, and take part in review paths that matter to them;
-  - **Oversight** — records, evidence, and assumptions are visible and auditable enough for independent checking; certification itself is one especially large audit process under that oversight duty, not the only one;
+  - **Oversight** — records, evidence, and assumptions are visible and auditable enough for independent checking. Certification itself is one especially large audit process under that oversight duty, not the only one.
   - **Accountability** — defects, misclassification, and floor-defeating operation route to remedy, certification conditions, withdrawal, or standing input where the facts support it;
   - **Timeliness** — review and contest windows keep certification from going stale while harm can still be prevented or reversed.
 
@@ -208,7 +210,7 @@ As an oversight mechanism, certification is one especially large audit process u
 Certification depth, record burden, certification interval, stakeholder review, and contest paths must scale with [material stake](core_00.000_preamble.md#material-stake) under [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality):
 
 - Higher-impact, higher-dependency, and higher-risk systems require stronger proof, clearer records, and more practicable participation — including substantive accessibility, stakeholder input, and challenge routes scaled to who relies on the system.
-- Lower system classes and bounded scopes still require honest classification and proportionate assurance; they do not receive a free pass from material obligations where external effects exist.
+- Lower system classes and bounded scopes still require honest classification and proportionate assurance. They do not receive a free pass from material obligations where external effects exist.
 
 The process applies by impact class, as [Subcore 8-A §8.2 Evaluation Depth for Each System Class](subcore_08.010_system_classification.md#82-evaluation-depth-for-each-system-class), read with **CS-8.305** (*System classification machinery*), sets out:
 
@@ -339,8 +341,8 @@ flowchart TB
 
 - Upstream:
   - **Purpose and materiality:**
-    - [§1](#1-purpose-role-and-scope) (*purpose and role*); Integrative Materiality (
-    - [Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality)) (*Materiality*);
+    - [§1](#1-purpose-role-and-scope) (*purpose and role*);
+    - Integrative Materiality ([Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality));
   - **Constitutional aims:**
     - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
     - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
@@ -353,7 +355,9 @@ flowchart TB
       - [System Boundaries](z_subcore_definitions/systems_institutions_charters.md#defc-s99-system-boundaries), and
       - [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) (Chapter Three (*Foundational Definitions*));
   - **Principles:**
-    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18); **Article III-A** (*Survival*) and **Article IV-A** (*Rights-Floor delivery where classification gates access*); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
+    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18);
+    - **Article III-A** (*Survival*) and **Article IV-A** (*Rights-Floor delivery where classification gates access*);
+    - **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*resource allocation and dependency stewardship where certification gates shared-infrastructure reliance*).
 - Downstream:
   - **Status, scaling, and pilots:**
     - [§3.1](#31-certification-recertification-and-defects) (*certification status, recertification, and defects*);
@@ -518,7 +522,7 @@ Participation and proportionality requirements scale the same way:
 
 A **[pilot](z_subcore_definitions/system_certification.md#defc-i32-pilot)** is a [go-live](z_subcore_definitions/system_certification.md#defc-i18-go-live), so it needs its own certification before it starts, under the go-live rule in [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate).
 
-- A system at any system class is expected to run a pilot before full deployment; one that does not records why.
+- A system at any system class is expected to run a pilot before full deployment. One that does not records why.
 - A pilot still needs an honest classification and every evaluation whose trigger applies, and its certified scope, population, and duration are stated on its System Certification Record.
 - It is evaluated on its own System Certification Record, at a depth scaled to its system class and to how substitutable the system is: whether a viable alternative exists for the sentients it would affect or who would rely on it, and at what cost, delay, and loss of function (see [Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency)).
   - The more readily the system can be replaced, and the lower its system class, the lighter the pilot's evaluation may be.
@@ -533,7 +537,8 @@ A **[pilot](z_subcore_definitions/system_certification.md#defc-i32-pilot)** is a
 
 - Upstream:
   - **Principles and aims:**
-    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18); Flourishing measurement family (*Wellbeing, safety, harm, and survival-floor access*); Constitutional Performance measurement family (*Constitutional Efficiency, Avoidable Burden, and Productive Capacity*);
+    - [Chapter Two §18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18);
+    - Flourishing measurement family (*Wellbeing, safety, harm, and survival-floor access*) and Constitutional Performance measurement family (*Constitutional Efficiency, Avoidable Burden, and Productive Capacity*);
     - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad);
     - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
   - **Stake and scope:**
@@ -559,15 +564,16 @@ A **[pilot](z_subcore_definitions/system_certification.md#defc-i32-pilot)** is a
       - [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
     - **Exit and assembly:**
       - [Chapter Two §7.4 Voluntary Discontinuation, Major Self-Modification, and Exit Rights](core_02.000_values_principles.md#74-voluntary-discontinuation-and-exit-rights) (2.000 §7.4);
-      - [Chapter Two §7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (2.000 §7.2); **Article XVIII** (*Audit, Transparency, and Independent Verification*) where audit, transparency, or independent-verification Rights Floors are materially at stake; Continuity measurement family (
+      - [Chapter Two §7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation) (2.000 §7.2);
+      - **Article XVIII** (*Audit, Transparency, and Independent Verification*) where audit, transparency, or independent-verification Rights Floors are materially at stake;
   - **Risk and disclosure:**
-    - [§4.2](#42-systemic-scope-and-risk-factors) — resilience, reversibility, and systemic risk);
+    - Continuity measurement family ([§4.2](#42-systemic-scope-and-risk-factors) — resilience, reversibility, and systemic risk);
     - [Risk Evaluation](z_subcore_definitions/safety_resilience_emergency.md#defc-s66-risk-evaluation);
     - [Risk Disclosure](z_subcore_definitions/transparency_and_audit.md#defo16-risk-disclosure);
-    - [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure); Participation measurement family (
+    - [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - **Privacy, incentives, and boundaries:**
-    - [§5.1](#51-privacy-informational-joint-invocation) — privacy and data stewardship); Accountability measurement family (
-    - [§4.1](#41-governance-incentive-and-contestability-discipline) — incentive alignment and market contestability);
+    - Participation measurement family ([§5.1](#51-privacy-informational-joint-invocation) — privacy and data stewardship);
+    - Accountability measurement family ([§4.1](#41-governance-incentive-and-contestability-discipline) — incentive alignment and market contestability);
     - [System Boundaries](z_subcore_definitions/systems_institutions_charters.md#defc-s99-system-boundaries);
     - [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter).
 - Subsections:
@@ -732,10 +738,10 @@ Chasing short-term results is not acceptable if it can reasonably be expected to
 
 - Upstream:
   - **Evaluation and record:**
-    - [§4](#4-whole-system-certification-evaluation) (*whole-system evaluation factors*);
+    - [§4](#4-whole-system-certification-evaluation) (*whole-system evaluation factors*) and [§3](#3-system-class-evaluation) (*system class evaluation*);
     - [CS-8.320 §4](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) (*Illustrative Whole-System Application by System Class*);
     - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-    - [§3](#3-system-class-evaluation) (*system class evaluation*); Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
+    - Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
   - **Rights articles:**
     - [Article VII: Self-Ownership](core_04.010_rights_part_b.md#article-vii-self-ownership);
     - [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification);
@@ -822,7 +828,8 @@ Each justified hold-back must be accompanied by the strongest public substitute 
 Certification must hold data handling to the following privacy discipline:
 
 - **Personal data types:**
-  - *Types H, I, K, N, S, and Y.* For **Type H**, **Type I**, **Type K** where it concerns a sentient, **Type N**, **Type S**, and **Type Y** data, certification must verify that handling satisfies the [Subcore 4-A — privacy homes](subcore_04.010_data_types.md#74-privacy-link) each type names in **Subcore 4-A** (*Data Types*). That verification includes [Necessity](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity), [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), minimization, and consent or other adequate authority.
+  - *Types H, I, K, N, S, and Y.* For **Type H**, **Type I**, **Type K** where it concerns a sentient, **Type N**, **Type S**, and **Type Y** data, certification must verify that handling satisfies the [Subcore 4-A — privacy homes](subcore_04.010_data_types.md#74-privacy-link) each type names in **Subcore 4-A** (*Data Types*).
+    - That verification includes [Necessity](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity), [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), minimization, and consent or other adequate authority.
   - *Joint invocation.* Where more than one privacy locus is implicated, [§5.1 Privacy (Informational) Joint Invocation](#51-privacy-informational-joint-invocation) also applies.
   - *Labels are not enough.* A correct type label does not by itself show privacy compliance.
 - **Works and grants:**
@@ -830,7 +837,7 @@ Certification must hold data handling to the following privacy discipline:
     - withdrawal of a public release under [Subcore 4-E §4 Type W: Works, Published](subcore_04.050_data_types_creative_works_and_grants.md#4-type-w-works-published);
     - the limits of each recorded grant under [Subcore 4-E §8 Commercial Grants](subcore_04.050_data_types_creative_works_and_grants.md#8-commercial-grants); and
     - the creator's reserved rights under [Subcore 4-E §8.3 Reserved Rights](subcore_04.050_data_types_creative_works_and_grants.md#83-reserved-rights).
-  - *No implied consent.* A grant covers only the uses it names, within the grant's scope, term, territory, and medium; anything it does not name stays with the creator:
+  - *No implied consent.* A grant covers only the uses it names, within the grant's scope, term, territory, and medium. Anything it does not name stays with the creator:
     - Certification must not treat a default setting, bundled terms, silence, or a broader grant as consent to a use the grant does not name.
     - For example, a general license to publish or sell a work is not consent to use it as training data, which needs the creator's own specific consent (see [Subcore 4-E §8.3 Reserved Rights](subcore_04.050_data_types_creative_works_and_grants.md#83-reserved-rights)).
 
@@ -977,7 +984,7 @@ These findings are cited here and not made again:
 
 Reuse of current independent audits, first-certification testing, lighter evidence for lower system classes, and defects follow these rules:
 
-- **Other audits are used, not repeated:** a current audit or verification by an independent body counts as evidence for the duty it covers. Certification does not rest on one that is out of date or that the operator made of itself.
+- **Other audits are used, not repeated:** a current audit or verification by an independent institution counts as evidence for the duty it covers. Certification does not rest on one that is out of date or that the operator made of itself.
 - **First certification:** a system not yet in operation shows each duty by testing, and by a monitoring plan that starts when it goes live. The next recertification tests the duty in operation.
 - **Class L and Class P:** a Class L system gives simpler evidence, in proportion to its limited effects. A Class P system is evaluated only where it seeks certification, and only on the duties [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) gives it.
 - **Defects:** each of these is a certification defect, with the consequences in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes):
@@ -1095,7 +1102,10 @@ A system's own disagreement with its operator, raised through available channels
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [§1](#1-purpose-role-and-scope) (*purpose and role*); [§3.2](#32-how-system-class-scales-every-evaluation) (*system class scaling*); Chapter Four Rights Floors — **Article I-B** (*Ecological Footprint and Transparency*), **Article II** (*Material Stewardship and Durable-Use Integrity*), **Article III-A** (*Survival*), **Article IV** (*Right to Sentient-Centered Education*), **Article IV-A** (*Equal Educational Access*), **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*), **Article VI-C** (*Nondiscrimination*), **Article VI-D** (*Accessibility*), **Article XVII** (*Right to Reliable and Trustworthy Systems*), and **Article XVII-A** (*Reliability and Trustworthiness Baseline*).
+- Upstream:
+  - *This file:* [§1](#1-purpose-role-and-scope) (*purpose and role*) and [§3.2](#32-how-system-class-scales-every-evaluation) (*system class scaling*);
+  - *Chapter Four Rights Floors (ecological, material, survival, and education):* **Article I-B** (*Ecological Footprint and Transparency*), **Article II** (*Material Stewardship and Durable-Use Integrity*), **Article III-A** (*Survival*), **Article IV** (*Right to Sentient-Centered Education*), and **Article IV-A** (*Equal Educational Access*);
+  - *Chapter Four Rights Floors (resources, fairness, and trustworthiness):* **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*), **Article VI-C** (*Nondiscrimination*), **Article VI-D** (*Accessibility*), **Article XVII** (*Right to Reliable and Trustworthy Systems*), and **Article XVII-A** (*Reliability and Trustworthiness Baseline*).
 - Downstream:
   - [Subcore 8-F §3.1](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*record contents*);
   - [Subcore 8-D §3.1](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) (S8-D §3.1) (*forum component roles*);
@@ -1172,8 +1182,9 @@ Each domain evaluation:
 - **Sources:**
   - Upstream:
     - **Record and measurement:**
-      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-      - [§3](#3-system-class-evaluation) (*system class evaluation*); Continuity measurement family (*Ecological Footprint as constitutional measurement*); **Article I-B** (*Ecological Footprint and Transparency*);
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*) and [§3](#3-system-class-evaluation) (*system class evaluation*);
+      - Continuity measurement family (*Ecological Footprint as constitutional measurement*);
+      - **Article I-B** (*Ecological Footprint and Transparency*);
     - **Defined terms:**
       - **Footprint and impact:**
         - [Ecological Footprint](z_subcore_definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint),
@@ -1236,9 +1247,12 @@ The principles in [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-
 
 A system's class decides how deeply its environmental harm must be traced and how much comparison is required. It is never a way to avoid looking at significant harm: [Chapter Two §9.1.1 Preserve, Expand, and What Does Not Count](core_02.010_values_principles_continuity_aim.md#911-preserve-expand-and-what-does-not-count) gives no credit for gains that move harm onto others or the planet.
 
-- A system must not be moved down to a lower system class while its water extraction, pollution discharge, energy use, or similar burdens are still only partly counted — especially where those burdens affect delivery of something sentients need to survive, such as safe water. Counting only part of the burden is the selective reporting that [Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) rules out.
-- If a system grows (more load, or more of the hosting concentrated in one place) and its environmental harm rises significantly, the review must grow with it, and the growth is a reassessment trigger under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation). That can mean going all the way up to **Class A** depth when the system's survival-essential delivery and the burdens of its sources are both involved.
-- If a system becomes a choke point that sentients depend on for survival-essential coordination, it cannot get by with a token footprint file just because its operator calls it "non-critical." That is the dependency that [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) looks for, and [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation) sets the step-up.
+- A system must not be moved down to a lower system class while its water extraction, pollution discharge, energy use, or similar burdens are still only partly counted — especially where those burdens affect delivery of something sentients need to survive, such as safe water.
+  - Counting only part of the burden is the selective reporting that [Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) rules out.
+- If a system grows (more load, or more of the hosting concentrated in one place) and its environmental harm rises significantly, the review must grow with it, and the growth is a reassessment trigger under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation).
+  - That can mean going all the way up to **Class A** depth when the system's survival-essential delivery and the burdens of its sources are both involved.
+- If a system becomes a choke point that sentients depend on for survival-essential coordination, it cannot get by with a token footprint file just because its operator calls it "non-critical."
+  - That is the dependency that [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) looks for, and [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation) sets the step-up.
 
 <a id="614-defects-and-misalignment"></a>
 ##### 6.1.4 Defects and Misalignment
@@ -1255,8 +1269,9 @@ The principles and defects in [§6](#6-rights-floor-and-domain-evaluations) (*Ri
 - **Sources:**
   - Upstream:
     - **Record and measurement:**
-      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-      - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Educational Agency as constitutional measurement*); **Article IV** (*Right to Sentient-Centered Education*);
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*) and [§3](#3-system-class-evaluation) (*system class evaluation*);
+      - Participation measurement family (*Educational Agency as constitutional measurement*);
+      - **Article IV** (*Right to Sentient-Centered Education*);
     - **Defined terms:**
       - **Agency and lock-in:**
         - [Educational Agency](z_subcore_definitions/agency_consent_expression.md#defp41-educational-agency),
@@ -1281,7 +1296,11 @@ The principles and defects in [§6](#6-rights-floor-and-domain-evaluations) (*Ri
     - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
     - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
     - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*assessment-opacity misalignment, credential gatekeeping, and imposed-obsolescence misalignment*).
-  - Read with: **Article IV-A** (*Equal Educational Access*) where equal access or educational accessibility is implicated — equal access and educational accessibility remain owned there; **Article VI-C** (*Nondiscrimination*) and [§6.4](#64-nondiscrimination-evaluation) where ranking or placement patterns implicate protected-characteristic burdening; **Article X-A** (*Agency and Freedom from Manipulation*) where coercive or manipulative learning design is materially implicated; [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15) (*distributed understanding and capability-building read-with*).
+  - Read with:
+    - **Article IV-A** (*Equal Educational Access*) where equal access or educational accessibility is implicated — equal access and educational accessibility remain owned there;
+    - **Article VI-C** (*Nondiscrimination*) and [§6.4](#64-nondiscrimination-evaluation) where ranking or placement patterns implicate protected-characteristic burdening;
+    - **Article X-A** (*Agency and Freedom from Manipulation*) where coercive or manipulative learning design is materially implicated;
+    - [Chapter Two §15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15) (*distributed understanding and capability-building read-with*).
   - Subsections:
     - [§6.2.1](#621-evaluation-requirement) (*evaluation requirement*);
     - [§6.2.2](#622-system-class-scaling-and-escalation) (*system class scaling and escalation*);
@@ -1337,7 +1356,8 @@ How deep the review goes depends on the system's class. Whenever the materiality
   - A general training policy is not enough.
   - Retraining is part of the access and opportunity that [Chapter Two §3.1.1 Access and Opportunity](core_02.000_values_principles.md#311-access-and-opportunity) protects, and the challenge route is what [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) keeps open.
 - If the system's privileges, placement, or continuing-education rules decide who can work in roles where mistakes could cause significant harm to others (clinical roles, for example), the System Certification Record must show how its assessments can be inspected and how sentients can retrain. The more critical the work, the more detail is needed.
-- If the system's training-slot, recommendation, or credential-routing logic significantly ranks or shuts out participants, the System Certification Record must show how that logic works and how sentients can challenge it. A short general description of the education offered is not enough. Ranking by logic that no one can see or contest is the unexplained rule that [Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness) rules out.
+- If the system's training-slot, recommendation, or credential-routing logic significantly ranks or shuts out participants, the System Certification Record must show how that logic works and how sentients can challenge it.
+  - A short general description of the education offered is not enough. Ranking by logic that no one can see or contest is the unexplained rule that [Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness) rules out.
 - If the system becomes something sentients must go through to do the work or get licensed, certification must review it more closely and reconsider its system class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation):
   - That includes moving it up toward **Class A** when credentials for survival-essential staffing are gated.
   - A credential that sentients cannot do without is the lock-in that [Chapter Two §11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) and [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) address.
@@ -1362,8 +1382,9 @@ Documented problems that count under [Chapter Two §6 Trust and Trustworthiness]
 - **Sources:**
   - Upstream:
     - **Record and measurement:**
-      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-      - [§3](#3-system-class-evaluation) (*system class evaluation*); Continuity measurement family (*Proportionate Cross-System Support as constitutional measurement*); **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainability*);
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*) and [§3](#3-system-class-evaluation) (*system class evaluation*);
+      - Continuity measurement family (*Proportionate Cross-System Support as constitutional measurement*);
+      - **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainability*);
     - **Defined terms:**
       - **Extraction and support:**
         - [Cross-System Extraction](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s31-cross-system-extraction),
@@ -1516,8 +1537,10 @@ A map or record that fails any of these tests cannot support a finding that the 
 
 A system's class decides how deep the review goes and how closely adequacy is judged. It never makes a shared extraction too small to count, and extraction split across entities, records, or periods is judged as one under [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle). Whenever the materiality trigger is met:
 
-- A system drawing on a shared foundation that sentients need to survive — such as a shared watershed or the backbone of a regional power grid — must put the strongest dependency-map and return-flow proof on the System Certification Record. These are the shared systems whose lasting capacity [Chapter Two §9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) protects, and **Article III-A** (*Survival*) is why the proof is strongest here.
-- A system relying on shared authentication, health-IT, or similar infrastructure must document what it takes and whether its support is adequate, at a depth that matches how critical its operations are. Vague slogans about "interoperability" do not count: the reliance must be visible in the maps and records, as [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) requires.
+- A system drawing on a shared foundation that sentients need to survive — such as a shared watershed or the backbone of a regional power grid — must put the strongest dependency-map and return-flow proof on the System Certification Record.
+  - These are the shared systems whose lasting capacity [Chapter Two §9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) protects, and **Article III-A** (*Survival*) is why the proof is strongest here.
+- A system relying on shared authentication, health-IT, or similar infrastructure must document what it takes and whether its support is adequate, at a depth that matches how critical its operations are.
+  - Vague slogans about "interoperability" do not count: the reliance must be visible in the maps and records, as [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) requires.
 - A system must not dodge cross-system review while quietly becoming the payments, identity, or staffing choke point for institutions that cannot realistically switch.
   - **Who cannot switch:** judged by the replaceability factors in [§6.3.3 Evaluation Requirement](#633-evaluation-requirement).
   - **Why it matters:** this is the kind of concentration that [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) describes:
@@ -1552,8 +1575,9 @@ Documented gaps in support count under [Chapter Two §6 Trust and Trustworthines
 - **Sources:**
   - Upstream:
     - **Record and measurement:**
-      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-      - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Substantive Fairness and Protected Characteristic Proxying and Unequal Impact as constitutional measurement*); **Article VI-C** (*Nondiscrimination*);
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*) and [§3](#3-system-class-evaluation) (*system class evaluation*);
+      - Participation measurement family (*Substantive Fairness and Protected Characteristic Proxying and Unequal Impact as constitutional measurement*);
+      - **Article VI-C** (*Nondiscrimination*);
     - **Defined terms:**
       - **Fairness and protected traits:**
         - [Substantive Fairness](z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness),
@@ -1647,8 +1671,9 @@ Documented proxy discrimination or substantive unfairness counts under [Chapter 
 - **Sources:**
   - Upstream:
     - **Record and measurement:**
-      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-      - [§3](#3-system-class-evaluation) (*system class evaluation*); Participation measurement family (*Accessibility as constitutional measurement*); **Article VI-D** (*Accessibility*);
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*) and [§3](#3-system-class-evaluation) (*system class evaluation*);
+      - Participation measurement family (*Accessibility as constitutional measurement*);
+      - **Article VI-D** (*Accessibility*);
     - **Defined terms:**
       - **Access and stakes:**
         - [Accessibility](z_subcore_definitions/community_and_fairness.md#defp-i1-accessibility),
@@ -1673,7 +1698,11 @@ Documented proxy discrimination or substantive unfairness counts under [Chapter 
     - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
     - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
     - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*accessibility misalignment and paper-only accommodation*).
-  - Read with: **Article IV-A** (*Equal Educational Access*) where educational accessibility is implicated — education-specific accessibility remains owned there; **Article III-A** (*Survival*) where billing, collection, or cutoff steps can end access to survival essentials — the meaningful-notice requirement behind the non-response safeguards in [§6.5.3](#653-system-class-scaling-and-escalation); **Article VI-C** (*Nondiscrimination*) (adjudication and operations) and **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) where certification gates forum, administrative, stakeholder, or enforcement participation; [§6.5](#65-accessibility-evaluation) (*cross-cutting accessibility evaluation-factor hook*).
+  - Read with:
+    - **Article III-A** (*Survival*) where billing, collection, or cutoff steps can end access to survival essentials — the meaningful-notice requirement behind the non-response safeguards in [§6.5.3](#653-system-class-scaling-and-escalation);
+    - **Article IV-A** (*Equal Educational Access*) where educational accessibility is implicated — education-specific accessibility remains owned there;
+    - **Article VI-C** (*Nondiscrimination*) (adjudication and operations) and **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) where certification gates forum, administrative, stakeholder, or enforcement participation;
+    - [§6.5](#65-accessibility-evaluation) (*cross-cutting accessibility evaluation-factor hook*).
   - Subsections:
     - **Subsections:**
       - [§6.5.1](#651-evaluation-requirement) (*evaluation requirement*);
@@ -1736,8 +1765,12 @@ Certification must also apply [Protected Characteristics](z_subcore_definitions/
 
 Evaluation must test real participation, not paper compliance, for every sentient form and ability profile in scope under [Accessibility](z_subcore_definitions/community_and_fairness.md#defp-i1-accessibility):
 
-- **Profiles that count:** sensory, cognitive, mobility, and communication profiles; profiles about how a sentient connects through its substrate (**substrate-interface**) or through computing (**compute-interface**); and comparable profiles.
-- **How needs change over time:** profiles may be **constant** (they stay the same), **episodic** (they come and go), or **developmental** (they change as the sentient develops). All three are covered the same way, and each is judged by what the sentient can do now, not by what they could do before or by a label, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
+- **Profiles that count:**
+  - sensory, cognitive, mobility, and communication profiles;
+  - profiles about how a sentient connects through its substrate (**substrate-interface**) or through computing (**compute-interface**); and
+  - comparable profiles.
+- **How needs change over time:** profiles may be **constant** (they stay the same), **episodic** (they come and go), or **developmental** (they change as the sentient develops).
+  - All three are covered the same way, and each is judged by what the sentient can do now, not by what they could do before or by a label, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help).
 - **What does not satisfy this section:**
   - a **general access** claim, where access looks broad overall but leaves a specific group of affected sentients without real access; and
   - **selective-materiality scaling**, where the system is argued to be only partly material in order to shrink the accommodations it must provide, so that sentients fall below the participation that **Article VI-D** (*Accessibility*) protects.
@@ -1750,7 +1783,8 @@ System class changes how deep the evaluation goes. It never permits treating pap
 - If a system's billing or outage pathways could cut sentients off from survival essentials, the System Certification Record must show the strongest proof that sentients can really take part:
   - A generic accessibility statement is not enough.
   - A barrier that shuts sentients out needs a justification under [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and billing and outage notices must be written so sentients can read and act on them under [Chapter Two §5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty).
-- If a system's billing, collection, or cutoff process could cut sentients off from survival essentials when they stop paying or stop answering, the System Certification Record must show how it protects sentients who cannot respond, whatever the reason (including a cognitive or mental health state such as severe depression), without needing to know why a sentient is silent:
+- If a system's billing, collection, or cutoff process could cut sentients off from survival essentials when they stop paying or stop answering, the System Certification Record must show how it protects sentients who cannot respond:
+  - **Scope of non-response:** this applies whatever the reason (including a cognitive or mental health state such as severe depression), without needing to know why a sentient is silent.
   - **Governing basis:** this applies [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) to billing, collection, and cutoff. Silence is not consent or a choice to give up the service, and a notice a sentient cannot act on is not the meaningful notice that [**Article III-A** (*Survival*)](core_04.000_rights_part_a.md#article-iii-a-survival) requires before an essential relationship is ended.
   - **Before a cutoff (what the System Certification Record must show):**
     - more than one way to reach the sentient, with follow-up that does not depend on a channel that has already gone unanswered;
@@ -1786,8 +1820,9 @@ Documented participation barriers count under [Chapter Two §6 Trust and Trustwo
 - **Sources:**
   - Upstream:
     - **Record and measurement:**
-      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*);
-      - [§3](#3-system-class-evaluation) (*system class evaluation*); Oversight measurement family (*Truth and epistemic integrity; Trustworthiness and Trust Degradation and Misleading Reliance as constitutional measurement*); **Article XVII** (*Right to Reliable and Trustworthy Systems*);
+      - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*record contents*) and [§3](#3-system-class-evaluation) (*system class evaluation*);
+      - Oversight measurement family (*Truth and epistemic integrity, and Trustworthiness and Trust Degradation and Misleading Reliance as constitutional measurement*);
+      - **Article XVII** (*Right to Reliable and Trustworthy Systems*);
     - **Defined terms:**
       - **Trust:**
         - [Trustworthiness](z_subcore_definitions/stewardship_and_trust.md#defc43-trustworthiness),
@@ -1817,8 +1852,18 @@ Documented participation barriers count under [Chapter Two §6 Trust and Trustwo
     - [Subcore 8-F §3.2](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) (S8-F §3.2) (*record integrity*);
     - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) (S8-F §6.3) (*verified-input gate*);
     - [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4) (*false-trust misalignment, perverse-incentive misalignment, and recovery-integrity misalignment*).
-  - Read with: **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*) and **Article XVIII** (*Audit, Transparency, and Independent Verification*) — challenge and audit rights remain owned there; **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) where high-autonomy systems materially mediate governance or verification pathways; **Article III-A** (*Survival*) where continued system reliance would affect survival-essential access; **Article III-F** (*Safe Products and Health Information*) where the system supplies, lists, recommends, or advises on products or services that can affect body, health, or safety; **Article VI-D** (*Accessibility*) where health and safety information must be usable by every sentient who relies on it; [Chapter Two §6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) (2.000 §6) and [Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) (2.000 §5).
-  - Operating terms: [CJS-3.120 §10](z_corpus_joint_structure/cjs_03.120_participation_operations.md#product-and-service-health-and-safety-information) (*Participation: Disclosure Sufficiency and Observability Terms*) for product and service health and safety information and for ratings, rankings, and paid promotion; [CJS-3.125 §15](z_corpus_joint_structure/cjs_03.125_accountability_operations.md#harm-reports-and-corrective-notices) (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) for harm reports and corrective notices.
+  - Read with:
+    - *Reliability, redress, audit, and high-autonomy:*
+      - **Article XVII-A** (*Reliability and Trustworthiness Baseline*), **Article XVII-B** (*Right to Redress and Remedy*), and **Article XVIII** (*Audit, Transparency, and Independent Verification*) — challenge and audit rights remain owned there;
+      - **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) where high-autonomy systems materially mediate governance or verification pathways;
+    - *Survival, product safety, and accessibility:*
+      - **Article III-A** (*Survival*) where continued system reliance would affect survival-essential access;
+      - **Article III-F** (*Safe Products and Health Information*) where the system supplies, lists, recommends, or advises on products or services that can affect body, health, or safety;
+      - **Article VI-D** (*Accessibility*) where health and safety information must be usable by every sentient who relies on it;
+    - *Principles:* [Chapter Two §6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) (2.000 §6) and [Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) (2.000 §5).
+  - Operating terms:
+    - [CJS-3.120 §10](z_corpus_joint_structure/cjs_03.120_participation_operations.md#product-and-service-health-and-safety-information) (*Participation: Disclosure Sufficiency and Observability Terms*) for product and service health and safety information and for ratings, rankings, and paid promotion;
+    - [CJS-3.125 §15](z_corpus_joint_structure/cjs_03.125_accountability_operations.md#harm-reports-and-corrective-notices) (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) for harm reports and corrective notices.
   - Subsections:
     - [§6.6.1](#661-evaluation-requirement) (*evaluation requirement*);
     - [§6.6.2](#662-system-class-scaling-and-escalation) (*system class scaling and escalation*);
@@ -1892,15 +1937,18 @@ Evaluation must reflect functional effect across time, scale, and dependency, no
 
 How deep the review goes depends on the system's class. Wherever the materiality trigger is met:
 
-- If a system's readings, alerts, or recovery claims could mislead households or operators about survival essentials (things sentients need to live), the System Certification Record must show strong evidence, not just a claim that the system is reliable, because dependence must be earned by how the system actually behaves ([Chapter Two §6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)). The evidence must show that:
-  - sentients can trust the system;
-  - sentients won't be falsely reassured;
-  - survival-critical alerts and advisories reach sentients who do not acknowledge them, with follow-up when they go unanswered, as [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) requires; and
-  - the system recovers from failures honestly, as [Chapter Two §10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) requires.
+- If a system's readings, alerts, or recovery claims could mislead households or operators about survival essentials (things sentients need to live), the System Certification Record must show strong evidence, not just a claim that the system is reliable.
+  - Dependence must be earned by how the system actually behaves ([Chapter Two §6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity)), and the evidence must show that:
+    - sentients can trust the system;
+    - sentients won't be falsely reassured;
+    - survival-critical alerts and advisories reach sentients who do not acknowledge them, with follow-up when they go unanswered, as [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) requires; and
+    - the system recovers from failures honestly, as [Chapter Two §10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) requires.
 - If a system's claims about uptime, matching, or emergency overrides ("break-glass" access) control whether sentients can get clinical care or emergency services (a risk that [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) covers), the System Certification Record must show the following, in detail that matches how critical the system is:
   - how sentients can challenge those claims; and
   - whether sentients could be misled into relying on them.
-- When coordination becomes essential to survival, certification must escalate its review and reconsider the system's class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation). That can mean moving the system up toward **Class A** when misleading reliance could cut off coordination sentients need to survive. Reliance that sentients cannot realistically do without is the dependency that [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) names.
+- When coordination becomes essential to survival, certification must escalate its review and reconsider the system's class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation).
+  - That can mean moving the system up toward **Class A** when misleading reliance could cut off coordination sentients need to survive.
+  - Reliance that sentients cannot realistically do without is the dependency that [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) names.
 
 <a id="663-defects-and-misalignment"></a>
 ##### 6.6.3 Defects and Misalignment
@@ -1922,10 +1970,9 @@ Documented false trust, perverse incentives, inaccessible challenge paths, and r
 
 - **Sources:**
   - Upstream:
-    - [§3](#3-system-class-evaluation) (*system class evaluation*); **Article II** (*Material Stewardship and Durable-Use Integrity*), **Articles II-A** to **II-F**;
-    - [Ecological Footprint](z_subcore_definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint),
-    - [Intergenerational Responsibility](z_subcore_definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), and
-    - [Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) (Chapter Three (*Foundational Definitions*)).
+    - [§3](#3-system-class-evaluation) (*system class evaluation*);
+    - **Article II** (*Material Stewardship and Durable-Use Integrity*) and **Articles II-A** to **II-F**;
+    - [Ecological Footprint](z_subcore_definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint), [Intergenerational Responsibility](z_subcore_definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), and [Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) (Chapter Three (*Foundational Definitions*)).
   - Upstream: Principles: Chapter Two (*Values and Principles*)
     - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
     - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth).
@@ -1995,7 +2042,8 @@ Reviewers must go by what the products and services actually do and by documente
 
 A system's class decides how deep the review goes. It never makes a durable-use duty too small to count, and duties split across products, entities, or support periods are judged as one under [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle). Wherever the materiality trigger is met:
 
-- Where the products supply, monitor, or control survival essentials or Safe Conditions, such as heating, water treatment, medical devices, or the equipment of a livelihood, the System Certification Record must carry the strongest evidence that they can be repaired and will keep working or hand off cleanly if the operator stops, because **Article III-A** (*Survival*) is at stake.
+- Where the products supply, monitor, or control survival essentials or Safe Conditions (such as heating, water treatment, medical devices, or the equipment of a livelihood), the System Certification Record must carry the strongest evidence that they can be repaired and will keep working or hand off cleanly if the operator stops.
+  - **Article III-A** (*Survival*) is at stake.
 - Where many sentients or systems rely on one operator's services to keep their products working, certification must examine continuity plans and shutdown paths at a depth that matches that dependency, and reconsider the system's class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation) where the dependency is hard to replace.
 
 <a id="674-defects-and-misalignment"></a>

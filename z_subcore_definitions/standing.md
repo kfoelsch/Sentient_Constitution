@@ -29,7 +29,7 @@ This file is the constitutional owner of definitions on **standing** under [Chap
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Accountability** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Chapter Two (*Values and Principles*) basis: §17.1, §17.3, §17.4, §19.1, §14 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Auditability](transparency_and_audit.md#defo11-auditability),
@@ -306,7 +306,7 @@ See **Anti-Segmentation Principle**.
   - Principles:
     - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (materiality / verification in standing inputs)
     - [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4) (standing metrics vs demonstrable facts).
-- Canonical owner: [Subcore 10-D — §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*shared five-times LEQU bands for separately recorded Contribution and Violation axes*); read with [Subcore 10-B — section 3](../subcore_10.020_standing_assessment.md#3-the-three-questions) (S10-B) (*three-question frame*) and [Subcore 10-B — §6.1 — Verified-Input Gate](../subcore_10.020_standing_assessment.md#61-minimum-record-contents) (S10-B §6.1).
+- Canonical owner: [Subcore 10-D — §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*shared five-times LEQU bands for separately recorded Contribution and Violation axes*). Read with [Subcore 10-B — section 3](../subcore_10.020_standing_assessment.md#3-the-three-questions) (S10-B) (*three-question frame*) and [Subcore 10-B — §6.1 — Verified-Input Gate](../subcore_10.020_standing_assessment.md#61-minimum-record-contents) (S10-B §6.1).
 - Read with: the
   - [Standing State, Contribution, and Violation cluster](standing.md#defa3-standing-state-contribution-and-violation),
   - [Participant Standing](standing.md#defa38-participant-standing) (*distinct — **Article XXVIII** (*Standing and Participation Status*) participation status versus Axis I typing*);
@@ -330,7 +330,7 @@ See **Anti-Segmentation Principle**.
     - **Covers:**
       - **Axis I** measures **positive-only** constitutional outcomes: meeting the **baseline** and making **demonstrable** improvements beyond it under the applicable functional system conditions.
       - Those outcomes may affect **standing effect** only when they rest on auditable, contestable, demonstrable verified contribution records that satisfy Subcores **3-A to 3-C** and Subcore 10-B §6.1 (*Minimum Record Contents*).
-      - Chapter Three (*Foundational Definitions*) pointer; canonical mechanics live in:
+      - Chapter Three (*Foundational Definitions*) pointer — canonical mechanics live in:
         - [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md) (read with [**sections 3–4**](../subcore_10.020_standing_assessment.md#3-the-three-questions));
         - [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
         - [Subcore 10-F Standing Integration — Question 3, What Follows?](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for contribution-linked effects.
@@ -466,7 +466,8 @@ See **Anti-Segmentation Principle**.
           - **Contact:** influence contact under [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
           - **Access:** private channels, briefings, advisory or liaison seats, insider information, introductions, and brokered meetings.
         - *Benefits, manufactured support, and pressure:*
-          - **Benefit exchange:** offering, promising, giving, soliciting, accepting, or routing anything of value tied to a matter, as [Subcore 14-A §5.1 Bribery and Improper Benefit Exchange](../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) describes it. That covers a quid pro quo and non-financial value such as gifts, hospitality, travel, favors, jobs and prospective roles, contracts, endorsements, information, threat-relief, and favorable treatment, whether given directly, through an intermediary, affiliate, or shell, or deferred until after the decision.
+          - **Benefit exchange:** offering, promising, giving, soliciting, accepting, or routing anything of value tied to a matter, as [Subcore 14-A §5.1 Bribery and Improper Benefit Exchange](../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) describes it.
+            - That covers a quid pro quo and non-financial value such as gifts, hospitality, travel, favors, jobs and prospective roles, contracts, endorsements, information, threat-relief, and favorable treatment, whether given directly, through an intermediary, affiliate, or shell, or deferred until after the decision.
           - **Manufactured support:** fabricated voices, front groups, bulk campaigns passed off as support, undisclosed sponsorship of seemingly independent experts or research, and steering a system on the deciding side.
           - **Pressure:** threats and retaliation.
       - Contact and access are those of an [Interested Party](governance_architecture.md#defa-s46-interested-party). Benefit exchange, manufactured support, and pressure reach any sentient who takes part in them, including anyone who receives or routes the benefit.
@@ -515,13 +516,16 @@ See **Anti-Segmentation Principle**.
     - **Covers:** The special lock attached to a verified, unresolved or materially unremedied finding of wrongdoing carried out through an institution or enterprise. Its gated pathway, look-through scope, protected interests, corrective conditions, independent review route, and gate effect are those stated in Chapter Seventeen §4.5 Special locks.
     - **Rule:** Apply the special lock to the specified institutional authority pathway after a verified, unresolved or materially unremedied finding.
     - **Not a defense:** The lock does not generally prohibit forming or operating an institution.
-  - **Out of scope:** A restriction on forming or operating an institution as such (other than forming a successor, see [Chapter Twelve §4.1.7 Successors](../core_12.000_violation_consequences.md#417-successors)), on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums. An Interim Hold on specific verified facts is not this lock and creates no standing effect.
+  - **Out of scope:** A restriction on forming or operating an institution as such (other than forming a successor, see [Chapter Twelve §4.1.7 Successors](../core_12.000_violation_consequences.md#417-successors)), on unrelated authority pathways, or on wages, participation, protected reporting, survival access, or the Rights-Floor minimums.
+    - An Interim Hold on specific verified facts is not this lock and creates no standing effect.
 - **How to measure and assess**
   - **Primary measure:** The Violation Axis and Accountability and Timeliness measurement families, based on verified violation findings.
 
     **Primary assessment:** Apply the attachment and evidence requirements for special locks. Name the verified institution or enterprise used, the subject's role, the authority pathway, the risk of recurrence, the corrective conditions, and the independent review route. Assess restoration only under Chapter Seventeen §4.5 Special locks.
 - **What must hold**
-  - **Primary failure:** It is non-compliant to attach the lock without a verified violation finding, extend it beyond the named authority pathway, use it as a gate on forming or operating an institution (other than forming a successor), or lift or narrow it without the independent restoration finding and reasons Chapter Fifteen (*Standards, Routing, and Forum Cases*) requires.
+  - **Primary failure:** It is non-compliant to:
+    - attach the lock without a verified violation finding, extend it beyond the named authority pathway, or use it as a gate on forming or operating an institution (other than forming a successor); or
+    - lift or narrow it without the independent restoration finding and reasons Chapter Fifteen (*Standards, Routing, and Forum Cases*) requires.
 
 ---
 
@@ -580,7 +584,7 @@ See **Anti-Segmentation Principle**.
           - **stakeholder-participation** (*stake-weighted vote and binding stakeholder choice within an already-authorized domain — not erasure of stakeholder status*); and
           - comparable gated pathways recorded under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
       - Boundaries and pointers:
-        - It is not [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), which every sentient has; reputation or social esteem; or proof of material impact for [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder) identification.
+        - It is not [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) (which every sentient has), reputation or social esteem, or proof of material impact for [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder) identification.
         - Chapter Three (*Foundational Definitions*) pointer for **Article XXVIII** (*Standing and Participation Status*) participation status.
         - Axis mechanics: [Contribution Nature](standing.md#defa34-contribution-nature) and [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
     - **Rule:** Recognize participation or role eligibility from valid Standing Records, standing effects, or applicable competency criteria.
@@ -641,8 +645,9 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:**
-      - A unified incident that, taken as a whole, causes or imminently threatens catastrophic constitutional harm of the kind Subcore 10-D scores as **Grave Constitutional Impact** or **Catastrophic Constitutional Impact**. Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) may attach the matching anti-constitutional-misconduct designation; it does not assign the numeric slot.
-      - This includes loss or suspension of operative constitutional authority; material, population-scale loss of contestability or Rights-Floor continuity; or comparable harm relevant to survival or system continuity.
+      - A unified incident that, taken as a whole, causes or imminently threatens catastrophic constitutional harm of the kind Subcore 10-D scores as **Grave Constitutional Impact** or **Catastrophic Constitutional Impact**.
+        - Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) may attach the matching anti-constitutional-misconduct designation, and does not assign the numeric slot.
+      - This includes loss or suspension of operative constitutional authority, material population-scale loss of contestability or Rights-Floor continuity, or comparable harm relevant to survival or system continuity.
     - **Rule:** Assess the unified incident as a whole against the Grave or Catastrophic Constitutional Impact criteria. Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) may assign the matching anti-constitutional-misconduct designation without moving the numeric slot.
     - **Not a defense:** Unrelated serious events do not establish one connected catastrophic incident.
   - **Out of scope:**
@@ -678,7 +683,7 @@ See **Anti-Segmentation Principle**.
     - [Chapter Two §12.1.5 Rights-Collision Decision Test](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5)
     - [20. Integrated Application](../core_02.050_governance_incentive_application.md#20-integrated-application) (standing effects read through integrated interpretive framework).
 - Canonical owner:
-  - [Subcore 10-F §3 Records Do Not Change](../subcore_10.060_standing_integration.md#3-chapter-ten-records-do-not-change) (S10-F §3) through Chapter Eighteen (*Enforcement*) (*immutable inputs, integration, descriptors, consequences, final standing effect, restoration, enforcement, and non-substitution*); read with
+  - [Subcore 10-F §3 Records Do Not Change](../subcore_10.060_standing_integration.md#3-chapter-ten-records-do-not-change) (S10-F §3) through Chapter Eighteen (*Enforcement*) (*immutable inputs, integration, descriptors, consequences, final standing effect, restoration, enforcement, and non-substitution*). Read with:
   - [Subcore 10-B — §4 Standing Records](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4),
   - [Subcore 10-B §4 Standing Records as the unit of application](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4),
   - [Subcore 10-B §6 Standing Record operational requirements](../subcore_10.020_standing_assessment.md#6-verification-and-record-requirements) (S10-B §6), and
@@ -703,7 +708,7 @@ See **Anti-Segmentation Principle**.
         - Gated-pathway outcomes under Chapter Eighteen **§2** (*Final Standing Effect*) include open, open with safeguards, limited, blocked, restoration-only, and no effect — stated separately for each gated pathway.
         - It is a decision consequence, not a dignity rank, Rights-Floor measure, merged merit score, universal reputation label, or part of the Standing Record itself.
       - *Canonical mechanics, axis separation, and restriction floors:*
-        - Chapter Three (*Foundational Definitions*) pointer; canonical mechanics: Chapter Fourteen **section 3** and Chapter Fifteen (*Standards, Routing, and Forum Cases*) **sections 1**, **4**, **5**, **6**, and **7**.
+        - Chapter Three (*Foundational Definitions*) pointer — canonical mechanics: Chapter Fourteen **section 3** and Chapter Fifteen (*Standards, Routing, and Forum Cases*) **sections 1**, **4**, **5**, **6**, and **7**.
         - The Contribution Axis and Violation Axis must stay separately traceable and may not be netted, averaged, offset, or substituted for each other.
         - Read with [Article XXIX-B: Restriction Floors](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) when coercive or restrictive standing-linked measures are involved.
     - **Rule:** Apply consequences from the linked, verified axis-specific inputs to the relevant gated pathway.
@@ -727,7 +732,7 @@ See **Anti-Segmentation Principle**.
           - normalize descriptors;
         - *Track decisions and final effect:*
           - decide violation consequences (remedy, correction, and prevention) from the violation Standing Record alone;
-          - decide contribution consequences from the contribution Standing Record, with a lock controlling any gated pathway it blocks (the two tracks can be decided in either order); then
+          - decide contribution consequences from the contribution Standing Record, with a lock controlling any gated pathway it blocks (the two tracks can be decided in either order), then:
           - state one final standing effect per gated pathway.
       - When standing integration uses **contribution-linked** credit, follow Chapter Sixteen **§2.1** (*Recency and Currentness*) recency and disclosure rules.
       - While unresolved, **violation-linked** constraints may not be time-discounted, weighted away for age, or softened by contribution upside.
@@ -765,8 +770,8 @@ See **Anti-Segmentation Principle**.
 - Canonical owner: [Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*standing locks*).
 - Read with:
   - [Chapter Twelve §3.2](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (12.000 §3.2) (*general standing locks*);
-  - [Chapter Twelve §4](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4) (*lock design and enforcement*); the
-  - [Standing State, Contribution, and Violation cluster](standing.md#defa3-standing-state-contribution-and-violation),
+  - [Chapter Twelve §4](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4) (*lock design and enforcement*);
+  - the [Standing State, Contribution, and Violation cluster](standing.md#defa3-standing-state-contribution-and-violation),
   - [Standing Effect](standing.md#defa310-standing-effect),
   - [Standing Record](standing.md#defa312-standing-record),
   - [Competency Bar](standing.md#defa32-competency-bar),
@@ -801,14 +806,17 @@ See **Anti-Segmentation Principle**.
             - **stakeholder-participation**.
       - *Authority, dissolution, and perjury special locks:*
         - A lock on taking or exercising governing, controlling, or owning authority in an institution or enterprise, after a verified violation carried out through one, is the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
-        - A lock on the return of an Operating Party that a final dissolution order has ended is the Dissolution Reformation Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks). It sits on the dissolved Chartered Party and its successor entities and not on a sentient. It is permanent where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm, and otherwise restorable.
+        - A lock on the return of an Operating Party that a final dissolution order has ended is the Dissolution Reformation Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
+          - It sits on the dissolved Chartered Party and its successor entities and not on a sentient. It is permanent where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm, and otherwise restorable.
         - A lock on the attestation and verifying pathways, after a verified, knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation, is the Perjury Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks). It restricts no testimony.
       - *Care, financial, and risk-authority special locks:*
         - A lock on care, guardianship, stewardship, or parent-system authority, and on unsupervised access to developing or dependent sentients, after verified abuse, cruelty, or serious neglect of a sentient in the subject's care, is the Care and Stewardship Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks). It applies on the same terms to every substrate.
-        - A lock on authority over other sentients' or the public's money, and on unsupervised access to it, after a verified, knowing or intentional and material misuse of money, funds, or assets, or fraud or concealment about them, is the Financial Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks). It does not reach the subject's own earning, holding, spending, saving, or borrowing.
+        - A lock on authority over other sentients' or the public's money, and on unsupervised access to it, after a verified, knowing or intentional and material misuse of money, funds, or assets, or fraud or concealment about them, is the Financial Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
+          - It does not reach the subject's own earning, holding, spending, saving, or borrowing.
         - A lock on every position that influences how material risks at scale to others are managed, and on expanding them, after a verified failure in handling a material risk to others, is the Risk Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks). It may attach to an Operating Party. It lasts in proportion to the risk mismanaged.
       - *Capacity locks and boundaries:*
-        - A lock on a capacity the subject used to carry out a verified violation is a capacity lock under [Chapter Twelve §4.4.7 Capacity Locks](../core_12.000_violation_consequences.md#447-capacity-locks): the Creation Lock, the Reach Lock, the Scale Lock, or the Capability Lock. Each is defined by the capacity and not by the kind of sentient, and each is enforced only by denying outside means, never by intruding into a body or a mind.
+        - A lock on a capacity the subject used to carry out a verified violation is a capacity lock under [Chapter Twelve §4.4.7 Capacity Locks](../core_12.000_violation_consequences.md#447-capacity-locks): the Creation Lock, the Reach Lock, the Scale Lock, or the Capability Lock.
+          - Each is defined by the capacity and not by the kind of sentient, and each is enforced only by denying outside means, never by intruding into a body or a mind.
         - A standing lock is not a dignity rank, Rights-Floor reduction, automatic retaliation, merged merit score, erasure of [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder) status, or a substitute for the other gated pathway.
     - **Rule:** Apply a verified Violation Axis constraint only to the affected gated pathway while the verified violation finding remains unresolved or materially unremedied.
     - **Not a defense:** A lock does not remove ordinary participation or unrelated rights.
@@ -850,7 +858,7 @@ See **Anti-Segmentation Principle**.
     - [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) (2.020 §12.2.4) (bounded Standing Records vs merged labels).
 - Canonical owner:
   - [Subcore 10-B — §4 Standing Records as the unit of application](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) (S10-B §4) and
-  - [Subcore 10-B §6 Standing Record operational requirements](../subcore_10.020_standing_assessment.md#6-verification-and-record-requirements) (S10-B §6); read with
+  - [Subcore 10-B §6 Standing Record operational requirements](../subcore_10.020_standing_assessment.md#6-verification-and-record-requirements) (S10-B §6). Read with:
   - [Subcore 10-B — §4.5 Verified-Input Gate](../subcore_10.020_standing_assessment.md#45-verified-input-gate) (S10-B §4.5),
   - [Subcore 10-B — §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*named record-opening authority and custodian; no self-custody*),
   - [Subcore 10-B — §8 Handling a Standing Record](../subcore_10.020_standing_assessment.md#8-handling-a-standing-record) (S10-B §8) (*recorder statements are inputs; attributed entry; challenges*),
@@ -881,13 +889,13 @@ See **Anti-Segmentation Principle**.
       - *Bounded axis-pure records and subject kinds:*
         - A bounded, **axis-pure** record that applies Subcore 10-D measurements to a defined subject, functional scope, record span, review status, and decision context. The **record span** is the stretch of time the Standing Record covers, stated on the Standing Record. It is not a deadline and does not start or stop any window.
         - Each Standing Record measures verified behavior or findings on the Contribution Axis or the Violation Axis, never both.
-        - A **contribution Standing Record** measures verified [contribution nature](standing.md#defa34-contribution-nature); a **violation Standing Record** measures verified [violation nature](standing.md#defa317-violation-nature).
+        - A **contribution Standing Record** measures verified [contribution nature](standing.md#defa34-contribution-nature), and a **violation Standing Record** measures verified [violation nature](standing.md#defa317-violation-nature).
         - Whichever axis it measures, a Standing Record about a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**, while a Standing Record about a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**:
-          - A Standing Record with neither subject follows the general rules; the two kinds face different conflicts of interest, so their custody rules differ (Subcore 10-B §7 (*Record Custody and Opening Authority*), *Two kinds of Standing Record by subject*).
+          - A Standing Record with neither subject follows the general rules. The two kinds face different conflicts of interest, so their custody rules differ (Subcore 10-B §7 (*Record Custody and Opening Authority*), *Two kinds of Standing Record by subject*).
       - *Cross-references, subjects, and standing-effect handoff:*
         - [Subcore 10-B §6.2 Related Standing Record Cross-References](../subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) requires related Standing Records to cross-reference each other when they share a subject, overlapping record span, bounded event, pattern, or decision context.
         - The subject may be a sentient, institution, system, assessment, event, role, collective, actor-specific record, or another constitutionally relevant unit — but distinct units and contexts must remain separately traceable.
-        - The Standing Record supplies source material for later [Standing Effect](standing.md#defa310-standing-effect) analysis; Subcore 10-F applies that separate consequence layer from the linked Standing Record set.
+        - The Standing Record supplies source material for later [Standing Effect](standing.md#defa310-standing-effect) analysis. Subcore 10-F applies that separate consequence layer from the linked Standing Record set.
       - *Custody seats, canonical pointers, and boundaries:*
         - Each Standing Record names, as separate seats under Subcore 10-B §7 (*Record Custody and Opening Authority*):
           - *Required seats:*
@@ -905,7 +913,7 @@ See **Anti-Segmentation Principle**.
             - an office in their control line.
 
           Where the subject holds a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), that document names or points to both. A System Charter or Institutional Charter that leaves either unnamed is invalid until it is resolved, and meanwhile the Chartered Party's own offices cannot issue a valid record for the affected scope ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
-        - Chapter Three (*Foundational Definitions*) pointer; canonical concept: Subcore 10-B §4 (*Question 1 — What Happened?*); operational requirements: Subcore 10-B §6 (*Verification and Record Requirements*).
+        - Chapter Three (*Foundational Definitions*) pointer — canonical concept: Subcore 10-B §4 (*Question 1 — What Happened?*), and operational requirements: Subcore 10-B §6 (*Verification and Record Requirements*).
         - A Standing Record is not a general worth label, dignity rank, Rights-Floor measure, merged merit score, or effect decision.
     - **Rule:** Keep each bounded Standing Record on one axis, for its defined subject, scope, span, review status, and context.
     - **Not a defense:** Combining contribution and violation measurements in one Standing Record does not satisfy axis separation.
@@ -1251,7 +1259,7 @@ See **Anti-Segmentation Principle**.
         - Those violation findings may affect **standing effect** only when they rest on that auditable, contestable verified basis.
         - Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) assigns a verified-impact slot on its unified scale. Process / response and harm / conduct descriptors attach to that slot but do not move it.
       - *Canonical pointers and axis distinction:*
-        - Chapter Three (*Foundational Definitions*) pointer; canonical mechanics:
+        - Chapter Three (*Foundational Definitions*) pointer — canonical mechanics:
           - Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*);
           - Subcore 10-B **§6.2** (*Related Standing Record Cross-References*);
           - Subcore 10-F **§5** (*Descriptor Integration and Attachment Normalization*); and
@@ -1274,10 +1282,12 @@ See **Anti-Segmentation Principle**.
       - Record the verified finding basis and violation-nature classification together.
       - Include verified impact and resulting slot, applicable character descriptors or supplements, scope, review status, and any Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation.
     - *Descriptor discipline, axis separation, and related reads:*
-      - Conduct-character descriptors do not move the numeric slot; the rule is in [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
+      - Conduct-character descriptors do not move the numeric slot (the rule is in [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)).
       - Apply the Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) no-offset rule and keep Violation Axis inputs separate from [Contribution Nature](standing.md#defa34-contribution-nature).
       - For adverse standing effect, a violation finding without an applicable violation-nature classification is incomplete, and so is a violation-nature label without verified violation findings.
-      - Where material, read with [Harm](harm_and_proportionality.md#defa15-harm), [Cruelty](harm_and_proportionality.md#defa13-cruelty), [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint), and [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+      - Where material, read with:
+        - [Harm](harm_and_proportionality.md#defa15-harm), [Cruelty](harm_and_proportionality.md#defa13-cruelty), and [Materiality](materiality_and_scrutiny.md#defo-s16-materiality);
+        - [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint) and [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 <a id="violation-nature-chapter-six-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -1300,7 +1310,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 9-F §4.6 Reopening the Institution's Systems](../subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) (S9-F §4.6) (*reopening the Institution's Systems*); read with [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (S8-F §4.2) (*reopening triggers*).
+- Canonical owner: [Subcore 9-F §4.6 Reopening the Institution's Systems](../subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) (S9-F §4.6) (*reopening the Institution's Systems*). Read with [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (S8-F §4.2) (*reopening triggers*).
 - Cluster component: none.
 - Read with:
   - [Reopened Review](reopening_and_review.md#defc-i38-reopened-review),
@@ -1316,7 +1326,8 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An Institution's governance failure that reopens review of its Systems: a determination that its own governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or an [Cause Finding](reopening_and_review.md#defc-i5-cause-finding) that places the cause in the Institution. Only a material one reopens, and each determination reopens each System once.
+    - **Covers:** An Institution's governance failure that reopens review of its Systems: a determination that its own governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or an [Cause Finding](reopening_and_review.md#defc-i5-cause-finding) that places the cause in the Institution.
+      - Only a material one reopens, and each determination reopens each System once.
     - **Rule:** Reopen System review only for a material institutional governance determination of the kinds listed here.
     - **Not a defense:** A non-material governance issue does not by itself reopen System review.
   - **Out of scope:**
@@ -1328,7 +1339,7 @@ See **Anti-Segmentation Principle**.
     - [Cited System](systems_institutions_charters.md#defc-i11-cited-system)
     - [Cause Finding](reopening_and_review.md#defc-i5-cause-finding)
     - [Institution](systems_institutions_charters.md#defc-s95-institution)
-  - The reopening grounds, the materiality filter, and the notice are stated in [Subcore 9-F §4.6 Reopening the Institution's Systems](../subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The reopening grounds, the materiality filter, and the notice are stated in [Subcore 9-F §4.6 Reopening the Institution's Systems](../subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="governance-violation-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

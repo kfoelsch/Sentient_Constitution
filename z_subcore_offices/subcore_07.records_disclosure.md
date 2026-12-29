@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Disclosure Office**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Disclosure Office**. It was added on 2026-12-06.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Disclosure Office*); [Article XVI](../core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Disclosure Office*); [Article XVI](../core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 > **Read with:** [Subcore 4-F Integrity Triggers and Enforcement](../subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement), [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register), and [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
 > **Downstream:** adopted implementation text that sets the filing forms, the register's published format, and the adopter's major-influencer thresholds.
 
@@ -21,7 +21,7 @@ Public Disclosure Office is the constitutional owner of **the influence register
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article XVI](../core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 
 </details>
@@ -126,16 +126,16 @@ Public Disclosure Office is the constitutional owner of **the influence register
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body. It is held to the same anti-influence rules as the covered bodies whose influence records it keeps, and no one who works for an influencer may work in it.*
+*In plain terms: the office meets every test for an Independent Office. It is held to the same anti-influence rules as the covered bodies whose influence records it keeps, and no one who works for an influencer may work in it.*
 
-The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Disclosure Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** this competency gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
 - **No paid influence contact:** no decision-maker or senior staff member may be an interested party that files with the office or make influence contact for pay.
@@ -215,7 +215,7 @@ What a filing must contain scales with material stake. Implementation text may a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register).
 
 </details>
@@ -249,7 +249,7 @@ Each entry shows effort, publishes in time for response, and labels flags clearl
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 4-F §4 What a Trigger Sets Off](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
 
 </details>
@@ -293,7 +293,7 @@ Flags and mismatches are referred under these safeguards:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Major Influencer](../z_subcore_definitions/governance_architecture.md#defa-s47-major-influencer).
 
 </details>
@@ -339,7 +339,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
 
 </details>
@@ -377,7 +377,7 @@ The office collects only what this file requires, and keeps an ordinary entry fo
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
 
 </details>
@@ -388,7 +388,9 @@ The office collects only what this file requires, and keeps an ordinary entry fo
 
 The office works with the other institutions as follows:
 
-- **The Electoral Office:** it keeps the selection-funding register, and files with this office the entries that concern interested parties.
+- **The Electoral Office:**
+  - **Its filings:** it keeps the selection-funding register, and files with this office the entries that concern interested parties.
+  - **The roll's network:** this office is steward of a shared record network, [Electoral Office §4.5 The Electorate Roll Network](subcore_07.services_electoral.md#45-the-electorate-roll-network), under [Subcore 4-B §8.4 Someone Answers for It](../subcore_04.020_data_governance_and_control.md#84-someone-answers-for-it). It keeps the network secure and running, and cannot read, enter, or change what the network keeps. It uses nothing from the network in the influence register.
 - **The Public Audit Office:** it audits reconciliations under [Subcore 4-F §8 Disclosure Audits](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and audits this office as §10 (*Records, Audit, and Challenge*) provides.
 - **The Public Information Office:** it may use the register's published figures in its measures of constitutional results. It does not direct the register.
 - **Covered bodies and their integrity seats:** they keep their own copies of their influence records, and investigate the triggers this office refers, under Subcore 4-F §4 (*What a Trigger Sets Off*).
@@ -399,7 +401,7 @@ The office works with the other institutions as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
 
 </details>
@@ -411,7 +413,7 @@ The office works with the other institutions as follows:
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

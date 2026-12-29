@@ -220,7 +220,7 @@ Every covered body must use a **hybrid design** that includes both:
 
 #### 4.3 When Institution, Public-Institution, and Forum Rules Overlap
 
-Where institution rules, public-institution rules (including [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and its attached subcores), and forum rules speak to the same binding body, the clearly adopted rule with the [Fullest Protective Effect](z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs.
+Where institution rules, public-institution rules (including [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums) and its attached subcores), and forum rules speak to the same binding body, the clearly adopted rule with the [Fullest Protective Effect](z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs.
 
 
 <a id="44-bounds-every-adopter-keeps"></a>
@@ -243,7 +243,7 @@ The rotating-service bounds below distinguish deciding authority from support wo
 Forum chambers and public institutions carry a Class C floor regardless of how other governed systems are classified:
 
 - **Forum chambers:** every [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forum family, forum, adjudicative body, internal chamber, division, or designated panel carries at least the **Class C** (*wide-impact, non-critical*) institutional design floor, stated in its chamber-creation document under **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*).
-- **Public institutions:** every public institution — including the Independent Bodies under [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and its attached subcores — carries at least the **Class C** (*wide-impact, non-critical*) floor and follows its own founding subcore's term, rotation, and independence rules alongside this section, with the [Fullest Protective Effect](z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governing where both speak.
+- **Public institutions:** every public institution — including the Independent Offices and Forums under [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums) and its attached subcores — carries at least the **Class C** (*wide-impact, non-critical*) floor and follows its own founding subcore's term, rotation, and independence rules alongside this section, with the [Fullest Protective Effect](z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governing where both speak.
 
 ##### 4.4.3 Rotating-Spell Limits
 
@@ -658,7 +658,7 @@ This subsection sets out the non-forum investigative, security-support, and enfo
 Fact-finding and protective-security roles are separated from charging, adjudication, and coercive command:
 
 - **Investigators** develop, preserve, analyze, and explain facts. They may recommend referral, closure, remediation, or further lawful process, but they do not decide charges, sanctions, final liability, final constitutional meaning, or final standing effects.
-- **Exceptional Powers Review Office (ERO):** this Independent Body investigates the conduct of every exceptional-powers body, including enforcement, under [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office). It has the same limits as other investigators.
+- **Exceptional Powers Review Office (ERO):** this Independent Office investigates the conduct of every exceptional-powers body, including enforcement, under [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office). It has the same limits as other investigators.
 - **Independent security-support providers:**
   - **May:** protect sentients, evidence, official records, facilities, or forum access, assess security risk, advise on stabilization, and support lawful protective measures.
   - **Must not become:**

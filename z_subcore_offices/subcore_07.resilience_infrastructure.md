@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Infrastructure Office**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Infrastructure Office**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Infrastructure Office*); [Chapter Two §9.1 Productive Capacity](../core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Infrastructure Office*); [Chapter Two §9.1 Productive Capacity](../core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good).
 > **Read with:** [Chapter Seventeen §4 Dividing Work Between Tiers](../core_17.000_assemblies.md#4-dividing-work-between-tiers), [Public Policy Office](subcore_07.planning_policy.md#public-policy-office), [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), [Public Information Office](subcore_07.records_information.md#public-information-office), [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office), and [Public Tax Office](subcore_07.finance_tax.md#public-tax-office).
 > **Downstream:** adopted implementation text that sets the countercyclical throttle curve, the reserve target, asset-condition grading scales, and shelf-readiness checklists.
 
@@ -21,7 +21,7 @@ Public Infrastructure Office is the constitutional owner of the **public asset-c
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Tax Office §8 Pause in an Emergency or Recession](subcore_07.finance_tax.md#8-pause-in-an-emergency-or-recession).
 
 </details>
@@ -52,7 +52,7 @@ Public Infrastructure Office is the constitutional owner of the **public asset-c
   - carries out assembly-approved priorities through open, anti-capture procurement (§6 *Assembly Priorities and Anti-Capture Procurement*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other institutions (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office runs the readiness shelf and the countercyclical throttle. It does not:
@@ -77,7 +77,7 @@ Public Infrastructure Office is the constitutional owner of the **public asset-c
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](../core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Chapter Two §9.1 Productive Capacity](../core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1).
+- Upstream: [Chapter Seven §2 Why Independent Offices and Forums Exist](../core_07.000_independent_bodies.md#2-why-independent-offices-and-forums-exist) (7.000 §2); [Chapter Two §9.1 Productive Capacity](../core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1).
 - Read with: [Public Tax Office §7 The Debt Ceiling and the Fiscal Brake](subcore_07.finance_tax.md#7-the-debt-ceiling-and-the-fiscal-brake).
 
 </details>
@@ -86,7 +86,7 @@ Public Infrastructure Office is the constitutional owner of the **public asset-c
 
 *In plain terms: governments tend to spend on construction during booms when labor and materials cost the most, and slash maintenance during recessions when sentients need work most. Separating what gets built from when construction starts turns downturns into lasting public assets instead of deferred maintenance.*
 
-Elected assemblies face strong pressure to spend pro-cyclically: flush boom-time revenues encourage expensive new projects that overheat labor and materials markets, while downturns tempt assemblies to cut capital maintenance first, deepening slumps and passing decaying infrastructure to later generations. Even when governments try to spend countercyclically, planning and permitting lags often cause funds to arrive after the recovery has begun. Keeping a pre-permitted shovel-ready shelf and placing the spending throttle and reserve inside an Independent Body solves both problems without taking priority-setting away from assemblies.
+Elected assemblies face strong pressure to spend pro-cyclically: flush boom-time revenues encourage expensive new projects that overheat labor and materials markets, while downturns tempt assemblies to cut capital maintenance first, deepening slumps and passing decaying infrastructure to later generations. Even when governments try to spend countercyclically, planning and permitting lags often cause funds to arrive after the recovery has begun. Keeping a pre-permitted shovel-ready shelf and placing the spending throttle and reserve inside an Independent Office solves both problems without taking priority-setting away from assemblies.
 
 **Grounded in:**
 
@@ -108,16 +108,16 @@ Elected assemblies face strong pressure to spend pro-cyclically: flush boom-time
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, no official can raid its reserve in a boom or delay a countercyclical start for politics, and no one with a stake in construction contractors sits on its board.*
+*In plain terms: the office meets every Chapter Seven (Independent Offices and Forums) independence rule, no official can raid its reserve in a boom or delay a countercyclical start for politics, and no one with a stake in construction contractors sits on its board.*
 
-The Public Infrastructure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Infrastructure Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** its competency gate covers civil and systems engineering, lifecycle asset management, public finance, countercyclical economics, and open procurement integrity.
 - **Named parties:** every construction firm, engineering consultancy, materials supplier, and infrastructure operator bidding on or affected by the office's projects.
@@ -129,7 +129,7 @@ The Public Infrastructure Office is an Independent Body and meets [Chapter Seven
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Policy Office](subcore_07.planning_policy.md#public-policy-office); [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office).
 
 </details>
@@ -150,7 +150,7 @@ The office prepares projects continuously across all phases of the economic cycl
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Information Office](subcore_07.records_information.md#public-information-office); [Public Tax Office](subcore_07.finance_tax.md#public-tax-office).
 
 </details>
@@ -217,13 +217,13 @@ The office separates democratic priority-setting from execution integrity:
 - **Fair labor floor:** every project funded by the office meets the Fair Compensation and Safe Working Conditions floors of [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and [Article III-D](../core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
 - **No permanent builder monopoly:** the office funds and contracts public works rather than building a permanent monopoly workforce that crowds out local capacity or cannot scale down during booms.
 
-<a id="7-working-with-other-bodies"></a>
-### 7. Working with Other Bodies
+<a id="7-working-with-other-institutions"></a>
+### 7. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office); [Public Tax Office](subcore_07.finance_tax.md#public-tax-office).
 
 </details>
@@ -262,7 +262,7 @@ For procurement, residential viability, supply needs, and engineering benchmarks
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -274,7 +274,7 @@ For procurement, residential viability, supply needs, and engineering benchmarks
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

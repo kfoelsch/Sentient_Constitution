@@ -58,7 +58,8 @@ This file is the constitutional owner of definitions on **harm and proportionali
     **Primary assessment:** Require evidence that real alternatives were actually considered. Operator convenience, cost alone, or barriers the operator built for its own benefit do not prove that a constitutionally required measure is infeasible — especially where that claim would wipe out [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), [Consent](agency_consent_expression.md#defp-s12-consent), or [Contestability](accountability_and_redress.md#defa-s17-contestability).
 <a id="feasibility-c"></a>
 - **What must hold**
-  - **Primary failure:** Claims that something is infeasible without adequate justification — or analyses that skip materially relevant alternatives — invalidate related compliance findings under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) where those tests apply. A feasible or infeasible label or paperwork with no real effect in the situation being evaluated is also non-compliant.
+  - **Primary failure:** Claims that something is infeasible without adequate justification — or analyses that skip materially relevant alternatives — invalidate related compliance findings under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) where those tests apply.
+    - A feasible or infeasible label or paperwork with no real effect in the situation being evaluated is also non-compliant.
 
 ---
 
@@ -184,7 +185,10 @@ This file is the constitutional owner of definitions on **harm and proportionali
     **Primary assessment:** Compare each constraint with the harms and risks it addresses. Require stronger justification, closer review, and [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) analysis when [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm) or [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in) is reasonably possible. Look for both over-governance and under-governance, including too little governance of actors with greater authorized power or consequential institutional roles.
 <a id="proportionality-c"></a>
 - **What must hold**
-  - **Primary failure:** Disproportionate limitations are non-compliant. So is governance weaker than the applicable classification requires when externalized or system-wide effects are material. A proportionality label that does not change the actual limitation or governance in the matter this Constitution governs is also non-compliant. Office, scarce expertise, staffing needs, or institutional self-protection cannot justify weakening constitutional [Accountability](apex_accountability_leg.md#accountability) or [Oversight](apex_oversight_leg.md#oversight-constitutional) relative to the authority exercised.
+  - **Primary failure:**
+    - Disproportionate limitations are non-compliant, as is governance weaker than the applicable classification requires when externalized or system-wide effects are material.
+    - A proportionality label that does not change the actual limitation or governance in the matter this Constitution governs is also non-compliant.
+    - Office, scarce expertise, staffing needs, or institutional self-protection cannot justify weakening constitutional [Accountability](apex_accountability_leg.md#accountability) or [Oversight](apex_oversight_leg.md#oversight-constitutional) relative to the authority exercised.
 
 ---
 
@@ -208,7 +212,7 @@ This file is the constitutional owner of definitions on **harm and proportionali
   - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), and
   - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection), where materially implicated. Those definitions support this cluster but are not themselves cluster members unless another cluster or owner provision independently requires their joint invocation.
 
-- Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Accountability** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Chapter Two (*Values and Principles*) basis: Chapter Two §14.1, §17.1, §19.1, §15 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 </details>
 
@@ -266,7 +270,8 @@ See **Anti-Segmentation Principle**.
 The following limits also apply:
 
 - Offense, preference, discomfort, or disagreement alone is not sufficient without a material harm pathway.
-- A practice can still fall under this cluster even if it is described as private, local, expressive, commercial, technical, or collective. What matters is its real effect. The cluster applies when the practice causes material harm to protected interests or shared constitutional conditions — whether the harm is direct or indirect, appears later or builds over time, crosses systems, or affects the info-sphere, environment, wellbeing, or agency.
+- A practice can still fall under this cluster even if it is described as private, local, expressive, commercial, technical, or collective. What matters is its real effect.
+  - The cluster applies when the practice causes material harm to protected interests or shared constitutional conditions — whether the harm is direct or indirect, appears later or builds over time, crosses systems, or affects the info-sphere, environment, wellbeing, or agency.
 
 *Measurements (family routing):* Measured under the Accountability measurement family. Find the concrete measures on the member definitions below.
 
@@ -284,7 +289,7 @@ The following limits also apply:
   - Principles:
     - [4 Safety (Harm Constraint)](../core_02.000_values_principles.md#4-safety-harm-constraint)
     - [3.3 Anti-Degrading Process](../core_02.000_values_principles.md#33-anti-degrading-process).
-- Owner floor: [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) for the cruelty / welfare floor pointer; [Article XXIX-A](../core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*anti-cruelty floor*).
+- Owner floor: [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) for the cruelty / welfare floor pointer, and [Article XXIX-A](../core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*anti-cruelty floor*).
 - Cluster component: [Collective Harm Boundary, Harm, and Harassment and Bullying](harm_and_proportionality.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying) cluster (subtype of [Cruelty](harm_and_proportionality.md#defa13-cruelty)).
 - Read with:
   - [Cruelty](harm_and_proportionality.md#defa13-cruelty),
@@ -314,12 +319,13 @@ The following limits also apply:
       - fails, by one who holds care, custody, or control, to meet an animal's basic needs (food, water, shelter, space, relief of pain or illness) where the failure was known or reasonably should have been known, and suffering results that [Necessity](harm_and_proportionality.md#defa-i6-necessity) does not justify.
       "Suffering" here means physical pain, fear, distress, or serious deprivation of basic needs.
     - **Rule:** Apply Cruelty to those covered by Animal Life.
-      - **Who:** Coverage follows the [Animal Life](sentience_and_personhood.md#defp11-animal-life) floor on [substrate-agnostic](sentience_and_personhood.md#substrate-class) terms under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). It is not a species, taxonomy, or ownership test. The word "animal" labels the floor; it does not limit it.
+      - **Who:** Coverage follows the [Animal Life](sentience_and_personhood.md#defp11-animal-life) floor on [substrate-agnostic](sentience_and_personhood.md#substrate-class) terms under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). It is not a species, taxonomy, or ownership test. The word "animal" labels the floor and does not limit it.
       - **Higher protection levels:** Where [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), or [Sentient](sentience_and_personhood.md#defp17-sentient) treatment applies, Animal Cruelty is the minimum, not the ceiling. The same facts may also engage [Cruelty](harm_and_proportionality.md#defa13-cruelty) and Chapter Four (*Foundational Rights*) directly, and the more protective rule governs.
     - **Not a defense:** A substrate distinction alone does not remove the welfare floor.
   - **Boundaries:**
     - **Not a lower bar:** Animal Cruelty does not add elements that make [Cruelty](harm_and_proportionality.md#defa13-cruelty) harder to find for animals. Where the facts meet the base Cruelty test, they are Animal Cruelty whether or not the custody or neglect limb applies.
-    - **Justifications:** Veterinary treatment, euthanasia to end suffering, defense against imminent harm, and food, research, population, or pest-control practices are tested under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). None is excluded by category, and none is excused by label. Cost, convenience, tradition, legality, or property status alone does not establish necessity.
+    - **Justifications:** Veterinary treatment, euthanasia to end suffering, defense against imminent harm, and food, research, population, or pest-control practices are tested under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
+      - None is excluded by category, and none is excused by label. Cost, convenience, tradition, legality, or property status alone does not establish necessity.
     - **Standing boundary:** As for [Cruelty](harm_and_proportionality.md#defa13-cruelty): when verified as conduct character on a [violation Standing Record](standing.md#defa312-standing-record), Animal Cruelty may orient prevention, safeguards, and non-degrading remedy.
   - **Out of scope:**
     - accident or unforeseeable harm without knowledge, intent, or reasonably avoidable disregard;
@@ -438,21 +444,24 @@ The following limits also apply:
     - **Rule:** Apply the cruelty criteria and the relevant welfare protections listed here.
       - **Humiliation subtype:** Humiliation for its own sake under [Chapter Two §3.3 Anti-Degrading Process](../core_02.000_values_principles.md#33-anti-degrading-process) is [Cruelty](harm_and_proportionality.md#defa13-cruelty) when verified as suffering-as-end or as gratuitous / degrading infliction. Ordinary public accountability that is unpleasant or reputationally adverse is not humiliation for its own sake, and is not Cruelty on that basis alone.
     - **Not a defense:** A benign label does not excuse treatment that meets the cruelty criteria.
-  - **Boundary — sibling §3.3 (*Anti-Degrading Process*) characters:** Spectacle used mainly to deter, retaliatory grievance, and comparable [Chapter Two §3.3 Anti-Degrading Process](../core_02.000_values_principles.md#33-anti-degrading-process) degrading-process defects remain separately named under that principle. They may stack with [Cruelty](harm_and_proportionality.md#defa13-cruelty) when the same verified facts also meet the suffering-as-end or gratuitous / degrading test; they are not automatic Cruelty subtypes.
+  - **Boundary — sibling §3.3 (*Anti-Degrading Process*) characters:** Spectacle used mainly to deter, retaliatory grievance, and comparable [Chapter Two §3.3 Anti-Degrading Process](../core_02.000_values_principles.md#33-anti-degrading-process) degrading-process defects remain separately named under that principle.
+    - They may stack with [Cruelty](harm_and_proportionality.md#defa13-cruelty) when the same verified facts also meet the suffering-as-end or gratuitous / degrading test, and are not automatic Cruelty subtypes.
   - **Out of scope:**
     - bare [Harm](harm_and_proportionality.md#defa15-harm) magnitude without suffering-as-end or gratuitous / degrading character;
     - ordinary discomfort, offense, or disagreement alone; or
     - lawful proportionate restrictions, fair consequences, or remediation that hurt without being designed as suffering for its own sake — including ordinary public accountability that is unpleasant or reputationally adverse without humiliation for its own sake under [Chapter Two §3.3 Anti-Degrading Process](../core_02.000_values_principles.md#33-anti-degrading-process).
-  - **Standing boundary:** When verified as conduct character on a [violation Standing Record](standing.md#defa312-standing-record), [Cruelty](harm_and_proportionality.md#defa13-cruelty) may orient prevention, safeguards, and non-degrading remedy under [Subcore 10-F Standing Integration — Question 3, What Follows?](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). It does not assign or move the Violation Axis slot under [Violation Nature](standing.md#defa317-violation-nature) and [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
+  - **Standing boundary:** When verified as conduct character on a [violation Standing Record](standing.md#defa312-standing-record), [Cruelty](harm_and_proportionality.md#defa13-cruelty) may orient prevention, safeguards, and non-degrading remedy under [Subcore 10-F Standing Integration — Question 3, What Follows?](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
+    - It does not assign or move the Violation Axis slot under [Violation Nature](standing.md#defa317-violation-nature) and [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
 <a id="cruelty-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) — *Do reward structures, market power, and answerability keep duties real?* / *Are sentients sustained in life, safety, and access to essentials?* Use them here to ask whether suffering was the point of the treatment — or piled on beyond necessity and proportionality — not only whether some harm occurred.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) — *Do reward structures, market power, and answerability keep duties real?* / *Are sentients sustained in life, safety, and access to essentials?*
+    - Use them here to ask whether suffering was the point of the treatment — or piled on beyond necessity and proportionality — not only whether some harm occurred.
 
     **Primary assessment:**
     - *Cruelty character and subtypes:*
       - Separate [Harm](harm_and_proportionality.md#defa15-harm) magnitude from cruelty character.
       - Test for suffering as an end in itself, gratuitous infliction, or degrading / humiliating design under the [Anti-Degrading-Process Principle (§3.3)](../core_02.000_values_principles.md#33-anti-degrading-process) and [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
-      - Treat verified humiliation for its own sake as the humiliation subtype of [Cruelty](harm_and_proportionality.md#defa13-cruelty); do not treat ordinary reputational adversity from fair accountability as that subtype.
+      - Treat verified humiliation for its own sake as the humiliation subtype of [Cruelty](harm_and_proportionality.md#defa13-cruelty). Do not treat ordinary reputational adversity from fair accountability as that subtype.
     - *Justification, animals, and standing:*
       - Apply [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) to any claimed justification.
       - Where animal welfare is implicated, read with [Animal Life](sentience_and_personhood.md#defp11-animal-life) and apply [Animal Cruelty](harm_and_proportionality.md#defa11-animal-cruelty).
@@ -596,7 +605,9 @@ The following limits also apply:
     - *Manipulation and neglect:*
       - sustained [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation); and
       - deterioration caused by neglect.
-  - **Secondary measure:** [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Risk](safety_resilience_emergency.md#defc-s65-risk), [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm) — co-measures that scale harm assessment and constraint thresholds.
+  - **Secondary measure:** co-measures that scale harm assessment and constraint thresholds:
+    - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) and [Risk](safety_resilience_emergency.md#defc-s65-risk);
+    - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm).
 
     **Secondary assessment:** When evaluating the primary trace, apply [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), and [Risk](safety_resilience_emergency.md#defc-s65-risk) to aggregation and distribution effects.
 <a id="harm-c"></a>
@@ -639,13 +650,15 @@ The following limits also apply:
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?*
 
     **Primary assessment:** Consider both system and human timescales. Also assess [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) and practical recovery limits under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
-  - **Secondary measure:** [Harm](harm_and_proportionality.md#defa15-harm), [Risk](safety_resilience_emergency.md#defc-s65-risk), [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility), and [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk) — co-measures that set highest constraint thresholds.
+  - **Secondary measure:** co-measures that set highest constraint thresholds:
+    - [Harm](harm_and_proportionality.md#defa15-harm) and [Risk](safety_resilience_emergency.md#defc-s65-risk);
+    - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) and [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk).
 
     **Secondary assessment:** When evaluating the primary trace, include [Harm](harm_and_proportionality.md#defa15-harm), [Risk](safety_resilience_emergency.md#defc-s65-risk), and [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk) pathways that trigger highest constraint thresholds.
 <a id="irreversible-harm-c"></a>
 - **What must hold**
   - **Primary failure:** moving forward without the strictest safeguards when there is a reasonable chance that the harm cannot be reversed in time.
-  - **Secondary failure:** calling harm irreversible when large-scale recovery is realistically possible, without explaining why; or treating truly irreversible harm as recoverable based only on substitutes or promises of later repair.
+  - **Secondary failure:** calling harm irreversible when large-scale recovery is realistically possible without explaining why, or treating truly irreversible harm as recoverable based only on substitutes or promises of later repair.
 
 ---
 

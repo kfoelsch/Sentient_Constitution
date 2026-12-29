@@ -143,7 +143,7 @@ A right that cannot be brought before someone independent is only a hope. Disput
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): all four legs meet in a forum:
     - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): the sentient affected must be heard;
     - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): someone must answer for the decision;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): an independent body checks what was done;
+    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): an independent institution checks what was done;
     - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): relief that comes too late is no relief;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), since disputes left open wear down the shared systems sentients depend on;
 - Chapter Two (*Values and Principles*) principles:
@@ -243,7 +243,9 @@ Forum families:
   - forensic and analytical support where this chapter assigns them.
 - require anti-self-judging backup routing, which sends a matter to an independent backup forum when the lead forum cannot judge it ([Ways a Matter Moves Between Forums](core_16.000_forum_families_escalation_timeliness_support.md#ways-a-matter-moves-between-forums)). Those requirements must not substitute political control for judicial independence.
 - hold the four seats in a forum case in the way [§5.2 Seats in a Forum Case](#52-seats-in-a-forum-case) sets out.
-- are each an **Independent Body** under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent), as [Chapter Seven §8 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) lists them, so their members are drawn by lot from those who pass a published competency gate, their funding is protected, and no one may direct how they decide ([Chapter Nineteen §3.2.5 Forum Appointment Independence Requirement](core_19.000_governance.md#325-forum-appointment-independence-requirement)); and
+- are each an **Independent Forum** under [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent):
+  - [Chapter Seven §8 The Offices and Forums This Constitution Creates](core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) lists all six families.
+  - Members are drawn by lot from those who pass a published competency gate, their funding is protected, and no one may direct how they decide under [Chapter Nineteen §3.2.5 Forum Appointment Independence Requirement](core_19.000_governance.md#325-forum-appointment-independence-requirement).
 - must be appointed and funded adequately, because under-appointment or underfunding of a forum bench is a [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) failure.
 
 <a id="322-incentives-and-non-substitution"></a>

@@ -29,7 +29,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents) (S9-F §3.1) (*minimum record contents*); read with [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications) (S9-F §4.5) (*cascade from System certifications*).
+- Canonical owner: [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents) (S9-F §3.1) (*minimum record contents*). Read with [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications) (S9-F §4.5) (*cascade from System certifications*).
 - Cluster component: none.
 - Read with:
   - [Portfolio](efficiency_capacity_dependency.md#defc-i33-portfolio),
@@ -44,7 +44,8 @@ This file is the constitutional owner of definitions on **systems, institutions,
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Where an Institution runs several Systems, a System in its [Portfolio](efficiency_capacity_dependency.md#defc-i33-portfolio) that the [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record) lists, with the [System Certification Record](system_certification.md#defc-s82-system-certification-record) it cites for that System. A System with no System Certification Record in force is listed with the reason. Each cited System keeps its own certification pass and its own System Certification Record.
+    - **Covers:** Where an Institution runs several Systems, a System in its [Portfolio](efficiency_capacity_dependency.md#defc-i33-portfolio) that the [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record) lists, with the [System Certification Record](system_certification.md#defc-s82-system-certification-record) it cites for that System.
+      - A System with no System Certification Record in force is listed with the reason. Each cited System keeps its own certification pass and its own System Certification Record.
     - **Rule:** Identify the System cited by the Institutional Certification Record within the Institution’s portfolio.
     - **Not a defense:** Institutional certification does not itself certify each System.
   - **Out of scope:**
@@ -56,7 +57,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - [Portfolio](efficiency_capacity_dependency.md#defc-i33-portfolio)
     - [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The cited System entries are stated in [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents), and the effect of a cited System's failure, withdrawal, or expiry in [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The cited System entries are stated in [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents), and the effect of a cited System's failure, withdrawal, or expiry in [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="cited-system-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -80,7 +81,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) (*operating, recertifying, and reopening a certified System*); read with [Subcore 9-D §4.4 Denial and Revocation for an Institution](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) (S9-D §4.4) (*reading governing authority for operator*).
+- Canonical owner: [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) (*operating, recertifying, and reopening a certified System*). Read with [Subcore 9-D §4.4 Denial and Revocation for an Institution](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) (S9-D §4.4) (*reading governing authority for operator*).
 - Cluster component: none.
 - Read with:
   - [System](systems_institutions_charters.md#defc-s98-system), and
@@ -94,7 +95,8 @@ This file is the constitutional owner of definitions on **systems, institutions,
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The party that operates, stewards, or materially controls a [System](systems_institutions_charters.md#defc-s98-system) and answers for it in its certification. Where an Institution does so, the Institution is the operator of that System. In the Institution's own certification, Chapter Eleven (*Contribution Consequences*) reads the Institution's governing authority for operator where it applies the denial and revocation rules of Chapter Eight (*System Alignment, Certification, and Evaluation*).
+    - **Covers:** The party that operates, stewards, or materially controls a [System](systems_institutions_charters.md#defc-s98-system) and answers for it in its certification.
+      - Where an Institution does so, the Institution is the operator of that System. In the Institution's own certification, Chapter Eleven (*Contribution Consequences*) reads the Institution's governing authority for operator where it applies the denial and revocation rules of Chapter Eight (*System Alignment, Certification, and Evaluation*).
     - **Rule:** Identify the party operating, stewarding, or materially controlling the System and answering for it in certification.
     - **Not a defense:** A nominal title alone does not establish operational responsibility.
   - **Out of scope:**
@@ -104,7 +106,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - **Depends on:**
     - [System](systems_institutions_charters.md#defc-s98-system)
     - [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party)
-  - The operator's duties are stated in Chapter Eight (*System Alignment Certification*); the reading rule for an Institution is stated in [Subcore 9-D §4.4 Denial and Revocation for an Institution](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The operator's duties are stated in Chapter Eight (*System Alignment Certification*), and the reading rule for an Institution is stated in [Subcore 9-D §4.4 Denial and Revocation for an Institution](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="operator-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -163,7 +165,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**oversight**, **accountability**, and **timeliness**), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), scaling with [material stake](../core_00.000_preamble.md#material-stake).
 - Downstream:
   - [Chapter Five §5 What System and Institutional Charters Must State](../core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) (5.000 §5) (*what a System Charter or Institutional Charter may point to, and the duty that each pointer resolve*);
   - [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) (19.000 §6.3) (*the Charter Pointer rule for binding stakeholder choice*);
@@ -177,7 +179,9 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice),
   - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), and
   - [Auditability](transparency_and_audit.md#defo11-auditability).
-- Distinguish: a Charter Pointer is the reference a System Charter or Institutional Charter itself carries, and it carries a duty to resolve. It is not the pointer, read-with routing, or express cross-reference that drafting practice uses between owner layers under the non-relocation rule in [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy). Those carry no such duty. It is also not a copy: the substance stays with the document it points to.
+- Distinguish: a Charter Pointer is the reference a System Charter or Institutional Charter itself carries, and it carries a duty to resolve.
+  - It is not the pointer, read-with routing, or express cross-reference that drafting practice uses between owner layers under the non-relocation rule in [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (those carry no such duty).
+  - It is also not a copy: the substance stays with the document it points to.
 
 </details>
 
@@ -227,7 +231,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**oversight**, **accountability**, and **timeliness**), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), scaling with [material stake](../core_00.000_preamble.md#material-stake).
 - Downstream:
   - [Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6) (*how the System Charter or Institutional Charter must provide the map*);
   - [Chapter Six §6 Published Placement, Vacancy, and Substitution](../core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) (6.000 §6) (*the published map of seats*);
@@ -252,7 +256,9 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action),
   - [Auditability](transparency_and_audit.md#defo11-auditability), and
   - [Contestability](accountability_and_redress.md#defa-s17-contestability).
-- Distinguish: a Charter Role Map is not an organization chart or a list of job titles. A title carries no authority over a materially binding act unless the map places it in a seat. The seat types and their boundaries live in [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries), not in this entry. The mechanics of keeping the map current live in [CI-19.205](../z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not here.
+- Distinguish: a Charter Role Map is not an organization chart or a list of job titles. A title carries no authority over a materially binding act unless the map places it in a seat.
+  - The seat types and their boundaries live in [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries), not in this entry.
+  - The mechanics of keeping the map current live in [CI-19.205](../z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not here.
 
 </details>
 
@@ -315,8 +321,11 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
-- Downstream: [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000) (*the duties this chapter places on a System or Institution that holds a System Charter or Institutional Charter*); [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*who must publish one and who may*); [Chapter Five §8 When a Holder Fails the Formation Check](../core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (5.000 §8) (*a failed formation check lands on one office, not on the Chartered Party*).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**oversight**, **accountability**, and **timeliness**), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), scaling with [material stake](../core_00.000_preamble.md#material-stake).
+- Downstream:
+  - [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000) (*the duties this chapter places on a System or Institution that holds a System Charter or Institutional Charter*);
+  - [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*who must publish one and who may*);
+  - [Chapter Five §8 When a Holder Fails the Formation Check](../core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (5.000 §8) (*a failed formation check lands on one office, not on the Chartered Party*).
 - Cluster component: [System Boundaries, Integrity, and Exit](#defc-s9-system-boundaries-integrity-and-exit).
 - Read with:
   - [System](systems_institutions_charters.md#defc-s98-system),
@@ -328,7 +337,8 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality),
   - [Governance](governance_architecture.md#defa-s43-governance), and
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line).
-- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the System Charter or Institutional Charter it holds or must hold, so that one term covers both. It adds no duty, no class, and no formation gate. Whether a System Charter or Institutional Charter is required, and what it must state, are fixed in [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000), and the class that triggers the duty is fixed under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), not in this entry.
+- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the System Charter or Institutional Charter it holds or must hold, so that one term covers both, and it adds no duty, no class, and no formation gate.
+  - Whether a System Charter or Institutional Charter is required, and what it must state, are fixed in [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000), and the class that triggers the duty is fixed under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), not in this entry.
 
 </details>
 
@@ -347,7 +357,8 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - **Not a defense:** A name alone does not establish a chartered party.
   - **Out of scope:**
     - *Unchartered Class P parties and individual seats:*
-      - a Class P [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party) that has not published a System Charter or Institutional Charter and is not required to. It is not a Chartered Party until it publishes. The rules on forming apply to it all the same, and so does the consequence procedure in [Subcore 12-C Consequence Orders and Dissolution](../subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) on a verified trigger carrying the required risk finding;
+      - a Class P [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party) that has not published a System Charter or Institutional Charter and is not required to (it is not a Chartered Party until it publishes):
+        - The rules on forming apply to it all the same, and so does the consequence procedure in [Subcore 12-C Consequence Orders and Dissolution](../subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) on a verified trigger carrying the required risk finding;
       - a sentient who holds an office in a Chartered Party. The holder is a steward of the office, and a failure by the holder lands on that office, not on the Chartered Party; and
       - an office, forum, or governing board inside a Chartered Party, which is one of its seats and not the party itself.
     - *Political communities and formation gates:*
@@ -380,7 +391,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**oversight**, **accountability**, and **timeliness**) and [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
 - Downstream: [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism) (19.000 §3.1) (*the treaty, compact, or Constitutional Charter mechanism family*).
 - Read with:
   - [Documented Legitimacy Mechanism](corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism),
@@ -388,7 +399,10 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Institution](systems_institutions_charters.md#defc-s95-institution),
   - [System Charter](systems_institutions_charters.md#defc-s911-system-charter), and
   - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter).
-- Distinguish: a Constitutional Charter authorizes a political community to govern. It is not a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), which state the scope of a system or institution, it is not an [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), which states how a settled adopter's forum, custodian, and trust arrangements work, and it is not the document by which an organized body adopts this Constitution ([Chapter Twenty-One §12 Ratification and Adoption](../core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12)).
+- Distinguish: a Constitutional Charter authorizes a political community to govern. It is not:
+  - a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), which state the scope of a system or institution;
+  - an [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), which states how a settled adopter's forum, custodian, and trust arrangements work; or
+  - the document by which an organized body adopts this Constitution ([Chapter Twenty-One §12 Ratification and Adoption](../core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12)).
 
 </details>
 
@@ -398,7 +412,8 @@ This file is the constitutional owner of definitions on **systems, institutions,
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The document by which a political community is founded, or its governing authority is authorized, adopted with recorded assent under the treaty, compact, or Constitutional Charter family of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism). A treaty or compact that does the same work between member bodies is read the same way.
+    - **Covers:** The document by which a political community is founded, or its governing authority is authorized, adopted with recorded assent under the treaty, compact, or Constitutional Charter family of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism).
+      - A treaty or compact that does the same work between member bodies is read the same way.
     - **Rule:** Record assent when adopting the document that founds the community or authorizes its governing authority.
     - **Not a defense:** An ordinary operating document does not establish a Constitutional Charter.
   - **Out of scope:**
@@ -430,8 +445,10 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
-- Downstream: [Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes) (2.050 §19.6) (*duties follow the work through reorganization*); [CI-6.205](../z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) and [CI-18.210](../z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*), for institutional design, authority, and redress mechanics.
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**oversight**, **accountability**, and **timeliness**), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), scaling with [material stake](../core_00.000_preamble.md#material-stake).
+- Downstream:
+  - [Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes) (2.050 §19.6) (*duties follow the work through reorganization*);
+  - [CI-6.205](../z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) and [CI-18.210](../z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*), for institutional design, authority, and redress mechanics.
 - Cluster component: [System Boundaries, Integrity, and Exit](#defc-s9-system-boundaries-integrity-and-exit).
 - Read with:
   - [System](systems_institutions_charters.md#defc-s98-system),
@@ -444,7 +461,9 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation),
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line), and
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action).
-- Distinguish: an Institution is defined here by its function, not by legal form or name. [Chapter Nineteen](../core_19.000_governance.md) (19.000) treaty, compact, or Constitutional Charter documents that found a political community are a different matter. The mechanics of forming, staffing, supervising, and dissolving Institutions live in [CI-6.205](../z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (formation), [CI-19.205](../z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*) (staffing), [CI-6.215](../z_corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervision), and [Subcore 12-C §9 Dissolution](../subcore_12.030_consequence_orders_dissolution.md#9-dissolution) (dissolution), not in this entry.
+- Distinguish: an Institution is defined here by its function, not by legal form or name. [Chapter Nineteen](../core_19.000_governance.md) (19.000) treaty, compact, or Constitutional Charter documents that found a political community are a different matter.
+  - Formation and staffing live in [CI-6.205](../z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) and [CI-19.205](../z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*), not in this entry.
+  - Supervision and dissolution live in [CI-6.215](../z_corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) and [Subcore 12-C §9 Dissolution](../subcore_12.030_consequence_orders_dissolution.md#9-dissolution), not in this entry.
 
 </details>
 
@@ -464,7 +483,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - a one-time or ad-hoc group with no continuing mandate or offices;
     - a [System](systems_institutions_charters.md#defc-s98-system), which is a set of components in operation. An Institution may run Systems but is not one;
     - a [Process](systems_institutions_charters.md#defc-s97-process), which is a repeatable sequence. An Institution may own Processes but is not one; and
-    - a single sentient acting alone, even when that sentient holds an office. The office is the Institution; the occupant is a steward of it.
+    - a single sentient acting alone, even when that sentient holds an office. The office is the Institution, and the occupant is a steward of it.
 <a id="institution-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used alongside any other relevant measures to assess responsibility for use of authority.
@@ -492,14 +511,13 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**oversight**, **accountability**, and **timeliness**), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), scaling with [material stake](../core_00.000_preamble.md#material-stake).
 - Downstream:
   - [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000) (*when an Institutional Charter is required, what it states, and how it changes*);
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*the Institutional Charter names or points to the record-opening authority and record custodian for Standing Records concerning its chartered scope*);
   - [Chapter Sixteen §3.3](../core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3) (*institutional mandate and supervised-scope disputes*);
-  - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*); institutional publication of binding-governance and weighting rules under
-  - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
-  - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*).
+  - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
+  - institutional publication of binding-governance and weighting rules under **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) and **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*).
 - Cluster component: [System Boundaries, Integrity, and Exit](#defc-s9-system-boundaries-integrity-and-exit).
 - Read with:
   - [Institution](systems_institutions_charters.md#defc-s95-institution),
@@ -511,7 +529,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line),
   - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation), and
   - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
-- Distinguish: an Institution that runs exactly one System that needs a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) does not publish a second document; its System Charter is its Institutional Charter. A [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter) founds or authorizes a political community; an Institutional Charter states what an Institution says it does.
+- Distinguish: an Institution that runs exactly one System that needs a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) does not publish a second document — its System Charter is its Institutional Charter. A [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter) founds or authorizes a political community, whereas an Institutional Charter states what an Institution says it does.
 
 </details>
 
@@ -566,7 +584,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**oversight**, **accountability**, and **timeliness**), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), scaling with [material stake](../core_00.000_preamble.md#material-stake).
 - Cluster component: [System Boundaries, Integrity, and Exit](#defc-s9-system-boundaries-integrity-and-exit).
 - Read with:
   - [System](systems_institutions_charters.md#defc-s98-system),
@@ -577,7 +595,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution),
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action), and
   - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification).
-- Distinguish: [Due Process](accountability_and_redress.md#defa-s18-due-process) and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) are standards a process must meet; they do not define what a process is. A forum-to-forum transfer under Chapter Fifteen (*Standards, Routing, and Forum Cases*) is a routing act, not a Process in this sense.
+- Distinguish: [Due Process](accountability_and_redress.md#defa-s18-due-process) and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) are standards a process must meet — they do not define what a process is. A forum-to-forum transfer under Chapter Fifteen (*Standards, Routing, and Forum Cases*) is a routing act, not a Process in this sense.
 
 </details>
 
@@ -741,14 +759,13 @@ This file is the constitutional owner of definitions on **systems, institutions,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**oversight**, **accountability**, and **timeliness**), [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), scaling with [material stake](../core_00.000_preamble.md#material-stake).
 - Downstream:
   - [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000) (*when a System Charter is required, what it states, and how it changes*);
   - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System and Institutional Certification Record scope and reopening*);
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*the System Charter names or points to the record-opening authority and record custodian for Standing Records concerning its chartered scope*);
-  - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*); institutional publication of binding-governance and weighting rules under
-  - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /
-  - **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*).
+  - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
+  - institutional publication of binding-governance and weighting rules under **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) and **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*).
 - Cluster component: [System Boundaries, Integrity, and Exit](#defc-s9-system-boundaries-integrity-and-exit).
 - Read with:
   - [System](systems_institutions_charters.md#defc-s98-system),
@@ -764,7 +781,9 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Business Creation](collective_choice_and_association.md#defp-s22-business-creation),
   - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), and
   - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
-- Distinguish: a System Charter covers one System. An Institution that runs more than one System publishes an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), which contains the System Charters. The founding document of a political community is a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter), a different thing. A System Charter may **point to** published [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) process rules; it does not carry that process substance.
+- Distinguish: a System Charter covers one System. An Institution that runs more than one System publishes an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), which contains the System Charters.
+  - The founding document of a political community is a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter), a different thing.
+  - A System Charter may **point to** published [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) process rules, and does not carry that process substance.
 
 </details>
 
@@ -782,8 +801,10 @@ This file is the constitutional owner of definitions on **systems, institutions,
         - affected communities or dependencies where material, together with amendment authority.
       - *Role map, Standing-Record custody, and binding-choice pointers:*
         - the [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), or a [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) to the published document that is the Charter Role Map;
-        - the **record-opening authority** and **record custodian** for [Standing Records](standing.md#defa312-standing-record) concerning the chartered scope and the systems it stewards, which the [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) carries as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](systems_institutions_charters.md#defc-s93-chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
-        - where [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](systems_institutions_charters.md#defc-s91-charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance (for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file).
+        - the **record-opening authority** and **record custodian** for [Standing Records](standing.md#defa312-standing-record) concerning the chartered scope and the systems it stewards:
+          - the [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) carries these as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](systems_institutions_charters.md#defc-s93-chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
+        - where [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](systems_institutions_charters.md#defc-s91-charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance:
+          - for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file.
       Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that System Charter names the Institution as steward and also serves as the Institution's [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter): one document covers both. It supports institutional creation under [System Creation](collective_choice_and_association.md#defp-s25-system-creation) and [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) by making operated scope reviewable without narrowing those floors. A System Charter is required at Class L or higher and voluntary at Class P. The duty to publish a System Charter, its minimum contents, and its amendment and review rules are stated in [Chapter Five System and Institutional Charters](../core_05.000_charters.md#chapter-five-system-and-institutional-charters).
       - *Operational mechanics under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md):*
         - [CI-6.205](../z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (adopt and amend); and
@@ -814,7 +835,10 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - **Primary failure:**
     - operating materially outside chartered scope while the System Charter is offered as current authorization; or
     - System Charter text offered as a substitute for [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) or as proof of classification under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*);
-  - **Secondary failure:** a required System Charter that has not been published, an overdue scheduled review, silent scope expansion, amendment without recorded authority, a record-opening authority or record custodian that is missing, dead, or inside the entity's own control line for records about itself, a missing, dead, or stale Charter Role Map, or — where Def.P2 admission scope applies — missing or dead [Charter Pointers](systems_institutions_charters.md#defc-s91-charter-pointer) to the published binding stakeholder-choice process rules;
+  - **Secondary failure:**
+    - a required System Charter that has not been published, an overdue scheduled review, silent scope expansion, or amendment without recorded authority;
+    - a record-opening authority or record custodian that is missing, dead, or inside the entity's own control line for records about itself, or a missing, dead, or stale Charter Role Map; or
+    - where Def.P2 admission scope applies, missing or dead [Charter Pointers](systems_institutions_charters.md#defc-s91-charter-pointer) to the published binding stakeholder-choice process rules;
   - **Tertiary failure:** System Charter text used to defeat [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity), understate class, narrow [System Creation](collective_choice_and_association.md#defp-s25-system-creation) / [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) floors, or stand in for the Def.P2 decision sequence, weighting model, or rights-collision record.
 
 ---

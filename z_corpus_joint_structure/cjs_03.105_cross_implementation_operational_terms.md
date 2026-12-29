@@ -166,7 +166,8 @@ Constitutional enforcement role
 *In plain terms: a constitutional enforcement role carries out constitutionally grounded duties and orders, including Rights-Floor protections, alignment conditions, institutional-compliance measures, evidence preservation, and anti-capture remedies, within its lawful authority.*
 
 - **What it is**
-  - **In scope:** A constitutional enforcement role implements constitutional duties, forum orders, Rights-Floor protections, system-alignment conditions, institutional-compliance measures, evidence-preservation duties, anti-capture remedies, cross-jurisdiction obligations, or comparable constitutionally grounded enforcement steps. It often requires technical standards, audit trails, forensic methods, system records, disclosure controls, and compliance architecture.
+  - **In scope:** A constitutional enforcement role implements constitutional duties, forum orders, Rights-Floor protections, system-alignment conditions, institutional-compliance measures, evidence-preservation duties, anti-capture remedies, cross-jurisdiction obligations, or comparable constitutionally grounded enforcement steps.
+    - It often requires technical standards, audit trails, forensic methods, system records, disclosure controls, and compliance architecture.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in constitutional enforcement role.
 <a id="constitutional-enforcement-role-a"></a>
 - **How to measure and assess**
@@ -203,7 +204,10 @@ Critical system steward
   - **In scope:** A critical system steward is a [Stewardship role](#stewardship-role) held by an organization whose operation, governance, or continuity is a **non-substitutable or operationally required** dependency for the **operation, recovery, or governance** of a classified critical system, or of a material dependency of one:
     - The organization is an organizational dependency for functioning, maintenance, recovery, or oversight whose **failure, withdrawal, capture, or degradation** would **materially impair** those systems within required operational or recovery timeframes.
     - Systems-layer admission tests remain in [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward).
-  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in critical system steward; [Stewardship](../z_subcore_definitions/stewardship_and_trust.md#defc36-stewardship) as the principle-layer orientation; [Stewardship role](#stewardship-role) as the generic joint role without that load-bearing dependency.
+  - **Out of scope:**
+    - ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in critical system steward;
+    - [Stewardship](../z_subcore_definitions/stewardship_and_trust.md#defc36-stewardship) as the principle-layer orientation; and
+    - [Stewardship role](#stewardship-role) as the generic joint role without that load-bearing dependency.
 <a id="critical-system-steward-a"></a>
 - **How to measure and assess**
   - **Primary measure:** the affected system's [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), the owner-file relationship tests in [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward), and [Dependency](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) substitutability, recovery time, and exit cost under **CJS-3.130 §16** (*dependency integrity and disclosure terms*)
@@ -211,7 +215,10 @@ Critical system steward
     **Primary assessment:** Reviewers must verify that the System Classification Record and [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) relationship tests admit the organization, that it actually operates, governs, recovers, or holds material authority over the affected system or dependency, and that failure, withdrawal, capture, or degradation would materially impair operation, recovery, or governance within the published required timeframes.
 <a id="critical-system-steward-c"></a>
 - **What must hold**
-  - **Primary failure:** Title, contract, org chart, or self-description treated as critical-system-steward status without the functional dependency; a non-substitutable or operationally required organization treated as an ordinary vendor; or a lower classification used to avoid the owner-file overlay where [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) would admit the organization.
+  - **Primary failure:**
+    - Title, contract, org chart, or self-description treated as critical-system-steward status without the functional dependency;
+    - a non-substitutable or operationally required organization treated as an ordinary vendor; or
+    - a lower classification used to avoid the owner-file overlay where [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) would admit the organization.
 
 <a id="delegated-body-and-forum-role-pointer"></a>
 Delegated body and forum-role pointer
@@ -236,11 +243,14 @@ Deposition facilitator or record-preserving testimony role
 *In plain terms: a deposition facilitator, recorder, notary-equivalent, interpreter, community record steward, or similar testimony-support role may preserve testimony without merits, sanction, compulsion, or forum-decision authority unless separately authorized.*
 
 - **What it is**
-  - **In scope:** A deposition facilitator, recorder, notary-equivalent, interpreter, community record steward, or similar testimony-support role may preserve testimony without holding merits, sanction, compulsion, or forum-decision authority unless separately authorized. The competency bar may be lower than for a forum member when the role is limited to notice, neutral session administration, identity and consent checks, recording integrity, accessibility support, objection logging, exhibit handling, and preservation of the official record.
+  - **In scope:** A deposition facilitator, recorder, notary-equivalent, interpreter, community record steward, or similar testimony-support role may preserve testimony without holding merits, sanction, compulsion, or forum-decision authority unless separately authorized.
+    - The competency bar may be lower than for a forum member when the role is limited to notice, neutral session administration, identity and consent checks, recording integrity, accessibility support, objection logging, exhibit handling, and preservation of the official record.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in deposition facilitator or record-preserving testimony role.
 <a id="deposition-facilitator-or-record-preserving-testimony-role-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the role's actual authority, neutrality or disclosed alignment, competence for recording and accessibility duties, consent or compulsion basis, limits on legal or merits advice, chain of custody, correction process, and escalation path to a lawful forum or accountable governance role when the official record will be used for material decisions
+  - **Primary measure:**
+    - the role's actual authority, neutrality or disclosed alignment, competence for recording and accessibility duties, consent or compulsion basis, and limits on legal or merits advice; and
+    - chain of custody, correction process, and escalation path to a lawful forum or accountable governance role when the official record will be used for material decisions.
 
     **Primary assessment:** Reviewers must verify the role's actual authority, neutrality or disclosed alignment, competence for recording and accessibility duties, consent or compulsion basis, limits on legal or merits advice, chain of custody, correction process, and escalation path to a lawful forum or accountable governance role when the official record will be used for material decisions.
 <a id="deposition-facilitator-or-record-preserving-testimony-role-c"></a>
@@ -253,7 +263,8 @@ Local enforcement role
 *In plain terms: a local enforcement role performs on-the-ground execution of lawful orders and immediate safety measures within a bounded locality, facility, community, event, or comparable operational setting.*
 
 - **What it is**
-  - **In scope:** A local enforcement role performs on-the-ground execution of lawful orders and immediate safety measures within a bounded locality, facility, community, event, or comparable operational setting. It may include scene security, emergency stabilization, custody transfer, service of process, access control, immediate protection, execution of forum orders, or comparable local operational acts.
+  - **In scope:** A local enforcement role performs on-the-ground execution of lawful orders and immediate safety measures within a bounded locality, facility, community, event, or comparable operational setting.
+    - It may include scene security, emergency stabilization, custody transfer, service of process, access control, immediate protection, execution of forum orders, or comparable local operational acts.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in local enforcement role.
 <a id="local-enforcement-role-a"></a>
 - **How to measure and assess**
@@ -384,7 +395,8 @@ Identifier rule: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#
   - **Step 3:** **CJS-0.105 §1** (*Cross-File Routing*) mandatory read-with when a topic-router row applies.
 - *Operational terms and finding profiles (steps 4–5):*
   - **Step 4:** Individual **oDef** OP terms (pinned cluster minimum first, then sub-rules).
-  - **Step 5:** Where a finding is **non-compliant** against an **oDef** rule that applies, optional [Non-Compliance Finding Profile](../z_subcore_definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) metadata attaches **to that finding** (not to a sentient). Start from the cluster map's **Default profile** for the cluster that applies. Change it only when the facts of the case call for it, and record any change in the profile's Assessment part. Constitutional frame: [Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles).
+  - **Step 5:** Where a finding is **non-compliant** against an **oDef** rule that applies, optional [Non-Compliance Finding Profile](../z_subcore_definitions/forums_and_routing.md#defa213-non-compliance-finding-profile) metadata attaches **to that finding** (not to a sentient).
+    - Start from the cluster map's **Default profile** for the cluster that applies, change it only when the facts of the case call for it, and record any change in the profile's Assessment part (constitutional frame: [Subcore 3-B, section 5](../subcore_03.020_definition_integrity.md#5-non-compliance-finding-profiles)).
 
 **Constitutional bands**
 

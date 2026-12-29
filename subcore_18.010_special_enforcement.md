@@ -351,7 +351,7 @@ This section governs any use or threat of physical force, and any carrying out o
 <a id="51-exceptional-powers-review-office"></a>
 #### 5.1 Exceptional Powers Review Office
 
-The independent review of force in enforcement is carried out by the **Exceptional Powers Review Office (ERO)**, an Independent Body under [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office), which reviews every exceptional-powers body under [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight). For enforcement:
+The independent review of force in enforcement is carried out by the **Exceptional Powers Review Office (ERO)**, an Independent Office under [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office), which reviews every exceptional-powers body under [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight). For enforcement:
 
 - **What it reviews:** every use or threat of force, every death during enforcement, any death or serious bodily injury caused by enforcement, complaints of mal-enforcement, excessive force, or violations of a Rights Floor during enforcement, and allegations under [Subcore 18-C §7 Enforcement Personnel as Subjects of Allegations](subcore_18.030_domestic_violence_and_coercive_control.md#7-enforcement-personnel-as-subjects-of-allegations), including conduct outside official duties;
 - **Forum duties kept:** the issuing forum keeps its own review duties under [§3.3 Checks and Care](#33-checks-and-care); and

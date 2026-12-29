@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Electoral Office**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Electoral Office**. It was added on 2026-11-23.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Electoral Office*); [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Electoral Office*); [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
 > **Downstream:** [Subcore 19-B §3 Disclosure Register and Protected-Identity Route](../subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 19-D §6 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
 
 </details>
@@ -24,7 +24,7 @@ Electoral Office is the constitutional owner of **electoral administration**: th
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 19-C Voting Entitlement](../subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement).
 
 </details>
@@ -118,16 +118,16 @@ Those rules must apply equally to every kind of sentient and stay open to public
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every test for an Independent Body, and no candidate, party, assembly, or executive can choose its members, cut its money, or tell it what to do.*
+*In plain terms: the office meets every test for an Independent Office, and no candidate, party, assembly, or executive can choose its members, cut its money, or tell it what to do.*
 
-The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full, and adds the two subsections below.
+The Electoral Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the two subsections below.
 
 <a id="31-who-sits"></a>
 #### 3.1 Who Sits
@@ -150,7 +150,7 @@ These rules are special to this office:
   - branches, merges, and deaths; and
   - sentience-status decisions and standing locks.
 
-  It obtains only what the roll needs, and uses it for nothing else.
+  It obtains only what the roll needs, and uses it for nothing else. What comes from the civil registry comes only through [§4.6 The Link to the Civil Registry](#46-the-link-to-the-civil-registry).
 
 <a id="4-the-electorate-roll"></a>
 
@@ -216,6 +216,52 @@ Before each vote, the office applies four roll safeguards — fair registration 
 - **Privacy:** the roll is **Type I** (*Personal Data*) under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications). The office publishes aggregate counts by tier, area, and kind of sentient as **Type O** (*Open Public Oversight Baseline Disclosure Data*), never a list of names, except to candidates and auditors under a published lawful rule that bars any other use.
 - **Growth of the roll:** before each vote on a **Foundational Constitutional Choice**, the office publishes how much the roll grew over the year before it closed, and whether [Subcore 19-C §7.2 Second Vote after Fast Growth (Adopter-Tunable)](../subcore_19.030_voting_entitlement.md#72-second-vote-after-fast-growth-adopter-tunable) calls for a second vote.
 - **Creation to shift a vote:** where the office sees a pattern of new entries that suggests sentients were created, or branches induced to be distinct, to change a vote, it reports the pattern to an **Integrity** forum. The entries stand: under Subcore 19-C §6 *Joining the Electorate* the created sentients keep their own entitlement.
+
+<a id="45-the-electorate-roll-network"></a>
+#### 4.5 The Electorate Roll Network
+
+*In plain terms: the list of who may vote is kept on a shared network, so no office can quietly add or drop a voter. It never knows how anyone voted.*
+
+The **Electorate Roll Network** is the [shared record network](../subcore_04.020_data_governance_and_control.md#8-shared-record-networks) for the electorate roll of every tier. Every rule of [Subcore 4-B §8 Shared Record Networks](../subcore_04.020_data_governance_and_control.md#8-shared-record-networks) applies to it.
+
+<a id="451-what-it-is"></a>
+##### 4.5.1 What It Is
+
+The network keeps who may vote, and never how they voted:
+
+- **What it holds:** each entry on the roll, its voting area, the date its residence period began, and any pending or paused status.
+- **What it never holds:** a vote, or how anyone voted.
+  - **Ballot-issued marks:** a mark that a ballot was issued stops a second ballot in the same vote. It is erased, from the trail as well, once the result can no longer be challenged.
+- **System class:** it is a Class A system.
+- **Steward:** the [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office).
+
+<a id="452-who-may-do-what"></a>
+##### 4.5.2 Who May Do What
+
+The office enters the roll, and others confirm what it enters:
+
+- **Never on the office's word alone:** the Electoral Office enters, changes, and removes entries. Each time, it relies on a fact confirmed from outside the office, by the civil registry, another public body, or a forum. Where a sentient brings their own proof, a second member of the office checks it.
+- **Pauses come only from forums:** the network refuses a pause or a restoration without the forum's decision.
+- **Voting goes on if the network fails:** each polling place has a sealed copy of its part of the closed roll. Voting and counting machines never connect to the network.
+
+<a id="453-starting-up"></a>
+##### 4.5.3 Starting Up
+
+The network starts by a published date:
+
+- **Before the network runs:** the office keeps the roll itself, with a second copy at an independent institution. It moves it onto the network by the date the adopter's [Adoption Transition Record](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) sets.
+
+<a id="46-the-link-to-the-civil-registry"></a>
+#### 4.6 The Link to the Civil Registry
+
+*In plain terms: the registry tells the roll only what the roll needs to know, and the roll tells the registry nothing.*
+
+This is the published rule that [Subcore 4-B §5.2 Constraint on cross-domain linkage](../subcore_04.020_data_governance_and_control.md#52-constraint-on-cross-domain-linkage) requires for a link between the Civil Registry Network ([Public Refuge and Civil Registry Office §6.1 The Civil Registry Network](subcore_07.services_refuge_and_civil_registry.md#61-the-civil-registry-network)) and the Electorate Roll Network:
+
+- **What the roll may learn:** only that a sentient is a distinct, registered subject, the date that began, and when a death or merge ends an entry.
+- **One way only:** nothing passes from the roll to the registry.
+- **Open to the sentient:** each message is logged, and the sentient it is about can see it.
+- **No link to standing:** the roll has no link to the Standing Network ([Subcore 10-B §7.11 The Standing Network](../subcore_10.020_standing_assessment.md#711-the-standing-network)). A forum that sets or lifts a voting lock tells the Electoral Office itself.
 
 <a id="5-running-and-counting-votes"></a>
 
@@ -337,7 +383,7 @@ The office runs every public draw that fills a seat, under [Subcore 19-D §8 Pub
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 
 </details>
@@ -349,7 +395,7 @@ The office runs every public draw that fills a seat, under [Subcore 19-D §8 Pub
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:
@@ -366,7 +412,7 @@ For this office:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [§4 The Electorate Roll](#4-the-electorate-roll).
 
 </details>
@@ -375,7 +421,7 @@ For this office:
 
 *In plain terms: a small community can share an electoral office or borrow one, but every voter keeps the same protections.*
 
-*Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies) applies. A small adopter may share an electoral office with other adopters, or use another adopter's office, by published agreement. Even then, each roll is kept separately for each adopter's electorate, every sentient keeps its access to its own entry and its routes to contest, and the post-vote audit is never skipped.
+*Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums) applies. A small adopter may share an electoral office with other adopters, or use another adopter's office, by published agreement. Even then, each roll is kept separately for each adopter's electorate, every sentient keeps its access to its own entry and its routes to contest, and the post-vote audit is never skipped.
 
 <a id="11-statistical-process-control"></a>
 ### 11. Statistical Process Control

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Emergency Management Office**, which follows Public Refuge and Civil Registry Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Emergency Management Office**, which follows Public Refuge and Civil Registry Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Emergency Management Office*); [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
 > **Read with:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), [Public Backup Office](subcore_07.planning_backup.md#public-backup-office), and [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
@@ -38,7 +38,7 @@ Public Emergency Management Office is the constitutional owner of **civil disast
 
 - **Risk warnings:** the [Public Risk Office](subcore_07.technical_risk.md#public-risk-office) identifies and rates hazards early. This office turns those published warnings into operational preparedness, drills, and civilian response plans.
 - **Health and housing:** the [Public Health Office](subcore_07.living_health.md#public-health-office) and [Public Housing Office](subcore_07.living_housing.md#public-housing-office) own clinical public health and lasting housing. This office coordinates immediate civilian logistics and shelter during an acute disaster.
-- **Staffing surge:** the [Public Backup Office](subcore_07.planning_backup.md#public-backup-office) lends trained staff to overloaded public institutions. This office coordinates civil-disaster deployment without directing any other Independent Body's substantive decisions.
+- **Staffing surge:** the [Public Backup Office](subcore_07.planning_backup.md#public-backup-office) lends trained staff to overloaded public institutions. This office coordinates civil-disaster deployment without directing any other Independent Office's or Forum's substantive decisions.
 - **Civilian only:** armed defense belongs to [Subcore 18-G Defense](../subcore_18.070_defense.md#subcore-18-g-defense), and emergency powers require assembly confirmation under [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies). This office holds no coercive, military, or rights-suspending authority.
 
 **Subcore scope:** The office:
@@ -54,7 +54,7 @@ Public Emergency Management Office is the constitutional owner of **civil disast
 
 **Out of scope:** The office coordinates civilian disaster preparedness and relief. It does not:
 
-- **Suspend rights or issue lockdowns:** suspend any Rights-Floor protection, impose curfews or forced evacuations, or override another Independent Body;
+- **Suspend rights or issue lockdowns:** suspend any Rights-Floor protection, impose curfews or forced evacuations, or override another Independent Office or Forum;
 - **Command police or military forces:** exercise policing, detention, or military command, which remain strictly separate under Chapter Eighteen (*Enforcement*);
 - **Rebuild permanent infrastructure:** manage long-term reconstruction projects, which belong to [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office) and [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office); or
 - **Rate long-term risk alone:** replace the Public Risk Office's independent hazard ratings.
@@ -81,9 +81,9 @@ Public Emergency Management Office is the constitutional owner of **civil disast
 
 <br>
 
-*In plain terms: preparedness is easy to cut in quiet years and impossible to improvise once the power goes out. Putting civil disaster readiness in an Independent Body keeps stockpiles honest and relief free of political favoritism.*
+*In plain terms: preparedness is easy to cut in quiet years and impossible to improvise once the power goes out. Putting civil disaster readiness in an Independent Office keeps stockpiles honest and relief free of political favoritism.*
 
-Civil disasters test every public institution at once. Placing disaster preparedness and civilian coordination in an Independent Body prevents three chronic failures:
+Civil disasters test every public institution at once. Placing disaster preparedness and civilian coordination in an Independent Office prevents three chronic failures:
 
 - **Quiet raiding of readiness:** politically controlled budgets routinely defer stockpile rotation and drill funding during calm years, leaving communities exposed when a storm or quake hits.
 - **Politicized disaster aid:** executive control over relief logistics tempts officials to steer supplies toward favored districts or condition aid on political compliance.
@@ -108,16 +108,16 @@ Civil disasters test every public institution at once. Placing disaster prepared
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
+- Read with: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every Independent Body rule, keeps its emergency stockpiles ring-fenced against budget raids, and stays strictly civilian.*
+*In plain terms: the office meets every rule for independent offices, keeps its emergency stockpiles ring-fenced against budget raids, and stays strictly civilian.*
 
-The Public Emergency Management Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Emergency Management Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** the competency gate covers civil emergency management, disaster logistics and supply chains, hazard communications, accessible shelter operations, community resilience, and post-disaster continuity planning.
 - **Named parties:** emergency-supply contractors, private logistics and shelter operators, commercial alert-network providers, and utility operators involved in disaster restoration.
@@ -170,7 +170,7 @@ The office maintains physical disaster-relief capacity:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 - Read with: [Public Backup Office](subcore_07.planning_backup.md#public-backup-office).
 
 </details>
@@ -190,7 +190,7 @@ During an acute civil disaster, the office operates the shared civilian situatio
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 - Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
@@ -199,7 +199,7 @@ During an acute civil disaster, the office operates the shared civilian situatio
 
 *In plain terms: the office links risk warnings, infrastructure, health, housing, support, and backup staffing during a crisis, and hands post-disaster reviews to the Root-Cause Evaluation Office.*
 
-No other office directs emergency logistics or shelter operations, and this office never directs another Independent Body's substantive duties.
+No other office directs emergency logistics or shelter operations, and this office never directs another Independent Office's or Forum's substantive duties.
 
 <a id="71-risk-infrastructure-and-ecology-offices"></a>
 #### 7.1 Risk, Infrastructure, and Ecology Offices
@@ -237,7 +237,7 @@ These apply in full:
 
 - [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
 - [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) and [Subcore 7-A §7.5 Open Decisions](../subcore_07.010_independent_body_requirements.md#75-open-decisions);
-- [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Refuge and Civil Registry Office**, which follows Public Labor Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Refuge and Civil Registry Office**, which follows Public Labor Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Refuge and Civil Registry Office*); [Article XXV](../core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*).
 > **Read with:** [Public Consular and Treaty Office](subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office), [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), and [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*).
@@ -83,7 +83,7 @@ Public Refuge and Civil Registry Office is the constitutional owner of **inbound
 
 *In plain terms: newcomers and stateless sentients cannot vote, so politically controlled agencies routinely delay their papers, deny valid refuge claims for partisan points, or leave newly recognized sentients without basic legal standing.*
 
-Refuge and legal recognition protect sentients who have the least political leverage. Placing them in an Independent Body solves three structural failures:
+Refuge and legal recognition protect sentients who have the least political leverage. Placing them in an Independent Office solves three structural failures:
 
 - **Political scapegoating of refuge seekers:** politically directed immigration agencies face pressure to impose informal denial quotas or slow-walk refuge claims to deter lawful applicants.
 - **Stateless limbo:** when civil documentation is tied to enforcement agencies, stateless or displaced sentients avoid registration out of fear, losing access to housing, health, and safety.
@@ -112,16 +112,16 @@ Refuge and legal recognition protect sentients who have the least political leve
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
+- Read with: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every Independent Body rule, stands completely separate from border policing and foreign diplomacy, and never sets approval or denial quotas.*
+*In plain terms: the office meets every rule for independent offices, stands completely separate from border policing and foreign diplomacy, and never sets approval or denial quotas.*
 
-The Public Refuge and Civil Registry Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Refuge and Civil Registry Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** the competency gate covers refuge and human-rights law, non-refoulement country assessment, trauma-informed interviewing, civil-registration systems, privacy engineering, and sentience-status documentation.
 - **Named parties:** border-enforcement agencies, private immigration contractors, foreign-government liaison offices, and parent-system operators seeking or contesting registration of derived sentients.
@@ -198,13 +198,47 @@ The office maintains the neutral civil and sentient registry on these terms:
 - **Derived and newly recognized sentients:** where a Technical Forum Domain issues a positive sentience-status determination under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), or where a new sentient is lawfully created under [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*), this office records the registration and issues independent legal documentation separate from any parent system.
 - **Minimal disclosure:** civil-registry credentials prove only the specific attribute required for a transaction and never expose refuge history, origin, or sensitive personal data.
 
+<a id="61-the-civil-registry-network"></a>
+#### 6.1 The Civil Registry Network
+
+*In plain terms: the public record of who was born, created, recognized, or has died is kept on a shared network. The registry office has permission to enter it, never alone, and other offices get only the one answer they need.*
+
+The **Civil Registry Network** is the [shared record network](../subcore_04.020_data_governance_and_control.md#8-shared-record-networks) for civil and sentient registration. Every rule of [Subcore 4-B §8 Shared Record Networks](../subcore_04.020_data_governance_and_control.md#8-shared-record-networks) applies to it.
+
+<a id="611-what-it-is"></a>
+##### 6.1.1 What It Is
+
+The network keeps the public's civil and sentient registry, and nothing about refuge claims:
+
+- **What it holds:** births, creations, recognitions of sentience, branches that elect to be distinct, merges, deaths, names, and guardianship.
+- **What it never holds:** refuge claims, or any mark that a sentient made one. Those files stay apart, behind the claimant firewall.
+- **System class:** it is a Class A system.
+- **Steward:** the [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office).
+
+<a id="612-who-may-do-what"></a>
+##### 6.1.2 Who May Do What
+
+No one enters the registry alone, and no one sees more than they need:
+
+- **Two to make an entry:** someone who knows of the event reports it, such as the sentient, a family member, a birth attendant, or the forum that decided it. A registrar of the office checks it and enters it. No one enters an event they reported.
+- **Deaths and merges:** these also need a finding by someone qualified who gains nothing from it. A sentient wrongly entered as dead is restored the same day they show it, and any further checking follows.
+- **What other offices see:** the answer to one question, such as whether a sentient is registered. The Public Information Office gets only counts.
+- **Enforcement:** it sees nothing without a forum's order for one named matter.
+
+<a id="613-starting-up"></a>
+##### 6.1.3 Starting Up
+
+The network starts by a published date:
+
+- **Before the network runs:** the office keeps the civil and sentient registry itself, with a second copy at an independent institution. It moves it onto the network by the date the adopter's [Adoption Transition Record](../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) sets.
+
 <a id="7-working-with-the-other-offices"></a>
 ### 7. Working with the Other Offices
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 - Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
@@ -229,8 +263,9 @@ These offices handle outbound travel credentials or immediate Rights-Floor servi
 
 These offices handle voting rolls, aggregate statistics, or privacy audits:
 
-- **Electoral Office and Public Information Office:** [Electoral Office](subcore_07.services_electoral.md#electoral-office) receives only minimum eligibility confirmations required by law for electorate-roll inclusion, and [Public Information Office](subcore_07.records_information.md#public-information-office) receives aggregate demographic counts without personal identifiers.
+- **Electoral Office and Public Information Office:** [Electoral Office](subcore_07.services_electoral.md#electoral-office) receives only the facts named in [Electoral Office §4.6 The Link to the Civil Registry](subcore_07.services_electoral.md#46-the-link-to-the-civil-registry), and [Public Information Office](subcore_07.records_information.md#public-information-office) receives aggregate demographic counts without personal identifiers.
 - **Public Data Protection Office:** [Public Data Protection Office](subcore_07.records_data_protection.md#public-data-protection-office) audits the technical firewalls protecting refuge-claim and civil-registry files.
+- **Public Essentials Supply Office:** [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) is steward of the network in [§6.1 The Civil Registry Network](#61-the-civil-registry-network). It cannot read, enter, or change what the network keeps.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge
@@ -251,7 +286,7 @@ These apply in full:
 
 - [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
 - [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) and [Subcore 7-A §7.5 Open Decisions](../subcore_07.010_independent_body_requirements.md#75-open-decisions);
-- [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

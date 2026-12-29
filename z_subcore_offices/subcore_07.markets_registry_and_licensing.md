@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Registry and Licensing Office**, which follows Public Advocate Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Registry and Licensing Office**, which follows Public Advocate Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Registry and Licensing Office*); [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*); [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*).
 > **Read with:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), [Public Contracting Office](subcore_07.finance_contracting.md#public-contracting-office), and [Subcore 11-A §4.2 Guarding against Gatekeeping](../subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
@@ -83,7 +83,7 @@ Public Registry and Licensing Office is the constitutional owner of **neutral in
 
 *In plain terms: when incumbent guilds control licensing boards, they turn safety tests into entry walls that raise prices and block newcomers. And when business registries hide real owners, violators just dissolve one shell and open another the next morning.*
 
-Neutral registration and fair licensing protect both economic opportunity and public accountability. Placing them in an Independent Body solves three recurring failures:
+Neutral registration and fair licensing protect both economic opportunity and public accountability. Placing them in an Independent Office solves three recurring failures:
 
 - **Guild capture of licensing:** self-regulated trade boards routinely add costly seat-time requirements, arbitrary caps, and sponsorship barriers that have nothing to do with public safety.
 - **Shell-entity evasion:** opaque corporate registries let actors with active standing locks or unpaid remedy orders hide behind nominee directors and layered holding entities.
@@ -108,16 +108,16 @@ Neutral registration and fair licensing protect both economic opportunity and pu
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
+- Read with: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every Independent Body rule, is never controlled by incumbent trade associations, and is funded by its protected floor rather than licensing fees.*
+*In plain terms: the office meets every rule for independent offices, is never controlled by incumbent trade associations, and is funded by its protected floor rather than licensing fees.*
 
-The Public Registry and Licensing Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Registry and Licensing Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** the competency gate covers corporate and cooperative registry administration, beneficial-ownership verification, psychometrics and fair competency assessment, occupational risk analysis, and administrative law.
 - **Named parties:** trade associations, professional guilds, accredited training schools, corporate-formation intermediaries, and dominant incumbents in licensed fields.
@@ -191,7 +191,7 @@ The office administers statutory practice licenses and clearances on strict anti
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 - Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
@@ -237,7 +237,7 @@ These apply in full:
 
 - [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
 - [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) and [Subcore 7-A §7.5 Open Decisions](../subcore_07.010_independent_body_requirements.md#75-open-decisions);
-- [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

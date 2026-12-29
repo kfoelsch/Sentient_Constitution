@@ -506,7 +506,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 *In plain terms: anyone who decides, reviews, audits, or advises for others says what ties and stakes they have, keeps that up to date, and steps aside when those ties would sway them. What they disclose is checked, and nobody is the only judge of whether they themselves should have stepped aside.*
 
-**Disclosure and recusal** is the governance discipline that keeps a decision about others free of the decider's own stake. It binds every sentient who decides, reviews, audits, or advises on others' behalf: members of assemblies, forums, and Independent Bodies, and the role holders of Institutions and Systems.
+**Disclosure and recusal** is the governance discipline that keeps a decision about others free of the decider's own stake. It binds every sentient who decides, reviews, audits, or advises on others' behalf: members of assemblies, forums, and Independent Offices and Forums, and the role holders of Institutions and Systems.
 
 - **Ongoing disclosure:** they disclose their material affiliations, dependencies, and conflicts, and keep the disclosure current.
 - **Recusal:** recusal is available, and is used, where their impartiality is materially compromised.
@@ -531,7 +531,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
   - [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) (16.000 §7).
 - Downstream:
-  - [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*No dual roles*);
+  - [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3) (*No dual roles*);
   - [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), whose reviewer may not include decision-makers from the reviewed body's recent panels;
   - [§17.9 Private Primary Roles](#179-private-primary-roles), which applies the same discipline to large private institutions.
 </details>
@@ -547,7 +547,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 *In plain terms: one sentient may hold a seat with real power over others in only one public institution at a time. Ordinary public jobs, volunteer work, and being drawn by lot for one matter are not limited. Seats that check each other can never be held together.*
 
-**One public Primary Role** is the governance discipline that keeps public power spread out and every form of oversight real. A sentient may hold a [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role) in only one public institution at a time: a public body, a forum, an Independent Body, or an assembly. Every Primary Role is disclosed under §17.7 (*Disclosure and Recusal*).
+**One public Primary Role** is the governance discipline that keeps public power spread out and every form of oversight real. A sentient may hold a [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role) in only one public institution at a time: a public body, a forum, an Independent Office, or an assembly. Every Primary Role is disclosed under §17.7 (*Disclosure and Recusal*).
 
 <a id="1781-what-is-not-limited"></a>
 ##### 17.8.1 What Is Not Limited

@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Standards Office**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Standards Office**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Standards Office*); [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Standards Office*); [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
 > **Read with:** [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Article II](../core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office), [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office), [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office), [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office), and [Public Contracting Office](subcore_07.finance_contracting.md#public-contracting-office).
 > **Downstream:** adopted implementation text that sets division panel sizes, equivalency test procedures, open reference-design libraries, and registry formats.
 
@@ -21,7 +21,7 @@ Public Standards Office is the constitutional owner of **proactive public techni
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*); [Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2).
 
 </details>
@@ -30,7 +30,7 @@ Public Standards Office is the constitutional owner of **proactive public techni
 
 *In plain terms: good public rules need honest, open technical standards — for bridges, cybersecurity, AI safety, repairable products, medicines, and chemicals — that are never locked behind paywalls or written by industry lobbyists. This independent office drafts free, performance-based standards and open reference designs across nine core divisions, checks proprietary formulas confidentially while publishing every hazard and unknown, and lets assemblies decide which codes bind the wider public.*
 
-**Purpose:** This subcore establishes the Public Standards Office as an independent [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies) body responsible for proactive public technical standard-setting, modular reference designs, and verification registries that remain free of paywalls and industry capture.
+**Purpose:** This subcore establishes the Public Standards Office as an independent [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums) body responsible for proactive public technical standard-setting, modular reference designs, and verification registries that remain free of paywalls and industry capture.
 
 **Role:** Where it sits:
 
@@ -52,7 +52,7 @@ Public Standards Office is the constitutional owner of **proactive public techni
   - lets adopters open additional technical divisions under the same constitutional safeguards without amendment (§6 *Extensible Technical Divisions*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other institutions (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office writes open technical standards and verifies technical data. It does not:
@@ -78,7 +78,7 @@ Public Standards Office is the constitutional owner of **proactive public techni
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](../core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000).
+- Upstream: [Chapter Seven §2 Why Independent Offices and Forums Exist](../core_07.000_independent_bodies.md#2-why-independent-offices-and-forums-exist) (7.000 §2); [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000).
 - Read with: [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
 
 </details>
@@ -87,7 +87,7 @@ Public Standards Office is the constitutional owner of **proactive public techni
 
 *In plain terms: when industries fund their own standard-setters, codes end up behind paywalls, favor incumbent materials, and treat new chemicals as safe until proven harmful. Putting proactive standard-setting in one publicly funded office with firewalled specialist panels keeps standards free, honest, and separate from both builders and lobbyists.*
 
-When a building agency writes its own engineering standards, it faces pressure to cut corners to stretch budgets or gold-plate specifications. When private associations write building, pharmaceutical, or chemical standards on industry user fees, codes become paywalled barriers that lock in incumbent suppliers and allow "regrettable substitution" of unstudied chemical cousins. Housing nine core technical divisions under one publicly funded Independent Body gives every domain the same open, performance-based, anti-capture floor without multiplying separate offices across Chapter Seven (*Independent Bodies*).
+When a building agency writes its own engineering standards, it faces pressure to cut corners to stretch budgets or gold-plate specifications. When private associations write building, pharmaceutical, or chemical standards on industry user fees, codes become paywalled barriers that lock in incumbent suppliers and allow "regrettable substitution" of unstudied chemical cousins. Housing nine core technical divisions under one publicly funded Independent Office gives every domain the same open, performance-based, anti-capture floor without multiplying separate offices across Chapter Seven (*Independent Offices and Forums*).
 
 **Grounded in:**
 
@@ -109,16 +109,16 @@ When a building agency writes its own engineering standards, it faces pressure t
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, each technical division has its own firewalled specialist panel drawn by lot, and no industry user fees are ever allowed.*
+*In plain terms: the office meets every Chapter Seven (Independent Offices and Forums) independence rule, each technical division has its own firewalled specialist panel drawn by lot, and no industry user fees are ever allowed.*
 
-The Public Standards Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Standards Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** the office-wide gate covers open technical standard-setting, performance-based testing, anti-capture governance, and equivalency review, while each specialist division panel adds the domain-specific engineering, scientific, medical, or ecological competencies of that division.
 - **Seats and terms:** each technical division under §5 (*Nine Core Technical Divisions*) and §6 (*Extensible Technical Divisions*) is governed by its own competency-gated specialist panel drawn by lot under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition), with conflict screening barring any [material stake](../core_00.000_preamble.md#material-stake) in industries governed by that division's standards.
@@ -131,7 +131,7 @@ The Public Standards Office is an Independent Body and meets [Chapter Seven §3 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*); [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide) (17.000 §3).
 
 </details>
@@ -166,7 +166,7 @@ Every division handles proprietary checks, adoption, and updates on these terms:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*); [Article II](../core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*).
 
 </details>
@@ -220,7 +220,7 @@ These three divisions set open technical baselines for biological safety, medica
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide) (17.000 §3).
 
 </details>
@@ -231,13 +231,13 @@ These three divisions set open technical baselines for biological safety, medica
 
 An adopter's assembly (or the office on a published risk-backed proposal approved by the assembly) may establish additional technical divisions — such as aviation, maritime transport, or robotics — in adopted implementation text without constitutional amendment. Every added division automatically carries every safeguard of §3 (*Independence and Placement*) and §4 (*Universal Standards Rules*), including public-only funding, a firewalled sortition panel, open-access publication, and an equivalency pathway.
 
-<a id="7-working-with-other-bodies"></a>
-### 7. Working with Other Bodies
+<a id="7-working-with-other-institutions"></a>
+### 7. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Risk Office](subcore_07.technical_risk.md#public-risk-office); [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
 
 </details>
@@ -271,7 +271,7 @@ For hazards and the evidence behind them, the office works with these institutio
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3); [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 - Read with: [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -283,7 +283,7 @@ For hazards and the evidence behind them, the office works with these institutio
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

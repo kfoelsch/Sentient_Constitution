@@ -140,7 +140,7 @@ Subcore 8-B sets how a system is evaluated. An evaluation run or chosen by the s
   - **Seat placement and forum rules:**
     - [Charter Role Map](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) (*where the seats for a certification are placed*);
     - [Chapter Sixteen §3](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication) (16.000 §3) (*forum families, Integrity-led alignment certification, component referral, and validation*);
-    - [Chapter Fifteen §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*transfer, consolidation, and anti-self-judging*); Timeliness measurement family (*Timely Resolution and anti-delay discipline*);
+    - [Chapter Fifteen §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*transfer, consolidation, and anti-self-judging*) and Timeliness measurement family (*Timely Resolution and anti-delay discipline*);
   - **Tetrad and contest:**
     - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness**;
     - [Contestability](z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
@@ -223,12 +223,12 @@ Here, each family gets only its bounded role in producing, supervising, or chall
 Who holds each of the four seats in a system certification is set out in full in [Subcore 8-C §3 Four Seats in a Certification](subcore_08.030_certification_seats_forum_roles_sequence.md#3-four-seats-in-a-certification). Their guarantees are:
 
 - **Seats and checkers:**
-  - **Four seats, as Chapter Six (*Functional Independence and Separation of Duties*) names them:** every certification pass has the initiating, verify-or-authorize, record, and contest seats of [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); this adds no seat and relaxes no rule of Chapter Six (*Functional Independence and Separation of Duties*).
-  - **The operator does not pick its checker:** the Charter Role Map does not place the verify-or-authorize seat; the lead forum and the component authorities are assigned under [§3.2 Supervisory Sequence](#32-supervisory-sequence) and Chapter Fifteen (*Standards, Routing, and Forum Cases*).
+  - **Four seats, as Chapter Six (*Functional Independence and Separation of Duties*) names them:** every certification pass has the initiating, verify-or-authorize, record, and contest seats of [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement). This adds no seat and relaxes no rule of Chapter Six (*Functional Independence and Separation of Duties*).
+  - **The operator does not pick its checker:** the Charter Role Map does not place the verify-or-authorize seat. The lead forum and the component authorities are assigned under [§3.2 Supervisory Sequence](#32-supervisory-sequence) and Chapter Fifteen (*Standards, Routing, and Forum Cases*).
 - **Independence and separation:**
-  - **Outside the operator:** everyone who holds a verify-or-authorize seat is outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of the operator and the proponent and has no interest the outcome decides, and the record seat and the contest seat it names sit outside that line too; a seat placement that fails this is not valid, whatever any Charter Role Map says.
+  - **Outside the operator:** everyone who holds a verify-or-authorize seat is outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of the operator and the proponent and has no interest the outcome decides, and the record seat and the contest seat it names sit outside that line too. A seat placement that fails this is not valid, whatever any Charter Role Map says.
   - **No merging by family label:** a forum family may hold different seats on different acts, but may not use its family label to merge seats that Chapter Six (*Functional Independence and Separation of Duties*) keeps apart on the same act.
-  - **The lead does not keep the System Certification Record:** the lead forum directs the sequence but does not hold the record seat; the record holder enters what the deciding forums determined and decides nothing itself.
+  - **The lead does not keep the System Certification Record:** the lead forum directs the sequence but does not hold the record seat. The record holder enters what the deciding forums determined and decides nothing itself.
 
 <a id="312-technical-forums"></a>
 
@@ -300,7 +300,8 @@ The **supervisory sequence** is the step-by-step order in which forums supervise
 - *Lead coordination, component findings, and holds (steps 1–3):*
   - **Step 1 — Integrity leads:** an Integrity Forum leads each certification pass, including one that ends in withdrawal or non-certification, unless Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lead for the primary stake, and one coordinated System Certification Record is opened for that pass.
   - **Step 2 — Bounded component findings:** each assigned forum family gives its findings only within its lawful jurisdiction.
-  - **Step 3 — Nothing authorized before the work is done:** the lead forum refers, sends for ruling, or stays any component question that belongs mainly to another family, and it cannot authorize an affected scope, or remove or significantly loosen its certification conditions, until the required component work is finished. Limited operation needs a completed finding, and silence is never approval.
+  - **Step 3 — Nothing authorized before the work is done:** the lead forum refers, sends for ruling, or stays any component question that belongs mainly to another family, and it cannot authorize an affected scope, or remove or significantly loosen its certification conditions, until the required component work is finished.
+    - Limited operation needs a completed finding, and silence is never approval.
 - *Decision transparency, constitutional rulings, and single file (steps 4–6):*
   - **Step 4 — Everything stated at decision:** the System Certification Record states who gave each component finding, what it says, and every unresolved item, certification condition, and reliance limit.
   - **Step 5 — Constitutional points ruled first:** where constitutional meaning, validity, or class-wide structural remedy is materially at issue, the question is sent for ruling or escalated before the matter is treated as finally resolved on that point.
@@ -336,8 +337,8 @@ Every submission made during review goes into one **review submissions log**, ke
   - **What the record seat holder does:** it logs the submission with its date, its source, and the forum it bears on. It tells the submitter it was received, sends it to that forum, and later enters what the forum did with it.
 - **Fair handling:**
   - **No gatekeeping:** the record seat holder does not judge a submission's relevance or weight, and may not refuse, drop, or delay it.
-  - **Anonymous and confidential submissions:** a submitter may ask to stay anonymous or confidential; until the lead forum decides, the submitter's identity and anything in the submission that would reveal it are withheld from everyone, the operator included:
-    - If the lead forum finds confidentiality warranted, in the way [Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) protects a reporter, the identity stays withheld and the submission is still logged and sent on; if not warranted, it tells the submitter before anything is disclosed, and the submitter may withdraw the submission.
+  - **Anonymous and confidential submissions:** a submitter may ask to stay anonymous or confidential. Until the lead forum decides, the submitter's identity and anything in the submission that would reveal it are withheld from everyone, the operator included:
+    - If the lead forum finds confidentiality warranted, in the way [Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) protects a reporter, the identity stays withheld and the submission is still logged and sent on. If not warranted, it tells the submitter before anything is disclosed, and the submitter may withdraw the submission.
     - Retaliation against a submitter, or interference with submitting, is [Protected Reporting Retaliation and Access Interference](z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 - **Publication:**
   - **Who can see the log:** anyone. The log is published with the System Certification Record, and the disclosure rules in [Subcore 8-F §3.2 Transparency and Auditability of the System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) apply, so only a limit justified by safety or security may keep an entry from view.
@@ -549,7 +550,8 @@ flowchart TB
 
 - **Certified and published:**
   - **Certified:** its System Certification Record carries provisional or full certification, with or without certification conditions;
-  - **Published, with the challenge path open:** the completed outcome has been accessibly published, and the published record challenge path under [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) is open. Go-live follows the outcome. So the path opens when the outcome is published, in time for a challenge to be filed, and reliance stayed, before the system goes live;
+  - **Published, with the challenge path open:** the completed outcome has been accessibly published, and the published record challenge path under [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) is open.
+    - Go-live follows the outcome, so the path opens when the outcome is published, in time for a challenge to be filed, and reliance stayed, before the system goes live;
 - **Waiting and verified:**
   - **Notice interval elapsed:** the notice interval set on the System Certification Record, as explained below, has run;
   - **Certification conditions verified:** every certification condition required before go-live has been independently verified; and
@@ -568,7 +570,8 @@ A system that is Not Certified, including one whose certification is deferred or
 These rules apply to the notice interval.
 
 - The interval must scale to system class, material impact, and dependency. It must also scale to the time affected sentients reasonably need to understand the outcome, file a challenge, and seek interim protection before reliance becomes irreversible.
-- The forum must state its reasons for the interval. It must identify the receiving authority and the authority able to stay or limit reliance inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)). It must also state the applicable tier windows under [§3.3 Contestability Chain](#33-contestability-chain).
+- The forum must state its reasons for the interval and identify the receiving authority and the authority able to stay or limit reliance inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)).
+  - It must also state the applicable tier windows under [§3.3 Contestability Chain](#33-contestability-chain).
 - Filing a challenge does not itself impose an automatic stay. Interim protection is decided under the applicable forum process.
 - The notice interval does not extend challenge-response or review deadlines under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
 
@@ -609,7 +612,8 @@ If a system was already running when an organization adopted this constitution, 
   - The exception covers the Adoption Transition period only.
 - **New systems and missed deadlines:**
   - A new system, or a material expansion of an operating one, gets no grace period. It must be certified before it goes live, like any other new system (the Go-Live Gate above).
-  - If a system's Adoption Transition window ends without provisional or full certification, it has missed its deadline. Absent a documented reauthorization showing under [Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*), that is an Adoption Transition milestone failure and opens [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). The gap does not become the new normal by lasting.
+  - If a system's Adoption Transition window ends without provisional or full certification, it has missed its deadline.
+    - Absent a documented reauthorization showing under [Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*), that is an Adoption Transition milestone failure and opens [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). The gap does not become the new normal by lasting.
 
 <a id="412-pilots"></a>
 
@@ -732,7 +736,8 @@ The forum states one of:
   - **Ready:** willing and able. Certification conditions and bounded authorization proceed as [§4.1 Go-Live Gate](#41-go-live-gate) states.
   - **Ready with support:** willing, but short in one capacity that outside support can close. The certification conditions name the support, who gives it, and by when.
 - **Not ready:**
-  - **Willing, not able:** willing, but the correction cannot be done inside the clock or at all, because the cause is outside the operator's control or the means are not there. This is not misconduct and supplies no violation input. The forum considers scope contraction, handover to a capable steward, or step-down before it reaches [§4.4 Denial and Revocation](#44-denial-and-revocation).
+  - **Willing, not able:** willing, but the correction cannot be done inside the clock or at all, because the cause is outside the operator's control or the means are not there (this is not misconduct and supplies no violation input).
+    - The forum considers scope contraction, handover to a capable steward, or step-down before it reaches [§4.4 Denial and Revocation](#44-denial-and-revocation).
   - **Able, not willing:** capable, but declines, delays, or works against the correction.
   - **Neither willing nor able:** the operator will not and cannot.
 - **Undecided:**
@@ -848,7 +853,7 @@ Referrals go to the forum with jurisdiction over the matter, and standing conseq
 - **Referral:** the lead forum refers the matter to the forum that has jurisdiction over the type of certification problem identified. This file decides none of what that forum decides.
   - **To the forum over a named sentient:** where the certification finding rests on a sentient's use of the system to carry out a violation, the lead forum refers the facts to the forum with jurisdiction over that sentient.
   - **To a lock or an Interim Hold:** for a verified finding of violation, the matter goes to the standing lock that [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) provides for it. Where only the grounds for an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) are met, it goes to an Interim Hold under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
-- **Standing:** a denial or revocation does not itself change anyone's standing; [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) alone decide that.
+- **Standing:** a denial or revocation does not itself change anyone's standing. [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) alone decide that.
   - Underlying facts can feed a violation Standing Record only through [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) and its [Subcore 8-F §6.3 Verified-Input Gate](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate).
   - Denial or revocation for concealment or fraudulent evidence may supply that input. So may revocation for a material violation of a certification condition or for operation outside certified scope.
   - A finding of willing and not able supplies none.

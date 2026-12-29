@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Market Integrity Office**, which follows Public Financial Supervision Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Market Integrity Office**, which follows Public Financial Supervision Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Market Integrity Office*); [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
 > **Read with:** [Article II](../core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Article XXII-A](../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*), and [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
@@ -83,7 +83,7 @@ Public Market Integrity Office is the constitutional owner of **market-concentra
 
 *In plain terms: monopolies do not just raise prices — they buy political influence, trap users in closed ecosystems, and make goods throwaway on purpose. Ordinary sentients rarely have the money or data to prove it in a forum on their own.*
 
-Market concentration and lock-in erode freedom of choice and inflate waste. Placing market-integrity investigation in an Independent Body addresses three structural problems:
+Market concentration and lock-in erode freedom of choice and inflate waste. Placing market-integrity investigation in an Independent Office addresses three structural problems:
 
 - **Collective-action asymmetry:** a dominant firm spreads small harms across millions of sentients; no single sentient can afford to investigate hidden algorithms, parts-pairing locks, or supply-chain collusion.
 - **Political capture of antitrust:** politically appointed enforcers face pressure to bless mergers backed by major donors or to target political rivals.
@@ -113,16 +113,16 @@ Market concentration and lock-in erode freedom of choice and inflate waste. Plac
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Subcore 7-A §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.010_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) (Subcore 7-A §7.6).
-- Read with: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3); [Subcore 7-A §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.010_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) (Subcore 7-A §7.6).
+- Read with: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every Independent Body rule, bars staff from trading shares in investigated firms or taking merger-filing fees as operating budget, and never rewards staff by the number of cases brought.*
+*In plain terms: the office meets every rule for independent offices, bars staff from trading shares in investigated firms or taking merger-filing fees as operating budget, and never rewards staff by the number of cases brought.*
 
-The Public Market Integrity Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Market Integrity Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** the competency gate covers industrial organization and competition economics, product lifecycle and repair engineering, digital interoperability, forensic accounting, and consumer-protection law.
 - **Named parties:** dominant market operators, platform intermediaries, merging enterprises, trade associations, and manufacturers or operators subject to an active market study or investigation.
@@ -221,7 +221,7 @@ The office maintains an open public complaint intake and investigates market mis
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-A §3.4 Equal and Separate Bodies](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-bodies) (Subcore 7-A §3.4).
+- Upstream: [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums) (Subcore 7-A §3.4).
 - Read with: [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3).
 
 </details>
@@ -268,7 +268,7 @@ These apply in full:
 
 - [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections), including its *Track record*;
 - [Subcore 7-A §7.4 Audit and Challenge](../subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) and [Subcore 7-A §7.5 Open Decisions](../subcore_07.010_independent_body_requirements.md#75-open-decisions);
-- [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

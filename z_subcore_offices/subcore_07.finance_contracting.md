@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Bodies](../core_07.000_independent_bodies.md#chapter-seven-independent-bodies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Contracting Office**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Contracting Office**. It was added on 2026-12-14.
 >
-> **Upstream:** [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (*Public Contracting Office*); [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
+> **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Contracting Office*); [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 > **Read with:** [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure), [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories), [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office), [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office), [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office), and [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office).
 > **Downstream:** adopted implementation text that sets materiality thresholds, bidding portal rules, scoring templates, beneficial-ownership disclosures, and emergency standby rosters.
 
@@ -21,7 +21,7 @@ Public Contracting Office is the constitutional owner of **open public bidding r
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories); [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
 
 </details>
@@ -52,7 +52,7 @@ Public Contracting Office is the constitutional owner of **open public bidding r
   - sets standard outcome-based performance incentive templates and change-order discipline (§6 *Performance Incentives and Change-Order Discipline*);
 - **Its bounds:**
   - stays within the limits listed below;
-  - works with other institutions (§7 *Working with Other Bodies*); and
+  - works with other institutions (§7 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
 **Out of scope:** The office runs fair bidding and tracks contractor performance. It does not:
@@ -75,7 +75,7 @@ Public Contracting Office is the constitutional owner of **open public bidding r
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §2 Why Independent Bodies Exist](../core_07.000_independent_bodies.md#2-why-independent-bodies-exist) (7.000 §2); [Subcore 19-D Sortition Integrity](../subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity).
+- Upstream: [Chapter Seven §2 Why Independent Offices and Forums Exist](../core_07.000_independent_bodies.md#2-why-independent-offices-and-forums-exist) (7.000 §2); [Subcore 19-D Sortition Integrity](../subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity).
 - Read with: [Public Compensation Office §2 Why the Public Compensation Office Exists](subcore_07.finance_compensation.md#2-why-the-public-compensation-office-exists).
 
 </details>
@@ -84,7 +84,7 @@ Public Contracting Office is the constitutional owner of **open public bidding r
 
 *In plain terms: public contracting is one of the easiest places for corruption to hide. When every agency runs its own closed bidding, a contractor that overcharges or delivers shoddy work in one agency can win a new contract in another. One independent office keeps bidding open, tracks real cost and quality history across every agency, and ties contractor bonuses to lasting quality.*
 
-When each spending body runs its own procurement rules, specifications are easily tailored to favored vendors, low-ball bids are followed by costly change orders, and poor performance in one agency is invisible to another. Pure lowest-bid rules reward cutting corners, while unchecked subjective scoring invites political favoritism. Placing open bidding rules, a cross-agency contractor performance ledger, and standardized outcome-based incentives inside an Independent Body drawn by lot separates *what the public buys* from *how bids are competed and scored*.
+When each spending body runs its own procurement rules, specifications are easily tailored to favored vendors, low-ball bids are followed by costly change orders, and poor performance in one agency is invisible to another. Pure lowest-bid rules reward cutting corners, while unchecked subjective scoring invites political favoritism. Placing open bidding rules, a cross-agency contractor performance ledger, and standardized outcome-based incentives inside an Independent Office drawn by lot separates *what the public buys* from *how bids are competed and scored*.
 
 **Grounded in:**
 
@@ -105,16 +105,16 @@ When each spending body runs its own procurement rules, specifications are easil
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
 - Read with: [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 
 </details>
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, no vendor or spending agency can lean on its evaluators, and its funding never comes from contractor fees.*
+*In plain terms: the office meets every Chapter Seven (Independent Offices and Forums) independence rule, no vendor or spending agency can lean on its evaluators, and its funding never comes from contractor fees.*
 
-The Public Contracting Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
+The Public Contracting Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full. In addition:
 
 - **Competency gate:** its competency gate covers public procurement law, cost engineering, lifecycle quality auditing, anti-capture investigation, and contract-incentive design.
 - **Named parties:** every bidding firm and its affiliates. *No stake* and *After leaving* also bind every evaluator.
@@ -125,7 +125,7 @@ The Public Contracting Office is an Independent Body and meets [Chapter Seven §
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies) (17.000 §8).
 
 </details>
@@ -170,7 +170,7 @@ Emergency standby contracts under *Three materiality tiers* above are one kind o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Stewardship Office §10 Basic Research](subcore_07.planning_stewardship.md#10-basic-research) (*New teams and institutions*).
 
 </details>
@@ -207,13 +207,13 @@ The office publishes standard outcome-based contract templates that public bodie
 - **Deferred warranty holdbacks:** a published share of contract profit or bonus is held in escrow until independent post-delivery quality checks confirm the work performs as promised.
 - **Strict change-order accounting:** any post-award price increase above a published threshold must be published with its cause and audited. Cost overruns not caused by a documented scope change ordered by the buying body reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger.
 
-<a id="7-working-with-other-bodies"></a>
-### 7. Working with Other Bodies
+<a id="7-working-with-other-institutions"></a>
+### 7. Working with Other Institutions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §8 The Bodies This Constitution Creates](../core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) (7.000 §8).
+- Upstream: [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (7.000 §8).
 - Read with: [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office); [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office).
 
 </details>
@@ -222,14 +222,25 @@ The office publishes standard outcome-based contract templates that public bodie
 
 *In plain terms: every public buyer uses this office's bidding and performance ledger, while disclosure, audit, and compensation offices keep influence, costs, and incentives aligned.*
 
-The office works with other institutions as follows:
+The office coordinates purchases and shares performance records with other institutions.
+
+<a id="71-purchasing-and-supply"></a>
+#### 7.1 Purchasing and Supply
+
+The office runs bidding and supplies records for public purchases.
 
 - **The Public Infrastructure Office and Public Ecology Office:** runs open bidding, tracks contractor cost-and-quality history, and supplies standard incentive templates for projects funded by the [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office) and the [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office).
 - **The Public Housing Office:** runs the bidding for homes and home-hazard treatment arranged by the [Public Housing Office](subcore_07.living_housing.md#public-housing-office), sets up its standing contracts, and records how well each contractor performed.
 - **The Public Essentials Supply Office:** runs the bidding, standing contracts, and advance purchase commitments with which [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) secures food, utilities, treatment places, and school places.
+- **The Defense Readiness Office:** gives the [Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office) the bidding and contractor records it needs to check major defense purchases.
+
+<a id="72-disclosure-audit-incentives-and-standards"></a>
+#### 7.2 Disclosure, Audit, Incentives, and Standards
+
+These offices check disclosures, costs, incentives, and performance.
+
 - **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by the [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office).
 - **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
-- **The Defense Readiness Office:** gives the [Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office) the bidding and contractor records it needs to check major defense purchases.
 - **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
 - **The Public Standards Office:** receives post-build durability inspections and open performance benchmarks from [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
 
@@ -239,7 +250,7 @@ The office works with other institutions as follows:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3); [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
+- Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3); [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 - Read with: [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications).
 
 </details>
@@ -251,7 +262,7 @@ The office works with other institutions as follows:
 These apply in full:
 
 - *Open work and corrections*, *Track record*, and *Audit and challenge* in [Subcore 7-A §7 Information, Openness, and Accountability](../subcore_07.010_independent_body_requirements.md#7-information-openness-and-accountability);
-- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Bodies](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies); and
+- *Scaling* in [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
 - the yearly report of [Subcore 19-A §3.1 Public Institutions: Yearly Report and Reporting Section](../subcore_19.010_governance_disclosure.md#31-public-institutions-yearly-report-and-reporting-section).
 
 For this office:

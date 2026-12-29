@@ -117,7 +117,7 @@ Each essential has one **responsible office**:
 - **Homes:** [Public Housing Office](z_subcore_offices/subcore_07.living_housing.md#public-housing-office) answers for them; and
 - **Medicines and prevention:** [Public Health Office](z_subcore_offices/subcore_07.living_health.md#public-health-office) answers for them.
 
-The offices agree in public who leads where one shortage touches several essentials, such as a clinic that cannot find staff because there are no homes nearby. An adopter without territory applies this Subcore to the essentials its members rely on it to provide, and may share an office under [Subcore 7-A §3.8 Scaling and Shared Bodies](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-bodies).
+The offices agree in public who leads where one shortage touches several essentials, such as a clinic that cannot find staff because there are no homes nearby. An adopter without territory applies this Subcore to the essentials its members rely on it to provide, and may share an office under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums).
 
 <a id="4-five-measures"></a>
 ### 4. Five Measures
@@ -261,7 +261,7 @@ Each responsible office keeps a public **needed-work list** for its essentials:
 The list is kept honest on these terms:
 
 - **From shortages, not favors:** an entry rests on the five measures or an early warning. Anyone may propose an entry, and the office answers in public.
-- **Separate hands:** the office that lists the work does not verify the result. [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office), or an independent body it accepts, does. Standard measures under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures) are set and verified by separate institutions in the same way.
+- **Separate hands:** the office that lists the work does not verify the result. [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office), or an independent institution it accepts, does. Standard measures under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures) are set and verified by separate institutions in the same way.
 - **Measures retired:** a measure that stops tracking real supply is changed or dropped, as [Proxy Divergence](z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) requires.
 - **Taken down when done:** an entry comes off the list when the need is met. Contracts and awards already made are honored.
 

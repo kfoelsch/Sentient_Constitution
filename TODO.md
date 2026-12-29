@@ -31,8 +31,6 @@
 
 ## Open Backlog
 
-- [ ] Shared record networks, next uses (custodian, 2026-12-29): draft the entries for the civil registry ([Public Refuge and Civil Registry Office](z_subcore_offices/subcore_07.services_refuge_and_civil_registry.md#public-refuge-and-civil-registry-office)) and the electorate roll ([Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office)) under [Subcore 4-B §8 Shared Record Networks](subcore_04.020_data_governance_and_control.md#8-shared-record-networks). Each entry states what the network holds, which offices may do what, its system class, and its steward. Still open for the first use: who is the steward of the Standing Network ([Subcore 10-B §7.11](subcore_10.020_standing_assessment.md#711-the-standing-network)).
-
 - [ ] Restore `project/translation_drafts/2026-11-11/ch12-standing-measurement/` from the custodian's backup; translations remain paused and this recovery is separate from English edits.
 
 - [ ] Full review of Public Compensation Office public pay categories: how many categories, what each covers, and how roles are placed in them (custodian, 2026-12-14: "there should be a few categories of public office pay, and their pay should be set to one of them. When I do the full review, we'll work through the details"; 1585th move).

@@ -18,7 +18,8 @@ This file is the constitutional owner of definitions on **governance architectur
 - **Joint invocation:** where governance architecture, functional independence, material control relationships, interested-party relationships, decentralization scale, market structure, or material concentration of authority is material.
 - **Scope:** where joint invocation is met, the Accountability home for how authority is organized, constrained, and separated through distributed, accountable authority structures.
 - **Owner floor:** implements [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) and constrains [System Capture](capture_and_resistance.md#defc-s102-system-capture).
-- **Principle-layer interface:** read with [Chapter Two §16.4 Aligned Self-Organization](../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization). That principle explains how sentient-initiated and community-initiated constitutional work receives a real procedural path without allowing incumbents to monopolize initiative or review. It is not a grant of governing, enforcement, coercive, or decision-making authority and is not an additional definition in this group.
+- **Principle-layer interface:** read with [Chapter Two §16.4 Aligned Self-Organization](../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization), which explains how sentient-initiated and community-initiated constitutional work receives a real procedural path without allowing incumbents to monopolize initiative or review.
+  - It is not a grant of governing, enforcement, coercive, or decision-making authority and is not an additional definition in this group.
 
 **Topic group members.** This group comprises:
 - **Governance, binding acts, and market controls:**
@@ -28,7 +29,7 @@ This file is the constitutional owner of definitions on **governance architectur
     - [Standardization](governance_architecture.md#defa-s410-standardization) — the default of one common, published, openly available form for terms, interfaces, procedures, and like cases wherever no binding reason supports variation.
   - *Binding acts and records:*
     - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state, and that others must follow or may rely on as settled.
-    - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act; short form: **Act Record**.
+    - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act (short form: **Act Record**).
   - *Market concentration controls:*
     - [Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling) — adopter-set early-warning trigger whose crossing presumes non-compliance until rebutted.
     - [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) — operational trigger for high scrutiny when material concentration reaches problematic levels.
@@ -36,11 +37,11 @@ This file is the constitutional owner of definitions on **governance architectur
 - **Covered bodies, influence, and integrity:**
   - *Covered bodies and triggers:*
     - [Covered Body](governance_architecture.md#defa-s41-covered-body) — an organized body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
-    - [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-F has occurred in or around a covered body; it starts an independent investigation and is not a finding.
+    - [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-F has occurred in or around a covered body. It starts an independent investigation and is not a finding.
     - [Public Figure](governance_architecture.md#defa-s49-public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
   - *Interested parties, influence, and control lines:*
     - [Interested Party](governance_architecture.md#defa-s46-interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
-    - [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Public Disclosure Office; its major-influencer record is an Essential Record.
+    - [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Public Disclosure Office. Its major-influencer record is an Essential Record.
     - [Material Control Line](governance_architecture.md#defa-s48-material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
 - **Required seats and roles:**
   - *Operational and authorization seats:*
@@ -125,7 +126,9 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used together to test whether challenge produces independent review, correction, limits, or routing inside the **intake target** of the matching tier ([Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) rather than a procedural dead end.
 
     **Primary assessment:** Identify the published challenge path, holder, authority, clock, available corrective or limiting action, and required routing. Test whether the holder is independent of the challenged verification and outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of any materially interested party.
-  - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s17-contestability), [Due Process](accountability_and_redress.md#defa-s18-due-process), [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures for access, fairness, evidence integrity, and reconstructability.
+  - **Secondary measure:** co-measures for access, fairness, evidence integrity, and reconstructability:
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability), [Due Process](accountability_and_redress.md#defa-s18-due-process), and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution);
+    - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity).
 
     **Secondary assessment:** Check whether a challenge is received and preserved as made, the official record is marked when required, interim limits are available where authorized, and questions outside the seat's authority are routed without resetting or hiding the challenge.
 <a id="contest-seat-c"></a>
@@ -197,8 +200,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - Downstream:
   - [Chapter One §7 System and Institutional Charters, Functional Independence, and Separation of Duties](../core_01.000_constitutional_map.md#7-system-and-institutional-charters-functional-independence-and-separation-of-duties);
   - [Chapter Two §17.3 Separation of Duties](../core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3);
-  - [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope) (6.000 §1) (*application list*) through
-  - [§10 Relationship to Later Processes](../core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes); Chapters Eight (*System Alignment, Certification, and Evaluation*) through Nineteen (*Governance*) process-specific acts; and
+  - [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope) (6.000 §1) (*application list*) through [§10 Relationship to Later Processes](../core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes);
+  - Chapters Eight (*System Alignment, Certification, and Evaluation*) through Nineteen (*Governance*) process-specific acts; and
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
@@ -255,7 +258,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <a id="materially-binding-act-c"></a>
 - **What must hold**
   - **Primary failure:** An act that meets this definition is not treated as materially binding, so it proceeds without distinct seats or an Act Record, because it is labeled advisory, provisional, automated, clerical, or emergency, or because an AI system, delegate, or automated process performed it.
-  - **Secondary failure:** Process steps are split or bundled so that the step that fixes an effect cannot be identified; or the definition is stretched to treat drafts, evidence inputs, or non-material steps as materially binding acts in a way that buries the real acts in procedure.
+  - **Secondary failure:** Process steps are split or bundled so that the step that fixes an effect cannot be identified, or the definition is stretched to treat drafts, evidence inputs, or non-material steps as materially binding acts in a way that buries the real acts in procedure.
 
 ---
 
@@ -270,8 +273,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - Downstream:
   - [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and
-  - [§5 Wrong-Seat Routing](../core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and
-  - [§9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*); Chapters Eight (*System Alignment, Certification, and Evaluation*) through Nineteen (*Governance*) process-specific records;
+  - [§5 Wrong-Seat Routing](../core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and [§9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*);
+  - Chapters Eight (*System Alignment, Certification, and Evaluation*) through Nineteen (*Governance*) process-specific records;
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries); and
   - [`materially_binding_act_record.schema.json`](../implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
@@ -299,19 +302,23 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The attributable, versioned official record for a particular [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act), maintained under the authority and responsibility of the [Record Seat](governance_architecture.md#defa-s37-record-seat). It identifies and preserves the act, governing authority, required seats, determination, material handoffs and departures, clocks, challenge route and status, and the links needed to reconstruct the act under [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs).
+    - **Covers:** The attributable, versioned official record for a particular [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act), maintained under the authority and responsibility of the [Record Seat](governance_architecture.md#defa-s37-record-seat).
+      - It identifies and preserves the act, governing authority, required seats, determination, material handoffs and departures, clocks, challenge route and status, and the links needed to reconstruct the act under [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs).
     - **Rule:** Maintain the attributable, versioned official record under the authority of the Record Seat.
     - **Not a defense:** Raw telemetry or an unverified claim alone does not establish an Act Record.
   - An Act Record may be embodied in one applicable process-specific official record or in an attributable, integrity-preserving linked set of official records:
     - A System Certification Record, Standing Record, Forum Case Record, or another named process record may satisfy or extend the Act Record requirements for the act it records.
     - No duplicative standalone artifact is required where the required elements remain identifiable, linked, versioned, preserved, and accessible through the official record path.
-  - **Out of scope:** Raw telemetry, a self-generated log, signature, checklist, model trace, attestation, clerical copy, unverified claim, or evidence bundle alone is not an Act Record. Those materials may be inputs or links. An Act Record does not become a [Standing Record](standing.md#defa312-standing-record), merits determination, certification, or forum record unless the applicable process independently makes it one.
+  - **Out of scope:** Raw telemetry, a self-generated log, signature, checklist, model trace, attestation, clerical copy, unverified claim, or evidence bundle alone is not an Act Record (those materials may be inputs or links).
+    - An Act Record does not become a [Standing Record](standing.md#defa312-standing-record), merits determination, certification, or forum record unless the applicable process independently makes it one.
 <a id="materially-binding-act-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether the act and its authority, seats, determination, custody, routing, and challenge posture remain reconstructable and independently reviewable.
 
     **Primary assessment:** Apply the minimum-content requirements in [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). Check stable identity, attribution, version integrity, preservation, material timestamps and clocks, the governing standard and determination, each required seat and authority, every material handoff or departure, current challenge status, and links to evidence and any process-specific record that carries part of the official trail.
-  - **Secondary measure:** [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Auditability](transparency_and_audit.md#defo11-auditability), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) — co-measures for reliable identity, custody, reconstruction, challenge, and clocks.
+  - **Secondary measure:** co-measures for reliable identity, custody, reconstruction, challenge, and clocks:
+    - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Auditability](transparency_and_audit.md#defo11-auditability);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution).
 
     **Secondary assessment:** Test whether linked official records resolve to the same act without contradiction or silent gaps, whether superseded versions and corrections remain traceable, and whether an outsider with lawful access can follow the act from initiation through determination, record entry, challenge, and correction without treating a log or recorder statement as proof of the merits.
 <a id="materially-binding-act-record-c"></a>
@@ -340,7 +347,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - [Chapter Two §17.8 One Public Primary Role](../core_02.050_governance_incentive_application.md#178-one-public-primary-role) (2.050 §17.8);
   - [Chapter Two §17.9 Private Primary Roles](../core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Chapter Two §17.7 Disclosure and Recusal](../core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7);
-  - [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*No dual roles*).
+  - [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3) (*No dual roles*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat),
@@ -360,7 +367,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **In scope:**
     - **Covers:** A seat or office in an institution that decides, reviews, audits, certifies, or oversees matters on others' behalf, or exercises binding authority over others. It includes:
       - *Governing and executive seats:*
-        - a seat in an assembly, a forum panel, or an Independent Body; and
+        - a seat in an assembly, a forum panel, or an Independent Office; and
         - an executive office.
       - *Assurance, four-seat, and binding advisory seats:*
         - a certifier, auditor, or reviewer seat;
@@ -419,7 +426,8 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The office or institution that holds the [Record Seat](governance_architecture.md#defa-s37-record-seat) for a [Standing Record](standing.md#defa312-standing-record): it enters each authorized version, controls versioning, publishes the challenge path, and answers for the official record being complete and current. It may be placed by a [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](../subcore_10.020_standing_assessment.md#94-backup-record-custodian)).
+    - **Covers:** The office or institution that holds the [Record Seat](governance_architecture.md#defa-s37-record-seat) for a [Standing Record](standing.md#defa312-standing-record): it enters each authorized version, controls versioning, publishes the challenge path, and answers for the official record being complete and current.
+      - It may be placed by a [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](../subcore_10.020_standing_assessment.md#94-backup-record-custodian)).
     - **Rule:** Assign the office or institution responsible for the Record Seat for the Standing Record.
     - **Not a defense:** A copy holder, registrar, or operator of the Standing Network ([Subcore 10-B §7.11 The Standing Network](../subcore_10.020_standing_assessment.md#711-the-standing-network)) does not by itself hold the Record Seat.
   - **Out of scope:** The [Record-Opening Authority](governance_architecture.md#defa-s38-record-opening-authority) that verifies and authorizes. The Contest Seat. A registrar that files and receipts. Incidental storage or a copy held without authority over the official record.
@@ -428,7 +436,9 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether each Standing Record is held by a named office or institution that is independent of its subject, claimants, and challengers, with the full audit trail.
 
     **Primary assessment:** Identify who holds each official record and each version. Check that the custodian was named before it acted, sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, claimant, and challenger, is not the authority for the same official record, and keeps version history and the published challenge path.
-  - **Secondary measure:** [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures for integrity, reconstruction, and correction.
+  - **Secondary measure:** co-measures for integrity, reconstruction, and correction:
+    - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity);
+    - [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
     **Secondary assessment:** Test whether a challenge was logged on receipt, whether custody passed by a logged transfer when a conflict or gap arose, and whether the custodian applied no effect and withheld no path.
 <a id="record-custodian-c"></a>
@@ -481,7 +491,9 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether an official determination remains attributable, intact, accessible, and independently recorded.
 
     **Primary assessment:** Identify who has authority to enter and alter the official record. Check attribution, version history, preservation, publication where required, challenge status, and the link to the Verify-or-Authorize Seat's actual determination.
-  - **Secondary measure:** [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures for integrity, reconstruction, and correction.
+  - **Secondary measure:** co-measures for integrity, reconstruction, and correction:
+    - [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity);
+    - [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
     **Secondary assessment:** Test whether the official record can be reconstructed without treating the recorder's statement as proof of the underlying merits, and whether a challenge can be marked and routed without alteration or suppression.
 <a id="record-seat-c"></a>
@@ -541,7 +553,9 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used together to test whether each change to a Standing Record was authorized by a named office or institution that is independent of the official record's subject, claimant, and challenger.
 
     **Primary assessment:** Identify who authorized each opening, correction, expiry, or supersession. Check that the authority was named before it acted, that it sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, the claimant, and the challenger, that the facts were verified to the standard the governing process sets, and that it gave reasons.
-  - **Secondary measure:** [Auditability](transparency_and_audit.md#defo11-auditability), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation) — co-measures for traceability and correction.
+  - **Secondary measure:** co-measures for traceability and correction:
+    - [Auditability](transparency_and_audit.md#defo11-auditability) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation).
 
     **Secondary assessment:** Test whether the official record names the authority, its reason, and the version of the System Charter or Institutional Charter in force; whether an authority with an interest in the official record declined and routed it; and whether delay or refusal by the authority was treated as a defect to log and correct, not as a gate on anyone's right to form or operate.
 <a id="record-opening-authority-c"></a>
@@ -599,7 +613,9 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used together to test the quality, authority, and independence of the verification.
 
     **Primary assessment:** Identify the governing standard, evidence available, decision actually made, and holder's authority to decline or condition the act. Test whether the holder is outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the Initiating Seat and any materially interested party.
-  - **Secondary measure:** [Verifiability](transparency_and_audit.md#defo18-verifiability), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Necessity](harm_and_proportionality.md#defa-i6-necessity), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures for evidentiary sufficiency, decision quality, and reconstructability.
+  - **Secondary measure:** co-measures for evidentiary sufficiency, decision quality, and reconstructability:
+    - [Verifiability](transparency_and_audit.md#defo18-verifiability) and [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation);
+    - [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity).
 
     **Secondary assessment:** Check whether the determination identifies the evidence, authority, standard, conditions, reasons for decline, and route for unresolved issues rather than recording only an approval label.
 <a id="verify-or-authorize-seat-c"></a>
@@ -755,7 +771,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [material stake](../core_00.000_preamble.md#material-stake) scaling);
   - [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers);
   - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17) (governance capture discipline).
-- Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](governance_architecture.md#governance-architecture-decentralization-and-concentration); [Stewardship, Governance Discipline, and Shared-System Capacity](stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
+- Cluster component: [Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity](governance_architecture.md#governance-architecture-decentralization-and-concentration) and [Stewardship, Governance Discipline, and Shared-System Capacity](stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
   - [Stewardship](stewardship_and_trust.md#defc36-stewardship),
   - [Chapter Two §16.4 Aligned Self-Organization](../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) (2.040 §16.4),
@@ -794,7 +810,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
     **Primary assessment:** Apply [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [Oversight](apex_oversight_leg.md#oversight-constitutional), [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), [Necessity](harm_and_proportionality.md#defa-i6-necessity), and [System Capture](capture_and_resistance.md#defc-s102-system-capture). Check whether authority is distributed, bounded, and reviewable in proportion to the [material stake](../core_00.000_preamble.md#material-stake). Identify [Short-Horizon Governance Failure](stewardship_and_trust.md#defc35-short-horizon-governance-failure) when Governance optimizes immediate results without checking them again against medium- and long-term constitutional outcomes. Designated incorporated Governance implementation may add detail but must not narrow this definition.
 <a id="governance-c"></a>
 - **What must hold**
-  - A claimed Governance arrangement remains in scope for evaluation when it seeks to seize, displace, bypass, or materially obstruct authority assigned through a valid constitutional authorization pathway. This rule does not prohibit challenge, review, amendment, replacement, or emergency action carried out through constitutionally authorized challenge, review, amendment, replacement, or emergency pathways.
+  - A claimed Governance arrangement remains in scope for evaluation when it seeks to seize, displace, bypass, or materially obstruct authority assigned through a valid constitutional authorization pathway.
+    - This rule does not prohibit challenge, review, amendment, replacement, or emergency action carried out through constitutionally authorized challenge, review, amendment, replacement, or emergency pathways.
   - **Primary failure:**
     - Governance arrangements that materially:
       - *Defeat oversight and accountability:*
@@ -820,7 +837,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum anti-self-judging;
+  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) and Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
@@ -871,7 +888,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <a id="independence-c"></a>
 <a id="independent-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat a seat, body, system, or tool as independent because of a different title, office, employer, legal entity, signature, committee, internal label, nominal recusal, or tool-generated attestation, when it sits inside the Material Control Line of the party whose act is at issue or is itself an interested party. A second signature does not resolve the failure.
+  - **Primary failure:** Treat a seat, body, system, or tool as independent because of a different title, office, employer, legal entity, signature, committee, internal label, nominal recusal, or tool-generated attestation, when it sits inside the Material Control Line of the party whose act is at issue or is itself an interested party.
+    - A second signature does not resolve the failure.
   - **Secondary failure:** Assert that a holder is not independent from expertise, advice, professional association, shared infrastructure, or appointment history alone, without showing practical control or a material stake in the particular act.
 
 ---
@@ -907,7 +925,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - **What it is**
   - **In scope:**
     - **Covers:** A report or sign, stating its basis, that one of these has occurred. Anyone may raise one:
-      - **In or around a covered body:** a category named in [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories), for example corruption, fraud, self-dealing, capture of a procurement or an assurance, pretextual removal, suppression of a report, a threat, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices; or
+      - **In or around a covered body:** a category named in [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories):
+        - for example corruption, fraud, self-dealing, capture of a procurement or an assurance, pretextual removal, suppression of a report, a threat, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices; or
       - **In any institution:** an act that another provision of this Constitution expressly names as an integrity trigger.
     - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-F trigger category or an expressly named trigger.
     - **Not a defense:** A trigger is not a verified violation finding or misconduct designation.
@@ -925,7 +944,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
     3. nothing beyond recusal from the specific matter was imposed before a verified violation finding.
 <a id="integrity-trigger-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat a trigger as a finding, or impose consequences on a trigger alone; or leave a trigger with the institution or member it concerns as the only one to decide it.
+  - **Primary failure:** Treat a trigger as a finding, impose consequences on a trigger alone, or leave a trigger with the institution or member it concerns as the only one to decide it.
   - **Secondary failure:** Ignore, reclassify, or delay a trigger to protect the institution or member it concerns, or open one without a stated basis or to retaliate.
 
 ---
@@ -976,9 +995,9 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
       Interested-party status is decided matter by matter. A sentient can be interested in one matter and not in another.
     - **Rule:** Identify material stake in the particular outcome, including those acting for or within the party’s Material Control Line.
     - **Not a defense:** General public interest or expertise alone does not establish a material stake.
-  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party; the stake must be material to the particular matter:
-    - Interested-party status never removes a right to participate, be heard, or contest; it governs how the party may contact the sentients deciding the matter and which seats it may hold.
-    - Those rules are stated in [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter:
+    - Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold.
+    - Those rules are stated in [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above. This entry is the Chapter Three (*Foundational Definitions*) meaning only.
   - **Depends on:**
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
@@ -1027,11 +1046,11 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **In scope:**
     - **Covers:** An [interested party](governance_architecture.md#defa-s46-interested-party) that, in any twelve-month gift-aggregation period, counting together the parties acting with it or through intermediaries:
       - spends more than the major-influencer spending threshold to influence [covered bodies](governance_architecture.md#defa-s41-covered-body), or uses the equivalent of at least two full-time sentients, or systems doing the same work, to make or prepare influence contact;
-      - the thresholds and their defaults are in Public Disclosure Office §7.1 (*Who Is a Major Influencer*); an adopter may lower them and never raise them.
+      - the thresholds and their defaults are in Public Disclosure Office §7.1 (*Who Is a Major Influencer*), and an adopter may lower them and never raise them.
     - **Rule:** Aggregate spending by parties acting together or through intermediaries across the gift-aggregation period against the stated thresholds.
     - **Not a defense:** Unpaid advocacy for one’s own stake alone does not establish major-influencer status.
   - **Out of scope:** A sentient who speaks only for their own stake, unpaid and for no one else. A party below every threshold for a full gift-aggregation period is no longer current, though its major-influencer record is kept.
-  - **Depends on:** [Interested Party](governance_architecture.md#defa-s46-interested-party); [Material stake](../core_00.000_preamble.md#material-stake), by which an adopter may set lower thresholds.
+  - **Depends on:** [Interested Party](governance_architecture.md#defa-s46-interested-party) and [Material stake](../core_00.000_preamble.md#material-stake), by which an adopter may set lower thresholds.
 <a id="major-influencer-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether every party above a threshold was identified and documented.
@@ -1056,7 +1075,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum anti-self-judging;
+  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) and Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
@@ -1100,13 +1119,17 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether formally separate seats are functionally independent in practice.
 
     **Primary assessment:** Map actual power for the particular act rather than relying on titles, legal entities, reporting charts, or nominal recusal. Identify who can exercise the powers listed above, including through indirect, emergency, economic, informational, or technical leverage. Assess the combined practical effect where no single lever is conclusive by itself.
-  - **Secondary measure:** [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), [System Capture](capture_and_resistance.md#defc-s102-system-capture), [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — co-measures that reveal control hidden by formal separation or dispersed across several actors.
+  - **Secondary measure:** co-measures that reveal control hidden by formal separation or dispersed across several actors:
+    - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), and [System Capture](capture_and_resistance.md#defc-s102-system-capture);
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity).
 
     **Secondary assessment:** Distinguish ordinary coordination from practical control. Ask whether the seat can access and preserve evidence, apply the governing standard, decline or condition the act, route a challenge, and seek correction without permission, suppression, or retaliation by an interested party.
 <a id="material-control-line-c"></a>
 - **What must hold**
   - **Primary failure:** Where a governing rule requires independence, a seat is non-compliant if it sits within the Material Control Line of the initiating seat or a materially interested party. Indirect control through an affiliate, contractor, committee, proxy, technical administrator, or automated system does not resolve the failure.
-  - **Secondary failure:** It is non-compliant to treat a seat as independent solely because it has a different title, office, employer, legal entity, signature, or nominal recusal while material practical control remains. It is also non-compliant to assert a Material Control Line from shared infrastructure, administrative support, appointment history, or another relationship alone without showing practical power material to the act.
+  - **Secondary failure:**
+    - It is non-compliant to treat a seat as independent solely because it has a different title, office, employer, legal entity, signature, or nominal recusal while material practical control remains.
+    - It is also non-compliant to assert a Material Control Line from shared infrastructure, administrative support, appointment history, or another relationship alone without showing practical power material to the act.
 
 ---
 

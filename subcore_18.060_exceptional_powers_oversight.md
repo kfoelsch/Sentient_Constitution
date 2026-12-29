@@ -148,7 +148,7 @@ Each covered body answers to one civilian authority:
   - **For the defense forces:** the commanding authority is the Defense Commissioner, elected and removed by the national assembly under [Subcore 18-G §4.3 The Defense Commissioner](subcore_18.070_defense.md#43-the-defense-commissioner); and
   - **For every other covered body:** the commanding authority is an office within the executive, removed as [Chapter Seventeen §6 Executives](core_17.000_assemblies.md#6-executives) provides.
 
-The Exceptional Powers Review Office, the Internal Intelligence Office, and the External Intelligence Office are Independent Bodies and take no direction from the executive or the Defense Commissioner about their work or their findings. Their oversight panels under §5 (*The Oversight Panel*) oversee them and do not command them.
+The Exceptional Powers Review Office, the Internal Intelligence Office, and the External Intelligence Office are Independent Offices and Forums and take no direction from the executive or the Defense Commissioner about their work or their findings. Their oversight panels under §5 (*The Oversight Panel*) oversee them and do not command them.
 
 <a id="42-priorities-and-tasking"></a>
 #### 4.2 Priorities and Tasking
@@ -222,7 +222,7 @@ The Defense Office, the [Defense Readiness Office](z_subcore_offices/subcore_07.
 - **To the national assembly:** each reports straight to the national assembly, or, where an adopter has no national tier, to the assembly of its highest tier. None of them reports to the executive, and none reports through another:
   - **Same report, same time:** each publishes a yearly report and sends urgent findings to the whole assembly when they arise. Protected details go in full to the oversight panel for that office, under §8 (*Act Records and Expiring Secrecy*); and
   - **Answers questions:** the head of each office answers the assembly's questions, and answers the panel's where the matter is protected.
-- **Reporting is not control:** the assembly may question, inquire, and publish its view. It may not tell the three Independent Bodies what to find, whom to investigate, or how to rate. Only the Defense Office also acts on the assembly's votes, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
+- **Reporting is not control:** the assembly may question, inquire, and publish its view. It may not tell the three Independent Offices and Forums what to find, whom to investigate, or how to rate. Only the Defense Office also acts on the assembly's votes, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
 - **Copies to the executive:** the executive may receive a report it needs for its own work, at the same time as the assembly and never before it.
 
 <a id="6-authorization-in-advance"></a>

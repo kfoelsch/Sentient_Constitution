@@ -118,7 +118,8 @@ This file is the constitutional owner of definitions on **living conditions and 
   - [Article XXV-B](../core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*);
   - [Article XXV-C](../core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); and
   - [Chapter Twenty-Three](../core_23.000_incorporation.md) (23.000) (*adopter-jurisdiction discipline and Chapter Twenty (Non-Regression) non-regression*).
-- Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where community continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
+- Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where community continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity.
+  - (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 - Cluster component: [the dependent cluster *Indigenous Continuity, Language Culture and Heritage, Natural Systems Standing, and Intergenerational Responsibility*](living_conditions_and_belonging.md#defc-s1-community-anchored-continuity-indigenous-language-culture-and-heritage) (*joint invocation across indigenous continuity, language / culture / heritage, natural-systems standing, and intergenerational responsibility*).
 - Read with:
   - [Language, Culture, and Heritage](living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage),
@@ -172,7 +173,7 @@ This file is the constitutional owner of definitions on **living conditions and 
       - Route territorial-continuity questions:
         - to **Article I-A** (*Environmental Preconditions and Ecological Integrity*); and
         - where adopter-jurisdiction determinations of historical territorial claims are at stake, also to [Chapter Twenty-Three](../core_23.000_incorporation.md) §2 (*Custody, Editions, and Operative Effect*), §3 (*Safeguards*), and §4 (*Adoption Framing and Scope of Authority*), without this entry making the adjudication.
-      - If an adopter already recognizes indigenous or comparable community-continuity rights, apply [Chapter Twenty (*Non-Regression*) non-regression](../core_20.000_non_regression.md). This entry does not create that recognition; non-regression only prevents the adopter from rolling it back.
+      - If an adopter already recognizes indigenous or comparable community-continuity rights, apply [Chapter Twenty (*Non-Regression*) non-regression](../core_20.000_non_regression.md). This entry does not create that recognition — non-regression only prevents the adopter from rolling it back.
       - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) applies where community-continuity transmission across generations is materially implicated.
       - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) applies where the community-to-ecosystem relationship is materially implicated.
 <a id="indigenous-continuity-constitutional-c"></a>
@@ -204,7 +205,8 @@ This file is the constitutional owner of definitions on **living conditions and 
     - [3. Foundational Objective: Wellbeing](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)
     - [Chapter Two §7.1 Limitation Discipline](../core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1) (nondiscrimination limitations tests).
 - Owner floor: [Article VI-C](../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*).
-- Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where language, culture, or heritage continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
+- Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where language, culture, or heritage continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity.
+  - (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 - Cluster component: [the dependent cluster *Indigenous Continuity, Language Culture and Heritage, Natural Systems Standing, and Intergenerational Responsibility*](living_conditions_and_belonging.md#defc-s1-community-anchored-continuity-indigenous-language-culture-and-heritage).
 - Read with:
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),
@@ -305,8 +307,9 @@ This file is the constitutional owner of definitions on **living conditions and 
   - Principles:
     - [3. Foundational Objective: Wellbeing](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)
     - [2.1. Non-Negotiable Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**Safety** stack read with survival-floor access).
-- Owner floor: [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); read with **Article VII-A** (*Self-Ownership of Body*) non-intrusion and **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*) involuntary-intervention floor.
-- Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where care access is materially tied to survival-floor continuity, occupancy continuity, essential operating environments, or environmental preconditions. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
+- Owner floor: [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*). Read with **Article VII-A** (*Self-Ownership of Body*) non-intrusion and **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*) involuntary-intervention floor.
+- Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where care access is materially tied to survival-floor continuity, occupancy continuity, essential operating environments, or environmental preconditions.
+  - (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 
 </details>
 
@@ -375,7 +378,11 @@ This file is the constitutional owner of definitions on **living conditions and 
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) (**Article XXIV** (*Interoperability, Portability, and Exit Integrity*) read-together noted in **O** line);
   - [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (**Dependency** scaling).
-- Owner floor: [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) *Stable shelter and operating environment* provision, *Protection against arbitrary eviction* protection. Cross-references: [Article III-G](../core_04.000_rights_part_a.md#article-iii-g-temporary-displacement-from-home) (*Temporary Displacement from Home*) and [Article III-H](../core_04.000_rights_part_a.md#article-iii-h-permanent-displacement-from-home) (*Permanent Displacement from Home*) when a home becomes unlivable, [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) interoperability / portability / exit-integrity (distinct but read-together), [Article XXXIII-G](../core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) Adoption Transition stewardship.
+- Owner floor: [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) *Stable shelter and operating environment* provision, *Protection against arbitrary eviction* protection.
+  - Cross-references:
+    - [Article III-G](../core_04.000_rights_part_a.md#article-iii-g-temporary-displacement-from-home) (*Temporary Displacement from Home*) and [Article III-H](../core_04.000_rights_part_a.md#article-iii-h-permanent-displacement-from-home) (*Permanent Displacement from Home*) when a home becomes unlivable;
+    - [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) interoperability / portability / exit-integrity (distinct but read-together);
+    - [Article XXXIII-G](../core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) Adoption Transition stewardship.
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (now consolidated with Safe Conditions and Rest/Leisure and Rest in the Section 3.5 Labor and Economic Floor cluster).
 - Read with:
   - [Essential-Environment Non-Commodification](living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification),
@@ -502,7 +509,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 **Topic group members.** This group comprises:
 - [Movement and Relocation](living_conditions_and_belonging.md#defp-s51-movement-and-relocation) — right to move within and between jurisdictions, and to relocate when staying would impair rights.
 - [Refuge from Non-Compliance](living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) — right to seek refuge in a compliant regime when facing material constitutional violations.
-- [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) — no zero-regime gap for baseline Rights-Floor recognition and redress pathways; not a mandate that any particular adopter must host.
+- [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) — no zero-regime gap for baseline Rights-Floor recognition and redress pathways (not a mandate that any particular adopter must host).
 - [Recognized Sentient](living_conditions_and_belonging.md#defp-s53-recognized-sentient) — sentient recognized by a territorial, virtual, or federated adopting community with geography-independent participation, contribution, standing, and remedy.
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
@@ -579,7 +586,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
           - backed by evidence;
           - still true now; and
           - actually one of those refusal reasons — not a made-up label.
-      - Particular-adopter refusal still satisfies [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) when recognition remains real under cluster [recognition vs hosting](#movement-refuge-recognition-vs-hosting); the refusal itself must still meet [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
+      - Particular-adopter refusal still satisfies [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) when recognition remains real under cluster [recognition vs hosting](#movement-refuge-recognition-vs-hosting). The refusal itself must still meet [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
 <a id="movement-and-relocation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** denial or material degradation of movement where the substantive effect defeats the floor, regardless of formal framing.
@@ -600,7 +607,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-- Owner floor: [Article XXV-C](../core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); interim recognition is arranged consistent with **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*), with the roles named under [**CI-4.275 §6**](../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxv-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*).
+- Owner floor: [Article XXV-C](../core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*). Interim recognition is arranged consistent with **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*), with the roles named under [**CI-4.275 §6**](../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxv-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*).
 - Cluster component: Movement, refuge, and non-statelessness topic group (see cluster [admission qualifier](#movement-refuge-admission-qualifier) and [recognition vs hosting](#movement-refuge-recognition-vs-hosting)).
 - Read with:
   - [Movement and Relocation](living_conditions_and_belonging.md#defp-s51-movement-and-relocation),
@@ -694,7 +701,8 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Any sentient whom an adopting regime — territorial, virtual, or federated — recognizes as holding baseline Rights-Floor protection, standing adjudication under [Article XXVIII](../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*), and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) pathways, together with the geography-independent pathway to participate and contribute in that community under [Article XXV-E](../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*).
+    - **Covers:** Any sentient whom an adopting regime — territorial, virtual, or federated — recognizes as holding baseline Rights-Floor protection, standing adjudication under [Article XXVIII](../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*), and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) pathways.
+      - This includes the geography-independent pathway to participate and contribute in that community under [Article XXV-E](../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*).
     - **Rule:** An adopting regime’s recognition carries the baseline Rights Floor, standing adjudication, and redress described here.
     - **Not a defense:** Geography or substrate alone does not justify barring recognition or participation.
   - **Depends on:** [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) and [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) — recognition applies across substrates and does not require physical territory, physical hosting, or local territorial citizenship.

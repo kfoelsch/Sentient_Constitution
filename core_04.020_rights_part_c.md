@@ -397,7 +397,7 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 
 **Silence carries no penalty:**
 
-- **No inference from silence alone:** using this right is never, by itself, evidence of a violation, and it is never obstruction under [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) or interference under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent).
+- **No inference from silence alone:** using this right is never, by itself, evidence of a violation, and it is never obstruction under [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction) or interference under [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent).
 - **Silence is not a lie:** declining to answer is never a false statement, and never triggers the [Subcore 12-A §3.4 Perjury Standing Lock](subcore_12.010_special_locks.md#34-perjury-standing-lock). That lock reaches only knowingly false statements.
 - **No coerced statements:** a statement obtained by threat, deception, manipulation, a promised reward, or reading of inner states that **Article VII-B** (*Self-Ownership of Mind*) protects may not be used against the sentient who gave it.
 
@@ -1513,7 +1513,7 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 
 **Who takes it, and when:**
 
-- **Public office:** every sentient who takes a public office, including a seat in a forum or an Independent Body, swears or affirms before acting in it that they will uphold this Constitution and faithfully carry out the duties of the office.
+- **Public office:** every sentient who takes a public office, including a seat in a forum or an Independent Office, swears or affirms before acting in it that they will uphold this Constitution and faithfully carry out the duties of the office.
 - **Enforcers:** a sentient who holds enforcement power, such as carrying out [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order), investigating, applying a lock, detaining, holding custody, or using force, including under delegated authority, takes the oath before first using that power.
 - **Stewards:** before first acting in the role, these sentients take the stewardship oath:
   - **Representatives:** every steward who represents constituents, that is, a steward chosen by, or seated to speak for, a group of stakeholders, such as workers, members, users, or a community, in an institution or system of any class;

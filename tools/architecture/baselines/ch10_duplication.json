@@ -1,42 +1,5 @@
 {
   "rule": "CH10-DUPLICATION-01",
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
-  "entries": [
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::05a50fc0c09b",
-      "snippet": "an Institutional Certification Record has to say where to push back."
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::4b9ba599a609",
-      "snippet": "Where waiting would do harm, a challenger can go straight to a forum"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::673f36808d2d",
-      "snippet": "There is one ordinary first step, then routes to the forum that owns a disputed finding, to a backup when the lead forum itself is in question, and to escalatio"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::991ab01b4b50",
-      "snippet": "Only an institution with nothing wrong now, and nothing heading that way, graduates to full certification and a longer interval."
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::b76c0ac3c540",
-      "snippet": "the challenge path has to be open before anyone is asked to rely on a certification."
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::b8ddac6216a0",
-      "snippet": "an Institutional Certification Record only works if sentients can push back when it is wrong."
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::ea48602cbfe0",
-      "snippet": "able to reopen review, pause reliance, and reach the forum with authority over the point in dispute."
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::eb3d0b91a9b0",
-      "snippet": "A complaints box that changes nothing does not count"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::f1e3fa7c3426",
-      "snippet": "Failing a review sends it back to the short leash"
-    }
-  ]
+  "entries": []
 }
