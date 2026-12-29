@@ -91,7 +91,9 @@ This section sets out how a [Gatekeeper Check](z_subcore_definitions/inter_adopt
 Gatekeeper checks route to the named custodian, scale by level of trust, and always honor the narrow lock floor:
 
 - **Finding the custodian and levels of trust:**
-  - **Finding the custodian:** A gatekeeper at one adopter sends a gatekeeper check under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) to the record custodian of the adopter that holds the effect. It uses the office-level contact named in that adopter's [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) or, until the Adoption Charter is published, in its [Adoption Transition Record](z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) ([Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
+  - **Finding the custodian:** A gatekeeper at one adopter sends a gatekeeper check under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) to the record custodian of the adopter that holds the effect.
+
+    It uses the office-level contact named in that adopter's [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) or, until the Adoption Charter is published, in its [Adoption Transition Record](z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) ([Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)).
   - **Levels of trust:** Each adopter decides the level of trust it extends to each other adopter. The default is the public level. The levels of trust are:
     - **Public level:** the adopter reads the other's public notices under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) and answers lock checks under the lock floor below, and nothing more. It sends and receives no other gatekeeper checks.
     - **Notice level:** the public level, plus recognition of the other adopter's decision packages under [CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls](z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls), so that a lock or remedy can be recognized and acted on.
@@ -104,7 +106,9 @@ Gatekeeper checks route to the named custodian, scale by level of trust, and alw
     - The answering adopter confirms that the asker is a gatekeeper for that gated pathway at an adopter with a published document, records the request on the subject's Standing Record as Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects requires, and may refuse an asker that has passed answers on.
     - The floor lets a verified lock follow the sentient across a boundary without letting the Standing Record behind it travel.
   - **Direction:** A level of trust is one-way unless the two adopters agree otherwise. What adopter A answers for adopter B rests on A's decision about B. Adopters may agree common standards among themselves, and levels between adopters that follow a common standard may follow it.
-  - **What no level of trust does:** No level of trust widens what a gatekeeper check may answer under Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects, makes private data public, lets anyone require the subject to show a Standing Record, or ends a sentient's right to direct disclosure of their own Standing Record to a party they name. Those limits hold at every level of trust.
+  - **What no level of trust does:** These limits hold at every level of trust — no level of trust:
+    - widens what a gatekeeper check may answer under Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects or makes private data public; or
+    - lets anyone require the subject to show a Standing Record, or ends a sentient's right to direct disclosure of their own Standing Record to a party they name.
 
 <a id="32-how-a-level-of-trust-is-set-and-lowered"></a>
 
@@ -114,9 +118,13 @@ Each adopter sets and lowers levels of trust through its own Institutional Forum
 
 - **What sets the level of trust:**
   - **Who decides:**
-    - The adopter's Institutional Forum decides, under the forum authority assignment named in its Adoption Charter or Adoption Transition Record. That forum must be separate from the record custodian seat for the Standing Records it decides about. An adopter with no forum authority assignment, even a provisional one, extends only the public level. An adopter whose entries are still provisional extends no more than the notice level.
+    - The adopter's Institutional Forum decides, under the forum authority assignment named in its Adoption Charter or Adoption Transition Record. That forum must be separate from the record custodian seat for the Standing Records it decides about.
+
+      An adopter with no forum authority assignment, even a provisional one, extends only the public level. An adopter whose entries are still provisional extends no more than the notice level.
     - Technical Forum Domains advise the Institutional Forum on privacy and security, including custody practice, key handling, and audit. Their advice is published with the decision.
-    - A decision that departs from that advice must meet [High Scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny): written reasons that answer the advice, publication, and review by the adopter's own [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), which is separate from the Institutional Forum that decided. Where that Integrity Forum cannot sit independently, the cross-forum anti-self-judging rule in [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) applies, and its backup routing uses a forum of the same adopter.
+    - A decision that departs from that advice must meet [High Scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny): written reasons that answer the advice, publication, and review by the adopter's own [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), which is separate from the Institutional Forum that decided.
+
+      Where that Integrity Forum cannot sit independently, the cross-forum anti-self-judging rule in [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) applies, and its backup routing uses a forum of the same adopter.
     - **Review stays inside the adopter:** No decision on a level of trust, and no review of one, is referred to a forum of another adopter or to any forum outside the deciding adopter.
   - **Conflicts and publication:**
     - **Shared forums:** A forum shared with other adopters under [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (*Scaling*) counts as the adopter's own only where the published sharing agreement says so. It never decides the level of trust toward an adopter it also serves.
@@ -126,10 +134,12 @@ Each adopter sets and lowers levels of trust through its own Institutional Forum
   - **Lowering a level of trust:**
     - An adopter lowers a level of trust on published reasons, for example passing a gatekeeper answer on, refusing an audit, or a failure in record custody or key practice, and gives notice to the other adopter.
     - The Institutional Forum decides whether the lowering is urgent and says so in its reasons. An urgent lowering takes effect on notice. Any other lowering takes effect at the end of the **lowering notice period**, which is fourteen calendar days from the notice.
-    - Lowering a level of trust does not end a lock already in force; [Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity) still applies through forums and law.
+    - Lowering a level of trust does not end a lock already in force. [Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity) still applies through forums and law.
   - **Whose decision it is:**
     - A level of trust is the deciding adopter's own decision. The adopter on the other side has no right to contest it, and no forum hears it on that adopter's application.
-    - Two checks stay inside the deciding adopter: a sentient under that adopter's authority may challenge the decision through that adopter's own forum process, and a departure from technical advice meets High Scrutiny as set out above. Where a challenge alleges that the deciding forum was itself biased, captured, or conflicted, the cross-forum anti-self-judging rule in [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) applies.
+    - Two checks stay inside the deciding adopter: a sentient under that adopter's authority may challenge the decision through that adopter's own forum process, and a departure from technical advice meets High Scrutiny as set out above.
+
+      Where a challenge alleges that the deciding forum was itself biased, captured, or conflicted, the cross-forum anti-self-judging rule in [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) applies.
 
 <a id="33-keys-and-cross-boundary-continuity"></a>
 
@@ -191,7 +201,7 @@ Child protection, environmental enforcement, benefits administration, detention 
 Remedy systems must meet the standards below, and each institution has its own role:
 
 - **Timing:** the [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier milestones and pipeline-stage windows.
-- **Capacity and measurement:** the published capacity, measurement, and milestone standards under [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Technical Forums set and maintain those standards; they are not the command hierarchy for remedy systems or institutions.
+- **Capacity and measurement:** the published capacity, measurement, and milestone standards under [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Technical Forums set and maintain those standards. They are not the command hierarchy for remedy systems or institutions.
 - **Who answers for performance:** accountability for staffing, funding, backlog, succession, and performance remains with the [primary-stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) forum family:
   - ordinarily [Institutional](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) forums; or
   - [Integrity](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) forums where capture, process failure, or system-alignment collapse is primary.
