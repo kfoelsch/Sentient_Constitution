@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–3015
+# Archived doc_architecture move history: moves 2891–3016
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -275,3 +275,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Three thousand and fourteenth move (Double-blind population weighting and randomized rounding, 2026-12-29).** At the custodian's request, Subcore 19-D §7.1.2 specifies that the same coding and picking groups drawn for the selection draw handle the area and member steps under the existing separation and sealing rules. Section 9.3.3 assigns 100 area tokens by randomized rounding for each seat, preserving population weights on average even for small areas.
 
 **Three thousand and fifteenth move (Add unit tests for subarticle-gloss, file-top-placement, in-paragraph-link, and router-bidirectional audits — audit test batch 2, antigravity, asked in session, 2026-12-29; tooling tests only).** Added self-contained `unittest` suites `tools/test_subarticle_gloss_audit.py`, `tools/test_file_top_placement_audit.py`, `tools/test_in_paragraph_link_audit.py`, and `tools/test_router_bidirectional_audit.py` and registered `subarticle-gloss-audit-test`, `file-top-placement-audit-test`, `in-paragraph-link-audit-test`, and `router-bidirectional-audit-test` in `Makefile` and `tools/architecture/audit_registry.json`, lifting `Unit tests of the audits` from 80 to 84 and `make audit-report` to 204/204 PASS; zero constitutional or signed-off files touched.
+
+**Three thousand and sixteenth move (Assembly representation defaults, 2026-12-29).** At the custodian's request, Subcore 19-D §7.1.3 sets a default geographic tolerance of 10 percentage points and a default maximum risk of 5% for the initial draw and separately for a full renewal cycle. Adopters may adjust either or both and must publish their reasons. Section 7.3.1 raises the regional and national assembly size guideline from 150 to 200 seats.

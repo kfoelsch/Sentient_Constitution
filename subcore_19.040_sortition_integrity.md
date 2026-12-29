@@ -501,8 +501,8 @@ The elections and draws follow [§7.1 Pool and Draw](#71-pool-and-draw) and [§7
 | Tier | How members are chosen | Regular assembly term | Renewal |
 | --- | --- | --- | --- |
 | Local assembly | Elected by the local authorizing community | 2 years; half the seats elected each year | Re-election allowed |
-| Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime, subject to the short-service rule in [§7.3.1 Choosing Members](#731-choosing-members) |
-| National assembly | Drawn by lot from eligible local members, with priority for those who have served regionally | 5 years; a fifth of the seats drawn each year | One national term in a lifetime, subject to the short-service rule in [§7.3.1 Choosing Members](#731-choosing-members) |
+| Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime, subject to the short-service rule in [§7.3.2 Lifetime Limit](#732-lifetime-limit) |
+| National assembly | Drawn by lot from eligible local members, with priority for those who have served regionally | 5 years; a fifth of the seats drawn each year | One national term in a lifetime, subject to the short-service rule in [§7.3.2 Lifetime Limit](#732-lifetime-limit) |
 
 The polity publishes any changes it makes within these rules and its reasons for each change.
 
@@ -517,9 +517,7 @@ The first annual draw fills every seat in each new assembly at the regional or n
 
 At each subsequent annual draw, the seats of the group whose terms expire are filled for a full assembly term. This keeps annual turnover as close as possible to one third of each regional assembly and one fifth of the national assembly.
 
-**Lifetime limit.** A sentient may serve one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
-
-**Short service.** A member who serves less than half the regular assembly term for that tier in a staggered initial term or while filling a vacancy does not use up that tier's lifetime term. Service of exactly half a regular term or more counts. All other eligibility rules still apply.
+These rules decide who may be drawn and how seats are filled:
 
 - **Local elections and eligibility:**
   - **Local elections:** Local members are elected by ranked voting in multi-member districts, so that voters choose among several candidates and dispersed minorities are not left without seats. The adopter publishes its count rules.
@@ -530,9 +528,17 @@ At each subsequent annual draw, the seats of the group whose terms expire are fi
   - **The local seat:** A drawn member leaves the local seat, so no one sits at two tiers at once. The seat passes to the next candidate in the election that filled it, found by recounting that election's ranked ballots without the drawn member.
   - **Size:** [§7.1.3 Assembly Size and Geographic Representation](#713-assembly-size-and-geographic-representation) sets the number of seats.
 
-<a id="732-serving"></a>
+<a id="732-lifetime-limit"></a>
 
-##### 7.3.2 Serving
+##### 7.3.2 Lifetime Limit
+
+A sentient may serve one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
+
+**Short service.** A member who serves less than half the regular assembly term for that tier in a staggered initial term or while filling a vacancy does not use up that tier's lifetime term. Service of exactly half a regular term or more counts. All other eligibility rules still apply.
+
+<a id="733-serving"></a>
+
+##### 7.3.3 Serving
 
 Members drawn for regional or national service have the following duties and protections.
 
@@ -540,9 +546,9 @@ Members drawn for regional or national service have the following duties and pro
 - **Vacancies:** A draw from the current eligible pool for that tier fills a vacant seat for the rest of its term.
 - **Orientation:** Newly drawn members receive paid orientation before they vote.
 
-<a id="733-briefing-and-accountability"></a>
+<a id="734-briefing-and-accountability"></a>
 
-##### 7.3.3 Briefing and Accountability
+##### 7.3.4 Briefing and Accountability
 
 Drawn members receive independent advice and answer publicly for their decisions.
 

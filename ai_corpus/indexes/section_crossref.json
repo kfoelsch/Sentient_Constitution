@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-29T22:45:18+00:00",
+  "generated_at": "2026-12-29T23:55:29+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -2381,7 +2381,7 @@
 [97,"#714-risk-of-coordinated-control","7.1.4 Risk of Coordinated Control"],
 [97,"#72-accountability-and-representation","7.2 Accountability and Representation"],
 [97,"#73-tiered-assemblies","7.3 Tiered Assemblies"],
-[97,"#733-briefing-and-accountability","7.3.3 Briefing and Accountability"],
+[97,"#734-briefing-and-accountability","7.3.4 Briefing and Accountability"],
 [97,"#8-seats-in-independent-offices-and-forums","8. Seats in Independent Offices and Forums"],
 [97,"#81-entering-the-pool","8.1 Entering the Pool"],
 [97,"#83-when-candidates-are-scarce","8.3 When Candidates Are Scarce"],
