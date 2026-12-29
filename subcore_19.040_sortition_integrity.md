@@ -397,10 +397,16 @@ For each draw from an elected pool, the published rules under [§5.1 Selection](
 
 For each open seat, draw an area first, then a member from that area. Population determines the chance of drawing each area. Actual seat shares may vary.
 
+**Double-blind selection.** The same coding and picking groups drawn for [§9.3.3 The Selection Draw](#933-the-selection-draw) conduct both steps. The coding group assigns codes to entry numbers within each anonymously labeled area and priority group. The picking group draws the population-weighted area by label and then a member’s code from that area.
+
+Neither group is told which areas the labels represent or whose entry numbers are in the draw. Each group works without seeing the other’s result until both results are sealed and opened together under [§9.4 Keeping the Two Groups Apart](#94-keeping-the-two-groups-apart).
+
 - **Regional assembly:** Draw a locality within the region, then an eligible elected local member from that locality.
 - **National assembly:** Draw a region within the polity, then an eligible elected local member from that region. Apply the priority for prior regional service within the selected region.
 - **For each seat:** Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies). Each area's chance equals its population divided by the combined population of all areas with eligible members remaining. An area can be drawn again with its full population weight until it runs out of eligible members.
 - **Within the area:** Apply the priorities and shortfall rules in [§7.3.1 Choosing Members](#731-choosing-members). Give each member in the applicable pool an equal chance. Remove each selected member from the draw.
+
+**Rounding to 100 chances.** For each seat, the picking group uses 100 equally likely area tokens. Each area receives a number of tokens equal to its percentage of the combined population of eligible areas, rounded up or down under [§9.3.3 The Selection Draw](#933-the-selection-draw). The allocations always total 100. Randomized rounding preserves each area’s exact chance on average, even when it is below 1%. The 100 tokens limit neither the number of areas nor the number of candidates.
 
 <a id="713-assembly-size-and-geographic-representation"></a>
 
@@ -719,9 +725,20 @@ The **selection draw** fills the seat:
 
 The picking group applies [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws) within the selection draw. The two groups use matching sets of codes for each area and priority group. The sets carry anonymous labels until both results are opened.
 
-- **Choose the area:** For each seat, assign each remaining area a range of consecutive numbers, one number per resident, in the published order of the labels. Use the certified physical method to draw one number with equal chances across the combined range. Its range identifies the area.
-- **Choose the member:** Draw one unused code from the selected area's highest remaining priority group. When an area has no eligible codes left, omit it and recalculate the ranges for the next seat.
-- **Verify the result:** Publish the counts by label before the draw. When the results open, publish the areas behind the labels, the ranges for each seat, and the numbers drawn alongside the codes under [§9.9 What Is Published](#99-what-is-published).
+**Assigning the 100 area tokens**
+
+The picking group uses one set of equally likely tokens numbered 00 through 99. These tokens generate numbers only. Restore the full set and mix it after each number drawn. The rule against returning a candidate code still applies.
+
+- **Population totals:** For each open seat, list the anonymous area labels in their published order. Omit areas with no eligible members left. Let *T* be the total resident population of the remaining areas.
+- **Random offset:** Draw a fresh whole number uniformly from 0 through *T* − 1. To do this, draw enough two-digit tokens in sequence to cover that range, using the fewest possible draws. Read the digits together, keeping leading zeros. If the number is at least *T*, discard that sequence and repeat.
+- **Cumulative counts:** Start at zero. For each label in order, let *C* be the population up to and including that label. Multiply *C* by 100, add the same random offset, divide by *T*, and round down. The result is the number of tokens assigned so far.
+- **Allocation:** Assign each area the increase in the cumulative count, using consecutive token numbers starting at 00. The last cumulative count is always 100. An area assigned zero tokens remains eligible for the next seat.
+
+**Choosing and verifying the result**
+
+- **Area:** Make a separate, independent draw from the full set of 100 tokens. The area assigned the drawn number wins this step.
+- **Member:** Draw one unused candidate code from that area's highest remaining priority group. Repeat the entire allocation and selection procedure for each remaining seat.
+- **Verification:** Publish the counts by label before the draw. When the results open, publish the areas behind the labels, all number sequences including discarded ones, each allocation, and the tokens drawn alongside the codes under [§9.9 What Is Published](#99-what-is-published).
 
 <a id="94-keeping-the-two-groups-apart"></a>
 #### 9.4 Keeping the Two Groups Apart

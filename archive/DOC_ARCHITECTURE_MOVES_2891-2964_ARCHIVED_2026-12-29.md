@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2963
+# Archived doc_architecture move history: moves 2891–2964
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -159,3 +159,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and sixty-second move (Defaults for the drawers' pool and the no-reward period in Subcore 19-D, custodian, asked in the project thread, 2026-12-29; changes meaning).** The custodian asked for the missing defaults. In `subcore_19.040_sortition_integrity.md`, §8.3 now gives the pool of drawers and observers a default minimum of one thousand sentients and a default limit of one twentieth from any one institution, and §8.7 sets a default no-reward period of five years, the same length as the default cooling-off period of Article XVI-B. Each stays a published setting. The no-reward period is added to `tools/time_reference_registry.json` as a named fixed period.
 
 **Two thousand nine hundred and sixty-third move (Plain-terms lines for five ecology definitions, before the custodian's review, 2026-12-29; wording only).** In `z_subcore_definitions/ecology_and_sustainability.md`, Ecological Footprint, Ecological Integrity, Ecological Recovery Capacity, Intergenerational Responsibility, and Sustainability each gain the plain-terms line that every definition in the signed files already has. The lines restate the entries and add no rule.
+
+**Two thousand nine hundred and sixty-fourth move (Bullet the Subcore 19-D overview, 2026-12-29; layout only).** The list of sortition integrity topics in `subcore_19.040_sortition_integrity.md` is now bulleted for readability. No rule changed.
