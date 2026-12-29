@@ -1038,6 +1038,26 @@
       "run": "auto",
       "writes": false
     },
+    "prose-continuity-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "lexical-vocabulary-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "scenario-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch1-cjs3-alignment-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
