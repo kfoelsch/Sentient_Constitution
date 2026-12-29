@@ -23,7 +23,7 @@
 Chapter Eleven (*Contribution Consequences*) is the constitutional owner of **contribution consequences**: the effect, if any, of verified contribution at Question 3. Its rules for Question 3 start from verified contribution Standing Records and end at the gated pathway outcomes that Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) states. It is also the constitutional owner of **contribution benefits**: what a piece of verified work brings to the one who did it.
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: this chapter asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway. It also says what good work brings: pay, a share of lasting gains, training, and help to start.*
+*In plain terms: this chapter asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway. It also says what good work brings: pay, a share of lasting gains, training, help to start, and credit that moves a sentient ahead where there is a wait.*
 
 **Purpose:** Chapter Eleven (*Contribution Consequences*) decides the effect, if any, of verified contribution at Question 3. It does so in two steps: recency and currentness, then competency bars and clearances for gated pathways that are not locked (**section 3**). It also sets what verified work brings to the one who did it (**section 4**).
 
@@ -35,7 +35,7 @@ Chapter Eleven (*Contribution Consequences*) is the constitutional owner of **co
 
 Within that group, this chapter works as follows:
 
-- It decides Question 3 from the contribution Standing Record only. Contribution benefits rest on the work itself and need no Standing Record.
+- It decides Question 3 from the contribution Standing Record only. Contribution benefits rest on the work itself and need no Standing Record, except contribution credit, which rests on the measured contribution (**section 4.6**).
 - It takes the decision order from **Chapter Ten section 4.4** (*Processing Order*). The contribution track and the violation track do not wait for each other.
 - Its result meets the violation track only at the final standing effect in Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*), where a lock controls.
 
@@ -108,7 +108,7 @@ Decide contribution consequences in this order:
 
 *In plain terms: how much does an older verified contribution still say about present competence and reliability? The system answers that automatically for Question 3 readiness. No one has to re-weigh ordinary contributions by hand. Manual review starts only when a contribution is contested. Recency does not rewrite Chapter Ten (Standing Assessment) measurement, and time alone does not settle an unresolved violation.*
 
-Recency is strictly a **Question 3 clearance and readiness input**. It changes no slot, measurement, or descriptor ([Subcore 10-F §3.3 Facts and Measurements Stay Fixed](subcore_10.060_standing_integration.md#33-facts-and-measurements-stay-fixed)), and it does not change a Chapter Ten (*Standing Assessment*) contribution Standing Record or historical recognition.
+Recency is a **Question 3 clearance and readiness input**, and the same formula sets how unused contribution credit fades under section 4.6. It has no other use. It changes no slot, measurement, or descriptor ([Subcore 10-F §3.3 Facts and Measurements Stay Fixed](subcore_10.060_standing_integration.md#33-facts-and-measurements-stay-fixed)), and it does not change a Chapter Ten (*Standing Assessment*) contribution Standing Record or historical recognition.
 
 For a current trust-, role-, authority-, oversight-, or recognition-sensitive decision, the standing system must **automatically** calculate currentness weight for each applicable verified contribution. No additional manual approval is required for an uncontested contribution when verified inputs and the published formula (or a stricter published role-specific rule) produce a determinate result. The process must run seamlessly unless the contribution—or the inputs used to weight it—is contested, uncertain, or otherwise requires review under [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity).
 
@@ -177,24 +177,27 @@ Gated pathway outcomes after bars and clearances are stated under [§3 Final Sta
 
 <br>
 
-*In plain terms: good work should make a real difference to the sentient who did it: fair pay, a share of what it saves, training, help to start, and proof they can carry anywhere. What no one ever has to earn is food, a home, treatment, schooling, a vote, or a fair hearing.*
+*In plain terms: good work should make a real difference to the sentient who did it: fair pay, a share of what it saves, training, help to start, proof they can carry anywhere, and credit that moves them ahead where there is a wait. What no one ever has to earn is food, a home, treatment, schooling, a vote, or a fair hearing.*
 
-Section 3 says what a contribution Standing Record may do at Question 3. This section says what the work itself brings. These **contribution benefits** come from a piece of verified work, not from a Standing Record or from a total, so they are not standing effects.
+Section 3 says what a contribution Standing Record may do at Question 3. This section says what the work itself brings. These **contribution benefits** come from a piece of verified work, not from a Standing Record or from a total, so they are not standing effects. Contribution credit, under section 4.6, is the one benefit kept as a balance, and it is not a standing effect either.
 
 <a id="41-which-work-brings-benefits"></a>
 #### 4.1 Which Work Brings Benefits
 
 Contribution benefits attach to work on these terms:
 
-- **Listed work:** verified work on a needed-work list under [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list) brings the benefits in this section. An adopter may extend them to other published programs of public benefit.
-- **Any kind of contributor:** they are offered on equal terms to sentients of every substrate and to firms, cooperatives, and informal groups, for paid work, care, repair, teaching, and mutual aid alike.
-- **The work, not the sentient:** a program looks only at the work it is for. A portfolio, references, or a trial is accepted as proof of skill. No program may ask for a Standing Record, or add up a sentient's contributions into a score, under [Chapter Thirteen §3.1.2 What No One May Do](core_13.000_final_effect_restoration_enforcement.md#312-what-no-one-may-do).
-- **Free choice:** taking up, declining, or stopping work is voluntary, and declining is never held against anyone.
+- **Which work, and whose:**
+  - **Listed work:** verified work on a needed-work list under [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list) brings the benefits in this section. An adopter may extend them to other published programs of public benefit. Contribution credit follows any verified contribution, listed or not.
+  - **Any kind of contributor:** they are offered on equal terms to sentients of every substrate and to firms, cooperatives, and informal groups, for paid work, care, repair, teaching, and mutual aid alike.
+- **How a program treats a contributor:**
+  - **The work, not the sentient:** a program looks only at the work it is for. A portfolio, references, or a trial is accepted as proof of skill. No program may ask for a Standing Record, or add up a sentient's contributions into a score, under [Chapter Thirteen §3.1.2 What No One May Do](core_13.000_final_effect_restoration_enforcement.md#312-what-no-one-may-do).
+  - **Credit is not a score:** a private credit balance under section 4.6 may be used for nothing but that section.
+  - **Free choice:** taking up, declining, or stopping work is voluntary, and declining is never held against anyone.
 
 <a id="42-the-benefits"></a>
 #### 4.2 The Benefits
 
-Each needed-work list says which of these it offers for each entry, and always offers the first:
+Each needed-work list says which of these it offers for each entry, and always offers the first. The seventh follows any verified contribution, whatever a list offers:
 
 1. **Fair pay:** money for the work, at a rate that meets [Fair Compensation](z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) and is published before the work starts. This includes care, repair, and upkeep of shared places that have often gone unpaid. A contributor may choose to volunteer, and is never asked to. <!-- structure-density: keep -->
 2. **A gain share:** where the work saves or improves more than was asked, part of that gain under section 4.3.
@@ -202,6 +205,7 @@ Each needed-work list says which of these it offers for each entry, and always o
 4. **Help to start:** grants, tools, premises, or a lease of public land for those who will supply what is missing, and a fair chance at a first contract under [Public Contracting Office §5 Past-Performance Ledger and New-Entrant Fairness](z_subcore_offices/subcore_07.finance_contracting.md#5-past-performance-ledger-and-new-entrant-fairness).
 5. **Proof that travels:** a verified account of the work that the contributor holds, may show or withhold, and may use toward a competency bar under section 3.2.
 6. **Recognition:** thanks in the form the contributor prefers, or none if they prefer that, under [Chapter Two §3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration).
+7. **Contribution credit:** priority where there is a wait, spent each time it is used, under section 4.6.
 
 <a id="43-a-share-of-a-lasting-gain"></a>
 #### 4.3 A Share of a Lasting Gain
@@ -210,7 +214,9 @@ A gain share rewards work that leaves more behind than it was paid for, on these
 
 - **How much:**
   - **How large:** by default, the gain share is one-fifth of the verified gain. An adopter may set another figure, never above one-half, and publishes it before the work starts.
-  - **Wider benefit, smaller fraction:** the gain share is a smaller fraction as more sentients benefit, but never so fast that the total reward shrinks as the benefit spreads, as in [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*). Where a fee under that Article already pays for the same gain, only the difference is paid.
+  - **The same fraction through slot 8:** the fraction is the same however many sentients benefit, up to a gain worth 25 LEQU, the start of slot 9. Only the part of the gain above that earns less, at the steps in section 4.6.1, so the total always grows.
+  - **Counting in money:** a gain counted in money is compared with 25 LEQU by valuing sentient time at a fair wage, as [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*) does.
+  - **No paying twice:** where a fee under that Article already pays for the same gain, only the difference is paid.
 - **How it is paid and checked:**
   - **Paid when it lasts:** by default, half is paid when the gain is verified. The other half is paid once the gain has lasted a full [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and is held until then as [Public Compensation Office §6 Deferred Rewards](z_subcore_offices/subcore_07.finance_compensation.md#6-deferred-rewards) holds deferred rewards. It is reduced if the gain fades.
   - **Shared by all who made it:** a team agrees in advance how to divide the gain share, and those who did support, care, or upkeep work are counted.
@@ -223,12 +229,12 @@ A gain share rewards work that leaves more behind than it was paid for, on these
 These limits hold for every program, whoever pays for it:
 
 - **What everyone has already:**
-  - **Essentials:** contribution never brings more, better, or faster food, shelter, treatment, or schooling than [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*) and [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*) owe to everyone. No one is asked about their contribution before they are helped.
+  - **Essentials:** contribution never changes what [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*) and [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*) owe to everyone, or how soon anyone gets it. Beyond that, section 4.6 applies. No one is asked about their contribution before they are helped.
   - **Votes and voice:** it brings no extra vote and no quicker or friendlier hearing.
 - **What it cannot buy:**
   - **Lighter consequences:** it never offsets a violation, lightens a remedy, or opens a gated pathway that a lock blocks. An unresolved violation does not cancel fair pay for work already done, and any recovery follows [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
-  - **Credits:** no benefit is paid in points or credits that can be traded, spent, or added up. Pay is in exchangeable money under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
-- **What it cannot cost others:** a sentient who contributes nothing, or cannot, loses nothing. Their essentials, vote, rights, and standing are the same as anyone's.
+  - **Credits:** no benefit is paid in anything that can be traded. Contribution credit is spent only under section 4.6. Pay is in exchangeable money under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
+- **What it cannot cost others:** a sentient who contributes nothing, or cannot, loses nothing they are owed. Their essentials, vote, rights, and standing are the same as anyone's.
 
 <a id="45-openness-and-challenge"></a>
 #### 4.5 Openness and Challenge
@@ -238,6 +244,69 @@ Each program that pays contribution benefits stays open to view:
 - **Published:** its terms, awards in totals by kind of work, and results, with **Type I** (*Personal Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) kept private;
 - **Spread fairly:** the program checks whether some groups or places are left out, and corrects it; and
 - **Open to challenge:** a contributor may challenge a refusal, a rate, or a measured gain before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums). Pay that is not in dispute is not held back meanwhile.
+
+<a id="46-contribution-credit"></a>
+#### 4.6 Contribution Credit
+
+*In plain terms: good work earns credit. A sentient can spend it to move ahead in a line for something beyond what everyone is owed. Each use costs what it takes from others, so no one stays at the front for good.*
+
+**Contribution credit** is a private balance, measured in LEQU, that a sentient earns by verified contribution and spends for priority where there is a wait. It works on the terms below.
+
+<a id="461-how-credit-is-earned"></a>
+##### 4.6.1 How Credit Is Earned
+
+Credit follows the verified good that was done:
+
+- **What earns it:**
+  - **Verified contribution:** every verified contribution measured in LEQU under [Subcore 10-D Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) earns credit, whether or not the work was on a needed-work list. Common tasks use the published measures of [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures).
+  - **By choice:** a sentient decides whether to have a contribution measured for credit, and not asking is never held against them.
+  - **No double pay:** unpaid work earns full credit. Paid work earns credit only for verified benefit beyond what the pay and any gain share covered.
+- **How much:**
+  - **Full value through slot 8:** credit equals the verified benefit in LEQU, up to the start of slot 9 on [Subcore 10-D §8.3 Table 2 — Nine-Slot Scale](subcore_10.040_standing_measurement.md#83-table-2--nine-slot-scale), which is 25 LEQU.
+  - **From slot 9 up:** only the part above 25 LEQU earns less. It earns half the rate from 25 to 125 LEQU, a quarter from 125 to 625 LEQU, and half again at each further fivefold step, so the total always grows.
+  - **One work, one measure:** linked pieces of one work are measured as one contribution.
+  - **Shared by all who did it:** a team agrees in advance how to divide the credit, and those who did support, care, or upkeep work are counted.
+
+<a id="462-what-a-use-costs"></a>
+##### 4.6.2 What a Use Costs
+
+The cost of a use is the wellbeing it takes from others, in LEQU. It is the sum of every layer that matters:
+
+- **The layers:**
+  - **Waiting:** how many are moved back, for how long, and how much worse the wait is for them. This follows from how many places there are and how often one opens.
+  - **Work and materials:** the share of building, upkeep, and running costs this use takes up, beyond what everyone is owed. It is measured by the good the same work and materials would have done for others in their best realistic use, never by price alone.
+  - **Lasting effects:** land, energy, ecological load, and other burdens on those nearby or those who come later.
+  - **Any other material layer:** a cost that would change the result is added, even where it is not named here.
+- **How they are combined:**
+  - **Each cost once:** no cost is counted in two layers, and what the sentient pays in rent or fees is taken off.
+  - **Published by kind of use:** the [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office) works out the cost in advance for each kind of use and place, and updates it as capacity and costs change. No one needs a study of their own to join a line.
+  - **Honest about doubt:** the range of the estimate is published beside the figure used. Anyone affected may challenge the figure, or a missing layer, before a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+
+<a id="463-how-credit-is-spent"></a>
+##### 4.6.3 How Credit Is Spent
+
+Credit buys an earlier turn, on terms that keep every line fair:
+
+- **Where it may be used:**
+  - **Need goes first:** credit is used only after urgent need is met, and only for [publicly supplied](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i48-publicly-supplied) goods and services beyond what [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*) and [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*) owe to everyone.
+  - **Never for treatment or school:** it is never used for treatment or [foundational education](z_subcore_definitions/development_family_care.md#defp-i12-foundational-education). It may be used for [advanced education](z_subcore_definitions/development_family_care.md#defp-i13-advanced-education) among those who meet the entry standard.
+  - **Places kept open:** by default, at least half of the places in each line are given without regard to credit.
+- **How a turn is bought:**
+  - **A set cost, not a bid:** a sentient whose credit covers the cost may use priority. Among those who do, the longest wait goes first, and no one gains by offering more.
+  - **Charged once:** credit is taken when the place is received, and returned if it is not delivered. For a home, one charge covers the expected stay. Running out of credit never ends a home or raises its rent.
+
+<a id="464-limits-on-credit"></a>
+##### 4.6.4 Limits on Credit
+
+Credit stays personal, private, and apart from standing:
+
+- **What it is:**
+  - **Personal:** it belongs to the sentient who earned it. It cannot be sold, given away, inherited, bought, or turned into money.
+  - **Fades with time:** unused credit loses value under the default formula in [Subcore 11-A §3.1 Half-Life Formula and Weight Rules](subcore_11.010_recency_competency_clearance.md#31-half-life-formula-and-weight-rules), by half every ten years, and ends 50 years after the contribution. The oldest credit is spent first.
+- **What it never touches:**
+  - **Private:** those who run a line learn only whether the credit covers that use. The balance is never shown, ranked, or used for anything else.
+  - **Separate from standing:** spending credit changes no Standing Record. Credit never offsets a violation, lightens a remedy, opens a gated pathway that a lock blocks, or brings a vote or a quicker hearing.
+  - **Separate hands:** those who measure contributions, set costs, and run a line are separate institutions.
 
 ---
 

@@ -1767,6 +1767,26 @@
       "ch00_category": "3.5 Oversight",
       "tier_depth": "primary_only",
       "status": "approved"
+    },
+    "Publicly Supplied": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Privately Supplied": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Foundational Education": {
+      "ch00_category": "3.4 Participation",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
+    "Advanced Education": {
+      "ch00_category": "3.4 Participation",
+      "tier_depth": "primary_only",
+      "status": "approved"
     }
   }
 }

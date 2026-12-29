@@ -20,6 +20,8 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 | Def.C-I44 | Capacity Threshold |
 | Def.C-I46 | National Economic Gauge |
 | Def.C-I47 | Regional Economic Gauge |
+| Def.C-I48 | Publicly Supplied |
+| Def.C-I49 | Privately Supplied |
 | Def.C-S2 | Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty |
 | Def.C-S3 | Dependency and Cross-System Support |
 
@@ -252,6 +254,96 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - a region measured by a different formula, so that it looks better or worse than it is; or
     - a region joined with others so that its slump does not show.
   - **Secondary failure:** a region whose gauge rests on figures too few to be reliable, with no notice of that.
+
+---
+
+
+<a id="publicly-supplied"></a>
+
+### Def.C-I48 Publicly Supplied
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Subcore 4-H §5 The Supply Ladder](../subcore_04.080_securing_essentials.md#5-the-supply-ladder).
+- Cluster component: none.
+- Read with:
+  - [Privately Supplied](efficiency_capacity_dependency.md#defc-i49-privately-supplied), and
+  - [Chapter Eleven §4.6 Contribution Credit](../core_11.000_contribution_consequences.md#46-contribution-credit).
+
+</details>
+
+<br>
+
+*In plain terms: a good or service is **publicly supplied** when a public institution decides who receives it by a published rule, and users pay less than half of what it costs. It does not matter who makes or delivers it.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** Any good or service for which a public institution decides who receives it by a published rule, and for which what users pay covers less than half of its cost. A home run by a cooperative with public money can be publicly supplied.
+    - **Rule:** Judge each place or service by who decides and who pays, not by who supplies it. One supplier may offer both kinds.
+    - **Not a defense:** Splitting a cost, renaming a fee, or hiring a private supplier does not change which kind a good or service is.
+  - **Out of scope:**
+    - a good or service that is [Privately Supplied](efficiency_capacity_dependency.md#defc-i49-privately-supplied);
+    - money paid to a sentient, who then chooses what to buy; and
+    - what a sentient is owed, which never depends on this entry.
+  - **Depends on:** none.
+<a id="publicly-supplied-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. a public institution decides who receives the good or service, by a rule that is published and followed;
+    2. the full cost is counted, including building, upkeep, and running costs; and
+    3. what users pay, in prices, rent, and fees together, is less than half of that cost.
+<a id="publicly-supplied-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - a good or service labeled publicly supplied while price or favor decides who receives it;
+    - a cost or fee split or left out so that a good or service falls on the other side of the line; or
+    - money used to buy an earlier turn in a line for a publicly supplied good or service.
+
+---
+
+
+<a id="privately-supplied"></a>
+
+### Def.C-I49 Privately Supplied
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Cluster component: none.
+- Read with:
+  - [Publicly Supplied](efficiency_capacity_dependency.md#defc-i48-publicly-supplied), and
+  - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure).
+
+</details>
+
+<br>
+
+*In plain terms: a good or service is **privately supplied** when it is not publicly supplied: the supplier decides whom to serve within the law, or users pay at least half of what it costs.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** Any good or service that is not [Publicly Supplied](efficiency_capacity_dependency.md#defc-i48-publicly-supplied).
+    - **Rule:** No private supplier has to accept contribution credit under [Chapter Eleven §4.6 Contribution Credit](../core_11.000_contribution_consequences.md#46-contribution-credit) for a privately supplied good or service.
+    - **Not a defense:** Calling a supply private does not end any duty this Constitution places on the supplier.
+  - **Out of scope:**
+    - a good or service that is [Publicly Supplied](efficiency_capacity_dependency.md#defc-i48-publicly-supplied), even where a private supplier delivers it; and
+    - the duties of suppliers of essentials, which their own Articles set.
+  - **Depends on:** [Publicly Supplied](efficiency_capacity_dependency.md#defc-i48-publicly-supplied).
+<a id="privately-supplied-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. the supplier, and not a public institution, decides whom to serve within the law, or users pay at least half of the full cost; and
+    2. the supply was not relabeled to escape the published rule for who receives it.
+<a id="privately-supplied-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - a publicly supplied good or service relabeled as private so that money decides who receives it; or
+    - a private supplier made to accept contribution credit.
 
 ---
 
