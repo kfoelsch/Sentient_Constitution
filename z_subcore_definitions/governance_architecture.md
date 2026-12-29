@@ -557,7 +557,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - [Auditability](transparency_and_audit.md#defo11-auditability) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity);
     - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation).
 
-    **Secondary assessment:** Test whether the official record names the authority, its reason, and the version of the System Charter or Institutional Charter in force; whether an authority with an interest in the official record declined and routed it; and whether delay or refusal by the authority was treated as a defect to log and correct, not as a gate on anyone's right to form or operate.
+    **Secondary assessment:** Test three points. First, check whether the official record names the authority, its reason, and the version of the System Charter or Institutional Charter in force. Second, check whether an authority with an interest in the official record declined and routed it. Third, check whether delay or refusal by the authority was treated as a defect to log and correct, not as a gate on anyone's right to form or operate.
 <a id="record-opening-authority-c"></a>
 - **What must hold**
   - **Primary failure:** any of these conditions applies

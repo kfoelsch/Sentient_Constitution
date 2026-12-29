@@ -450,7 +450,13 @@ The outer bound of the Tier that matches the system's class (7 days for Class A,
 - **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and **CS-4.345** (*System lifecycle*): the sandbox step-up;
 - **CS-4.335** (*Resource allocation and funding stewardship*): the reauthorization-transition start.
 
-Three uses stay open on purpose, each for a stated reason: the Timeliness aim in **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) states a principle and sets no deadline; the prompt verified remediation that may support **Diligence** in Subcore 10-D is a standing factor and not a deadline; and the good-faith drafting carve-out in Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) is already bounded by "before constitutional effect", so a number would widen or narrow a defense to misconduct. Under the usage rule above, none of them implies a tier, setting, or window, and none excuses delay.
+Three uses stay open on purpose, each for a stated reason:
+
+- The Timeliness aim in **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) states a principle and sets no deadline.
+- The prompt verified remediation that may support **Diligence** in Subcore 10-D is a standing factor and not a deadline.
+- The good-faith drafting carve-out in Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) is already bounded by "before constitutional effect", so a number would widen or narrow a defense to misconduct.
+
+Under the usage rule above, none of them implies a tier, setting, or window, and none excuses delay.
 
 ---
 

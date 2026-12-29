@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 9-E is the constitutional owner of three procedures of institutional recertification: the **recertification an Institution must pass before it exercises new material authority**, with what counts as such authority and the only blockers that may stop it; the **readiness review an Institution of Class A, B, or C must pass before it begins operations** ([§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations)); and the **reopening of each System in an Institution's portfolio** after a governance violation.
+Subcore 9-E is the constitutional owner of three procedures of institutional recertification. First, it governs the **recertification an Institution must pass before it exercises new material authority**, including what counts as such authority and the only blockers that may stop it. Second, it governs the **readiness review an Institution of Class A, B, or C must pass before it begins operations** ([§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations)). Third, it governs the **reopening of each System in an Institution's portfolio** after a governance violation.
 
 ---
 
