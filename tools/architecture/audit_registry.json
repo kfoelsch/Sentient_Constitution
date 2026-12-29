@@ -1098,6 +1098,26 @@
       "run": "auto",
       "writes": false
     },
+    "ci-cjs-relocation-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "plain-language-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "definition-appropriateness-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "alignment-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
