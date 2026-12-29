@@ -89,7 +89,7 @@ Sortition protects against capture only while the draw is verifiable and the mem
 
 The purpose of sortition is to prevent corruption and capture by limiting the influence of campaign money, incumbents, and patrons over who holds public power. A fair draw keeps factions from handpicking winners and candidates from buying seats in advance.
 
-This Constitution therefore requires sortition for decision seats in every public office listed in [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) and for [promotions to regional and national assemblies](#32-from-local-elections-to-regional-and-national-assemblies). National service requires prior regional service.
+This Constitution therefore requires sortition for decision seats in every public office listed in [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) and for [promotions to regional and national assemblies](#32-from-local-elections-to-regional-and-national-assemblies). Draws for national service prioritize eligible representatives with prior regional service.
 
 The offices covered by [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies) include the Electoral Office, the Public Archives Office, the Public Audit Office, the Public Standards Office, the Public Stewardship Office, and the Public Root-Cause Evaluation Office.
 
@@ -110,7 +110,7 @@ The share of seats filled by lot depends on the institution.
 
 Every polity adopter must have local, regional, and national assemblies. Voters elect local members. The regional draw selects from those members under [§6.3 Tiered Assemblies](#63-tiered-assemblies).
 
-Only local members who have served in a regional assembly and then completed at least one full local term may enter the national draw. This sequence gives national representatives experience with matters that cross local boundaries and brings them back to local service before they take national office.
+The national draw gives priority to eligible local representatives who have experience deciding matters across local boundaries through service in a regional assembly. If too few are available, the draw fills the remaining seats from other eligible local representatives.
 
 <a id="33-public-decisions-and-constitutional-participation"></a>
 
@@ -268,7 +268,7 @@ Protected reporting and response procedures address suspected capture:
 
 <br>
 
-*In plain terms: voters elect local members. Local members can be drawn for regional service. To enter the national draw, they must first serve regionally and then complete a full local term. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
+*In plain terms: voters elect local members. Local members can be drawn for regional service. The national draw gives eligible local members who have served regionally first priority. Other eligible local members can fill the remaining seats. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
 
 The pool and accountability rules below apply to every draw from an elected pool. The rules for tiered assemblies apply to every polity adopter. All these draws also follow:
 
@@ -312,7 +312,7 @@ Every polity adopter uses the following three assembly tiers. The elections and 
 | --- | --- | --- | --- |
 | Local assembly | Elected by the local authorizing community | 2 years; half the seats elected each year | Re-election allowed |
 | Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime |
-| National assembly | Drawn by lot from local members who served regionally and then completed at least one full local term | 5 years; a fifth of the seats drawn each year | One national term in a lifetime |
+| National assembly | Drawn by lot from eligible local members, with priority for those who have served regionally | 5 years; a fifth of the seats drawn each year | One national term in a lifetime |
 
 The polity publishes any changes it makes within these rules and its reasons for each change.
 
@@ -320,14 +320,14 @@ The polity publishes any changes it makes within these rules and its reasons for
 
 ##### 6.3.1 Choosing Members
 
-Both draws take place each year. A sentient may serve one regional term and one national term in a lifetime, in that order.
+Both draws take place each year. A sentient may serve at most one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
 
 - **Local elections and eligibility:**
   - **Local elections:** Local members are elected by ranked voting in multi-member districts, so that voters choose among several candidates and dispersed minorities are not left without seats. The adopter publishes its count rules.
   - **Regional draw:** Local members enter the draw as they begin their second local term after serving a full local term and winning re-election.
-  - **National draw:** Local members enter the draw on re-election after serving in a regional assembly and then completing at least one full local term. Time spent filling a local vacancy partway through a term counts toward neither draw's full local term requirement.
+  - **National draw:** Within each stratum, draw first from eligible local members with prior regional service. If seats remain after that pool is exhausted, draw from eligible local members without prior regional service. This priority also applies when filling vacancies.
 - **Shortfalls, local seats, and size:**
-  - **Shortfall:** If too few re-elected members are eligible, the remaining seats are drawn from other sitting local members using the same strata. For national seats, every candidate must still have served regionally and then completed at least one full local term.
+  - **Shortfall:** In each pool, draw first from members re-elected after a full local term. If too few are available, draw from other eligible sitting local members in the same strata. Time spent filling a local vacancy partway through a term does not count as a full local term. The full local term between regional and national service still applies.
   - **The local seat:** A drawn member leaves the local seat, so no one sits at two tiers at once. The seat passes to the next candidate in the election that filled it, found by recounting that election's ranked ballots without the drawn member.
   - **Size:** Regional and national assemblies are large enough to meet the bound in [§6.1 Pool and Draw](#61-pool-and-draw). As a guide, 150 seats or more.
 

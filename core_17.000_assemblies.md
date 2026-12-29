@@ -46,7 +46,7 @@ Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assemb
 
 **Role:** [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
 
-**Chapter scope:** Every polity adopter must elect local assemblies and fill regional and national seats by lot from local members. Only those who have already served in a regional assembly are eligible for the national draw under [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). This chapter applies to every assembly that holds governing authority for the polity. It covers:
+**Chapter scope:** Every polity adopter must elect local assemblies and fill regional and national seats by lot from local members. National draws give priority to eligible local members with prior regional service under [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). This chapter applies to every assembly that holds governing authority for the polity. It covers:
 
 - what assemblies decide (**section 3**);
 - how work is divided between local, regional, and national tiers (**section 4**);

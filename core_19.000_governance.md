@@ -133,7 +133,7 @@ Recognized mechanism families fall into three groups:
   - hybrid or ordered designs that satisfy **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for **high-impact** decisions; and
   - **lot drawn from an elected pool**, in which elected members of smaller institutions enter the draw for seats in a wider institution under [Subcore 19-D §6 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
 
-Every polity adopter must use the three tiers in [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). Voters elect local assemblies. Regional members are drawn by lot from local members. National members are drawn by lot from local members who have already served in a regional assembly and then completed at least one full local term.
+Every polity adopter must use the three tiers in [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). Voters elect local assemblies. Regional members are drawn by lot from local members. National draws give priority to eligible local members who have served in a regional assembly. Other eligible local members may fill the remaining seats by lot.
 
 <a id="312-sortition-integrity-and-anti-capture-use"></a>
 
