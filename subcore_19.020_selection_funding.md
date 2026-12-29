@@ -119,10 +119,18 @@ The eligible-source rules and the cap apply to gifts in every form:
 
 - Gifts from owners, officers, or employees that an institution directs or reimburses count as gifts from that institution.
 - Bundling, reimbursed gifts, and gifts made in another's name are barred.
-  - A gift that a [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) openly passes on is not bundling. It counts as a gift from its original donor.
-  - The party keeps these gifts in a separate account, reports each donor to the register, and may not hide who gave. Membership dues count as gifts when they are used this way.
+  - A gift that a [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) passes on is not bundling. It is the donor's own gift to the candidate or nominee the donor names. The party forwards it in full within the register entry period of [Electoral Office §7 Selection-Funding Register](z_subcore_offices/subcore_07.services_electoral.md#7-selection-funding-register).
+  - A gift belongs to the party itself only where the donor says so explicitly, as with membership dues. Where the donor names no recipient, the party asks the donor or returns the gift.
+  - The party reports to the register the donor of each gift it passes on, and of its own funds that it spends to influence a selection.
 - Loans must be on ordinary commercial terms. Forgiving a loan counts as a gift when it is forgiven.
 - In-kind support includes compute, data, ad placement, generated campaign content, and the paid or directed time of an institution's staff or systems.
+
+**No gifts just before a vote:** During the **no-gift period** of [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries), no gift may be made or accepted. These rules apply:
+
+- **Own money counts:** A candidate or nominee may not add their own money to the campaign in that period.
+- **Passed-on gifts:** A gift that a party has not forwarded before the period begins goes back to the donor.
+- **Party dues:** A party may still collect dues in the period, but may not spend them to influence that selection.
+- **Late gifts go back:** A gift sent anyway is returned within the gift return period of [Electoral Office §7 Selection-Funding Register](z_subcore_offices/subcore_07.services_electoral.md#7-selection-funding-register).
 
 <a id="5-contribution-caps"></a>
 

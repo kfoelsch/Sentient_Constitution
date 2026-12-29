@@ -1358,6 +1358,56 @@
       "run": "auto",
       "writes": false
     },
+    "named-office-registry-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "section-migration-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-cost-estimate-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-definitions-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-destination-links-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-home-extract-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-published-inventory-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-remap-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-stage-extract-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-status-report-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
