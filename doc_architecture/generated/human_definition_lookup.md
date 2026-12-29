@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **357** registry terms carry a source gloss.
+Coverage: **0** of **358** registry terms carry a source gloss.
 
 ## Start here
 
@@ -389,4 +389,5 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Warrant | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/privacy_and_information.md#defo-i9-warrant) |
 | Weapons of Mass Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/force_and_coercion.md#defa46-weapons-of-mass-harm) |
 | Wellbeing | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s69-wellbeing) |
+| Worker Union | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) |
 | Youth Seat | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/development_family_care.md#defp34-youth-seat) |

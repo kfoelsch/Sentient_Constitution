@@ -117,7 +117,7 @@
       "href": "../../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 357,
+  "term_count": 358,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -2610,6 +2610,13 @@
       "anchor": "#wellbeing",
       "plain_terms": null,
       "href": "../../z_subcore_definitions/safety_resilience_emergency.md#defc-s69-wellbeing"
+    },
+    {
+      "term": "Worker Union",
+      "file": "z_subcore_definitions/collective_choice_and_association.md",
+      "anchor": "#worker-union",
+      "plain_terms": null,
+      "href": "../../z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union"
     },
     {
       "term": "Youth Seat",

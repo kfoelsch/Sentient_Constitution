@@ -675,6 +675,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Warrant](z_subcore_definitions/privacy_and_information.md#defo-i9-warrant)
 - [Weapons of Mass Harm](z_subcore_definitions/force_and_coercion.md#defa46-weapons-of-mass-harm)
 - [Wellbeing](z_subcore_definitions/safety_resilience_emergency.md#defc-s69-wellbeing)
+- [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union)
 - [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat)
 
 <a id="clusters-a-z"></a>

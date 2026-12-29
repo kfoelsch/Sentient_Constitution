@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-28T01:36:30+00:00
+Generated: 2026-12-29T20:59:30+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **352/352** terms pass tier audit.
+Approved progress: **357/357** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -108,10 +108,12 @@ Approved progress: **352/352** terms pass tier audit.
 | Operator | approved | primary_only | independent | `z_subcore_definitions/systems_institutions_charters.md` | yes | pass |
 | Pilot | approved | primary_only | independent | `z_subcore_definitions/system_certification.md` | yes | pass |
 | Portfolio | approved | primary_only | independent | `z_subcore_definitions/efficiency_capacity_dependency.md` | yes | pass |
+| Privately Supplied | approved | primary_only | independent | `z_subcore_definitions/efficiency_capacity_dependency.md` | yes | pass |
 | Process | approved | primary_only | cluster_member | `z_subcore_definitions/systems_institutions_charters.md` | yes | pass |
 | Promptly | approved | primary_only | independent | `z_subcore_definitions/timing_and_urgency.md` | yes | pass |
 | Proportionate Cross-System Support | approved | primary_secondary | cluster_member | `z_subcore_definitions/efficiency_capacity_dependency.md` | yes | pass |
 | Provisional Certification | approved | primary_only | independent | `z_subcore_definitions/system_certification.md` | yes | pass |
+| Publicly Supplied | approved | primary_only | independent | `z_subcore_definitions/efficiency_capacity_dependency.md` | yes | pass |
 | Recertification | approved | primary_only | independent | `z_subcore_definitions/system_certification.md` | yes | pass |
 | Regional Economic Gauge | approved | primary_only | independent | `z_subcore_definitions/efficiency_capacity_dependency.md` | yes | pass |
 | Reliance Limits | approved | primary_only | independent | `z_subcore_definitions/reopening_and_review.md` | yes | pass |
@@ -151,6 +153,7 @@ Approved progress: **352/352** terms pass tier audit.
 | Term | Status | Tier depth | Aim role | File | Has measurements | Audit |
 | --- | --- | --- | --- | --- | --- | --- |
 | Accessibility | approved | primary_secondary | independent | `z_subcore_definitions/community_and_fairness.md` | yes | pass |
+| Advanced Education | approved | primary_only | independent | `z_subcore_definitions/development_family_care.md` | yes | pass |
 | Animal Life | approved | primary_only | cluster_member | `z_subcore_definitions/sentience_and_personhood.md` | yes | pass |
 | Assembly | approved | primary_only | cluster_member | `z_subcore_definitions/collective_choice_and_association.md` | yes | pass |
 | Best-Interest Standard | approved | primary_only | cluster_member | `z_subcore_definitions/development_family_care.md` | yes | pass |
@@ -171,6 +174,7 @@ Approved progress: **352/352** terms pass tier audit.
 | Elevated Communicative Life | approved | primary_only | cluster_member | `z_subcore_definitions/sentience_and_personhood.md` | yes | pass |
 | Expression | approved | primary_only | cluster_member | `z_subcore_definitions/agency_consent_expression.md` | yes | pass |
 | Family and Care Relationships | approved | primary_only | cluster_member | `z_subcore_definitions/development_family_care.md` | yes | pass |
+| Foundational Education | approved | primary_only | independent | `z_subcore_definitions/development_family_care.md` | yes | pass |
 | Freedom (Bounded Agency) | approved | primary_only | independent | `z_subcore_definitions/agency_consent_expression.md` | yes | pass |
 | Graduated Capability | approved | primary_only | cluster_member | `z_subcore_definitions/development_family_care.md` | yes | pass |
 | Hard Content | approved | primary_only | cluster_member | `z_subcore_definitions/agency_consent_expression.md` | yes | pass |
@@ -212,6 +216,7 @@ Approved progress: **352/352** terms pass tier audit.
 | Surveillance Boundary | approved | primary_secondary | cluster_member | `z_subcore_definitions/privacy_and_information.md` | yes | pass |
 | System Creation | approved | primary_only | cluster_member | `z_subcore_definitions/collective_choice_and_association.md` | yes | pass |
 | Volitional Integrity | approved | primary_only | cluster_member | `z_subcore_definitions/agency_consent_expression.md` | yes | pass |
+| Worker Union | approved | primary_only | cluster_member | `z_subcore_definitions/collective_choice_and_association.md` | yes | pass |
 | Youth Seat | approved | primary_only | cluster_member | `z_subcore_definitions/development_family_care.md` | yes | pass |
 
 ## 3.5 Oversight

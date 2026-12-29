@@ -231,7 +231,8 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
                                                                                  'Def.P-S2.6 Public and Shared '
                                                                                  'Spaces',
                                                                                  'Def.P-S2.5 System '
-                                                                                 'Creation'],
+                                                                                 'Creation',
+                                                                                 'Def.P-S2.7 Worker Union'],
  '### Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination': ['Def.P-S3.1 Procedural Fairness',
                                                                              'Def.P-S3.2 Protected '
                                                                              'Characteristic Proxying and '

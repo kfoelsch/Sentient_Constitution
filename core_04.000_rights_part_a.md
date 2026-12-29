@@ -1069,6 +1069,8 @@ This Article sets out the right to care, the rules that keep it from being denie
 
 - [Fair Compensation](z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](z_subcore_definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](z_subcore_definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](z_subcore_definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
 - [Collective Organization](z_subcore_definitions/collective_choice_and_association.md#defp-s23-collective-organization) · [O](z_subcore_definitions/collective_choice_and_association.md#defp-s23-collective-organization) · [M](z_subcore_definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [A](z_subcore_definitions/collective_choice_and_association.md#collective-organization-constitutional-a) · [C](z_subcore_definitions/collective_choice_and_association.md#collective-organization-constitutional-c)
+- [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) · [O](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) · [M](z_subcore_definitions/collective_choice_and_association.md#worker-union-a) · [A](z_subcore_definitions/collective_choice_and_association.md#worker-union-a) · [C](z_subcore_definitions/collective_choice_and_association.md#worker-union-c)
+- [High Scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [O](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) · [M](z_subcore_definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [A](z_subcore_definitions/materiality_and_scrutiny.md#high-scrutiny-a) · [C](z_subcore_definitions/materiality_and_scrutiny.md#high-scrutiny-c)
 - [Anti-Displacement Floor](z_subcore_definitions/labor_and_economic_floor.md#defc11-anti-displacement-floor) · [O](z_subcore_definitions/labor_and_economic_floor.md#defc11-anti-displacement-floor) · [M](z_subcore_definitions/labor_and_economic_floor.md#anti-displacement-floor-constitutional-a) · [A](z_subcore_definitions/labor_and_economic_floor.md#anti-displacement-floor-constitutional-a) · [C](z_subcore_definitions/labor_and_economic_floor.md#anti-displacement-floor-constitutional-c)
 - [Indigenous Continuity](z_subcore_definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity) · [O](z_subcore_definitions/living_conditions_and_belonging.md#defc-s11-indigenous-continuity) · [M](z_subcore_definitions/living_conditions_and_belonging.md#indigenous-continuity-constitutional-a) · [A](z_subcore_definitions/living_conditions_and_belonging.md#indigenous-continuity-constitutional-a) · [C](z_subcore_definitions/living_conditions_and_belonging.md#indigenous-continuity-constitutional-c)
 - [Language, Culture, and Heritage](z_subcore_definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage) · [O](z_subcore_definitions/living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage) · [M](z_subcore_definitions/living_conditions_and_belonging.md#language-culture-and-heritage-constitutional-a) · [A](z_subcore_definitions/living_conditions_and_belonging.md#language-culture-and-heritage-constitutional-a) · [C](z_subcore_definitions/living_conditions_and_belonging.md#language-culture-and-heritage-constitutional-c)
@@ -1090,7 +1092,7 @@ This Article sets out the right to care, the rules that keep it from being denie
 </details>
 <br>
 
-*In plain terms: anyone who works — in any form, on any substrate — has the right to fair pay in real, spendable money, the freedom to organize with others, and the freedom to change jobs. None of those can be defeated by classification tricks, market structure, or substrate-class arguments.*
+*In plain terms: anyone who works — in any form, on any substrate — has the right to fair pay in real, spendable money, the freedom to organize with others, and the freedom to change jobs. A union may expel a member for serious cause, but never at the cost of the member's work. None of those can be defeated by classification tricks, market structure, or substrate-class arguments.*
 
 This Article sets out the labor and economic floor — fair compensation, collective organization, and labor mobility — and how it interacts with market concentration and implementation:
 
@@ -1119,6 +1121,28 @@ This Article sets out the labor and economic floor — fair compensation, collec
   - Reclassifying workers into categories designed to defeat collective-organization pathways is non-compliant, regardless of the formal classification label.
   - Founding a new enterprise or other institution, rather than organizing within an existing one, is covered by [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation).
 - **Labor mobility:** Non-compete and no-poach agreements are prohibited in any form, scope, or duration. They may not be imposed in employment, operator, steward, platform, or comparable productive-activity arrangements. Wage-fixing, excessive non-solicitation, and other mobility-restricting terms that suppress fair bargaining or productive mobility remain non-compliant where they materially degrade this floor.
+
+**Worker unions:**
+
+A [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) is a special type of Institution. Workers who organize without forming one keep every right under *Collective organization* above. These rules apply to worker unions in addition to that right:
+
+- **No waiting for approval:** Whatever its class, a worker union may organize, bargain, represent workers, and strike without waiting for a forum to approve its risk plan under **Article XIII-B** (*Institutional Formation and Business Creation*).
+  - **What it still needs:** It keeps a risk plan in proportion to its class, and publishes a System Charter or Institutional Charter where [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) calls for one.
+  - **Separate enterprises:** A separate enterprise that a union owns or runs follows the ordinary rules.
+- **Limits on unions:** Any limit that an employer, operator, public office, or assembly places on forming a worker union, organizing, bargaining, or striking must pass [high scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). High scrutiny never excuses the retaliation, surveillance, or targeting barred above. A union's own decision to bargain or strike does not need to pass it.
+- **Expulsion:** A worker union may expel a member only for a serious reason stated in its published rules. The expulsion must pass [high scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny): the union proves the reason and shows that a warning or suspension would not be enough. The published decision leaves out the member's name.
+  - **Reasons that may qualify:**
+    - **Serious wrongdoing:** fraud against the union or its members, or violence or harassment;
+    - **Working against the union:** secretly acting for an employer against it, or breaking a strike that the members approved by vote, unless the work protected life or safety or met the member's own basic needs; and
+    - **Unpaid dues:** refusing to pay dues the member can afford.
+  - **Reasons that never qualify:**
+    - **Dissent:** criticizing or running against the union's leaders, or opposing a contract, a strike, or another union position;
+    - **Protected reporting:** reporting wrongdoing through a protected route; and
+    - **Politics and identity:** political views, party membership, or a characteristic protected under **Article VI-C** (*Nondiscrimination*).
+- **After an expulsion:**
+  - **Work is protected:** Losing union membership may not cost anyone a job, pay, shifts, or a professional license, and no employer may act on it.
+  - **Still represented:** Where the union bargains for a whole workplace, it must represent the expelled worker fairly in contract and grievance matters.
+  - **A way back:** The expelled worker may apply to rejoin after a period stated in the union's published rules.
 
 **Market rules, limits, and implementation:**
 
