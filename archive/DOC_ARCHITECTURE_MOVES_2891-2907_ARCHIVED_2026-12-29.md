@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2906
+# Archived doc_architecture move history: moves 2891–2907
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -45,3 +45,5 @@ Chapter Nineteen §3.1.2 gains *One set of rules*: every draw that fills a publi
 **Two thousand nine hundred and sixth move (Chapter Seven's detailed requirements move to Subcore 7-AN, custodian, asked in the project thread, 2026-12-28; placement only).** As with the certification chapters, Chapter Seven now states the guarantees and its new subcore holds the rules. [Subcore 7-AN Independent Body Requirements](../subcore_07.010_independent_body_requirements.md) takes the text of Chapter Seven §3.1 to §3.8, §5, §6, and §7, word for word except for cross-references and introductions, and keeps the old section numbers. Chapter Seven falls from about 13,400 words to about 4,900. It keeps the definition of an Independent Body (§3), appointment by sortition (§4), short statements of what is guaranteed on funding, capacity, and openness (§5 to §7), and the list of Independent Bodies in full (§8), because an entry there is what creates each one.
 
 Every citation of a moved section now names Subcore 7-AN. The lettering follows 7-AM so that no office is renumbered. Six older STRUCTURE-DENSITY-01 baseline entries moved with their text to the new file, and none was added.
+
+**Two thousand nine hundred and seventh move (Unpack final 61 packed cross-reference sentences in 47 unsigned files — REF-DENSITY-01 Batch 5, antigravity, asked in session, 2026-12-28; layout only).** Unpacked the final 61 unsigned `REF-DENSITY-01` packed cross-reference sentences into concise bulleted lists (≤2 references per bullet) across 47 unsigned files (`corpus_forum.md`, `corpus_systems.md`, 11 subcores, 7 definition subfiles, 7 `cf_*` files, 12 `ci_*` files, 5 `cjs_*` files, and 3 `cs_*` files), preserving every duty, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/reference_density.json` by 61 entries (138 → 77, leaving **0 unsigned findings** across the entire repository; all 77 remaining entries are in custodian-signed-off files) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 195/195.
