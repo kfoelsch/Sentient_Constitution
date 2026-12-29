@@ -1762,11 +1762,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2813–2890:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md) (base commit `7905011e`). Entries retain their original wording.
 
-**Historical moves 2891–2930:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2930_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2930_ARCHIVED_2026-12-29.md) (base commit `892f839269`). Entries retain their original wording.
+**Historical moves 2891–2931:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2931_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2931_ARCHIVED_2026-12-29.md) (base commit `fac29e6752`). Entries retain their original wording.
 
-**Historical moves 2891–2930:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2930_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2930_ARCHIVED_2026-12-29.md) (base commit `892f839269`). Entries retain their original wording.
-
-**Two thousand nine hundred and thirty-first move (Chapter Seventeen sign-off renewed and doubled office names removed, custodian, asked in the project thread, 2026-12-28; wording and record only).** In `core_17.000_assemblies.md` §11, four places that named the Public Consular and Treaty Office or the Public Policy Office twice after the renaming of move 2919 now name it once, with the link on the name. No rule changed. The custodian renewed sign-off for the whole file as of this move, after reviewing its rule changes since December 26.
+**Historical moves 2891–2931:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2931_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2931_ARCHIVED_2026-12-29.md) (base commit `fac29e6752`). Entries retain their original wording.
 
 **Two thousand nine hundred and thirty-second move (Chapter Sixteen sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_16.000_forum_families_escalation_timeliness_support.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.
 
@@ -1865,5 +1863,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand nine hundred and seventy-ninth move (First draw and continuity of assembly tiers, 2026-12-29).** At the custodian's request, Subcore 19-D §6.3 requires each new tier to be seated at the next annual draw after the published count reaches its threshold, or after adoption if already met. The tier remains in place through later population declines. Chapters Seventeen and Nineteen, Subcore 19-D §3.2, and CI-19.205 §8 reflect the change.
 
 **Two thousand nine hundred and eightieth move (Clear all heavy-bullet and inline-list advisory findings in CJS-14.105 and sentience_and_personhood — readability batch 4, antigravity, asked in session, 2026-12-29; formatting and readability only).** Split all 23 heavy bullets (>350 visible characters) and all 33 inline-list bullets across `z_corpus_joint_structure/cjs_14.105_application_vignettes.md` (12 heavy, 9 inline → 0/0) and `z_subcore_definitions/sentience_and_personhood.md` (11 heavy, 24 inline → 0/0), preserving all rules, duties, thresholds, clocks, and scope unchanged. Reduced corpus-wide `HEAVY-BULLET` by 23 and `INLINE-LIST` by 33, with zero signed-off files touched and zero new shrink-only baseline keys added; verified `make audit-report` passes 197/197 and `make corpus-markdown-audit` passes.
+
+**Two thousand nine hundred and eighty-first move (Staggered first assembly terms, 2026-12-29).** At the custodian's request, Subcore 19-D §6.3.1 fills every seat in a new higher assembly at the first draw and assigns initial terms by lot in groups differing by at most one seat. Regional terms run from one to three years and national terms from one to five. Full terms follow as each group turns over.
 
 **Next file:** [README.md](README.md)

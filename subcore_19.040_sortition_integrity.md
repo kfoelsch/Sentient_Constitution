@@ -319,7 +319,7 @@ An adopter may set and publish a different threshold for either tier. The region
 
 The elections and draws follow [§6.1 Pool and Draw](#61-pool-and-draw) and [§6.2 Accountability and Representation](#62-accountability-and-representation).
 
-| Tier | How members are chosen | Assembly term | Renewal |
+| Tier | How members are chosen | Regular assembly term | Renewal |
 | --- | --- | --- | --- |
 | Local assembly | Elected by the local authorizing community | 2 years; half the seats elected each year | Re-election allowed |
 | Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime |
@@ -331,7 +331,14 @@ The polity publishes any changes it makes within these rules and its reasons for
 
 ##### 6.3.1 Choosing Members
 
-After the first draw, each higher tier continues to draw members annually. A sentient may serve at most one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
+The first annual draw fills every seat in each new assembly at the regional or national tier. As part of that public draw, the Electoral Office assigns the members by lot to groups whose sizes differ by at most one seat within each assembly.
+
+- **Regional assemblies** start with three groups. Their initial assembly terms are one, two, and three years respectively.
+- **The national assembly** starts with five groups. Their initial assembly terms are one, two, three, four, and five years respectively.
+
+At each subsequent annual draw, the seats of the group whose terms expire are filled for a full assembly term. This keeps annual turnover as close as possible to one third of each regional assembly and one fifth of the national assembly.
+
+A sentient may serve at most one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
 
 - **Local elections and eligibility:**
   - **Local elections:** Local members are elected by ranked voting in multi-member districts, so that voters choose among several candidates and dispersed minorities are not left without seats. The adopter publishes its count rules.
