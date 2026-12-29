@@ -1158,6 +1158,26 @@
       "run": "auto",
       "writes": false
     },
+    "print-pack-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "pages-corpus-index-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch3-worked-examples-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ai-manifest-validate-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
