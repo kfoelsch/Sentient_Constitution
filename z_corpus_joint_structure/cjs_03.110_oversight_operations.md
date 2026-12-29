@@ -497,9 +497,9 @@ Audit process output disclosure preference
 
 - **What it is**
   - **In scope:** Material audit, verification, and independent-review processes must produce usable outputs — including findings, reports, eligibility rules for deeper access, and related artifacts needed for oversight and contestability. Disclose those outputs at the **most open feasible** level under **Subcore 4-A** (*Data Types*):
-  1. publish as **Type O** — including the strongest feasible **Type O** public substitute — where [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) or another public-baseline duty applies, or where the output can lawfully be public;
-  2. otherwise provide **structured or qualified audit access** to **Type G** or other non-public source under this cluster and **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-  3. escalate to **forensic** or more-restricted levels (**Type H**, **Type I**, **Type S**, **Type N**, or justified hold-backs) only when required by the applicable type, necessity, and constraint rules — and only while preserving maximum feasible visibility into the existence and character of the audit and its material results.
+    1. publish as **Type O** — including the strongest feasible **Type O** public substitute — where [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) or another public-baseline duty applies, or where the output can lawfully be public;
+    2. otherwise provide **structured or qualified audit access** to **Type G** or other non-public source under this cluster and **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    3. escalate to **forensic** or more-restricted levels (**Type H**, **Type I**, **Type S**, **Type N**, or justified hold-backs) only when required by the applicable type, necessity, and constraint rules — and only while preserving maximum feasible visibility into the existence and character of the audit and its material results.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in audit process output disclosure.
 <a id="audit-process-output-disclosure-preference-a"></a>
 - **How to measure and assess**

@@ -375,24 +375,26 @@ Single-System Institutions are evaluated on separate denial or revocation ground
 
 **Effects:** Because there is no formation gate ([Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running)), a denial or revocation has only these effects:
 
-1. **Status:** The Institution is published as Not Certified and may not describe itself as certified.
-2. **Notice:** Those who rely on the Institution are told, and so are the forums of each System in its portfolio; the lead forum that publishes the outcome sees that this is done:
-   - Where [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) applies, the same notice carries the request to reopen and runs on the giver, clock, and defaults of that section, and the *Systems notified* entry of the Institutional Certification Record covers both.
-3. **Weight in its Systems' certifications:**
-   - The status is adverse evidence under [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) when each System in its portfolio is certified.
-   - For a new System's go-live or a material expansion, the proponent must show that the institutional facts it relies on are enough despite the finding.
-   - The status does not certify or block any System by itself. The System's own certification pass decides.
-4. **Seats in other institutions' certifications:** The Institution gives them up while it is Not Certified, as [§3.3 Forums, Certifiers, and Record Offices as Institutions](#33-forums-certifiers-and-record-offices-as-institutions) provides.
-5. **Referral:** Route each disputed institutional certification issue to the forum family with jurisdiction over that question. There are three routes:
-   - **To the forum that decides failure and sanctions:** The lead forum refers the matter to the forum with jurisdiction under [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) where:
-     - the finding is able and not willing;
-     - a revocation rests on concealment or fraudulent evidence; or
-     - a failed formation check was not resolved inside the resolution window in [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (*Resolution window*).
+- *Status, notice, and portfolio weight (items 1–3):*
+  - **Item 1 — Status:** The Institution is published as Not Certified and may not describe itself as certified.
+  - **Item 2 — Notice:** Those who rely on the Institution are told, and so are the forums of each System in its portfolio; the lead forum that publishes the outcome sees that this is done:
+    - Where [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) applies, the same notice carries the request to reopen and runs on the giver, clock, and defaults of that section, and the *Systems notified* entry of the Institutional Certification Record covers both.
+  - **Item 3 — Weight in its Systems' certifications:**
+    - The status is adverse evidence under [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) when each System in its portfolio is certified.
+    - For a new System's go-live or a material expansion, the proponent must show that the institutional facts it relies on are enough despite the finding.
+    - The status does not certify or block any System by itself. The System's own certification pass decides.
+- *Seats, referrals, and standing (items 4–6):*
+  - **Item 4 — Seats in other institutions' certifications:** The Institution gives them up while it is Not Certified, as [§3.3 Forums, Certifiers, and Record Offices as Institutions](#33-forums-certifiers-and-record-offices-as-institutions) provides.
+  - **Item 5 — Referral:** Route each disputed institutional certification issue to the forum family with jurisdiction over that question. There are three routes:
+    - **To the forum that decides failure and sanctions:** The lead forum refers the matter to the forum with jurisdiction under [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) where:
+      - the finding is able and not willing;
+      - a revocation rests on concealment or fraudulent evidence; or
+      - a failed formation check was not resolved inside the resolution window in [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (*Resolution window*).
 
-     That forum alone decides any suspension, receivership, structural separation, or dissolution. This file creates none of them.
-   - **To the forum over a named sentient:** If the certification finding turns on an unauthentic holder or a sentient using the Institution to commit a violation, the lead forum also refers those facts to the sentient's forum.
-   - **To a lock or an Interim Hold:** For a verified finding of violation, the matter goes to the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). If an institutional case meets only the [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) grounds, use the procedure in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold rests on that sentient's authority, never on the Institution.
-6. **Standing:** Only through [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). This holds for a denial of a first certification too: the findings behind it may supply input under [Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome), on the same terms as any other.
+      That forum alone decides any suspension, receivership, structural separation, or dissolution. This file creates none of them.
+    - **To the forum over a named sentient:** If the certification finding turns on an unauthentic holder or a sentient using the Institution to commit a violation, the lead forum also refers those facts to the sentient's forum.
+    - **To a lock or an Interim Hold:** For a verified finding of violation, the matter goes to the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). If an institutional case meets only the [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) grounds, use the procedure in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold rests on that sentient's authority, never on the Institution.
+  - **Item 6 — Standing:** Only through [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). This holds for a denial of a first certification too: the findings behind it may supply input under [Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome), on the same terms as any other.
 
 An Institution that is Not Certified may continue to exist, publish its Institutional Charter, operate, and apply again on the terms of Subcore 8-D §4.4.5 (*Not a Permanent Bar*). It may not exercise new material authority until a recertification clears that authority ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).
 

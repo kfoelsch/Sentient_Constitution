@@ -60,13 +60,15 @@ Public Audit Office is the constitutional owner of **verified figures** and of t
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- no institution can start, end, or avoid a duty, or gain funds, promotions, or powers, on a figure the office has not verified or has flagged;
-- a figure that cannot be verified is read in the way that better protects those whose matters depend on it;
-- a required audit happens even where every other qualified auditor is conflicted or captured;
-- the disclosures of members and panelists, and the integrity control maps and integrity trigger logs of institutions, are audited at random and on a stated basis, and an Integrity Forum decides what follows;
-- no one who works for the office may hold or trade a financial interest in what it audits;
-- the office is itself audited by an auditor it does not choose; and
-- the office cannot order, sanction, or decide anything, and it is paid by none of the institutions whose figures it checks.
+- *Verification gate, fallback, and random checks:*
+  - no institution can start, end, or avoid a duty, or gain funds, promotions, or powers, on a figure the office has not verified or has flagged;
+  - a figure that cannot be verified is read in the way that better protects those whose matters depend on it;
+  - a required audit happens even where every other qualified auditor is conflicted or captured; and
+  - the disclosures of members and panelists, and the integrity control maps and integrity trigger logs of institutions, are audited at random and on a stated basis, and an Integrity Forum decides what follows;
+- *Independence, self-audit, and non-enforcement limits:*
+  - no one who works for the office may hold or trade a financial interest in what it audits;
+  - the office is itself audited by an auditor it does not choose; and
+  - the office cannot order, sanction, or decide anything, and it is paid by none of the institutions whose figures it checks.
 
 <a id="2-why-the-public-audit-office-exists"></a>
 ### 2. Why the Public Audit Office Exists

@@ -163,16 +163,18 @@ Disclosure, recusal, and challenge duties preserve impartiality on interpretive 
 
 This section sets the mechanics for the principle in Chapter Two §17.9 (*Private Primary Roles*).
 
-- **Seat register:** each Institution of Class C or higher publishes, and keeps current:
-  - which of its seats are Primary Roles, classed from the authority each seat actually holds;
-  - who holds each one; and
-  - each holder's other Primary Roles in Institutions of Class C or higher, any public Primary Role, and the date any public Primary Role ended within the private seat cooling-off period.
-- **Rivals:** markets and shares are found as for the market concentration threshold under **CJS-3.125 §11.1** (*Market concentration threshold-setting discipline*). Where an adopter has set no threshold for a market, the default of Chapter Two §17.9 (*Private Primary Roles*) applies: a combined share of ten percent.
-- **Material dependence:** an adopter publishes when a lender, funder, or supplier is one an institution materially depends on. Until it does, the dependence is material where losing that lender, funder, or supplier would stop or materially impair a core function before a replacement could be found.
-- **Caps:** an adopter that sets lower caps publishes them with its reasons.
-- **Checking:** the institution's independent auditor checks the seat register as part of the disclosure audits under Chapter Two §17.7 (*Disclosure and Recusal*). Where there is no such auditor, or it is conflicted, the Public Audit Office checks it as auditor of last resort. An auditor that finds a possible violation reports it to the institution, the seat holder, and the forum.
-- **Choosing a seat:** a sentient's choice within the seat choice period is published in the seat registers of the institutions concerned. A seat that is given up is filled under the institution's own rules.
-- **Vacating a seat:** where a forum finds a violation, the later-taken seat is vacated on the date the violation finding becomes final. Where the seats were taken at the same time, the violation finding names the seat to be vacated after hearing the sentient's choice.
+- *Registers and thresholds:*
+  - **Seat register:** each Institution of Class C or higher publishes, and keeps current:
+    - which of its seats are Primary Roles, classed from the authority each seat actually holds;
+    - who holds each one; and
+    - each holder's other Primary Roles in Institutions of Class C or higher, any public Primary Role, and the date any public Primary Role ended within the private seat cooling-off period.
+  - **Rivals:** markets and shares are found as for the market concentration threshold under **CJS-3.125 §11.1** (*Market concentration threshold-setting discipline*). Where an adopter has set no threshold for a market, the default of Chapter Two §17.9 (*Private Primary Roles*) applies: a combined share of ten percent.
+  - **Material dependence:** an adopter publishes when a lender, funder, or supplier is one an institution materially depends on. Until it does, the dependence is material where losing that lender, funder, or supplier would stop or materially impair a core function before a replacement could be found.
+  - **Caps:** an adopter that sets lower caps publishes them with its reasons.
+- *Auditing, choice, and vacating a seat:*
+  - **Checking:** the institution's independent auditor checks the seat register as part of the disclosure audits under Chapter Two §17.7 (*Disclosure and Recusal*). Where there is no such auditor, or it is conflicted, the Public Audit Office checks it as auditor of last resort. An auditor that finds a possible violation reports it to the institution, the seat holder, and the forum.
+  - **Choosing a seat:** a sentient's choice within the seat choice period is published in the seat registers of the institutions concerned. A seat that is given up is filled under the institution's own rules.
+  - **Vacating a seat:** where a forum finds a violation, the later-taken seat is vacated on the date the violation finding becomes final. Where the seats were taken at the same time, the violation finding names the seat to be vacated after hearing the sentient's choice.
 
 ---
 
