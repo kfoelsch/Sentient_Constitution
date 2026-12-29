@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2977
+# Archived doc_architecture move history: moves 2891–2978
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -187,3 +187,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and seventy-sixth move (Independent offices and forums, 2026-12-29).** The custodian chose independent offices and forums for the shared category and independent offices for offices alone. The English corpus, headings, citations, guides, and BODY-QUALIFIED-01 now use that distinction. The six forum families retain all Chapter Seven protections. File paths stay stable. No rule of governance changed.
 
 **Two thousand nine hundred and seventy-seventh move (Assembly tiers by population, 2026-12-29).** The custodian set adjustable defaults of one million for regional assemblies and ten million for the national assembly. Chapters Seventeen and Nineteen, Subcore 19-D §§3 and 6, and CI-19.205 §8 keep local elections for every polity and tie the higher tiers to population. Chapter Seventeen carries forward the highest-tier rule already used for defense and security oversight.
+
+**Two thousand nine hundred and seventy-eighth move (Clear all heavy-bullet and non-router inline-list advisory findings in CJS-3.125 and systems_institutions_charters — readability batch 3, antigravity, asked in session, 2026-12-29; formatting and readability only).** Split all 31 heavy bullets (>350 visible characters) and all 35 non-router inline-list bullets across `z_corpus_joint_structure/cjs_03.125_accountability_operations.md` (16 heavy → 0, 27 inline → 10 auto-generated Topic routing lines) and `z_subcore_definitions/systems_institutions_charters.md` (15 heavy → 0, 18 inline → 0), repairing two broken Downstream lines in `systems_institutions_charters.md` while keeping all rules, duties, thresholds, clocks, and scope unchanged. Reduced corpus-wide `HEAVY-BULLET` by 31 and `INLINE-LIST` by 35, with zero signed-off files touched and zero new shrink-only baseline keys added; verified `make audit-report` passes 197/197 and `make corpus-markdown-audit` passes.
