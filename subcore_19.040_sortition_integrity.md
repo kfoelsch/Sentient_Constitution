@@ -163,7 +163,7 @@ Published contact bars and challenge routes protect drawn members and let anyone
 
 #### 4.5 Youth Seat in Constitutional Deliberation
 
-A sortition body drawn by lot to deliberate on a proposed amendment to this Constitution, or on [Foundational Constitutional Choice](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
+A sortition body drawn by lot to deliberate on a proposed amendment to this Constitution, or on a [Foundational Constitutional Choice](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
 
 <a id="5-operational-safeguards"></a>
 
@@ -242,8 +242,8 @@ The elections that form the pool remain subject to [Chapter Nineteen §3.2 Eligi
 Eligibility for the pool, area stratification, statistical sizing, and a three-round blind draw keep the draw fair and open to verification:
 
 - **The pool:** Only sentients elected to the smaller bodies are in the pool, drawn while they hold that seat or at the end of the term they were elected to. Candidates who stood and were not elected are not in the pool.
-- **A draw fair to every place:** The draw is stratified by area so that each area's share of the wider body's seats matches its share of the population that sortition body serves, within a published tolerance. The mechanism publishes any further strata it uses and its reasons.
-- **Size against chance:** Before each draw, the mechanism publishes the chance that a bloc holding less than half of the pool wins a majority of the wider body. It sets the sortition body's size or strata so that this chance stays below a bound it publishes with its reasons.
+- **A draw fair to every place:** The draw is stratified by area so that each area's share of the wider body's seats matches its share of the population that the wider body serves, within a published tolerance. The mechanism publishes any further strata it uses and its reasons.
+- **Size against chance:** Before each draw, the mechanism publishes the chance that a bloc holding less than half of the pool wins a majority of the wider body. It sets the wider body's size or strata so that this chance stays below a bound it publishes with its reasons.
 - **A draw anyone can check:** The Electoral Office runs the draw under [§8 Public Draws](#8-public-draws) as a three-round blind draw. The method and the numbered list of entrants are published before the draw, and the codes and recordings after it, so that anyone can confirm the result.
 
 <a id="62-accountability-and-representation"></a>

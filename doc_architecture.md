@@ -1762,9 +1762,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2813–2890:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md) (base commit `7905011e`). Entries retain their original wording.
 
-**Historical moves 2891–2909:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2909_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2909_ARCHIVED_2026-12-29.md) (base commit `38f2bd0e2`). Entries retain their original wording.
-
-**Two thousand nine hundred and tenth move (Chapter Seven §8.1 chart drops the file numbers, custodian, asked in the project thread, 2026-12-28).** Each box keeps the office title and its subcore, such as "Subcore 7-H". The file numbers added in move 2909 are gone.
+**Historical moves 2891–2910:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2910_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2910_ARCHIVED_2026-12-29.md) (base commit `fe6f376de`). Entries retain their original wording.
 
 **Two thousand nine hundred and eleventh move (Group all 68 ungrouped lists in CS-8.320 — STRUCTURE-DENSITY-01 Batch 1, antigravity, asked in session, 2026-12-28; layout only).** Grouped all 68 `STRUCTURE-DENSITY-01` ungrouped lists in `z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md` (§§4–11) under concise semantic sub-group headings (≤4 items per group), preserving every duty, example, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/structure_density.json` by 68 entries (1,262 → 1,194; ungrouped lists 1,083 → 1,015; unsigned ungrouped lists 591 → 523) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 195/195.
 
@@ -1863,5 +1861,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand nine hundred and fifty-eighth move (Correct three pointers in Subcore 7-A before the custodian's review, 2026-12-29; wording only).** In `subcore_07.010_independent_body_requirements.md`, the placement note now says that it is the first subcore of Chapter Seven, and §6.3 cites §5.2.4 and §5.2.2 by their current names. No rule changes.
 
 **Two thousand nine hundred and fifty-ninth move (Sign-off for Subcore 7-A, custodian, asked in the project thread, 2026-12-29; record only).** The custodian signed off on `subcore_07.010_independent_body_requirements.md`, covering the whole file as of this move, after reviewing how its text changed since it was last signed as part of Chapter Seven.
+
+**Two thousand nine hundred and sixtieth move (Three wording fixes in Subcore 19-D before the custodian's review, 2026-12-29; wording only).** In `subcore_19.040_sortition_integrity.md` §6.1, two uses of "sortition body" now say "the wider body", as the rest of the section does, and §4.5 gains a missing "a". No rule changes.
 
 **Next file:** [README.md](README.md)
