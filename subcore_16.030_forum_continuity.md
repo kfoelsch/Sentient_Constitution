@@ -20,7 +20,9 @@ Subcore 16-C is the constitutional owner of the **floors for forum continuity**:
 
 *In plain terms: when a forum is degraded or in an emergency, some things must keep working. This file says what may never be lost, when a continuity mode may start, and the minimum functions that must survive.*
 
-**Purpose:** Subcore 16-C states the floors for a forum that cannot run normally: the rights that continuity operation must preserve, the documented finding that must come before any continuity mode starts, the functions that must survive every degraded or emergency mode, the limits on reduced panels and on fallback when a forum chain or a whole forum family is captured, triage while capacity is short, independent review and reauthorization while emergency mode runs, restoration when it ends, the emergency patterns presumed non-compliant, and the reserve, substitute, and surge capacity every forum family keeps.
+**Purpose:** Subcore 16-C states the floors for a forum that cannot run normally. It sets the rights that continuity operation must preserve, the documented finding that must come before any continuity mode starts, and the functions that must survive every degraded or emergency mode.
+
+It also covers the limits on reduced panels and on fallback when a forum chain or a whole forum family is captured, triage while capacity is short, and independent review and reauthorization while emergency mode runs. Finally, it sets the rules for restoration when emergency mode ends, the emergency patterns presumed non-compliant, and the reserve, substitute, and surge capacity every forum family keeps.
 
 **Role:** These floors are the same for every adopter. The continuity modes an adopter publishes, record custody, communication, coordination, and exercises stay in **CF-15.450** (*Forum continuity*). Advance naming of fallback venues and backup forums stays in **CF-15.455** (*Fallback operation*). Post-incident findings stay in **CF-15.460** (*Emergency adjudication*).
 
