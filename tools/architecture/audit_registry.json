@@ -1278,6 +1278,26 @@
       "run": "auto",
       "writes": false
     },
+    "ai-alignment-eval-score-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "generate-dependency-map-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "impl-link-report-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "principle-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
