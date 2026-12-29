@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2958
+# Archived doc_architecture move history: moves 2891–2959
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -149,3 +149,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and fifty-seventh move (Sign-off renewed for eleven office files, custodian, asked in the project thread, 2026-12-29; record only).** The custodian renewed sign-off for `z_subcore_offices/subcore_07.finance_compensation.md`, `z_subcore_offices/subcore_07.finance_contracting.md`, `z_subcore_offices/subcore_07.living_health.md`, `z_subcore_offices/subcore_07.planning_policy.md`, `z_subcore_offices/subcore_07.planning_stewardship.md`, `z_subcore_offices/subcore_07.records_information.md`, `z_subcore_offices/subcore_07.resilience_ecology.md`, `z_subcore_offices/subcore_07.resilience_infrastructure.md`, `z_subcore_offices/subcore_07.services_consular_and_treaty.md`, `z_subcore_offices/subcore_07.services_electoral.md`, and `z_subcore_offices/subcore_07.technical_risk.md`, covering each whole file as of this move, after reviewing the changes made since each was last signed.
 
 **Two thousand nine hundred and fifty-eighth move (Correct three pointers in Subcore 7-A before the custodian's review, 2026-12-29; wording only).** In `subcore_07.010_independent_body_requirements.md`, the placement note now says that it is the first subcore of Chapter Seven, and §6.3 cites §5.2.4 and §5.2.2 by their current names. No rule changes.
+
+**Two thousand nine hundred and fifty-ninth move (Sign-off for Subcore 7-A, custodian, asked in the project thread, 2026-12-29; record only).** The custodian signed off on `subcore_07.010_independent_body_requirements.md`, covering the whole file as of this move, after reviewing how its text changed since it was last signed as part of Chapter Seven.

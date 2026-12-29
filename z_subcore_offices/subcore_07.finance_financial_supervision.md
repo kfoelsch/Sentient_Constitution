@@ -86,7 +86,7 @@ Public Financial Supervision Office is the constitutional owner of **prudential 
 Financial intermediaries hold the savings and payment flows that everyday life depends on. Placing prudential supervision in its own Independent Office addresses three recurring failures:
 
 - **Regulatory forbearance:** politically controlled supervisors delay calling an institution insolvent to avoid embarrassment before an election, multiplying the final loss.
-- **Revolving-door capture:** financial firms are among the best-funded lobbies; sortition from a competency pool, strict cooling-off periods, and zero industry-fee funding cut off capture.
+- **Revolving-door capture:** financial firms are among the best-funded lobbies. Sortition from a competency pool, strict cooling-off periods, and zero industry-fee funding cut off capture.
 - **Monetary-supervisory conflict:** separating prudential supervision from the Public Monetary Office ensures that monetary policy is never bent to cover up a supervisory miss.
 
 **Grounded in:**
@@ -126,7 +126,9 @@ The Public Financial Supervision Office is an Independent Office and meets [Chap
 - **Competency gate:** the competency gate covers bank and insurance accounting, prudential risk modeling, liquidity and capital adequacy, insolvency and resolution law, and financial-system cybersecurity.
 - **Named parties:** banks, credit unions, insurers, clearing houses, payment intermediaries, credit-rating agencies, investment funds, and their trade associations or parent holding entities.
 - **Market-moving information:** [Subcore 7-A §7.6 Market-Moving Information, Gifts, and Conflicts](../subcore_07.010_independent_body_requirements.md#76-market-moving-information-gifts-and-conflicts) applies in full to every decision-maker, examiner, and contractor, including the bar on holding or trading individual financial-sector securities.
-- **Examiner rotation and no industry fees:** examination teams rotate across supervised institutions on a published rotation interval so no examiner stays assigned to the same firm indefinitely; the office is funded through the protected floor of [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding) and never by supervisory fees paid directly by the firms it examines.
+- **Examiner rotation and no industry fees:** examination teams rotate across supervised institutions on a published rotation interval so no examiner stays assigned to the same firm indefinitely.
+
+  The office is funded through the protected floor of [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding) and never by supervisory fees paid directly by the firms it examines.
 
 <a id="4-prudential-examination-and-stress-testing"></a>
 ### 4. Prudential Examination and Stress Testing
