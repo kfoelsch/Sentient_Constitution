@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T09:48:01+00:00",
+  "generated_at": "2026-12-29T09:51:48+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4988,24 +4988,24 @@
       ]
     },
     "z_subcore_definitions/sentience_and_personhood.md": {
-      "total_lines": 1124,
+      "total_lines": 1141,
       "sections": [
-        {"header":"DEFINITIONS: SENTIENCE AND PERSONHOOD","level":1,"line_start":2,"line_end":1124,"anchor":"#definitions-sentience-and-personhood"},
+        {"header":"DEFINITIONS: SENTIENCE AND PERSONHOOD","level":1,"line_start":2,"line_end":1141,"anchor":"#definitions-sentience-and-personhood"},
         {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
         {"header":"Def.P-I3 Dignity and Equal Moral Standing","level":3,"line_start":29,"line_end":75,"anchor":"#dignity-and-equal-moral-standing"},
-        {"header":"Def.P-I6 Lifespan Equivalent Unit (LEQU)","level":3,"line_start":76,"line_end":109,"anchor":"#lifespan-equivalent-unit-lequ"},
-        {"header":"Def.P-I8 Natural Systems Standing","level":3,"line_start":110,"line_end":154,"anchor":"#natural-systems-standing"},
-        {"header":"Def.P-I11 Personhood","level":3,"line_start":155,"line_end":220,"anchor":"#personhood"},
-        {"header":"Def.P1 Animal Life, Sentient Life, and Sentience Status","level":3,"line_start":221,"line_end":1124,"anchor":"#animal-life-sentient-life-and-sentience-status-cluster"},
-        {"header":"Treatment of Life by Status","level":4,"line_start":360,"line_end":386,"anchor":"#treatment-of-life-by-status-subgroup"},
-        {"header":"Def.P1.1 Animal Life","level":4,"line_start":387,"line_end":465,"anchor":"#animal-life-constitutional"},
-        {"header":"Def.P1.2 Contested-Sentient Life","level":4,"line_start":466,"line_end":604,"anchor":"#contested-sentient-life-constitutional"},
-        {"header":"Def.P1.3 Elevated Communicative Life","level":4,"line_start":605,"line_end":686,"anchor":"#elevated-communicative-life-constitutional"},
-        {"header":"Def.P1.4 Sentience Non-Exclusion","level":4,"line_start":687,"line_end":759,"anchor":"#sentience-non-exclusion"},
-        {"header":"Def.P1.5 Sentience Status Adjudication","level":4,"line_start":760,"line_end":867,"anchor":"#sentience-status-adjudication-constitutional"},
-        {"header":"Def.P1.6 Sentience-Status Adjudication Record","level":4,"line_start":868,"line_end":970,"anchor":"#sentience-status-adjudication-record-constitutional"},
-        {"header":"Def.P1.7 Sentient","level":4,"line_start":971,"line_end":1071,"anchor":"#sentient"},
-        {"header":"Def.P1.8 Substrate Class","level":4,"line_start":1072,"line_end":1124,"anchor":"#substrate-agnostic"}
+        {"header":"Def.P-I6 Lifespan Equivalent Unit (LEQU)","level":3,"line_start":76,"line_end":110,"anchor":"#lifespan-equivalent-unit-lequ"},
+        {"header":"Def.P-I8 Natural Systems Standing","level":3,"line_start":111,"line_end":156,"anchor":"#natural-systems-standing"},
+        {"header":"Def.P-I11 Personhood","level":3,"line_start":157,"line_end":222,"anchor":"#personhood"},
+        {"header":"Def.P1 Animal Life, Sentient Life, and Sentience Status","level":3,"line_start":223,"line_end":1141,"anchor":"#animal-life-sentient-life-and-sentience-status-cluster"},
+        {"header":"Treatment of Life by Status","level":4,"line_start":362,"line_end":388,"anchor":"#treatment-of-life-by-status-subgroup"},
+        {"header":"Def.P1.1 Animal Life","level":4,"line_start":389,"line_end":470,"anchor":"#animal-life-constitutional"},
+        {"header":"Def.P1.2 Contested-Sentient Life","level":4,"line_start":471,"line_end":611,"anchor":"#contested-sentient-life-constitutional"},
+        {"header":"Def.P1.3 Elevated Communicative Life","level":4,"line_start":612,"line_end":699,"anchor":"#elevated-communicative-life-constitutional"},
+        {"header":"Def.P1.4 Sentience Non-Exclusion","level":4,"line_start":700,"line_end":772,"anchor":"#sentience-non-exclusion"},
+        {"header":"Def.P1.5 Sentience Status Adjudication","level":4,"line_start":773,"line_end":880,"anchor":"#sentience-status-adjudication-constitutional"},
+        {"header":"Def.P1.6 Sentience-Status Adjudication Record","level":4,"line_start":881,"line_end":985,"anchor":"#sentience-status-adjudication-record-constitutional"},
+        {"header":"Def.P1.7 Sentient","level":4,"line_start":986,"line_end":1088,"anchor":"#sentient"},
+        {"header":"Def.P1.8 Substrate Class","level":4,"line_start":1089,"line_end":1141,"anchor":"#substrate-agnostic"}
       ]
     },
     "z_subcore_definitions/standing.md": {
@@ -5333,9 +5333,9 @@
       ]
     },
     "z_corpus_joint_structure/cjs_14.105_application_vignettes.md": {
-      "total_lines": 714,
+      "total_lines": 731,
       "sections": [
-        {"header":"CJS-14.105: Application Vignettes","level":1,"line_start":1,"line_end":714,"anchor":null},
+        {"header":"CJS-14.105: Application Vignettes","level":1,"line_start":1,"line_end":731,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":55,"line_end":70,"anchor":null},
         {"header":"CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)","level":2,"line_start":71,"line_end":119,"anchor":null},
         {"header":"Situation","level":3,"line_start":75,"line_end":78,"anchor":null},
@@ -5371,23 +5371,23 @@
         {"header":"The Honest Cost, Stated Once","level":3,"line_start":349,"line_end":356,"anchor":null},
         {"header":"Must Not Happen","level":3,"line_start":357,"line_end":371,"anchor":null},
         {"header":"CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)","level":2,"line_start":372,"line_end":423,"anchor":null},
-        {"header":"CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)","level":2,"line_start":424,"line_end":484,"anchor":null},
-        {"header":"CJS-14.105 §10 Question 3 Routing Patterns","level":2,"line_start":485,"line_end":691,"anchor":null},
-        {"header":"10.1 Forum-Integrity Deception or Recusal Failure","level":3,"line_start":495,"line_end":502,"anchor":null},
-        {"header":"10.2 Recurrence After Completed Restitution","level":3,"line_start":503,"line_end":515,"anchor":null},
-        {"header":"10.3 Champion Repair While a Lock Remains Active","level":3,"line_start":516,"line_end":526,"anchor":null},
-        {"header":"10.4 Institutional Misuse and Successor Evasion","level":3,"line_start":527,"line_end":541,"anchor":null},
-        {"header":"10.5 Misaligned Reward Retention","level":3,"line_start":542,"line_end":549,"anchor":null},
-        {"header":"10.6 Anti-Constitutional Misconduct Allegation","level":3,"line_start":550,"line_end":562,"anchor":null},
-        {"header":"10.7 Rights-Floor Waiver or Unconstitutional Contract Devices","level":3,"line_start":563,"line_end":577,"anchor":null},
-        {"header":"10.8 Contest-Pathway or Info-Sphere Flooding","level":3,"line_start":578,"line_end":590,"anchor":null},
-        {"header":"10.9 Infrastructure Denial or Dependency Cutoff","level":3,"line_start":591,"line_end":605,"anchor":null},
-        {"header":"10.10 Stakeholder-Participation Corruption or False-Stake Abuse","level":3,"line_start":606,"line_end":616,"anchor":null},
-        {"header":"10.11 Obstruction of Accountability","level":3,"line_start":617,"line_end":636,"anchor":null},
-        {"header":"10.12 Verified Cruelty Character","level":3,"line_start":637,"line_end":651,"anchor":null},
-        {"header":"10.13 Capacity Lock After a Violation at Scale","level":3,"line_start":652,"line_end":670,"anchor":null},
-        {"header":"10.14 Care and Stewardship Lock After Serious Neglect","level":3,"line_start":671,"line_end":691,"anchor":null},
-        {"header":"CJS-14.105 §11 Cross-Vignette Discipline","level":2,"line_start":692,"line_end":714,"anchor":null}
+        {"header":"CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)","level":2,"line_start":424,"line_end":485,"anchor":null},
+        {"header":"CJS-14.105 §10 Question 3 Routing Patterns","level":2,"line_start":486,"line_end":708,"anchor":null},
+        {"header":"10.1 Forum-Integrity Deception or Recusal Failure","level":3,"line_start":496,"line_end":508,"anchor":null},
+        {"header":"10.2 Recurrence After Completed Restitution","level":3,"line_start":509,"line_end":521,"anchor":null},
+        {"header":"10.3 Champion Repair While a Lock Remains Active","level":3,"line_start":522,"line_end":532,"anchor":null},
+        {"header":"10.4 Institutional Misuse and Successor Evasion","level":3,"line_start":533,"line_end":547,"anchor":null},
+        {"header":"10.5 Misaligned Reward Retention","level":3,"line_start":548,"line_end":555,"anchor":null},
+        {"header":"10.6 Anti-Constitutional Misconduct Allegation","level":3,"line_start":556,"line_end":568,"anchor":null},
+        {"header":"10.7 Rights-Floor Waiver or Unconstitutional Contract Devices","level":3,"line_start":569,"line_end":584,"anchor":null},
+        {"header":"10.8 Contest-Pathway or Info-Sphere Flooding","level":3,"line_start":585,"line_end":598,"anchor":null},
+        {"header":"10.9 Infrastructure Denial or Dependency Cutoff","level":3,"line_start":599,"line_end":616,"anchor":null},
+        {"header":"10.10 Stakeholder-Participation Corruption or False-Stake Abuse","level":3,"line_start":617,"line_end":629,"anchor":null},
+        {"header":"10.11 Obstruction of Accountability","level":3,"line_start":630,"line_end":649,"anchor":null},
+        {"header":"10.12 Verified Cruelty Character","level":3,"line_start":650,"line_end":665,"anchor":null},
+        {"header":"10.13 Capacity Lock After a Violation at Scale","level":3,"line_start":666,"line_end":685,"anchor":null},
+        {"header":"10.14 Care and Stewardship Lock After Serious Neglect","level":3,"line_start":686,"line_end":708,"anchor":null},
+        {"header":"CJS-14.105 §11 Cross-Vignette Discipline","level":2,"line_start":709,"line_end":731,"anchor":null}
       ]
     },
     "z_corpus_joint_structure/cjs_23.105_drafting_contracts.md": {

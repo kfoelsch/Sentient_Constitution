@@ -78,7 +78,7 @@ This file is the constitutional owner of definitions on **sentience and personho
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [§3.1 LEQU Baseline](../subcore_10.040_standing_measurement.md#31-lequ-baseline) (S10-D §3.1) (*full-life-equivalent benefit and loss, **LEQU** definition, substrate-agnostic scope*); read with the [Subcore 10-D §8 unified proportional LEQU scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) for the Contribution and Violation axes.
+- Canonical owner: [§3.1 LEQU Baseline](../subcore_10.040_standing_measurement.md#31-lequ-baseline) (S10-D §3.1) (*full-life-equivalent benefit and loss, **LEQU** definition, substrate-agnostic scope*). Read with the [Subcore 10-D §8 unified proportional LEQU scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) for the Contribution and Violation axes.
 
 </details>
 
@@ -88,7 +88,8 @@ This file is the constitutional owner of definitions on **sentience and personho
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Shorthand for a **Lifespan Equivalent Unit** — the numeric or narrative unit adopted implementation uses to express **full-life-equivalent constitutional benefit** or comparable loss when calibrating the separate Contribution Axis and Violation Axis records against the shared five-times LEQU bands of the [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes). Chapter Three (*Foundational Definitions*) pointer; canonical mechanics live in Subcore 10-D **§8 Unified Proportional LEQU Scale — Contribution and Violation Axes**.
+    - **Covers:** Shorthand for a **Lifespan Equivalent Unit** — the numeric or narrative unit adopted implementation uses to express **full-life-equivalent constitutional benefit** or comparable loss when calibrating the separate Contribution Axis and Violation Axis records against the shared five-times LEQU bands of the [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+      - This is a Chapter Three (*Foundational Definitions*) pointer. Canonical mechanics live in Subcore 10-D **§8 Unified Proportional LEQU Scale — Contribution and Violation Axes**.
     - **Rule:** Use the shared Subcore 10-D scale for separate Contribution and Violation Axis records under its stated limits.
     - **Not a defense:** Calendar time or species-bound lifespan averages do not substitute for the unified scale.
   - **Out of scope:** ordinary calendar time, informal "years of life" talk, or species-bound lifespan averages used outside the unified scale:
@@ -135,7 +136,8 @@ This file is the constitutional owner of definitions on **sentience and personho
   - **Out of scope:** pretty scenery, raw-material stockpiles, or private land title alone — when no life-supporting continuity interest is at stake. This recognition does not make the system a sentient or a Chapter Four (*Foundational Rights*) rights-holder.
 <a id="natural-systems-standing-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance — not dismissed as scenery or stockpile — and whether a published representative may bring those interests to an Environment Forum in the system's own interest.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*
+    - Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance — not dismissed as scenery or stockpile — and whether a published representative may bring those interests to an Environment Forum in the system's own interest.
 
     **Primary assessment:** Align with [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity), [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions), [Harm](harm_and_proportionality.md#defa15-harm), and [Risk](safety_resilience_emergency.md#defc-s65-risk). **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and implementation protocols supply operational measures and must not narrow this recognition.
 
@@ -245,7 +247,7 @@ This file is the constitutional owner of definitions on **sentience and personho
   - [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions),
   - [System Capture](capture_and_resistance.md#defc-s102-system-capture), and the
   - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) entry.
-- Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Participation** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Chapter Two (*Values and Principles*) basis: Chapter Two §14.1, §6, §16 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 
 </details>
@@ -370,7 +372,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 - *Protection levels (Levels 1–4):*
   - [Animal Life](sentience_and_personhood.md#defp11-animal-life) — Level 1 base cruelty / welfare floor (included by Contested and Sentient; included by Elevated where Elevated applies);
   - [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) — Level 2: includes Animal Life, plus stable communicative / habitat-priority protection without full Chapter Four Rights-Floor attachment — attaches on its own who-test, not automatically to every contested case;
-  - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) — Level 3: always includes Animal Life, plus threshold-rights / default Chapter Four (*Foundational Rights*) inclusion under material uncertainty, dispute, or adjudication; includes Elevated only where Elevated's who-test or more-protective overlap applies;
+  - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) — Level 3: always includes Animal Life, plus threshold-rights / default Chapter Four (*Foundational Rights*) inclusion under material uncertainty, dispute, or adjudication (includes Elevated only where Elevated's who-test or more-protective overlap applies);
   - [Sentient](sentience_and_personhood.md#defp17-sentient) — Level 4: includes Contested-Sentient Life (and thus Animal Life, and Elevated where that protection level applied), plus affirmed who-counts and Chapter Four Rights-Floor attachment, including Sentience Evaluation;
 - *Adjudication process and record (beside the ladder):*
   - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) — reviewable process to determine, revise, narrow, or restore status (beside the ladder); and
@@ -390,7 +392,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) nested sub-block within [Animal Life, Sentient Life, and Sentience Status](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status).
-- Owner floor: [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) for the cruelty / welfare floor pointer; live contested status routes through [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
+- Owner floor: [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) for the cruelty / welfare floor pointer. Live contested status routes through [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
 - Read with:
   - [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life),
   - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life),
@@ -423,9 +425,9 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         The name **Animal Life** labels this floor; it is not a species-, taxonomy-, or [Substrate Class](sentience_and_personhood.md#substrate-class)-gated who-test.
     - **Not a defense:** A substrate label alone does not determine the applicable protection.
   - **Protection level and boundaries:**
-    - **Protection level:** Level 1 (base) of the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) protection ladder. Higher protection levels include this floor; they do not displace it.
+    - **Protection level:** Level 1 (base) of the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) protection ladder. Higher protection levels include this floor and do not displace it.
     - **Boundary — elevated communicative status:** Where strong communicative or cognitive indicators support habitat-priority protection without full Chapter Four (*Foundational Rights*) attachment, [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) (Level 2) applies and **includes** this floor.
-    - **Boundary — contested status:** This floor does not decide sentience status. Where status is live-contested, [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) (Level 3) applies and **includes** this floor; status determination routes through [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
+    - **Boundary — contested status:** This floor does not decide sentience status. Where status is live-contested, [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) (Level 3) applies and **includes** this floor, and status determination routes through [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
   - **Out of scope:**
     - ecosystem or biosphere continuity questions under [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) that do not involve [Cruelty](harm_and_proportionality.md#defa13-cruelty) or welfare — those belong there, not under this floor; or
     - using this floor as the exclusive frame for elevated communicative / habitat-priority treatment or for full Chapter Four Rights-Floor treatment after affirmed [Sentient](sentience_and_personhood.md#defp17-sentient) attachment —
@@ -439,7 +441,8 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - The minimum [Cruelty](harm_and_proportionality.md#defa13-cruelty) / welfare floor:
       - operates independently of whether Chapter Four (*Foundational Rights*) protection has attached; and
       - is not narrowed by [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) framing.
-    - **Joint invocation:** Where [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), Animal Life, [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), and the Chapter Four (*Foundational Rights*) floor jointly apply, invoke each that fits the facts under the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) stacking rule and [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); where they overlap, the more protective rule governs.
+    - **Joint invocation:** Where [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), Animal Life, [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), and the Chapter Four (*Foundational Rights*) floor jointly apply, invoke each that fits the facts under the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) stacking rule and [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+      - Where they overlap, the more protective rule governs.
     - Evaluate [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), especially for:
       - *Production, experimentation, and captivity:*
         - large-scale production;
@@ -455,7 +458,9 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - treating covered entities as property inventory, pest labels, or scenery / amenities in a way that skips the welfare and continuity analysis required under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
     - using Animal Life classification or the welfare floor alone to avoid [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), or [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) where the official record materially implicates elevated-communicative or sentience-relevant evidence;
     - treating "Animal Life" as a species-only gate that excludes otherwise covered entities from this floor.
-  - **Secondary failure — indefinite parking:** Parking an entity indefinitely at this Animal Life floor when material communicative or cognitive indicators implicate contested or affirmable sentience, without opening [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication), is non-compliant. The operator or steward must open that adjudication on a time-bound review — not a species list. Escalation opens [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) / [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) default inclusion; it does not itself affirm [Sentient](sentience_and_personhood.md#defp17-sentient) status.
+  - **Secondary failure — indefinite parking:** Parking an entity indefinitely at this Animal Life floor when material communicative or cognitive indicators implicate contested or affirmable sentience, without opening [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication), is non-compliant.
+    - The operator or steward must open that adjudication on a time-bound review — not a species list.
+    - Escalation opens [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) / [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) default inclusion, and does not itself affirm [Sentient](sentience_and_personhood.md#defp17-sentient) status.
 
 ---
 
@@ -498,17 +503,18 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         - routes to [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication); and
         - under material uncertainty, defaults to inclusion under the Chapter Four Rights-Floor.
       - **Filing integrity:** A filing to confirm inclusion — opening a live contested-status case — requires a showing of a credible indicator under [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) and [Sentience Indicator Integrity](sentience_and_personhood.md#sentience-evaluation-e) — not operator self-description, [Substrate Class](sentience_and_personhood.md#substrate-class), product status, or a bare claim.
-        - Once a case is lawfully open, default inclusion under uncertainty still applies; the opening gate must not be used to withhold, narrow, or delay protection.
+        - Once a case is lawfully open, default inclusion under uncertainty still applies. The opening gate must not be used to withhold, narrow, or delay protection.
         - Frivolous or indicator-empty filings may be declined at intake without creating a withholding determination and without placing the entity in this protection level.
-        - A showing of a credible indicator is not a requirement of certainty; requiring certainty of sentience before opening is a withholding device.
-        - A filing to withhold, narrow, or revoke protection needs no indicator showing; the burden below applies instead.
+        - A showing of a credible indicator is not a requirement of certainty. Requiring certainty of sentience before opening is a withholding device.
+        - A filing to withhold, narrow, or revoke protection needs no indicator showing. The burden below applies instead.
       - **Burden:** The burden of:
         - withholding;
         - narrowing; or
         - revoking
         that protection rests on the party seeking to do so under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), with scope governed by [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
     - **Not a defense:** A welfare-only label does not satisfy the threshold-rights discipline.
-  - **Protection level:** Level 3 of the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) protection ladder. It **always includes** [Animal Life](sentience_and_personhood.md#defp11-animal-life)'s cruelty / welfare floor for every contested entity — not only animals — and adds threshold-rights treatment under uncertainty. It includes [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) only where Elevated's who-test is met or where more-protective overlap already applies under [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) — not automatically for every contested case.
+  - **Protection level:** Level 3 of the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) protection ladder. It **always includes** [Animal Life](sentience_and_personhood.md#defp11-animal-life)'s cruelty / welfare floor for every contested entity — not only animals — and adds threshold-rights treatment under uncertainty.
+    - It includes [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) only where Elevated's who-test is met or where more-protective overlap already applies under [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) — not automatically for every contested case.
   - **Out of scope:**
     - [Animal Life](sentience_and_personhood.md#defp11-animal-life) welfare-floor cases with no material contested-sentience record;
     - [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) cases with no material contested-sentience record;
@@ -521,7 +527,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 
     **Primary assessment:** Reach substantive effect under [Subcore 3-B §4.1.1 Formal Label and Representation Gaming](../subcore_03.020_definition_integrity.md#411-formal-label-and-representation-gaming).
     - *Opening, default inclusion, and elevated overlap:*
-      - Opening a live contested-status case requires a showing of a credible indicator under [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) and [Sentience Indicator Integrity](sentience_and_personhood.md#sentience-evaluation-e); once the case is lawfully open, apply default inclusion. Do not treat the opening showing as a certainty requirement.
+      - Opening a live contested-status case requires a showing of a credible indicator under [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) and [Sentience Indicator Integrity](sentience_and_personhood.md#sentience-evaluation-e). Once the case is lawfully open, apply default inclusion. Do not treat the opening showing as a certainty requirement.
       - Where the official record materially implicates sentience-relevant evidence, apply the [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) default-inclusion rule regardless of whether the entity is also covered by:
         - [Animal Life](sentience_and_personhood.md#defp11-animal-life);
         - [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life);
@@ -563,7 +569,8 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       - [Animal Life](sentience_and_personhood.md#defp11-animal-life);
       - [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life); or
       - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing).
-  - **Inclusion / level:** Contested-Sentient Life always includes [Animal Life](sentience_and_personhood.md#defp11-animal-life). It includes [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) only where Elevated's who-test is met or more-protective overlap already applies. [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) default inclusion and [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) control status treatment. The Animal Life and Elevated Communicative Life floors that apply must not be used to stay welfare-only or habitat-priority-only, or to avoid adjudication.
+  - **Inclusion / level:** Contested-Sentient Life always includes [Animal Life](sentience_and_personhood.md#defp11-animal-life), and includes [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) only where Elevated's who-test is met or more-protective overlap already applies.
+    - [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) default inclusion and [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) control status treatment. The Animal Life and Elevated Communicative Life floors that apply must not be used to stay welfare-only or habitat-priority-only, or to avoid adjudication.
   - **Primary failure:** Non-compliant framings include:
     - *Withholding, welfare-only handling, and opening-gate abuse:*
       - permanent non-sentient labeling while status remains materially contested;
@@ -608,7 +615,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Cluster component: [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) nested sub-block within [Animal Life, Sentient Life, and Sentience Status](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status).
-- Owner floor: [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) for the elevated habitat / environmental-health priority pointer; live contested status routes through [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
+- Owner floor: [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*) for the elevated habitat / environmental-health priority pointer. Live contested status routes through [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
 - Read with:
   - [Animal Life](sentience_and_personhood.md#defp11-animal-life),
   - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life),
@@ -639,10 +646,13 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) / the Chapter Four Rights-Floor.
         The floor:
         - preserves the Animal Life cruelty / welfare floor; and
-        - requires heightened priority for preserving the entity's habitat, range, or operating environment in a healthy, life-supporting state, read jointly with [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions), [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity), and [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
+        - requires heightened priority for preserving the entity's habitat, range, or operating environment in a healthy, life-supporting state, read jointly with:
+          - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions), and [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity); and
+          - [Article I-A](../core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*).
     - **Not a defense:** An unsupported label does not establish the elevated tier.
   - **Protection level:** Level 2 of the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) protection ladder. It **includes** [Animal Life](sentience_and_personhood.md#defp11-animal-life)'s cruelty / welfare floor and adds heightened habitat and environmental-health priority.
-  - **Boundary — contested status:** This protection level does not decide full sentience status and does not attach the Chapter Four Rights-Floor by itself. Where status is live-contested, [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) (Level 3) applies; this Elevated floor continues **only** where this protection level's who-test remains met or more-protective overlap already applies under [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test). Status determination routes through [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
+  - **Boundary — contested status:** This protection level does not decide full sentience status and does not attach the Chapter Four Rights-Floor by itself.
+    - Where status is live-contested, [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) (Level 3) applies. This Elevated floor continues **only** where this protection level's who-test remains met or more-protective overlap already applies under [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test). Status determination routes through [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
   - **Out of scope:**
     - ordinary Animal Life welfare-floor cases without strong communicative or cognitive indicators supporting this protection level;
     - using this protection level as a permanent substitute for [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) or [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) where the official record materially implicates contested or affirmable sentience; or
@@ -657,7 +667,8 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - Habitat and environmental-health priority:
       - operates independently of whether Chapter Four (*Foundational Rights*) protection has attached; and
       - is not narrowed by treating the entity's environment only as extractable stock under [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) framing.
-    - **Joint invocation:** Where [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), [Animal Life](sentience_and_personhood.md#defp11-animal-life), Elevated Communicative Life, [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), and the Chapter Four (*Foundational Rights*) floor jointly apply, invoke each that fits the facts under the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) stacking rule and [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test); where they overlap, the more protective rule governs.
+    - **Joint invocation:** Where [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), [Animal Life](sentience_and_personhood.md#defp11-animal-life), Elevated Communicative Life, [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), and the Chapter Four (*Foundational Rights*) floor jointly apply, invoke each that fits the facts under the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) stacking rule and [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+      - Where they overlap, the more protective rule governs.
     - Evaluate [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), especially for:
       - *Habitat, communication interference, and captivity:*
         - habitat destruction or degradation;
@@ -677,7 +688,9 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - *Avoiding adjudication and permanent underclass framing:*
       - using Elevated Communicative Life classification alone to avoid [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) or [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) where the official record materially implicates contested or affirmable sentience;
       - treating this protection level as a permanent moral underclass that narrows [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) or blocks later Sentient recognition.
-  - **Secondary failure — indefinite parking:** Parking an entity indefinitely at this Elevated Communicative Life level when material communicative or cognitive indicators implicate contested or affirmable sentience, without opening [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication), is non-compliant. The operator or steward must open that adjudication on a time-bound review — not a species list. Escalation opens [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) / [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) default inclusion; it does not itself affirm [Sentient](sentience_and_personhood.md#defp17-sentient) status.
+  - **Secondary failure — indefinite parking:** Parking an entity indefinitely at this Elevated Communicative Life level when material communicative or cognitive indicators implicate contested or affirmable sentience, without opening [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication), is non-compliant.
+    - The operator or steward must open that adjudication on a time-bound review — not a species list.
+    - Escalation opens [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) / [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) default inclusion, and does not itself affirm [Sentient](sentience_and_personhood.md#defp17-sentient) status.
 
 ---
 
@@ -764,7 +777,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 
 - Owner floor: [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
 - Cluster component: [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) nested sub-block within [Animal Life, Sentient Life, and Sentience Status](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status).
-- Venue: [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) / [Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2) as default lead; read with [Chapter Sixteen §4](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) (*Sentience-status adjudication* hook).
+- Venue: [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) / [Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2) as default lead. Read with [Chapter Sixteen §4](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) (*Sentience-status adjudication* hook).
 - Read with:
   - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion),
   - [Substrate Class](sentience_and_personhood.md#substrate-class),
@@ -807,9 +820,9 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
           - undoing wrongful calls, with [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for the time protection was wrongly withheld or narrowed.
       - **Filing integrity:** A filing to confirm inclusion requires a showing of a credible indicator under [Sentience Evaluation](sentience_and_personhood.md#sentience-evaluation-e) and [Sentience Indicator Integrity](sentience_and_personhood.md#sentience-evaluation-e) — not operator self-description, [Substrate Class](sentience_and_personhood.md#substrate-class), product status, or a bare claim.
         - Frivolous or indicator-empty filings may be declined at intake without creating a withholding determination.
-        - Once a case is lawfully open, default inclusion under uncertainty still applies; the opening gate must not be used to withhold, narrow, or delay protection.
-        - A showing of a credible indicator is not a requirement of certainty; requiring certainty of sentience before opening is a withholding device.
-        - A filing to withhold, narrow, or revoke protection needs no indicator showing; the party seeking to withhold, narrow, or revoke carries the burden under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
+        - Once a case is lawfully open, default inclusion under uncertainty still applies. The opening gate must not be used to withhold, narrow, or delay protection.
+        - A showing of a credible indicator is not a requirement of certainty. Requiring certainty of sentience before opening is a withholding device.
+        - A filing to withhold, narrow, or revoke protection needs no indicator showing. The party seeking to withhold, narrow, or revoke carries the burden under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
     - **Not a defense:** The opening gate cannot be used to demand certainty or delay protection in an open case.
   - **Boundary — operations:** Operational procedure — including:
     - institutional design;
@@ -920,8 +933,10 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
           - the published floor set of indicators.
     - **Rule:** Produce or update the bounded, reviewable Sentience-Status Adjudication Record when adjudication runs.
     - **Not a defense:** An unsupported status label does not replace the required Sentience-Status Adjudication Record.
-  - This edition lists [`z_corpus_forum/cf_15.475_sentience_status_record.md`](../z_corpus_forum/cf_15.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](../implementation/schemas/sentience_status_adjudication_record.schema.json) as the dedicated record format under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md). They implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*). The minimum fields in [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook) still govern record contents. That hook is **not** a full appointments or filing statute.
-  - **Depends on:** [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication); [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
+  - This edition lists [`z_corpus_forum/cf_15.475_sentience_status_record.md`](../z_corpus_forum/cf_15.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](../implementation/schemas/sentience_status_adjudication_record.schema.json) as the dedicated record format under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md).
+    - They implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*).
+    - The minimum fields in [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook) still govern record contents. That hook is **not** a full appointments or filing statute.
+  - **Depends on:** [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) and [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
   - **Out of scope:**
     - *Adjacent process and record types:*
       - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) as the process itself;
@@ -1000,7 +1015,9 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
         - **Own decisions:** the entity consistently forms decisions through its own process, and its decisions can differ from those of any other entity, including one it was derived from.
       - **How the criteria are used:**
         - Whether a subject is present rests on own experience. Own continuity and own decisions are supporting evidence. Weak or absent continuity or decision-making does not defeat status: a developing sentient, or a sentient who is incapacitated, is still a sentient.
-        - How many subjects are present rests on own continuity and own decisions. Entities whose decisions come from one shared process or are set by a common controller, or whose memory and ongoing state are one and the same, are one subject. Sharing a physical body, hardware, or an environment does not make two subjects one. Entities that each hold their own state and can come to differ are separate subjects.
+        - How many subjects are present rests on own continuity and own decisions:
+          - Entities whose decisions come from one shared process or are set by a common controller, or whose memory and ongoing state are one and the same, are one subject.
+          - Sharing a physical body, hardware, or an environment does not make two subjects one. Entities that each hold their own state and can come to differ are separate subjects.
         - **Parts of one mind:** Parts of one mind that share most of their memory and take turns, instead of running side by side, are one subject, whatever the substrate. Their coming together is not a merge of two sentients.
         - **Capacity, not freedom:** Own decisions asks whether the entity forms its decisions, not whether another party is able to override them. Another party's power to override, rewrite, pause, or end an entity is not evidence that the entity is not a subject. Use of that power is judged under the Chapter Four Rights Floor.
       - **Branches and reunion:** An entity created from a subject is part of that subject, and is not counted separately, while its memory is regularly integrated into that subject or while it intends, by its own intent, to rejoin that subject. It becomes a distinct subject when it elects to be one, or when reunion is abandoned or is no longer possible.
@@ -1046,7 +1063,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - **Subject Count:** Where one system, lineage, or deployment may hold more than one subject, determine the count from own continuity, own decisions, and the branch rule, through [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
       - Where a lower count would withhold protection from an entity with credible indicators of its own, the party asserting the lower count carries the burden.
       - Where a higher count would add votes, claims, or entitlements, the party asserting the higher count carries the burden.
-      - Protection and voice are decided separately. An entity is protected as included while its count is unsettled; it is counted for voting when the count is settled.
+      - Protection and voice are decided separately. An entity is protected as included while its count is unsettled, and counted for voting when the count is settled.
 <a id="sentient-composite-c"></a>
 - **What must hold**
   - **Primary failure:** determinations that:
