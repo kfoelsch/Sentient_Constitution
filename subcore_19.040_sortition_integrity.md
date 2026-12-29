@@ -366,7 +366,7 @@ Protected reporting and response procedures address suspected capture:
 
 <br>
 
-*In plain terms: voters elect local members. When the population reaches a threshold, the next annual draw seats the new tier. The tier stays in place even if the population falls. Local members can be drawn for regional service. The larger an area’s population, the greater its chance of being drawn for each seat. Within each region, eligible local members who have served regionally have first priority in the national draw. Other eligible local members can fill the remaining seats. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
+*In plain terms: voters elect local members. When the population reaches a threshold, the next annual draw seats the new tier. The tier stays in place even if the population falls. Local members can be drawn for regional service. Each area gets seats in line with its share of the population, to within one seat when populations are steady and enough members are eligible. The draw then picks who fills them. Within each region, eligible local members who have served regionally have first priority in the national draw. Other eligible local members can fill the remaining seats. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
 
 The pool and accountability rules below apply to every draw from an elected pool. The rules for tiered assemblies apply to every polity adopter. All these draws also follow:
 
@@ -395,37 +395,68 @@ For each draw from an elected pool, the published rules under [§5.1 Selection](
 
 ##### 7.1.2 Population Weighting for Assembly Draws
 
-For each open seat, draw an area first, then a member from that area. Population determines the chance of drawing each area. Actual seat shares may vary.
+Divide an assembly's seats among its areas by population, then draw a member by lot for each seat. An area with 20% of the population holds 40 seats in a 200-seat assembly. Chance decides how fractions of a seat are rounded and which members serve.
 
-- **Regional assembly:** Draw a locality within the region, then an eligible elected local member from that locality.
-- **National assembly:** Draw a region within the polity, then an eligible elected local member from that region. Apply the priority for prior regional service within the selected region.
-- **For each seat:** Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies). Each area's chance equals its population divided by the combined population of all areas with eligible members remaining. An area can be drawn again with its full population weight until it runs out of eligible members.
+**Double-blind selection.** The same coding and picking groups drawn for [§9.3.3 The Selection Draw](#933-the-selection-draw) produce the two results. The coding group assigns codes to entry numbers. The picking group draws the codes in random order and records a separate sequence of random numbers. Neither group receives the geographic or priority assignments.
+
+Only after the Public Archives Office holds both sealed results and opens them together with the sealed area and eligibility assignments does the Electoral Office divide the seats by population and identify the selected members in public.
+
+**Setting the seat targets**
+
+- **Areas:** Divide a regional assembly's seats among the localities in the region, and the national assembly's seats among the regions. Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies).
+- **Seat targets:** An area's exact share is its percentage of the population multiplied by the number of seats. Its **seat target** is the same number, rounded up or down by lot under [§9.3.3 The Selection Draw](#933-the-selection-draw). The targets always add up to the full assembly.
+- **How long targets last:** Set the targets at an assembly's first draw. Keep them for one full round of renewals, until every renewal group under [§7.3.1 Choosing Members](#731-choosing-members) has been replaced once. At the next annual draw, set new targets from the latest published population count and begin another round.
+  - **Regional assembly:** it has three renewal groups, so each set of targets covers three annual renewals.
+  - **National assembly:** it has five renewal groups, so each set of targets covers five annual renewals.
+  - **Change in size:** if the number of seats changes, set new targets at the next draw and begin a new round.
+
+**Filling the open seats**
+
+- **Open seats:** At each later draw, including a draw to fill a vacancy, count the seats held by continuing members. Give the open seats to areas below their targets, starting with the area furthest below its exact share.
 - **Within the area:** Apply the priorities and shortfall rules in [§7.3.1 Choosing Members](#731-choosing-members). Give each member in the applicable pool an equal chance. Remove each selected member from the draw.
+- **No eligible members left:** If an area runs out of eligible members, its seat goes to the area with eligible members that is then furthest below its exact share, or least above it if none is below. Publish the shortfall. Later draws return the seat as places open.
 
 <a id="713-assembly-size-and-geographic-representation"></a>
 
 ##### 7.1.3 Assembly Size and Geographic Representation
 
-The polity must choose the size of each regional and national assembly to limit how far chance can shift each area's share of seats from its share of the population. Use localities for a regional assembly and regions for the national assembly.
+Each regional assembly and the national assembly has **200 seats** by default. One seat is then 0.5% of the assembly.
 
-- **Set the limits:** Before setting the assembly size, publish the tolerated difference in percentage points and the maximum acceptable probability that any area exceeds it. Give reasons for both limits.
-- **Test the size:** Calculate that probability for the initial draw and over a full cycle of staggered renewals. Count all seats after each draw, including those held by continuing members. Choose a size that meets the published limits.
-- **Check each draw:** Before each draw, publish the estimated probability for the resulting assembly. Use the actual population weights, eligible pools, service priorities, and seats continuing in office. Account for members leaving the pool as they are drawn and for areas running out of candidates.
-- **Show the calculation:** Publish the assumptions, inputs, and method so others can reproduce the calculation without identifying individual candidates. Use an exact calculation or a reproducible simulation that reports its statistical uncertainty.
+- **A different size:** An adopter may publish a different number of seats for an assembly, with its reasons, before the draw that first uses it. A region with too few eligible local members to fill 200 seats is one such reason.
+- **How close the match must be:** After each draw, the seats each area holds must be less than one seat above or below its exact share. The only exceptions are a shortage of eligible members, and a change in population or in the number of seats that the open seats cannot yet correct.
+- **Show the result:** After each draw, publish each area's population, exact share, seat target, and seats held. Explain any gap of one seat or more and say when it is expected to close.
 
-These limits govern the design of the draw. A result outside the tolerance does not by itself invalidate a fair draw or establish capture.
+A gap that falls within these exceptions does not by itself invalidate a fair draw or establish capture.
 
-For other draws from elected pools, stratify the draw by area so each area's share of seats matches its share of the population served within a published tolerance.
+**Other institutions.** An institution other than a regional or national assembly may also fill seats by lot from elected members. It divides those seats among the areas it serves by population, then draws the members for each area's seats from that area. For example, an area with 30% of the population served gets about 30% of the seats. Before the draw, the institution publishes how far an area's percentage of seats may differ from its percentage of the population served.
 
 <a id="714-risk-of-coordinated-control"></a>
 
 ##### 7.1.4 Risk of Coordinated Control
 
-For this section, a **bloc** is a group of candidates or serving members who act under common direction or have a demonstrable agreement to exercise their public authority together.
+Belonging to a political party is not the same as being controlled by one. Members may share a party and its views, as long as each remains free to decide their own vote.
 
-- **Evidence:** Common control, binding voting agreements, or coordinated conduct may show that a bloc exists. Shared residence, political affiliation, profession, beliefs, or similar votes alone do not establish coordination.
+For this section, a **bloc** is a group of candidates or serving members whose votes or other public authority are controlled by a party, another organization, or a sentient, or by a binding agreement among themselves.
+
+**Membership is not control**
+
+- **What members may do:** A candidate or serving member may belong to a political party, support its program, meet and plan with its other members, and choose to vote with them.
+- **What proves nothing alone:** Party membership, shared residence, profession, beliefs, or similar votes alone do not show that a bloc exists. Neither does one party's members holding a majority of seats.
+- **Expulsion from a party:** A party may expel a member for how they vote, under [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*). The member keeps the public seat, its pay, and its protections. Expulsion, or the prospect of it, is not by itself a sign of control.
+- **No sorting by party:** The Electoral Office must not classify candidates by political allegiance to administer the draw.
+
+**Signs of control**
+
+Evidence of any of these may show that a party or anyone else controls a member's vote:
+
+- **Binding orders:** the member must vote as instructed, or has signed a pledge or agreement that removes the freedom to vote otherwise;
+- **Threats or rewards:** the member's seat, pay, job, or safety, or a payment or benefit, depends on how the member votes; or
+- **Hidden direction:** someone else secretly directs how the member uses the seat.
+
+**What follows from control**
+
+- **Same test for everyone:** These rules apply equally to every party, employer, funder, association, and other organization.
 - **Review:** Evidence that a bloc controls the draw or compromises members' independent judgment triggers the safeguards in [§6.3 Escalation and Response](#63-escalation-and-response). Anyone may contest suspected capture under [§5.4 Lobbying and Contest](#54-lobbying-and-contest).
-- **Political independence:** The Electoral Office must not classify candidates by political allegiance to administer the draw. A majority of seats alone does not establish capture.
 
 <a id="715-public-verification"></a>
 
@@ -433,8 +464,8 @@ For this section, a **bloc** is a group of candidates or serving members who act
 
 The Electoral Office runs every draw from an elected pool as a three-round blind draw under [§9 Public Draws](#9-public-draws).
 
-- **Before the draw:** Publish the method, the numbered list of entrants, the population counts, how they determine each area's chances or seat share, and any further strata and the reasons for them.
-- **After the draw:** Publish the codes and recordings so anyone can confirm the result.
+- **Before the draw:** Publish the method, the numbered list of entrants, the population counts, how they determine each area's seat share, and any further strata and the reasons for them.
+- **After the draw:** Publish the codes and recordings so anyone can confirm the result. For regional and national assemblies, disclose the assignments and calculations only after opening under [§9.3.3 The Selection Draw](#933-the-selection-draw).
 
 <a id="72-accountability-and-representation"></a>
 
@@ -492,11 +523,11 @@ At each subsequent annual draw, the seats of the group whose terms expire are fi
 - **Local elections and eligibility:**
   - **Local elections:** Local members are elected by ranked voting in multi-member districts, so that voters choose among several candidates and dispersed minorities are not left without seats. The adopter publishes its count rules.
   - **Regional draw:** Local members enter the draw as they begin their second local term after serving a full local term and winning re-election.
-  - **National draw:** Within each selected region and any further stratum, draw first from eligible local members with prior regional service. If seats remain after that pool is exhausted, draw from eligible local members without prior regional service. This priority also applies when filling vacancies.
+  - **National draw:** For each region's seats and any further stratum, draw first from eligible local members with prior regional service. If seats remain after that pool is exhausted, draw from eligible local members without prior regional service. This priority also applies when filling vacancies.
 - **Shortfalls, local seats, and size:**
   - **Shortfall:** In each pool, draw first from members re-elected after a full local term. If too few are available, draw from other eligible sitting local members in the same area and any applicable stratum. Time spent filling a local vacancy partway through a term does not count as a full local term. The full local term between regional and national service still applies.
   - **The local seat:** A drawn member leaves the local seat, so no one sits at two tiers at once. The seat passes to the next candidate in the election that filled it, found by recounting that election's ranked ballots without the drawn member.
-  - **Size:** Set the number of seats under [§7.1.3 Assembly Size and Geographic Representation](#713-assembly-size-and-geographic-representation). As a guide, allow 150 seats or more in each regional and national assembly.
+  - **Size:** [§7.1.3 Assembly Size and Geographic Representation](#713-assembly-size-and-geographic-representation) sets the number of seats.
 
 <a id="732-serving"></a>
 
@@ -711,17 +742,45 @@ The **randomizer draw** picks the crew for the selection draw, just before that 
 The **selection draw** fills the seat:
 
 - **Straight after:** it begins as soon as the randomizer draw has named its crew;
-- **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat, using the area rule below for regional and national assemblies;
-- **Strata:** where the draw is stratified, each stratum has its own set of codes; and
+- **The two sides:** the coding group gives each candidate's entry number a code. The picking group draws one code for each open seat except in the regional and national assembly draws described below;
+- **Strata:** each stratum has its own set of codes except in those assembly draws, which use one set across all areas and priority groups; and
 - **Last of the sitting:** where a sitting has more than one selection draw, only the last one picks the crew for the next sitting.
 
-**Regional and national assembly seats**
+**Regional and national assemblies before the draw**
 
-The picking group applies [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws) within the selection draw. The two groups use matching sets of codes for each area and priority group. The sets carry anonymous labels until both results are opened.
+The Electoral Office publishes the population counts by place, the number of seats, the rounding rules, the seats held by continuing members in each area, and the exact procedure for reading the random numbers. It fixes these inputs before either group starts.
 
-- **Choose the area:** For each seat, assign each remaining area a range of consecutive numbers, one number per resident, in the published order of the labels. Use the certified physical method to draw one number with equal chances across the combined range. Its range identifies the area.
-- **Choose the member:** Draw one unused code from the selected area's highest remaining priority group. When an area has no eligible codes left, omit it and recalculate the ranges for the next seat.
-- **Verify the result:** Publish the counts by label before the draw. When the results open, publish the areas behind the labels, the ranges for each seat, and the numbers drawn alongside the codes under [§9.9 What Is Published](#99-what-is-published).
+- **Sealed assignments:** The institution certifying the pool assigns anonymous labels to areas. It records the label order, the area behind each label, and each private entry number's area, priority group, and any further stratum. The Public Archives Office independently seals this list and records receipt before the draw. No assignment may then change.
+- **One pool:** Give the coding group a single shuffled list of entry numbers. Neither numbers nor ordering may encode geography or priority. Neither group receives names, area labels, counts by label, seat targets, or candidate breakdowns. Public census figures remain available without the sealed links.
+
+**What the groups seal**
+
+- **Coding group:** Assign one distinct code at random to each entry number. Seal the complete pairing of numbers and codes.
+- **Picking group:** Draw the entire matching set of codes in random order without replacement. Separately, record a sequence of numbers drawn from 100 equally likely tokens numbered 00 through 99. Restore all 100 number tokens and mix them after each pick. Seal the code order and number sequence together.
+- **Joint opening:** The Public Archives Office opens both results and the sealed assignments together in public under [§9.4 Keeping the Two Groups Apart](#94-keeping-the-two-groups-apart). No one may set seat targets, match codes to areas, or determine winners before this opening.
+
+**Dividing the seats after opening**
+
+The Electoral Office follows [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws) in public. Read the number sequence strictly in order. Steps 1 to 3 apply only when targets are due to be set. Otherwise, use the current targets.
+
+**Setting the targets**
+
+1. **Population totals:** Let *S* be the number of seats in the assembly and *T* the total resident population of its areas.
+2. **Random offset:** Read the fewest consecutive two-digit numbers needed to cover 0 through *T* − 1. Join the digits, keeping leading zeros. If the result is at least *T*, record the rejection and repeat with the next numbers. Use the first accepted result as the offset for every area.
+3. **Seat targets:** Start at zero. For each area, let *C* be the population through that area in the sealed label order. Round (*S* × *C* + offset) / *T* down to a whole number. The increase over the previous total is that area's seat target.
+
+**Filling the seats**
+
+4. **Open seats:** Fill one open seat at a time. Among areas that are below their targets and have eligible members left, choose the one whose seats held, including those just filled, are furthest below its exact share. If there is none, give the seat to the area with eligible members that is least above its exact share.
+5. **Equal gaps:** If areas are equally far from their exact shares, give each an equal chance using the next numbers in the sequence, by the published procedure.
+
+The single random offset gives every area an average target equal to its exact share. For example, an area whose exact share is 0.8 of a seat has an 80% chance of a target of one seat and a 20% chance of a target of none.
+
+**Selecting the member and checking the draw**
+
+- **Member:** In the sealed code order, take the first unselected eligible candidate in the chosen area's highest applicable priority group and stratum. Skip other codes without removing them. Remove only the selected member and repeat for the next seat.
+- **Reserve numbers:** Publish the batch size before the draw. Keep the same picking group isolated from the opening and the calculation until enough numbers are available. If the sequence runs out, the group seals another batch of that size. The Public Archives Office opens it in public. Append it in order and resume at the first missing number without repeating any selection.
+- **Public verification:** Publish the opened assignments by entry number, the full code order and number sequence, and each calculation, rejection, seat target, and selection under [§9.9 What Is Published](#99-what-is-published). Anyone must be able to reproduce the result without access to the names of unselected candidates.
 
 <a id="94-keeping-the-two-groups-apart"></a>
 #### 9.4 Keeping the Two Groups Apart

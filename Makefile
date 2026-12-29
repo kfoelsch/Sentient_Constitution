@@ -3,7 +3,7 @@ READABILITY_MAX_GRADE ?= 14.0
 OBLIGATION_SNAPSHOT ?= evidence/obligation_snapshot.json
 AI_ALIGNMENT_EVAL_RUNS ?= implementation/ai_alignment_eval/fixtures/sample_runs.json
 
-.PHONY: preflight archive-logs ch3-worked-examples ch3-worked-examples-check sync-local install-sync-agent sync-agent-status uninstall-sync-agent agent-worktree translation-worktree audit-scope-check audit-scope-probe conflict-marker-audit conflict-marker-audit-test root-layout-audit root-layout-audit-test front-door-audit front-door-audit-test front-door-freshness edition-bump edition-bump-test file-size-audit file-size-audit-test section-crossref-format-test crossref-matrix-format-test json-rows-test family-map-indexes family-map-audit adopted-implementation-cite-audit adopted-implementation-anatomy-audit owner-line-audit owner-line-audit-test adopted-implementation-filename-audit adopted-implementation-filename-audit-test file-top-placement-audit-adopted-implementation obligation-snapshot obligation-diff reference-audit reference-audit-test readability-audit-test obligation-diff-test anchor-heading-drift-audit anchor-heading-drift-backlog anchor-heading-drift-audit-test time-reference-audit time-reference-backlog time-reference-audit-test time-window-lockstep-audit time-window-lockstep-fix time-window-lockstep-audit-test primitive-retirement-audit section-abbreviation-descriptor-audit scenario-catalog-check scenario-audit prose-continuity-audit corpus-markdown-audit corpus-markdown-audit-test local-markdown-fragment-audit local-markdown-fragment-audit-test external-link-audit external-link-audit-report external-link-audit-test footer-audit impl-link-report examples-link-audit examples-link-audit-test implementation-widget-audit implementation-widget-audit-test implementation-prose-audit implementation-prose-audit-test nav-widget-spacer-audit nav-widget-spacer-audit-test trace-dac-widget-order-audit widget-top-placement-audit widget-top-placement-audit-test file-top-placement-audit trace-routing-prose-audit in-paragraph-link-audit in-paragraph-link-audit-report ch5-definitions-gravity-audit ch5-o-scope-audit ch5-depends-on-audit ch5-measurement-stub-audit ch5-trace-crosslink-audit ch5-entry-format-audit ch5-omac-format-audit ch0-nested-list-candidates ch1-nested-list-candidates ch2-nested-list-candidates ch3-nested-list-candidates ch4-nested-list-candidates ch5-nested-list-candidates ch5-nested-list-candidates-test ch6-nested-list-candidates ch7-nested-list-candidates ch8-nested-list-candidates ch9-nested-list-candidates ch10-nested-list-candidates ch11-nested-list-candidates ch12-nested-list-candidates ch13-nested-list-candidates ch14-nested-list-candidates ch15-nested-list-candidates ch16-nested-list-candidates ch17-nested-list-candidates ch18-nested-list-candidates ch19-nested-list-candidates ch20-nested-list-candidates nested-list-candidates ch5-alphabetical-directory-audit ch5-single-definition-audit ch5-dac-widget-audit ch5-cross-file-link-audit ch5-cluster-order-audit ch1-dac-order-audit ch10-trace-audit subarticle-gloss-audit lexical-vocabulary-audit lexical-vocabulary-audit-evidence easy-entry-jargon-audit easy-entry-jargon-audit-test ci-cjs-relocation-audit ci-cjs-relocation-audit-evidence router-bidirectional-audit router-bidirectional-sync plain-language-audit plain-language-audit-evidence cjs-operational-cluster-audit cjs3-cluster-term-order-audit ch1-cjs3-alignment-audit ch1-ch6-alignment-audit ch1-ch5-alignment-audit measurement-anchor-audit ch5-measurement-tier-audit ch5-measurement-coverage-audit measurement-rollout-status disclaimer-inventory owner-discipline-audit ch4-ch9-pointer-audit definition-appropriateness-audit definition-appropriateness-audit-evidence architecture-inventory architecture-index plain-terms-edition plain-terms-edition-check reader-accessibility reader-accessibility-check boundary-chunks boundary-chunks-check parallel-norm-check-test print-pack print-pack-check pages-corpus-index pages-corpus-index-check pages-site pages-site-check pages-site-test pages-deploy-gate doc-architecture-section-audit support-doc-pointer-audit steward-door-lockstep-audit steward-door-lockstep-audit-test materially-binding-act-record-validate materially-binding-act-record-validate-test cs4-inspectable-action-log-validate cs4-inspectable-action-log-validate-test sentience-status-adjudication-record-validate sentience-status-adjudication-record-validate-test section-label-anchor-audit section-label-anchor-audit-test section-cite-name-audit section-cite-name-audit-test subcore-cite-label-audit subcore-cite-label-audit-test corpus-ref-name-audit corpus-ref-name-audit-test violation-finding-audit violation-finding-audit-test body-qualified-audit body-qualified-audit-test ground-qualified-audit ground-qualified-audit-test record-qualified-audit record-qualified-audit-test record-kind-audit record-kind-audit-test reference-density-audit reference-density-audit-test structure-density-audit structure-density-audit-test spelling-us-audit spelling-us-audit-test scope-qualified-audit scope-qualified-audit-test scope-qualified-audit scope-qualified-audit-test criterion-named-audit criterion-named-audit-test push-named-audit push-named-audit-test ch10-duplication-audit ch10-duplication-audit-test part-cite-chapter-audit part-cite-chapter-audit-test article-cite-gloss-audit article-cite-gloss-audit-test system-class-term-audit system-class-term-audit-test heading-echo-topic-audit heading-echo-topic-audit-test heading-runin-echo-audit heading-runin-echo-audit-test list-label-echo-audit list-label-echo-audit-test article-neighbors-self-audit article-neighbors-self-audit-test chapter-topic-cite-audit chapter-topic-cite-audit-test article-topic-cite-audit article-topic-cite-audit-test article-renumber-check article-renumber-check-test purpose-echo-audit purpose-echo-audit-test cite-title-echo-audit cite-title-echo-audit-test subarticle-framing-audit subarticle-framing-audit-test article-list-order-audit article-list-order-audit-test chart-section-number-audit chart-section-number-audit-test chart-orientation-audit chart-orientation-audit-test fossil-anchor-audit fossil-anchor-audit-test regression regression-serial regression-full regression-ch9-stack-ab reference-audit-evidence prose-continuity-audit-evidence readability-audit readability-audit-with-gloss readability-audit-evidence readability-top-candidates readability-top-candidates-evidence best-practices-check best-practices-check-evidence todo-close-check scoring-v1 alignment-audit ai-alignment-eval ai-alignment-eval-evidence ai-manifest-generate ai-manifest-validate ai-manifest-regenerate ai-corpus-sync ai-corpus-help id-resolver-test corpus-lookup-test copy-suffix-check copy-suffix-clean install-hooks audit-report audit-report-all audit-registry-check audit-report-test sync-local-test evidence-prune wrapper-cite-audit wrapper-cite-audit-test chapter-s1-purpose-audit chapter-s1-purpose-audit-test omac-list-audit omac-list-audit-test plain-terms-first-audit plain-terms-first-audit-test definition-member-list-audit definition-member-list-audit-test chapter-cite-name-audit chapter-cite-name-audit-test cite-title-in-link-audit cite-title-in-link-audit-test
+.PHONY: preflight archive-logs ch3-worked-examples ch3-worked-examples-check ch3-worked-examples-test sync-local install-sync-agent sync-agent-status uninstall-sync-agent agent-worktree translation-worktree audit-scope-check audit-scope-check-test audit-scope-probe conflict-marker-audit conflict-marker-audit-test root-layout-audit root-layout-audit-test front-door-audit front-door-audit-test front-door-freshness edition-bump edition-bump-test file-size-audit file-size-audit-test section-crossref-format-test crossref-matrix-format-test json-rows-test family-map-indexes family-map-audit family-map-audit-test adopted-implementation-cite-audit adopted-implementation-cite-audit-test adopted-implementation-anatomy-audit adopted-implementation-anatomy-audit-test owner-line-audit owner-line-audit-test adopted-implementation-filename-audit adopted-implementation-filename-audit-test file-top-placement-audit-adopted-implementation obligation-snapshot obligation-diff reference-audit reference-audit-test readability-audit-test obligation-diff-test anchor-heading-drift-audit anchor-heading-drift-backlog anchor-heading-drift-audit-test time-reference-audit time-reference-backlog time-reference-audit-test time-window-lockstep-audit time-window-lockstep-fix time-window-lockstep-audit-test primitive-retirement-audit primitive-retirement-audit-test section-abbreviation-descriptor-audit section-abbreviation-descriptor-audit-test scenario-catalog-check scenario-catalog-check-test scenario-audit scenario-audit-test prose-continuity-audit prose-continuity-audit-test corpus-markdown-audit corpus-markdown-audit-test local-markdown-fragment-audit local-markdown-fragment-audit-test external-link-audit external-link-audit-report external-link-audit-test footer-audit footer-audit-test impl-link-report examples-link-audit examples-link-audit-test implementation-widget-audit implementation-widget-audit-test implementation-prose-audit implementation-prose-audit-test nav-widget-spacer-audit nav-widget-spacer-audit-test trace-dac-widget-order-audit trace-dac-widget-order-audit-test widget-top-placement-audit widget-top-placement-audit-test file-top-placement-audit file-top-placement-audit-test trace-routing-prose-audit trace-routing-prose-audit-test in-paragraph-link-audit in-paragraph-link-audit-test in-paragraph-link-audit-report ch5-definitions-gravity-audit ch5-definitions-gravity-audit-test ch5-o-scope-audit ch5-o-scope-audit-test ch5-depends-on-audit ch5-depends-on-audit-test ch5-measurement-stub-audit ch5-measurement-stub-audit-test ch5-trace-crosslink-audit ch5-trace-crosslink-audit-test ch5-entry-format-audit ch5-entry-format-audit-test ch5-omac-format-audit ch5-omac-format-audit-test ch0-nested-list-candidates ch1-nested-list-candidates ch2-nested-list-candidates ch3-nested-list-candidates ch4-nested-list-candidates ch5-nested-list-candidates ch5-nested-list-candidates-test ch6-nested-list-candidates ch7-nested-list-candidates ch8-nested-list-candidates ch9-nested-list-candidates ch10-nested-list-candidates ch11-nested-list-candidates ch12-nested-list-candidates ch13-nested-list-candidates ch14-nested-list-candidates ch15-nested-list-candidates ch16-nested-list-candidates ch17-nested-list-candidates ch18-nested-list-candidates ch19-nested-list-candidates ch20-nested-list-candidates nested-list-candidates ch5-alphabetical-directory-audit ch5-alphabetical-directory-audit-test ch5-single-definition-audit ch5-single-definition-audit-test ch5-dac-widget-audit ch5-dac-widget-audit-test ch5-cross-file-link-audit ch5-cross-file-link-audit-test ch5-cluster-order-audit ch5-cluster-order-audit-test ch5-constitutional-cluster-audit-test ch1-dac-order-audit ch1-dac-order-audit-test ch10-trace-audit ch10-trace-audit-test subarticle-gloss-audit subarticle-gloss-audit-test lexical-vocabulary-audit lexical-vocabulary-audit-test lexical-vocabulary-audit-evidence easy-entry-jargon-audit easy-entry-jargon-audit-test ci-cjs-relocation-audit ci-cjs-relocation-audit-test ci-cjs-relocation-audit-evidence router-bidirectional-audit router-bidirectional-audit-test router-bidirectional-sync plain-language-audit plain-language-audit-test plain-language-audit-evidence cjs-operational-cluster-audit cjs-operational-cluster-audit-test cjs3-cluster-term-order-audit cjs3-cluster-term-order-audit-test ch1-cjs3-alignment-audit ch1-cjs3-alignment-audit-test ch1-ch6-alignment-audit ch1-ch6-alignment-audit-test ch1-ch5-alignment-audit ch1-ch5-alignment-audit-test measurement-anchor-audit measurement-anchor-audit-test ch5-measurement-tier-audit ch5-measurement-tier-audit-test ch5-measurement-coverage-audit ch5-measurement-coverage-audit-test measurement-rollout-status disclaimer-inventory disclaimer-inventory-test owner-discipline-audit owner-discipline-audit-test ch4-ch9-pointer-audit ch4-ch9-pointer-audit-test definition-appropriateness-audit definition-appropriateness-audit-test definition-appropriateness-audit-evidence architecture-inventory architecture-index plain-terms-edition plain-terms-edition-check plain-terms-edition-test reader-accessibility reader-accessibility-check reader-accessibility-test boundary-chunks boundary-chunks-check boundary-chunks-test parallel-norm-check-test print-pack print-pack-check print-pack-test pages-corpus-index pages-corpus-index-check pages-corpus-index-test pages-site pages-site-check pages-site-test pages-deploy-gate doc-architecture-section-audit doc-architecture-section-audit-test support-doc-pointer-audit support-doc-pointer-audit-test steward-door-lockstep-audit steward-door-lockstep-audit-test materially-binding-act-record-validate materially-binding-act-record-validate-test cs4-inspectable-action-log-validate cs4-inspectable-action-log-validate-test sentience-status-adjudication-record-validate sentience-status-adjudication-record-validate-test section-label-anchor-audit section-label-anchor-audit-test section-cite-name-audit section-cite-name-audit-test subcore-cite-label-audit subcore-cite-label-audit-test corpus-ref-name-audit corpus-ref-name-audit-test violation-finding-audit violation-finding-audit-test body-qualified-audit body-qualified-audit-test ground-qualified-audit ground-qualified-audit-test record-qualified-audit record-qualified-audit-test record-kind-audit record-kind-audit-test reference-density-audit reference-density-audit-test structure-density-audit structure-density-audit-test spelling-us-audit spelling-us-audit-test scope-qualified-audit scope-qualified-audit-test scope-qualified-audit scope-qualified-audit-test criterion-named-audit criterion-named-audit-test push-named-audit push-named-audit-test ch10-duplication-audit ch10-duplication-audit-test part-cite-chapter-audit part-cite-chapter-audit-test article-cite-gloss-audit article-cite-gloss-audit-test system-class-term-audit system-class-term-audit-test heading-echo-topic-audit heading-echo-topic-audit-test heading-runin-echo-audit heading-runin-echo-audit-test list-label-echo-audit list-label-echo-audit-test article-neighbors-self-audit article-neighbors-self-audit-test chapter-topic-cite-audit chapter-topic-cite-audit-test article-topic-cite-audit article-topic-cite-audit-test article-renumber-check article-renumber-check-test purpose-echo-audit purpose-echo-audit-test cite-title-echo-audit cite-title-echo-audit-test subarticle-framing-audit subarticle-framing-audit-test article-list-order-audit article-list-order-audit-test chart-section-number-audit chart-section-number-audit-test chart-orientation-audit chart-orientation-audit-test fossil-anchor-audit fossil-anchor-audit-test regression regression-serial regression-full regression-ch9-stack-ab reference-audit-evidence prose-continuity-audit-evidence readability-audit readability-audit-with-gloss readability-audit-evidence readability-top-candidates readability-top-candidates-evidence best-practices-check best-practices-check-test best-practices-check-evidence todo-close-check scoring-v1 alignment-audit alignment-audit-test ai-alignment-eval ai-alignment-eval-evidence ai-manifest-generate ai-manifest-validate ai-manifest-validate-test ai-manifest-regenerate ai-corpus-sync ai-corpus-help id-resolver-test corpus-lookup-test copy-suffix-check copy-suffix-check-test copy-suffix-clean install-hooks audit-report audit-report-all audit-registry-check audit-report-test sync-local-test evidence-prune wrapper-cite-audit wrapper-cite-audit-test chapter-s1-purpose-audit chapter-s1-purpose-audit-test omac-list-audit omac-list-audit-test plain-terms-first-audit plain-terms-first-audit-test definition-member-list-audit definition-member-list-audit-test chapter-cite-name-audit chapter-cite-name-audit-test cite-title-in-link-audit cite-title-in-link-audit-test custodian-signoff-audit-test
 
 conflict-marker-audit:
 	$(PYTHON) tools/conflict_marker_audit.py --root .
@@ -96,6 +96,9 @@ translation-worktree:
 copy-suffix-check:
 	$(PYTHON) tools/copy_suffix_clean.py --root .
 
+copy-suffix-check-test:
+	$(PYTHON) tools/test_copy_suffix_clean.py
+
 copy-suffix-clean:
 	$(PYTHON) tools/copy_suffix_clean.py --root . --write
 
@@ -144,11 +147,20 @@ time-window-lockstep-audit-test:
 measurement-anchor-audit:
 	$(PYTHON) tools/measurement_anchor_audit.py --root .
 
+measurement-anchor-audit-test:
+	$(PYTHON) tools/test_measurement_anchor_audit.py
+
 ch5-measurement-tier-audit:
 	$(PYTHON) tools/ch5_measurement_tier_audit.py --root . --enforce-approved
 
+ch5-measurement-tier-audit-test:
+	$(PYTHON) tools/test_ch5_measurement_tier_audit.py
+
 ch5-measurement-coverage-audit:
 	$(PYTHON) tools/ch5_measurement_coverage_audit.py --root .
+
+ch5-measurement-coverage-audit-test:
+	$(PYTHON) tools/test_ch5_measurement_coverage_audit.py
 
 measurement-rollout-status:
 	$(PYTHON) tools/generate_measurement_rollout_status.py --root .
@@ -156,20 +168,38 @@ measurement-rollout-status:
 disclaimer-inventory:
 	$(PYTHON) tools/disclaimer_inventory_audit.py --root .
 
+disclaimer-inventory-test:
+	$(PYTHON) tools/test_disclaimer_inventory_audit.py
+
 primitive-retirement-audit:
 	$(PYTHON) tools/primitive_retirement_audit.py --root .
+
+primitive-retirement-audit-test:
+	$(PYTHON) tools/test_primitive_retirement_audit.py
 
 section-abbreviation-descriptor-audit:
 	$(PYTHON) tools/section_abbreviation_descriptor_audit.py --root .
 
+section-abbreviation-descriptor-audit-test:
+	$(PYTHON) tools/test_section_abbreviation_descriptor_audit.py
+
 scenario-catalog-check:
 	$(PYTHON) tools/emit_regression_scenarios.py --check
+
+scenario-catalog-check-test:
+	$(PYTHON) tools/test_emit_regression_scenarios.py
 
 scenario-audit:
 	$(PYTHON) tools/scenario_audit.py --root .
 
+scenario-audit-test:
+	$(PYTHON) tools/test_scenario_audit.py
+
 prose-continuity-audit:
 	$(PYTHON) tools/prose_continuity_audit.py --root .
+
+prose-continuity-audit-test:
+	$(PYTHON) tools/test_prose_continuity_audit.py
 
 corpus-markdown-audit:
 	$(PYTHON) tools/corpus_markdown_audit.py --root .
@@ -193,6 +223,9 @@ ch3-worked-examples:
 ch3-worked-examples-check:
 	$(PYTHON) tools/ch3_worked_examples.py --root . --check
 
+ch3-worked-examples-test:
+	$(PYTHON) tools/test_ch3_worked_examples.py
+
 local-markdown-fragment-audit:
 	$(PYTHON) tools/local_markdown_fragment_audit.py --root .
 
@@ -210,6 +243,9 @@ external-link-audit-test:
 
 footer-audit:
 	$(PYTHON) tools/footer_audit.py --root .
+
+footer-audit-test:
+	$(PYTHON) tools/test_footer_audit.py
 
 examples-link-audit:
 	$(PYTHON) tools/examples_link_audit.py --root .
@@ -242,6 +278,9 @@ nav-widget-spacer-audit-test:
 trace-dac-widget-order-audit:
 	$(PYTHON) tools/trace_dac_widget_order_audit.py --root .
 
+trace-dac-widget-order-audit-test:
+	$(PYTHON) tools/test_trace_dac_widget_order_audit.py
+
 widget-top-placement-audit:
 	$(PYTHON) tools/widget_top_placement_audit.py --root .
 
@@ -252,11 +291,20 @@ widget-top-placement-audit-test:
 file-top-placement-audit:
 	$(PYTHON) tools/file_top_placement_audit.py --root .
 
+file-top-placement-audit-test:
+	$(PYTHON) tools/test_file_top_placement_audit.py
+
 trace-routing-prose-audit:
 	$(PYTHON) tools/trace_routing_prose_audit.py --root .
 
+trace-routing-prose-audit-test:
+	$(PYTHON) tools/test_trace_routing_prose_audit.py
+
 in-paragraph-link-audit:
 	$(PYTHON) tools/in_paragraph_link_audit.py --root .
+
+in-paragraph-link-audit-test:
+	$(PYTHON) tools/test_in_paragraph_link_audit.py
 
 in-paragraph-link-audit-report:
 	$(PYTHON) tools/in_paragraph_link_audit.py --root . --report
@@ -264,23 +312,44 @@ in-paragraph-link-audit-report:
 ch5-definitions-gravity-audit:
 	$(PYTHON) tools/ch5_definitions_gravity_audit.py --root .
 
+ch5-definitions-gravity-audit-test:
+	$(PYTHON) tools/test_ch5_definitions_gravity_audit.py
+
 ch5-o-scope-audit:
 	$(PYTHON) tools/ch5_o_scope_audit.py --root .
+
+ch5-o-scope-audit-test:
+	$(PYTHON) tools/test_ch5_o_scope_audit.py
 
 ch5-depends-on-audit:
 	$(PYTHON) tools/ch5_depends_on_audit.py --root .
 
+ch5-depends-on-audit-test:
+	$(PYTHON) tools/test_ch5_depends_on_audit.py
+
 ch5-measurement-stub-audit:
 	$(PYTHON) tools/ch5_measurement_stub_audit.py --root .
+
+ch5-measurement-stub-audit-test:
+	$(PYTHON) tools/test_ch5_measurement_stub_audit.py
 
 ch5-trace-crosslink-audit:
 	$(PYTHON) tools/ch5_trace_crosslink_audit.py --root .
 
+ch5-trace-crosslink-audit-test:
+	$(PYTHON) tools/test_ch5_trace_crosslink_audit.py
+
 ch5-entry-format-audit:
 	$(PYTHON) tools/ch5_entry_format_audit.py --root .
 
+ch5-entry-format-audit-test:
+	$(PYTHON) tools/test_ch5_entry_format_audit.py
+
 ch5-omac-format-audit:
 	$(PYTHON) tools/ch5_omac_format_audit.py --root .
+
+ch5-omac-format-audit-test:
+	$(PYTHON) tools/test_ch5_omac_format_audit.py
 
 ch0-nested-list-candidates:
 	$(PYTHON) tools/ch5_nested_list_candidate_audit.py --root . --chapter 0
@@ -354,31 +423,58 @@ nested-list-candidates:
 ch5-alphabetical-directory-audit:
 	$(PYTHON) tools/ch5_alphabetical_directory_audit.py --root .
 
+ch5-alphabetical-directory-audit-test:
+	$(PYTHON) tools/test_ch5_alphabetical_directory_audit.py
+
 ch5-single-definition-audit:
 	$(PYTHON) tools/ch5_single_definition_audit.py --root .
+
+ch5-single-definition-audit-test:
+	$(PYTHON) tools/test_ch5_single_definition_audit.py
 
 ch5-dac-widget-audit:
 	$(PYTHON) tools/ch5_dac_widget_audit.py --root .
 
+ch5-dac-widget-audit-test:
+	$(PYTHON) tools/test_ch5_dac_widget_audit.py
+
 ch5-cross-file-link-audit:
 	$(PYTHON) tools/ch5_cross_file_link_audit.py --root .
+
+ch5-cross-file-link-audit-test:
+	$(PYTHON) tools/test_ch5_cross_file_link_audit.py
 
 ch5-cluster-order-audit:
 	$(PYTHON) tools/ch5_cluster_order_audit.py --root .
 
+ch5-cluster-order-audit-test:
+	$(PYTHON) tools/test_ch5_cluster_order_audit.py
+
 ch5-constitutional-cluster-audit:
 	$(PYTHON) tools/ch5_constitutional_cluster_audit.py --root .
 
+ch5-constitutional-cluster-audit-test:
+	$(PYTHON) tools/test_ch5_constitutional_cluster_audit.py
+
 ch1-dac-order-audit:
 	$(PYTHON) tools/ch1_dac_order_audit.py --root .
+
+ch1-dac-order-audit-test:
+	$(PYTHON) tools/test_ch1_dac_order_audit.py
 
 alignment-audit:
 	$(PYTHON) tools/alignment_audit.py --repo-root .
 	@$(PYTHON) tools/prune_audit_evidence.py --root . --quiet
 
+alignment-audit-test:
+	$(PYTHON) tools/test_alignment_audit.py
+
 ch1-ch5-alignment-audit:
 	$(PYTHON) tools/ch1_ch5_alignment_audit.py --repo-root .
 	@$(PYTHON) tools/prune_audit_evidence.py --root . --quiet
+
+ch1-ch5-alignment-audit-test:
+	$(PYTHON) tools/test_ch1_ch5_alignment_audit.py
 
 ch1-principle-definition-map: ch1-ch5-alignment-audit
 	$(PYTHON) tools/generate_ch1_principle_definition_map.py --root .
@@ -386,11 +482,20 @@ ch1-principle-definition-map: ch1-ch5-alignment-audit
 ch10-trace-audit:
 	$(PYTHON) tools/ch10_trace_audit.py --root .
 
+ch10-trace-audit-test:
+	$(PYTHON) tools/test_ch10_trace_audit.py
+
 subarticle-gloss-audit:
 	$(PYTHON) tools/subarticle_gloss_audit.py --root .
 
+subarticle-gloss-audit-test:
+	$(PYTHON) tools/test_subarticle_gloss_audit.py
+
 lexical-vocabulary-audit:
 	$(PYTHON) tools/lexical_vocabulary_audit.py --root .
+
+lexical-vocabulary-audit-test:
+	$(PYTHON) tools/test_lexical_vocabulary_audit.py
 
 easy-entry-jargon-audit:
 	$(PYTHON) tools/easy_entry_jargon_audit.py --root .
@@ -402,17 +507,29 @@ ci-cjs-relocation-audit:
 	$(PYTHON) tools/ci_cjs_relocation_audit.py --root .
 	@$(PYTHON) tools/prune_audit_evidence.py --root . --quiet
 
+ci-cjs-relocation-audit-test:
+	$(PYTHON) tools/test_ci_cjs_relocation_audit.py
+
 family-map-indexes:
 	$(PYTHON) tools/generate_family_map_indexes.py --root . --write
 
 family-map-audit:
 	$(PYTHON) tools/generate_family_map_indexes.py --root . --check
 
+family-map-audit-test:
+	$(PYTHON) tools/test_generate_family_map_indexes.py
+
 adopted-implementation-cite-audit:
 	$(PYTHON) tools/adopted_implementation_cite_audit.py --root .
 
+adopted-implementation-cite-audit-test:
+	$(PYTHON) tools/test_adopted_implementation_cite_audit.py
+
 adopted-implementation-anatomy-audit:
 	$(PYTHON) tools/adopted_implementation_anatomy_audit.py --root .
+
+adopted-implementation-anatomy-audit-test:
+	$(PYTHON) tools/test_adopted_implementation_anatomy_audit.py
 
 owner-line-audit:
 	$(PYTHON) tools/owner_line_audit.py --root .
@@ -446,19 +563,34 @@ file-top-placement-audit-adopted-implementation:
 cjs-operational-cluster-audit:
 	$(PYTHON) tools/cjs_operational_cluster_audit.py --root .
 
+cjs-operational-cluster-audit-test:
+	$(PYTHON) tools/test_cjs_operational_cluster_audit.py
+
 cjs3-cluster-term-order-audit:
 	$(PYTHON) tools/cjs3_cluster_term_order_audit.py --root .
+
+cjs3-cluster-term-order-audit-test:
+	$(PYTHON) tools/test_cjs3_cluster_term_order_audit.py
 
 ch1-cjs3-alignment-audit:
 	$(PYTHON) tools/ch1_cjs3_alignment_audit.py --repo-root .
 	@$(PYTHON) tools/prune_audit_evidence.py --root . --quiet
 
+ch1-cjs3-alignment-audit-test:
+	$(PYTHON) tools/test_ch1_cjs3_alignment_audit.py
+
 ch1-ch6-alignment-audit:
 	$(PYTHON) tools/ch1_ch6_alignment_audit.py --repo-root .
 	@$(PYTHON) tools/prune_audit_evidence.py --root . --quiet
 
+ch1-ch6-alignment-audit-test:
+	$(PYTHON) tools/test_ch1_ch6_alignment_audit.py
+
 router-bidirectional-audit:
 	$(PYTHON) tools/router_bidirectional_audit.py --root .
+
+router-bidirectional-audit-test:
+	$(PYTHON) tools/test_router_bidirectional_audit.py
 
 router-bidirectional-sync:
 	$(PYTHON) tools/router_bidirectional_sync.py --root . --write
@@ -466,15 +598,27 @@ router-bidirectional-sync:
 plain-language-audit:
 	$(PYTHON) tools/plain_language_audit.py --root .
 
+plain-language-audit-test:
+	$(PYTHON) tools/test_plain_language_audit.py
+
 owner-discipline-audit:
 	$(PYTHON) tools/owner_discipline_audit.py --root .
+
+owner-discipline-audit-test:
+	$(PYTHON) tools/test_owner_discipline_audit.py
 
 ch4-ch9-pointer-audit:
 	$(PYTHON) tools/ch4_ch9_pointer_audit.py --root .
 
+ch4-ch9-pointer-audit-test:
+	$(PYTHON) tools/test_ch4_ch9_pointer_audit.py
+
 definition-appropriateness-audit:
 	$(PYTHON) tools/definition_appropriateness_audit.py --repo-root .
 	@$(PYTHON) tools/prune_audit_evidence.py --root . --quiet
+
+definition-appropriateness-audit-test:
+	$(PYTHON) tools/test_definition_appropriateness_audit.py
 
 definition-appropriateness-audit-evidence:
 	$(PYTHON) tools/definition_appropriateness_audit.py --repo-root . --output-dir evidence/$(shell date +%F)
@@ -499,11 +643,17 @@ plain-terms-edition:
 plain-terms-edition-check:
 	$(PYTHON) tools/generate_plain_terms_edition.py --root . --check
 
+plain-terms-edition-test:
+	$(PYTHON) tools/test_generate_plain_terms_edition.py
+
 reader-accessibility:
 	$(PYTHON) tools/generate_reader_accessibility.py --root . --write
 
 reader-accessibility-check:
 	$(PYTHON) tools/generate_reader_accessibility.py --root . --check
+
+reader-accessibility-test:
+	$(PYTHON) tools/test_generate_reader_accessibility.py
 
 boundary-chunks:
 	$(PYTHON) tools/generate_boundary_chunks.py --root . --write
@@ -511,17 +661,26 @@ boundary-chunks:
 boundary-chunks-check:
 	$(PYTHON) tools/generate_boundary_chunks.py --root . --check
 
+boundary-chunks-test:
+	$(PYTHON) tools/test_generate_boundary_chunks.py
+
 print-pack:
 	$(PYTHON) tools/generate_print_pack.py --root . --write
 
 print-pack-check:
 	$(PYTHON) tools/generate_print_pack.py --root . --check
 
+print-pack-test:
+	$(PYTHON) tools/test_generate_print_pack.py
+
 pages-corpus-index:
 	$(PYTHON) tools/generate_pages_corpus_index.py --root . --write
 
 pages-corpus-index-check:
 	$(PYTHON) tools/generate_pages_corpus_index.py --root . --check
+
+pages-corpus-index-test:
+	$(PYTHON) tools/test_generate_pages_corpus_index.py
 
 pages-site:
 	$(PYTHON) tools/generate_pages_site.py --root . --write
@@ -559,8 +718,14 @@ parallel-norm-check-test:
 doc-architecture-section-audit:
 	$(PYTHON) tools/architecture/doc_architecture_section_audit.py --root .
 
+doc-architecture-section-audit-test:
+	$(PYTHON) tools/test_doc_architecture_section_audit.py
+
 support-doc-pointer-audit:
 	$(PYTHON) tools/support_doc_pointer_audit.py --root .
+
+support-doc-pointer-audit-test:
+	$(PYTHON) tools/test_support_doc_pointer_audit.py
 
 steward-door-lockstep-audit:
 	$(PYTHON) tools/steward_door_lockstep_audit.py --root .
@@ -686,6 +851,9 @@ pending-tests-audit-test:
 # CUSTODIAN-SIGNOFF-01: advisory sign-off progress across core, subcore, corpus, and support documents.
 custodian-signoff-audit:
 	$(PYTHON) tools/custodian_signoff_audit.py --root .
+
+custodian-signoff-audit-test:
+	$(PYTHON) tools/test_custodian_signoff_audit.py
 
 support-docs-inventory:
 	$(PYTHON) tools/custodian_signoff_audit.py --root . --write-inventory
@@ -1040,6 +1208,65 @@ REGRESSION_TARGETS = \
 	cite-title-echo-audit-test \
 	article-list-order-audit \
 	article-list-order-audit-test \
+	trace-routing-prose-audit-test \
+	support-doc-pointer-audit-test \
+	custodian-signoff-audit-test \
+	subarticle-gloss-audit-test \
+	file-top-placement-audit-test \
+	in-paragraph-link-audit-test \
+	router-bidirectional-audit-test \
+	adopted-implementation-anatomy-audit-test \
+	adopted-implementation-cite-audit-test \
+	trace-dac-widget-order-audit-test \
+	section-abbreviation-descriptor-audit-test \
+	ch5-entry-format-audit-test \
+	ch5-omac-format-audit-test \
+	ch5-single-definition-audit-test \
+	ch5-depends-on-audit-test \
+	ch5-alphabetical-directory-audit-test \
+	ch5-cluster-order-audit-test \
+	ch5-o-scope-audit-test \
+	ch5-measurement-stub-audit-test \
+	ch5-cross-file-link-audit-test \
+	ch5-dac-widget-audit-test \
+	ch5-definitions-gravity-audit-test \
+	ch5-measurement-tier-audit-test \
+	ch5-constitutional-cluster-audit-test \
+	ch5-trace-crosslink-audit-test \
+	ch1-dac-order-audit-test \
+	ch10-trace-audit-test \
+	footer-audit-test \
+	primitive-retirement-audit-test \
+	cjs-operational-cluster-audit-test \
+	cjs3-cluster-term-order-audit-test \
+	prose-continuity-audit-test \
+	lexical-vocabulary-audit-test \
+	scenario-audit-test \
+	ch1-cjs3-alignment-audit-test \
+	ch1-ch5-alignment-audit-test \
+	ch1-ch6-alignment-audit-test \
+	measurement-anchor-audit-test \
+	ch5-measurement-coverage-audit-test \
+	disclaimer-inventory-test \
+	owner-discipline-audit-test \
+	ch4-ch9-pointer-audit-test \
+	doc-architecture-section-audit-test \
+	ci-cjs-relocation-audit-test \
+	plain-language-audit-test \
+	definition-appropriateness-audit-test \
+	alignment-audit-test \
+	audit-scope-check-test \
+	copy-suffix-check-test \
+	best-practices-check-test \
+	scenario-catalog-check-test \
+	family-map-audit-test \
+	plain-terms-edition-test \
+	reader-accessibility-test \
+	boundary-chunks-test \
+	print-pack-test \
+	pages-corpus-index-test \
+	ch3-worked-examples-test \
+	ai-manifest-validate-test \
 	fossil-anchor-audit \
 	fossil-anchor-audit-test \
 	reference-audit-test \
@@ -1161,6 +1388,9 @@ audit-registry-check:
 audit-scope-check:
 	$(PYTHON) tools/audit_scope_probe.py --static
 
+audit-scope-check-test:
+	$(PYTHON) tools/test_audit_scope_probe.py
+
 audit-scope-probe:
 	$(PYTHON) tools/audit_scope_probe.py --jobs 6
 
@@ -1216,6 +1446,9 @@ plain-language-audit-evidence:
 
 best-practices-check:
 	$(PYTHON) tools/best_practices_check.py --root .
+
+best-practices-check-test:
+	$(PYTHON) tools/test_best_practices_check.py
 
 best-practices-check-evidence:
 	$(PYTHON) tools/best_practices_check.py --root . --write-evidence
@@ -1298,6 +1531,9 @@ translation-preannouncement-check:
 ai-manifest-validate:
 	@echo "Validating AI corpus manifest freshness..."
 	$(PYTHON) tools/validate_ai_manifests.py --root . --check-freshness
+
+ai-manifest-validate-test:
+	$(PYTHON) tools/test_validate_ai_manifests.py
 
 ai-manifest-regenerate: ai-manifest-generate
 	@echo "Regenerating all AI corpus indexes from source..."

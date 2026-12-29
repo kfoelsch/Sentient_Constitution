@@ -122,7 +122,7 @@ Matters are divided between tiers by these rules:
 <a id="5-how-assemblies-decide"></a>
 ### 5. How Assemblies Decide
 
-*In plain terms: assemblies meet in public, vote in the open, and need bigger majorities for bigger things.*
+*In plain terms: assemblies meet in public, vote in the open, and need bigger majorities for bigger things. The executive breaks a tie.*
 
 Every assembly decides by these rules:
 
@@ -135,6 +135,7 @@ Every assembly decides by these rules:
   - ratification of a treaty or binding international agreement that touches rights, defense, or long-term binding commitments under section 11;
   - a change to the election method or the draw rules within the limits of this Constitution, which takes effect only for future terms; and
   - acting on a matter outside the tier's published list under section 4.
+- **Tied votes:** where a decision needs a majority of members and exactly half of all members vote for it and half against, the tier's executive casts the deciding vote under section 6.3.
 - **Legitimacy gate:** a high-impact act passes the gate of [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
 - **Shared agenda:** no officer, faction, or staff member controls the agenda alone. A published share of members can place a matter on it.
 - **Contact:** members are covered by [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 19-D §7 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#7-lot-drawn-from-an-elected-pool).
@@ -164,6 +165,18 @@ The following limits apply at every established tier.
 - **One more term:** the assembly may choose the same sentient for one further term, consecutive or not. No sentient serves in the executive of the same tier for more than two terms in all.
 - **No command of the defense forces:** the executive does not command the defense forces. They answer to the national assembly through the Defense Commissioner, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
 - **Separate seats:** the executive initiates and carries out acts; recording and challenge stay in separate seats under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
+
+<a id="63-tie-breaking-vote"></a>
+#### 6.3 Tie-Breaking Vote
+
+The executive casts one deciding vote when its assembly is tied under section 5.
+
+- **In public:** the vote and its reasons are recorded in the Act Record, like a member's vote.
+- **Only for a tie:** the executive has no other vote in the assembly. The deciding vote never counts toward a two-thirds majority.
+- **Where it may not vote:** the executive may not break a tie on any of these, and a tied measure fails:
+  - choosing or removing an executive;
+  - using or deploying the defense forces, or removing the Defense Commissioner; or
+  - confirming, renewing, or revoking an emergency declaration.
 
 <a id="7-community-referendums"></a>
 ### 7. Community Referendums

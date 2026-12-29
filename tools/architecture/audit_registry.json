@@ -883,6 +883,301 @@
       "run": "auto",
       "writes": false
     },
+    "trace-routing-prose-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "support-doc-pointer-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "custodian-signoff-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "subarticle-gloss-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "file-top-placement-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "in-paragraph-link-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "router-bidirectional-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "adopted-implementation-anatomy-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "adopted-implementation-cite-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "trace-dac-widget-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "section-abbreviation-descriptor-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-entry-format-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-omac-format-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-single-definition-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-depends-on-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-alphabetical-directory-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-cluster-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-o-scope-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-measurement-stub-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-cross-file-link-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-dac-widget-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-definitions-gravity-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-measurement-tier-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-constitutional-cluster-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-trace-crosslink-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch1-dac-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch10-trace-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "footer-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "primitive-retirement-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "cjs-operational-cluster-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "cjs3-cluster-term-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "prose-continuity-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "lexical-vocabulary-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "scenario-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch1-cjs3-alignment-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch1-ch5-alignment-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch1-ch6-alignment-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "measurement-anchor-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-measurement-coverage-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "disclaimer-inventory-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "owner-discipline-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch4-ch9-pointer-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "doc-architecture-section-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ci-cjs-relocation-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "plain-language-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "definition-appropriateness-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "alignment-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "audit-scope-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "copy-suffix-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "best-practices-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "scenario-catalog-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "family-map-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "plain-terms-edition-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "reader-accessibility-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "boundary-chunks-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "print-pack-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "pages-corpus-index-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch3-worked-examples-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ai-manifest-validate-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",

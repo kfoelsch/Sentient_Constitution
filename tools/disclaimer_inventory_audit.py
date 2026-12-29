@@ -185,7 +185,7 @@ def collect_oec_blocks(lines: list[str]) -> list[tuple[int, str, str, str]]:
 def match_themes(text: str, themes: list[Theme]) -> list[tuple[Theme, str]]:
     found: list[tuple[Theme, str]] = []
     for theme in themes:
-        for pat, compiled in zip(theme.patterns, theme.compiled, strict=True):
+        for pat, compiled in zip(theme.patterns, theme.compiled):
             if compiled.search(text):
                 found.append((theme, pat))
                 break

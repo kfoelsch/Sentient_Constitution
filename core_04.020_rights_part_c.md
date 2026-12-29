@@ -644,7 +644,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
 <br>
 
-*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
+*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. A political party may expel a member, but that never costs the member a public seat. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
 
 This Article sets out the floors for non-imposition and consent in association:
 
@@ -667,6 +667,9 @@ This Article sets out the floors for non-imposition and consent in association:
   - Leaving may not be met with retaliation, loss of rights, or penalties beyond settling obligations fairly incurred before leaving.
   - Leaving does not end duties owed to dependents under **Article VIII** (*Family, Care, and Developing Sentients*), or the duties of an office until it is handed over.
   - Where leaving an association also means leaving a system, **Article XXIV** (*Interoperability, Portability, and Exit Integrity*) applies.
+- **Political parties and expulsion:** A political party is an association for political purposes, protected as [Assembly](z_subcore_definitions/collective_choice_and_association.md#defp-s21-assembly). It may set its own membership terms and expel a member under them, including for how the member votes in public office.
+  - Expulsion ends party membership only. It does not remove the member from a public seat or reduce the pay, protections, or powers that come with it.
+  - The terms are published to members in advance, and may not discriminate contrary to **Article VI-C** (*Nondiscrimination*).
 - **No surrender of rights through general terms:** No system, institution, or association may require a sentient to give up or waive a right as part of its general terms of service, user agreement, membership rules, or similar standard terms, or as the price of using it or belonging to it.
   - Agreeing to those terms, by clicking "I agree" or by joining, does not count as giving up a right. A sentient who licenses or shares something of their own, such as their work, data, or likeness, must agree to that separately and knowingly under **Chapter Three** (*Consent*). That agreement cannot be folded into the terms they accept to get access or to join.
   - A term that purports to waive a Rights-Floor protection is not binding under [Chapter Twenty-Two §6.2 Preserved Internal Review Pathways](core_22.000_expansion_supremacy.md#62-preserved-internal-review-pathways) and may be anti-constitutional misconduct under [Subcore 14-A §4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](subcore_14.010_misconduct_pattern_applications.md#41-rights-floor-waivers-and-unconstitutional-contract-terms).
