@@ -39,6 +39,10 @@
   ],
   "fixed_periods": [
     {
+      "name": "special inquiry period",
+      "owner": "Subcore 19-D §3.3.4"
+    },
+    {
       "name": "handover payment window",
       "owner": "Subcore 19-G §7"
     },

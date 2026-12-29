@@ -124,10 +124,20 @@ A public institution may use a civic lottery to hear from affected sentients or 
 
 An assembly, public office, or other institution responsible for a public decision may convene a panel to examine a proposal, hear objections, or review how a decision was carried out.
 
-- Before the draw, publish the question, who convened the panel, who will act on its report, and how affected sentients can submit evidence and objections.
+- Before the draw, publish the question, who convened the panel, who will act on its report, and where affected sentients can [submit comments, objections, and evidence](#3311-comments-objections-and-evidence).
 - Publish who is eligible, how the pool represents the affected communities, and how many seats are drawn. Preserve each materially affected class's right to representation under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
 - Apply [§4 Published Integrity Rules](#4-published-integrity-rules) and [§5 Operational Safeguards](#5-operational-safeguards). Give members independent briefings that present the evidence for competing positions and disclose conflicts of interest.
 - Fill public seats under [§8 Public Draws](#8-public-draws). Neither the institution under review nor an interested party may pick the reviewers or control what evidence reaches them.
+
+<a id="3311-comments-objections-and-evidence"></a>
+
+###### 3.3.1.1 Comments, Objections, and Evidence
+
+Panels and special inquiries under this section use the review submissions log and the procedures for sending, logging, and fairly handling submissions in [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review).
+
+- **Where to submit:** Publish accessible ways to send comments, objections, and evidence to the record seat holder, the panel, the inspector or investigator, or any assigned forum. Anyone else receiving a submission must pass it to the record seat holder within the matching intake target.
+- **One log:** The record seat holder acknowledges each submission, routes it without screening, and records how the recipient addressed it. The log belongs to the panel or inquiry record. Where a forum hears the matter, link the log to the Forum Case Record so no one needs to file twice.
+- **Protection:** The competent independent forum decides requests for anonymity or confidentiality under the same procedure. Publish the log with the report, protecting identities, restricted evidence, and ongoing proceedings. The right to answer evidence before a binding decision still applies.
 
 <a id="332-advice-and-public-response"></a>
 
@@ -144,7 +154,7 @@ The panel publishes its recommendations, supporting evidence, reasons, and any d
 A drawn panel gives affected sentients a way to take part in constitutional decisions.
 
 - **Deliberation:** An assembly or panel drawn to consider a proposed amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#45-youth-seat-in-constitutional-deliberation) by a separate draw.
-- **Amendment:** The panel submits its report and dissent to the Forum Case Record during the comment window. The Constitutional Forum addresses them in its published reasons under [Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window). The hearing requirements and the forum's power to decide remain in force.
+- **Amendment:** The panel files its report, dissent, and submissions log on the Forum Case Record during the amendment comment window. The Constitutional Forum addresses them in its published reasons under [Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window). The hearing requirements and the forum's power to decide remain in force.
 - **Adoption:** A jurisdiction or polity may use a drawn panel for the published participation check under [Chapter Twenty-One §12.1 Deliberate Adoption](core_21.000_amendment_ratification.md#121-deliberate-adoption). Its adoption record must show who was represented, which objections were raised, and how the adopter answered them. A panel recommendation alone cannot establish adoption.
 
 <a id="334-special-inspectors-and-investigators"></a>
@@ -153,10 +163,27 @@ A drawn panel gives affected sentients a way to take part in constitutional deci
 
 An assembly or public office may commission a special inspection or investigation of a matter within its responsibilities without first creating a standing office or granting anyone binding authority. A panel under this section may do the same within its assigned question. [§8.1 Which Draws](#81-which-draws) distinguishes filling a public seat from assigning a single matter.
 
+The commission must state when the inquiry begins. The **special inquiry period** runs for one year from that date unless the commission sets a different fixed period. The inquiry and its power to compel testimony or records end when the work is complete or the period expires, whichever comes first.
+
 - **Selection:** State what the inquiry will cover and what qualifications it requires. Draw the inspector or investigator from qualified candidates screened for conflicts. Follow [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), including its mandatory backup routes.
 - **Fact-finding:** Inspectors may examine work, sites, and records they may lawfully access. Investigators may interview willing witnesses, gather and preserve evidence, and test competing accounts. Appointment alone authorizes no forced entry, search, seizure, or compelled testimony.
 - **Findings:** Report the evidence, disputed facts, and recommended action to the commissioning institution. It publishes the findings and its reasoned response subject to protections for witnesses, confidential records, and ongoing proceedings. The inspector or investigator may refer a matter directly to the competent office or forum.
 - **Separation:** The fact-finder may not decide charges, sanctions, liability, or a binding order on the same matter. [Subcore 6-A §8 Investigation Roles and Required Separations](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) applies. An appointment cannot displace an investigation or referral this Constitution requires.
+
+<a id="3341-compelling-testimony-and-records"></a>
+
+###### 3.3.4.1 Compelling Testimony and Records
+
+A special inspector or investigator may petition the competent independent forum for authority to compel testimony, the production of existing records, or both. The petition must identify the question under investigation and explain why the evidence sought is necessary.
+
+- **One order for the inquiry:** The forum may grant only the authority it finds necessary, proportionate, and narrowly drawn under [Article XVIII-D](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*). Its order specifies the subjects, classes of witnesses or record holders, kinds of records, and time periods covered within the commission.
+- **Use of the order:** The inspector or investigator may issue binding demands within those limits for the rest of the inquiry without returning to the forum for each witness, question, or record. The order cannot enlarge the commission.
+
+**Protections for recipients**
+
+- **Testimony:** Before any testimony is compelled, the forum must grant immunity to every witness covered by the order and publish that grant in the Forum Case Record. Neither the testimony nor anything found through it may be used against the witness. All protections of [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) apply.
+- **Records:** The order authorizes no forced entry, search, or seizure. It cannot substitute for a warrant required under [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
+- **Challenge:** Each demand must cite the order, explain how the evidence falls within its limits, and tell the recipient how to challenge the demand. The forum decides objections and may narrow or set aside a demand. Disputes over access to restricted information go first to the restricted information authority under [Subcore 6-A §8.2 Forum and Forum-Adjacent Roles](subcore_06.010_constitutional_lanes.md#82-forum-and-forum-adjacent-roles).
 
 <a id="335-binding-decisions-and-forum-review"></a>
 
