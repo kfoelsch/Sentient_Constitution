@@ -73,7 +73,7 @@ This family operationalizes the **Oversight** leg of the [Constitutional Tetrad]
     - **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
 - Constitutional basis:
   - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §14.2, §6, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.2, §6, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -280,7 +280,7 @@ Transparency, audit, and verification-integrity duties
     - Topic routing (mandatory read-with): **CJS-R19** (*integrity assurance and resilience operations*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
 - Constitutional basis:
   - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -417,7 +417,7 @@ Operational transparency and structured logging requirements
     - [CF-15.450](../z_corpus_forum/cf_15.450_forum_continuity.md#cf-15450-forum-continuity) (*Forum continuity*) through [CF-15.460](../z_corpus_forum/cf_15.460_emergency_adjudication.md#cf-15460-emergency-adjudication) (*Emergency adjudication*) — forum continuity, fallback operation, and emergency adjudication.
 - Constitutional basis:
   - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §14.2, §17.2, §17, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.2, §17.2, §17, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -635,7 +635,7 @@ Restriction scope and justification discipline
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
   - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §14.2, §5.1, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.2, §5.1, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -806,7 +806,7 @@ Structured review and incentive-integrity minimum
   - Constitutional frame: **Oversight** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Cross-leg note: integrative with **Accountability** where contest, correction, and assurance routing are implicated.
   - Continuity disambiguation: Distinguish constitutional **Continuity** aim from operational resilience or protocol continuity.
-  - Chapter Two basis: §14.1, §14.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.1, §14.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 

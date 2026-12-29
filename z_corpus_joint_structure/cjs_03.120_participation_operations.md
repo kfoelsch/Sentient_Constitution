@@ -56,7 +56,7 @@ This family operationalizes the **Participation** leg of the [Constitutional Tet
   - [Article XIV Stakeholder System Participation, Representation, and Due Process](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process).
 - Constitutional basis:
   - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.1, §6, §12.2, §17, §14, §16 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -308,7 +308,7 @@ Weighted participation
 - Read with: [Chapter Two §5.2 Plain-Language Accessibility](../core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty) (2.000 §5.2), [Article VI-D Accessibility](../core_04.010_rights_part_b.md#article-vi-d-accessibility), and [Article XX Comprehensibility and Complexity Stewardship](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship).
 - Read with: [**CS-4.315**](../z_corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md#cs-4315-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-- Chapter Two basis: §5.2, §12.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+- Chapter Two (*Values and Principles*) basis: §5.2, §12.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -534,7 +534,7 @@ Summary integrity
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
   - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §3, §14.2, §6, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -744,7 +744,7 @@ User agency and control
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
   - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.2, §17.2, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 

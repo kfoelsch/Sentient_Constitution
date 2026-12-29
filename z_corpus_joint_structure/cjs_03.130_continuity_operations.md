@@ -66,7 +66,7 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
-  - Chapter Two basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -285,7 +285,7 @@ Substitutability, exit constraints, and mitigation duties
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
-  - Chapter Two basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -667,7 +667,7 @@ Right-to-exit pathway integrity
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — lifecycle rules must not narrow the Continuity aim.
-  - Chapter Two basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -896,7 +896,7 @@ Transparency disclosures and stakeholder legibility
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Operational degradation discipline serves constitutional **Continuity**; not a substitute for it.
-  - Chapter Two basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -1129,7 +1129,7 @@ Signaling integrity and anti-silent-failure controls
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.
-  - Chapter Two basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
 
@@ -1263,7 +1263,7 @@ Rollback and containment capability
 - Constitutional basis:
   - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Adversarial resilience serves constitutional **Continuity** under material stake.
-  - Chapter Two basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>

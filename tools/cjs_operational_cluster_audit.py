@@ -203,7 +203,7 @@ def audit_compass_and_frames(root: Path) -> list[str]:
                 findings.append(
                     f"{rel}: {cluster_id} Trace block missing Constitutional frame metadata."
                 )
-            if "- Chapter Two basis:" not in trace_body:
+            if not re.search(r"- Chapter Two(?:\s+\(\*Values and Principles\*\))?\s+basis:", trace_body):
                 findings.append(
                     f"{rel}: {cluster_id} Trace block missing Chapter Two basis metadata."
                 )

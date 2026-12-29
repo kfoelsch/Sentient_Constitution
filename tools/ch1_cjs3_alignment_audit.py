@@ -208,7 +208,7 @@ class Ch1Cjs3AlignmentAuditor:
         for match in re.finditer(r"Chapter Two\s+§+\s*([0-9]+(?:\.[0-9]+)*)", text):
             refs.add(match.group(1))
         for line in text.splitlines():
-            if "Chapter Two basis:" in line:
+            if re.search(r"Chapter Two(?:\s+\(\*Values and Principles\*\))?\s+basis:", line):
                 refs.update(re.findall(r"§([0-9]+(?:\.[0-9]+)*)", line))
         if any(
             marker in text
@@ -229,7 +229,7 @@ class Ch1Cjs3AlignmentAuditor:
     def _basis_line_refs(text: str) -> Set[str]:
         refs: Set[str] = set()
         for line in text.splitlines():
-            if "Chapter Two basis:" in line:
+            if re.search(r"Chapter Two(?:\s+\(\*Values and Principles\*\))?\s+basis:", line):
                 refs.update(re.findall(r"§([0-9]+(?:\.[0-9]+)*)", line))
         return refs
 
@@ -300,7 +300,7 @@ class Ch1Cjs3AlignmentAuditor:
             missing_fields = []
             if "- Constitutional frame:" not in trace_body:
                 missing_fields.append("Constitutional frame")
-            if "- Chapter Two basis:" not in trace_body:
+            if not re.search(r"- Chapter Two(?:\s+\(\*Values and Principles\*\))?\s+basis:", trace_body):
                 missing_fields.append("Chapter Two basis")
             if missing_fields:
                 classifications.add("constitutional_frame_gap")
