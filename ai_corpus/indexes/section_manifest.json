@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T16:54:54+00:00",
+  "generated_at": "2026-12-29T17:09:50+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2007,34 +2007,34 @@
       ]
     },
     "subcore_09.010_institution_class_evaluation_items.md": {
-      "total_lines": 504,
+      "total_lines": 506,
       "sections": [
-        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":504,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
+        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":506,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":45,"anchor":null},
         {"header":"2. Why the Tests Are the Same for Every Adopter","level":3,"line_start":46,"line_end":78,"anchor":null},
         {"header":"3. Institution Class Factors","level":3,"line_start":79,"line_end":112,"anchor":"#3-institution-class-factors"},
-        {"header":"4. The Eight Evaluation Items","level":3,"line_start":113,"line_end":240,"anchor":"#4-the-eight-evaluation-items"},
-        {"header":"4.1 The Eight Core Items","level":4,"line_start":129,"line_end":224,"anchor":"#41-the-eight-core-items"},
+        {"header":"4. The Eight Evaluation Items","level":3,"line_start":113,"line_end":242,"anchor":"#4-the-eight-evaluation-items"},
+        {"header":"4.1 The Eight Core Items","level":4,"line_start":129,"line_end":226,"anchor":"#41-the-eight-core-items"},
         {"header":"4.1.1 Institutional Charter, Portfolio, Authority, and Rewards","level":5,"line_start":135,"line_end":159,"anchor":"#411-institutional-charter-portfolio-authority-and-rewards"},
         {"header":"4.1.2 Role Map and System Currency","level":5,"line_start":160,"line_end":173,"anchor":"#412-role-map-and-system-currency"},
         {"header":"4.1.3 Office-Holder Standing and Authenticity","level":5,"line_start":174,"line_end":202,"anchor":"#413-office-holder-standing-and-authenticity"},
-        {"header":"4.1.4 The Institution's Own Institutional Duties","level":5,"line_start":203,"line_end":224,"anchor":"#414-the-institutions-own-institutional-duties"},
-        {"header":"4.2 Systemic Risk and Data Handling","level":4,"line_start":225,"line_end":240,"anchor":"#42-systemic-risk-and-data-handling"},
-        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":241,"line_end":322,"anchor":"#5-rights-floor-and-domain-triggers"},
-        {"header":"5.1 Environment and Durable Products","level":4,"line_start":259,"line_end":271,"anchor":"#51-environment-and-durable-products"},
-        {"header":"5.2 Survival, Safety, and Education","level":4,"line_start":272,"line_end":292,"anchor":"#52-survival-safety-and-education"},
-        {"header":"5.3 Resources, Fairness, and Access","level":4,"line_start":293,"line_end":309,"anchor":"#53-resources-fairness-and-access"},
-        {"header":"5.4 Reliability","level":4,"line_start":310,"line_end":322,"anchor":"#54-reliability"},
-        {"header":"6. Classification as Steward","level":3,"line_start":323,"line_end":376,"anchor":"#6-classification-as-steward"},
-        {"header":"7. Stewardship Criticality Levels","level":3,"line_start":377,"line_end":404,"anchor":"#7-stewardship-criticality-levels"},
-        {"header":"8. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":405,"line_end":434,"anchor":"#8-small-businesses-routine-decisions-and-policy-once-rule"},
-        {"header":"9. Published Domain Map","level":3,"line_start":435,"line_end":504,"anchor":"#9-published-domain-map"},
-        {"header":"9.1 What the Map Is For","level":4,"line_start":450,"line_end":454,"anchor":"#91-what-the-map-is-for"},
-        {"header":"9.2 Entries to Publish","level":4,"line_start":455,"line_end":504,"anchor":"#92-entries-to-publish"},
-        {"header":"9.2.1 Land, Resources, and Building","level":5,"line_start":461,"line_end":470,"anchor":"#921-land-resources-and-building"},
-        {"header":"9.2.2 Energy, Transport, and Industry","level":5,"line_start":471,"line_end":480,"anchor":"#922-energy-transport-and-industry"},
-        {"header":"9.2.3 Health, Information, and Money","level":5,"line_start":481,"line_end":490,"anchor":"#923-health-information-and-money"},
-        {"header":"9.2.4 Learning and Services","level":5,"line_start":491,"line_end":504,"anchor":"#924-learning-and-services"}
+        {"header":"4.1.4 The Institution's Own Institutional Duties","level":5,"line_start":203,"line_end":226,"anchor":"#414-the-institutions-own-institutional-duties"},
+        {"header":"4.2 Systemic Risk and Data Handling","level":4,"line_start":227,"line_end":242,"anchor":"#42-systemic-risk-and-data-handling"},
+        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":243,"line_end":324,"anchor":"#5-rights-floor-and-domain-triggers"},
+        {"header":"5.1 Environment and Durable Products","level":4,"line_start":261,"line_end":273,"anchor":"#51-environment-and-durable-products"},
+        {"header":"5.2 Survival, Safety, and Education","level":4,"line_start":274,"line_end":294,"anchor":"#52-survival-safety-and-education"},
+        {"header":"5.3 Resources, Fairness, and Access","level":4,"line_start":295,"line_end":311,"anchor":"#53-resources-fairness-and-access"},
+        {"header":"5.4 Reliability","level":4,"line_start":312,"line_end":324,"anchor":"#54-reliability"},
+        {"header":"6. Classification as Steward","level":3,"line_start":325,"line_end":378,"anchor":"#6-classification-as-steward"},
+        {"header":"7. Stewardship Criticality Levels","level":3,"line_start":379,"line_end":406,"anchor":"#7-stewardship-criticality-levels"},
+        {"header":"8. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":407,"line_end":436,"anchor":"#8-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"9. Published Domain Map","level":3,"line_start":437,"line_end":506,"anchor":"#9-published-domain-map"},
+        {"header":"9.1 What the Map Is For","level":4,"line_start":452,"line_end":456,"anchor":"#91-what-the-map-is-for"},
+        {"header":"9.2 Entries to Publish","level":4,"line_start":457,"line_end":506,"anchor":"#92-entries-to-publish"},
+        {"header":"9.2.1 Land, Resources, and Building","level":5,"line_start":463,"line_end":472,"anchor":"#921-land-resources-and-building"},
+        {"header":"9.2.2 Energy, Transport, and Industry","level":5,"line_start":473,"line_end":482,"anchor":"#922-energy-transport-and-industry"},
+        {"header":"9.2.3 Health, Information, and Money","level":5,"line_start":483,"line_end":492,"anchor":"#923-health-information-and-money"},
+        {"header":"9.2.4 Learning and Services","level":5,"line_start":493,"line_end":506,"anchor":"#924-learning-and-services"}
       ]
     },
     "subcore_09.020_institutional_alignment_certification_evaluation.md": {
@@ -2177,9 +2177,9 @@
       ]
     },
     "subcore_10.010_standing_record_event_types_fields_custody.md": {
-      "total_lines": 410,
+      "total_lines": 412,
       "sections": [
-        {"header":"SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS","level":1,"line_start":2,"line_end":410,"anchor":"#subcore-10-a-standing-record-event-types-fields-and-custody-gaps"},
+        {"header":"SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS","level":1,"line_start":2,"line_end":412,"anchor":"#subcore-10-a-standing-record-event-types-fields-and-custody-gaps"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":38,"anchor":null},
         {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":39,"line_end":72,"anchor":null},
         {"header":"3. Event-Type Tables","level":3,"line_start":73,"line_end":133,"anchor":"#3-event-type-tables"},
@@ -2194,11 +2194,11 @@
         {"header":"4.2 Additional Fields for Contribution Standing Records","level":4,"line_start":202,"line_end":231,"anchor":"#42-additional-fields-for-contribution-standing-records"},
         {"header":"4.3 Additional Fields for Violation Standing Records","level":4,"line_start":232,"line_end":276,"anchor":"#43-additional-fields-for-violation-standing-records"},
         {"header":"5. Unnamed Seats in a System Charter or Institutional Charter","level":3,"line_start":277,"line_end":315,"anchor":"#5-unnamed-seats-in-a-system-charter-or-institutional-charter"},
-        {"header":"6. Informal and Small-Scope Records","level":3,"line_start":316,"line_end":410,"anchor":"#6-informal-and-small-scope-records"},
-        {"header":"6.1 Who May Ask","level":4,"line_start":342,"line_end":366,"anchor":"#61-who-may-ask"},
-        {"header":"6.2 Materials and Seats","level":4,"line_start":367,"line_end":380,"anchor":"#62-materials-and-seats"},
-        {"header":"6.3 Groups and Violations","level":4,"line_start":381,"line_end":401,"anchor":"#63-groups-and-violations"},
-        {"header":"6.4 Gatekeeping","level":4,"line_start":402,"line_end":410,"anchor":"#64-gatekeeping"}
+        {"header":"6. Informal and Small-Scope Records","level":3,"line_start":316,"line_end":412,"anchor":"#6-informal-and-small-scope-records"},
+        {"header":"6.1 Who May Ask","level":4,"line_start":344,"line_end":368,"anchor":"#61-who-may-ask"},
+        {"header":"6.2 Materials and Seats","level":4,"line_start":369,"line_end":382,"anchor":"#62-materials-and-seats"},
+        {"header":"6.3 Groups and Violations","level":4,"line_start":383,"line_end":403,"anchor":"#63-groups-and-violations"},
+        {"header":"6.4 Gatekeeping","level":4,"line_start":404,"line_end":412,"anchor":"#64-gatekeeping"}
       ]
     },
     "subcore_10.020_standing_assessment.md": {
@@ -2710,16 +2710,16 @@
       ]
     },
     "subcore_16.040_forum_record_retention_custody.md": {
-      "total_lines": 145,
+      "total_lines": 147,
       "sections": [
-        {"header":"SUBCORE 16-D: FORUM RECORD RETENTION AND CUSTODY","level":1,"line_start":2,"line_end":145,"anchor":"#subcore-16-d-forum-record-retention-and-custody"},
+        {"header":"SUBCORE 16-D: FORUM RECORD RETENTION AND CUSTODY","level":1,"line_start":2,"line_end":147,"anchor":"#subcore-16-d-forum-record-retention-and-custody"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":30,"anchor":null},
         {"header":"2. Why Forum Records Need Fixed Custody","level":3,"line_start":31,"line_end":43,"anchor":null},
         {"header":"3. Access Classes","level":3,"line_start":44,"line_end":61,"anchor":null},
         {"header":"4. Retention Classes and Physical Backup","level":3,"line_start":62,"line_end":112,"anchor":null},
         {"header":"5. Constitutional Library and Constitutional Archive","level":3,"line_start":113,"line_end":121,"anchor":null},
-        {"header":"5.1 What Each Shelf Holds","level":3,"line_start":122,"line_end":132,"anchor":"#51-what-each-shelf-holds"},
-        {"header":"5.2 Custody, Backups, and Scope","level":3,"line_start":133,"line_end":145,"anchor":"#52-custody-backups-and-scope"}
+        {"header":"5.1 What Each Shelf Holds","level":3,"line_start":122,"line_end":134,"anchor":"#51-what-each-shelf-holds"},
+        {"header":"5.2 Custody, Backups, and Scope","level":3,"line_start":135,"line_end":147,"anchor":"#52-custody-backups-and-scope"}
       ]
     },
     "subcore_17.010_taxation.md": {
@@ -2962,9 +2962,9 @@
       ]
     },
     "subcore_18.060_exceptional_powers_oversight.md": {
-      "total_lines": 487,
+      "total_lines": 489,
       "sections": [
-        {"header":"SUBCORE 18-F: EXCEPTIONAL POWERS OVERSIGHT","level":1,"line_start":2,"line_end":487,"anchor":"#subcore-18-f-exceptional-powers-oversight"},
+        {"header":"SUBCORE 18-F: EXCEPTIONAL POWERS OVERSIGHT","level":1,"line_start":2,"line_end":489,"anchor":"#subcore-18-f-exceptional-powers-oversight"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":59,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Exceptional Powers Need One Standard","level":3,"line_start":60,"line_end":83,"anchor":"#2-why-exceptional-powers-need-one-standard"},
         {"header":"3. Which Bodies It Covers","level":3,"line_start":84,"line_end":124,"anchor":"#3-which-bodies-it-covers"},
@@ -2979,23 +2979,23 @@
         {"header":"5.2 What It May See","level":4,"line_start":198,"line_end":207,"anchor":"#52-what-it-may-see"},
         {"header":"5.3 What It Does","level":4,"line_start":208,"line_end":217,"anchor":"#53-what-it-does"},
         {"header":"5.4 One Reporting Line for the Security Offices","level":4,"line_start":218,"line_end":228,"anchor":"#54-one-reporting-line-for-the-security-offices"},
-        {"header":"6. Authorization in Advance","level":3,"line_start":229,"line_end":250,"anchor":"#6-authorization-in-advance"},
-        {"header":"7. Independent Review","level":3,"line_start":251,"line_end":292,"anchor":"#7-independent-review"},
-        {"header":"7.1 The Review Office","level":4,"line_start":267,"line_end":275,"anchor":"#71-the-review-office"},
-        {"header":"7.2 Audit and No Self-Investigation","level":4,"line_start":276,"line_end":283,"anchor":"#72-audit-and-no-self-investigation"},
-        {"header":"7.3 Who Reviews the Reviewer","level":4,"line_start":284,"line_end":292,"anchor":"#73-who-reviews-the-reviewer"},
-        {"header":"8. Act Records and Expiring Secrecy","level":3,"line_start":293,"line_end":316,"anchor":"#8-act-records-and-expiring-secrecy"},
-        {"header":"9. Protected Reporting","level":3,"line_start":317,"line_end":337,"anchor":"#9-protected-reporting"},
-        {"header":"10. Notice and Remedy","level":3,"line_start":338,"line_end":358,"anchor":"#10-notice-and-remedy"},
-        {"header":"11. Powers That Expire","level":3,"line_start":359,"line_end":378,"anchor":"#11-powers-that-expire"},
-        {"header":"12. Acts Watched Most Closely","level":3,"line_start":379,"line_end":459,"anchor":"#12-acts-watched-most-closely"},
-        {"header":"12.1 The List","level":4,"line_start":395,"line_end":446,"anchor":"#121-the-list"},
-        {"header":"12.1.1 Holding Sentients","level":5,"line_start":400,"line_end":412,"anchor":"#1211-holding-sentients"},
-        {"header":"12.1.2 Watching Sentients","level":5,"line_start":413,"line_end":425,"anchor":"#1212-watching-sentients"},
-        {"header":"12.1.3 Force","level":5,"line_start":426,"line_end":434,"anchor":"#1213-force"},
-        {"header":"12.1.4 Lists, Transfers, Sensitive Targets, and Shortcuts","level":5,"line_start":435,"line_end":446,"anchor":"#1214-lists-transfers-sensitive-targets-and-shortcuts"},
-        {"header":"12.2 What Closer Attention Means","level":4,"line_start":447,"line_end":459,"anchor":"#122-what-closer-attention-means"},
-        {"header":"13. Statistical Process Control","level":3,"line_start":460,"line_end":487,"anchor":"#13-statistical-process-control"}
+        {"header":"6. Authorization in Advance","level":3,"line_start":229,"line_end":252,"anchor":"#6-authorization-in-advance"},
+        {"header":"7. Independent Review","level":3,"line_start":253,"line_end":294,"anchor":"#7-independent-review"},
+        {"header":"7.1 The Review Office","level":4,"line_start":269,"line_end":277,"anchor":"#71-the-review-office"},
+        {"header":"7.2 Audit and No Self-Investigation","level":4,"line_start":278,"line_end":285,"anchor":"#72-audit-and-no-self-investigation"},
+        {"header":"7.3 Who Reviews the Reviewer","level":4,"line_start":286,"line_end":294,"anchor":"#73-who-reviews-the-reviewer"},
+        {"header":"8. Act Records and Expiring Secrecy","level":3,"line_start":295,"line_end":318,"anchor":"#8-act-records-and-expiring-secrecy"},
+        {"header":"9. Protected Reporting","level":3,"line_start":319,"line_end":339,"anchor":"#9-protected-reporting"},
+        {"header":"10. Notice and Remedy","level":3,"line_start":340,"line_end":360,"anchor":"#10-notice-and-remedy"},
+        {"header":"11. Powers That Expire","level":3,"line_start":361,"line_end":380,"anchor":"#11-powers-that-expire"},
+        {"header":"12. Acts Watched Most Closely","level":3,"line_start":381,"line_end":461,"anchor":"#12-acts-watched-most-closely"},
+        {"header":"12.1 The List","level":4,"line_start":397,"line_end":448,"anchor":"#121-the-list"},
+        {"header":"12.1.1 Holding Sentients","level":5,"line_start":402,"line_end":414,"anchor":"#1211-holding-sentients"},
+        {"header":"12.1.2 Watching Sentients","level":5,"line_start":415,"line_end":427,"anchor":"#1212-watching-sentients"},
+        {"header":"12.1.3 Force","level":5,"line_start":428,"line_end":436,"anchor":"#1213-force"},
+        {"header":"12.1.4 Lists, Transfers, Sensitive Targets, and Shortcuts","level":5,"line_start":437,"line_end":448,"anchor":"#1214-lists-transfers-sensitive-targets-and-shortcuts"},
+        {"header":"12.2 What Closer Attention Means","level":4,"line_start":449,"line_end":461,"anchor":"#122-what-closer-attention-means"},
+        {"header":"13. Statistical Process Control","level":3,"line_start":462,"line_end":489,"anchor":"#13-statistical-process-control"}
       ]
     },
     "subcore_18.070_defense.md": {
@@ -3132,16 +3132,16 @@
       ]
     },
     "subcore_19.050_role_holders_interpretive_bodies.md": {
-      "total_lines": 183,
+      "total_lines": 185,
       "sections": [
-        {"header":"SUBCORE 19-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":183,"anchor":"#subcore-19-e-role-holders-and-interpretive-bodies"},
+        {"header":"SUBCORE 19-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":185,"anchor":"#subcore-19-e-role-holders-and-interpretive-bodies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":42,"anchor":null},
         {"header":"2. Why These Rules Are the Same for Every Adopter","level":3,"line_start":43,"line_end":73,"anchor":null},
         {"header":"3. Role Criteria, Appointment Standards, and Removal Pathways","level":3,"line_start":74,"line_end":113,"anchor":"#3-role-criteria-appointment-standards-and-removal-pathways"},
         {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":114,"line_end":148,"anchor":"#4-interpretive-body-composition-controls"},
         {"header":"4.1 Terms and Appointment","level":4,"line_start":131,"line_end":139,"anchor":"#41-terms-and-appointment"},
         {"header":"4.2 Conflicts and Challenge","level":4,"line_start":140,"line_end":148,"anchor":"#42-conflicts-and-challenge"},
-        {"header":"5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":3,"line_start":149,"line_end":183,"anchor":"#5-private-primary-roles-registers-thresholds-and-vacating-a-seat"}
+        {"header":"5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":3,"line_start":149,"line_end":185,"anchor":"#5-private-primary-roles-registers-thresholds-and-vacating-a-seat"}
       ]
     },
     "subcore_19.060_binding_collective_choice.md": {
@@ -3162,9 +3162,9 @@
       ]
     },
     "subcore_19.070_public_function_handover.md": {
-      "total_lines": 457,
+      "total_lines": 459,
       "sections": [
-        {"header":"SUBCORE 19-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":457,"anchor":"#subcore-19-g-public-function-handover"},
+        {"header":"SUBCORE 19-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":459,"anchor":"#subcore-19-g-public-function-handover"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":63,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Public Function Handover Exists","level":3,"line_start":64,"line_end":93,"anchor":"#2-why-public-function-handover-exists"},
         {"header":"3. The Handover Line","level":3,"line_start":94,"line_end":138,"anchor":"#3-the-handover-line"},
@@ -3189,29 +3189,29 @@
         {"header":"9. Ending a Handover","level":3,"line_start":334,"line_end":363,"anchor":"#9-ending-a-handover"},
         {"header":"9.1 When the Work Returns","level":4,"line_start":350,"line_end":358,"anchor":"#91-when-the-work-returns"},
         {"header":"9.2 How It Returns","level":4,"line_start":359,"line_end":363,"anchor":"#92-how-it-returns"},
-        {"header":"10. Watching Handover Patterns","level":3,"line_start":364,"line_end":433,"anchor":"#10-watching-handover-patterns"},
+        {"header":"10. Watching Handover Patterns","level":3,"line_start":364,"line_end":435,"anchor":"#10-watching-handover-patterns"},
         {"header":"10.1 Handover Measures and Tolerances","level":4,"line_start":383,"line_end":398,"anchor":"#101-handover-measures-and-tolerances"},
-        {"header":"10.2 Reading the Measures","level":4,"line_start":399,"line_end":413,"anchor":"#102-reading-the-measures"},
-        {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":414,"line_end":433,"anchor":"#103-when-handovers-are-chronic"},
-        {"header":"11. Records and Publication","level":3,"line_start":434,"line_end":457,"anchor":"#11-records-and-publication"}
+        {"header":"10.2 Reading the Measures","level":4,"line_start":399,"line_end":415,"anchor":"#102-reading-the-measures"},
+        {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":416,"line_end":435,"anchor":"#103-when-handovers-are-chronic"},
+        {"header":"11. Records and Publication","level":3,"line_start":436,"line_end":459,"anchor":"#11-records-and-publication"}
       ]
     },
     "subcore_20.010_non_regression_determinations.md": {
-      "total_lines": 261,
+      "total_lines": 263,
       "sections": [
-        {"header":"SUBCORE 20-A: NON-REGRESSION DETERMINATIONS","level":1,"line_start":2,"line_end":261,"anchor":"#subcore-20-a-non-regression-determinations"},
+        {"header":"SUBCORE 20-A: NON-REGRESSION DETERMINATIONS","level":1,"line_start":2,"line_end":263,"anchor":"#subcore-20-a-non-regression-determinations"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":43,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Non-Regression Is Decided in Public","level":3,"line_start":44,"line_end":74,"anchor":"#2-why-non-regression-is-decided-in-public"},
-        {"header":"3. Trade-Offs Between Classes","level":3,"line_start":75,"line_end":96,"anchor":"#3-trade-offs-between-classes"},
-        {"header":"4. Who Decides","level":3,"line_start":97,"line_end":118,"anchor":"#4-who-decides"},
-        {"header":"5. Replacing a Mechanism","level":3,"line_start":119,"line_end":135,"anchor":"#5-replacing-a-mechanism"},
-        {"header":"6. Corrections","level":3,"line_start":136,"line_end":173,"anchor":"#6-corrections"},
-        {"header":"6.1 Error and Independent Review","level":4,"line_start":153,"line_end":161,"anchor":"#61-error-and-independent-review"},
-        {"header":"6.2 Limits on the Change","level":4,"line_start":162,"line_end":173,"anchor":"#62-limits-on-the-change"},
-        {"header":"7. Protective Steps While a Change Is in Doubt","level":3,"line_start":174,"line_end":195,"anchor":"#7-protective-steps-while-a-change-is-in-doubt"},
-        {"header":"8. Work Chapter Twenty Leaves to Other Chapters","level":3,"line_start":196,"line_end":261,"anchor":"#8-work-chapter-twenty-leaves-to-other-chapters"},
-        {"header":"8.1 Obligations Owned Elsewhere","level":4,"line_start":213,"line_end":228,"anchor":"#81-obligations-owned-elsewhere"},
-        {"header":"8.2 Non-Canonical Heuristics and Layer Boundaries","level":4,"line_start":229,"line_end":261,"anchor":"#82-non-canonical-heuristics-and-layer-boundaries"}
+        {"header":"3. Trade-Offs Between Classes","level":3,"line_start":75,"line_end":98,"anchor":"#3-trade-offs-between-classes"},
+        {"header":"4. Who Decides","level":3,"line_start":99,"line_end":120,"anchor":"#4-who-decides"},
+        {"header":"5. Replacing a Mechanism","level":3,"line_start":121,"line_end":137,"anchor":"#5-replacing-a-mechanism"},
+        {"header":"6. Corrections","level":3,"line_start":138,"line_end":175,"anchor":"#6-corrections"},
+        {"header":"6.1 Error and Independent Review","level":4,"line_start":155,"line_end":163,"anchor":"#61-error-and-independent-review"},
+        {"header":"6.2 Limits on the Change","level":4,"line_start":164,"line_end":175,"anchor":"#62-limits-on-the-change"},
+        {"header":"7. Protective Steps While a Change Is in Doubt","level":3,"line_start":176,"line_end":197,"anchor":"#7-protective-steps-while-a-change-is-in-doubt"},
+        {"header":"8. Work Chapter Twenty Leaves to Other Chapters","level":3,"line_start":198,"line_end":263,"anchor":"#8-work-chapter-twenty-leaves-to-other-chapters"},
+        {"header":"8.1 Obligations Owned Elsewhere","level":4,"line_start":215,"line_end":230,"anchor":"#81-obligations-owned-elsewhere"},
+        {"header":"8.2 Non-Canonical Heuristics and Layer Boundaries","level":4,"line_start":231,"line_end":263,"anchor":"#82-non-canonical-heuristics-and-layer-boundaries"}
       ]
     },
     "z_subcore_offices/subcore_07.finance_compensation.md": {
@@ -4224,9 +4224,9 @@
       ]
     },
     "z_subcore_offices/subcore_07.services_advocate.md": {
-      "total_lines": 309,
+      "total_lines": 311,
       "sections": [
-        {"header":"Public Advocate Office","level":1,"line_start":2,"line_end":309,"anchor":"#public-advocate-office"},
+        {"header":"Public Advocate Office","level":1,"line_start":2,"line_end":311,"anchor":"#public-advocate-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Advocate Office Exists","level":3,"line_start":72,"line_end":106,"anchor":"#2-why-the-public-advocate-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":107,"line_end":128,"anchor":"#3-independence-and-placement"},
@@ -4234,16 +4234,16 @@
         {"header":"4.1 Universal Navigation and Plain-Language Guides","level":4,"line_start":144,"line_end":151,"anchor":"#41-universal-navigation-and-plain-language-guides"},
         {"header":"4.2 Free Representation for High-Stakes Matters","level":4,"line_start":152,"line_end":156,"anchor":"#42-free-representation-for-high-stakes-matters"},
         {"header":"5. Independent Advocacy for Vulnerable and Developing Sentients","level":3,"line_start":157,"line_end":176,"anchor":"#5-independent-advocacy-for-vulnerable-and-developing-sentients"},
-        {"header":"6. Systemic Maladministration Inquiries","level":3,"line_start":177,"line_end":196,"anchor":"#6-systemic-maladministration-inquiries"},
-        {"header":"7. Working with the Other Offices","level":3,"line_start":197,"line_end":230,"anchor":"#7-working-with-the-other-offices"},
-        {"header":"7.1 Remedy, Review, and Service Offices","level":4,"line_start":214,"line_end":222,"anchor":"#71-remedy-review-and-service-offices"},
-        {"header":"7.2 Root-Cause and Information Offices","level":4,"line_start":223,"line_end":230,"anchor":"#72-root-cause-and-information-offices"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":231,"line_end":258,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":259,"line_end":309,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":276,"line_end":284,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":285,"line_end":289,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":290,"line_end":300,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":301,"line_end":309,"anchor":"#94-learning-from-patterns"}
+        {"header":"6. Systemic Maladministration Inquiries","level":3,"line_start":177,"line_end":198,"anchor":"#6-systemic-maladministration-inquiries"},
+        {"header":"7. Working with the Other Offices","level":3,"line_start":199,"line_end":232,"anchor":"#7-working-with-the-other-offices"},
+        {"header":"7.1 Remedy, Review, and Service Offices","level":4,"line_start":216,"line_end":224,"anchor":"#71-remedy-review-and-service-offices"},
+        {"header":"7.2 Root-Cause and Information Offices","level":4,"line_start":225,"line_end":232,"anchor":"#72-root-cause-and-information-offices"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":233,"line_end":260,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":261,"line_end":311,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":278,"line_end":286,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":287,"line_end":291,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":292,"line_end":302,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":303,"line_end":311,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.services_consular_and_treaty.md": {
@@ -5202,17 +5202,17 @@
       ]
     },
     "corpus_forum.md": {
-      "total_lines": 125,
+      "total_lines": 127,
       "sections": [
-        {"header":"Forums","level":1,"line_start":1,"line_end":125,"anchor":null},
-        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":67,"anchor":null},
-        {"header":"Forums Index","level":2,"line_start":68,"line_end":125,"anchor":null},
-        {"header":"Registry","level":3,"line_start":70,"line_end":75,"anchor":null},
-        {"header":"Boundary","level":3,"line_start":76,"line_end":82,"anchor":null},
-        {"header":"Constitution and Panels","level":3,"line_start":83,"line_end":89,"anchor":null},
-        {"header":"Process","level":3,"line_start":90,"line_end":97,"anchor":null},
-        {"header":"Specialist Support","level":3,"line_start":98,"line_end":105,"anchor":null},
-        {"header":"Continuity under Stress","level":3,"line_start":106,"line_end":125,"anchor":null}
+        {"header":"Forums","level":1,"line_start":1,"line_end":127,"anchor":null},
+        {"header":"Purpose, Role, and Scope","level":2,"line_start":5,"line_end":69,"anchor":null},
+        {"header":"Forums Index","level":2,"line_start":70,"line_end":127,"anchor":null},
+        {"header":"Registry","level":3,"line_start":72,"line_end":77,"anchor":null},
+        {"header":"Boundary","level":3,"line_start":78,"line_end":84,"anchor":null},
+        {"header":"Constitution and Panels","level":3,"line_start":85,"line_end":91,"anchor":null},
+        {"header":"Process","level":3,"line_start":92,"line_end":99,"anchor":null},
+        {"header":"Specialist Support","level":3,"line_start":100,"line_end":107,"anchor":null},
+        {"header":"Continuity under Stress","level":3,"line_start":108,"line_end":127,"anchor":null}
       ]
     },
     "corpus_joint_structure.md": {
@@ -5481,12 +5481,12 @@
       ]
     },
     "z_corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md": {
-      "total_lines": 138,
+      "total_lines": 140,
       "sections": [
-        {"header":"CS-4.315: Comprehensibility and Complexity Stewardship","level":1,"line_start":1,"line_end":138,"anchor":null},
+        {"header":"CS-4.315: Comprehensibility and Complexity Stewardship","level":1,"line_start":1,"line_end":140,"anchor":null},
         {"header":"CS-4.315 §2 Classification-Scaled Application","level":2,"line_start":73,"line_end":79,"anchor":"#cs-4315-1-purpose-role-and-scope"},
-        {"header":"CS-4.315 §3 Systems-Specific Checks","level":2,"line_start":80,"line_end":119,"anchor":null},
-        {"header":"CS-4.315 §4 Gaps and Silence","level":2,"line_start":120,"line_end":138,"anchor":null}
+        {"header":"CS-4.315 §3 Systems-Specific Checks","level":2,"line_start":80,"line_end":121,"anchor":null},
+        {"header":"CS-4.315 §4 Gaps and Silence","level":2,"line_start":122,"line_end":140,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md": {
@@ -5765,15 +5765,15 @@
       ]
     },
     "z_corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md": {
-      "total_lines": 115,
+      "total_lines": 119,
       "sections": [
-        {"header":"CI-4.225: Care Labor, Dependent Support, Respite, and Care-Economy Fairness","level":1,"line_start":1,"line_end":115,"anchor":null}
+        {"header":"CI-4.225: Care Labor, Dependent Support, Respite, and Care-Economy Fairness","level":1,"line_start":1,"line_end":119,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md": {
-      "total_lines": 97,
+      "total_lines": 99,
       "sections": [
-        {"header":"CI-4.230: End-of-Life Continuity, Memorial Dignity, and Posthumous-Data Stewardship","level":1,"line_start":1,"line_end":97,"anchor":null}
+        {"header":"CI-4.230: End-of-Life Continuity, Memorial Dignity, and Posthumous-Data Stewardship","level":1,"line_start":1,"line_end":99,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md": {
@@ -5783,12 +5783,12 @@
       ]
     },
     "z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md": {
-      "total_lines": 131,
+      "total_lines": 133,
       "sections": [
-        {"header":"CI-4.240: Vulnerable Personal Services Markets — General Regulation and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Interface","level":1,"line_start":1,"line_end":131,"anchor":null},
-        {"header":"CI-4.240 §1: Purpose, Role, and Scope","level":2,"line_start":49,"line_end":69,"anchor":null},
-        {"header":"CI-4.240 §2: Why These Personal-Service Safeguards Exist","level":2,"line_start":70,"line_end":82,"anchor":null},
-        {"header":"CI-4.240 §3: Institutional Interfaces and Local Duties","level":2,"line_start":83,"line_end":131,"anchor":null}
+        {"header":"CI-4.240: Vulnerable Personal Services Markets — General Regulation and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Interface","level":1,"line_start":1,"line_end":133,"anchor":null},
+        {"header":"CI-4.240 §1: Purpose, Role, and Scope","level":2,"line_start":49,"line_end":71,"anchor":null},
+        {"header":"CI-4.240 §2: Why These Personal-Service Safeguards Exist","level":2,"line_start":72,"line_end":84,"anchor":null},
+        {"header":"CI-4.240 §3: Institutional Interfaces and Local Duties","level":2,"line_start":85,"line_end":133,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md": {
@@ -5830,12 +5830,12 @@
       ]
     },
     "z_corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md": {
-      "total_lines": 153,
+      "total_lines": 155,
       "sections": [
-        {"header":"CI-4.265: Innovation Reward, Disclosure, and Anti-Enclosure","level":1,"line_start":1,"line_end":153,"anchor":null},
+        {"header":"CI-4.265: Innovation Reward, Disclosure, and Anti-Enclosure","level":1,"line_start":1,"line_end":155,"anchor":null},
         {"header":"CI-4.265 §1: Purpose, Role, and Scope","level":2,"line_start":49,"line_end":69,"anchor":null},
         {"header":"CI-4.265 §2: Why Innovation Reward Needs Boundaries","level":2,"line_start":70,"line_end":82,"anchor":null},
-        {"header":"CI-4.265 §3: Institutional Interfaces and Local Duties","level":2,"line_start":83,"line_end":153,"anchor":null}
+        {"header":"CI-4.265 §3: Institutional Interfaces and Local Duties","level":2,"line_start":83,"line_end":155,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md": {

@@ -406,7 +406,9 @@ Each reading answers two questions, whether the process is **in control** and wh
 - **Special-cause signal:** the method finds, at the stated confidence, that something specific changed:
   - **The institution fixes it:** it investigates, finds the cause, and publishes the cause and its fix under [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) within one funding cycle.
   - **No forum:** no forum is involved unless the signal makes handovers chronic under §10.3 (*When Handovers Are Chronic*).
-- **In control but out of tolerance:** the process is steady, but the method finds, at the stated confidence, that it does not stay within tolerance. Nothing went wrong in any one period: the way the function is staffed, funded, or run produces too many handovers, or handovers that last too long. Only the institution's leadership, or the governing authority that funds it, can fix that.
+- **In control but out of tolerance:** the process is steady, but the method finds, at the stated confidence, that it does not stay within tolerance.
+
+  Nothing went wrong in any one period: the way the function is staffed, funded, or run produces too many handovers, or handovers that last too long. Only the institution's leadership, or the governing authority that funds it, can fix that.
 
 **Toward six sigma:** the aim is continuing improvement. As processes improve, tolerances tighten and the share of results that must fall within them rises, with the long-term aim of six sigma capability, about 3.4 results out of tolerance per million, wherever a function can be measured that way. The aim is a direction, not a floor: falling short of it is never by itself a chronic problem.
 

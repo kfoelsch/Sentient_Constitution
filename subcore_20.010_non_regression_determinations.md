@@ -90,7 +90,9 @@ A change that strengthens a protection for one covered class while weakening it 
 - **Minimums first:** A change may never take any class below the minimum that a protection in [Chapter Twenty §3 Non-Regression Floor](core_20.000_non_regression.md#3-non-regression-floor) guarantees to every sentient. That is a material weakening for that class, whatever the change does for another class.
 - **Minority favored by default:** Above those minimums, the change fails if it weakens the protection of the minority class in order to strengthen it for another class. It does not fail under this rule if it weakens the protection of a class that is not the minority in order to strengthen it for the minority.
 - **Who the minority is:** [Minority](z_subcore_definitions/community_and_fairness.md#defp-i7-minority) defines it: the class with less market or institutional power, presumed to include dependency-affected and high-risk groups and groups defined by a Protected Characteristic and exposed to disadvantage in the matter, and otherwise the smaller class, judged by real effects and not by labels.
-- **Overcoming the default:** The default may be set aside only where the published determination shows that the minority class keeps the core of the protection and is not materially worse off. The proposer must name the classes on each side in the justification required by [Chapter Twenty-One §5 Burden of Justification and Public Traceability](core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), and the **Constitutional Forum** decides under §4 (*Who Decides*).
+- **Overcoming the default:** The default may be set aside only where the published determination shows that the minority class keeps the core of the protection and is not materially worse off.
+
+  The proposer must name the classes on each side in the justification required by [Chapter Twenty-One §5 Burden of Justification and Public Traceability](core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), and the **Constitutional Forum** decides under §4 (*Who Decides*).
 
 <a id="4-who-decides"></a>
 
