@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T08:30:33+00:00",
+  "generated_at": "2026-12-29T08:34:55+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4675,17 +4675,17 @@
       ]
     },
     "z_subcore_definitions/ecology_and_sustainability.md": {
-      "total_lines": 529,
+      "total_lines": 539,
       "sections": [
-        {"header":"DEFINITIONS: ECOLOGY AND SUSTAINABILITY","level":1,"line_start":2,"line_end":529,"anchor":"#definitions-ecology-and-sustainability"},
+        {"header":"DEFINITIONS: ECOLOGY AND SUSTAINABILITY","level":1,"line_start":2,"line_end":539,"anchor":"#definitions-ecology-and-sustainability"},
         {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.C-S4 Ecological Integrity, Footprint, and Sustainability","level":3,"line_start":27,"line_end":529,"anchor":"#ecological-integrity-footprint-and-sustainability-semi-independent"},
-        {"header":"Def.C-S4.1 Ecological Footprint","level":4,"line_start":56,"line_end":136,"anchor":"#ecological-footprint"},
-        {"header":"Def.C-S4.2 Ecological Integrity","level":4,"line_start":137,"line_end":219,"anchor":"#ecological-integrity-constitutional"},
-        {"header":"Def.C-S4.3 Ecological Recovery Capacity","level":4,"line_start":220,"line_end":317,"anchor":"#ecological-recovery-capacity-constitutional"},
-        {"header":"Def.C-S4.4 Environmental Stress Share","level":4,"line_start":318,"line_end":362,"anchor":"#environmental-stress-share"},
-        {"header":"Def.C-S4.5 Intergenerational Responsibility","level":4,"line_start":363,"line_end":451,"anchor":"#intergenerational-responsibility-constitutional"},
-        {"header":"Def.C-S4.6 Sustainability","level":4,"line_start":452,"line_end":529,"anchor":"#sustainability"}
+        {"header":"Def.C-S4 Ecological Integrity, Footprint, and Sustainability","level":3,"line_start":27,"line_end":539,"anchor":"#ecological-integrity-footprint-and-sustainability-semi-independent"},
+        {"header":"Def.C-S4.1 Ecological Footprint","level":4,"line_start":56,"line_end":138,"anchor":"#ecological-footprint"},
+        {"header":"Def.C-S4.2 Ecological Integrity","level":4,"line_start":139,"line_end":223,"anchor":"#ecological-integrity-constitutional"},
+        {"header":"Def.C-S4.3 Ecological Recovery Capacity","level":4,"line_start":224,"line_end":323,"anchor":"#ecological-recovery-capacity-constitutional"},
+        {"header":"Def.C-S4.4 Environmental Stress Share","level":4,"line_start":324,"line_end":368,"anchor":"#environmental-stress-share"},
+        {"header":"Def.C-S4.5 Intergenerational Responsibility","level":4,"line_start":369,"line_end":459,"anchor":"#intergenerational-responsibility-constitutional"},
+        {"header":"Def.C-S4.6 Sustainability","level":4,"line_start":460,"line_end":539,"anchor":"#sustainability"}
       ]
     },
     "z_subcore_definitions/efficiency_capacity_dependency.md": {

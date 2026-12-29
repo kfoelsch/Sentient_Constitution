@@ -81,6 +81,8 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 
 <br>
 
+*In plain terms: the load that a sentient, system, product, or service puts on nature over its whole life, from raw materials to disposal. It must be shown honestly. Counting it does not by itself require anyone to cut it.*
+
 - **What it is**
   - **In scope:**
     - **Covers:** Attributable environmental burdens arising from a sentient, [System](systems_institutions_charters.md#defc-s98-system), product, or service across its lifecycle and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) relationships, including:
@@ -159,6 +161,8 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 </details>
 
 <br>
+
+*In plain terms: whether nature is healthy enough to keep sentients, and the living systems they depend on, alive and well. Paperwork, offsets, or a green label cannot make up for real damage, and no one can pay their way out of an extinction.*
 
 - **What it is**
   - **In scope:**
@@ -245,6 +249,8 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 </details>
 
 <br>
+
+*In plain terms: whether nature can heal itself after serious damage. It is judged by whole ecosystems, not by one species or one place, and a loss that can never be undone may not be passed off as a small local problem.*
 
 **Ecological recovery capacity disambiguation:** this entry names ecological and life-supporting recovery only; the neighboring senses it does not govern are carved out under **Out of scope** below.
 
@@ -388,6 +394,8 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 
 <br>
 
+*In plain terms: those who decide today must account for what their choices will do to those who come later. That those sentients are not yet known, or cannot yet speak, is no reason to leave them out.*
+
 - **What it is**
   - **In scope:**
     - **Covers:** The duty to account for reasonably foreseeable material effects of present decisions on:
@@ -470,6 +478,8 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 </details>
 
 <br>
+
+*In plain terms: something is sustainable only if it can go on without wearing down nature or wellbeing, and without pushing the damage onto someone else, somewhere else, or some later time.*
 
 - **What it is**
   - **In scope:**
