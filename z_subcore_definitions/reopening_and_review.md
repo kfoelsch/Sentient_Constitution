@@ -41,7 +41,10 @@ This file is the constitutional owner of definitions on **reopening and review**
   - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity), and
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
-- Distinguish: Asset Remediation acts on materially non-compliant property, systems, or instrumentalities during an Adoption Transition; it is not [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for harmed sentients, not the permanent rule for assets used in anti-constitutional conduct under [Article XXXIII-H](../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*), and not a punitive or restrictive measure under **Article XXIX-B** (*Restriction Floors*).
+- Distinguish: Asset Remediation acts on materially non-compliant property, systems, or instrumentalities during an Adoption Transition. It is not:
+  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) for harmed sentients;
+  - the permanent rule for assets used in anti-constitutional conduct under [Article XXXIII-H](../core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*); or
+  - a punitive or restrictive measure under **Article XXIX-B** (*Restriction Floors*).
 
 </details>
 
@@ -93,7 +96,7 @@ This file is the constitutional owner of definitions on **reopening and review**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 8-F §4.3.3 Cause of Misalignment](../subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) (S8-F §4.3.3) (*cause of misalignment*); read with [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications) (S9-F §4.5) (*cascade from System certifications*).
+- Canonical owner: [Subcore 8-F §4.3.3 Cause of Misalignment](../subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) (S8-F §4.3.3) (*cause of misalignment*). Read with [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications) (S9-F §4.5) (*cascade from System certifications*).
 - Cluster component: none.
 - Read with:
   - [Certification Pass](system_certification.md#defc-i8-certification-pass),
@@ -108,7 +111,8 @@ This file is the constitutional owner of definitions on **reopening and review**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The finding, made when an evaluation, a recertification, a reopened review, or a fresh review finds misalignment, that the cause is **design-caused**, **operating-caused**, or **not yet determined**. A cause finding that places the cause of a System's misalignment in the Institution's own governance, incentives, resourcing, [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or [Portfolio](efficiency_capacity_dependency.md#defc-i33-portfolio) is an **institutional cause**.
+    - **Covers:** The finding, made when an evaluation, a recertification, a reopened review, or a fresh review finds misalignment, that the cause is **design-caused**, **operating-caused**, or **not yet determined**.
+      - A cause finding that places the cause of a System's misalignment in the Institution's own governance, incentives, resourcing, [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or [Portfolio](efficiency_capacity_dependency.md#defc-i33-portfolio) is an **institutional cause**.
     - **Rule:** When review finds misalignment, classify its cause as design-caused, operating-caused, or not yet determined.
     - **Not a defense:** A cause finding does not assign institutional responsibility without the stated basis.
   - **Out of scope:**
@@ -120,7 +124,7 @@ This file is the constitutional owner of definitions on **reopening and review**
     - [Certification Pass](system_certification.md#defc-i8-certification-pass)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
     - [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record)
-  - The three causes, their limits, and their effect on the count of clean recertifications are stated in [Subcore 8-F §4.3.3 Cause of Misalignment](../subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment); the effect on an Institution is stated in [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The three causes, their limits, and their effect on the count of clean recertifications are stated in [Subcore 8-F §4.3.3 Cause of Misalignment](../subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment), and the effect on an Institution is stated in [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="cause-finding-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -145,7 +149,7 @@ This file is the constitutional owner of definitions on **reopening and review**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 8-D §4.2 Certification Defects and Correction](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) (S8-D §4.2) (*certification defects and the forum's responses*); read with [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) (*recertification and reopening*).
+- Canonical owner: [Subcore 8-D §4.2 Certification Defects and Correction](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) (S8-D §4.2) (*certification defects and the forum's responses*). Read with [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) (*recertification and reopening*).
 - Cluster component: none.
 - Read with:
   - [Certification Pass](system_certification.md#defc-i8-certification-pass),
@@ -160,7 +164,8 @@ This file is the constitutional owner of definitions on **reopening and review**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A later certification pass ordered under [Subcore 8-D §4.2 Certification Defects and Correction](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) in answer to a certification defect, listed there beside certifying with certification conditions, deferring, refusing, withdrawing, changing the certification interval, and reopening review. It runs through the same forum process and ends in an outcome.
+    - **Covers:** A later certification pass ordered under [Subcore 8-D §4.2 Certification Defects and Correction](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) in answer to a certification defect, listed there beside certifying with certification conditions, deferring, refusing, withdrawing, changing the certification interval, and reopening review.
+      - It runs through the same forum process and ends in an outcome.
     - **Rule:** Apply a later certification pass when ordered under the stated certification-defect and correction rules.
     - **Not a defense:** A routine scheduled renewal does not by itself constitute a fresh review.
   - **Out of scope:**
@@ -171,7 +176,7 @@ This file is the constitutional owner of definitions on **reopening and review**
     - [Certification Pass](system_certification.md#defc-i8-certification-pass)
     - [Reopened Review](reopening_and_review.md#defc-i38-reopened-review)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The choice among these responses is stated in [Subcore 8-D §4.2 Certification Defects and Correction](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction), and the new System Certification Record in [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The choice among these responses is stated in [Subcore 8-D §4.2 Certification Defects and Correction](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction), and the new System Certification Record in [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="fresh-review-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -195,7 +200,7 @@ This file is the constitutional owner of definitions on **reopening and review**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 9-F §4.2.1 What Counts as New Material Authority](../subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) (S9-F §4.2.1) (*what counts as new material authority*); read with [Subcore 9-F §4.2.2 Recertification for New Material Authority](../subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) (S9-F §4.2.2) (*recertification for new material authority*).
+- Canonical owner: [Subcore 9-F §4.2.1 What Counts as New Material Authority](../subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) (S9-F §4.2.1) (*what counts as new material authority*). Read with [Subcore 9-F §4.2.2 Recertification for New Material Authority](../subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) (S9-F §4.2.2) (*recertification for new material authority*).
 - Cluster component: none.
 - Read with:
   - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter),
@@ -210,7 +215,8 @@ This file is the constitutional owner of definitions on **reopening and review**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Authority that is both material under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and not covered by the [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) or the current [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record). A [Pilot](system_certification.md#defc-i32-pilot) of such authority counts where it is itself material. The permission to exercise it is a **clearance** given by the recertification, as a System's permission to go live is an authorization under the [Go-Live](system_certification.md#defc-i18-go-live) gate.
+    - **Covers:** Authority that is both material under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and not covered by the [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) or the current [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record) (a [Pilot](system_certification.md#defc-i32-pilot) of such authority counts where it is itself material).
+      - The permission to exercise it is a **clearance** given by the recertification, as a System's permission to go live is an authorization under the [Go-Live](system_certification.md#defc-i18-go-live) gate.
     - **Rule:** Identify authority that is material under domain-specific materiality and outside the current Institutional Charter or Institutional Certification Record.
     - **Not a defense:** A pilot label alone does not exempt new material authority.
   - **Out of scope:**
@@ -248,7 +254,7 @@ This file is the constitutional owner of definitions on **reopening and review**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 8-E §3.8 Outcome and Reliance Limits](../subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) (S8-E §3.8) (*outcome and reliance limits*); read with [Subcore 8-D §4.1 Go-Live Gate](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) (S8-D §4.1) (*go-live gate*) and [Subcore 8-D §3.3 Contestability Chain](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain) (S8-D §3.3) (*reliance limits during a contest*).
+- Canonical owner: [Subcore 8-E §3.8 Outcome and Reliance Limits](../subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) (S8-E §3.8) (*outcome and reliance limits*). Read with [Subcore 8-D §4.1 Go-Live Gate](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) (S8-D §4.1) (*go-live gate*) and [Subcore 8-D §3.3 Contestability Chain](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain) (S8-D §3.3) (*reliance limits during a contest*).
 - Cluster component: none.
 - Read with:
   - [Provisional Certification](system_certification.md#defc-i35-provisional-certification),
@@ -301,7 +307,7 @@ This file is the constitutional owner of definitions on **reopening and review**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (S8-F §4.2) (*reopening triggers*); read with [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) (*recertification and reopening*).
+- Canonical owner: [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (S8-F §4.2) (*reopening triggers*). Read with [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening) (S8-F §4) (*recertification and reopening*).
 - Cluster component: none.
 - Read with:
   - [Certification Pass](system_certification.md#defc-i8-certification-pass),
@@ -327,7 +333,7 @@ This file is the constitutional owner of definitions on **reopening and review**
     - [Certification Pass](system_certification.md#defc-i8-certification-pass)
     - [Reopening Trigger](reopening_and_review.md#defc-i39-reopening-trigger)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The triggers and the new System Certification Record are stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The triggers and the new System Certification Record are stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="reopened-review-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -351,7 +357,7 @@ This file is the constitutional owner of definitions on **reopening and review**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (S8-F §4.2) (*reopening triggers*); read with [Subcore 9-F §4.2 Reopening Triggers](../subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) (S9-F §4.2) (*reopening triggers for an Institution*).
+- Canonical owner: [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (S8-F §4.2) (*reopening triggers*). Read with [Subcore 9-F §4.2 Reopening Triggers](../subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) (S9-F §4.2) (*reopening triggers for an Institution*).
 - Cluster component: none.
 - Read with:
   - [Reopened Review](reopening_and_review.md#defc-i38-reopened-review), and
@@ -365,7 +371,8 @@ This file is the constitutional owner of definitions on **reopening and review**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A material change or report of the kinds listed in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (and, for an Institution, in [Subcore 9-F §4.2 Reopening Triggers](../subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)): a change in the System or its context, something observed or reported, a classification or data-type misalignment, a System Charter or operator governance matter, or an evaluation misalignment. Only a material one reopens. A [Governance Violation](standing.md#defc-i19-governance-violation) is one.
+    - **Covers:** A material change or report of the kinds listed in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) (and, for an Institution, in [Subcore 9-F §4.2 Reopening Triggers](../subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)).
+      - Examples include a change in the System or its context, something observed or reported, a classification or data-type misalignment, a System Charter or operator governance matter, or an evaluation misalignment. Only a material one reopens, and a [Governance Violation](standing.md#defc-i19-governance-violation) is one.
     - **Rule:** Apply the material change or report categories listed in Subcore 8-F.
     - **Not a defense:** An immaterial change alone does not establish a reopening trigger.
   - **Out of scope:**
@@ -374,7 +381,7 @@ This file is the constitutional owner of definitions on **reopening and review**
   - **Depends on:**
     - [Reopened Review](reopening_and_review.md#defc-i38-reopened-review)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The triggers are stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The triggers are stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="reopening-trigger-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
