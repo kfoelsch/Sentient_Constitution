@@ -181,7 +181,7 @@ The panel publishes its recommendations, supporting evidence, reasons, and any d
 
 #### 4.3 Constitutional Deliberation and Adoption
 
-A drawn panel gives affected sentients a way to take part in constitutional decisions.
+A drawn panel gives affected sentients another way to take part in constitutional decisions.
 
 - **Deliberation:** An assembly or panel drawn to consider a proposed amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#55-youth-seat-in-constitutional-deliberation) by a separate draw.
 - **Amendment:** The panel files its report, dissent, and submissions log on the Forum Case Record during the amendment comment window. The Constitutional Forum addresses them in its published reasons under [Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window). The hearing requirements and the forum's power to decide remain in force.
@@ -193,7 +193,7 @@ A drawn panel gives affected sentients a way to take part in constitutional deci
 
 An assembly or public office may commission a special inspection or investigation of a matter within its responsibilities without first creating a standing office or granting anyone binding authority. A panel under this section may do the same within its assigned question. [§9.1 Which Draws](#91-which-draws) distinguishes filling a public seat from assigning a single matter.
 
-The commission must state when the inquiry begins. The **special inquiry period** runs for one year from that date unless the commission sets a different fixed period. The inquiry and its power to compel testimony or records end when the work is complete or the period expires, whichever comes first.
+The commission must state when the inquiry begins. The **special inquiry period** runs for one year from that date unless the commission sets a different fixed period. The inquiry and its power to compel testimony or records end when the work is complete or the current deadline passes, whichever comes first. The forum may [extend the deadline](#442-extending-an-inquiry).
 
 - **Selection:** State what the inquiry will cover and what qualifications it requires. Draw the inspector or investigator from qualified candidates screened for conflicts. Follow [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation), including its mandatory backup routes.
 - **Fact-finding:** Inspectors may examine work, sites, and records they may lawfully access. Investigators may interview willing witnesses, gather and preserve evidence, and test competing accounts. Appointment alone authorizes no forced entry, search, seizure, or compelled testimony.
@@ -214,6 +214,16 @@ A special inspector or investigator may petition the competent independent forum
 - **Testimony:** Before any testimony is compelled, the forum must grant immunity to every witness covered by the order and publish that grant in the Forum Case Record. Neither the testimony nor anything found through it may be used against the witness. All protections of [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) apply.
 - **Records:** The order authorizes no forced entry, search, or seizure. It cannot substitute for a warrant required under [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
 - **Challenge:** Each demand must cite the order, explain how the evidence falls within its limits, and tell the recipient how to challenge the demand. The forum decides objections and may narrow or set aside a demand. Disputes over access to restricted information go first to the restricted information authority under [Subcore 6-A §8.2 Forum and Forum-Adjacent Roles](subcore_06.010_constitutional_lanes.md#82-forum-and-forum-adjacent-roles).
+
+<a id="442-extending-an-inquiry"></a>
+
+##### 4.4.2 Extending an Inquiry
+
+Before the current deadline, a special inspector or investigator may petition the competent independent forum for more time to complete the inquiry. The petition must identify the work that remains, explain why it cannot be completed in time, and propose a new deadline.
+
+The forum may grant only the additional time it finds necessary to finish that work. It must record its reasons and any new deadline in the Forum Case Record. Filing a petition alone does not extend the inquiry.
+
+An extension leaves the limits of the commission unchanged. Any existing order under [§4.4.1 Compelling Testimony and Records](#441-compelling-testimony-and-records) continues within its original limits for the extended inquiry without a new grant. An extension does not change any separate deadline for resolving a forum case.
 
 <a id="45-binding-decisions-and-forum-review"></a>
 
