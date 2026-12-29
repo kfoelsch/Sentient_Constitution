@@ -85,9 +85,36 @@ Sortition protects against capture only while the draw is verifiable and the mem
 
 <br>
 
-*In plain terms: where a lottery can replace elections or appointments that money and favors could buy.*
+*In plain terms: drawing names by lot can keep those with money or power from choosing who governs, who checks their work, or who hears a case against them.*
 
-Sortition may be used as an anti-corruption and anti-capture mechanism for specified governing, oversight, review, agenda-setting, procurement, audit, or constitutional-deliberation bodies where random selection materially reduces the predictable capture vectors in the subsections below.
+Sortition may be used for a specified body where random selection materially reduces the risks of corruption or capture described in [§3.1 Money and Favors](#31-money-and-favors) and [§3.2 Gatekeeping and Bribery](#32-gatekeeping-and-bribery).
+
+**Decision seats and oversight**
+
+- Decision-makers for every public office and all six forum families listed in [Chapter Seven §8 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) are drawn by lot from qualified candidates under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies). This includes the separate panels of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions). Forum case panels come from the drawn members.
+- A fresh draw fills a vacant Independent Body seat for the rest of its term. Members may also draw their head or chair from among themselves under [§7.4 Once Drawn](#74-once-drawn).
+- At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
+
+**Governing and public participation**
+
+- A polity may draw a governing body by civic lottery. It may also draw a wider assembly from elected members of smaller assemblies under [§6 Lot Drawn from an Elected Pool](#6-lot-drawn-from-an-elected-pool), as in the regional and national assemblies of the [CI-19.205 §8 Reference Design: Tiered Assemblies](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-8-reference-design-tiered-assemblies) model.
+- Sortition may select bodies that set agendas, decide procurement, conduct audits, oversee public work, or review decisions.
+- A deliberative assembly or panel drawn to consider an amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#45-youth-seat-in-constitutional-deliberation) by a separate draw.
+- A jurisdiction or polity may use sortition as its published check on affected sentients’ participation in adoption under [Chapter Twenty-One §12.1 Deliberate Adoption](core_21.000_amendment_ratification.md#121-deliberate-adoption).
+
+**Funding, evaluation, and audit**
+
+- The separately drawn Stewardship Fund board under [Public Stewardship Office §9.4 Fair Awards and Accountability](z_subcore_offices/subcore_07.planning_stewardship.md#94-fair-awards-and-accountability) decides incentive programs and fund shares. Research panels under [Public Stewardship Office §10 Basic Research](z_subcore_offices/subcore_07.planning_stewardship.md#10-basic-research) are drawn by lot to decide grants and rate completed work. A separate panel decides grants for unconventional research.
+- A panel drawn by lot audits the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#9-records-audit-and-challenge) itself. The office may also draw qualified auditors for disclosure audit fieldwork under [Subcore 4-F §8.4 Who Does the Work, and What Follows](subcore_04.060_integrity_triggers_enforcement.md#84-who-does-the-work-and-what-follows).
+- The [Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#4-the-evaluator-roster) draws an independent lead from its screened roster when one is required. A separate draw selects a different evaluator to audit the correction under [Subcore 2-B §8.3 Who Audits](subcore_02.020_root_cause_analysis_and_corrective_action.md#83-who-audits).
+
+**Protecting the draw itself**
+
+The Electoral Office runs public draws under [§8 Public Draws](#8-public-draws). When a seat in the Electoral Office or the Public Archives Office is being filled, the Public Audit Office takes that office’s part in the draw.
+
+Preliminary draws select the facility, drawers, and observers. Each side’s tools are chosen by lot from certified sets. Auditors rotate between facilities by lot.
+
+[§8.1 Which Draws](#81-which-draws) distinguishes filling a public seat from assigning one matter or choosing a sample for audit or inspection. A draw that fills no seat follows the rules of the text that calls for it.
 
 <a id="31-money-and-favors"></a>
 
