@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2898
+# Archived doc_architecture move history: moves 2891–2899
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -25,3 +25,5 @@ New §5.2.6 *One Standard for Every Public Reserve* covers a body's reserve, a t
 It also completes move 2896. Chapter Seven §5.2.2 now says that the change to or from half speed may fall inside a funding cycle, and [Subcore 7-U](../z_subcore_offices/subcore_07.finance_reserve.md) §5.1 has the Public Reserve Office tell the Public Tax Office when a reserve reaches or falls below its minimum.
 
 **Two thousand eight hundred and ninety-eighth move (Unpack 62 packed cross-reference sentences in 7 unsigned files — REF-DENSITY-01 Batch 2, antigravity, asked in session, 2026-12-28; layout only).** Unpacked all 62 `REF-DENSITY-01` packed cross-reference sentences into concise bulleted lists (≤2 references per bullet) across the next 7 unsigned files (`z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md`, `z_corpus_systems/cs_08.305_system_classification_machinery.md`, `subcore_08.020_system_alignment_certification_evaluation.md`, `subcore_10.020_standing_assessment.md`, `z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md`, `subcore_08.060_system_alignment_certification_records_recertification.md`, and `z_corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md`), preserving every duty, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/reference_density.json` by 62 entries (323 → 261) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 195/195.
+
+**Two thousand eight hundred and ninety-ninth move (Chapter Seven §6.1 names its thresholds, custodian, asked in the project thread, 2026-12-28; wording only).** Chapter Seven §6.1.2 is now *How Capacity and Alert Thresholds Are Set*, and §6.1.1 to §6.1.3 say *capacity threshold* or *lower alert threshold* wherever a bare "threshold" left the reader to guess which. No figure, trigger, or duty changed.
