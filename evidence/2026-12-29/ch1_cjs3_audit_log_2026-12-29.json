@@ -600,7 +600,7 @@
       "title": "Oversight: Auditability and Reconstructability Terms (Annex)",
       "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
       "start_line": 260,
-      "end_line": 393,
+      "end_line": 392,
       "read_with": [],
       "direct_ch1_refs": [
         "14.2",
@@ -634,7 +634,7 @@
       "op_rules": [
         {
           "label": "auditability and reconstructability terms",
-          "line": 308,
+          "line": 307,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -645,7 +645,7 @@
         },
         {
           "label": "**Article VII-B** (*Self-Ownership of Mind*) boundary and anti-concealment rule",
-          "line": 325,
+          "line": 324,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -656,7 +656,7 @@
         },
         {
           "label": "Auditability minimum and record sufficiency",
-          "line": 342,
+          "line": 341,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -667,7 +667,7 @@
         },
         {
           "label": "Forensic-depth access proportionality",
-          "line": 359,
+          "line": 358,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -678,7 +678,7 @@
         },
         {
           "label": "Operational transparency and structured logging requirements",
-          "line": 376,
+          "line": 375,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -696,8 +696,8 @@
       "cluster_id": "CJS-3.110 \u00a74",
       "title": "Oversight: Transparency Levels and Audit-Access Terms",
       "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
-      "start_line": 394,
-      "end_line": 622,
+      "start_line": 393,
+      "end_line": 624,
       "read_with": [],
       "direct_ch1_refs": [
         "12.1.5",
@@ -725,7 +725,7 @@
       "op_rules": [
         {
           "label": "transparency levels and audit-access terms",
-          "line": 443,
+          "line": 441,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -736,7 +736,7 @@
         },
         {
           "label": "Access-control integrity and anti-concealment",
-          "line": 460,
+          "line": 458,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -747,7 +747,7 @@
         },
         {
           "label": "Access-level structure and baseline accessibility",
-          "line": 477,
+          "line": 475,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -758,7 +758,7 @@
         },
         {
           "label": "Audit process output disclosure preference",
-          "line": 494,
+          "line": 492,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -769,7 +769,7 @@
         },
         {
           "label": "Audit-output anti-concealment",
-          "line": 514,
+          "line": 512,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -780,7 +780,7 @@
         },
         {
           "label": "Class A/B/C public-interest visibility",
-          "line": 531,
+          "line": 529,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -791,7 +791,7 @@
         },
         {
           "label": "Forensic escalation and reconstruction sufficiency",
-          "line": 550,
+          "line": 548,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -802,7 +802,7 @@
         },
         {
           "label": "Independent and third-party audit-path availability",
-          "line": 569,
+          "line": 567,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -813,7 +813,7 @@
         },
         {
           "label": "Qualified audit pathways and non-exclusive eligibility",
-          "line": 586,
+          "line": 584,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -824,7 +824,7 @@
         },
         {
           "label": "Restriction scope and justification discipline",
-          "line": 603,
+          "line": 601,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -842,8 +842,8 @@
       "cluster_id": "CJS-3.110 \u00a75",
       "title": "Oversight: Independent Verification and Claim-Integrity Terms",
       "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
-      "start_line": 623,
-      "end_line": 787,
+      "start_line": 625,
+      "end_line": 795,
       "read_with": [],
       "direct_ch1_refs": [
         "14.2",
@@ -869,7 +869,7 @@
       "op_rules": [
         {
           "label": "independent verification and claim-integrity terms",
-          "line": 662,
+          "line": 665,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -880,7 +880,7 @@
         },
         {
           "label": "Anti-single-authority verification constraint",
-          "line": 679,
+          "line": 682,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -891,7 +891,7 @@
         },
         {
           "label": "Class-scaled template minimum mapping",
-          "line": 696,
+          "line": 699,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -902,7 +902,7 @@
         },
         {
           "label": "Material-claim verification scope",
-          "line": 713,
+          "line": 716,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -913,7 +913,7 @@
         },
         {
           "label": "Reproducibility and external evaluation viability",
-          "line": 732,
+          "line": 735,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -924,7 +924,7 @@
         },
         {
           "label": "Structured claim-testing, reliance, and correction integrity",
-          "line": 749,
+          "line": 752,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -935,7 +935,7 @@
         },
         {
           "label": "Structured review and incentive-integrity minimum",
-          "line": 766,
+          "line": 769,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -953,8 +953,8 @@
       "cluster_id": "CJS-3.110 \u00a76",
       "title": "Oversight: Integrity Assurance and Resilience Operations",
       "file": "z_corpus_joint_structure/cjs_03.110_oversight_operations.md",
-      "start_line": 788,
-      "end_line": 1157,
+      "start_line": 796,
+      "end_line": 1213,
       "read_with": [],
       "direct_ch1_refs": [
         "14.1",
@@ -981,7 +981,7 @@
       "op_rules": [
         {
           "label": "integrity assurance and resilience operations",
-          "line": 833,
+          "line": 842,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -992,7 +992,7 @@
         },
         {
           "label": "Adversarial response and revalidation non-entrenchment",
-          "line": 850,
+          "line": 859,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1003,7 +1003,7 @@
         },
         {
           "label": "Audit reconstruction and access-level continuity",
-          "line": 867,
+          "line": 876,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1014,7 +1014,7 @@
         },
         {
           "label": "Class-scaled contest-monitor independence and mandate",
-          "line": 884,
+          "line": 893,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1025,7 +1025,7 @@
         },
         {
           "label": "Containment, reversibility, and retention lifecycle coherence",
-          "line": 901,
+          "line": 916,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1036,7 +1036,7 @@
         },
         {
           "label": "Contest-integrity pathway chain",
-          "line": 918,
+          "line": 933,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1047,7 +1047,7 @@
         },
         {
           "label": "Control-failure declaration chain",
-          "line": 935,
+          "line": 950,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1058,7 +1058,7 @@
         },
         {
           "label": "Cross-institution coordination and escalation chain",
-          "line": 952,
+          "line": 967,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1069,7 +1069,7 @@
         },
         {
           "label": "External assurance trigger minimum",
-          "line": 969,
+          "line": 991,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1080,7 +1080,7 @@
         },
         {
           "label": "Incident and assurance notification urgency (NU)",
-          "line": 986,
+          "line": 1008,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1091,7 +1091,7 @@
         },
         {
           "label": "Independent verification path integrity",
-          "line": 1003,
+          "line": 1030,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1102,7 +1102,7 @@
         },
         {
           "label": "Influence-contact and lobbying boundaries",
-          "line": 1020,
+          "line": 1047,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1113,7 +1113,7 @@
         },
         {
           "label": "Integrity-trigger routing chain",
-          "line": 1042,
+          "line": 1073,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1124,7 +1124,7 @@
         },
         {
           "label": "Property-custody and incentive-separation control chain",
-          "line": 1060,
+          "line": 1093,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1135,7 +1135,7 @@
         },
         {
           "label": "Selection-funding integrity controls",
-          "line": 1077,
+          "line": 1115,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1146,7 +1146,7 @@
         },
         {
           "label": "Shared anti-capture control stack",
-          "line": 1096,
+          "line": 1143,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1157,7 +1157,7 @@
         },
         {
           "label": "Sortition and civic-lottery integrity controls",
-          "line": 1113,
+          "line": 1166,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1168,7 +1168,7 @@
         },
         {
           "label": "Three-lines assurance model",
-          "line": 1133,
+          "line": 1189,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2558,7 +2558,7 @@
       "title": "Continuity: Dependency Integrity and Disclosure Terms",
       "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
       "start_line": 50,
-      "end_line": 264,
+      "end_line": 273,
       "read_with": [],
       "direct_ch1_refs": [
         "14.1",
@@ -2601,7 +2601,7 @@
         },
         {
           "label": "Criticality and impact classification",
-          "line": 127,
+          "line": 133,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2612,7 +2612,7 @@
         },
         {
           "label": "Dependency identification and disclosure content",
-          "line": 144,
+          "line": 150,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2623,7 +2623,7 @@
         },
         {
           "label": "Domain and sector classification mapping",
-          "line": 161,
+          "line": 167,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2634,7 +2634,7 @@
         },
         {
           "label": "Hidden, indirect, and externalized risk controls",
-          "line": 179,
+          "line": 187,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2645,7 +2645,7 @@
         },
         {
           "label": "Monitoring cadence, map adequacy, and anti-evasion structure",
-          "line": 196,
+          "line": 204,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2656,7 +2656,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 213,
+          "line": 221,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2667,7 +2667,7 @@
         },
         {
           "label": "Resource and continuity dependency adequacy",
-          "line": 230,
+          "line": 238,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2678,7 +2678,7 @@
         },
         {
           "label": "Substitutability, exit constraints, and mitigation duties",
-          "line": 247,
+          "line": 256,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2696,8 +2696,8 @@
       "cluster_id": "CJS-3.130 \u00a717",
       "title": "Continuity: Interoperability, Portability, and Exit-Integrity Terms",
       "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
-      "start_line": 265,
-      "end_line": 650,
+      "start_line": 274,
+      "end_line": 678,
       "read_with": [],
       "direct_ch1_refs": [
         "14",
@@ -2730,7 +2730,7 @@
       "op_rules": [
         {
           "label": "interoperability, portability, and exit-integrity terms",
-          "line": 312,
+          "line": 321,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2741,7 +2741,7 @@
         },
         {
           "label": "Access-preserving reward and anti-warehousing controls",
-          "line": 329,
+          "line": 338,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2752,7 +2752,7 @@
         },
         {
           "label": "Closed-format justification and open-format Adoption Transition controls",
-          "line": 347,
+          "line": 358,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2763,7 +2763,7 @@
         },
         {
           "label": "Collection-time exportability and continuity-critical data integrity",
-          "line": 369,
+          "line": 383,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2774,7 +2774,7 @@
         },
         {
           "label": "Commitment, renewal, and charge-exit integrity",
-          "line": 386,
+          "line": 401,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2785,7 +2785,7 @@
         },
         {
           "label": "Continuity-preserving handoff safeguards",
-          "line": 403,
+          "line": 424,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2796,17 +2796,6 @@
         },
         {
           "label": "Dependency-based coercion and reputation-lock pathway integrity",
-          "line": 420,
-          "has_what_it_is": true,
-          "has_how_to_measure": true,
-          "has_what_must_hold": true,
-          "has_op_o": true,
-          "has_op_e": true,
-          "has_op_c": true,
-          "missing": []
-        },
-        {
-          "label": "Digital self-service pathway integrity",
           "line": 441,
           "has_what_it_is": true,
           "has_how_to_measure": true,
@@ -2817,8 +2806,19 @@
           "missing": []
         },
         {
+          "label": "Digital self-service pathway integrity",
+          "line": 464,
+          "has_what_it_is": true,
+          "has_how_to_measure": true,
+          "has_what_must_hold": true,
+          "has_op_o": true,
+          "has_op_e": true,
+          "has_op_c": true,
+          "missing": []
+        },
+        {
           "label": "Exit-feasibility disclosure and dependency transparency",
-          "line": 468,
+          "line": 493,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2829,7 +2829,7 @@
         },
         {
           "label": "High-vulnerability personal-service pathway integrity",
-          "line": 485,
+          "line": 510,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2840,7 +2840,7 @@
         },
         {
           "label": "Innovation reward boundary and anti-enclosure controls",
-          "line": 508,
+          "line": 533,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2851,7 +2851,7 @@
         },
         {
           "label": "Innovation-reward duration and reclassification controls",
-          "line": 525,
+          "line": 550,
           "has_what_it_is": true,
           "has_how_to_measure": false,
           "has_what_must_hold": false,
@@ -2865,7 +2865,7 @@
         },
         {
           "label": "Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit.",
-          "line": 535,
+          "line": 560,
           "has_what_it_is": false,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2878,7 +2878,7 @@
         },
         {
           "label": "Interchange and open-interface baseline",
-          "line": 547,
+          "line": 574,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2889,7 +2889,7 @@
         },
         {
           "label": "Lock-in and anti-coercion safeguards",
-          "line": 564,
+          "line": 591,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2900,7 +2900,7 @@
         },
         {
           "label": "Open data-format and protocol presumption",
-          "line": 581,
+          "line": 608,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2911,7 +2911,7 @@
         },
         {
           "label": "Portability quality and non-obstruction controls",
-          "line": 599,
+          "line": 627,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2922,7 +2922,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 616,
+          "line": 644,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2933,7 +2933,7 @@
         },
         {
           "label": "Right-to-exit pathway integrity",
-          "line": 633,
+          "line": 661,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2951,8 +2951,8 @@
       "cluster_id": "CJS-3.130 \u00a718",
       "title": "Continuity: Data-Retention and Lifecycle-Integrity Terms",
       "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
-      "start_line": 651,
-      "end_line": 881,
+      "start_line": 679,
+      "end_line": 909,
       "read_with": [],
       "direct_ch1_refs": [
         "14",
@@ -2975,7 +2975,7 @@
       "op_rules": [
         {
           "label": "data-retention and lifecycle-integrity terms",
-          "line": 694,
+          "line": 722,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2986,7 +2986,7 @@
         },
         {
           "label": "Accountability-preserving record minimum",
-          "line": 711,
+          "line": 739,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -2997,7 +2997,7 @@
         },
         {
           "label": "Anti-surveillance and anti-coercion accumulation limits",
-          "line": 728,
+          "line": 756,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3008,7 +3008,7 @@
         },
         {
           "label": "Classification and information-type alignment",
-          "line": 745,
+          "line": 773,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3019,7 +3019,7 @@
         },
         {
           "label": "Handoff continuity and authority-transfer lifecycle integrity",
-          "line": 762,
+          "line": 790,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3030,7 +3030,7 @@
         },
         {
           "label": "Justification and bounded-retention minimum",
-          "line": 779,
+          "line": 807,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3041,7 +3041,7 @@
         },
         {
           "label": "Lifecycle expiry, deletion, de-identification, and reclassification controls",
-          "line": 796,
+          "line": 824,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3052,7 +3052,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 813,
+          "line": 841,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3063,7 +3063,7 @@
         },
         {
           "label": "Purpose and proportionality criteria",
-          "line": 830,
+          "line": 858,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3074,7 +3074,7 @@
         },
         {
           "label": "Review, revalidation, and prohibited patterns",
-          "line": 847,
+          "line": 875,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3085,7 +3085,7 @@
         },
         {
           "label": "Transparency disclosures and stakeholder legibility",
-          "line": 864,
+          "line": 892,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3103,8 +3103,8 @@
       "cluster_id": "CJS-3.130 \u00a719",
       "title": "Continuity: Graceful Degradation and Failure-Mode Integrity Terms",
       "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
-      "start_line": 882,
-      "end_line": 1110,
+      "start_line": 910,
+      "end_line": 1138,
       "read_with": [],
       "direct_ch1_refs": [
         "13",
@@ -3125,7 +3125,7 @@
       "op_rules": [
         {
           "label": "graceful degradation and failure-mode integrity terms",
-          "line": 923,
+          "line": 951,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3136,7 +3136,7 @@
         },
         {
           "label": "Bounded operation, safe-mode transitions, and shutdown discipline",
-          "line": 940,
+          "line": 968,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3147,7 +3147,7 @@
         },
         {
           "label": "Cross-boundary propagation controls",
-          "line": 957,
+          "line": 985,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3158,7 +3158,7 @@
         },
         {
           "label": "Degraded-condition preservation order",
-          "line": 974,
+          "line": 1002,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3169,7 +3169,7 @@
         },
         {
           "label": "Fail-soft within constraints and non-externalization",
-          "line": 991,
+          "line": 1019,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3180,7 +3180,7 @@
         },
         {
           "label": "Failure-integrity minimum",
-          "line": 1008,
+          "line": 1036,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3191,7 +3191,7 @@
         },
         {
           "label": "Graceful degradation minimum and defined failure-mode coverage",
-          "line": 1025,
+          "line": 1053,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3202,7 +3202,7 @@
         },
         {
           "label": "Monitoring, transition traceability, escalation, and revalidation",
-          "line": 1042,
+          "line": 1070,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3213,7 +3213,7 @@
         },
         {
           "label": "Priority order and honest representation",
-          "line": 1059,
+          "line": 1087,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3224,7 +3224,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 1076,
+          "line": 1104,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3235,7 +3235,7 @@
         },
         {
           "label": "Signaling integrity and anti-silent-failure controls",
-          "line": 1093,
+          "line": 1121,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3253,8 +3253,8 @@
       "cluster_id": "CJS-3.130 \u00a720",
       "title": "Continuity: Reversibility and Containment Terms",
       "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
-      "start_line": 1111,
-      "end_line": 1241,
+      "start_line": 1139,
+      "end_line": 1269,
       "read_with": [],
       "direct_ch1_refs": [
         "14.1",
@@ -3277,7 +3277,7 @@
       "op_rules": [
         {
           "label": "reversibility and containment terms",
-          "line": 1156,
+          "line": 1184,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3288,7 +3288,7 @@
         },
         {
           "label": "Compensatory restoration and limitation disclosure",
-          "line": 1173,
+          "line": 1201,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3299,7 +3299,7 @@
         },
         {
           "label": "Higher-impact tested-recovery requirement",
-          "line": 1190,
+          "line": 1218,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3310,7 +3310,7 @@
         },
         {
           "label": "Irreversibility-limitation minimum",
-          "line": 1207,
+          "line": 1235,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3321,7 +3321,7 @@
         },
         {
           "label": "Rollback and containment capability",
-          "line": 1224,
+          "line": 1252,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3339,8 +3339,8 @@
       "cluster_id": "CJS-3.130 \u00a721",
       "title": "Continuity: Adversarial Robustness and Abuse-Resistance Terms",
       "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
-      "start_line": 1242,
-      "end_line": 1513,
+      "start_line": 1270,
+      "end_line": 1541,
       "read_with": [],
       "direct_ch1_refs": [
         "14.1",
@@ -3364,7 +3364,7 @@
       "op_rules": [
         {
           "label": "adversarial robustness and abuse-resistance terms",
-          "line": 1289,
+          "line": 1317,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3375,7 +3375,7 @@
         },
         {
           "label": "Adversarial robustness minimum",
-          "line": 1306,
+          "line": 1334,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3386,7 +3386,7 @@
         },
         {
           "label": "Automated auditing where feasible",
-          "line": 1323,
+          "line": 1351,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3397,7 +3397,7 @@
         },
         {
           "label": "Best-practices and external-learning revalidation",
-          "line": 1340,
+          "line": 1368,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3408,7 +3408,7 @@
         },
         {
           "label": "Defense-boundary and Rights-Floor limits",
-          "line": 1357,
+          "line": 1385,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3419,7 +3419,7 @@
         },
         {
           "label": "Detection, monitoring, and response integrity",
-          "line": 1374,
+          "line": 1402,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3430,7 +3430,7 @@
         },
         {
           "label": "False-positive and overreach governance",
-          "line": 1391,
+          "line": 1419,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3441,7 +3441,7 @@
         },
         {
           "label": "High-risk exploitation-surface controls",
-          "line": 1408,
+          "line": 1436,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3452,7 +3452,7 @@
         },
         {
           "label": "Partial-compromise resilience and graceful degradation",
-          "line": 1425,
+          "line": 1453,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3463,7 +3463,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 1442,
+          "line": 1470,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3474,7 +3474,7 @@
         },
         {
           "label": "Testing, regression, and hardening cycle obligations",
-          "line": 1459,
+          "line": 1487,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3485,7 +3485,7 @@
         },
         {
           "label": "Threat modeling and vulnerability mapping discipline",
-          "line": 1476,
+          "line": 1504,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3496,7 +3496,7 @@
         },
         {
           "label": "Threat-model transparency, auditability, and update cadence",
-          "line": 1493,
+          "line": 1521,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -3786,7 +3786,7 @@
         "cluster_id": "CJS-3.130 \u00a717",
         "title": "Continuity: Interoperability, Portability, and Exit-Integrity Terms",
         "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
-        "line": 525,
+        "line": 550,
         "rule": "Innovation-reward duration and reclassification controls",
         "missing": [
           "How to measure and assess",
@@ -3797,7 +3797,7 @@
         "cluster_id": "CJS-3.130 \u00a717",
         "title": "Continuity: Interoperability, Portability, and Exit-Integrity Terms",
         "file": "z_corpus_joint_structure/cjs_03.130_continuity_operations.md",
-        "line": 535,
+        "line": 560,
         "rule": "Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit.",
         "missing": [
           "What it is"

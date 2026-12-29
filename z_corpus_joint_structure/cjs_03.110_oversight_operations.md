@@ -64,7 +64,7 @@ This family operationalizes the **Oversight** leg of the [Constitutional Tetrad]
     - **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
     - **[CJS-3.115 §3](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (*audit process home*)
   - **Participation and accountability:**
-    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*), **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*), and **CJS-3.115 §3** (*Audit process home*);
     - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
     - **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CJS-3.120 §7** (*Participation: Quorum and Participatory Legitimacy Terms*) — Distributed and Proportional Authority
     - **CJS-3.125 §12 — Burden of Justification and Constraint**
@@ -72,7 +72,7 @@ This family operationalizes the **Oversight** leg of the [Constitutional Tetrad]
     - **CJS-3.125 §13 — Procedural Integrity and Adjudication**
     - **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
 - Constitutional basis:
-  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Oversight** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two (*Values and Principles*) basis: §14.2, §6, §12.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
@@ -269,17 +269,16 @@ Transparency, audit, and verification-integrity duties
     - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
     - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
   - **Oversight and audit:**
-    - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
-    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) (*transparency levels and audit-access terms* — annex for access levels and audit-output disclosure)
-    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) (*independent verification and claim-integrity terms* — annex for claim checking)
-    - **[CJS-3.115 §3 audit process home](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** — what / why / how / when; this section is the machine-facing annex only
+    - **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*), **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) (annex for access levels and audit-output disclosure), and **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) (annex for claim checking);
+    - **[CJS-3.115 §3 audit process home](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** — what / why / how / when (this section is the machine-facing annex only);
+    - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
   - **Participation:**
     - **CJS-3.120 §10 — Participation: disclosure sufficiency and observability terms**
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
     - Topic routing (mandatory read-with): **CJS-R19** (*integrity assurance and resilience operations*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
 - Constitutional basis:
-  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Oversight** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two (*Values and Principles*) basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
@@ -345,7 +344,7 @@ Auditability minimum and record sufficiency
 
 - **What it is**
   - **In scope:** Apply [Auditability](../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) by retaining records whose scope, provenance, intelligibility, continuity, and retention support compliance evaluation, reconstruction of material behavior, and verification of material claims.
-  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in auditability minimum and record sufficiency; the constitutional meaning of Auditability itself.
+  - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in auditability minimum and record sufficiency, as well as the constitutional meaning of Auditability itself.
 <a id="auditability-minimum-and-record-sufficiency-a"></a>
 - **How to measure and assess**
   - **Primary measure:** record scope, quality, and retention in practice
@@ -405,10 +404,9 @@ Operational transparency and structured logging requirements
       - [Subcore 4-B §4.2 Transparency levels and audit access](../subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access); and
       - [Subcore 4-B §6](../subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions).
   - **Oversight:**
-    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) — Transparency Levels and Audit Access;
+    - **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*) and **CJS-3.115 §3** (*Audit process home*) (what / why / how / when in [cjs_03.115_audit_process.md](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3), with this cluster as the access-level and output-disclosure annex);
     - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
-    - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) (*audit process home* — what / why / how / when in [cjs_03.115_audit_process.md](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3); this cluster is the access-level and output-disclosure annex)
-    - **CJS-3.110 §4 — Transparency Levels and Audit Access**
   - **Oversight and continuity:**
     - **CJS-3.110 §5 — Oversight: independent verification and claim-integrity terms**
     - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*).
@@ -416,7 +414,7 @@ Operational transparency and structured logging requirements
   - **Other corpora:**
     - [CF-15.450](../z_corpus_forum/cf_15.450_forum_continuity.md#cf-15450-forum-continuity) (*Forum continuity*) through [CF-15.460](../z_corpus_forum/cf_15.460_emergency_adjudication.md#cf-15460-emergency-adjudication) (*Emergency adjudication*) — forum continuity, fallback operation, and emergency adjudication.
 - Constitutional basis:
-  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Oversight** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two (*Values and Principles*) basis: §14.2, §17.2, §17, §19.1, §14 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
@@ -535,7 +533,7 @@ Class A/B/C public-interest visibility
 - **What it is**
   - **In scope:** For Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must cover the system purpose, classification, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance:
     - That includes, at public-baseline fidelity, a usable public view of the governing System Charter, [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), [System Data Types Record](../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record), and [System Certification Record](../z_subcore_definitions/system_certification.md#defc-s82-system-certification-record).
-    - Publication is subject to [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data handling; **Type O** is the publication posture for that floor, and **Type E** and **Type G** are source domains, not substitutes for it.
+    - Publication is subject to [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data handling. **Type O** is the publication posture for that floor, and **Type E** and **Type G** are source domains, not substitutes for it.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in class A/B/C public-interest visibility.
 <a id="class-a-b-c-public-interest-visibility-a"></a>
 - **How to measure and assess**
@@ -605,13 +603,17 @@ Restriction scope and justification discipline
 *In plain terms: access restrictions include limits on public visibility, affected-party notice, qualified audit access, forensic reconstruction, evidence review, participation records, or challenge materials.*
 
 - **What it is**
-  - **In scope:** Access restrictions include limits on public visibility, affected-party notice, qualified audit access, forensic reconstruction, evidence review, participation records, or challenge materials; they must be narrow, justified, tied to time or review points, and open to audit:
+  - **In scope:** Access restrictions include limits on public visibility, affected-party notice, qualified audit access, forensic reconstruction, evidence review, participation records, or challenge materials. They must be narrow, justified, tied to time or review points, and open to audit:
     - A dispute about access to or the scope of restricted information goes first to the restricted information authority under [CF-15.415 §10](../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-10-restricted-information-authority) (*Restricted Information Authority*), with appeal in the related forum.
     - Other restrictions that materially affect rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues must retain the applicable independent or secondary review route under [CF-15.420](../z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in restriction scope and justification discipline.
 <a id="restriction-scope-and-justification-discipline-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the reason for each restriction, what it covers, affected parties, rights-collision analysis where applicable, how long it lasts, who may review it, whether restricted-information disputes use the authority-first and related-forum appeal route or another applicable independent or secondary review route, and whether less restrictive access levels were considered
+  - **Primary measure:**
+    - the reason for each restriction, what it covers, affected parties, and rights-collision analysis where applicable;
+    - how long the restriction lasts and who may review it;
+    - whether restricted-information disputes use the authority-first and related-forum appeal route or another applicable independent or secondary review route; and
+    - whether less restrictive access levels were considered.
 
     **Primary assessment:** Evaluation must verify the reason for each restriction, what it covers, affected parties, rights-collision analysis where applicable, how long it lasts, who may review it, whether restricted-information disputes use the authority-first and related-forum appeal route or another applicable independent or secondary review route, and whether less restrictive access levels were considered.
 <a id="restriction-scope-and-justification-discipline-c"></a>
@@ -629,12 +631,13 @@ Restriction scope and justification discipline
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor, where material claims shape rights-relevant decisions
     - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**
   - **Joint Structure:**
-    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*).
-    - **[CJS-3.115 §3](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (*audit process home*)
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*);
+    - **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*) and **[CJS-3.115 §3](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** (*audit process home*);
+    - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*).
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Oversight** leg, **Flourishing** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two (*Values and Principles*) basis: §14.2, §5.1, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
@@ -717,11 +720,11 @@ Material-claim verification scope
 - **What it is**
   - **In scope:** Material claims about behavior, compliance, impact, safety, reliability, environmental effects, information integrity, governance, or algorithms must be independently verifiable where feasible:
     - The required form and degree of reproducibility, including replication where the standard calls for it, are set in published expert-evidence standards by Technical Forums under [Chapter Sixteen §3.2 (*Technical Forum Domains*)](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [CF-15.440 (*Technical specialist forums and specialist chambers*), §§3 and 7–10](../z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md#cf-15440-4-core-functions).
-    - The lead forum applies the standard to the case; a stricter application remains available where the Constitution or materially distinct facts require it.
+    - The lead forum applies the standard to the case. A stricter application remains available where the Constitution or materially distinct facts require it.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in material-claim verification scope.
 <a id="material-claim-verification-scope-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** evaluation must match each claim family with the verification path and published Technical Forum evidence standard that governs its reproducibility; the lead forum records any case-specific stricter application or variance with reasons
+  - **Primary measure:** evaluation must match each claim family with the verification path and published Technical Forum evidence standard that governs its reproducibility. The lead forum records any case-specific stricter application or variance with reasons.
 
     **Primary assessment:** Evaluation must verify that each claim family has a practical independent verification path, that the applicable published Technical Forum standard sets the required reproducibility and replication degree, and that the lead forum applies it or gives reasons for a stricter application or permitted variance.
 <a id="material-claim-verification-scope-c"></a>
@@ -768,7 +771,9 @@ Structured review and incentive-integrity minimum
 *In plain terms: review processes for material claims must distinguish evidence quality from prestige, revenue, ranking, political pressure, or institutional convenience.*
 
 - **What it is**
-  - **In scope:** Review processes for material claims must distinguish evidence quality from prestige, revenue, ranking, political pressure, or institutional convenience. Review dimensions must be explicit enough to separate method quality, data integrity, inferential validity, uncertainty, reproducibility, conflict exposure, interpretive restraint, and fit between evidence and conclusion. Publication, review, curation, funding, archival custody, reputation, and reliance functions should remain separable unless bundling is justified and reviewable.
+  - **In scope:** Review processes for material claims must distinguish evidence quality from prestige, revenue, ranking, political pressure, or institutional convenience:
+    - Review dimensions must be explicit enough to separate method quality, data integrity, inferential validity, uncertainty, reproducibility, conflict exposure, interpretive restraint, and fit between evidence and conclusion.
+    - Publication, review, curation, funding, archival custody, reputation, and reliance functions should remain separable unless bundling is justified and reviewable.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in structured review and incentive-integrity minimum.
 <a id="structured-review-and-incentive-integrity-minimum-a"></a>
 - **How to measure and assess**
@@ -781,7 +786,10 @@ Structured review and incentive-integrity minimum
     **Primary assessment:** Evaluation must verify that review records distinguish verified criticism, unresolved concern, requested clarification, value judgment, and reliance consequence; that signed, pseudonymous, confidential, or specialist review modes remain auditable where used; that bundled prestige, revenue, ranking, curation, or funding structures do not control access, correction, or reliance without independent audit; and that incentives for hiring, promotion, grantmaking, procurement, ranking, adoption, or standing do not primarily reward opaque prestige proxies, selective-publication bias, hype inflation, citation cartels, suppression of competing results, or concealment of correction history.
 <a id="structured-review-and-incentive-integrity-minimum-c"></a>
 - **What must hold**
-  - **Primary failure:** A claim-review pathway fails if it treats a single opaque accept/reject decision as sufficient for material reliance, lets prestige or closed ranking substitute for evidence quality, suppresses good-faith replication or critique, hides reviewer conflicts or editorial overrides from qualified audit, or punishes correction while rewarding concealment.
+  - **Primary failure:** A claim-review pathway fails if it:
+    - treats a single opaque accept/reject decision as sufficient for material reliance, or lets prestige or closed ranking substitute for evidence quality;
+    - suppresses good-faith replication or critique, or hides reviewer conflicts or editorial overrides from qualified audit; or
+    - punishes correction while rewarding concealment.
 
 ---
 
@@ -790,7 +798,8 @@ Structured review and incentive-integrity minimum
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract; [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router.
+  - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*) shared implementation-corpus contract.
+  - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router.
   - Core definitions for auditability, verifiability, reversibility, dependency, cascading failure, adversarial conditions, and trustworthiness.
   - Topic routing (primary owner): **CJS-R19** (*integrity assurance and resilience operations*) in **CJS-0.105 §1** (*Cross-File Routing*). Mandatory read-with:
     - **Joint Structure:**
@@ -803,7 +812,7 @@ Structured review and incentive-integrity minimum
     - **Forum:**
       - **CF-15.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
 - Constitutional basis:
-  - Constitutional frame: **Oversight** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Oversight** leg, **Continuity** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Cross-leg note: integrative with **Accountability** where contest, correction, and assurance routing are implicated.
   - Continuity disambiguation: Distinguish constitutional **Continuity** aim from operational resilience or protocol continuity.
   - Chapter Two (*Values and Principles*) basis: §14.1, §14.2, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
@@ -886,7 +895,10 @@ Class-scaled contest-monitor independence and mandate
 *In plain terms: where Class A or Class B systems, high-impact institutional decisions, or forum-adjacent pathways require contest-integrity monitoring, the monitor needs a published mandate, independence from the contested operation, limits on merits decisions, and a reporting route to assurance or equivalent review.*
 
 - **What it is**
-  - **In scope:** Where Class A or Class B systems, high-impact institutional decisions, or forum-adjacent pathways require contest-integrity monitoring, the monitoring function must have a published mandate, independence or functional independence from the contested operational scope, explicit limits on merits adjudication unless separately authorized, and a reporting path into an assurance or equivalent review line.
+  - **In scope:** Where Class A or Class B systems, high-impact institutional decisions, or forum-adjacent pathways require contest-integrity monitoring, the monitoring function must have:
+    - a published mandate and independence or functional independence from the contested operational scope;
+    - explicit limits on merits adjudication unless separately authorized; and
+    - a reporting path into an assurance or equivalent review line.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in class-scaled contest-monitor independence and mandate.
 <a id="class-scaled-contest-monitor-independence-and-mandate-a"></a>
 - **How to measure and assess**
@@ -895,7 +907,10 @@ Class-scaled contest-monitor independence and mandate
     **Primary assessment:** Evaluation must verify monitor appointment authority, conflicts and recusal controls, reporting line, cadence scaled to class or stewardship level, exclusions from binding merits decisions, access to contest-pathway and evidence records, and escalation routes for structural contest failure.
 <a id="class-scaled-contest-monitor-independence-and-mandate-c"></a>
 - **What must hold**
-  - **Primary failure:** A monitoring arrangement fails if the contested operational owner controls the monitoring path without an independence safeguard, if the mandate is unpublished or ambiguous, if monitoring silently becomes case-specific merits adjudication, or if Class A scope lacks independent or functionally independent participation where feasible.
+  - **Primary failure:** A monitoring arrangement fails if:
+    - the contested operational owner controls the monitoring path without an independence safeguard, or the mandate is unpublished or ambiguous;
+    - monitoring silently becomes case-specific merits adjudication; or
+    - Class A scope lacks independent or functionally independent participation where feasible.
 
 <a id="containment-reversibility-and-retention-lifecycle-coherence"></a>
 Containment, reversibility, and retention lifecycle coherence
@@ -958,12 +973,19 @@ Cross-institution coordination and escalation chain
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in cross-institution coordination and escalation chain.
 <a id="cross-institution-coordination-and-escalation-chain-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** conflict-order handling, deadlock-breaker path, evidence-sharing boundaries, accountability assignment, external-review triggers for persistent internal deadlock, independent-investigative-service backup routing under [**CF-15.435**](../z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent investigative service and prosecution interface*), cross-forum anti-self-judging routing under `core_15.000_forum.md` **Chapter Fifteen** (*Standards, Routing, and Forum Cases*), and records sufficient to review transfer, recusal, unavailability, backup designation, and lawful-panel formation
+  - **Primary measure:**
+    - conflict-order handling, deadlock-breaker path, evidence-sharing boundaries, accountability assignment, and external-review triggers for persistent internal deadlock;
+    - independent-investigative-service backup routing under [**CF-15.435**](../z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent investigative service and prosecution interface*);
+    - cross-forum anti-self-judging routing under `core_15.000_forum.md` **Chapter Fifteen** (*Standards, Routing, and Forum Cases*); and
+    - records sufficient to review transfer, recusal, unavailability, backup designation, and lawful-panel formation.
 
     **Primary assessment:** Evaluation must verify conflict-order handling, deadlock-breaker path, evidence-sharing boundaries, accountability assignment, external-review triggers for persistent internal deadlock, independent-investigative-service backup routing under [**CF-15.435**](../z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent investigative service and prosecution interface*), cross-forum anti-self-judging routing under `core_15.000_forum.md` **Chapter Fifteen** (*Standards, Routing, and Forum Cases*), and records sufficient to review transfer, recusal, unavailability, backup designation, and lawful-panel formation.
 <a id="cross-institution-coordination-and-escalation-chain-c"></a>
 - **What must hold**
-  - **Primary failure:** Leave shared jurisdiction without a usable escalation path, to resolve deadlock through the institution whose independence is materially contested, to transfer matters without a reasoned record, or to let emergency incapacity, concentration, capture indicators, local enforcement involvement, security-service involvement, private-contractor involvement, or parallel-body involvement defeat independent backup routing.
+  - **Primary failure:**
+    - Leave shared jurisdiction without a usable escalation path, or resolve deadlock through the institution whose independence is materially contested;
+    - transfer matters without a reasoned record; or
+    - let emergency incapacity, concentration, capture indicators, local enforcement involvement, security-service involvement, private-contractor involvement, or parallel-body involvement defeat independent backup routing.
 
 <a id="external-assurance-trigger-minimum"></a>
 External assurance trigger minimum
@@ -988,11 +1010,16 @@ Incident and assurance notification urgency (NU)
 *In plain terms: material control failures, integrity incidents, data-handling incidents, and verified corruption or fraud discoveries must trigger notice on a default urgency schedule scaled to harm, reversibility, data sensitivity, dependency, and class.*
 
 - **What it is**
-  - **In scope:** Material control failures, integrity incidents, data-handling incidents, and verified corruption or fraud discoveries must trigger notice on a default urgency schedule scaled to harm, reversibility, data-type sensitivity, dependency, and class. Routine annual or other baseline attestations do not replace incident-driven notice. Institutions must publish their notice windows for each [Notification Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i29-notification-urgency) band, no longer than the Chapter Three (*Foundational Definitions*) defaults.
+  - **In scope:** Material control failures, integrity incidents, data-handling incidents, and verified corruption or fraud discoveries must trigger notice on a default urgency schedule scaled to harm, reversibility, data-type sensitivity, dependency, and class:
+    - Routine annual or other baseline attestations do not replace incident-driven notice.
+    - Institutions must publish their notice windows for each [Notification Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i29-notification-urgency) band, no longer than the Chapter Three (*Foundational Definitions*) defaults.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in incident and assurance notification urgency (NU).
 <a id="incident-and-assurance-notification-urgency-nu-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** published default notice windows for each **NU** band, affected-party notice routes, independent-challenge and independent-assurance notice routes, evidence-preservation steps, delay justification where Type S or protected-investigation constraints narrow immediate public detail, and escalation when notice is suppressed or deferred beyond the published window
+  - **Primary measure:**
+    - published default notice windows for each **NU** band, affected-party notice routes, and independent-challenge and independent-assurance notice routes;
+    - evidence-preservation steps and delay justification where Type S or protected-investigation constraints narrow immediate public detail; and
+    - escalation when notice is suppressed or deferred beyond the published window.
 
     **Primary assessment:** Evaluation must verify published default notice windows for each **NU** band, affected-party notice routes, independent-challenge and independent-assurance notice routes, evidence-preservation steps, delay justification where Type S or protected-investigation constraints narrow immediate public detail, and escalation when notice is suppressed or deferred beyond the published window.
 <a id="incident-and-assurance-notification-urgency-nu-c"></a>
@@ -1025,10 +1052,14 @@ Influence-contact and lobbying boundaries
   - **In scope:** Where an [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) could materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a member, panelist, staff member, facilitator, briefing source, or appointing authority, the owner text must maintain:
     - published contact rules, an independent contact record, disclosure of material contacts in the matter record, and routing of offers and pressure as integrity triggers;
     - post-service and prospective-role conflict rules, rules for contact made by, through, or at the scale of a system (including approach aimed at systems the covered body uses), and a lawful-advocacy carve-out.
-  - **Out of scope:** open advocacy, petition, and public comment made on the matter record; ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in influence-contact and lobbying boundaries.
+  - **Out of scope:** open advocacy, petition, and public comment made on the matter record, as well as ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in influence-contact and lobbying boundaries.
 <a id="influence-contact-and-lobbying-boundaries-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** published contact rules by covered body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available
+  - **Primary measure:**
+    - published contact rules by covered body and matter type, the independent influence-contact record, and time from contact to disclosure in the matter record;
+    - routed offers and pressure incidents, and post-service and prospective-role disclosures and clearances;
+    - system-attributed contacts, the verified-distinct count for each bulk campaign, and automated contact blocked on private channels; and
+    - disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available.
 
     **Primary assessment:** Evaluation must verify the published contact rules by covered body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available, and that a sample of decisions can be reconstructed against the contact record.
 <a id="influence-contact-and-lobbying-boundaries-c"></a>
@@ -1054,7 +1085,9 @@ Integrity-trigger routing chain
     **Primary assessment:** Evaluation must verify that intake, triage, evidence custody, independence review, recusal or anti-self-judging controls, cross-institution escalation, forum or specialist support, remediation, disclosure, and referral duties are assigned to the correct owner sections and remain auditable across transfers.
 <a id="integrity-trigger-routing-chain-c"></a>
 - **What must hold**
-  - **Primary failure:** Resolve an integrity trigger by local institutional narration alone when system, forum, assurance, or classification owners are materially implicated, or to use a CJS routing label as a substitute for Subcore 10-D measurement, Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation proceedings, CI sanctions, or CF forum procedure.
+  - **Primary failure:**
+    - Resolve an integrity trigger by local institutional narration alone when system, forum, assurance, or classification owners are materially implicated; or
+    - use a CJS routing label as a substitute for Subcore 10-D measurement, Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation proceedings, CI sanctions, or CF forum procedure.
 
 <a id="property-custody-and-incentive-separation-control-chain"></a>
 Property-custody and incentive-separation control chain
@@ -1062,7 +1095,9 @@ Property-custody and incentive-separation control chain
 *In plain terms: where an implementation pathway uses seizure, impoundment, quarantine, forfeiture, turnover incentives, bounty-like payments, or custody of restricted assets, it must keep eligibility, custody, enforcement, payout, contest, time limits, and audit records traceable and sufficiently separate to reduce false claims, collusion, selective targeting, and capture.*
 
 - **What it is**
-  - **In scope:** Where an implementation pathway uses seizure, impoundment, quarantine, forfeiture, voluntary turnover incentives, bounty-like payments, custody of restricted assets, or comparable compliance-linked deprivation, that implementation pathway must keep eligibility criteria, custody authority, incentive adjudication, enforcement execution, fund disbursement, contest access, time limits, and audit records structurally traceable and, where practical, separated enough to reduce false-claim pressure, collusion, selective targeting, and capture.
+  - **In scope:** Where an implementation pathway uses seizure, impoundment, quarantine, forfeiture, voluntary turnover incentives, bounty-like payments, custody of restricted assets, or comparable compliance-linked deprivation, that implementation pathway must:
+    - keep eligibility criteria, custody authority, incentive adjudication, enforcement execution, fund disbursement, contest access, time limits, and audit records structurally traceable; and
+    - where practical, separate those functions enough to reduce false-claim pressure, collusion, selective targeting, and capture.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in property-custody and incentive-separation control chain.
 <a id="property-custody-and-incentive-separation-control-chain-a"></a>
 - **How to measure and assess**
@@ -1071,7 +1106,10 @@ Property-custody and incentive-separation control chain
     **Primary assessment:** Evaluation must verify the link to a binding compliance finding or lawful remedial predicate, notice where feasible, contest or review pathways, custody and payout owners, conflict disclosures, anti-gaming controls, evidence-preservation records, sunset or reauthorization points, and treatment of non-culpable holders where applicable.
 <a id="property-custody-and-incentive-separation-control-chain-c"></a>
 - **What must hold**
-  - **Primary failure:** A custody or incentive pathway fails if payout adjudication controls seizure execution without safeguards, if incentives reward accusation without verified predicate, if asset custody or fund disbursement cannot be reconstructed, if time limits or contest paths are absent, or if the implementation pathway is used as a pretext for retaliation, harassment, essential-access denial, or selective enforcement.
+  - **Primary failure:** A custody or incentive pathway fails if:
+    - payout adjudication controls seizure execution without safeguards, or incentives reward accusation without verified predicate;
+    - asset custody or fund disbursement cannot be reconstructed, or time limits or contest paths are absent; or
+    - the implementation pathway is used as a pretext for retaliation, harassment, essential-access denial, or selective enforcement.
 
 <a id="selection-funding-integrity-controls"></a>
 Selection-funding integrity controls
@@ -1079,11 +1117,20 @@ Selection-funding integrity controls
 *In plain terms: where campaigning, nomination, or competitive appointment selects governing authority, the owner text must set eligible-source and outside-influence rules, prevent circumvention, publish donor limits and sources, provide independent audit and outcome review, and route violations as integrity triggers.*
 
 - **What it is**
-  - **In scope:** Where a legitimacy mechanism selects governing authority through campaigning, nomination, or competitive appointment, the owner text must maintain an eligible-source rule, an outside-influence bar, anti-circumvention rules, a published donor cap and third-party limit, a public register of real sources, independent audit, an outcome review, and routing of violations as integrity triggers.
-  - **Out of scope:** sortition, which has its own integrity controls; ratification votes of member bodies in federated or treaty designs; ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in selection-funding integrity controls.
+  - **In scope:** Where a legitimacy mechanism selects governing authority through campaigning, nomination, or competitive appointment, the owner text must maintain:
+    - an eligible-source rule, an outside-influence bar, and anti-circumvention rules;
+    - a published donor cap and third-party limit, and a public register of real sources; and
+    - independent audit, an outcome review, and routing of violations as integrity triggers.
+  - **Out of scope:**
+    - sortition, which has its own integrity controls;
+    - ratification votes of member bodies in federated or treaty designs; and
+    - ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in selection-funding integrity controls.
 <a id="selection-funding-integrity-controls-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the share of selection funds by source type and from the largest donors, the donor cap and third-party limit against their defaults with published reasons for any departure, time from gift to public register entry, aggregation of related donors, protected-identity requests and their verification, audit, clawback, and disqualification outcomes, and the outcome review, including any shift of funding into channels the rules do not cover
+  - **Primary measure:**
+    - the share of selection funds by source type and from the largest donors, and the donor cap and third-party limit against their defaults with published reasons for any departure;
+    - time from gift to public register entry, aggregation of related donors, and protected-identity requests and their verification; and
+    - audit, clawback, and disqualification outcomes, and the outcome review, including any shift of funding into channels the rules do not cover.
 
     **Primary assessment:** Evaluation must verify the share of selection funds by source type and from the largest donors, the donor cap and third-party limit against their defaults with published reasons for any departure, time from gift to public register entry, aggregation of related donors, protected-identity requests and their verification, audit, clawback, and disqualification outcomes, and the outcome review, including any shift of funding into channels the rules do not cover.
 <a id="selection-funding-integrity-controls-c"></a>
@@ -1098,16 +1145,22 @@ Shared anti-capture control stack
 *In plain terms: where corruption, fraud, self-dealing, procurement or assurance capture, concealed-interest abuse, retaliation-linked concealment, or similar failures could materially affect implementation, the owner text must map controls, protect intake and evidence, and assign accountable response duties.*
 
 - **What it is**
-  - **In scope:** Where corruption, fraud, self-dealing, procurement capture, assurance capture, concealed-interest abuse, retaliation-linked concealment, or comparable integrity failure could materially affect implementation duties, the relevant owner text must maintain a risk-scoped control map, sensitive-activity controls, protected intake, evidence custody, and accountable response duties. It carries out the integrity control map of [Subcore 4-F §3.3 Integrity Control Map](../subcore_04.060_integrity_triggers_enforcement.md#33-integrity-control-map) and does not narrow it.
+  - **In scope:** Where corruption, fraud, self-dealing, procurement capture, assurance capture, concealed-interest abuse, retaliation-linked concealment, or comparable integrity failure could materially affect implementation duties, the relevant owner text must maintain:
+    - a risk-scoped control map, sensitive-activity controls, protected intake, evidence custody, and accountable response duties;
+    - this carries out the integrity control map of [Subcore 4-F §3.3 Integrity Control Map](../subcore_04.060_integrity_triggers_enforcement.md#33-integrity-control-map) and does not narrow it.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in shared anti-capture control stack.
 <a id="shared-anti-capture-control-stack-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** sensitive transactions, approvals, investigations, procurement, licensing, adjudication-support, payout, disbursement, assurance, and protected-escalation lanes have named owners, evidence artifacts, review cadence, independence safeguards, records sufficient for reconstruction, and escalation triggers for credible or repeated failures
+  - **Primary measure:** sensitive transactions, approvals, investigations, procurement, licensing, adjudication-support, payout, disbursement, assurance, and protected-escalation lanes have:
+    - named owners, evidence artifacts, review cadence, and independence safeguards; and
+    - records sufficient for reconstruction and escalation triggers for credible or repeated failures.
 
     **Primary assessment:** Evaluation must verify that sensitive transactions, approvals, investigations, procurement, licensing, adjudication-support, payout, disbursement, assurance, and protected-escalation lanes have named owners, evidence artifacts, review cadence, independence safeguards, records sufficient for reconstruction, and escalation triggers for credible or repeated failures.
 <a id="shared-anti-capture-control-stack-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat anti-capture control as satisfied when controls are undocumented, owned by the subject of the allegation without an independence safeguard, disconnected from protected reporting, unsupported by reconstruction records, or unable to trigger assurance, escalation, remediation, sanction, restitution, clawback, or lawful referral where required.
+  - **Primary failure:** Treat anti-capture control as satisfied when controls are:
+    - undocumented, owned by the subject of the allegation without an independence safeguard, or disconnected from protected reporting; or
+    - unsupported by reconstruction records, or unable to trigger assurance, escalation, remediation, sanction, restitution, clawback, or lawful referral where required.
 
 <a id="sortition-and-civic-lottery-integrity-controls"></a>
 Sortition and civic-lottery integrity controls
@@ -1122,7 +1175,10 @@ Sortition and civic-lottery integrity controls
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in sortition and civic-lottery integrity.
 <a id="sortition-and-civic-lottery-integrity-controls-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, compensation and accommodation design, conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records
+  - **Primary measure:**
+    - the draw method, representative or stratification design where used, source-list custody, exclusion reasons, and replacement records;
+    - compensation and accommodation design, conflict screening, briefing and facilitation independence, and staff-support boundaries; and
+    - communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 
     **Primary assessment:** Evaluation must verify the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, compensation and accommodation design, conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 <a id="sortition-and-civic-lottery-integrity-controls-c"></a>

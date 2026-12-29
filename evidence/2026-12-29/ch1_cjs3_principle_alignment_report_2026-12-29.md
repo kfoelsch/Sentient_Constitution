@@ -52,8 +52,8 @@ CJS operational cluster has review items requiring editorial judgment before it 
 
 - **CJS-3.125 §15** `z_corpus_joint_structure/cjs_03.125_accountability_operations.md`:1227: Harm reports and corrective notices missing How to measure and assess, What must hold
 - **CJS-3.125 §15** `z_corpus_joint_structure/cjs_03.125_accountability_operations.md`:1236: The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance). missing What it is
-- **CJS-3.130 §17** `z_corpus_joint_structure/cjs_03.130_continuity_operations.md`:525: Innovation-reward duration and reclassification controls missing How to measure and assess, What must hold
-- **CJS-3.130 §17** `z_corpus_joint_structure/cjs_03.130_continuity_operations.md`:535: Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit. missing What it is
+- **CJS-3.130 §17** `z_corpus_joint_structure/cjs_03.130_continuity_operations.md`:550: Innovation-reward duration and reclassification controls missing How to measure and assess, What must hold
+- **CJS-3.130 §17** `z_corpus_joint_structure/cjs_03.130_continuity_operations.md`:560: Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit. missing What it is
 
 ## Remediation Roadmap
 

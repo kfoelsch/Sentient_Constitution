@@ -56,7 +56,7 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
     - [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*)
   - **Joint Structure:**
     - **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*);
-    - **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.130 §17** (*Continuity: Interoperability, Portability, and Exit-Integrity Terms*), **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*), and **CJS-3.115 §3** (*Audit process home*);
     - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*);
   - **Other corpora:**
     - **CI-4.215** (*Resource stewardship and incentive integrity*).
@@ -64,7 +64,7 @@ This family operationalizes the constitutional [Continuity aim](../core_00.000_p
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Continuity band** leg, **Continuity** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — not protocol or forum continuity alone.
   - Chapter Two (*Values and Principles*) basis: §14.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
@@ -112,16 +112,22 @@ Care, respite, and support-dependency adequacy
 *In plain terms: Where care or support is a material dependency, the map must treat it as operational capacity and identify coverage, relief, and accessibility constraints.*
 
 - **What it is**
-  - **In scope:** Where a service pathway, institution, or supervised system materially depends on unpaid care, paid care, respite, elder or disability support, substrate maintenance, or comparable dependency labor, the dependency map must treat that support as operational capacity rather than private background. It must identify substitution pathways, respite availability, crisis coverage, accessibility constraints, and whether carers or dependents can access relief without abandonment, retaliation, or unreasonable eligibility burden.
+  - **In scope:** Where a service pathway, institution, or supervised system materially depends on unpaid care, paid care, respite, elder or disability support, substrate maintenance, or comparable dependency labor, the dependency map must treat that support as operational capacity rather than private background:
+    - It must identify substitution pathways, respite availability, crisis coverage, and accessibility constraints.
+    - It must identify whether carers or dependents can access relief without abandonment, retaliation, or unreasonable eligibility burden.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in care, respite, and support-dependency adequacy.
 <a id="care-respite-and-support-dependency-adequacy-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** funding, staffing, scheduling, accessibility, household or platform dependence, market intermediaries, care-recipient safety, carer exploitation risk, and continuity of support together. Reviewers must verify that dependency concentration, reproductive or embodiment-related labor, and maintenance burdens are visible enough for governance, fiscal, labor, and service-routing decisions, while institutional program design remains with the applicable **CI** owner section
+  - **Primary measure:** funding, staffing, scheduling, accessibility, household or platform dependence, market intermediaries, care-recipient safety, carer exploitation risk, and continuity of support together:
+    - Reviewers must verify that dependency concentration, reproductive or embodiment-related labor, and maintenance burdens are visible enough for governance, fiscal, labor, and service-routing decisions, while institutional program design remains with the applicable **CI** owner section.
 
     **Primary assessment:** Evaluation must compare funding, staffing, scheduling, accessibility, household or platform dependence, market intermediaries, care-recipient safety, carer exploitation risk, and continuity of support together. Reviewers must verify that dependency concentration, reproductive or embodiment-related labor, and maintenance burdens are visible enough for governance, fiscal, labor, and service-routing decisions, while institutional program design remains with the applicable **CI** owner section.
 <a id="care-respite-and-support-dependency-adequacy-c"></a>
 - **What must hold**
-  - **Primary failure:** A service pathway fails if it claims continuity or access while hiding material care labor, making crisis support practically unavailable, treating reproductive or maintenance labor as an invisible default obligation, or using eligibility, payment, platform, household, or service-routing structures that predictably abandon carers or dependents without proportionate justification and usable remedy.
+  - **Primary failure:** A service pathway fails if it:
+    - claims continuity or access while hiding material care labor or making crisis support practically unavailable;
+    - treats reproductive or maintenance labor as an invisible default obligation; or
+    - uses eligibility, payment, platform, household, or service-routing structures that predictably abandon carers or dependents without proportionate justification and usable remedy.
 
 <a id="criticality-and-impact-classification"></a>
 Criticality and impact classification
@@ -168,7 +174,9 @@ Domain and sector classification mapping
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in domain and sector classification mapping.
 <a id="domain-and-sector-classification-mapping-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** domain maps cover material sectors such as food, extractive, built-environment, energy, transport, manufacturing, health, communications, finance, insurance, education, and knowledge infrastructure where present, and that the map supports proportional burden, audit, oversight, purchasing, participation, and exit planning rather than serving as a static label
+  - **Primary measure:**
+    - domain maps cover material sectors such as food, extractive, built-environment, energy, transport, manufacturing, health, communications, finance, insurance, education, and knowledge infrastructure where present; and
+    - the map supports proportional burden, audit, oversight, purchasing, participation, and exit planning rather than serving as a static label.
 
     **Primary assessment:** Reviewers must verify that domain maps cover material sectors such as food, extractive, built-environment, energy, transport, manufacturing, health, communications, finance, insurance, education, and knowledge infrastructure where present, and that the map supports proportional burden, audit, oversight, purchasing, participation, and exit planning rather than serving as a static label.
 <a id="domain-and-sector-classification-mapping-c"></a>
@@ -232,7 +240,8 @@ Resource and continuity dependency adequacy
 *In plain terms: Where continuity depends on institutional resources, the dependency map must assess their adequacy, substitutability, and resilience under normal and stressed conditions.*
 
 - **What it is**
-  - **In scope:** When continuity, constitutional performance, or supervised operation depends on funding, staffing, compute, bandwidth, facilities, supplier capacity, reserve capacity, or comparable institutional resources, the dependency map must identify whether those resources are adequate, substitutable, and resilient under normal, degraded, and foreseeable stress conditions.
+  - **In scope:** When continuity, constitutional performance, or supervised operation depends on funding, staffing, compute, bandwidth, facilities, supplier capacity, reserve capacity, or comparable institutional resources, the dependency map must identify whether those resources are:
+    - adequate, substitutable, and resilient under normal, degraded, and foreseeable stress conditions.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in resource and continuity dependency adequacy.
 <a id="resource-and-continuity-dependency-adequacy-a"></a>
 - **How to measure and assess**
@@ -283,7 +292,7 @@ Substitutability, exit constraints, and mitigation duties
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Continuity band** leg, **Continuity** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — exit paths preserve lawful agency and system survivability.
   - Chapter Two (*Values and Principles*) basis: §14.1, §17.1, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
@@ -331,12 +340,14 @@ Access-preserving reward and anti-warehousing controls
 *In plain terms: Where feasible reward mechanisms differ, prefer the least restrictive one that can sustain innovation; the Type T use-it-or-return-it rule applies where relevant.*
 
 - **What it is**
-  - **In scope:** Where multiple reward mechanisms are feasible, implementation should prefer the least restrictive mechanism that can sustain future innovation — including attribution, milestone prizes, public or cooperative buyouts, levy-funded reward pools, pooled or standardized licensing, compulsory-access tools, or equivalent public-access regimes — before broad exclusion rights for high-dependency domains:
+  - **In scope:** Where multiple reward mechanisms are feasible, implementation should prefer the least restrictive mechanism that can sustain future innovation before broad exclusion rights for high-dependency domains:
+    - Examples include attribution, milestone prizes, public or cooperative buyouts, levy-funded reward pools, pooled or standardized licensing, compulsory-access tools, or equivalent public-access regimes.
     - Where rights in a work have been assigned as **Type T**, the use-it-or-return-it rule in [Subcore 4-E §7.1 Type T Access and Handling Duties](../subcore_04.050_data_types_creative_works_and_grants.md#71-type-t-access-and-handling-duties) applies.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in access-preserving reward and anti-warehousing.
 <a id="access-preserving-reward-and-anti-warehousing-controls-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** whether compulsory license, access order, buyout, sunset acceleration, interface condition, interoperability condition, reward conversion, or equivalent corrective path is available where a claim is materially necessary for survival-relevant systems, standards-setting interfaces, public-interest implementation, or high-dependency handoff and continuity
+  - **Primary measure:** whether a corrective path (compulsory license, access order, buyout, sunset acceleration, interface condition, interoperability condition, reward conversion, or equivalent) is available where a claim is materially necessary for:
+    - survival-relevant systems, standards-setting interfaces, public-interest implementation, or high-dependency handoff and continuity.
 
     **Primary assessment:** Evaluation must verify whether compulsory license, access order, buyout, sunset acceleration, interface condition, interoperability condition, reward conversion, or equivalent corrective path is available where a claim is materially necessary for survival-relevant systems, standards-setting interfaces, public-interest implementation, or high-dependency handoff and continuity.
 <a id="access-preserving-reward-and-anti-warehousing-controls-c"></a>
@@ -351,7 +362,10 @@ Closed-format justification and open-format Adoption Transition controls
 - **What it is**
   - **In scope:** Justification, disclosure, and Adoption Transition duties for closed formats, interfaces, and protocols under [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*).
     - A closed choice is justified only where no open alternative meets a material requirement — such as fidelity, performance, safety, security, accessibility, or a specialized function:
-      - Where one is used, the system must record the justification in auditable form, offer the best available open export and disclose what it loses, document the closed format enough to enable migration or deposit that documentation with an independent escrow, and review the choice periodically and at each materially impactful certification or revalidation.
+      - Where one is used, the system must:
+        - record the justification in auditable form, and offer the best available open export and disclose what it loses;
+        - document the closed format enough to enable migration or deposit that documentation with an independent escrow; and
+        - review the choice periodically and at each materially impactful certification or revalidation.
     - Systems already in operation when the sub-article first applies must disclose a migration plan and meet the interoperability, internal-format, and public-data duties within one year by default.
     - Adopters may set a different period for classes of systems with published justification, and individual extensions require documented, reviewable, time-bound justification.
     - The exit duty is not subject to transition.
@@ -371,7 +385,8 @@ Collection-time exportability and continuity-critical data integrity
 *In plain terms: Continuity-critical data must be exportable under disclosed paths unless protected boundaries or lawful non-disclosure require a limit; disclose limits and lawful substitutes before commitment.*
 
 - **What it is**
-  - **In scope:** Systems must not collect or retain continuity-critical sentient data in forms that cannot be exported, migrated, or transferred under disclosed continuity and export paths, except where **Necessity** requires confidentiality, security, **Type N** or comparable protected-boundary constraints, or lawful non-disclosure. Where export is limited, the limitation, scope, and any lawful substitute export path must be disclosed before commitment.
+  - **In scope:** Systems must not collect or retain continuity-critical sentient data in forms that cannot be exported, migrated, or transferred under disclosed continuity and export paths, except where **Necessity** requires confidentiality, security, **Type N** or comparable protected-boundary constraints, or lawful non-disclosure.
+    - Where export is limited, the limitation, scope, and any lawful substitute export path must be disclosed before commitment.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in collection-time exportability and continuity-critical data integrity.
 <a id="collection-time-exportability-and-continuity-critical-data-integrity-a"></a>
 - **How to measure and assess**
@@ -388,16 +403,22 @@ Commitment, renewal, and charge-exit integrity
 *In plain terms: Material paid commitments require informed agreement and disclosure of charges, renewal, and exit terms, and valid self-service cancellation or downgrade must be honored.*
 
 - **What it is**
-  - **In scope:** Paid commitments, renewals, trial-to-paid conversions, recurring charges, subscriptions, memberships, paid plans, and transaction-linked charges must rest on affirmative, informed commitment where material, must disclose amount, timing, renewal, bundled entitlements, and exit consequences before commitment, and must honor a valid cancellation, downgrade, or withdrawal instruction through the published self-service pathway.
+  - **In scope:** Paid commitments, renewals, trial-to-paid conversions, recurring charges, subscriptions, memberships, paid plans, and transaction-linked charges must:
+    - rest on affirmative, informed commitment where material, and disclose amount, timing, renewal, bundled entitlements, and exit consequences before commitment; and
+    - honor a valid cancellation, downgrade, or withdrawal instruction through the published self-service pathway.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in commitment, renewal, and charge-exit integrity.
 <a id="commitment-renewal-and-charge-exit-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** commitment, renewal, billing, downgrade, cancellation, partial-exit, and evidence-of-release records together, including notice timing and content, default settings, preselected options, component bundling, notice-period disclosures, cutoff rules, post-cancel charges, accessibility parity, and whether stricter governing-law requirements have been met where they apply
+  - **Primary measure:** commitment, renewal, billing, downgrade, cancellation, partial-exit, and evidence-of-release records together, including:
+    - notice timing and content, default settings, preselected options, component bundling, notice-period disclosures, cutoff rules, post-cancel charges, accessibility parity, and whether stricter governing-law requirements have been met where they apply.
 
     **Primary assessment:** Evaluation must compare commitment, renewal, billing, downgrade, cancellation, partial-exit, and evidence-of-release records together, including notice timing and content, default settings, preselected options, component bundling, notice-period disclosures, cutoff rules, post-cancel charges, accessibility parity, and whether stricter governing-law requirements have been met where they apply.
 <a id="commitment-renewal-and-charge-exit-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A charge pathway fails if it relies on obscured defaults, preselected paid options, trial conversion without informed commitment, renewal notice that hides amount or timing, continued charges after valid exit except for a previously disclosed lawful notice period, bundled structures whose primary effect is to block proportionate exit, or post-cancel billing cycles that make users monitor for charges after the operator has accepted exit.
+  - **Primary failure:** A charge pathway fails if it relies on:
+    - obscured defaults, preselected paid options, trial conversion without informed commitment, or renewal notice that hides amount or timing;
+    - continued charges after valid exit except for a previously disclosed lawful notice period, or bundled structures whose primary effect is to block proportionate exit; or
+    - post-cancel billing cycles that make users monitor for charges after the operator has accepted exit.
 
 <a id="continuity-preserving-handoff-safeguards"></a>
 Continuity-preserving handoff safeguards
@@ -422,11 +443,13 @@ Dependency-based coercion and reputation-lock pathway integrity
 *In plain terms: Where dependency or other chokepoints can defeat exit or recourse, exit and remedy pathways must account for coercive-control patterns as practical routing facts.*
 
 - **What it is**
-  - **In scope:** Where dependency, credential control, reputation scoring, platform visibility, housing, care access, workplace leverage, household control, or comparable chokepoints can materially defeat exit, reporting, remedy, or participation, the affected exit, reporting, remedy, or participation pathway must treat coercive-control patterns as practical routing facts even when no single transaction, contract label, or criminal category captures the whole pattern.
+  - **In scope:** Where dependency, credential control, reputation scoring, platform visibility, housing, care access, workplace leverage, household control, or comparable chokepoints can materially defeat exit, reporting, remedy, or participation:
+    - the affected exit, reporting, remedy, or participation pathway must treat coercive-control patterns as practical routing facts even when no single transaction, contract label, or criminal category captures the whole pattern.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in dependency-based coercion and reputation-lock pathway integrity.
 <a id="dependency-based-coercion-and-reputation-lock-pathway-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** economic dependence, credential or account custody, data and reputation systems, visibility controls, retaliation risk, access to review, and practical alternatives together. Reviewers must verify that formal labels such as marriage, employment, tenancy, membership, contract, or platform account status do not hide dependency sabotage, isolation, reproductive pressure, reputation threats, or comparable coercive leverage that blocks meaningful exit or remedy
+  - **Primary measure:** economic dependence, credential or account custody, data and reputation systems, visibility controls, retaliation risk, access to review, and practical alternatives together:
+    - Reviewers must verify that formal labels such as marriage, employment, tenancy, membership, contract, or platform account status do not hide dependency sabotage, isolation, reproductive pressure, reputation threats, or comparable coercive leverage that blocks meaningful exit or remedy.
 
     **Primary assessment:** Evaluation must compare economic dependence, credential or account custody, data and reputation systems, visibility controls, retaliation risk, access to review, and practical alternatives together. Reviewers must verify that formal labels such as marriage, employment, tenancy, membership, contract, or platform account status do not hide dependency sabotage, isolation, reproductive pressure, reputation threats, or comparable coercive leverage that blocks meaningful exit or remedy.
 <a id="dependency-based-coercion-and-reputation-lock-pathway-integrity-c"></a>
@@ -443,11 +466,13 @@ Digital self-service pathway integrity
 *In plain terms: Digital self-service must preserve meaningful entry, management, and exit in the same channel class where feasible.*
 
 - **What it is**
-  - **In scope:** User-facing digital self-service pathways through which parties start, manage, continue or renew, downgrade, transfer, or exit commitments or ongoing obligations must preserve meaningful entry, management, and exit within the same channel class where feasible. This includes enrollment, account or preference changes, upgrades and downgrades in obligation level, fee or billing management where charges apply, renewal or continuation handling, withdrawal, cancellation, and release from ongoing obligation.
+  - **In scope:** User-facing digital self-service pathways through which parties start, manage, continue or renew, downgrade, transfer, or exit commitments or ongoing obligations must preserve meaningful entry, management, and exit within the same channel class where feasible.
+    - This includes enrollment, account or preference changes, upgrades and downgrades in obligation level, fee or billing management where charges apply, renewal or continuation handling, withdrawal, cancellation, and release from ongoing obligation.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in digital self-service pathway integrity.
 <a id="digital-self-service-pathway-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable
+  - **Primary measure:** entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including:
+    - step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
 
     **Primary assessment:** Evaluation must compare entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
 <a id="digital-self-service-pathway-integrity-c"></a>
@@ -536,12 +561,14 @@ Innovation-reward duration and reclassification controls
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in innovation-reward duration and reclassification.
 <a id="innovation-reward-duration-and-reclassification-controls-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** evaluation must test whether an innovation-reward claim has become dependency-critical after adoption, including when the claim becomes a platform, protocol, model, marketplace, payment rail, standards interface, or comparable coordination layer. Reviewers must verify whether claim scope, interface conditions, interoperability duties, access-order tools, reward conversion, or sunset timing still fit the current dependency and public-interest profile
+  - **Primary measure:** evaluation must test whether an innovation-reward claim has become dependency-critical after adoption, including when the claim becomes a platform, protocol, model, marketplace, payment rail, standards interface, or comparable coordination layer.
+    - Reviewers must verify whether claim scope, interface conditions, interoperability duties, access-order tools, reward conversion, or sunset timing still fit the current dependency and public-interest profile.
 
     **Primary assessment:** Evaluation must test whether an innovation-reward claim has become dependency-critical after adoption, including when the claim becomes a platform, protocol, model, marketplace, payment rail, standards interface, or comparable coordination layer. Reviewers must verify whether claim scope, interface conditions, interoperability duties, access-order tools, reward conversion, or sunset timing still fit the current dependency and public-interest profile.
 <a id="innovation-reward-duration-and-reclassification-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** Continued exclusion where a stale duration rule, author-life proxy, unrevised claim class, or refusal to reclassify preserves coercive lock-in, blocks public-interest access, or defeats repair, education, research, compatibility, safety, migration, continuity, or shared-infrastructure functions without a current proportionate justification.
+  - **Primary failure:** Continued exclusion where a stale duration rule, author-life proxy, unrevised claim class, or refusal to reclassify:
+    - preserves coercive lock-in, blocks public-interest access, or defeats repair, education, research, compatibility, safety, migration, continuity, or shared-infrastructure functions without a current proportionate justification.
 
 <a id="interchange-and-open-interface-baseline"></a>
 Interchange and open-interface baseline
@@ -593,7 +620,8 @@ Open data-format and protocol presumption
     **Primary assessment:** Evaluation must verify publicly available specifications, royalty-free implementability, versioning discipline, migration tooling, test vectors, conformance records, and a scrutinizable justification for any closed, proprietary, unstable, or non-standard format or protocol.
 <a id="open-data-format-and-protocol-presumption-c"></a>
 - **What must hold**
-  - **Primary failure:** Closed, proprietary, degraded, unstable, or undocumented data formats or protocols where they materially impair exit, repair, independent verification, continuity, substitution, or cross-implementation operation, unless the restriction satisfies necessity, proportionality, least-restrictive-alternative, auditability, sunset, and revalidation requirements.
+  - **Primary failure:** Closed, proprietary, degraded, unstable, or undocumented data formats or protocols where they materially impair exit, repair, independent verification, continuity, substitution, or cross-implementation operation:
+    - unless the restriction satisfies necessity, proportionality, least-restrictive-alternative, auditability, sunset, and revalidation requirements.
 
 <a id="portability-quality-and-non-obstruction-controls"></a>
 Portability quality and non-obstruction controls
@@ -659,13 +687,13 @@ Right-to-exit pathway integrity
     - **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) and **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
     - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*);
   - **Support roles:**
-    - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*), **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*), and **CJS-3.115 §3** (*Audit process home*);
   - **Other corpora:**
     - [**CS-4.305**](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*), including Types **E**, **G**, **O**, **H**, **I**, **K**, **N**, and **S**
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Continuity band** leg, **Continuity** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — lifecycle rules must not narrow the Continuity aim.
   - Chapter Two (*Values and Principles*) basis: §14.2, §17.2, §19.1, §14, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
@@ -894,8 +922,8 @@ Transparency disclosures and stakeholder legibility
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Continuity disambiguation: Operational degradation discipline serves constitutional **Continuity**; not a substitute for it.
+  - Constitutional frame: **Continuity band** leg, **Continuity** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Continuity disambiguation: Operational degradation discipline serves constitutional **Continuity** and is not a substitute for it.
   - Chapter Two (*Values and Principles*) basis: §14.1, §17.1, §13, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
 </details>
@@ -1121,13 +1149,13 @@ Signaling integrity and anti-silent-failure controls
     - **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*);
     - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
   - **Continuity:**
-    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*), **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*), and **CJS-3.115 §3** (*Audit process home*);
   - **Other corpora:**
     - [**CS-4.345**](../z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R17** (*Cross-implementation trust integrity (joint operation model)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*).
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Continuity band** leg, **Continuity** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Constitutional **Continuity** aim — reversibility protects against irreversible constitutional harm.
   - Chapter Two (*Values and Principles*) basis: §14.1, §17.1, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 
@@ -1254,14 +1282,14 @@ Rollback and containment capability
   - **Accountability and continuity:**
     - **CJS-3.125 §12 — Burden of Justification and Constraint**
     - **CJS-3.130 §16** (*Continuity: Dependency Integrity and Disclosure Terms*);
-    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*); **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
+    - **CJS-3.130 §19** (*Continuity: Graceful Degradation and Failure-Mode Integrity Terms*), **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*), and **CJS-3.115 §3** (*Audit process home*);
     - **CJS-3.130 §20** (*Continuity: Reversibility and Containment Terms*) and **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*) — Reversibility and Containment
   - **Integrative:**
     - **CJS-3.135 §22 — Integrative: constrained-secrecy and protected-investigation terms**
   - **Other corpora:**
     - [**CS-4.345**](../z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*)
 - Constitutional basis:
-  - Constitutional frame: **Continuity band** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Continuity band** leg, **Continuity** aim (primary), scaling with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Continuity disambiguation: Adversarial resilience serves constitutional **Continuity** under material stake.
   - Chapter Two (*Values and Principles*) basis: §14.1, §14.2, §19.1, §19.2, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
