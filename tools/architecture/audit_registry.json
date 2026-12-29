@@ -918,6 +918,26 @@
       "run": "auto",
       "writes": false
     },
+    "adopted-implementation-anatomy-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "adopted-implementation-cite-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "trace-dac-widget-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "section-abbreviation-descriptor-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
