@@ -376,7 +376,7 @@ How the risks of new material authority are handled is stated in full in [Subcor
 
 #### 4.3 Provisional and Full Certification
 
-*In plain terms: an institution earns trust in steps, as a system does. A new institution, or one that has failed a review, starts on a short leash and is re-checked often. Only an institution with nothing wrong now, and nothing heading that way, graduates to full certification and a longer interval. Failing a review sends it back to the short leash.*
+*In plain terms: institutional status follows the same two-tier ladder as Subcore 8-F — new institutions and those returning from a failed review begin on shorter provisional intervals, and move to full certification only after clean reviews with no open defects or warning signs.*
 
 The status rules of [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) apply to an Institutional Certification Record, with the substitutions in [§4.1 Monitoring, Recertification, and Status](#41-monitoring-recertification-and-status). This subsection summarizes them and sets out what is specific to an Institution.
 
@@ -535,7 +535,7 @@ When an Institution has a **governance violation**, review of each System in its
 
 <br>
 
-*In plain terms: an Institutional Certification Record only works if sentients can push back when it is wrong. A challenge has to be real: able to reopen review, pause reliance, and reach the forum with authority over the point in dispute. A complaints box that changes nothing does not count.*
+*In plain terms: affected sentients need working ways to contest an Institutional Certification Record — routes that can trigger fresh review, suspend reliance on disputed findings, and reach the forum family with jurisdiction rather than ending in a dead-letter inbox.*
 
 This section covers **Phase VI, Operate** challenges to an Institutional Certification Record. Reading Institution for system and the Institution's governing authority for operator, the rules of [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) apply.
 
@@ -551,7 +551,7 @@ In short, as Subcore 8-F §5 Challenging a Certification states it:
 
 #### 5.1 When the Path Opens
 
-*In plain terms: the challenge path has to be open before anyone is asked to rely on a certification. For an Institution that already has stakeholders, it is already open, or opens when the Institutional Certification Record opens. For an Institution with no stakeholders yet, it opens with the first outcome.*
+*In plain terms: stakeholders must have an active contest route before reliance begins — immediately for institutions that already serve stakeholders, and upon publication of the first certification outcome for new institutions without stakeholders yet.*
 
 [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) applies, reading Institution for system. Timing for an Institution:
 
@@ -564,7 +564,7 @@ These two provisions replace the go-live timing in Subcore 8-F §5.1 When the Pa
 
 #### 5.2 Contestability Paths
 
-*In plain terms: an Institutional Certification Record has to say where to push back. There is one ordinary first step, then routes to the forum that owns a disputed finding, to a backup when the lead forum itself is in question, and to escalation. Where waiting would do harm, a challenger can go straight to a forum.*
+*In plain terms: every Institutional Certification Record publishes all four Subcore 8-F contest routes — ordinary intake, component-forum review, backup integrity review of the lead forum, and inter-forum escalation — with immediate forum access whenever delay would cause harm.*
 
 An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)—routes into Chapter Fifteen (*Standards, Routing, and Forum Cases*) forums under its [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) and authority rules, ordered by [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). In short:
 
