@@ -898,6 +898,26 @@
       "run": "auto",
       "writes": false
     },
+    "subarticle-gloss-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "file-top-placement-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "in-paragraph-link-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "router-bidirectional-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
