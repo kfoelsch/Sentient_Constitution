@@ -1078,6 +1078,26 @@
       "run": "auto",
       "writes": false
     },
+    "disclaimer-inventory-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "owner-discipline-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch4-ch9-pointer-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "doc-architecture-section-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
