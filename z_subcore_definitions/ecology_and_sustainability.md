@@ -107,16 +107,16 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
     - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact); and
     - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity).
   - **Secondary measure:** co-measures that can defeat footprint disclosure even when nominal reporting exists:
-    - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions);
-    - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);
-    - [Transparency](transparency_and_audit.md#defo17-transparency); and
-    - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact).
+    - *Co-measures:*
+      - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions);
+      - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);
+      - [Transparency](transparency_and_audit.md#defo17-transparency); and
+      - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact).
 
-    **Secondary assessment:** When evaluating the primary trace, apply:
-    - **Article I-B** (*Ecological Footprint and Transparency*); and
-    - **Article XVIII-C** (*Verification Accessibility*) verification-accessibility obligations —
-
-    without treating either as a substitute for systemic footprint evaluation.
+    **Secondary assessment:** When evaluating the primary trace, apply — without treating either as a substitute for systemic footprint evaluation:
+    - *Assessment application:*
+      - **Article I-B** (*Ecological Footprint and Transparency*); and
+      - **Article XVIII-C** (*Verification Accessibility*) verification-accessibility obligations.
 <a id="ecological-footprint-c"></a>
 - **What must hold**
   - **Primary failure:** obscuring or misrepresenting material footprint information where disclosure is required under:
@@ -269,36 +269,37 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Evaluate causal pathways to irreversible loss of ecological recovery capacity, including:
-    - **Thresholds and system shifts:** threshold crossings, extinction cascades, and climate or biogeochemical disruption;
-    - **Ecological capacity and connection:** regenerative-capacity depletion and habitat fragmentation; and
-    - **Cross-system reliance and time:** dependency concentration in life-supporting systems and cumulative effects that foreclose restoration within intergenerationally relevant horizons.
-
-    **Level of assessment:** Assess at the level of affected ecosystems and life-supporting systems — whether they can sustain and regenerate themselves under prevailing habitat conditions through:
-    - functional continuity;
-    - connectivity; and
-    - regenerative processes.
-
-    Do not judge recovery by one species, one local population, or one kind of organism on its own. What happens to particular species can inform the analysis, but it cannot stand in for judging the whole system. Further:
-    - read with [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk) where civilization-scale pathways are credible; and
-    - distinguish temporary disturbance with viable ecological recovery from locked-in ecological collapse.
+    **Primary assessment:** Evaluate causal pathways to irreversible loss of ecological recovery capacity:
+    - *Causal pathways:*
+      - **Thresholds and system shifts:** threshold crossings, extinction cascades, and climate or biogeochemical disruption;
+      - **Ecological capacity and connection:** regenerative-capacity depletion and habitat fragmentation; and
+      - **Cross-system reliance and time:** dependency concentration in life-supporting systems and cumulative effects that foreclose restoration within intergenerationally relevant horizons.
+    - *Level of assessment:* Assess at the level of affected ecosystems and life-supporting systems — whether they can sustain and regenerate themselves under prevailing habitat conditions through:
+      - functional continuity;
+      - connectivity; and
+      - regenerative processes.
+    - *Whole-system reading:* Do not judge recovery by one species, one local population, or one kind of organism on its own. What happens to particular species can inform the analysis, but it cannot stand in for judging the whole system. Further:
+      - read with [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk) where civilization-scale pathways are credible; and
+      - distinguish temporary disturbance with viable ecological recovery from locked-in ecological collapse.
   - **Secondary measure:** co-measures that can defeat recovery-capacity claims even when local restoration or systems-layer recovery appears satisfied:
-    - **Ecological conditions:**
-      - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
-      - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity)
-      - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability)
-    - **Long-horizon and system exposure:**
-      - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk)
-      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility)
-      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
-    - **Adjacent recovery concepts:**
-      - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility)
-      - [Self-Healing](safety_resilience_emergency.md#defc-s68-self-healing)
+    - *Co-measures:*
+      - **Ecological conditions:**
+        - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions)
+        - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity)
+        - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability)
+      - **Long-horizon and system exposure:**
+        - [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk)
+        - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility)
+        - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
+      - **Adjacent recovery concepts:**
+        - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility)
+        - [Self-Healing](safety_resilience_emergency.md#defc-s68-self-healing)
 
     **Secondary assessment:** When evaluating the primary trace:
-    - do not treat systems-layer [Self-Healing](safety_resilience_emergency.md#defc-s68-self-healing) or [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) as substitutes for ecological recovery capacity where [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) applies;
-    - require consistency with ecological integrity, environmental preconditions, and intergenerational horizons; and
-    - treat species-only or population-only metrics as insufficient where systemic habitat condition and regenerative capacity are materially implicated.
+    - *Assessment application:*
+      - do not treat systems-layer [Self-Healing](safety_resilience_emergency.md#defc-s68-self-healing) or [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) as substitutes for ecological recovery capacity where [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) applies;
+      - require consistency with ecological integrity, environmental preconditions, and intergenerational horizons; and
+      - treat species-only or population-only metrics as insufficient where systemic habitat condition and regenerative capacity are materially implicated.
 <a id="ecological-recovery-capacity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** irreversible ecological recovery-capacity loss offered as ordinary localized impact, including:
@@ -400,22 +401,21 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Evaluate burdens that are:
-    - delayed;
-    - cumulative;
-    - path-dependent; or
-    - hard-to-reverse.
-
-    Do not discount merely because affected sentients are not yet identified or presently participating:
-    - future sentients;
-    - future community continuity; or
-    - future ecological preconditions.
-
-    Scale to materiality under uncertainty:
-    - precaution;
-    - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility);
-    - stewardship; and
-    - disclosure.
+    **Primary assessment:**
+    - *Evaluate burdens that are:*
+      - delayed;
+      - cumulative;
+      - path-dependent; or
+      - hard-to-reverse.
+    - *Do not discount merely because affected sentients are not yet identified or presently participating:*
+      - future sentients;
+      - future community continuity; or
+      - future ecological preconditions.
+    - *Scale to materiality under uncertainty:*
+      - precaution;
+      - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility);
+      - stewardship; and
+      - disclosure.
   - **Secondary measure:** co-measures that can defeat intergenerational-responsibility claims even when present-horizon accounting appears satisfied:
     - **Ecological condition and recovery:**
       - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity)
@@ -491,28 +491,30 @@ This file is the constitutional owner of definitions on **ecology and sustainabi
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Test effects that are:
-    - lifecycle;
-    - cumulative;
-    - delayed; or
-    - cross-boundary.
-
-    Distinguish genuine durability from:
-    - accounting claims;
-    - offsets;
-    - relocation of harm; or
-    - short-horizon efficiency claims.
+    **Primary assessment:**
+    - *Test effects that are:*
+      - lifecycle;
+      - cumulative;
+      - delayed; or
+      - cross-boundary.
+    - *Distinguish genuine durability from:*
+      - accounting claims;
+      - offsets;
+      - relocation of harm; or
+      - short-horizon efficiency claims.
   - **Secondary measure:** co-measures that can defeat sustainability claims:
-    - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);
-    - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint);
-    - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility).
+    - *Co-measures:*
+      - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);
+      - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint);
+      - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
+      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility).
 
     **Secondary assessment:** When evaluating the primary trace, require consistency with:
-    - ecological integrity;
-    - footprint transparency;
-    - intergenerational responsibility; and
-    - [Materiality under Uncertainty](materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty).
+    - *Assessment application:*
+      - ecological integrity;
+      - footprint transparency;
+      - intergenerational responsibility; and
+      - [Materiality under Uncertainty](materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty).
 <a id="sustainability-c"></a>
 - **What must hold**
   - **Primary failure:** sustainability labels that mask:
