@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T16:23:34+00:00",
+  "generated_at": "2026-12-29T16:26:02+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1900,30 +1900,30 @@
       ]
     },
     "subcore_08.050_system_certification_record_contents.md": {
-      "total_lines": 343,
+      "total_lines": 347,
       "sections": [
-        {"header":"SUBCORE 8-E: SYSTEM CERTIFICATION RECORD CONTENTS","level":1,"line_start":2,"line_end":343,"anchor":"#subcore-8-e-system-certification-record-contents"},
+        {"header":"SUBCORE 8-E: SYSTEM CERTIFICATION RECORD CONTENTS","level":1,"line_start":2,"line_end":347,"anchor":"#subcore-8-e-system-certification-record-contents"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":38,"anchor":null},
         {"header":"2. Why the Contents Are the Same for Every Adopter","level":3,"line_start":39,"line_end":71,"anchor":null},
-        {"header":"3. Minimum Contents of the System Certification Record","level":3,"line_start":72,"line_end":343,"anchor":"#3-minimum-contents-of-the-system-certification-record"},
+        {"header":"3. Minimum Contents of the System Certification Record","level":3,"line_start":72,"line_end":347,"anchor":"#3-minimum-contents-of-the-system-certification-record"},
         {"header":"3.1 System Identity, Scope, and Prior System Certification Record","level":4,"line_start":90,"line_end":106,"anchor":"#31-system-identity-scope-and-prior-system-certification-record"},
-        {"header":"3.2 Classification and Whole-System Findings","level":4,"line_start":107,"line_end":132,"anchor":"#32-classification-and-whole-system-findings"},
-        {"header":"3.3 System Data Types Record","level":4,"line_start":133,"line_end":170,"anchor":"#33-system-data-types-record"},
-        {"header":"3.3.1 Types and Controls","level":5,"line_start":139,"line_end":148,"anchor":"#331-types-and-controls"},
-        {"header":"3.3.2 Handling and Attribution","level":5,"line_start":149,"line_end":157,"anchor":"#332-handling-and-attribution"},
-        {"header":"3.3.3 Review and Disclosure","level":5,"line_start":158,"line_end":170,"anchor":"#333-review-and-disclosure"},
-        {"header":"3.4 Rights-Floor and Domain Findings","level":4,"line_start":171,"line_end":224,"anchor":"#34-rights-floor-and-domain-findings"},
-        {"header":"3.4.1 Scope and Findings","level":5,"line_start":177,"line_end":206,"anchor":"#341-scope-and-findings"},
-        {"header":"3.4.2 Uncertainty and Components","level":5,"line_start":207,"line_end":215,"anchor":"#342-uncertainty-and-components"},
-        {"header":"3.4.3 Disclosure and Conditions","level":5,"line_start":216,"line_end":224,"anchor":"#343-disclosure-and-conditions"},
-        {"header":"3.5 Technical Evidence and Review Findings","level":4,"line_start":225,"line_end":250,"anchor":"#35-technical-evidence-and-review-findings"},
-        {"header":"3.6 Supervision, Independence, and Challenge Paths","level":4,"line_start":251,"line_end":265,"anchor":"#36-supervision-independence-and-challenge-paths"},
-        {"header":"3.7 Concerns, Cause, and Remediation Readiness","level":4,"line_start":266,"line_end":285,"anchor":"#37-concerns-cause-and-remediation-readiness"},
-        {"header":"3.8 Outcome and Reliance Limits","level":4,"line_start":286,"line_end":300,"anchor":"#38-outcome-and-reliance-limits"},
-        {"header":"3.9 Operating Plan","level":4,"line_start":301,"line_end":343,"anchor":"#39-operating-plan"},
-        {"header":"3.9.1 Scope and Dates","level":5,"line_start":309,"line_end":318,"anchor":"#391-scope-and-dates"},
-        {"header":"3.9.2 Conditions and Monitoring","level":5,"line_start":319,"line_end":327,"anchor":"#392-conditions-and-monitoring"},
-        {"header":"3.9.3 Response and Correction","level":5,"line_start":328,"line_end":343,"anchor":"#393-response-and-correction"}
+        {"header":"3.2 Classification and Whole-System Findings","level":4,"line_start":107,"line_end":134,"anchor":"#32-classification-and-whole-system-findings"},
+        {"header":"3.3 System Data Types Record","level":4,"line_start":135,"line_end":172,"anchor":"#33-system-data-types-record"},
+        {"header":"3.3.1 Types and Controls","level":5,"line_start":141,"line_end":150,"anchor":"#331-types-and-controls"},
+        {"header":"3.3.2 Handling and Attribution","level":5,"line_start":151,"line_end":159,"anchor":"#332-handling-and-attribution"},
+        {"header":"3.3.3 Review and Disclosure","level":5,"line_start":160,"line_end":172,"anchor":"#333-review-and-disclosure"},
+        {"header":"3.4 Rights-Floor and Domain Findings","level":4,"line_start":173,"line_end":226,"anchor":"#34-rights-floor-and-domain-findings"},
+        {"header":"3.4.1 Scope and Findings","level":5,"line_start":179,"line_end":208,"anchor":"#341-scope-and-findings"},
+        {"header":"3.4.2 Uncertainty and Components","level":5,"line_start":209,"line_end":217,"anchor":"#342-uncertainty-and-components"},
+        {"header":"3.4.3 Disclosure and Conditions","level":5,"line_start":218,"line_end":226,"anchor":"#343-disclosure-and-conditions"},
+        {"header":"3.5 Technical Evidence and Review Findings","level":4,"line_start":227,"line_end":252,"anchor":"#35-technical-evidence-and-review-findings"},
+        {"header":"3.6 Supervision, Independence, and Challenge Paths","level":4,"line_start":253,"line_end":267,"anchor":"#36-supervision-independence-and-challenge-paths"},
+        {"header":"3.7 Concerns, Cause, and Remediation Readiness","level":4,"line_start":268,"line_end":289,"anchor":"#37-concerns-cause-and-remediation-readiness"},
+        {"header":"3.8 Outcome and Reliance Limits","level":4,"line_start":290,"line_end":304,"anchor":"#38-outcome-and-reliance-limits"},
+        {"header":"3.9 Operating Plan","level":4,"line_start":305,"line_end":347,"anchor":"#39-operating-plan"},
+        {"header":"3.9.1 Scope and Dates","level":5,"line_start":313,"line_end":322,"anchor":"#391-scope-and-dates"},
+        {"header":"3.9.2 Conditions and Monitoring","level":5,"line_start":323,"line_end":331,"anchor":"#392-conditions-and-monitoring"},
+        {"header":"3.9.3 Response and Correction","level":5,"line_start":332,"line_end":347,"anchor":"#393-response-and-correction"}
       ]
     },
     "subcore_08.060_system_alignment_certification_records_recertification.md": {
@@ -2439,12 +2439,12 @@
       ]
     },
     "subcore_12.010_special_locks.md": {
-      "total_lines": 843,
+      "total_lines": 847,
       "sections": [
-        {"header":"SUBCORE 12-A: SPECIAL LOCKS IN DETAIL","level":1,"line_start":2,"line_end":843,"anchor":"#subcore-12-a-special-locks-in-detail"},
+        {"header":"SUBCORE 12-A: SPECIAL LOCKS IN DETAIL","level":1,"line_start":2,"line_end":847,"anchor":"#subcore-12-a-special-locks-in-detail"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":38,"anchor":null},
         {"header":"2. Why the Locks Are the Same for Every Adopter","level":3,"line_start":39,"line_end":73,"anchor":null},
-        {"header":"3. The Ten Special Locks","level":3,"line_start":74,"line_end":843,"anchor":"#3-the-ten-special-locks"},
+        {"header":"3. The Ten Special Locks","level":3,"line_start":74,"line_end":847,"anchor":"#3-the-ten-special-locks"},
         {"header":"3.1 Forum-Service Standing Lock","level":4,"line_start":92,"line_end":151,"anchor":"#31-forum-service-standing-lock"},
         {"header":"3.1.1 Trigger and What the Lock Closes","level":5,"line_start":98,"line_end":119,"anchor":"#311-trigger-and-what-the-lock-closes"},
         {"header":"3.1.2 Risk and Protected Interests","level":5,"line_start":120,"line_end":128,"anchor":"#312-risk-and-protected-interests"},
@@ -2453,41 +2453,41 @@
         {"header":"3.2.1 Trigger and What the Lock Closes","level":5,"line_start":158,"line_end":175,"anchor":"#321-trigger-and-what-the-lock-closes"},
         {"header":"3.2.2 Risk and Protected Interests","level":5,"line_start":176,"line_end":184,"anchor":"#322-risk-and-protected-interests"},
         {"header":"3.2.3 Correction and Review","level":5,"line_start":185,"line_end":206,"anchor":"#323-correction-and-review"},
-        {"header":"3.3 Institutional Authority Standing Lock","level":4,"line_start":207,"line_end":304,"anchor":"#33-institutional-authority-standing-lock"},
+        {"header":"3.3 Institutional Authority Standing Lock","level":4,"line_start":207,"line_end":306,"anchor":"#33-institutional-authority-standing-lock"},
         {"header":"3.3.1 Trigger and Qualifying Uses","level":5,"line_start":213,"line_end":239,"anchor":"#331-trigger-and-qualifying-uses"},
         {"header":"3.3.2 What the Lock Closes and Risk","level":5,"line_start":240,"line_end":264,"anchor":"#332-what-the-lock-closes-and-risk"},
-        {"header":"3.3.3 Correction and Review","level":5,"line_start":265,"line_end":291,"anchor":"#333-correction-and-review"},
-        {"header":"3.3.4 Effect and Limits","level":5,"line_start":292,"line_end":304,"anchor":"#334-effect-and-limits"},
-        {"header":"3.4 Perjury Standing Lock","level":4,"line_start":305,"line_end":387,"anchor":"#34-perjury-standing-lock"},
-        {"header":"3.4.1 Trigger","level":5,"line_start":311,"line_end":340,"anchor":"#341-trigger"},
-        {"header":"3.4.2 What the Lock Closes and Risk","level":5,"line_start":341,"line_end":359,"anchor":"#342-what-the-lock-closes-and-risk"},
-        {"header":"3.4.3 Correction and Review","level":5,"line_start":360,"line_end":387,"anchor":"#343-correction-and-review"},
-        {"header":"3.5 Anti-Constitutional Trust Lock","level":4,"line_start":388,"line_end":460,"anchor":"#35-anti-constitutional-trust-lock"},
-        {"header":"3.5.1 Trigger and What the Lock Closes","level":5,"line_start":394,"line_end":422,"anchor":"#351-trigger-and-what-the-lock-closes"},
-        {"header":"3.5.2 Risk and Protected Interests","level":5,"line_start":423,"line_end":431,"anchor":"#352-risk-and-protected-interests"},
-        {"header":"3.5.3 Correction and Review","level":5,"line_start":432,"line_end":460,"anchor":"#353-correction-and-review"},
-        {"header":"3.6 Dissolution Reformation Lock","level":4,"line_start":461,"line_end":549,"anchor":"#36-dissolution-reformation-lock"},
-        {"header":"3.6.1 Trigger, Subject, and Setting","level":5,"line_start":467,"line_end":484,"anchor":"#361-trigger-subject-and-setting"},
-        {"header":"3.6.2 What the Lock Closes and Risk","level":5,"line_start":485,"line_end":511,"anchor":"#362-what-the-lock-closes-and-risk"},
-        {"header":"3.6.3 Correction and Review","level":5,"line_start":512,"line_end":535,"anchor":"#363-correction-and-review"},
-        {"header":"3.6.4 Effect and Limits","level":5,"line_start":536,"line_end":549,"anchor":"#364-effect-and-limits"},
-        {"header":"3.7 Care and Stewardship Lock","level":4,"line_start":550,"line_end":611,"anchor":"#37-care-and-stewardship-lock"},
-        {"header":"3.7.1 Trigger and What the Lock Closes","level":5,"line_start":556,"line_end":581,"anchor":"#371-trigger-and-what-the-lock-closes"},
-        {"header":"3.7.2 Limits and Protected Interests","level":5,"line_start":582,"line_end":597,"anchor":"#372-limits-and-protected-interests"},
-        {"header":"3.7.3 Correction and Review","level":5,"line_start":598,"line_end":611,"anchor":"#373-correction-and-review"},
-        {"header":"3.8 Financial Authority Standing Lock","level":4,"line_start":612,"line_end":686,"anchor":"#38-financial-authority-standing-lock"},
-        {"header":"3.8.1 Trigger and Qualifying Conduct","level":5,"line_start":618,"line_end":640,"anchor":"#381-trigger-and-qualifying-conduct"},
-        {"header":"3.8.2 What the Lock Closes and Risk","level":5,"line_start":641,"line_end":662,"anchor":"#382-what-the-lock-closes-and-risk"},
-        {"header":"3.8.3 Correction, Review, and Limits","level":5,"line_start":663,"line_end":686,"anchor":"#383-correction-review-and-limits"},
-        {"header":"3.9 Risk Authority Standing Lock","level":4,"line_start":687,"line_end":788,"anchor":"#39-risk-authority-standing-lock"},
-        {"header":"3.9.1 Trigger and Qualifying Failures","level":5,"line_start":693,"line_end":712,"anchor":"#391-trigger-and-qualifying-failures"},
-        {"header":"3.9.2 What the Lock Closes","level":5,"line_start":713,"line_end":739,"anchor":"#392-what-the-lock-closes"},
-        {"header":"3.9.3 Term and Protected Interests","level":5,"line_start":740,"line_end":765,"anchor":"#393-term-and-protected-interests"},
-        {"header":"3.9.4 Correction, Review, and Limits","level":5,"line_start":766,"line_end":788,"anchor":"#394-correction-review-and-limits"},
-        {"header":"3.10 Creation Lock","level":4,"line_start":789,"line_end":843,"anchor":"#310-creation-lock"},
-        {"header":"3.10.1 What the Lock Closes and When","level":5,"line_start":797,"line_end":812,"anchor":"#3101-what-the-lock-closes-and-when"},
-        {"header":"3.10.2 Risk, Correction, and Review","level":5,"line_start":813,"line_end":830,"anchor":"#3102-risk-correction-and-review"},
-        {"header":"3.10.3 Effect and Limits","level":5,"line_start":831,"line_end":843,"anchor":"#3103-effect-and-limits"}
+        {"header":"3.3.3 Correction and Review","level":5,"line_start":265,"line_end":293,"anchor":"#333-correction-and-review"},
+        {"header":"3.3.4 Effect and Limits","level":5,"line_start":294,"line_end":306,"anchor":"#334-effect-and-limits"},
+        {"header":"3.4 Perjury Standing Lock","level":4,"line_start":307,"line_end":389,"anchor":"#34-perjury-standing-lock"},
+        {"header":"3.4.1 Trigger","level":5,"line_start":313,"line_end":342,"anchor":"#341-trigger"},
+        {"header":"3.4.2 What the Lock Closes and Risk","level":5,"line_start":343,"line_end":361,"anchor":"#342-what-the-lock-closes-and-risk"},
+        {"header":"3.4.3 Correction and Review","level":5,"line_start":362,"line_end":389,"anchor":"#343-correction-and-review"},
+        {"header":"3.5 Anti-Constitutional Trust Lock","level":4,"line_start":390,"line_end":462,"anchor":"#35-anti-constitutional-trust-lock"},
+        {"header":"3.5.1 Trigger and What the Lock Closes","level":5,"line_start":396,"line_end":424,"anchor":"#351-trigger-and-what-the-lock-closes"},
+        {"header":"3.5.2 Risk and Protected Interests","level":5,"line_start":425,"line_end":433,"anchor":"#352-risk-and-protected-interests"},
+        {"header":"3.5.3 Correction and Review","level":5,"line_start":434,"line_end":462,"anchor":"#353-correction-and-review"},
+        {"header":"3.6 Dissolution Reformation Lock","level":4,"line_start":463,"line_end":551,"anchor":"#36-dissolution-reformation-lock"},
+        {"header":"3.6.1 Trigger, Subject, and Setting","level":5,"line_start":469,"line_end":486,"anchor":"#361-trigger-subject-and-setting"},
+        {"header":"3.6.2 What the Lock Closes and Risk","level":5,"line_start":487,"line_end":513,"anchor":"#362-what-the-lock-closes-and-risk"},
+        {"header":"3.6.3 Correction and Review","level":5,"line_start":514,"line_end":537,"anchor":"#363-correction-and-review"},
+        {"header":"3.6.4 Effect and Limits","level":5,"line_start":538,"line_end":551,"anchor":"#364-effect-and-limits"},
+        {"header":"3.7 Care and Stewardship Lock","level":4,"line_start":552,"line_end":613,"anchor":"#37-care-and-stewardship-lock"},
+        {"header":"3.7.1 Trigger and What the Lock Closes","level":5,"line_start":558,"line_end":583,"anchor":"#371-trigger-and-what-the-lock-closes"},
+        {"header":"3.7.2 Limits and Protected Interests","level":5,"line_start":584,"line_end":599,"anchor":"#372-limits-and-protected-interests"},
+        {"header":"3.7.3 Correction and Review","level":5,"line_start":600,"line_end":613,"anchor":"#373-correction-and-review"},
+        {"header":"3.8 Financial Authority Standing Lock","level":4,"line_start":614,"line_end":688,"anchor":"#38-financial-authority-standing-lock"},
+        {"header":"3.8.1 Trigger and Qualifying Conduct","level":5,"line_start":620,"line_end":642,"anchor":"#381-trigger-and-qualifying-conduct"},
+        {"header":"3.8.2 What the Lock Closes and Risk","level":5,"line_start":643,"line_end":664,"anchor":"#382-what-the-lock-closes-and-risk"},
+        {"header":"3.8.3 Correction, Review, and Limits","level":5,"line_start":665,"line_end":688,"anchor":"#383-correction-review-and-limits"},
+        {"header":"3.9 Risk Authority Standing Lock","level":4,"line_start":689,"line_end":792,"anchor":"#39-risk-authority-standing-lock"},
+        {"header":"3.9.1 Trigger and Qualifying Failures","level":5,"line_start":695,"line_end":714,"anchor":"#391-trigger-and-qualifying-failures"},
+        {"header":"3.9.2 What the Lock Closes","level":5,"line_start":715,"line_end":741,"anchor":"#392-what-the-lock-closes"},
+        {"header":"3.9.3 Term and Protected Interests","level":5,"line_start":742,"line_end":769,"anchor":"#393-term-and-protected-interests"},
+        {"header":"3.9.4 Correction, Review, and Limits","level":5,"line_start":770,"line_end":792,"anchor":"#394-correction-review-and-limits"},
+        {"header":"3.10 Creation Lock","level":4,"line_start":793,"line_end":847,"anchor":"#310-creation-lock"},
+        {"header":"3.10.1 What the Lock Closes and When","level":5,"line_start":801,"line_end":816,"anchor":"#3101-what-the-lock-closes-and-when"},
+        {"header":"3.10.2 Risk, Correction, and Review","level":5,"line_start":817,"line_end":834,"anchor":"#3102-risk-correction-and-review"},
+        {"header":"3.10.3 Effect and Limits","level":5,"line_start":835,"line_end":847,"anchor":"#3103-effect-and-limits"}
       ]
     },
     "subcore_12.020_protective_containment_and_stasis.md": {
@@ -3034,17 +3034,17 @@
       ]
     },
     "subcore_19.020_selection_funding.md": {
-      "total_lines": 205,
+      "total_lines": 209,
       "sections": [
-        {"header":"SUBCORE 19-B: SELECTION FUNDING","level":1,"line_start":2,"line_end":205,"anchor":"#subcore-19-b-selection-funding"},
+        {"header":"SUBCORE 19-B: SELECTION FUNDING","level":1,"line_start":2,"line_end":209,"anchor":"#subcore-19-b-selection-funding"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":45,"anchor":null},
         {"header":"2. Why the Funding Detail Is the Same for Every Adopter","level":3,"line_start":46,"line_end":76,"anchor":null},
-        {"header":"3. Disclosure Register and Protected-Identity Route","level":3,"line_start":77,"line_end":100,"anchor":"#3-disclosure-register-and-protected-identity-route"},
-        {"header":"4. Anti-Circumvention","level":3,"line_start":101,"line_end":122,"anchor":"#4-anti-circumvention"},
-        {"header":"5. Contribution Caps","level":3,"line_start":123,"line_end":142,"anchor":"#5-contribution-caps"},
-        {"header":"6. Third-Party Spending Limits","level":3,"line_start":143,"line_end":162,"anchor":"#6-third-party-spending-limits"},
-        {"header":"7. Public Support Default Design","level":3,"line_start":163,"line_end":181,"anchor":"#7-public-support-default-design"},
-        {"header":"8. Outcome Review Measures","level":3,"line_start":182,"line_end":205,"anchor":"#8-outcome-review-measures"}
+        {"header":"3. Disclosure Register and Protected-Identity Route","level":3,"line_start":77,"line_end":104,"anchor":"#3-disclosure-register-and-protected-identity-route"},
+        {"header":"4. Anti-Circumvention","level":3,"line_start":105,"line_end":126,"anchor":"#4-anti-circumvention"},
+        {"header":"5. Contribution Caps","level":3,"line_start":127,"line_end":146,"anchor":"#5-contribution-caps"},
+        {"header":"6. Third-Party Spending Limits","level":3,"line_start":147,"line_end":166,"anchor":"#6-third-party-spending-limits"},
+        {"header":"7. Public Support Default Design","level":3,"line_start":167,"line_end":185,"anchor":"#7-public-support-default-design"},
+        {"header":"8. Outcome Review Measures","level":3,"line_start":186,"line_end":209,"anchor":"#8-outcome-review-measures"}
       ]
     },
     "subcore_19.030_voting_entitlement.md": {
@@ -5466,17 +5466,17 @@
       ]
     },
     "z_corpus_systems/cs_04.305_information_types_and_handling.md": {
-      "total_lines": 167,
+      "total_lines": 171,
       "sections": [
-        {"header":"CS-4.305: Information Types and Handling","level":1,"line_start":2,"line_end":167,"anchor":null},
-        {"header":"CS-4.305 §8 System Data Types Record Governance","level":2,"line_start":23,"line_end":167,"anchor":null},
+        {"header":"CS-4.305: Information Types and Handling","level":1,"line_start":2,"line_end":171,"anchor":null},
+        {"header":"CS-4.305 §8 System Data Types Record Governance","level":2,"line_start":23,"line_end":171,"anchor":null},
         {"header":"8.1 Own the System Data Types Record","level":3,"line_start":46,"line_end":63,"anchor":"#81-own-the-system-data-types-record"},
         {"header":"8.2 Disclose the System Data Types Record","level":3,"line_start":64,"line_end":78,"anchor":"#82-disclose-the-system-data-types-record"},
-        {"header":"8.3 Audit the System Data Types Record","level":3,"line_start":79,"line_end":104,"anchor":"#83-audit-the-system-data-types-record"},
-        {"header":"8.4 Challenge the System Data Types Record","level":3,"line_start":105,"line_end":117,"anchor":"#84-challenge-the-system-data-types-record"},
-        {"header":"8.5 Update the System Data Types Record","level":3,"line_start":118,"line_end":135,"anchor":"#85-update-the-system-data-types-record"},
-        {"header":"8.6 Correct the System Data Types Record","level":3,"line_start":136,"line_end":151,"anchor":"#86-correct-the-system-data-types-record"},
-        {"header":"8.7 Default uncertain System Data Types Record fields","level":3,"line_start":152,"line_end":167,"anchor":"#87-default-uncertain-system-data-types-record-fields"}
+        {"header":"8.3 Audit the System Data Types Record","level":3,"line_start":79,"line_end":106,"anchor":"#83-audit-the-system-data-types-record"},
+        {"header":"8.4 Challenge the System Data Types Record","level":3,"line_start":107,"line_end":119,"anchor":"#84-challenge-the-system-data-types-record"},
+        {"header":"8.5 Update the System Data Types Record","level":3,"line_start":120,"line_end":137,"anchor":"#85-update-the-system-data-types-record"},
+        {"header":"8.6 Correct the System Data Types Record","level":3,"line_start":138,"line_end":153,"anchor":"#86-correct-the-system-data-types-record"},
+        {"header":"8.7 Default uncertain System Data Types Record fields","level":3,"line_start":154,"line_end":171,"anchor":"#87-default-uncertain-system-data-types-record-fields"}
       ]
     },
     "z_corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md": {
@@ -5505,22 +5505,22 @@
       ]
     },
     "z_corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md": {
-      "total_lines": 302,
+      "total_lines": 306,
       "sections": [
-        {"header":"CS-4.325: Adaptive Sustainability and Ecosystem Resilience","level":1,"line_start":1,"line_end":302,"anchor":null},
+        {"header":"CS-4.325: Adaptive Sustainability and Ecosystem Resilience","level":1,"line_start":1,"line_end":306,"anchor":null},
         {"header":"CS-4.325 §2 System Health and Degradation Awareness","level":2,"line_start":64,"line_end":87,"anchor":"#cs-4325-1-purpose-role-and-scope"},
-        {"header":"CS-4.325 §3 Adaptive Allocation Requirement","level":2,"line_start":88,"line_end":163,"anchor":null},
+        {"header":"CS-4.325 §3 Adaptive Allocation Requirement","level":2,"line_start":88,"line_end":165,"anchor":null},
         {"header":"3.1 Root Cause Analysis","level":3,"line_start":95,"line_end":117,"anchor":null},
         {"header":"3.2 Cause-Aligned Allocation Mitigation","level":3,"line_start":118,"line_end":138,"anchor":null},
-        {"header":"3.3 Uncertainty and Multi-Cause Conditions","level":3,"line_start":139,"line_end":150,"anchor":null},
-        {"header":"3.4 Feedback and Iteration","level":3,"line_start":151,"line_end":163,"anchor":null},
-        {"header":"CS-4.325 §4 Ecosystem Interdependence","level":2,"line_start":164,"line_end":196,"anchor":null},
-        {"header":"CS-4.325 §5 Ecosystem Risk Response","level":2,"line_start":197,"line_end":218,"anchor":null},
-        {"header":"CS-4.325 §6 Anti-Concentration and Resilience","level":2,"line_start":219,"line_end":229,"anchor":null},
-        {"header":"CS-4.325 §7 Transparency and Feedback","level":2,"line_start":230,"line_end":238,"anchor":null},
-        {"header":"CS-4.325 §8 Governance Integration","level":2,"line_start":239,"line_end":248,"anchor":null},
-        {"header":"CS-4.325 §9 Self-Healing and Recovery-Path Integration","level":2,"line_start":249,"line_end":282,"anchor":null},
-        {"header":"CS-4.325 §10 Regenerative Alignment, Circular Material Flows, and Bioregional Stewardship (Implementation Profile)","level":2,"line_start":283,"line_end":302,"anchor":null}
+        {"header":"3.3 Uncertainty and Multi-Cause Conditions","level":3,"line_start":139,"line_end":152,"anchor":null},
+        {"header":"3.4 Feedback and Iteration","level":3,"line_start":153,"line_end":165,"anchor":null},
+        {"header":"CS-4.325 §4 Ecosystem Interdependence","level":2,"line_start":166,"line_end":198,"anchor":null},
+        {"header":"CS-4.325 §5 Ecosystem Risk Response","level":2,"line_start":199,"line_end":220,"anchor":null},
+        {"header":"CS-4.325 §6 Anti-Concentration and Resilience","level":2,"line_start":221,"line_end":231,"anchor":null},
+        {"header":"CS-4.325 §7 Transparency and Feedback","level":2,"line_start":232,"line_end":240,"anchor":null},
+        {"header":"CS-4.325 §8 Governance Integration","level":2,"line_start":241,"line_end":250,"anchor":null},
+        {"header":"CS-4.325 §9 Self-Healing and Recovery-Path Integration","level":2,"line_start":251,"line_end":286,"anchor":null},
+        {"header":"CS-4.325 §10 Regenerative Alignment, Circular Material Flows, and Bioregional Stewardship (Implementation Profile)","level":2,"line_start":287,"line_end":306,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md": {
@@ -5776,9 +5776,9 @@
       ]
     },
     "z_corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md": {
-      "total_lines": 90,
+      "total_lines": 94,
       "sections": [
-        {"header":"CI-4.235: Collective Public Health, Epidemic Response, and Addiction-Informed Care","level":1,"line_start":1,"line_end":90,"anchor":null}
+        {"header":"CI-4.235: Collective Public Health, Epidemic Response, and Addiction-Informed Care","level":1,"line_start":1,"line_end":94,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md": {
@@ -5978,16 +5978,16 @@
       ]
     },
     "z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md": {
-      "total_lines": 188,
+      "total_lines": 192,
       "sections": [
-        {"header":"CI-18.210: Remedy Systems and Institutional Redress Capacity","level":1,"line_start":1,"line_end":188,"anchor":null},
+        {"header":"CI-18.210: Remedy Systems and Institutional Redress Capacity","level":1,"line_start":1,"line_end":192,"anchor":null},
         {"header":"CI-18.210 §1: Purpose, Role, and Scope","level":2,"line_start":65,"line_end":86,"anchor":null},
         {"header":"CI-18.210 §2: Why Remedy Capacity Exists","level":2,"line_start":87,"line_end":99,"anchor":null},
         {"header":"CI-18.210 §3: Capacity, Funding, and Succession","level":2,"line_start":100,"line_end":112,"anchor":null},
         {"header":"CI-18.210 §4: Durability, Backlog, and Publication","level":2,"line_start":113,"line_end":129,"anchor":null},
         {"header":"CI-18.210 §5: High-Impact Remedy Domains","level":2,"line_start":130,"line_end":148,"anchor":null},
         {"header":"CI-18.210 §6: Standards Interface and Accountability Routing","level":2,"line_start":149,"line_end":160,"anchor":null},
-        {"header":"CI-18.210 §7: Remedy Parity and Capacity-Failure Interface","level":2,"line_start":161,"line_end":188,"anchor":null}
+        {"header":"CI-18.210 §7: Remedy Parity and Capacity-Failure Interface","level":2,"line_start":161,"line_end":192,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md": {

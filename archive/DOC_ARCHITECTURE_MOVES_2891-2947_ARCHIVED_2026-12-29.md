@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2946
+# Archived doc_architecture move history: moves 2891–2947
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -125,3 +125,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and forty-fifth move (Subcore 4-B sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `subcore_04.020_data_governance_and_control.md`, covering the whole file as of this move, after its changes in move 2944.
 
 **Two thousand nine hundred and forty-sixth move (Chapter Five sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_05.000_charters.md`, covering the whole file as of this move, after its changes in move 2944.
+
+**Two thousand nine hundred and forty-seventh move (Chapter Eleven sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_11.000_contribution_consequences.md`, covering the whole file as of this move, after its changes in move 2944.
