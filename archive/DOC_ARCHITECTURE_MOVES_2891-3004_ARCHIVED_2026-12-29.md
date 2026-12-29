@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–3003
+# Archived doc_architecture move history: moves 2891–3004
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -247,3 +247,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 - **Unchanged:** the 1% sign-off, forum-majority, and governing-authority routes, the comment window, and the forum's determination. The bar on creating, appointing, or seating members to reach the count now names decision-makers and unanimous decisions.
 - **Matching edits:** the hearing-gate list is grouped, §3.2.4 is retitled *Counting a Forum, Office, or Steward Decision*, and the Trace gloss in Chapter Two §16.7 says *unanimously*.
 - **Sign-off:** Chapter Twenty-One comes off the sign-off ledger until the custodian renews it. Chapter Two §16.7 changed only in a navigation gloss, so its file stays signed.
+
+**Three thousand and fourth move (Eligibility for elected pools, 2026-12-29).** At the custodian's request, Subcore 19-D §7.1 distinguishes the general elected-seat requirement from the local assembly membership and selection rules in §7.3.1. Sections 7.1 and 7.2 use the terminology of Chapter Nineteen §3.1. No eligibility rule changes.
