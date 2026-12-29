@@ -34,7 +34,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*); the figures are in [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- Canonical owner: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*timely resolution, materiality tiers, and anti-delay discipline*). The figures are in [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - Cluster component: none.
 - Read with:
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -49,7 +49,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
 
 - **What it is**
   - **In scope:**
-    - **Covers:** One of the five tiers, A, B, C, L, and P, into which a material dispute or certification matter is classified under [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), mirroring the System and Institution class alphabet. The tier sets the matter's stage targets and integrated resolution outer bound; a certification matter's tier presumptively matches its class.
+    - **Covers:** One of the five tiers, A, B, C, L, and P, into which a material dispute or certification matter is classified under [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), mirroring the System and Institution class alphabet. The tier sets the matter's stage targets and integrated resolution outer bound. A certification matter's tier presumptively matches its class.
     - **Rule:** Classify the matter in the applicable A, B, C, L, or P tier to set stage targets and the integrated resolution bound.
     - **Not a defense:** A certification matter’s tier presumptively matches its class.
   - **Out of scope:**
@@ -57,7 +57,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - the figures for each tier, which [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
-  - The tiers are stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
+  - The tiers are stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). This entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="materiality-tier-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -345,7 +345,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
+- Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness** — and [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims). Scales with [material stake](../core_00.000_preamble.md#material-stake).
 - Downstream:
   - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (*the domain tests are applied to an Operating Party*);
   - [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3) (*whether an Operating Party must publish a System Charter or Institutional Charter*);
@@ -494,7 +494,9 @@ Implication can exist without misalignment. Misalignment always implies material
       - **The Operating Party test (does a group or organization need to publish a System Charter or Institutional Charter?):**
         - If what an Operating Party does in its own name (not just one member acting alone) crosses the line in even one domain and affects sentients outside its private household or circle, it becomes Class L or higher and must publish a System Charter or Institutional Charter under [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required).
         - If it stays below every line, it remains Class P, where publishing a System Charter or Institutional Charter is optional.
-    - **Rule:** Above a domain's line, its duties attach. Crossing a line never blocks forming or operating an Operating Party, subject only to the narrow limits in *No formation gate* below. Operational procedures for insider reporting of crossings and light classification challenges live in [Subcore 8-A §§8.4–9](../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing); those for small businesses live in [Subcore 9-A §8 Small Businesses: Routine Decisions and Policy-Once Rule](../subcore_09.010_institution_class_evaluation_items.md#8-small-businesses-routine-decisions-and-policy-once-rule).
+    - **Rule:** Above a domain's line, its duties attach. Crossing a line never blocks forming or operating an Operating Party, subject only to the narrow limits in *No formation gate* below.
+
+      Operational procedures for insider reporting of crossings and light classification challenges live in [Subcore 8-A §§8.4–9](../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing). Those for small businesses live in [Subcore 9-A §8 Small Businesses: Routine Decisions and Policy-Once Rule](../subcore_09.010_institution_class_evaluation_items.md#8-small-businesses-routine-decisions-and-policy-once-rule).
     - <a id="domain-specific-materiality-private-unit"></a>**Private unit:** in this entry and in [Subcore 8-A — System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification), a private unit means a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it and whose acts and effects stay among them. Ordinary community activity open to others is tested by the nine domains below.
     - **The nine domains:** each table below states one domain's core question, when an act or ongoing activity is above the line (duties attach), what stays below it (Constitutional Constraints still bind), and where the duties live:
 
@@ -595,18 +597,18 @@ Implication can exist without misalignment. Misalignment always implies material
 
     **Primary assessment:** Walk through the nine domains based on real effects — never size, headcount, popularity, or legal label — and record each answer with a reason. For an Operating Party plainly below every line, one short written statement explaining why it is below every line is enough. Apply these six core rules across all nine domains:
     - *Trigger, licensing, and aggregation rules:*
-      - **One yes is enough:** crossing any single domain makes the act or Operating Party material; a "no" in one domain never cancels a "yes" in another.
+      - **One yes is enough:** crossing any single domain makes the act or Operating Party material. A "no" in one domain never cancels a "yes" in another.
       - **A practice license settles Safety:** a technical forum finding requiring a practice license ([Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](../subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice)) settles materiality under Safety (at least Class L). A practice clearance alone does not, and being Class L never requires a license or clearance.
       - **Count related operations and shared-system strain together:**
         - Add together Operating Parties run from one center of practical control or operating parts of one service (funding alone, shared premises/vendors, overlapping membership, or shared joint-practice charters do not merge them unless a funder can direct or override the activity).
         - Where many Operating Parties press on an already stressed shared river, market, or network, judge each by the meaningful share it adds rather than in isolation.
     - *Vulnerability, community activity, and numeric guides:*
-      - **Lower the line for vulnerable sentients and irreversible harm:** every threshold sits lower when those affected are developing, dependent, or unable to leave; for [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), a believable causal route is enough even if unlikely.
+      - **Lower the line for vulnerable sentients and irreversible harm:** every threshold sits lower when those affected are developing, dependent, or unable to leave. For [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), a believable causal route is enough even if unlikely.
       - **Ordinary community activity and burden:**
         - Giving, making, teaching, caring, hosting, and sharing are expected to sit below every line unless a specific crossing is named (or a rule in [Subcore 8-A §10 Ordinary Application Examples](../subcore_08.010_system_classification.md#10-ordinary-application-examples) creates a presumption).
-        - The Operating Party carries the burden of showing it is below the line ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation)); persistent doubt triggers [Materiality under Uncertainty](materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty).
+        - The Operating Party carries the burden of showing it is below the line ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation)). Persistent doubt triggers [Materiality under Uncertainty](materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty).
         - Insiders who spot a crossing report it under [Subcore 8-A §8.4 Insider Reporting of a Domain Crossing](../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing).
-      - **Core sets no numbers; adopter numbers are guides only:** adopting documents may publish numeric thresholds with reasons as evidence, never set above what the domain question implies and never overriding real facts.
+      - **Core sets no numbers — adopter numbers are guides only:** adopting documents may publish numeric thresholds with reasons as evidence, never set above what the domain question implies and never overriding real facts.
   - **Secondary measure:** [Materiality Integrity Constraint](materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) and [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality) — test whether a "below the line" answer holds only because activity was split across entities or judged apart from a stressed shared system.
 
     **Secondary assessment:** Ask whether the same activity, counted with commonly controlled Operating Parties and shared-system strain, would cross any domain line.

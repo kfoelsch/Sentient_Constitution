@@ -241,7 +241,9 @@ An inspection leaves these protections whole:
 
 An inspection ends in a published finding, which informs and does not order:
 
-- **Finding:** it states what was inspected, what was safe, what was not, and how sure the inspector is. The party responsible for the place receives the draft and a chance to answer within a published time, and the answer is published with the finding. A finding identifies no individual sentient, other than by naming the place and the party responsible for it.
+- **Finding:** it states what was inspected, what was safe, what was not, and how sure the inspector is. The party responsible for the place receives the draft and a chance to answer within a published time, and the answer is published with the finding.
+
+  A finding identifies no individual sentient, other than by naming the place and the party responsible for it.
 - **Told at once:** those in danger, and the party who can remove the danger, are told of it before the inspector leaves.
 - **Referral:** where a danger is not corrected, the office refers it to a forum, which may order correction. The office also tells the certifier of the system or Institution.
 
@@ -300,7 +302,9 @@ The stop follows the danger, not the calendar:
 A forum looks at every stop, and looks again while it lasts:
 
 - **Sent to a forum at once:** the office sends the stop, its reasons, its evidence, and its risk class to the technical forum of [§7.3 Which Forum Reviews It](#73-which-forum-reviews-it) as soon as it takes effect.
-- **First decision, the same for every stop:** review begins within the Tier A [prompt-review window](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours. Within three days (Tier A, at the Emergency setting of [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) the forum decides whether the stop may stand for now. The office must show that the danger is real and that nothing less would keep sentients safe.
+- **First decision, the same for every stop:** review begins within the Tier A [prompt-review window](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review), which is 24 hours.
+
+  Within three days (Tier A, at the Emergency setting of [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) the forum decides whether the stop may stand for now. The office must show that the danger is real and that nothing less would keep sentients safe.
 - **Full review, by risk class:** the forum then decides fully, and reviews the stop again while it lasts, within the time its risk class sets in §7.3 (*Which Forum Reviews It*).
 - **A late forum does not end it:** if the forum misses a time, the stop stays and the matter goes at once to a backup under [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 

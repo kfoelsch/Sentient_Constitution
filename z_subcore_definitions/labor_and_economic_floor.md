@@ -28,9 +28,9 @@ This file is the constitutional owner of definitions on **labor and economic flo
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Constitutional frame: **Continuity** band; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+- Constitutional frame: **Continuity** band, **Continuity** aim (primary). Scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Continuity disambiguation: Constitutional **Continuity** aim — survival-floor and economic continuity.
-- Flourishing measurement: serves Flourishing measurement family **survival-floor access** family under the [Constitutional Aim Decomposition](apex_flourishing_aim.md#constitutional-aim-decomposition); **Continuity** aim remains primary for long-horizon economic and survival-floor continuity.
+- Flourishing measurement: serves Flourishing measurement family **survival-floor access** family under the [Constitutional Aim Decomposition](apex_flourishing_aim.md#constitutional-aim-decomposition). **Continuity** aim remains primary for long-horizon economic and survival-floor continuity.
 - Chapter Two (*Values and Principles*) basis: Chapter Two §14.1, Chapter Two §14.1, Chapter Two §14.1, §19.1 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with:
   - [Collective Organization](collective_choice_and_association.md#defp-s23-collective-organization),
@@ -189,7 +189,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
     - efficiency claims or voluntary-redeployment branding offered in place of mitigation; or
     - pilot programs that leave population-scale labor displacement without the Rights-Floor transition protections.
   - **Secondary failure:** nominal mitigation — token compensation, unused transition programs, or inaccessible attribution schemes.
-  - **Tertiary failure:** exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); treating a pointer to implementation text (operational detail only) as scope-closing.
+  - **Tertiary failure:** exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), or treating a pointer to implementation text (operational detail only) as scope-closing.
 
 ---
 
@@ -322,7 +322,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
       - not operate as a coercion or dependency-pressure vector; and
       - be paid in exchangeable form, without scrip, company or platform credit, or other closed currency.
     - **Not a defense:** satisfaction of the [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor or [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration alone does not satisfy this entry.
-  - **Out of scope:** ordinary voluntary exchange for goods or services outside sentient-productive-activity scope; or the **Article III-A** (*Survival*) survival floor alone when fair compensation for productive activity is not the question.
+  - **Out of scope:** ordinary voluntary exchange for goods or services outside sentient-productive-activity scope, or the **Article III-A** (*Survival*) survival floor alone when fair compensation for productive activity is not the question.
 <a id="fair-compensation-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -349,7 +349,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
 - **What must hold**
   - **Primary failure:** compensation schemes whose effects track [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) or their material proxies, regardless of framing.
   - **Secondary failure:** compensation used as a coercion or dependency-pressure vector ([Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation)), including reliance on [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) asymmetry to hold compensation below substantive adequacy.
-  - **Tertiary failure:** survival-floor compliance or [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration compliance offered as fair compensation by itself; exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - **Tertiary failure:** survival-floor compliance or [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) non-concentration compliance offered as fair compensation by itself, or exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 ---
 
@@ -508,7 +508,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
   - Principles:
     - [Subcore 8-B §6.5 Accessibility Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation) (S8-B §6.5) (substantive participation and materiality under **accessibility** evaluation)
     - [2.1. Non-Negotiable Constraints: Safety](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**Safety** stack read with labor-floor role of this entry).
-- Owner floor: [Article III-D](../core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*); safety of products and services offered to others routes to [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*). Systems-layer implementation: [Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*). Operational profile: [CS-4.345](../z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) safety profiles where applicable.
+- Owner floor: [Article III-D](../core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*). Safety of products and services offered to others routes to [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*). Systems-layer implementation: [Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*). Operational profile: [CS-4.345](../z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) safety profiles where applicable.
 - Cluster component: [Def.C1 *Labor and Economic Floor*](labor_and_economic_floor.md#defc1-labor-and-economic-floor-compensation-organization-safe-conditions-leisure-and-creative-work).
 - Read with:
   - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation),
@@ -582,7 +582,9 @@ This file is the constitutional owner of definitions on **labor and economic flo
 
 - **What it is**
   - **In scope:**
-    - **Covers:** use of sentient-produced work as training data for generative, analytical, or comparable systems under [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) and this cluster. Covered material includes work that is creative or expressive, personal, experiential, otherwise identifiable to the sentient who produced it, or pooled or aggregated from such work.
+    - **Covers:** use of sentient-produced work as training data for generative, analytical, or comparable systems under [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) and this cluster.
+
+      Covered material includes work that is creative or expressive, personal, experiential, otherwise identifiable to the sentient who produced it, or pooled or aggregated from such work.
     - **Rule:** sentients own their data under [Article IX-B](../core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*). These duties apply jointly, including when work is pooled with other sentients' data:
       - [Consent](agency_consent_expression.md#defp-s12-consent)
       - experiential-data discipline under [Article IX-B](../core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*)
@@ -590,7 +592,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
       - [Creative Work Attribution](labor_and_economic_floor.md#defc12-creative-work-attribution).
     - **Not a defense:** pooling or labeling identifiable work as non-personal does not remove applicable consent and attribution duties.
   - **Data types:**
-    - **Type I** ([Subcore 4-D §5 Type I: Personal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)) and **Type H** ([Subcore 4-D §4 Type H: Non-Personal System and Operational History](../subcore_04.040_data_types_restricted_and_non_accessible.md#4-type-h-non-personal-system-and-operational-history)): covered interaction-derived information is **Type I** where it concerns an identified or reasonably identifiable sentient; non-personal system history is **Type H**.
+    - **Type I** ([Subcore 4-D §5 Type I: Personal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)) and **Type H** ([Subcore 4-D §4 Type H: Non-Personal System and Operational History](../subcore_04.040_data_types_restricted_and_non_accessible.md#4-type-h-non-personal-system-and-operational-history)): covered interaction-derived information is **Type I** where it concerns an identified or reasonably identifiable sentient. Non-personal system history is **Type H**.
     - **Type N** ([Subcore 4-D §7 Type N: Neurocognitive and Internal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)): training, evaluation, or analysis that infers or reconstructs a sentient's internal states. Pooling does not lower the type while re-identification or reconstruction remains reasonably possible.
   - **Out of scope:**
     - non-sentient-produced material where **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) consent and attribution duties do not apply; or

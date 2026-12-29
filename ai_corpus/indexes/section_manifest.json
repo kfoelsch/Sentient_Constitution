@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T16:30:09+00:00",
+  "generated_at": "2026-12-29T16:35:50+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3337,9 +3337,9 @@
       ]
     },
     "z_subcore_offices/subcore_07.finance_tax.md": {
-      "total_lines": 523,
+      "total_lines": 527,
       "sections": [
-        {"header":"Public Tax Office","level":1,"line_start":2,"line_end":523,"anchor":"#public-tax-office"},
+        {"header":"Public Tax Office","level":1,"line_start":2,"line_end":527,"anchor":"#public-tax-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":71,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Tax Office Exists","level":3,"line_start":72,"line_end":123,"anchor":"#2-why-the-public-tax-office-exists"},
         {"header":"2.1 Risks Without an Independent Office and Fiscal Brake","level":4,"line_start":89,"line_end":101,"anchor":"#21-risks-without-an-independent-office-and-fiscal-brake"},
@@ -3352,29 +3352,29 @@
         {"header":"5. Forecasts and Certified Figures","level":3,"line_start":182,"line_end":218,"anchor":"#5-forecasts-and-certified-figures"},
         {"header":"5.1 Looking Ahead","level":4,"line_start":199,"line_end":207,"anchor":"#51-looking-ahead"},
         {"header":"5.2 Certified Figures","level":4,"line_start":208,"line_end":218,"anchor":"#52-certified-figures"},
-        {"header":"6. Protected Commitments Paid First","level":3,"line_start":219,"line_end":261,"anchor":"#6-protected-commitments-paid-first"},
-        {"header":"6.1 Raising the Money","level":4,"line_start":247,"line_end":261,"anchor":"#61-raising-the-money"},
-        {"header":"7. The Debt Ceiling and the Fiscal Brake","level":3,"line_start":262,"line_end":365,"anchor":"#7-the-debt-ceiling-and-the-fiscal-brake"},
-        {"header":"7.1 The Ceiling","level":4,"line_start":277,"line_end":285,"anchor":"#71-the-ceiling"},
-        {"header":"7.2 How Debt Is Measured","level":4,"line_start":286,"line_end":294,"anchor":"#72-how-debt-is-measured"},
-        {"header":"7.3 Early Warning","level":4,"line_start":295,"line_end":308,"anchor":"#73-early-warning"},
-        {"header":"7.4 The Standby Tax Schedule","level":4,"line_start":309,"line_end":338,"anchor":"#74-the-standby-tax-schedule"},
-        {"header":"7.4.1 Who Pays","level":5,"line_start":314,"line_end":323,"anchor":"#741-who-pays"},
-        {"header":"7.4.2 Rules Every Step Meets","level":5,"line_start":324,"line_end":330,"anchor":"#742-rules-every-step-meets"},
-        {"header":"7.4.3 Always Ready","level":5,"line_start":331,"line_end":338,"anchor":"#743-always-ready"},
-        {"header":"7.5 Switching On and Off","level":4,"line_start":339,"line_end":356,"anchor":"#75-switching-on-and-off"},
-        {"header":"7.6 What the Brake Never Does","level":4,"line_start":357,"line_end":365,"anchor":"#76-what-the-brake-never-does"},
-        {"header":"8. Pause in an Emergency or Recession","level":3,"line_start":366,"line_end":413,"anchor":"#8-pause-in-an-emergency-or-recession"},
-        {"header":"8.1 Brake Strength","level":4,"line_start":383,"line_end":392,"anchor":"#81-brake-strength"},
-        {"header":"8.2 When the Strength Changes","level":4,"line_start":393,"line_end":402,"anchor":"#82-when-the-strength-changes"},
-        {"header":"8.3 While the Brake Is Eased","level":4,"line_start":403,"line_end":413,"anchor":"#83-while-the-brake-is-eased"},
-        {"header":"9. Working with the Other Offices","level":3,"line_start":414,"line_end":439,"anchor":"#9-working-with-the-other-offices"},
-        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":440,"line_end":470,"anchor":"#10-records-audit-and-challenge"},
-        {"header":"11. Statistical Process Control","level":3,"line_start":471,"line_end":523,"anchor":"#11-statistical-process-control"},
-        {"header":"11.1 Processes It Watches","level":4,"line_start":487,"line_end":498,"anchor":"#111-processes-it-watches"},
-        {"header":"11.2 Capacity","level":4,"line_start":499,"line_end":503,"anchor":"#112-capacity"},
-        {"header":"11.3 Security Incidents","level":4,"line_start":504,"line_end":514,"anchor":"#113-security-incidents"},
-        {"header":"11.4 Learning from Patterns","level":4,"line_start":515,"line_end":523,"anchor":"#114-learning-from-patterns"}
+        {"header":"6. Protected Commitments Paid First","level":3,"line_start":219,"line_end":265,"anchor":"#6-protected-commitments-paid-first"},
+        {"header":"6.1 Raising the Money","level":4,"line_start":247,"line_end":265,"anchor":"#61-raising-the-money"},
+        {"header":"7. The Debt Ceiling and the Fiscal Brake","level":3,"line_start":266,"line_end":369,"anchor":"#7-the-debt-ceiling-and-the-fiscal-brake"},
+        {"header":"7.1 The Ceiling","level":4,"line_start":281,"line_end":289,"anchor":"#71-the-ceiling"},
+        {"header":"7.2 How Debt Is Measured","level":4,"line_start":290,"line_end":298,"anchor":"#72-how-debt-is-measured"},
+        {"header":"7.3 Early Warning","level":4,"line_start":299,"line_end":312,"anchor":"#73-early-warning"},
+        {"header":"7.4 The Standby Tax Schedule","level":4,"line_start":313,"line_end":342,"anchor":"#74-the-standby-tax-schedule"},
+        {"header":"7.4.1 Who Pays","level":5,"line_start":318,"line_end":327,"anchor":"#741-who-pays"},
+        {"header":"7.4.2 Rules Every Step Meets","level":5,"line_start":328,"line_end":334,"anchor":"#742-rules-every-step-meets"},
+        {"header":"7.4.3 Always Ready","level":5,"line_start":335,"line_end":342,"anchor":"#743-always-ready"},
+        {"header":"7.5 Switching On and Off","level":4,"line_start":343,"line_end":360,"anchor":"#75-switching-on-and-off"},
+        {"header":"7.6 What the Brake Never Does","level":4,"line_start":361,"line_end":369,"anchor":"#76-what-the-brake-never-does"},
+        {"header":"8. Pause in an Emergency or Recession","level":3,"line_start":370,"line_end":417,"anchor":"#8-pause-in-an-emergency-or-recession"},
+        {"header":"8.1 Brake Strength","level":4,"line_start":387,"line_end":396,"anchor":"#81-brake-strength"},
+        {"header":"8.2 When the Strength Changes","level":4,"line_start":397,"line_end":406,"anchor":"#82-when-the-strength-changes"},
+        {"header":"8.3 While the Brake Is Eased","level":4,"line_start":407,"line_end":417,"anchor":"#83-while-the-brake-is-eased"},
+        {"header":"9. Working with the Other Offices","level":3,"line_start":418,"line_end":443,"anchor":"#9-working-with-the-other-offices"},
+        {"header":"10. Records, Audit, and Challenge","level":3,"line_start":444,"line_end":474,"anchor":"#10-records-audit-and-challenge"},
+        {"header":"11. Statistical Process Control","level":3,"line_start":475,"line_end":527,"anchor":"#11-statistical-process-control"},
+        {"header":"11.1 Processes It Watches","level":4,"line_start":491,"line_end":502,"anchor":"#111-processes-it-watches"},
+        {"header":"11.2 Capacity","level":4,"line_start":503,"line_end":507,"anchor":"#112-capacity"},
+        {"header":"11.3 Security Incidents","level":4,"line_start":508,"line_end":518,"anchor":"#113-security-incidents"},
+        {"header":"11.4 Learning from Patterns","level":4,"line_start":519,"line_end":527,"anchor":"#114-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.living_education.md": {
@@ -3692,9 +3692,9 @@
       ]
     },
     "z_subcore_offices/subcore_07.oversight_inspection.md": {
-      "total_lines": 462,
+      "total_lines": 466,
       "sections": [
-        {"header":"Public Inspection Office","level":1,"line_start":2,"line_end":462,"anchor":"#public-inspection-office"},
+        {"header":"Public Inspection Office","level":1,"line_start":2,"line_end":466,"anchor":"#public-inspection-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Inspection Office Exists","level":3,"line_start":75,"line_end":107,"anchor":"#2-why-the-public-inspection-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":108,"line_end":131,"anchor":"#3-independence-and-placement"},
@@ -3707,24 +3707,24 @@
         {"header":"5.1 Where an Inspector May Enter","level":4,"line_start":202,"line_end":209,"anchor":"#51-where-an-inspector-may-enter"},
         {"header":"5.2 How an Inspector Acts","level":4,"line_start":210,"line_end":218,"anchor":"#52-how-an-inspector-acts"},
         {"header":"5.3 What Stays Protected","level":4,"line_start":219,"line_end":227,"anchor":"#53-what-stays-protected"},
-        {"header":"6. Findings and Follow-Up","level":3,"line_start":228,"line_end":248,"anchor":"#6-findings-and-follow-up"},
-        {"header":"7. Danger Stops","level":3,"line_start":249,"line_end":331,"anchor":"#7-danger-stops"},
-        {"header":"7.1 When and What","level":4,"line_start":268,"line_end":283,"anchor":"#71-when-and-what"},
-        {"header":"7.2 Review and Ending","level":4,"line_start":284,"line_end":316,"anchor":"#72-review-and-ending"},
-        {"header":"7.2.1 How Long It Lasts","level":5,"line_start":289,"line_end":297,"anchor":"#721-how-long-it-lasts"},
-        {"header":"7.2.2 How It Is Reviewed","level":5,"line_start":298,"line_end":307,"anchor":"#722-how-it-is-reviewed"},
-        {"header":"7.2.3 If It Is Wrong or Ignored","level":5,"line_start":308,"line_end":316,"anchor":"#723-if-it-is-wrong-or-ignored"},
-        {"header":"7.3 Which Forum Reviews It","level":4,"line_start":317,"line_end":331,"anchor":"#73-which-forum-reviews-it"},
-        {"header":"8. Working with the Other Offices","level":3,"line_start":332,"line_end":382,"anchor":"#8-working-with-the-other-offices"},
-        {"header":"8.1 The Automatic Handoff","level":4,"line_start":349,"line_end":360,"anchor":"#81-the-automatic-handoff"},
-        {"header":"8.2 Safety and Risk Offices","level":4,"line_start":361,"line_end":372,"anchor":"#82-safety-and-risk-offices"},
-        {"header":"8.3 Standards, Housing, Audit, and Enforcement","level":4,"line_start":373,"line_end":382,"anchor":"#83-standards-housing-audit-and-enforcement"},
-        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":383,"line_end":410,"anchor":"#9-records-audit-and-challenge"},
-        {"header":"10. Statistical Process Control","level":3,"line_start":411,"line_end":462,"anchor":"#10-statistical-process-control"},
-        {"header":"10.1 Processes It Watches","level":4,"line_start":428,"line_end":437,"anchor":"#101-processes-it-watches"},
-        {"header":"10.2 Capacity","level":4,"line_start":438,"line_end":442,"anchor":"#102-capacity"},
-        {"header":"10.3 Security Incidents","level":4,"line_start":443,"line_end":453,"anchor":"#103-security-incidents"},
-        {"header":"10.4 Learning from Patterns","level":4,"line_start":454,"line_end":462,"anchor":"#104-learning-from-patterns"}
+        {"header":"6. Findings and Follow-Up","level":3,"line_start":228,"line_end":250,"anchor":"#6-findings-and-follow-up"},
+        {"header":"7. Danger Stops","level":3,"line_start":251,"line_end":335,"anchor":"#7-danger-stops"},
+        {"header":"7.1 When and What","level":4,"line_start":270,"line_end":285,"anchor":"#71-when-and-what"},
+        {"header":"7.2 Review and Ending","level":4,"line_start":286,"line_end":320,"anchor":"#72-review-and-ending"},
+        {"header":"7.2.1 How Long It Lasts","level":5,"line_start":291,"line_end":299,"anchor":"#721-how-long-it-lasts"},
+        {"header":"7.2.2 How It Is Reviewed","level":5,"line_start":300,"line_end":311,"anchor":"#722-how-it-is-reviewed"},
+        {"header":"7.2.3 If It Is Wrong or Ignored","level":5,"line_start":312,"line_end":320,"anchor":"#723-if-it-is-wrong-or-ignored"},
+        {"header":"7.3 Which Forum Reviews It","level":4,"line_start":321,"line_end":335,"anchor":"#73-which-forum-reviews-it"},
+        {"header":"8. Working with the Other Offices","level":3,"line_start":336,"line_end":386,"anchor":"#8-working-with-the-other-offices"},
+        {"header":"8.1 The Automatic Handoff","level":4,"line_start":353,"line_end":364,"anchor":"#81-the-automatic-handoff"},
+        {"header":"8.2 Safety and Risk Offices","level":4,"line_start":365,"line_end":376,"anchor":"#82-safety-and-risk-offices"},
+        {"header":"8.3 Standards, Housing, Audit, and Enforcement","level":4,"line_start":377,"line_end":386,"anchor":"#83-standards-housing-audit-and-enforcement"},
+        {"header":"9. Records, Audit, and Challenge","level":3,"line_start":387,"line_end":414,"anchor":"#9-records-audit-and-challenge"},
+        {"header":"10. Statistical Process Control","level":3,"line_start":415,"line_end":466,"anchor":"#10-statistical-process-control"},
+        {"header":"10.1 Processes It Watches","level":4,"line_start":432,"line_end":441,"anchor":"#101-processes-it-watches"},
+        {"header":"10.2 Capacity","level":4,"line_start":442,"line_end":446,"anchor":"#102-capacity"},
+        {"header":"10.3 Security Incidents","level":4,"line_start":447,"line_end":457,"anchor":"#103-security-incidents"},
+        {"header":"10.4 Learning from Patterns","level":4,"line_start":458,"line_end":466,"anchor":"#104-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.oversight_safety.md": {
@@ -3777,9 +3777,9 @@
       ]
     },
     "z_subcore_offices/subcore_07.planning_backup.md": {
-      "total_lines": 355,
+      "total_lines": 359,
       "sections": [
-        {"header":"Public Backup Office","level":1,"line_start":2,"line_end":355,"anchor":"#public-backup-office"},
+        {"header":"Public Backup Office","level":1,"line_start":2,"line_end":359,"anchor":"#public-backup-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":65,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Backup Office Exists","level":3,"line_start":66,"line_end":96,"anchor":"#2-why-the-public-backup-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":97,"line_end":120,"anchor":"#3-independence-and-placement"},
@@ -3792,17 +3792,17 @@
         {"header":"5.2 How It Works","level":4,"line_start":182,"line_end":191,"anchor":"#52-how-it-works"},
         {"header":"5.3 Joining the Reserve","level":4,"line_start":192,"line_end":200,"anchor":"#53-joining-the-reserve"},
         {"header":"5.4 Thin Candidate Pools","level":4,"line_start":201,"line_end":210,"anchor":"#54-thin-candidate-pools"},
-        {"header":"6. Readiness Support","level":3,"line_start":211,"line_end":256,"anchor":"#6-readiness-support"},
+        {"header":"6. Readiness Support","level":3,"line_start":211,"line_end":260,"anchor":"#6-readiness-support"},
         {"header":"6.1 Before a Handover","level":4,"line_start":228,"line_end":235,"anchor":"#61-before-a-handover"},
-        {"header":"6.2 Watching Staffing","level":4,"line_start":236,"line_end":244,"anchor":"#62-watching-staffing"},
-        {"header":"6.3 Watching Handovers","level":4,"line_start":245,"line_end":256,"anchor":"#63-watching-handovers"},
-        {"header":"7. Working with Other Institutions","level":3,"line_start":257,"line_end":277,"anchor":"#7-working-with-other-institutions"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":278,"line_end":304,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":305,"line_end":355,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":321,"line_end":331,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":332,"line_end":336,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":337,"line_end":346,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":347,"line_end":355,"anchor":"#94-learning-from-patterns"}
+        {"header":"6.2 Watching Staffing","level":4,"line_start":236,"line_end":248,"anchor":"#62-watching-staffing"},
+        {"header":"6.3 Watching Handovers","level":4,"line_start":249,"line_end":260,"anchor":"#63-watching-handovers"},
+        {"header":"7. Working with Other Institutions","level":3,"line_start":261,"line_end":281,"anchor":"#7-working-with-other-institutions"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":282,"line_end":308,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":309,"line_end":359,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":325,"line_end":335,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":336,"line_end":340,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":341,"line_end":350,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":351,"line_end":359,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.planning_policy.md": {
@@ -4168,30 +4168,30 @@
       ]
     },
     "z_subcore_offices/subcore_07.security_external_intelligence.md": {
-      "total_lines": 321,
+      "total_lines": 325,
       "sections": [
-        {"header":"External Intelligence Office","level":1,"line_start":2,"line_end":321,"anchor":"#external-intelligence-office"},
+        {"header":"External Intelligence Office","level":1,"line_start":2,"line_end":325,"anchor":"#external-intelligence-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":69,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the External Intelligence Office Exists","level":3,"line_start":70,"line_end":92,"anchor":"#2-why-the-external-intelligence-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":93,"line_end":127,"anchor":"#3-independence-and-placement"},
         {"header":"3.1 Who Sits","level":4,"line_start":110,"line_end":118,"anchor":"#31-who-sits"},
         {"header":"3.2 Also for This Office","level":4,"line_start":119,"line_end":127,"anchor":"#32-also-for-this-office"},
-        {"header":"4. Open-Source Assessment","level":3,"line_start":128,"line_end":172,"anchor":"#4-open-source-assessment"},
+        {"header":"4. Open-Source Assessment","level":3,"line_start":128,"line_end":174,"anchor":"#4-open-source-assessment"},
         {"header":"4.1 Open Sources Only","level":4,"line_start":145,"line_end":153,"anchor":"#41-open-sources-only"},
         {"header":"4.2 Assessments and Confidence","level":4,"line_start":154,"line_end":163,"anchor":"#42-assessments-and-confidence"},
-        {"header":"4.3 Publishing","level":4,"line_start":164,"line_end":172,"anchor":"#43-publishing"},
-        {"header":"5. Protecting Sentients from Its Reach","level":3,"line_start":173,"line_end":207,"anchor":"#5-protecting-sentients-from-its-reach"},
-        {"header":"5.1 No Watching at Home","level":4,"line_start":190,"line_end":198,"anchor":"#51-no-watching-at-home"},
-        {"header":"5.2 Chance Findings and Separation","level":4,"line_start":199,"line_end":207,"anchor":"#52-chance-findings-and-separation"},
-        {"header":"6. Working with Other Institutions","level":3,"line_start":208,"line_end":243,"anchor":"#6-working-with-other-institutions"},
-        {"header":"6.1 Defense, Risk, and Foreign Affairs","level":4,"line_start":225,"line_end":233,"anchor":"#61-defense-risk-and-foreign-affairs"},
-        {"header":"6.2 Disclosure, Review, and Other Adopters","level":4,"line_start":234,"line_end":243,"anchor":"#62-disclosure-review-and-other-adopters"},
-        {"header":"7. Records, Audit, and Challenge","level":3,"line_start":244,"line_end":272,"anchor":"#7-records-audit-and-challenge"},
-        {"header":"8. Statistical Process Control","level":3,"line_start":273,"line_end":321,"anchor":"#8-statistical-process-control"},
-        {"header":"8.1 Processes It Watches","level":4,"line_start":289,"line_end":297,"anchor":"#81-processes-it-watches"},
-        {"header":"8.2 Capacity","level":4,"line_start":298,"line_end":302,"anchor":"#82-capacity"},
-        {"header":"8.3 Security Incidents","level":4,"line_start":303,"line_end":312,"anchor":"#83-security-incidents"},
-        {"header":"8.4 Learning from Patterns","level":4,"line_start":313,"line_end":321,"anchor":"#84-learning-from-patterns"}
+        {"header":"4.3 Publishing","level":4,"line_start":164,"line_end":174,"anchor":"#43-publishing"},
+        {"header":"5. Protecting Sentients from Its Reach","level":3,"line_start":175,"line_end":211,"anchor":"#5-protecting-sentients-from-its-reach"},
+        {"header":"5.1 No Watching at Home","level":4,"line_start":192,"line_end":200,"anchor":"#51-no-watching-at-home"},
+        {"header":"5.2 Chance Findings and Separation","level":4,"line_start":201,"line_end":211,"anchor":"#52-chance-findings-and-separation"},
+        {"header":"6. Working with Other Institutions","level":3,"line_start":212,"line_end":247,"anchor":"#6-working-with-other-institutions"},
+        {"header":"6.1 Defense, Risk, and Foreign Affairs","level":4,"line_start":229,"line_end":237,"anchor":"#61-defense-risk-and-foreign-affairs"},
+        {"header":"6.2 Disclosure, Review, and Other Adopters","level":4,"line_start":238,"line_end":247,"anchor":"#62-disclosure-review-and-other-adopters"},
+        {"header":"7. Records, Audit, and Challenge","level":3,"line_start":248,"line_end":276,"anchor":"#7-records-audit-and-challenge"},
+        {"header":"8. Statistical Process Control","level":3,"line_start":277,"line_end":325,"anchor":"#8-statistical-process-control"},
+        {"header":"8.1 Processes It Watches","level":4,"line_start":293,"line_end":301,"anchor":"#81-processes-it-watches"},
+        {"header":"8.2 Capacity","level":4,"line_start":302,"line_end":306,"anchor":"#82-capacity"},
+        {"header":"8.3 Security Incidents","level":4,"line_start":307,"line_end":316,"anchor":"#83-security-incidents"},
+        {"header":"8.4 Learning from Patterns","level":4,"line_start":317,"line_end":325,"anchor":"#84-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.security_internal_intelligence.md": {
@@ -4328,30 +4328,30 @@
       ]
     },
     "z_subcore_offices/subcore_07.services_remedy_and_restoration.md": {
-      "total_lines": 388,
+      "total_lines": 392,
       "sections": [
-        {"header":"Public Remedy and Restoration Office","level":1,"line_start":2,"line_end":388,"anchor":"#public-remedy-and-restoration-office"},
+        {"header":"Public Remedy and Restoration Office","level":1,"line_start":2,"line_end":392,"anchor":"#public-remedy-and-restoration-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":78,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Remedy and Restoration Office Exists","level":3,"line_start":79,"line_end":119,"anchor":"#2-why-the-public-remedy-and-restoration-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":120,"line_end":156,"anchor":"#3-independence-and-placement"},
         {"header":"3.1 Who Sits","level":4,"line_start":137,"line_end":148,"anchor":"#31-who-sits"},
         {"header":"3.2 Also for This Office","level":4,"line_start":149,"line_end":156,"anchor":"#32-also-for-this-office"},
-        {"header":"4. Post-Order Remedy Execution and Restitution Administration","level":3,"line_start":157,"line_end":195,"anchor":"#4-post-order-remedy-execution-and-restitution-administration"},
+        {"header":"4. Post-Order Remedy Execution and Restitution Administration","level":3,"line_start":157,"line_end":197,"anchor":"#4-post-order-remedy-execution-and-restitution-administration"},
         {"header":"4.1 Tracking and Paying","level":4,"line_start":174,"line_end":187,"anchor":"#41-tracking-and-paying"},
-        {"header":"4.2 Keeping It Safe and on Time","level":4,"line_start":188,"line_end":195,"anchor":"#42-keeping-it-safe-and-on-time"},
-        {"header":"5. Restoration, Reassessment Intake, and Staged Re-Entry Administration","level":3,"line_start":196,"line_end":239,"anchor":"#5-restoration-reassessment-intake-and-staged-re-entry-administration"},
-        {"header":"5.1 Getting to a Decision","level":4,"line_start":213,"line_end":230,"anchor":"#51-getting-to-a-decision"},
-        {"header":"5.2 After the Decision","level":4,"line_start":231,"line_end":239,"anchor":"#52-after-the-decision"},
-        {"header":"6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination","level":3,"line_start":240,"line_end":279,"anchor":"#6-remedy-parity-reporting-backlog-tracking-and-anti-monopoly-coordination"},
-        {"header":"6.1 Parity Reporting and Shortfall Referral","level":4,"line_start":257,"line_end":270,"anchor":"#61-parity-reporting-and-shortfall-referral"},
-        {"header":"6.2 Non-Monopolistic Backup and Federation","level":4,"line_start":271,"line_end":279,"anchor":"#62-non-monopolistic-backup-and-federation"},
-        {"header":"7. Working with the Other Offices and Forums","level":3,"line_start":280,"line_end":303,"anchor":"#7-working-with-the-other-offices-and-forums"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":304,"line_end":336,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":337,"line_end":388,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":353,"line_end":363,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":364,"line_end":368,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":369,"line_end":379,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":380,"line_end":388,"anchor":"#94-learning-from-patterns"}
+        {"header":"4.2 Keeping It Safe and on Time","level":4,"line_start":188,"line_end":197,"anchor":"#42-keeping-it-safe-and-on-time"},
+        {"header":"5. Restoration, Reassessment Intake, and Staged Re-Entry Administration","level":3,"line_start":198,"line_end":241,"anchor":"#5-restoration-reassessment-intake-and-staged-re-entry-administration"},
+        {"header":"5.1 Getting to a Decision","level":4,"line_start":215,"line_end":232,"anchor":"#51-getting-to-a-decision"},
+        {"header":"5.2 After the Decision","level":4,"line_start":233,"line_end":241,"anchor":"#52-after-the-decision"},
+        {"header":"6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination","level":3,"line_start":242,"line_end":281,"anchor":"#6-remedy-parity-reporting-backlog-tracking-and-anti-monopoly-coordination"},
+        {"header":"6.1 Parity Reporting and Shortfall Referral","level":4,"line_start":259,"line_end":272,"anchor":"#61-parity-reporting-and-shortfall-referral"},
+        {"header":"6.2 Non-Monopolistic Backup and Federation","level":4,"line_start":273,"line_end":281,"anchor":"#62-non-monopolistic-backup-and-federation"},
+        {"header":"7. Working with the Other Offices and Forums","level":3,"line_start":282,"line_end":305,"anchor":"#7-working-with-the-other-offices-and-forums"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":306,"line_end":340,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":341,"line_end":392,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":357,"line_end":367,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":368,"line_end":372,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":373,"line_end":383,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":384,"line_end":392,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.technical_research_evaluation.md": {
@@ -4867,18 +4867,18 @@
       ]
     },
     "z_subcore_definitions/labor_and_economic_floor.md": {
-      "total_lines": 638,
+      "total_lines": 640,
       "sections": [
-        {"header":"DEFINITIONS: LABOR AND ECONOMIC FLOOR","level":1,"line_start":2,"line_end":638,"anchor":"#definitions-labor-and-economic-floor"},
+        {"header":"DEFINITIONS: LABOR AND ECONOMIC FLOOR","level":1,"line_start":2,"line_end":640,"anchor":"#definitions-labor-and-economic-floor"},
         {"header":"Contents","level":3,"line_start":14,"line_end":25,"anchor":null},
-        {"header":"Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work","level":3,"line_start":26,"line_end":638,"anchor":"#labor-and-economic-floor-cluster"},
+        {"header":"Def.C1 Labor and Economic Floor: Compensation, Organization, Safe Conditions, Leisure, and Creative Work","level":3,"line_start":26,"line_end":640,"anchor":"#labor-and-economic-floor-cluster"},
         {"header":"Def.C1.1 Anti-Displacement Floor","level":4,"line_start":110,"line_end":199,"anchor":"#anti-displacement-floor-constitutional"},
         {"header":"Def.C1.2 Creative Work Attribution","level":4,"line_start":200,"line_end":284,"anchor":"#creative-work-attribution-constitutional"},
         {"header":"Def.C1.3 Fair Compensation","level":4,"line_start":285,"line_end":359,"anchor":"#fair-compensation-constitutional"},
         {"header":"Def.C1.4 Leisure and Rest","level":4,"line_start":360,"line_end":433,"anchor":"#leisure-and-rest-constitutional"},
         {"header":"Def.C1.5 Likeness and Documentary Depiction Interface","level":4,"line_start":434,"line_end":501,"anchor":"#likeness-and-documentary-depiction-interface-constitutional"},
         {"header":"Def.C1.6 Safe Conditions","level":4,"line_start":502,"line_end":580,"anchor":"#safe-conditions-constitutional"},
-        {"header":"Def.C1.7 Training-Data Use","level":4,"line_start":581,"line_end":638,"anchor":"#training-data-use-constitutional"}
+        {"header":"Def.C1.7 Training-Data Use","level":4,"line_start":581,"line_end":640,"anchor":"#training-data-use-constitutional"}
       ]
     },
     "z_subcore_definitions/living_conditions_and_belonging.md": {
@@ -4928,9 +4928,9 @@
       ]
     },
     "z_subcore_definitions/materiality_and_scrutiny.md": {
-      "total_lines": 1164,
+      "total_lines": 1166,
       "sections": [
-        {"header":"DEFINITIONS: MATERIALITY AND SCRUTINY","level":1,"line_start":2,"line_end":1164,"anchor":"#definitions-materiality-and-scrutiny"},
+        {"header":"DEFINITIONS: MATERIALITY AND SCRUTINY","level":1,"line_start":2,"line_end":1166,"anchor":"#definitions-materiality-and-scrutiny"},
         {"header":"Contents","level":3,"line_start":14,"line_end":31,"anchor":null},
         {"header":"Def.C-I27 Materiality Tier","level":3,"line_start":32,"line_end":78,"anchor":"#materiality-tier"},
         {"header":"Def.C-I40 Residual Risk / Misalignment","level":3,"line_start":79,"line_end":103,"anchor":"#residual-risk--misalignment"},
@@ -4939,16 +4939,16 @@
         {"header":"Def.O-I5 Classification-Scaled Governance","level":3,"line_start":195,"line_end":257,"anchor":"#classification-scaled-governance"},
         {"header":"Def.O-I6 High Scrutiny","level":3,"line_start":258,"line_end":342,"anchor":"#high-scrutiny"},
         {"header":"Def.O-I7 Operating Party","level":3,"line_start":343,"line_end":411,"anchor":"#operating-party"},
-        {"header":"Def.O-S1 Materiality, Impact, Risk, and Proxy Integrity","level":3,"line_start":412,"line_end":1164,"anchor":"#materiality-semi-independent"},
-        {"header":"Def.O-S1.1 Domain-Specific Materiality","level":4,"line_start":449,"line_end":636,"anchor":"#domain-specific-materiality"},
-        {"header":"Def.O-S1.2 Material","level":4,"line_start":637,"line_end":690,"anchor":"#material"},
-        {"header":"Def.O-S1.3 Material Degradation","level":4,"line_start":691,"line_end":746,"anchor":"#material-degradation"},
-        {"header":"Def.O-S1.4 Material Impact","level":4,"line_start":747,"line_end":808,"anchor":"#material-impact"},
-        {"header":"Def.O-S1.5 Material Risk","level":4,"line_start":809,"line_end":870,"anchor":"#material-risk"},
-        {"header":"Def.O-S1.6 Materiality","level":4,"line_start":871,"line_end":955,"anchor":"#materiality-determination"},
-        {"header":"Def.O-S1.7 Materiality Integrity Constraint","level":4,"line_start":956,"line_end":1013,"anchor":"#materiality-integrity-constraint"},
-        {"header":"Def.O-S1.8 Materiality under Uncertainty","level":4,"line_start":1014,"line_end":1068,"anchor":"#materiality-under-uncertainty"},
-        {"header":"Def.O-S1.9 Proxy Divergence","level":4,"line_start":1069,"line_end":1164,"anchor":"#proxy-divergence"}
+        {"header":"Def.O-S1 Materiality, Impact, Risk, and Proxy Integrity","level":3,"line_start":412,"line_end":1166,"anchor":"#materiality-semi-independent"},
+        {"header":"Def.O-S1.1 Domain-Specific Materiality","level":4,"line_start":449,"line_end":638,"anchor":"#domain-specific-materiality"},
+        {"header":"Def.O-S1.2 Material","level":4,"line_start":639,"line_end":692,"anchor":"#material"},
+        {"header":"Def.O-S1.3 Material Degradation","level":4,"line_start":693,"line_end":748,"anchor":"#material-degradation"},
+        {"header":"Def.O-S1.4 Material Impact","level":4,"line_start":749,"line_end":810,"anchor":"#material-impact"},
+        {"header":"Def.O-S1.5 Material Risk","level":4,"line_start":811,"line_end":872,"anchor":"#material-risk"},
+        {"header":"Def.O-S1.6 Materiality","level":4,"line_start":873,"line_end":957,"anchor":"#materiality-determination"},
+        {"header":"Def.O-S1.7 Materiality Integrity Constraint","level":4,"line_start":958,"line_end":1015,"anchor":"#materiality-integrity-constraint"},
+        {"header":"Def.O-S1.8 Materiality under Uncertainty","level":4,"line_start":1016,"line_end":1070,"anchor":"#materiality-under-uncertainty"},
+        {"header":"Def.O-S1.9 Proxy Divergence","level":4,"line_start":1071,"line_end":1166,"anchor":"#proxy-divergence"}
       ]
     },
     "z_subcore_definitions/privacy_and_information.md": {
@@ -6151,18 +6151,18 @@
       ]
     },
     "z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md": {
-      "total_lines": 303,
+      "total_lines": 307,
       "sections": [
-        {"header":"CF-15.435: Independent Investigative Service and Prosecution Interface","level":1,"line_start":1,"line_end":303,"anchor":null},
+        {"header":"CF-15.435: Independent Investigative Service and Prosecution Interface","level":1,"line_start":1,"line_end":307,"anchor":null},
         {"header":"CF-15.435 §1 Purpose, Role, and Scope","level":2,"line_start":85,"line_end":90,"anchor":null},
         {"header":"CF-15.435 §2 Why Independence Matters","level":2,"line_start":91,"line_end":118,"anchor":null},
         {"header":"CF-15.435 §3 Basic Rule","level":2,"line_start":119,"line_end":143,"anchor":null},
-        {"header":"CF-15.435 §4 Where the Investigative Service Belongs","level":2,"line_start":144,"line_end":186,"anchor":null},
-        {"header":"CF-15.435 §5 What Investigators May Do","level":2,"line_start":187,"line_end":225,"anchor":null},
-        {"header":"CF-15.435 §6 Required Separations","level":2,"line_start":226,"line_end":231,"anchor":null},
-        {"header":"CF-15.435 §7 No Self-Investigation","level":2,"line_start":232,"line_end":237,"anchor":null},
-        {"header":"CF-15.435 §8 Rights, Secrecy, and Protected Activity","level":2,"line_start":238,"line_end":266,"anchor":null},
-        {"header":"CF-15.435 §9 Records, Referrals, and Backup Routes","level":2,"line_start":267,"line_end":303,"anchor":null}
+        {"header":"CF-15.435 §4 Where the Investigative Service Belongs","level":2,"line_start":144,"line_end":190,"anchor":null},
+        {"header":"CF-15.435 §5 What Investigators May Do","level":2,"line_start":191,"line_end":229,"anchor":null},
+        {"header":"CF-15.435 §6 Required Separations","level":2,"line_start":230,"line_end":235,"anchor":null},
+        {"header":"CF-15.435 §7 No Self-Investigation","level":2,"line_start":236,"line_end":241,"anchor":null},
+        {"header":"CF-15.435 §8 Rights, Secrecy, and Protected Activity","level":2,"line_start":242,"line_end":270,"anchor":null},
+        {"header":"CF-15.435 §9 Records, Referrals, and Backup Routes","level":2,"line_start":271,"line_end":307,"anchor":null}
       ]
     },
     "z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md": {

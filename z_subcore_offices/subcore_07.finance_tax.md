@@ -251,9 +251,13 @@ The office pays revenue into the governing authority's accounts under the enacte
 Where a shortfall in the protected floors or reserve contributions of line 2 is not covered by measures the assembly enacts within the Tier A outer bound, the office acts without discretion:
 
 - *Activation, notice, and emergency pause:*
-  - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the Independent Offices' and Forums' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
+  - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the Independent Offices' and Forums' reserves paid in the meantime.
+
+    This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
   - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The Independent Offices' and Forums' reserves keep their floors paid until then, under [Subcore 7-A §5.3 Shortfalls](../subcore_07.010_independent_body_requirements.md#53-shortfalls).
-  - **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the economic gauges allow.
+  - **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not.
+
+    The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the economic gauges allow.
 - *Scope cap and switch-off:*
   - **No more than needed:** the office collects for an Independent Office's or Forum's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Subcore 7-A §5.2 The Reserve](../subcore_07.010_independent_body_requirements.md#52-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
   - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
