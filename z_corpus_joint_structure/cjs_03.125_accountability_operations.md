@@ -1248,7 +1248,7 @@ Feedback integration and effectiveness verification
 <a id="harm-reports-and-corrective-notices"></a>
 Harm reports and corrective notices
 
-*In plain terms: when sentients report harm from a product or service, such as an allergic reaction, an injury, an illness, or a wrong label, the reports must be collected and acted on, and when information is found wrong or a product unsafe, everyone who relied on it must be told inside the notice window for the urgency of the harm (NU-1 to NU-3) and reached where they are, and the problem must be contained and fixed inside the windows for that urgency (CU-1 to CU-4).*
+*In plain terms: when sentients report harm from a product or service, such as an allergic reaction, an injury, an illness, or a wrong label, the reports must be collected and acted on. When information is found wrong or a product unsafe, everyone who relied on it must be told inside the notice window for the urgency of the harm (NU-1 to NU-3) and reached where they are. The problem must also be contained and fixed inside the windows for that urgency (CU-1 to CU-4).*
 
 - **What it is**
   - **In scope:** Reports of harm from a product or service must be taken in without suppression ([Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*)), looked at together with other reports, and acted on. Serious or repeated reports must trigger review under the thresholds in Systemic-pattern detection and escalation.

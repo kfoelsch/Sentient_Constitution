@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 13-A is the constitutional owner of two sets of detail that [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) relies on: **how a gatekeeper check crosses from one adopter to another**, with the levels of trust, the lock floor, and how a level of trust is set and lowered; and **what makes a remedy system durable**, with the capacity standards, the roles of each forum family, the failures that violate the rule, and the remedy-parity funding minimum.
+Subcore 13-A is the constitutional owner of two sets of detail that [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) relies on. First, it covers **how a gatekeeper check crosses from one adopter to another**, including the levels of trust, the lock floor, and how a level of trust is set and lowered. Second, it covers **what makes a remedy system durable**, including the capacity standards, the roles of each forum family, the failures that violate the rule, and the remedy-parity funding minimum.
 
 ---
 

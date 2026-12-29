@@ -5,24 +5,24 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 ## Summary
 
-- **Signed off:** 1/68 files (1.5%), 130/10,685 lines (1.2%)
-- **Pending review:** 67/68 files (98.5%), 10,555/10,685 lines (98.8%)
+- **Signed off:** 1/68 files (1.5%), 130/10,721 lines (1.2%)
+- **Pending review:** 67/68 files (98.5%), 10,591/10,721 lines (98.8%)
 
 | Category | Signed Files | Total Files | Total Lines |
 | :--- | ---: | ---: | ---: |
-| Front Doors | 0 | 5 | 767 |
+| Front Doors | 0 | 5 | 768 |
 | Guides and Overviews | 1 | 5 | 1,973 |
 | Manifestos | 0 | 0 | 0 |
 | Adoption Kits | 0 | 10 | 2,931 |
 | Easy-Entry Guides | 0 | 27 | 2,324 |
-| Implementation Guides and References | 0 | 17 | 2,314 |
+| Implementation Guides and References | 0 | 17 | 2,349 |
 | AI Corpus Guides | 0 | 4 | 376 |
 
 ## Front Doors (5)
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
-| Pending | [README.md](../../README.md) | Sentient Constitution | 308 |
+| Pending | [README.md](../../README.md) | Sentient Constitution | 309 |
 | Pending | [START_HERE.md](../../START_HERE.md) | Using or Adopting the Sentient Constitution — Start Here | 119 |
 | Pending | [CONTRIBUTING.md](../../CONTRIBUTING.md) | Contributing to the Sentient Constitution | 228 |
 | Pending | [docs/index.md](../../docs/index.md) | Sentient Constitution | 47 |
@@ -104,7 +104,7 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 | Pending | [implementation/EDITION_ASSURANCE_PACKET_TEMPLATE_2026-04-23.md](../../implementation/EDITION_ASSURANCE_PACKET_TEMPLATE_2026-04-23.md) | Edition assurance and change-control packet (template) | 49 |
 | Pending | [implementation/FAQ.md](../../implementation/FAQ.md) | Everyday questions | 122 |
 | Pending | [implementation/GOVERNANCE_DISCLOSURE_TEMPLATE.md](../../implementation/GOVERNANCE_DISCLOSURE_TEMPLATE.md) | Governance disclosure template | 29 |
-| Pending | [implementation/LEQU_CALIBRATION_REFERENCE.md](../../implementation/LEQU_CALIBRATION_REFERENCE.md) | LEQU calibration reference (including non-biological sentients) | 326 |
+| Pending | [implementation/LEQU_CALIBRATION_REFERENCE.md](../../implementation/LEQU_CALIBRATION_REFERENCE.md) | LEQU calibration reference (including non-biological sentients) | 361 |
 | Pending | [implementation/PRE_PUBLICATION_SPEC.md](../../implementation/PRE_PUBLICATION_SPEC.md) | Pre-Publication Spec — Sentient Constitution | 287 |
 | Pending | [implementation/PRINT_PACK.md](../../implementation/PRINT_PACK.md) | Print pack (not adoption) | 33 |
 | Pending | [implementation/PROCESS_PIPELINES_READER.md](../../implementation/PROCESS_PIPELINES_READER.md) | Key Practical Process Pipelines — public map | 65 |

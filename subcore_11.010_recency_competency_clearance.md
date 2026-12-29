@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 11-A is the constitutional owner of the **detail of contribution consequences**: the currentness formula and what the integration record shows for each weight, and the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, what the clearance record must say, and how a practice license or practice clearance under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is earned and used.
+Subcore 11-A is the constitutional owner of the **detail of contribution consequences**. It covers the currentness formula and what the integration record shows for each weight. It also sets the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, what the clearance record must say, and how a practice license or practice clearance under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is earned and used.
 
 ---
 
@@ -391,7 +391,7 @@ How the issuers, equivalent routes, fees, and review of a practice license or pr
 
 Where the Public Risk Office has made the risk finding that [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) requires, the adopting document publishes one entry for each listed act.
 
-The entry states the act, the practice level (license or clearance), the Public Risk Office finding it rests on, the office's assessment of lighter measures and why they would not protect those at risk (the Avoidable Burden test in [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances)), the competence required, every accepted route to show it, the issuers, the issuer of last resort where there is one, the fee if any, the review date within the practice review interval, and the route to contest a refusal.
+The entry states the act, the practice level (license or clearance), and the Public Risk Office finding it rests on. It also states the office's assessment of lighter measures and why they would not protect those at risk (the Avoidable Burden test in [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances)). Finally, it names the competence required, every accepted route to show it, the issuers, the issuer of last resort where there is one, the fee if any, the review date within the practice review interval, and the route to contest a refusal.
 
 The rules in **Article XIII-D** (*Practice Licenses and Practice Clearances*) and [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances) govern. This section adds:
 

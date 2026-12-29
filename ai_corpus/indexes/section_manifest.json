@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T23:29:46+00:00",
+  "generated_at": "2026-12-29T23:41:51+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2692,22 +2692,22 @@
       ]
     },
     "subcore_16.030_forum_continuity.md": {
-      "total_lines": 273,
+      "total_lines": 275,
       "sections": [
-        {"header":"SUBCORE 16-C: FORUM CONTINUITY","level":1,"line_start":2,"line_end":273,"anchor":"#subcore-16-c-forum-continuity"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":30,"anchor":null},
-        {"header":"2. Why Forum Continuity Needs Floors","level":3,"line_start":31,"line_end":43,"anchor":null},
-        {"header":"3. Rights-Floor Continuity Rule","level":3,"line_start":44,"line_end":60,"anchor":null},
-        {"header":"4. Activation Triggers","level":3,"line_start":61,"line_end":89,"anchor":null},
-        {"header":"5. Continuity Minimum Functions","level":3,"line_start":90,"line_end":105,"anchor":null},
-        {"header":"6. Temporary Quorum and Provisional Authority","level":3,"line_start":106,"line_end":121,"anchor":null},
-        {"header":"7. Capture-Sensitive Fallback Operation","level":3,"line_start":122,"line_end":133,"anchor":null},
-        {"header":"8. Family-Capture Fallback Operation","level":3,"line_start":134,"line_end":164,"anchor":null},
-        {"header":"9. Emergency Triage Hierarchy","level":3,"line_start":165,"line_end":181,"anchor":null},
-        {"header":"10. Independent Review during Emergency Mode","level":3,"line_start":182,"line_end":197,"anchor":null},
-        {"header":"11. Restoration and Reconciliation","level":3,"line_start":198,"line_end":213,"anchor":null},
-        {"header":"12. Non-Compliant Emergency Patterns","level":3,"line_start":214,"line_end":231,"anchor":null},
-        {"header":"13. Reserve, Substitute, and Surge Capacity","level":3,"line_start":232,"line_end":273,"anchor":"#13-reserve-substitute-and-surge-capacity"}
+        {"header":"SUBCORE 16-C: FORUM CONTINUITY","level":1,"line_start":2,"line_end":275,"anchor":"#subcore-16-c-forum-continuity"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":32,"anchor":null},
+        {"header":"2. Why Forum Continuity Needs Floors","level":3,"line_start":33,"line_end":45,"anchor":null},
+        {"header":"3. Rights-Floor Continuity Rule","level":3,"line_start":46,"line_end":62,"anchor":null},
+        {"header":"4. Activation Triggers","level":3,"line_start":63,"line_end":91,"anchor":null},
+        {"header":"5. Continuity Minimum Functions","level":3,"line_start":92,"line_end":107,"anchor":null},
+        {"header":"6. Temporary Quorum and Provisional Authority","level":3,"line_start":108,"line_end":123,"anchor":null},
+        {"header":"7. Capture-Sensitive Fallback Operation","level":3,"line_start":124,"line_end":135,"anchor":null},
+        {"header":"8. Family-Capture Fallback Operation","level":3,"line_start":136,"line_end":166,"anchor":null},
+        {"header":"9. Emergency Triage Hierarchy","level":3,"line_start":167,"line_end":183,"anchor":null},
+        {"header":"10. Independent Review during Emergency Mode","level":3,"line_start":184,"line_end":199,"anchor":null},
+        {"header":"11. Restoration and Reconciliation","level":3,"line_start":200,"line_end":215,"anchor":null},
+        {"header":"12. Non-Compliant Emergency Patterns","level":3,"line_start":216,"line_end":233,"anchor":null},
+        {"header":"13. Reserve, Substitute, and Surge Capacity","level":3,"line_start":234,"line_end":275,"anchor":"#13-reserve-substitute-and-surge-capacity"}
       ]
     },
     "subcore_16.040_forum_record_retention_custody.md": {
@@ -5240,14 +5240,14 @@
       ]
     },
     "z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md": {
-      "total_lines": 459,
+      "total_lines": 465,
       "sections": [
-        {"header":"CJS-0.105: Registry and Reading Rules","level":1,"line_start":1,"line_end":459,"anchor":null},
+        {"header":"CJS-0.105: Registry and Reading Rules","level":1,"line_start":1,"line_end":465,"anchor":null},
         {"header":"CJS-0.105 §1: Cross-File Routing","level":2,"line_start":80,"line_end":186,"anchor":"#cross-file-routing"},
         {"header":"Maintainer-Only Detail: Authoritative Topic Router","level":3,"line_start":137,"line_end":186,"anchor":"#cjs-01-topic-router-stable-ids"},
         {"header":"CJS-0.105 §2: Joint Structure Registry","level":2,"line_start":187,"line_end":236,"anchor":null},
         {"header":"CJS-0.105 §3: Stable Identifiers, Edition Alignment, and Drafting Notes","level":2,"line_start":237,"line_end":294,"anchor":null},
-        {"header":"CJS-0.105 §4: Time-Window Names","level":2,"line_start":295,"line_end":459,"anchor":null}
+        {"header":"CJS-0.105 §4: Time-Window Names","level":2,"line_start":295,"line_end":465,"anchor":null}
       ]
     },
     "z_corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md": {
@@ -5548,9 +5548,9 @@
       ]
     },
     "z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md": {
-      "total_lines": 471,
+      "total_lines": 473,
       "sections": [
-        {"header":"CS-4.335: Resource Allocation and Funding Stewardship","level":1,"line_start":1,"line_end":471,"anchor":null},
+        {"header":"CS-4.335: Resource Allocation and Funding Stewardship","level":1,"line_start":1,"line_end":473,"anchor":null},
         {"header":"CS-4.335 §2 Principles of Funding","level":2,"line_start":72,"line_end":89,"anchor":"#cs-4335-1-purpose-role-and-scope"},
         {"header":"CS-4.335 §3 Cross-System Resource Flows and Dependencies","level":2,"line_start":90,"line_end":123,"anchor":null},
         {"header":"CS-4.335 §4 Dependent Systems Map","level":2,"line_start":124,"line_end":143,"anchor":null},
@@ -5559,27 +5559,27 @@
         {"header":"CS-4.335 §7 Required Allocation Categories","level":2,"line_start":179,"line_end":204,"anchor":null},
         {"header":"CS-4.335 §8 Bounded Builder Returns","level":2,"line_start":205,"line_end":227,"anchor":null},
         {"header":"CS-4.335 §9 Stability of Funding Agreements","level":2,"line_start":228,"line_end":248,"anchor":null},
-        {"header":"CS-4.335 §10 Evolution of Funding Models","level":2,"line_start":249,"line_end":284,"anchor":null},
-        {"header":"CS-4.335 §11 Default Funding Allocation Models","level":2,"line_start":285,"line_end":305,"anchor":null},
-        {"header":"CS-4.335 §12 Reference Allocation Guidance","level":2,"line_start":306,"line_end":324,"anchor":null},
-        {"header":"CS-4.335 §13 Substrate System Funding","level":2,"line_start":325,"line_end":341,"anchor":null},
-        {"header":"CS-4.335 §14 Non-Substrate Systems","level":2,"line_start":342,"line_end":354,"anchor":null},
-        {"header":"CS-4.335 §15 Stakeholder System Participation in Funding","level":2,"line_start":355,"line_end":369,"anchor":null},
-        {"header":"CS-4.335 §16 Trigger Definitions","level":2,"line_start":370,"line_end":376,"anchor":null},
-        {"header":"CS-4.335 §17 Triggering Review and Challenge","level":2,"line_start":377,"line_end":401,"anchor":null},
-        {"header":"CS-4.335 §18 Due Process in Funding Changes","level":2,"line_start":402,"line_end":422,"anchor":null},
-        {"header":"CS-4.335 §19 Steward, Operator, and Governance Remuneration (Incentive Governance)","level":2,"line_start":423,"line_end":435,"anchor":null},
-        {"header":"CS-4.335 §20 Conflict-Free Remuneration Processes","level":2,"line_start":436,"line_end":453,"anchor":null},
-        {"header":"CS-4.335 §21 Observability of Alignment","level":2,"line_start":454,"line_end":471,"anchor":null}
+        {"header":"CS-4.335 §10 Evolution of Funding Models","level":2,"line_start":249,"line_end":286,"anchor":null},
+        {"header":"CS-4.335 §11 Default Funding Allocation Models","level":2,"line_start":287,"line_end":307,"anchor":null},
+        {"header":"CS-4.335 §12 Reference Allocation Guidance","level":2,"line_start":308,"line_end":326,"anchor":null},
+        {"header":"CS-4.335 §13 Substrate System Funding","level":2,"line_start":327,"line_end":343,"anchor":null},
+        {"header":"CS-4.335 §14 Non-Substrate Systems","level":2,"line_start":344,"line_end":356,"anchor":null},
+        {"header":"CS-4.335 §15 Stakeholder System Participation in Funding","level":2,"line_start":357,"line_end":371,"anchor":null},
+        {"header":"CS-4.335 §16 Trigger Definitions","level":2,"line_start":372,"line_end":378,"anchor":null},
+        {"header":"CS-4.335 §17 Triggering Review and Challenge","level":2,"line_start":379,"line_end":403,"anchor":null},
+        {"header":"CS-4.335 §18 Due Process in Funding Changes","level":2,"line_start":404,"line_end":424,"anchor":null},
+        {"header":"CS-4.335 §19 Steward, Operator, and Governance Remuneration (Incentive Governance)","level":2,"line_start":425,"line_end":437,"anchor":null},
+        {"header":"CS-4.335 §20 Conflict-Free Remuneration Processes","level":2,"line_start":438,"line_end":455,"anchor":null},
+        {"header":"CS-4.335 §21 Observability of Alignment","level":2,"line_start":456,"line_end":473,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_04.340_system_requirements.md": {
-      "total_lines": 145,
+      "total_lines": 147,
       "sections": [
-        {"header":"CS-4.340: System Requirements","level":1,"line_start":1,"line_end":145,"anchor":null},
+        {"header":"CS-4.340: System Requirements","level":1,"line_start":1,"line_end":147,"anchor":null},
         {"header":"CS-4.340 §2 In-Scope Catalog","level":2,"line_start":86,"line_end":113,"anchor":"#cs-4340-1-purpose-role-and-scope"},
-        {"header":"CS-4.340 §3 Analog, Digital, and Channel Class","level":2,"line_start":114,"line_end":128,"anchor":null},
-        {"header":"CS-4.340 §4 What This File Does Not Own","level":2,"line_start":129,"line_end":145,"anchor":null}
+        {"header":"CS-4.340 §3 Analog, Digital, and Channel Class","level":2,"line_start":114,"line_end":130,"anchor":null},
+        {"header":"CS-4.340 §4 What This File Does Not Own","level":2,"line_start":131,"line_end":147,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_04.345_design_testing_verification_deployment.md": {
@@ -5662,20 +5662,20 @@
       ]
     },
     "z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md": {
-      "total_lines": 1028,
+      "total_lines": 1030,
       "sections": [
-        {"header":"CS-8.320: System Alignment Certification Illustrations","level":1,"line_start":1,"line_end":1028,"anchor":null},
-        {"header":"CS-8.320 §2 Illustrative System Class Profiles","level":2,"line_start":72,"line_end":85,"anchor":"#cs-8320-1-purpose-role-and-scope"},
-        {"header":"CS-8.320 §3 Reclassification","level":2,"line_start":86,"line_end":95,"anchor":null},
-        {"header":"CS-8.320 §4 Illustrative Whole-System Application by System Class","level":2,"line_start":96,"line_end":236,"anchor":null},
-        {"header":"CS-8.320 §5 Illustrative Data-Handling Application by System Class","level":2,"line_start":237,"line_end":318,"anchor":null},
-        {"header":"CS-8.320 §6 Illustrative Ecological-Footprint Application by System Class","level":2,"line_start":319,"line_end":419,"anchor":null},
-        {"header":"CS-8.320 §7 Illustrative Educational-Capability Application by System Class","level":2,"line_start":420,"line_end":523,"anchor":null},
-        {"header":"CS-8.320 §8 Illustrative Cross-System Support Application by System Class","level":2,"line_start":524,"line_end":629,"anchor":null},
-        {"header":"CS-8.320 §9 Illustrative Nondiscrimination Application by System Class","level":2,"line_start":630,"line_end":730,"anchor":null},
-        {"header":"CS-8.320 §10 Illustrative Accessibility Application by System Class","level":2,"line_start":731,"line_end":836,"anchor":null},
-        {"header":"CS-8.320 §11 Illustrative Trustworthiness Application by System Class","level":2,"line_start":837,"line_end":971,"anchor":null},
-        {"header":"CS-8.320 §12 Illustrative Institution Walkthroughs","level":2,"line_start":972,"line_end":1028,"anchor":null}
+        {"header":"CS-8.320: System Alignment Certification Illustrations","level":1,"line_start":1,"line_end":1030,"anchor":null},
+        {"header":"CS-8.320 §2 Illustrative System Class Profiles","level":2,"line_start":74,"line_end":87,"anchor":"#cs-8320-1-purpose-role-and-scope"},
+        {"header":"CS-8.320 §3 Reclassification","level":2,"line_start":88,"line_end":97,"anchor":null},
+        {"header":"CS-8.320 §4 Illustrative Whole-System Application by System Class","level":2,"line_start":98,"line_end":238,"anchor":null},
+        {"header":"CS-8.320 §5 Illustrative Data-Handling Application by System Class","level":2,"line_start":239,"line_end":320,"anchor":null},
+        {"header":"CS-8.320 §6 Illustrative Ecological-Footprint Application by System Class","level":2,"line_start":321,"line_end":421,"anchor":null},
+        {"header":"CS-8.320 §7 Illustrative Educational-Capability Application by System Class","level":2,"line_start":422,"line_end":525,"anchor":null},
+        {"header":"CS-8.320 §8 Illustrative Cross-System Support Application by System Class","level":2,"line_start":526,"line_end":631,"anchor":null},
+        {"header":"CS-8.320 §9 Illustrative Nondiscrimination Application by System Class","level":2,"line_start":632,"line_end":732,"anchor":null},
+        {"header":"CS-8.320 §10 Illustrative Accessibility Application by System Class","level":2,"line_start":733,"line_end":838,"anchor":null},
+        {"header":"CS-8.320 §11 Illustrative Trustworthiness Application by System Class","level":2,"line_start":839,"line_end":973,"anchor":null},
+        {"header":"CS-8.320 §12 Illustrative Institution Walkthroughs","level":2,"line_start":974,"line_end":1030,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_19.305_critical_system_stewardship.md": {

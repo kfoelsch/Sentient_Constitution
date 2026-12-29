@@ -380,7 +380,7 @@ Owners:
 | **Challenge extension** | window | Extends the resolution window while a classification challenge is pending | Chapter Five §3.6 (*If a System Charter or Institutional Charter Is Missing*) |
 | **Good-faith extension** | window | One extension of the resolution window on a showing of good-faith progress and no continuing harm | Subcore 12-C §5 (*Notice, Response, and Resolution*) |
 
-Both windows take the Tier that matches the Chartered Party's class: Class A, B, C, or L takes Tier A, B, C, or L, and a class in question counts at the Tier of the more critical of the class the Chartered Party holds on its System Classification Record and any class shown on a prima facie basis, until it is settled, or at Tier C where it holds none or holds Class P. Class P takes Tier P where [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution) applies to it.
+Both windows take the Tier that matches the Chartered Party's class: Class A, B, C, or L takes Tier A, B, C, or L. Until a class in question is settled, it counts at the Tier of the more critical of the class the Chartered Party holds on its System Classification Record and any class shown on a prima facie basis. Where it holds no class or holds Class P, it counts at Tier C, except that Class P takes Tier P where [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution) applies to it.
 
 The two extensions are different rules in different owners. Neither stands in for the other.
 
@@ -450,7 +450,13 @@ The outer bound of the Tier that matches the system's class (7 days for Class A,
 - **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and **CS-4.345** (*System lifecycle*): the sandbox step-up;
 - **CS-4.335** (*Resource allocation and funding stewardship*): the reauthorization-transition start.
 
-Three uses stay open on purpose, each for a stated reason: the Timeliness aim in **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) states a principle and sets no deadline; the prompt verified remediation that may support **Diligence** in Subcore 10-D is a standing factor and not a deadline; and the good-faith drafting carve-out in Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) is already bounded by "before constitutional effect", so a number would widen or narrow a defense to misconduct. Under the usage rule above, none of them implies a tier, setting, or window, and none excuses delay.
+Three uses stay open on purpose, each for a stated reason:
+
+- The Timeliness aim in **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) states a principle and sets no deadline.
+- The prompt verified remediation that may support **Diligence** in Subcore 10-D is a standing factor and not a deadline.
+- The good-faith drafting carve-out in Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) is already bounded by "before constitutional effect", so a number would widen or narrow a defense to misconduct.
+
+Under the usage rule above, none of them implies a tier, setting, or window, and none excuses delay.
 
 ---
 

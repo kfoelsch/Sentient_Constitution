@@ -586,7 +586,7 @@ A **[pilot](z_subcore_definitions/system_certification.md#defc-i32-pilot)** is a
 
 <br>
 
-*In plain terms: you cannot green-light one piece of a system and ignore the rest. Reviewers need the full picture — what it depends on, what breaks when something upstream fails, harms that show up later or add up over time, whether sentients can actually use it (not just on paper), whether private information stays properly walled off, whether sentients can leave without being trapped, whether groups can still organize without the system splitting them apart, whether short-term wins hide long-term damage, and whether real oversight and accountability will still work when a lot is on the line.*
+*In plain terms: you cannot green-light one piece of a system and ignore the rest. Reviewers need the full picture. That includes what the system depends on, what breaks when something upstream fails, and harms that show up later or add up over time. They also check whether sentients can actually use the system (not just on paper), whether private information stays properly walled off, and whether sentients can leave without being trapped. Finally, they verify whether groups can still organize without the system splitting them apart, whether short-term wins hide long-term damage, and whether real oversight and accountability will still work when a lot is on the line.*
 
 *Worked examples: [CS-8.320 §4 Illustrative Whole-System Application by System Class](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-4-illustrative-whole-system-application-by-system-class) shows how this section plays out in practice. It takes three sample systems, one for each system class, and walks each through the evaluations above.*
 
