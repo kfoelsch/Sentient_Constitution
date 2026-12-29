@@ -309,6 +309,7 @@ A proposed amendment to this Constitution is a proposal for binding policy under
   - **What it adds:** besides the contents in §6.1 (*Contents*), the evaluation states the office's view of the evidence for the proposer's claims of necessity and feasibility, and of the effects bearing on the non-regression constraints of [Chapter Twenty Non-Regression and Substantive Amendment Validity](../core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity).
 - **The office's own amendments:** the office never evaluates an amendment that it proposed or brought to hearing under [Chapter Twenty-One §3.2.2 Hearing Gate](../core_21.000_amendment_ratification.md#322-hearing-gate):
   - **Who evaluates it:** the Constitutional Forum names a qualified evaluator independent of the office, such as another adopter's Public Policy Office. The office does not choose or direct the evaluator.
+  - **Who pays:** the office pays the evaluator from its own budget, at a fee the Constitutional Forum sets. The office may not delay, reduce, or place conditions on the payment.
   - **Same rules:** the evaluator does the screen, the rating, and the evaluation by the methods and publication rules this subcore sets for the office.
 - **Limits:**
   - **Screen:** the screen in §4.5 (*Constitutional Alignment Screen*) tests the amendment against the text it would leave in force, never against the text it proposes to change.
