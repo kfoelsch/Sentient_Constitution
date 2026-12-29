@@ -200,6 +200,8 @@ The commission must state when the inquiry begins. The **special inquiry period*
 - **Findings:** Report the evidence, disputed facts, and recommended action to the commissioning institution. It publishes the findings and its reasoned response subject to protections for witnesses, confidential records, and ongoing proceedings. The inspector or investigator may refer a matter directly to the competent office or forum.
 - **Separation:** The fact-finder may not decide charges, sanctions, liability, or a binding order on the same matter. [Subcore 6-A §8 Investigation Roles and Required Separations](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) applies. An appointment cannot displace an investigation or referral this Constitution requires.
 
+**Urgency of petitions.** The forum must treat every petition by a special inspector or investigator under this section as **Tier A** from filing. This covers petitions to compel testimony or the production of records and petitions to extend the inquiry. The Tier A intake target and outer bound in [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) apply to the petition. Filing does not change the inquiry deadline or the urgency tier of any related case.
+
 <a id="441-compelling-testimony-and-records"></a>
 
 ##### 4.4.1 Compelling Testimony and Records
@@ -328,9 +330,9 @@ Every sortition mechanism keeps the safeguards in the subsections below. Impleme
 Verification and conflict checks guard the draw itself:
 
 - the three-round blind draw of [§9 Public Draws](#9-public-draws), for every draw that fills a seat;
-- the oath of office for everyone who takes part in such a draw, before they take part;
-- randomization verification; and
-- conflict screening.
+- conflict screening;
+- the oath of office for everyone who takes part in such a draw, before they take part; and
+- randomization verification.
 
 <a id="62-separation-and-disclosure"></a>
 
