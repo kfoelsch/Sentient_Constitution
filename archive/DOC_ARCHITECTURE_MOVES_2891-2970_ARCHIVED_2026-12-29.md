@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2969
+# Archived doc_architecture move history: moves 2891–2970
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -171,3 +171,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and sixty-eighth move (Public office seats and assembly draws in Subcore 19-D, 2026-12-29).** At the custodian's request, §3 of `subcore_19.040_sortition_integrity.md` makes the rule for public office decision seats explicit and describes the optional regional and national draws directly from the local pool. No rule changed.
 
 **Two thousand nine hundred and sixty-ninth move (Rewrite four duplicated plain-terms lines in Subcore 9-F — empty CH10-DUPLICATION-01 baseline, antigravity, asked in session, 2026-12-29; wording only).** Rewrote the four `*In plain terms:*` summary lines in `subcore_09.060_institutional_alignment_certification_records_recertification.md` (§4.3, §5, §5.1, §5.2) that echoed Subcore 8-F near-verbatim, preserving all rules unchanged. Shrunk `tools/architecture/baselines/ch10_duplication.json` from 9 → 0 entries (bringing all 21 shrink-only baselines in `tools/architecture/baselines/` to 0 unsigned findings across the entire corpus); verified `make audit-report` passes 197/197.
+
+**Two thousand nine hundred and seventieth move (Subcore 19-D §3 and generic uses of body, 2026-12-29).** At the custodian's request, the opening names public offices and explains the capture risks. Five numbered subsections describe the uses. BODY-QUALIFIED-01 and its tests now cover vague selection wording across the corpus. Chapter Nineteen names institutions and panels. No constitutional rule changed.

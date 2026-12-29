@@ -958,6 +958,26 @@
       "run": "auto",
       "writes": false
     },
+    "ch5-alphabetical-directory-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-cluster-order-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-o-scope-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-measurement-stub-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
