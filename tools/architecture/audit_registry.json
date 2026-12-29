@@ -1338,6 +1338,26 @@
       "run": "auto",
       "writes": false
     },
+    "translation-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-link-repair-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "translation-preannouncement-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-translation-definition-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–3000
+# Archived doc_architecture move history: moves 2891–3001
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -235,3 +235,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Three thousandth move (Extensions for special inquiries, 2026-12-29).** At the custodian's request, Subcore 19-D §4.4.2 lets special inspectors and investigators petition the competent independent forum for a fixed extension to complete the assigned work. Existing orders continue within their original limits. Section 4.3 describes a drawn panel as another way to participate in constitutional decisions.
 
 **Three thousandth move (Extensions for special inquiries, 2026-12-29).** At the custodian's request, Subcore 19-D §4.4.2 lets special inspectors and investigators petition the competent independent forum for a fixed extension to complete the assigned work. Existing orders continue within their original limits. Section 4.3 describes a drawn panel as another way to participate in constitutional decisions.
+
+**Three thousand and first move (Tier A petitions in special inquiries, 2026-12-29).** At the custodian's request, Subcore 19-D §4.4 applies Tier A from filing to petitions for compulsory testimony, production of records, and extensions. Filing leaves the inquiry deadline and the urgency tier of any related case unchanged. Section 6.1 lists conflict screening second.
