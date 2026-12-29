@@ -5484,7 +5484,7 @@ one procedure amends the core files, the subcore, and the implementation text, a
 
 ##### 3.2 Proposal, Hearing, and Comment Window
 
-anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the stewards of a Class A, B, or C system or institution does, or the institution that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.
+anyone can put a change to this Constitution on the Forum Case Record. To get the Constitutional Forum to take it up, it needs backing: at least 1% of the sentients entitled to vote sign on, a majority of the members of any forum votes for it, a majority of the decision-makers of any one Independent Office does, every steward of a Class A, B, or C system or institution agrees, or the institution that governs the community that adopted the text formally proposes it by a recorded decision. Everyone then gets at least 30 days (the Tier C outer bound) after the last change to the wording to respond, and any edit to the wording restarts that window. Only then does the forum rule on whether the change weakens a protection, or is a correction of a real error in it.
 
 [Source](../../core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window)
 
@@ -5506,11 +5506,11 @@ anyone can put a change to this Constitution on the Forum Case Record. To get th
 
 [Source](../../core_21.000_amendment_ratification.md#323-counting-sign-off)
 
-###### 3.2.4 Counting a Forum or Steward Majority
+###### 3.2.4 Counting a Forum, Office, or Steward Decision
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_21.000_amendment_ratification.md#324-counting-a-forum-or-steward-majority)
+[Source](../../core_21.000_amendment_ratification.md#324-counting-a-forum-office-or-steward-decision)
 
 ###### 3.2.5 Amendment Comment Window
 

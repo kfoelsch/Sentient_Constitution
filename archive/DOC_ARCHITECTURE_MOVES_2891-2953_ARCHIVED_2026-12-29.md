@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2952
+# Archived doc_architecture move history: moves 2891–2953
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -137,3 +137,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and fifty-first move (Group all 26 ungrouped lists in accountability_and_redress.md — STRUCTURE-DENSITY-01 Batch 9, antigravity, asked in session, 2026-12-29; layout only).** Grouped all 26 `STRUCTURE-DENSITY-01` ungrouped lists in `z_subcore_definitions/accountability_and_redress.md` under concise semantic sub-group headings (≤4 items per group) or short inline prose where appropriate, preserving every definition, duty, citation, threshold, and scope without touching any custodian-signed-off file (`community_and_fairness.md` and `transparency_and_audit.md` were skipped after their sign-off renewal in move 2950). Shrunk `tools/architecture/baselines/structure_density.json` by 26 entries (794 → 768; ungrouped lists 616 → 590; unsigned ungrouped lists 161 → 135 across 70 files, with every remaining unsigned file at ≤4 ungrouped lists) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 197/197.
 
 **Two thousand nine hundred and fifty-second move (Doubled office name removed from the accountability definitions, 2026-12-29; wording only).** In `z_subcore_definitions/accountability_and_redress.md`, four places that named the Public Remedy and Restoration Office twice in a row after the renaming of move 2919 now name it once. No rule changed.
+
+**Two thousand nine hundred and fifty-third move (Sign-off renewed for Subcores 2-A, 2-B, 6-A, 18-A, and 18-C and the accountability definitions, custodian, asked in the project thread, 2026-12-29; record only).** The custodian renewed sign-off for `subcore_02.010_process_monitoring_statistical_process_control.md`, `subcore_02.020_root_cause_analysis_and_corrective_action.md`, `subcore_06.010_constitutional_lanes.md`, `subcore_18.010_special_enforcement.md`, `subcore_18.030_domestic_violence_and_coercive_control.md`, and `z_subcore_definitions/accountability_and_redress.md`, covering each whole file as of this move, after reviewing the rules added since each was last signed.

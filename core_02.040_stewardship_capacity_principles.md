@@ -1582,7 +1582,7 @@ Staffing minimums, backup depth, and succession mechanics live in [Chapter Ninet
   - [§16.2 Alignment under Pressure](#162-alignment-under-pressure) and [§16.5 Duty to Resist](#165-duty-to-resist) (*what a steward refuses and how*);
   - [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application);
   - [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) — representation pathways for each materially affected class.
-- Downstream: [Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (21.000 §3.2)(*a majority of the stewards of a Class A, B, or C system or institution may bring a change to hearing*); [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*a verified failure is recorded*).
+- Downstream: [Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (21.000 §3.2)(*the stewards of a Class A, B, or C system or institution, acting unanimously, may bring a change to hearing*); [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*a verified failure is recorded*).
 </details>
 
 <details>
