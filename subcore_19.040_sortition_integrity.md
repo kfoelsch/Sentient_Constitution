@@ -405,7 +405,10 @@ Only after the Public Archives Office holds both sealed results and opens them t
 
 - **Areas:** Divide a regional assembly's seats among the localities in the region, and the national assembly's seats among the regions. Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies).
 - **Seat targets:** An area's exact share is its percentage of the population multiplied by the number of seats. Its **seat target** is the same number, rounded up or down by lot under [§9.3.3 The Selection Draw](#933-the-selection-draw). The targets always add up to the full assembly.
-- **How long targets last:** Set them at the first draw. Set them again from the latest published count each time every renewal group in [§7.3.1 Choosing Members](#731-choosing-members) has been filled once. Targets are also set again when the number of seats changes.
+- **How long targets last:** Set the targets at an assembly's first draw. Keep them for one full round of renewals, until every renewal group under [§7.3.1 Choosing Members](#731-choosing-members) has been replaced once. At the next annual draw, set new targets from the latest published population count and begin another round.
+  - **Regional assembly:** it has three renewal groups, so each set of targets covers three annual renewals.
+  - **National assembly:** it has five renewal groups, so each set of targets covers five annual renewals.
+  - **Change in size:** if the number of seats changes, set new targets at the next draw and begin a new round.
 
 **Filling the open seats**
 
