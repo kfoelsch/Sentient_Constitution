@@ -89,15 +89,23 @@ Sortition protects against capture only while the draw is verifiable and the mem
 
 Sortition may be used for a specified body where random selection materially reduces the risks of corruption or capture described in [§3.1 Money and Favors](#31-money-and-favors) and [§3.2 Gatekeeping and Bribery](#32-gatekeeping-and-bribery).
 
-**Decision seats and oversight**
+**Public office seats, forums, and oversight**
 
-- Decision-makers for every public office and all six forum families listed in [Chapter Seven §8 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) are drawn by lot from qualified candidates under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies). This includes the separate panels of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions). Forum case panels come from the drawn members.
+- Decision-makers for every public office and all six forum families listed in [Chapter Seven §8 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) are drawn by lot from qualified candidates under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies). Temporary staff promotions cannot bypass the draw for a decision seat. The draw also fills the separate panels of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions). Forum case panels come from the drawn members.
 - A fresh draw fills a vacant Independent Body seat for the rest of its term. Members may also draw their head or chair from among themselves under [§7.4 Once Drawn](#74-once-drawn).
 - At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
 
-**Governing and public participation**
+**From local elections to regional and national assemblies**
 
-- A polity may draw a governing body by civic lottery. It may also draw a wider assembly from elected members of smaller assemblies under [§6 Lot Drawn from an Elected Pool](#6-lot-drawn-from-an-elected-pool), as in the regional and national assemblies of the [CI-19.205 §8 Reference Design: Tiered Assemblies](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-8-reference-design-tiered-assemblies) model.
+A polity may use a civic lottery to choose a governing body. Where it draws a wider assembly from elected members of smaller assemblies, [§6 Lot Drawn from an Elected Pool](#6-lot-drawn-from-an-elected-pool) applies. The following steps describe the optional model in [CI-19.205 §8 Reference Design: Tiered Assemblies](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-8-reference-design-tiered-assemblies).
+
+- Local voters elect members by ranked voting in multi-member districts. Members enter the pool after serving a full two-year local assembly term and winning re-election. A partial term filling a vacancy does not count.
+- As second local terms begin each year, separate draws fill regional and national seats directly from the local pool. Regional service is no prerequisite for national service. If the pool falls short, the remaining seats are drawn from other sitting local members using the same strata.
+- Each member drawn leaves the local seat. The ranked ballots from the election just held are recounted without that member to find the successor.
+- The regional assembly term is three years, with a third of seats drawn each year. The national assembly term is five years, with a fifth drawn each year. A member may serve once at each higher tier in a lifetime, with at least one full local term between them.
+
+**Public decisions and constitutional participation**
+
 - Sortition may select bodies that set agendas, decide procurement, conduct audits, oversee public work, or review decisions.
 - A deliberative assembly or panel drawn to consider an amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#45-youth-seat-in-constitutional-deliberation) by a separate draw.
 - A jurisdiction or polity may use sortition as its published check on affected sentients’ participation in adoption under [Chapter Twenty-One §12.1 Deliberate Adoption](core_21.000_amendment_ratification.md#121-deliberate-adoption).
