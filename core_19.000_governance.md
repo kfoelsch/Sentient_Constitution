@@ -133,7 +133,7 @@ Recognized mechanism families fall into three groups:
   - hybrid or ordered designs that satisfy **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for **high-impact** decisions; and
   - **lot drawn from an elected pool**, in which elected members of smaller institutions enter the draw for seats in a wider institution under [Subcore 19-D §6 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
 
-Every polity adopter must use the three tiers in [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). Voters elect local assemblies. Regional members are drawn by lot from local members. National draws give priority to eligible local members who have served in a regional assembly. Other eligible local members may fill the remaining seats by lot.
+Every polity adopter elects local assemblies and adds regional and national tiers at the population thresholds in [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). Regional members are drawn by lot from local members. National draws give priority to eligible local members who have served in a regional assembly. Other eligible local members may fill the remaining seats by lot.
 
 <a id="312-sortition-integrity-and-anti-capture-use"></a>
 
@@ -181,7 +181,7 @@ Authorization can fail, and more than one legitimate arrangement can exist:
   - **Article XXIX-A** (*Justice Objective and Scope*); and
   - applicable procedural-integrity safeguards in adopted implementation text.
   Where feasible, systems should provide **peaceful succession or reauthorization** rather than unreviewable continuity of power.
-- **Pluralism:** Every polity adopter must keep the three assembly tiers and selection rules in [§3.1.1 Mechanism Families](#311-mechanism-families). Beyond those requirements, this Constitution does **not** mandate a single global polity structure. Multiple mechanisms may coexist across federations if boundaries, **non-domination**, and Rights Floors in Chapter Four (*Foundational Rights*) remain satisfied.
+- **Pluralism:** Every polity adopter must follow the population thresholds and assembly selection rules in [§3.1.1 Mechanism Families](#311-mechanism-families). Beyond those requirements, this Constitution does **not** mandate a single global polity structure. Multiple mechanisms may coexist across federations if boundaries, **non-domination**, and Rights Floors in Chapter Four (*Foundational Rights*) remain satisfied.
 
 #### 3.2 Eligibility, Contested Selection, and Democratic Minimums
 

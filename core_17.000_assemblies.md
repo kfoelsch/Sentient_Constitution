@@ -46,7 +46,7 @@ Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assemb
 
 **Role:** [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
 
-**Chapter scope:** Every polity adopter must elect local assemblies and fill regional and national seats by lot from local members. National draws give priority to eligible local members with prior regional service under [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). This chapter applies to every assembly that holds governing authority for the polity. It covers:
+**Chapter scope:** Every polity adopter elects local assemblies. It adds regional assemblies and a national assembly as its population reaches the respective thresholds under [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). This chapter applies to every assembly that holds governing authority for the polity. It covers:
 
 - what assemblies decide (**section 3**);
 - how work is divided between local, regional, and national tiers (**section 4**);
@@ -109,6 +109,8 @@ An assembly does **not**:
 
 *In plain terms: each matter is decided as close to the community as it can be. Higher tiers take only what lower tiers cannot handle, and must say why.*
 
+Until a higher tier is seated, its duties and powers fall to the highest existing tier. Throughout this Constitution, references to the higher assembly and its executive then apply to the assembly and executive of that tier. The same limits, voting thresholds, and oversight apply.
+
 Matters are divided between tiers by these rules:
 
 - **Lowest capable tier:** a matter is decided at the lowest tier that can handle it.
@@ -142,11 +144,22 @@ Every assembly decides by these rules:
 
 *In plain terms: each assembly picks its own executive, and can remove it.*
 
-Each tier has an executive, under these rules:
+Each established tier has an executive chosen by its assembly.
 
-- **Chosen by the assembly:** the executive at each tier (local, regional, and national) is chosen directly by that tier's assembly.
+<a id="61-appointment-and-removal"></a>
+#### 6.1 Appointment and Removal
+
+The executive answers directly to the assembly that chooses it.
+
+- **Chosen by the assembly:** the executive at each established tier is chosen directly by that tier's assembly.
 - **Answerable to it:** the executive answers the assembly's questions, appears before its inquiries, and carries out its rules and budget.
 - **Removable by it:** the assembly may remove the executive by a vote of no confidence. The vote need not name a replacement. The assembly chooses the replacement within one week, and until then the outgoing executive acts only as caretaker for routine business.
+
+<a id="62-term-limits-and-separation-of-powers"></a>
+#### 6.2 Term Limits and Separation of Powers
+
+The following limits apply at every established tier.
+
 - **Term:** an executive serves for one **executive term** of up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
 - **One more term:** the assembly may choose the same sentient for one further term, consecutive or not. No sentient serves in the executive of the same tier for more than two terms in all.
 - **No command of the defense forces:** the executive does not command the defense forces. They answer to the national assembly through the Defense Commissioner, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).

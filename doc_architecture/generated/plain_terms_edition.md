@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **532** of **974** headings carry a gloss (55%).
+Coverage: **532** of **976** headings carry a gloss (55%).
 
 ## Contents
 
@@ -38,7 +38,7 @@ Coverage: **532** of **974** headings carry a gloss (55%).
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-fifteen-standards-routing-and-forum-cases) — `core_15.000_forum.md` (6/34 glossed)
 - [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) — `core_16.000_forum_families_escalation_timeliness_support.md` (9/51 glossed)
-- [CHAPTER SEVENTEEN: ASSEMBLIES](#chapter-seventeen-assemblies) — `core_17.000_assemblies.md` (12/38 glossed)
+- [CHAPTER SEVENTEEN: ASSEMBLIES](#chapter-seventeen-assemblies) — `core_17.000_assemblies.md` (12/40 glossed)
 - [CHAPTER EIGHTEEN: ENFORCEMENT](#chapter-eighteen-enforcement) — `core_18.000_enforcement.md` (9/22 glossed)
 - [CHAPTER NINETEEN: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_19.000_governance.md` (16/40 glossed)
 - [CHAPTER TWENTY: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](#chapter-twenty-non-regression-and-substantive-amendment-validity) — `core_20.000_non_regression.md` (7/8 glossed)
@@ -4798,7 +4798,7 @@ forums need help before a case exists, while deciding, and after — inspectors 
 
 ## CHAPTER SEVENTEEN: ASSEMBLIES
 
-Source file: [`core_17.000_assemblies.md`](../../core_17.000_assemblies.md) · 12/38 headings glossed
+Source file: [`core_17.000_assemblies.md`](../../core_17.000_assemblies.md) · 12/40 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4835,6 +4835,18 @@ assemblies meet in public, vote in the open, and need bigger majorities for bigg
 each assembly picks its own executive, and can remove it.
 
 [Source](../../core_17.000_assemblies.md#6-executives)
+
+##### 6.1 Appointment and Removal
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#61-appointment-and-removal)
+
+##### 6.2 Term Limits and Separation of Powers
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#62-term-limits-and-separation-of-powers)
 
 #### 7. Community Referendums
 
