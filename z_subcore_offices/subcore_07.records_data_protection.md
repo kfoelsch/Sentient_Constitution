@@ -159,6 +159,7 @@ The office audits inter-agency data transfers and cross-system linkage:
 
 - **Transfer logs:** it reviews the logged inter-institutional personal-data transfers required by [Subcore 4-B §5.5 Sharing between Public Institutions](../subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) and [Subcore 7-A §7.1.1 Collecting and Passing On](../subcore_07.010_independent_body_requirements.md#711-collecting-and-passing-on) to verify that every transfer rested on a published lawful basis.
 - **Anti-aggregation checks:** it audits standing, civic, and commercial data pipelines against [Article XXVIII-H](../core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) to detect unlawful cross-domain profiling.
+- **Built-up access:** it watches who holds which permissions on every shared record network, and how they are used, so that no sentient, team, or system gains surveillance access by adding permissions together, under [Subcore 4-B §8.5 No One Builds Up Access](../subcore_04.020_data_governance_and_control.md#85-no-one-builds-up-access). It sees permissions and logs of use, never what the networks keep.
 
 <a id="5-unauthorized-disclosure-intake-and-public-notices"></a>
 ### 5. Unauthorized-Disclosure Intake and Public Notices

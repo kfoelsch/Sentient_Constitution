@@ -654,7 +654,7 @@ The map can change in two ways, and each has its own route:
 <a id="66-standing-record-custody"></a>
 #### 6.6 Standing-Record Custody
 
-What the map must say depends on the kind of [Standing Record](z_subcore_definitions/standing.md#defa312-standing-record), because the two kinds face different conflicts of interest ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *Two kinds of Standing Record by subject*). Subcore 10-B applies the Four-Seat Requirement to the Standing Records themselves.
+What the map must say depends on the kind of [Standing Record](z_subcore_definitions/standing.md#defa312-standing-record), because the two kinds face different conflicts of interest ([Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), *Two kinds of Standing Record by subject*). Subcore 10-B applies the Four-Seat Requirement to the Standing Records themselves. They are kept on a shared network that no office owns, so a custodian is the office permitted to enter a Standing Record and answer for it ([Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network)).
 
 <a id="661-operator-standing-records"></a>
 ##### 6.6.1 Operator Standing Records
@@ -662,7 +662,7 @@ What the map must say depends on the kind of [Standing Record](z_subcore_definit
 Operator Standing Records are records about the Chartered Party, its chartered scope, and the systems it stewards. For these, the map names four things:
 
 - who may open the Standing Record (the verifying seat);
-- a separate custodian who keeps it (the record seat);
+- a separate custodian who enters it and answers for it (the record seat);
 - who handles contests (the contest seat); and
 - an independent route for when no qualified substitute is available, or when the named authority or custodian is itself the subject or sits inside the subject's Material Control Line, such as a forum, the independent investigative service, or a backup body named in advance.
 

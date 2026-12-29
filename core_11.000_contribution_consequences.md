@@ -303,6 +303,7 @@ Credit stays personal, private, and apart from standing:
 - **What it is:**
   - **Personal:** it belongs to the sentient who earned it. It cannot be sold, given away, inherited, bought, or turned into money.
   - **Fades with time:** unused credit loses value under the default formula in [Subcore 11-A §3.1 Half-Life Formula and Weight Rules](subcore_11.010_recency_competency_clearance.md#31-half-life-formula-and-weight-rules), by half every ten years, and ends 50 years after the contribution. The oldest credit is spent first.
+  - **Kept on the Standing Network:** no office owns the balance. It is an account of its own on the shared network that keeps Standing Records ([Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network)).
 - **What it never touches:**
   - **Private:** those who run a line learn only whether the credit covers that use. The balance is never shown, ranked, or used for anything else.
   - **Separate from standing:** spending credit changes no Standing Record. Credit never offsets a violation, lightens a remedy, opens a gated pathway that a lock blocks, or brings a vote or a quicker hearing.

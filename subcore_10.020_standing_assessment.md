@@ -790,7 +790,7 @@ Those tools must keep the fields required by **section 6.1** separately visible 
 
 <br>
 
-*In plain terms: this section applies the four-seat rule in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) to Standing Records. Asking for a change, verifying the facts, writing and holding the Standing Record, and hearing a challenge are separate jobs, and the office that verifies a Standing Record never enters it or hears a contest of it. The System Charter or Institutional Charter names who fills each seat, through the Charter Role Map in [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). The subsections below add what is specific to Standing Records: who is excluded from self-custody, how exclusion differs for operator and stakeholder Standing Records or a conflicted custodian, where a Standing Record goes when a seat is unnamed or no System Charter or Institutional Charter applies, how the rules scale down for informal and small-scope work, and who may hold a seat. The next section then says what the holders do with a Standing Record once custody is settled.*
+*In plain terms: this section applies the four-seat rule in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) to Standing Records. Asking for a change, verifying the facts, writing and holding the Standing Record, and hearing a challenge are separate jobs, and the office that verifies a Standing Record never enters it or hears a contest of it. The System Charter or Institutional Charter names who fills each seat, through the Charter Role Map in [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). The subsections below add what is specific to Standing Records: who is excluded from self-custody, how exclusion differs for operator and stakeholder Standing Records or a conflicted custodian, where a Standing Record goes when a seat is unnamed or no System Charter or Institutional Charter applies, how the rules scale down for informal and small-scope work, who may hold a seat, and the network the Standing Records are kept on. The next section then says what the holders do with a Standing Record once custody is settled.*
 
 <a id="71-separation-of-duties"></a>
 
@@ -802,7 +802,7 @@ This applies [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.00
 | --- | --- | --- |
 | **Request** | asking that a Standing Record be opened, corrected, expired, or superseded, including the subject's or a claimant's own request | **Initiating seat** (the office running the system, or the requesting party on its own request, which needs no institution to do so) |
 | **Verify** | establishing the factual basis under Subcores 3-A to 3-C to the **section 4.5** gate — the record-opening authority's act | **Verify-or-Authorize seat** |
-| **Enter and hold** | writing the version under **section 6.4**, holding the Standing Record, publishing the challenge path — the record custodian's act | **Record seat** |
+| **Enter and hold** | writing the version under **section 6.4** on the Standing Network, answering for the Standing Record, publishing the challenge path — the record custodian's act | **Record seat** |
 | **Contest** | hearing a challenge to the Standing Record and setting it aside, correcting it, or confirming it under **section 4.7** | **Contest seat** |
 
 Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
@@ -833,12 +833,12 @@ Every opening, correction, expiry, or supersession of a Standing Record is autho
 
 #### 7.3 Record Custodian
 
-Every Standing Record has a named [**record custodian**](z_subcore_definitions/governance_architecture.md#defa-s36-record-custodian) that holds the Standing Record, controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record's continuity. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
+Every Standing Record has a named [**record custodian**](z_subcore_definitions/governance_architecture.md#defa-s36-record-custodian): the one office permitted to enter versions of it on the Standing Network ([§7.11 The Standing Network](#711-the-standing-network)). The custodian controls versioning under **section 6.4**, publishes the challenge path under **section 6.1**, and answers for the Standing Record being complete and current. It is a separate seat from the record-opening authority ([§7.1 Separation of Duties](#71-separation-of-duties)).
 
-- **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody transfers with the full audit trail under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
+- **Custody must not lapse:** When a custodian is dissolved, conflicted, or replaced, custody passes by a logged transfer to the successor the System Charter, Institutional Charter, or backup designation names, or, where none is named, to the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)).
 - **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds the Standing Record or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat):
   - The subject, a claimant, or a challenger may take a Standing Record to that forum at once, and a forum that holds a Standing Record or designates its holder does not hear a contest of that Standing Record.
-- **One Standing Record or the whole store:** Where only one Standing Record is in conflict, only that Standing Record moves (see *Conflicted custodian on a single Standing Record* below); where the custodian itself ends or cannot continue, all the Standing Records it held move with their trail.
+- **One Standing Record or the whole store:** Where only one Standing Record is in conflict, only custody of that Standing Record passes (see *Conflicted custodian on a single Standing Record* below); where the custodian itself ends or cannot continue, custody of every Standing Record it held passes.
 
 <a id="74-no-self-custody"></a>
 
@@ -880,15 +880,15 @@ A Standing Record with neither subject follows *Separation of duties* and *No se
 
 #### 7.6 Conflicted Custodian on a Single Standing Record
 
-Sometimes the named custodian is excluded under *No self-custody* from one Standing Record, while still serving as custodian for the other Standing Records in the same chartered scope. The usual cause is that the claimant, the subject, or the challenger reports to the custodian. The exclusion covers that one Standing Record only, and lasts only as long as the conflict does. The answer is a substitute custodian for that Standing Record. The custodian does not simply step aside and leave the Standing Record waiting, and the custodian's other Standing Records do not move.
+Sometimes the named custodian is excluded under *No self-custody* from one Standing Record, while still serving as custodian for the other Standing Records in the same chartered scope. The usual cause is that the claimant, the subject, or the challenger reports to the custodian. The exclusion covers that one Standing Record only, and lasts only as long as the conflict does. The answer is a substitute custodian for that Standing Record. The custodian does not simply step aside and leave the Standing Record waiting, and it keeps custody of its other Standing Records.
 
 - **The excluded custodian and custody:**
   - **Excluded custodian:** The excluded custodian:
     - **Logs:** the request and the conflict on the Standing Record under *Attributed entry* below.
-    - **Preserves:** the Standing Record and its evidence unchanged under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation).
+    - **Preserves:** any evidence it holds, unchanged, under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation).
     - **Keeps open:** the published challenge path.
     - **Does not enter:** any new version of the Standing Record while the conflict lasts.
-  - **Where custody goes:** Custody of that Standing Record passes, with its full audit trail, to:
+  - **Where custody goes:** Custody of that Standing Record passes to:
     - **Named substitute:** the substitute Record-seat holder the System Charter, Institutional Charter, or Charter Role Map names for the system concerned (**CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) field 10; the **CI-6.205 §2** (*Functional Separation and Seat Placement*) substitute outside the control line).
     - **None named** ([§9.4 Backup Record Custodian](#94-backup-record-custodian)): the Backup Record Custodian.
     - **Backup Record Custodian cannot act:** the supervising forum under **section 4.7**. The forum either holds the Standing Record itself or designates a holder that passes the tests in [§7.10 Who May Hold a Standing-Record Seat](#710-who-may-hold-a-standing-record-seat).
@@ -958,7 +958,7 @@ The rules for Standing Records under such a System Charter or Institutional Char
 
 - **Invalid until fixed:** a System Charter or Institutional Charter that leaves a required record seat or the independent route unnamed is invalid, and a change that would do so is not allowed; [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) owns the gap process.
 - **No one fills the seat on the side:** while a required seat is vacant with no valid replacement, no one performs its function. The Standing Record goes to the Backup Record Authority and the Backup Record Custodian, or to a forum under [§4.7 Forum Boundary](#47-forum-boundary), and each Standing Record stays whole with one custodian.
-- **Held inside the line, it moves out:** once notice of the gap reaches a forum, a registrar, or the Backup Record Authority, a Standing Record held by an office inside the Chartered Party's Material Control Line moves to the Backup Record Custodian with its full trail.
+- **Custody inside the line ends:** once notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any custody held by an office inside the Chartered Party's Material Control Line passes to the Backup Record Custodian.
 - **Access is not authority:** a steward asked to fill a seat not given to them declines it, logs the request and the gap, sends the Standing Record on, and keeps their duties to halt, log, preserve, notify, and escalate.
 
 <a id="78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record"></a>
@@ -1036,14 +1036,57 @@ These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody]
     - This narrows only these Standing-Record seats: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Joint Professional Practice*) still governs the seats for the acts themselves.
   - **Separate seats:** No seat holder has two of the three seats for the same Standing Record. No seat holder both verifies and enters.
   - **No reciprocal or circular hosting:** Two adopters may not hold each other's records, as a closed pair at once or in turn within the same scheduled review of the System Charter or Institutional Charter, and a ring of three or more that returns control to the subject fails for the same reason.
-  - **Continuity:** It publishes how long it keeps records, preserves the audit trail under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), and transfers custody with the full trail if it ends, leaves, or is replaced.
+  - **Continuity:** It passes custody on by a logged transfer if it ends, leaves, or is replaced.
   - **Challenge path:** It publishes the challenge path and routes a challenge to the contest seat on the day it is received.
   - **No fee:** It charges the subject and any claimant nothing for a Standing Record.
   - **Disclosure:** Before it acts, it publishes who funds it, who governs it, and any dealing it has with the Chartered Party, a claimant, or a challenger, so that outsiders can test the other tests.
   - **Named in advance:** It is named in the Charter Role Map before it acts, and a change of holder is a new dated version of the map that takes effect under [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders).
   - **Checked before it acts:** Except for the Backup Record Authority and the Backup Record Custodian (named by reference), the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) or a forum confirms that a holder passes these tests before the holder first acts, and the confirmation is published with the map version:
     - The Chartered Party carries the burden of showing that each test is met.
-    - A later determination that a holder fails stops it acting at once, and its Standing Records move with their full trail to the Backup Record Custodian.
+    - A later determination that a holder fails stops it acting at once, and custody of its Standing Records passes to the Backup Record Custodian.
+
+
+<a id="711-the-standing-network"></a>
+
+#### 7.11 The Standing Network
+
+*In plain terms: Standing Records are kept on a shared network, not in any office. An office has permission to do its own part and nothing more. When an office closes, or has a conflict, its permission passes to another office and the Standing Records stay where they are.*
+
+The **Standing Network** is the [shared record network](subcore_04.020_data_governance_and_control.md#8-shared-record-networks) for standing. Every rule of [Subcore 4-B §8 Shared Record Networks](subcore_04.020_data_governance_and_control.md#8-shared-record-networks) applies to it.
+
+<a id="7111-what-it-is"></a>
+##### 7.11.1 What It Is
+
+The network keeps everything the standing system runs on:
+
+- **What it holds:** Standing Records, integration records, standing locks and clearances, and contribution credit.
+- **Credit stays apart:** contribution credit under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit) is an account of its own. The network adds credit from verified contributions and takes it off when it is used, by published rule. Neither changes a Standing Record.
+- **System class:** it is a Class A system.
+- **Steward:** each adopter publishes who the steward is. It is not an office that verifies or enters Standing Records or hears contests of them.
+
+<a id="7112-who-may-do-what"></a>
+##### 7.11.2 Who May Do What
+
+Each office does its own part and sees no more than that part needs:
+
+- **Four seats, four permissions:** each seat in [§7.1 Separation of Duties](#71-separation-of-duties) is a separate permission. The network refuses an act that would put seats together that must stay apart, or that [§7.4 No Self-Custody](#74-no-self-custody) excludes.
+- **What a gatekeeper sees:** the answer to a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) for one gated pathway, and never the Standing Record. Those who run a waiting line learn only whether credit covers that use.
+
+<a id="7113-custody-means-permission"></a>
+##### 7.11.3 Custody Means Permission
+
+Custody of a Standing Record is a permission, not possession:
+
+- **One meaning everywhere:** wherever this Constitution says that an office holds or keeps a Standing Record, or has custody of it, the office has permission to enter versions of it and answers for it.
+- **Records do not move:** wherever it says that a Standing Record or its custody moves, passes, or returns, the permission does, by a logged transfer. The Standing Record and its trail stay on the network.
+
+<a id="7114-copies-and-starting-up"></a>
+##### 7.11.4 Copies and Starting Up
+
+The network adds to other copies and starts by a published date:
+
+- **Physical copies stay:** the backups in [§8.5 Physical Backup and Certified Copies](#85-physical-backup-and-certified-copies) are kept as well as the network.
+- **Before the network runs:** a new adopter's record custodians keep the Standing Records themselves, with a second copy at an independent body. They move them onto the network by the date the adopter's [Adoption Transition Record](core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) sets.
 
 
 <a id="8-handling-a-standing-record"></a>
@@ -1174,7 +1217,7 @@ Who holds a Standing Record, and any dispute over it, is handled on these terms:
   - **A custody dispute:** a dispute over who holds the Standing Record;
   - **A missing recorder:** a prior recorder who cannot be reached; or
   - **An unnamed seat:** the record-opening authority, record custodian, or contest seat for the Standing Record has not been named, either because a System Charter or Institutional Charter leaves it unnamed ([§7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed)) or because none reaches the Standing Record ([§7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record)).
-- **Holding is not owning:** Holding a Standing Record gives no power over:
+- **Holding is not owning:** No office owns a Standing Record ([§7.11 The Standing Network](#711-the-standing-network)). Holding one gives no power over:
   - how Question 2 measurement is calibrated;
   - the Subcore 10-F effects on standing; or
   - the subject of the Standing Record.
@@ -1187,12 +1230,12 @@ Who holds a Standing Record, and any dispute over it, is handled on these terms:
 
 #### 8.5 Physical Backup and Certified Copies
 
-A Standing Record outlasts the system that first held it, and the sentient it is about has a stake in being able to hold it.
+A Standing Record outlasts any office or network that keeps it, and the sentient it is about has a stake in being able to hold it.
 
 - **High-slot Standing Records are Essential Records:** A Standing Record at slot 5 or above on the Contribution Axis or the Violation Axis ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) is an [Essential Record](z_subcore_definitions/forums_and_routing.md#defa24-essential-record).
   - **When:** Its record custodian arranges a physical backup of each version in which the Standing Record sits at slot 5 or above, starting with the version that first assigns the slot ([§6.4 Versioning](#64-versioning)). The system does this by rule and no one makes a separate request.
   - **Where:** The physical backups are held as Essential Record backups under [Subcore 16-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup): at least three separate places in different regions, with different custodians. The record custodian does not hold them, and neither does anyone in the subject's or the record custodian's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) ([§7.4 No Self-Custody](#74-no-self-custody)).
-  - **What stays the same:** The record custodian still holds the working Standing Record under [§7.3 Record Custodian](#73-record-custodian). Only the backup is held elsewhere.
+  - **What stays the same:** The working Standing Record stays on the Standing Network, and the record custodian keeps custody under [§7.3 Record Custodian](#73-record-custodian).
 - **Certified copy on request:** Any sentient may ask the record custodian for a certified physical copy of each Standing Record about them, at any slot.
   - **The copy and its cost:**
     - **What it is:** A true copy of the current version on paper or other durable physical media, with its version, date, and hash, certified by the record custodian as a true copy.
@@ -1455,7 +1498,7 @@ Independence, non-gating, and oversight safeguards protect every verification:
 <a id="94-backup-record-custodian"></a>
 #### 9.4 Backup Record Custodian
 
-*In plain terms: when a Chartered Party has no custodian that can hold a Standing Record without a conflict, someone outside it has to keep the Standing Record. The **Backup Record Custodian** is that custodian. It enters and holds a Standing Record that an authority has authorized, and nothing else. It does not check the facts (that is the Backup Record Authority or another record-opening authority) and it does not hear a challenge. If it is slow, the Standing Record goes to a forum, which holds it or names a holder.*
+*In plain terms: when a Chartered Party has no custodian that can act on a Standing Record without a conflict, someone outside it has to. The **Backup Record Custodian** is that custodian. It enters and holds a Standing Record that an authority has authorized, and nothing else. It does not check the facts (that is the Backup Record Authority or another record-opening authority) and it does not hear a challenge. If it is slow, the Standing Record goes to a forum, which holds it or names a holder.*
 
 This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Record custodian*; *Conflicted custodian on a single Standing Record*; *No self-custody*) and [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody).
 
@@ -1475,16 +1518,15 @@ It is a separate office from the Backup Record Authority. Staff of one do not st
 It acts and takes custody in these four situations:
 
 - **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, it enters and holds each version that a record-opening authority authorizes for a Standing Record it holds. Each Standing Record stays whole with one custodian.
-  - **Transfer and read-only hold:**
-    - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) moves to it with its full audit trail, because those offices are already excluded from every operator Standing Record.
-    - Until the move, that office holds the Standing Record read-only: it enters no version and gives the Backup Record Custodian a complete copy with its full audit trail at once.
-    - A custodian outside the line keeps the Standing Record and, during the gap, enters each version that the Backup Record Authority or a forum authorizes.
-    - If a forum finds that the custodian is inside the line, the Standing Record moves to the Backup Record Custodian with its full audit trail, as for an office inside the line.
+  - **Custody during the gap:**
+    - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) passes to its custody, because those offices are already excluded from every operator Standing Record. That office enters no further version.
+    - A custodian outside the line keeps custody and, during the gap, enters each version that the Backup Record Authority or a forum authorizes.
+    - If a forum finds that the custodian is inside the line, custody passes to the Backup Record Custodian, as for an office inside the line.
   - **Logging and ending the gap:**
     - Anyone may log a gap, without standing, by notice to a forum, a registrar, or the Backup Record Authority.
     - It acts until the Chartered Party lodges a version that names every required seat, the Backup Record Authority or a forum confirms that the named holders pass the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat), the notice and chance to contest in [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders) have run, and the named custodian takes custody by a logged transfer.
 - **An excluded custodian with no substitute:** Where the named custodian is excluded for one Standing Record under *Conflicted custodian on a single Standing Record* and the System Charter, Institutional Charter, or Charter Role Map names no substitute holder, it holds that Standing Record and no other.
-- **A custodian that cannot continue:** Where a forum finds that the named custodian is dissolved, captured, or unable to hold records, and no successor is named, it takes the Standing Records that custodian held, with the full audit trail, so custody does not lapse.
+- **A custodian that cannot continue:** Where a forum finds that the named custodian is dissolved, captured, or unable to hold records, and no successor is named, it takes custody of the Standing Records that custodian held, so custody does not lapse.
 - **No route named:** It is the default custodian where *No self-custody* sends a Standing Record to independent verification and the System Charter or Institutional Charter or backup designation names none. A forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) stays available.
 
 <a id="942-what-it-does"></a>
@@ -1495,7 +1537,7 @@ The Backup Record Custodian logs, enters, preserves, routes challenges, and retu
 
 - **Entry, custody, and attribution:**
   - It logs the request and routes it the day it arrives.
-  - It enters each authorized version, holds it with the full audit trail under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), and publishes the challenge path.
+  - It enters each authorized version, answers for it, and publishes the challenge path.
   - It names itself on the Standing Record as custodian, with the reason it acts and the version of the System Charter or Institutional Charter in force.
 - **Challenges and return of custody:**
   - It logs a challenge when received, sets the status to *under challenge*, notifies the subject and any claimant, and routes the challenge to the contest seat, or to the supervising forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) where no contest seat is named or that seat is the one in gap.
@@ -1510,7 +1552,7 @@ The Backup Record Custodian holds no verification, contest, effect-application, 
 - **No verification, contests, or wholesale takeover:**
   - It does not verify or authorize a Standing Record, and it does not hear a contest of a Standing Record it holds.
     - A contest goes to the contest seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) and **CF-15.420** (*Appeal, secondary review, and exhaustion pathways*), in a forum outside the family that keeps the Backup Record Custodian, such as the Integrity family, never in a panel of the keeping family.
-  - It does not take over the Chartered Party's whole store. It takes only the Standing Records named above, and the rest stay where they are, preserved unchanged. It does not take part of a Standing Record: a Standing Record moves whole, with its trail.
+  - It takes custody only of the Standing Records named above, and never of part of a Standing Record.
   - It does not apply a Chapter Ten (*Standing Assessment*) standing effect, decide a merits question, or measure how good or bad the Standing Record is.
 - **No validity ruling, operational gate, fee, or outside instruction:**
   - It does not rule on class, on scope, or on whether a System Charter or Institutional Charter is valid.
@@ -1567,9 +1609,9 @@ Independence, non-gating, and anti-capture safeguards govern every custodial act
 
 ##### 9.4.7 Record Security and Concentration
 
-Hash-verified backup copies, restricted-information controls, and supervision separation protect held Standing Records:
+The network's own copies, restricted-information controls, and supervision separation protect held Standing Records:
 
-- **Second copy:** It records a hash with each version and keeps a second copy of each Standing Record it holds with an independent assurance body under [Subcore 6-A §8 Investigation Roles and Required Separations](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations), so a loss or alteration shows.
+- **No separate store:** The Standing Network keeps the copies and shows any loss or change, so the custodian keeps no store of its own once the network runs ([§7.11 The Standing Network](#711-the-standing-network)).
 - **Restricted information:** Restricted information in a Standing Record it holds is handled under **CF-15.415 §10** (*Restricted Information Authority*), and access is limited to those the Standing Record's published terms allow.
 - **Concentration:** The same family keeps the Backup Record Custodian and the Backup Record Authority, so no one sentient may supervise both on a Standing Record, and a contest of a Standing Record either handled goes outside that family.
 
