@@ -1133,7 +1133,7 @@ A [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp
 - **Limits on unions:** Any limit that an employer, operator, public office, or assembly places on forming a worker union, organizing, bargaining, or striking must pass [high scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). High scrutiny never excuses the retaliation, surveillance, or targeting barred above. A union's own decision to bargain or strike does not need to pass it.
 - **Expulsion:** A worker union may expel a member only for a serious reason stated in its published rules. The expulsion must pass [high scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny): the union proves the reason and shows that a warning or suspension would not be enough. The published decision leaves out the member's name.
   - **Reasons that may qualify:**
-    - **Serious wrongdoing:** fraud against the union or its members, or violence or harassment;
+    - **Verified violations:** a verified violation finding against the member for serious wrongdoing that harmed the union, its members, or other workers, such as fraud, violence, or harassment. An accusation is not enough. While a case is open, the union may suspend the member only where needed to protect others, and *After an expulsion* below applies to the suspended member too;
     - **Working against the union:** secretly acting for an employer against it, or breaking a strike that the members approved by vote, unless the work protected life or safety or met the member's own basic needs; and
     - **Unpaid dues:** refusing to pay dues the member can afford.
   - **Reasons that never qualify:**
