@@ -1762,9 +1762,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2813–2890:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md) (base commit `7905011e`). Entries retain their original wording.
 
-**Historical moves 2891–2953:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2953_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2953_ARCHIVED_2026-12-29.md) (base commit `15075b2f6`). Entries retain their original wording.
-
-**Two thousand nine hundred and fifty-fourth move (Group all 36 ungrouped lists across all 9 remaining 4-list unsigned files — STRUCTURE-DENSITY-01 Batch 10, antigravity, asked in session, 2026-12-29; layout only).** Grouped all 36 `STRUCTURE-DENSITY-01` ungrouped lists across `subcore_15.020_forum_case_seats_contest_routing.md` (4), `subcore_16.040_forum_record_retention_custody.md` (4), `subcore_18.060_exceptional_powers_oversight.md` (4), `z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md` (4), `z_corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md` (4), `z_corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md` (4), `z_subcore_offices/subcore_07.finance_tax.md` (4), `z_subcore_offices/subcore_07.planning_policy.md` (4), and `z_subcore_offices/subcore_07.planning_stewardship.md` (4) under concise semantic sub-group headings (≤4 items per group), preserving every duty, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/structure_density.json` to 731 entries (ungrouped lists 590 → 554; unsigned ungrouped lists 134 → 98 across 60 files, with every remaining unsigned file at ≤3 ungrouped lists) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 197/197.
+**Historical moves 2891–2954:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2954_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2954_ARCHIVED_2026-12-29.md) (base commit `3957319d40`). Entries retain their original wording.
 
 **Two thousand nine hundred and fifty-fifth move (Doubled office names removed from the office files before the custodian's review, 2026-12-29; wording only).** Nine office Subcores named an office twice in a row, as plain text and again as a link, or carried an old subtitle in the link text. Each now names the office once, with the link kept, and "the" is added where a sentence needed it. No rule changes.
 
@@ -1869,5 +1867,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **Unchanged:** the 1% sign-off, forum-majority, and governing-authority routes, the comment window, and the forum's determination. The bar on creating, appointing, or seating members to reach the count now names decision-makers and unanimous decisions.
 - **Matching edits:** the hearing-gate list is grouped, §3.2.4 is retitled *Counting a Forum, Office, or Steward Decision*, and the Trace gloss in Chapter Two §16.7 says *unanimously*.
 - **Sign-off:** Chapter Twenty-One comes off the sign-off ledger until the custodian renews it. Chapter Two §16.7 changed only in a navigation gloss, so its file stays signed.
+
+**Three thousand and fourth move (Eligibility for elected pools, 2026-12-29).** At the custodian's request, Subcore 19-D §7.1 distinguishes the general elected-seat requirement from the local assembly membership and selection rules in §7.3.1. Sections 7.1 and 7.2 use the terminology of Chapter Nineteen §3.1. No eligibility rule changes.
 
 **Next file:** [README.md](README.md)
