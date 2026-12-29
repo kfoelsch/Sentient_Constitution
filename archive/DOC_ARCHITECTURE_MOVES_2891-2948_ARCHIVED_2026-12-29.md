@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2947
+# Archived doc_architecture move history: moves 2891–2948
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -127,3 +127,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and forty-sixth move (Chapter Five sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_05.000_charters.md`, covering the whole file as of this move, after its changes in move 2944.
 
 **Two thousand nine hundred and forty-seventh move (Chapter Eleven sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_11.000_contribution_consequences.md`, covering the whole file as of this move, after its changes in move 2944.
+
+**Two thousand nine hundred and forty-eighth move (Group all 58 ungrouped lists across 10 unsigned files — STRUCTURE-DENSITY-01 Batch 8, antigravity, asked in session, 2026-12-29; layout only).** Grouped all 58 `STRUCTURE-DENSITY-01` ungrouped lists across `subcore_07.010_independent_body_requirements.md` (6), `subcore_12.030_consequence_orders_dissolution.md` (6), `z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md` (6), `z_corpus_forum/cf_15.450_forum_continuity.md` (6), `z_corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md` (6), `z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md` (6), `z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md` (6), `z_subcore_definitions/ecology_and_sustainability.md` (6), `z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md` (5), and `z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md` (5) under concise semantic sub-group headings (≤4 items per group), preserving every definition, duty, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/structure_density.json` by 58 entries (852 → 794; ungrouped lists 674 → 616; unsigned ungrouped lists 256 → 198) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 197/197.

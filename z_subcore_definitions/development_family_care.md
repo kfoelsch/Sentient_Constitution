@@ -682,7 +682,7 @@ See **Anti-Segmentation Principle**.
   - [Public Risk Office §3 Independence and Placement](../z_subcore_offices/subcore_07.technical_risk.md#3-independence-and-placement);
   - [Public Ecology Office §3 Independence and Placement](../z_subcore_offices/subcore_07.resilience_ecology.md#3-independence-and-placement);
   - [Article XIV-A](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), where it is the default representation pathway; and
-  - [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules), for constitutional deliberation drawn by lot.
+  - [Subcore 19-D §5 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#5-published-integrity-rules), for constitutional deliberation drawn by lot.
 - Boundary: this entry defines who may hold a youth seat. Which organized bodies must have one is set by the file that creates each organized body, or by **Article XIV-A** (*Stakeholder System Participation and Representation*) where the youth seat is the representation pathway.
 
   Whether and when a sentient is or stopped being a developing sentient is assessed under [Developing Sentient](development_family_care.md#defp32-developing-sentient).

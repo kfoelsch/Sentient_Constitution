@@ -148,7 +148,7 @@ These rules govern who may hold a seat on the office, for how long, and what its
 - *Competency, youth representation, and terms:*
   - **Competency gate:** the competency gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems. The members cover these fields together.
   - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
-  - **Seats and terms:** members serve the standard term of every Independent Office or Forum, under [Subcore 19-D §7.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#75-terms-and-limits).
+  - **Seats and terms:** members serve the standard term of every Independent Office or Forum, under [Subcore 19-D §8.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#85-terms-and-limits).
 - *Conflict scope and funding separation:*
   - **Named parties:** every planning body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
   - **Separate fund:** the office's running costs come under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding). The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).

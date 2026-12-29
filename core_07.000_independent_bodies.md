@@ -171,13 +171,13 @@ An Independent Office's or Forum's decision-makers are chosen by lot from the se
 
 [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds the one set of rules for this. Neither this chapter nor any subcore of it adds to them or changes them, except to name the fields its competency gate covers:
 
-- **Who may be drawn:** open entry, the competency gate, the oath, and the conflict screen, under [Subcore 19-D §7.1 Entering the Pool](subcore_19.040_sortition_integrity.md#71-entering-the-pool);
-- **How they are drawn:** the three-round blind draw that fills every public seat filled by lot, under [Subcore 19-D §8 Public Draws](subcore_19.040_sortition_integrity.md#8-public-draws);
-- **When too few come forward:** the wider search and the narrow case for another method, under [Subcore 19-D §7.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#73-when-candidates-are-scarce); and
+- **Who may be drawn:** open entry, the competency gate, the oath, and the conflict screen, under [Subcore 19-D §8.1 Entering the Pool](subcore_19.040_sortition_integrity.md#81-entering-the-pool);
+- **How they are drawn:** the three-round blind draw that fills every public seat filled by lot, under [Subcore 19-D §9 Public Draws](subcore_19.040_sortition_integrity.md#9-public-draws);
+- **When too few come forward:** the wider search and the narrow case for another method, under [Subcore 19-D §8.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#83-when-candidates-are-scarce); and
 - **How they serve:**
-  - **No veto:** no one may veto who was drawn, under [Subcore 19-D §7.4 Once Drawn](subcore_19.040_sortition_integrity.md#74-once-drawn);
-  - **One term:** each serves one office or forum term of ten years, staggered and never renewed, under [Subcore 19-D §7.5 Terms and Limits](subcore_19.040_sortition_integrity.md#75-terms-and-limits); and
-  - **What comes next:** they may move straight to the Public Backup Office, under [Subcore 19-D §7.6 Moving to the Backup Office](subcore_19.040_sortition_integrity.md#76-moving-to-the-backup-office).
+  - **No veto:** no one may veto who was drawn, under [Subcore 19-D §8.4 Once Drawn](subcore_19.040_sortition_integrity.md#84-once-drawn);
+  - **One term:** each serves one office or forum term of ten years, staggered and never renewed, under [Subcore 19-D §8.5 Terms and Limits](subcore_19.040_sortition_integrity.md#85-terms-and-limits); and
+  - **What comes next:** they may move straight to the Public Backup Office, under [Subcore 19-D §8.6 Moving to the Backup Office](subcore_19.040_sortition_integrity.md#86-moving-to-the-backup-office).
 
 <a id="5-protected-funding"></a>
 ### 5. Protected Funding

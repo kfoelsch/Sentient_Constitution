@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Electoral Office**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Electoral Office*); [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
-> **Downstream:** [Subcore 19-B §3 Disclosure Register and Protected-Identity Route](../subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 19-D §6 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
+> **Downstream:** [Subcore 19-B §3 Disclosure Register and Protected-Identity Route](../subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 19-D §7 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#7-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
 
 </details>
 
@@ -135,7 +135,7 @@ The Electoral Office is an Independent Office and meets [Chapter Seven §3 What 
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** this competency gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
-- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [Subcore 19-D §8.7 Who Takes Part, and When a Draw Fails](../subcore_19.040_sortition_integrity.md#87-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [Subcore 19-D §9.7 Who Takes Part, and When a Draw Fails](../subcore_19.040_sortition_integrity.md#97-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](../core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
 
@@ -366,7 +366,7 @@ The office's duties under the register are:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 19-D §8 Public Draws](../subcore_19.040_sortition_integrity.md#8-public-draws) (S19-D §8).
+- Upstream: [Subcore 19-D §9 Public Draws](../subcore_19.040_sortition_integrity.md#9-public-draws) (S19-D §9).
 - Read with: [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition) (7.000 §4).
 
 </details>
@@ -375,7 +375,7 @@ The office's duties under the register are:
 
 *In plain terms: this office runs the lotteries that fill public seats. The rules for them are all in one place, Subcore 19-D, and this office cannot change them.*
 
-The office runs every public draw that fills a seat, under [Subcore 19-D §8 Public Draws](../subcore_19.040_sortition_integrity.md#8-public-draws). That section is the only set of rules for a public draw, and the office may not add to it or depart from it. The office takes no part in a draw for its own seats, where the Public Audit Office takes its place.
+The office runs every public draw that fills a seat, under [Subcore 19-D §9 Public Draws](../subcore_19.040_sortition_integrity.md#9-public-draws). That section is the only set of rules for a public draw, and the office may not add to it or depart from it. The office takes no part in a draw for its own seats, where the Public Audit Office takes its place.
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

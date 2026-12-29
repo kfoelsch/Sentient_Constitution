@@ -148,7 +148,7 @@ The competency gate, youth seat, and terms are set for risk assessment:
   The members cover these fields together, and the office adds a field to its published competency gate when it begins keeping risks in that field on the Public Risk Register.
 - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), because the risks the office watches fall longest on the young. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
 - **Named parties:** operators of high-risk systems and institutions, regulated industries whose hazards appear on the Public Risk Register, and trade associations or sponsors with a material stake in a risk rating.
-- **Seats and terms:** members serve the standard term of every Independent Office or Forum, under [Subcore 19-D §7.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#75-terms-and-limits). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed to the same office, no one has reason to seek favor for it.
+- **Seats and terms:** members serve the standard term of every Independent Office or Forum, under [Subcore 19-D §8.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#85-terms-and-limits). Members see most of their own forecasts resolve while they serve, and since no one can be reappointed to the same office, no one has reason to seek favor for it.
 
 <a id="32-safeguards-and-separation"></a>
 #### 3.2 Safeguards and Separation

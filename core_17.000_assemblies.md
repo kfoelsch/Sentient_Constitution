@@ -15,7 +15,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*how governing authority is authorized and how assembly members are selected*); [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies) (*the tiered local, regional, and national design*).
+- Upstream: [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*how governing authority is authorized and how assembly members are selected*); [Subcore 19-D §7.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#73-tiered-assemblies) (*the tiered local, regional, and national design*).
 - Subsections:
   - [§1](#1-purpose-role-and-scope);
   - [§2](#2-why-assemblies-exist);
@@ -46,7 +46,7 @@ Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assemb
 
 **Role:** [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
 
-**Chapter scope:** Every polity adopter elects local assemblies. It seats each higher tier at the next annual draw after reaching the applicable population threshold under [Subcore 19-D §6.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#63-tiered-assemblies). This chapter applies to every assembly that holds governing authority for the polity. It covers:
+**Chapter scope:** Every polity adopter elects local assemblies. It seats each higher tier at the next annual draw after reaching the applicable population threshold under [Subcore 19-D §7.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#73-tiered-assemblies). This chapter applies to every assembly that holds governing authority for the polity. It covers:
 
 - what assemblies decide (**section 3**);
 - how work is divided between local, regional, and national tiers (**section 4**);
@@ -137,7 +137,7 @@ Every assembly decides by these rules:
   - acting on a matter outside the tier's published list under section 4.
 - **Legitimacy gate:** a high-impact act passes the gate of [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
 - **Shared agenda:** no officer, faction, or staff member controls the agenda alone. A published share of members can place a matter on it.
-- **Contact:** members are covered by [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 19-D §6 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#6-lot-drawn-from-an-elected-pool).
+- **Contact:** members are covered by [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 19-D §7 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#7-lot-drawn-from-an-elected-pool).
 
 <a id="6-executives"></a>
 ### 6. Executives

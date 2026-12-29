@@ -16,6 +16,7 @@ Subcore 19-D is the constitutional owner of the **standard detail of sortition i
 
 - **Scope and safeguards:**
   - the institutions sortition may serve and the capture routes it guards against;
+  - how drawn panels, special inspectors, and investigators take part in public decisions;
   - the full list of integrity rules a sortition mechanism must publish;
   - the operational safeguards that implementation text must cover;
 - **Seats and draws:**
@@ -42,7 +43,7 @@ Subcore 19-D is the constitutional owner of the **standard detail of sortition i
 
 **Role:** [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) states the guarantees: sortition may be used against capture, Independent Offices and Forums must use it, a mechanism must publish its integrity rules, private contact with selected members is barred, and a lottery may not be used as legitimacy theater.
 
-**Subcore scope:** This file covers anti-capture uses, published integrity rules, operational safeguards, lots drawn from an elected pool, the seats of Independent Offices and Forums, and the public draw itself.
+**Subcore scope:** This file covers anti-capture uses, [public decisions and constitutional participation](#4-public-decisions-and-constitutional-participation), published integrity rules, operational safeguards, lots drawn from an elected pool, the seats of Independent Offices and Forums, and the public draw itself.
 
 ### 2. Why Sortition Rules Are the Same for Every Adopter
 <details>
@@ -91,7 +92,7 @@ The purpose of sortition is to prevent corruption and capture by limiting the in
 
 This Constitution therefore requires sortition for decision seats in every public office listed in [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) and for [promotions to regional and national assemblies](#32-from-local-elections-to-regional-and-national-assemblies). Draws for national service prioritize eligible representatives with prior regional service.
 
-The offices covered by [§7 Seats in Independent Offices and Forums](#7-seats-in-independent-offices-and-forums) include the Electoral Office, the Public Archives Office, the Public Audit Office, the Public Standards Office, the Public Stewardship Office, and the Public Root-Cause Evaluation Office.
+The offices covered by [§8 Seats in Independent Offices and Forums](#8-seats-in-independent-offices-and-forums) include the Electoral Office, the Public Archives Office, the Public Audit Office, the Public Standards Office, the Public Stewardship Office, and the Public Root-Cause Evaluation Office.
 
 <a id="31-public-office-seats-forums-and-oversight"></a>
 
@@ -100,66 +101,97 @@ The offices covered by [§7 Seats in Independent Offices and Forums](#7-seats-in
 The share of seats filled by lot depends on the institution.
 
 - Public office decision-makers are drawn from candidates who pass the office's competency gate. Temporary staff promotions cannot bypass the draw. Each technical division of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions) has its own panel drawn by lot.
-- All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§7 Seats in Independent Offices and Forums](#7-seats-in-independent-offices-and-forums). Case panels come from those members.
-- A fresh draw fills a vacant decision seat in an independent office or forum for the rest of its term. Members may also draw their head or chair from among themselves under [§7.4 Once Drawn](#74-once-drawn).
+- All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§8 Seats in Independent Offices and Forums](#8-seats-in-independent-offices-and-forums). Case panels come from those members.
+- A fresh draw fills a vacant decision seat in an independent office or forum for the rest of its term. Members may also draw their head or chair from among themselves under [§8.4 Once Drawn](#84-once-drawn).
 - At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
 
 <a id="32-from-local-elections-to-regional-and-national-assemblies"></a>
 
 #### 3.2 From Local Elections to Regional and National Assemblies
 
-Every polity adopter elects local assemblies. At the next annual draw after reaching a population threshold under [§6.3 Tiered Assemblies](#63-tiered-assemblies), the polity seats the new tier by lot from local representatives. Once seated, the tier remains in place even if the population falls below its threshold.
+Every polity adopter elects local assemblies. At the next annual draw after reaching a population threshold under [§7.3 Tiered Assemblies](#73-tiered-assemblies), the polity seats the new tier by lot from local representatives. Once seated, the tier remains in place even if the population falls below its threshold.
 
 The national draw gives priority to eligible local representatives who have experience deciding matters across local boundaries through service in a regional assembly. If too few are available, the draw fills the remaining seats from other eligible local representatives.
 
-<a id="33-public-decisions-and-constitutional-participation"></a>
+<a id="33-funding-evaluation-and-audit"></a>
 
-#### 3.3 Public Decisions and Constitutional Participation
+#### 3.3 Funding, Evaluation, and Audit
+
+Drawing reviewers by lot limits the power of an office to choose who will judge its work or distribute its funds.
+
+- The separately drawn Stewardship Fund board under [Public Stewardship Office §9.4 Fair Awards and Accountability](z_subcore_offices/subcore_07.planning_stewardship.md#94-fair-awards-and-accountability) decides incentive programs and fund shares. Research panels under [Public Stewardship Office §10 Basic Research](z_subcore_offices/subcore_07.planning_stewardship.md#10-basic-research) are drawn by lot to decide grants and rate completed work. A separate panel decides grants for unconventional research.
+- A panel drawn by lot audits the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#9-records-audit-and-challenge) itself. The office may also draw qualified auditors for disclosure audit fieldwork under [Subcore 4-F §8.4 Who Does the Work, and What Follows](subcore_04.060_integrity_triggers_enforcement.md#84-who-does-the-work-and-what-follows).
+- The [Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#4-the-evaluator-roster) draws an independent lead from its screened roster when one is required. A separate draw selects a different evaluator to audit the correction under [Subcore 2-B §8.3 Who Audits](subcore_02.020_root_cause_analysis_and_corrective_action.md#83-who-audits).
+
+<a id="34-protecting-the-draw-itself"></a>
+
+#### 3.4 Protecting the Draw Itself
+
+The Electoral Office runs public draws under [§9 Public Draws](#9-public-draws). When a seat in the Electoral Office or the Public Archives Office is being filled, the Public Audit Office takes that office’s part in the draw.
+
+Preliminary draws select the facility, drawers, and observers. Each side’s tools are chosen by lot from certified sets. Auditors rotate between facilities by lot.
+
+[§9.1 Which Draws](#91-which-draws) distinguishes filling a public seat from assigning one matter or choosing a sample for audit or inspection. A draw that fills no seat follows the rules of the text that calls for it.
+
+<a id="4-public-decisions-and-constitutional-participation"></a>
+
+### 4. Public Decisions and Constitutional Participation
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) (19.000 §3.1.2).
+- Read with: [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions) (15.000 §5.8).
+
+</details>
+
+<br>
+
+*In plain terms: sentients chosen by lot can advise on public decisions or investigate how they were made. A special oversight panel needs express authority to make a binding decision, and an independent forum can overturn it.*
 
 A public institution may use a civic lottery to hear from affected sentients or to appoint a special inspector, investigator, or oversight panel within its authority. A draw selects who serves. It does not confer power to decide the matter.
 
-<a id="331-convening-a-panel"></a>
+<a id="41-convening-a-panel"></a>
 
-##### 3.3.1 Convening a Panel
+#### 4.1 Convening a Panel
 
 An assembly, public office, or other institution responsible for a public decision may convene a panel to examine a proposal, hear objections, or review how a decision was carried out.
 
-- Before the draw, publish the question, who convened the panel, who will act on its report, and where affected sentients can [submit comments, objections, and evidence](#3311-comments-objections-and-evidence).
+- Before the draw, publish the question, who convened the panel, who will act on its report, and where affected sentients can [submit comments, objections, and evidence](#411-comments-objections-and-evidence).
 - Publish who is eligible, how the pool represents the affected communities, and how many seats are drawn. Preserve each materially affected class's right to representation under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
-- Apply [§4 Published Integrity Rules](#4-published-integrity-rules) and [§5 Operational Safeguards](#5-operational-safeguards). Give members independent briefings that present the evidence for competing positions and disclose conflicts of interest.
-- Fill public seats under [§8 Public Draws](#8-public-draws). Neither the institution under review nor an interested party may pick the reviewers or control what evidence reaches them.
+- Apply [§5 Published Integrity Rules](#5-published-integrity-rules) and [§6 Operational Safeguards](#6-operational-safeguards). Give members independent briefings that present the evidence for competing positions and disclose conflicts of interest.
+- Fill public seats under [§9 Public Draws](#9-public-draws). Neither the institution under review nor an interested party may pick the reviewers or control what evidence reaches them.
 
-<a id="3311-comments-objections-and-evidence"></a>
+<a id="411-comments-objections-and-evidence"></a>
 
-###### 3.3.1.1 Comments, Objections, and Evidence
+##### 4.1.1 Comments, Objections, and Evidence
 
 Panels and special inquiries under this section follow [Chapter Fifteen §5.8 Review Submissions](core_15.000_forum.md#58-review-submissions). Publish the submission routes for affected sentients. The competent independent forum acts as lead forum for requests for anonymity or confidentiality.
 
 The log belongs to the panel or inquiry record. Where a forum hears the matter, link the log to the Forum Case Record so no one needs to file twice. Publish the log with the report, protecting identities, restricted evidence, and ongoing proceedings. The right to answer evidence before a binding decision still applies.
 
-<a id="332-advice-and-public-response"></a>
+<a id="42-advice-and-public-response"></a>
 
-##### 3.3.2 Advice and Public Response
+#### 4.2 Advice and Public Response
 
-A panel convened under this section is advisory unless it holds the express authority described in [§3.3.5 Binding Decisions and Forum Review](#335-binding-decisions-and-forum-review).
+A panel convened under this section is advisory unless it holds the express authority described in [§4.5 Binding Decisions and Forum Review](#45-binding-decisions-and-forum-review).
 
 The panel publishes its recommendations, supporting evidence, reasons, and any dissent, protecting information that must remain confidential. The institution responsible for the decision must publish which recommendations it accepts, changes, or rejects and why. That response forms part of the public record of the decision. If the panel reviews a past decision, the response states what action the institution will take and why.
 
-<a id="333-constitutional-deliberation-and-adoption"></a>
+<a id="43-constitutional-deliberation-and-adoption"></a>
 
-##### 3.3.3 Constitutional Deliberation and Adoption
+#### 4.3 Constitutional Deliberation and Adoption
 
 A drawn panel gives affected sentients a way to take part in constitutional decisions.
 
-- **Deliberation:** An assembly or panel drawn to consider a proposed amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#45-youth-seat-in-constitutional-deliberation) by a separate draw.
+- **Deliberation:** An assembly or panel drawn to consider a proposed amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#55-youth-seat-in-constitutional-deliberation) by a separate draw.
 - **Amendment:** The panel files its report, dissent, and submissions log on the Forum Case Record during the amendment comment window. The Constitutional Forum addresses them in its published reasons under [Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window). The hearing requirements and the forum's power to decide remain in force.
 - **Adoption:** A jurisdiction or polity may use a drawn panel for the published participation check under [Chapter Twenty-One §12.1 Deliberate Adoption](core_21.000_amendment_ratification.md#121-deliberate-adoption). Its adoption record must show who was represented, which objections were raised, and how the adopter answered them. A panel recommendation alone cannot establish adoption.
 
-<a id="334-special-inspectors-and-investigators"></a>
+<a id="44-special-inspectors-and-investigators"></a>
 
-##### 3.3.4 Special Inspectors and Investigators
+#### 4.4 Special Inspectors and Investigators
 
-An assembly or public office may commission a special inspection or investigation of a matter within its responsibilities without first creating a standing office or granting anyone binding authority. A panel under this section may do the same within its assigned question. [§8.1 Which Draws](#81-which-draws) distinguishes filling a public seat from assigning a single matter.
+An assembly or public office may commission a special inspection or investigation of a matter within its responsibilities without first creating a standing office or granting anyone binding authority. A panel under this section may do the same within its assigned question. [§9.1 Which Draws](#91-which-draws) distinguishes filling a public seat from assigning a single matter.
 
 The commission must state when the inquiry begins. The **special inquiry period** runs for one year from that date unless the commission sets a different fixed period. The inquiry and its power to compel testimony or records end when the work is complete or the period expires, whichever comes first.
 
@@ -168,9 +200,9 @@ The commission must state when the inquiry begins. The **special inquiry period*
 - **Findings:** Report the evidence, disputed facts, and recommended action to the commissioning institution. It publishes the findings and its reasoned response subject to protections for witnesses, confidential records, and ongoing proceedings. The inspector or investigator may refer a matter directly to the competent office or forum.
 - **Separation:** The fact-finder may not decide charges, sanctions, liability, or a binding order on the same matter. [Subcore 6-A §8 Investigation Roles and Required Separations](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) applies. An appointment cannot displace an investigation or referral this Constitution requires.
 
-<a id="3341-compelling-testimony-and-records"></a>
+<a id="441-compelling-testimony-and-records"></a>
 
-###### 3.3.4.1 Compelling Testimony and Records
+##### 4.4.1 Compelling Testimony and Records
 
 A special inspector or investigator may petition the competent independent forum for authority to compel testimony, the production of existing records, or both. The petition must identify the question under investigation and explain why the evidence sought is necessary.
 
@@ -183,9 +215,9 @@ A special inspector or investigator may petition the competent independent forum
 - **Records:** The order authorizes no forced entry, search, or seizure. It cannot substitute for a warrant required under [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
 - **Challenge:** Each demand must cite the order, explain how the evidence falls within its limits, and tell the recipient how to challenge the demand. The forum decides objections and may narrow or set aside a demand. Disputes over access to restricted information go first to the restricted information authority under [Subcore 6-A §8.2 Forum and Forum-Adjacent Roles](subcore_06.010_constitutional_lanes.md#82-forum-and-forum-adjacent-roles).
 
-<a id="335-binding-decisions-and-forum-review"></a>
+<a id="45-binding-decisions-and-forum-review"></a>
 
-##### 3.3.5 Binding Decisions and Forum Review
+#### 4.5 Binding Decisions and Forum Review
 
 A special oversight panel may issue a binding decision only where this Constitution or a lawful rule made under it expressly grants that power. Before the draw, the published grant must identify the matters the panel may decide, whom it may bind, the orders it may issue, and the limits on those orders.
 
@@ -196,29 +228,9 @@ A special oversight panel may issue a binding decision only where this Constitut
 
 The limits on exceptional powers oversight panels in [Subcore 18-F §5.3 What It Does](subcore_18.060_exceptional_powers_oversight.md#53-what-it-does) still apply. Those panels may neither command operations nor approve measures.
 
-<a id="34-funding-evaluation-and-audit"></a>
+<a id="5-published-integrity-rules"></a>
 
-#### 3.4 Funding, Evaluation, and Audit
-
-Drawing reviewers by lot limits the power of an office to choose who will judge its work or distribute its funds.
-
-- The separately drawn Stewardship Fund board under [Public Stewardship Office §9.4 Fair Awards and Accountability](z_subcore_offices/subcore_07.planning_stewardship.md#94-fair-awards-and-accountability) decides incentive programs and fund shares. Research panels under [Public Stewardship Office §10 Basic Research](z_subcore_offices/subcore_07.planning_stewardship.md#10-basic-research) are drawn by lot to decide grants and rate completed work. A separate panel decides grants for unconventional research.
-- A panel drawn by lot audits the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#9-records-audit-and-challenge) itself. The office may also draw qualified auditors for disclosure audit fieldwork under [Subcore 4-F §8.4 Who Does the Work, and What Follows](subcore_04.060_integrity_triggers_enforcement.md#84-who-does-the-work-and-what-follows).
-- The [Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#4-the-evaluator-roster) draws an independent lead from its screened roster when one is required. A separate draw selects a different evaluator to audit the correction under [Subcore 2-B §8.3 Who Audits](subcore_02.020_root_cause_analysis_and_corrective_action.md#83-who-audits).
-
-<a id="35-protecting-the-draw-itself"></a>
-
-#### 3.5 Protecting the Draw Itself
-
-The Electoral Office runs public draws under [§8 Public Draws](#8-public-draws). When a seat in the Electoral Office or the Public Archives Office is being filled, the Public Audit Office takes that office’s part in the draw.
-
-Preliminary draws select the facility, drawers, and observers. Each side’s tools are chosen by lot from certified sets. Auditors rotate between facilities by lot.
-
-[§8.1 Which Draws](#81-which-draws) distinguishes filling a public seat from assigning one matter or choosing a sample for audit or inspection. A draw that fills no seat follows the rules of the text that calls for it.
-
-<a id="4-published-integrity-rules"></a>
-
-### 4. Published Integrity Rules
+### 5. Published Integrity Rules
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -233,9 +245,9 @@ Preliminary draws select the facility, drawers, and observers. Each side’s too
 
 A sortition mechanism that exercises or materially shapes **governing authority** must publish the rules in the subsections below.
 
-<a id="41-selection"></a>
+<a id="51-selection"></a>
 
-#### 4.1 Selection
+#### 5.1 Selection
 
 Published selection rules define how members are chosen and who may serve:
 
@@ -243,9 +255,9 @@ Published selection rules define how members are chosen and who may serve:
 - eligibility boundaries; and
 - exclusion grounds.
 
-<a id="42-service-terms"></a>
+<a id="52-service-terms"></a>
 
-#### 4.2 Service Terms
+#### 5.2 Service Terms
 
 Published service terms govern replacement, rotation, and support for drawn members:
 
@@ -253,9 +265,9 @@ Published service terms govern replacement, rotation, and support for drawn memb
 - rotation cadence; and
 - compensation and access supports.
 
-<a id="43-conflicts-and-briefing"></a>
+<a id="53-conflicts-and-briefing"></a>
 
-#### 4.3 Conflicts and Briefing
+#### 5.3 Conflicts and Briefing
 
 Published governance controls protect deliberation from conflicts and staff capture:
 
@@ -263,9 +275,9 @@ Published governance controls protect deliberation from conflicts and staff capt
 - briefing and evidence rules; and
 - facilitator or staff independence controls.
 
-<a id="44-lobbying-and-contest"></a>
+<a id="54-lobbying-and-contest"></a>
 
-#### 4.4 Lobbying and Contest
+#### 5.4 Lobbying and Contest
 
 Published contact bars and challenge routes protect drawn members and let anyone contest a flawed draw:
 
@@ -276,15 +288,15 @@ Published contact bars and challenge routes protect drawn members and let anyone
   - capture; or
   - procedural distortion.
 
-<a id="45-youth-seat-in-constitutional-deliberation"></a>
+<a id="55-youth-seat-in-constitutional-deliberation"></a>
 
-#### 4.5 Youth Seat in Constitutional Deliberation
+#### 5.5 Youth Seat in Constitutional Deliberation
 
 An assembly or panel drawn by lot to deliberate on a proposed amendment to this Constitution, or on a [Foundational Constitutional Choice](z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), keeps at least one [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because a constitutional change binds the young longest. The seat is filled by its own draw from the sentients eligible for it, under the same published rules as the rest of the draw.
 
-<a id="5-operational-safeguards"></a>
+<a id="6-operational-safeguards"></a>
 
-### 5. Operational Safeguards
+### 6. Operational Safeguards
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -299,29 +311,29 @@ An assembly or panel drawn by lot to deliberate on a proposed amendment to this 
 
 Every sortition mechanism keeps the safeguards in the subsections below. Implementation text, such as **[CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*), says how an institution carries them out, and may not change them.
 
-<a id="51-draw-and-screening"></a>
+<a id="61-draw-and-screening"></a>
 
-#### 5.1 Draw and Screening
+#### 6.1 Draw and Screening
 
 Verification and conflict checks guard the draw itself:
 
-- the three-round blind draw of [§8 Public Draws](#8-public-draws), for every draw that fills a seat;
+- the three-round blind draw of [§9 Public Draws](#9-public-draws), for every draw that fills a seat;
 - the oath of office for everyone who takes part in such a draw, before they take part;
 - randomization verification; and
 - conflict screening.
 
-<a id="52-separation-and-disclosure"></a>
+<a id="62-separation-and-disclosure"></a>
 
-#### 5.2 Separation and Disclosure
+#### 6.2 Separation and Disclosure
 
 Role separation and transparency guard ongoing operations:
 
 - staffing separation; and
 - disclosure.
 
-<a id="53-escalation-and-response"></a>
+<a id="63-escalation-and-response"></a>
 
-#### 5.3 Escalation and Response
+#### 6.3 Escalation and Response
 
 Protected reporting and response procedures address suspected capture:
 
@@ -329,14 +341,14 @@ Protected reporting and response procedures address suspected capture:
 - response to capture allegations; and
 - treatment of tampering as anti-constitutional misconduct under [Subcore 14-A §5.3 Tampering with a Public Draw](subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw).
 
-<a id="6-lot-drawn-from-an-elected-pool"></a>
+<a id="7-lot-drawn-from-an-elected-pool"></a>
 
-### 6. Lot Drawn from an Elected Pool
+### 7. Lot Drawn from an Elected Pool
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (19.000 §3.2).
-- Read with: [§8 Public Draws](#8-public-draws).
+- Read with: [§9 Public Draws](#9-public-draws).
 
 </details>
 
@@ -347,25 +359,25 @@ Protected reporting and response procedures address suspected capture:
 The pool and accountability rules below apply to every draw from an elected pool. The rules for tiered assemblies apply to every polity adopter. All these draws also follow:
 
 - [§3 Anti-Capture Uses](#3-anti-capture-uses);
-- [§4 Published Integrity Rules](#4-published-integrity-rules); and
-- [§5 Operational Safeguards](#5-operational-safeguards).
+- [§5 Published Integrity Rules](#5-published-integrity-rules); and
+- [§6 Operational Safeguards](#6-operational-safeguards).
 
 The elections that form the pool remain subject to [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) in full, including the selection-funding boundaries.
 
-<a id="61-pool-and-draw"></a>
+<a id="71-pool-and-draw"></a>
 
-#### 6.1 Pool and Draw
+#### 7.1 Pool and Draw
 
 Eligibility for the pool, area stratification, statistical sizing, and a three-round blind draw keep the draw fair and open to verification:
 
 - **The pool:** Only sentients elected to the smaller bodies are in the pool, drawn while they hold that seat or at the end of the term they were elected to. Candidates who stood and were not elected are not in the pool.
 - **A draw fair to every place:** The draw is stratified by area so that each area's share of the wider body's seats matches its share of the population that the wider body serves, within a published tolerance. The mechanism publishes any further strata it uses and its reasons.
 - **Size against chance:** Before each draw, the mechanism publishes the chance that a bloc holding less than half of the pool wins a majority of the wider body. It sets the wider body's size or strata so that this chance stays below a bound it publishes with its reasons.
-- **A draw anyone can check:** The Electoral Office runs the draw under [§8 Public Draws](#8-public-draws) as a three-round blind draw. The method and the numbered list of entrants are published before the draw, and the codes and recordings after it, so that anyone can confirm the result.
+- **A draw anyone can check:** The Electoral Office runs the draw under [§9 Public Draws](#9-public-draws) as a three-round blind draw. The method and the numbered list of entrants are published before the draw, and the codes and recordings after it, so that anyone can confirm the result.
 
-<a id="62-accountability-and-representation"></a>
+<a id="72-accountability-and-representation"></a>
 
-#### 6.2 Accountability and Representation
+#### 7.2 Accountability and Representation
 
 Recorded votes, end-of-term review, removal for cause, affected-group representation, and contact limits keep drawn members answerable:
 
@@ -374,11 +386,11 @@ Recorded votes, end-of-term review, removal for cause, affected-group representa
   - each member's conduct is reviewed at the end of the term, by a seat independent of the wider body, and the review is published; and
   - removal for cause is available under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Affected classes:** Where the draw leaves a materially affected class without the representation pathway that [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) requires for a high-impact decision, the mechanism adds one, by a further stratum, reserved seats, or another published route.
-- **Contact in a standing assembly:** Where the wider body sits as a standing assembly, the private-contact bar of [§4 Published Integrity Rules](#4-published-integrity-rules) applies to contact by an [**interested party**](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
+- **Contact in a standing assembly:** Where the wider body sits as a standing assembly, the private-contact bar of [§5 Published Integrity Rules](#5-published-integrity-rules) applies to contact by an [**interested party**](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party). A member of the authorizing community may contact a drawn member in their own capacity, and the contact is logged in the open briefing record. Every other floor of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) applies at its strictest.
 
-<a id="63-tiered-assemblies"></a>
+<a id="73-tiered-assemblies"></a>
 
-#### 6.3 Tiered Assemblies
+#### 7.3 Tiered Assemblies
 
 Every polity adopter has elected local assemblies. At adoption and whenever a new population count is published, the polity checks the count against the threshold for each higher tier.
 
@@ -391,19 +403,19 @@ An adopter may set and publish a different threshold for either tier. The region
 
 **Continuity.** Once established, a tier remains in place even if the population later falls below its threshold.
 
-The elections and draws follow [§6.1 Pool and Draw](#61-pool-and-draw) and [§6.2 Accountability and Representation](#62-accountability-and-representation).
+The elections and draws follow [§7.1 Pool and Draw](#71-pool-and-draw) and [§7.2 Accountability and Representation](#72-accountability-and-representation).
 
 | Tier | How members are chosen | Regular assembly term | Renewal |
 | --- | --- | --- | --- |
 | Local assembly | Elected by the local authorizing community | 2 years; half the seats elected each year | Re-election allowed |
-| Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime, subject to the short-service rule in [§6.3.1 Choosing Members](#631-choosing-members) |
-| National assembly | Drawn by lot from eligible local members, with priority for those who have served regionally | 5 years; a fifth of the seats drawn each year | One national term in a lifetime, subject to the short-service rule in [§6.3.1 Choosing Members](#631-choosing-members) |
+| Regional assembly | Drawn by lot from local members as their second local term begins | 3 years; a third of the seats drawn each year | One regional term in a lifetime, subject to the short-service rule in [§7.3.1 Choosing Members](#731-choosing-members) |
+| National assembly | Drawn by lot from eligible local members, with priority for those who have served regionally | 5 years; a fifth of the seats drawn each year | One national term in a lifetime, subject to the short-service rule in [§7.3.1 Choosing Members](#731-choosing-members) |
 
 The polity publishes any changes it makes within these rules and its reasons for each change.
 
-<a id="631-choosing-members"></a>
+<a id="731-choosing-members"></a>
 
-##### 6.3.1 Choosing Members
+##### 7.3.1 Choosing Members
 
 The first annual draw fills every seat in each new assembly at the regional or national tier. As part of that public draw, the Electoral Office assigns the members by lot to groups whose sizes differ by at most one seat within each assembly.
 
@@ -423,11 +435,11 @@ At each subsequent annual draw, the seats of the group whose terms expire are fi
 - **Shortfalls, local seats, and size:**
   - **Shortfall:** In each pool, draw first from members re-elected after a full local term. If too few are available, draw from other eligible sitting local members in the same strata. Time spent filling a local vacancy partway through a term does not count as a full local term. The full local term between regional and national service still applies.
   - **The local seat:** A drawn member leaves the local seat, so no one sits at two tiers at once. The seat passes to the next candidate in the election that filled it, found by recounting that election's ranked ballots without the drawn member.
-  - **Size:** Regional and national assemblies are large enough to meet the bound in [§6.1 Pool and Draw](#61-pool-and-draw). As a guide, 150 seats or more.
+  - **Size:** Regional and national assemblies are large enough to meet the bound in [§7.1 Pool and Draw](#71-pool-and-draw). As a guide, 150 seats or more.
 
-<a id="632-serving"></a>
+<a id="732-serving"></a>
 
-##### 6.3.2 Serving
+##### 7.3.2 Serving
 
 Members drawn for regional or national service have the following duties and protections.
 
@@ -435,18 +447,18 @@ Members drawn for regional or national service have the following duties and pro
 - **Vacancies:** A draw from the current eligible pool for that tier fills a vacant seat for the rest of its term.
 - **Orientation:** Newly drawn members receive paid orientation before they vote.
 
-<a id="633-briefing-and-accountability"></a>
+<a id="733-briefing-and-accountability"></a>
 
-##### 6.3.3 Briefing and Accountability
+##### 7.3.3 Briefing and Accountability
 
 Drawn members receive independent advice and answer publicly for their decisions.
 
 - **Briefing and staff:** An independent briefing service serves the assembly. Each matter is briefed by at least two sources that hold different positions. Staff are rotated and are not chosen by members.
-- **Answering for the term:** Recorded votes, the published end-of-term review, and removal for cause apply as [§6.2 Accountability and Representation](#62-accountability-and-representation) requires. After the term, the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to any paid role with an interested party.
+- **Answering for the term:** Recorded votes, the published end-of-term review, and removal for cause apply as [§7.2 Accountability and Representation](#72-accountability-and-representation) requires. After the term, the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to any paid role with an interested party.
 
-<a id="7-seats-in-independent-offices-and-forums"></a>
+<a id="8-seats-in-independent-offices-and-forums"></a>
 
-### 7. Seats in Independent Offices and Forums
+### 8. Seats in Independent Offices and Forums
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -463,8 +475,8 @@ Drawn members receive independent advice and answer publicly for their decisions
 
 The decision seats of every [Independent Office or Forum](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) are filled, and held, under the six subsections below.
 
-<a id="71-entering-the-pool"></a>
-#### 7.1 Entering the Pool
+<a id="81-entering-the-pool"></a>
+#### 8.1 Entering the Pool
 
 Every candidate enters the sortition pool through an open, published competency gate, an oath, and a conflict screen:
 
@@ -484,16 +496,16 @@ Every candidate enters the sortition pool through an open, published competency 
     - **Interim Hold:** are under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to that seat, for as long as the hold lasts, under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
   The conflict screen is open to challenge.
 
-<a id="72-drawing-the-members"></a>
-#### 7.2 Drawing the Members
+<a id="82-drawing-the-members"></a>
+#### 8.2 Drawing the Members
 
 The members are drawn from the certified pool by the public draw:
 
-- **One kind of draw:** the office or forum certifies its pool, and the seats are filled from it by the three-round blind draw of [§8 Public Draws](#8-public-draws); and
+- **One kind of draw:** the office or forum certifies its pool, and the seats are filled from it by the three-round blind draw of [§9 Public Draws](#9-public-draws); and
 - **Balance:** the draw may be stratified so that the office or forum reflects the fields or places it serves, but only by criteria published before the pool opens.
 
-<a id="73-when-candidates-are-scarce"></a>
-#### 7.3 When Candidates Are Scarce
+<a id="83-when-candidates-are-scarce"></a>
+#### 8.3 When Candidates Are Scarce
 
 *In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent office or forum pays for the move there and back.*
 
@@ -512,8 +524,8 @@ A pool is thin where fewer candidates pass than a published minimum (by default,
   - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution); and
 - **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool still too small after candidates from farther away have joined it, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
 
-<a id="74-once-drawn"></a>
-#### 7.4 Once Drawn
+<a id="84-once-drawn"></a>
+#### 8.4 Once Drawn
 
 Once drawn, members serve without external veto:
 
@@ -521,8 +533,8 @@ Once drawn, members serve without external veto:
 - **No veto:** neither the governing authority nor any institution or party the office or forum serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
 - **Leadership:** where the office or forum has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
 
-<a id="75-terms-and-limits"></a>
-#### 7.5 Terms and Limits
+<a id="85-terms-and-limits"></a>
+#### 8.5 Terms and Limits
 
 *In plain terms: every member of an independent office or forum serves one office or forum term of ten years there, and does not return to it. The seats turn over a fifth at a time. After the between-seats break of five years, a former member may be drawn for a different independent office or forum.*
 
@@ -539,8 +551,8 @@ One standard covers the decision seats of every Independent Office or Forum, how
 - **Head or chair:** a head or chair serves in that role for one **leadership term**, which is five years, and the members may choose them once more. The role ends with their own seat, whichever comes first.
 - **Staff:** these limits cover decision seats only. They set no limit on how long staff may serve.
 
-<a id="76-moving-to-the-backup-office"></a>
-#### 7.6 Moving to the Backup Office
+<a id="86-moving-to-the-backup-office"></a>
+#### 8.6 Moving to the Backup Office
 
 *In plain terms: when their term ends, members may go straight to the Public Backup Office, so that what they know is passed on and their careers continue.*
 
@@ -555,9 +567,9 @@ A member or staff member who leaves an Independent Office or Forum may move to t
   - **A favor returned:** a former member who took part in a decision about the Public Backup Office itself first waits out the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), or is cleared by an independent seat in a published decision; and
   - **A way around removal:** a sentient removed for cause, or under a standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway, may not use this route.
 
-<a id="8-public-draws"></a>
+<a id="9-public-draws"></a>
 
-### 8. Public Draws
+### 9. Public Draws
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
@@ -572,21 +584,21 @@ A member or staff member who leaves an Independent Office or Forum may move to t
 
 The Electoral Office runs every public draw that fills a seat, as the nine subsections below set out.
 
-<a id="81-which-draws"></a>
-#### 8.1 Which Draws
+<a id="91-which-draws"></a>
+#### 9.1 Which Draws
 
 *In plain terms: every seat filled by lot is filled this way, from the smallest office to a national assembly.*
 
-The three-round blind draw fills every seat that this Constitution fills by lot, under the published rules of [§4 Published Integrity Rules](#4-published-integrity-rules):
+The three-round blind draw fills every seat that this Constitution fills by lot, under the published rules of [§5 Published Integrity Rules](#5-published-integrity-rules):
 
-- **Assemblies:** the seats of upper assemblies drawn from the elected members of smaller ones, under [§6 Lot Drawn from an Elected Pool](#6-lot-drawn-from-an-elected-pool);
-- **Independent Offices and Forums:** the decision seats of every Independent Office or Forum, under [§7 Seats in Independent Offices and Forums](#7-seats-in-independent-offices-and-forums); and
+- **Assemblies:** the seats of upper assemblies drawn from the elected members of smaller ones, under [§7 Lot Drawn from an Elected Pool](#7-lot-drawn-from-an-elected-pool);
+- **Independent Offices and Forums:** the decision seats of every Independent Office or Forum, under [§8 Seats in Independent Offices and Forums](#8-seats-in-independent-offices-and-forums); and
 - **Other seats:** any other seat filled by lot, even where a designating text names another institution to run the draw.
 
 A draw that does not fill a seat, such as one that picks a sample for audit or assigns one matter, follows the rules of the text that calls for it.
 
-<a id="82-how-each-draw-works"></a>
-#### 8.2 How Each Draw Works
+<a id="92-how-each-draw-works"></a>
+#### 9.2 How Each Draw Works
 
 *In plain terms: in each draw, one side hands out codes, the other side draws codes, and neither knows what the other did.*
 
@@ -595,12 +607,12 @@ Each draw has two sides that work at the same time and apart. One side gives eac
 - **Entry numbers, not names:** the institution that certifies a pool gives each entrant a private entry number and publishes the list of numbers, without names, before the draw. No one who takes part in the draw is told whose number is whose; and
 - **Seat not named:** no drawer or observer is told which seat is being filled until both results are opened. Their stakes are screened from what they disclosed when they joined the pool, so the screening does not name the seat.
 
-<a id="83-the-three-draws"></a>
-#### 8.3 The Three Draws
+<a id="93-the-three-draws"></a>
+#### 9.3 The Three Draws
 
 *In plain terms: the first draw picks the place, the second picks the sentients who will fill the seat's draw, and the third fills the seat. Each draw also picks, from one shared pool, everyone who will draw and watch in the next one.*
 
-Every seat is filled by three draws, one after the other. Each uses the method of [§8.2 How Each Draw Works](#82-how-each-draw-works), and each has its own crew, picked by the draw before it:
+Every seat is filled by three draws, one after the other. Each uses the method of [§9.2 How Each Draw Works](#92-how-each-draw-works), and each has its own crew, picked by the draw before it:
 
 - **One pool:**
   - **Who is in it:** drawers and observers come from one pool of sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
@@ -615,25 +627,25 @@ Every seat is filled by three draws, one after the other. Each uses the method o
   - **The very first sitting:** a one-time draw by the same method, run by the Public Audit Office, picks the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where that office is not yet seated, a second independent auditor takes its part; and
   - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must set out or start.
 
-<a id="831-the-location-draw"></a>
-##### 8.3.1 The Location Draw
+<a id="931-the-location-draw"></a>
+##### 9.3.1 The Location Draw
 
 The **location draw** picks the drawing facility where the other two draws are held, so that no one can prepare a place in advance:
 
-- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
+- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§9.6 Certifying the Facility](#96-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
 - **Holding the draw:**
   - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
   - **Where:** this draw is held at the facility used for the sitting before;
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
 - **Announced late:** both sealed results stay with the Public Archives Office, unopened, until the next crew must set out. Only then are they opened and the facility announced.
 
-<a id="832-the-randomizer-draw"></a>
-##### 8.3.2 The Randomizer Draw
+<a id="932-the-randomizer-draw"></a>
+##### 9.3.2 The Randomizer Draw
 
 The **randomizer draw** picks the crew for the selection draw, just before that draw starts, so that no one knows in advance who will help to fill the seat. The coding group gives each member of the pool a code, and the picking group draws the codes of the new crew.
 
-<a id="833-the-selection-draw"></a>
-##### 8.3.3 The Selection Draw
+<a id="933-the-selection-draw"></a>
+##### 9.3.3 The Selection Draw
 
 The **selection draw** fills the seat:
 
@@ -642,8 +654,8 @@ The **selection draw** fills the seat:
 - **Strata:** where the draw is stratified, each stratum has its own set of codes; and
 - **Last of the sitting:** where a sitting has more than one selection draw, only the last one picks the crew for the next sitting.
 
-<a id="84-keeping-the-two-groups-apart"></a>
-#### 8.4 Keeping the Two Groups Apart
+<a id="94-keeping-the-two-groups-apart"></a>
+#### 9.4 Keeping the Two Groups Apart
 
 *In plain terms: the two sides cannot talk to each other or to anyone outside until both results are sealed, and no one ever picks a code by choice.*
 
@@ -651,44 +663,44 @@ These rules hold in all three draws:
 
 - **Chance, not choice:**
   - **Physical method:** codes are given and drawn by a published physical method, tested before use, such as well-mixed tokens drawn from a container;
-  - **Tamper-resistant tools:** the tokens, containers, and every other tool used to draw are built so that tampering is hard to do and leaves a visible mark. The on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility) certifies them before and after the draw. It confirms that the tokens match in size, weight, and feel, and that no container or tool favors any of them;
+  - **Tamper-resistant tools:** the tokens, containers, and every other tool used to draw are built so that tampering is hard to do and leaves a visible mark. The on-site team of [§9.6 Certifying the Facility](#96-certifying-the-facility) certifies them before and after the draw. It confirms that the tokens match in size, weight, and feel, and that no container or tool favors any of them;
   - **Set picked by lot:** several sets of tools are sealed after they are certified, and the set each side uses is picked by lot just before the draw; and
   - **No picking:** no one chooses, looks for, or puts back a code; and
 - **Secrecy until both results are sealed:**
   - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
   - **Fixed times:** both sides start at the same published time and hand over their sealed results at the same published time. Neither is told when the other has finished;
-  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for a facility or a new crew, at the time set in [§8.3 The Three Draws](#83-the-three-draws)); and
-  - **Watched, with a delay:** the crew's observers under [§8.3 The Three Draws](#83-the-three-draws) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
+  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for a facility or a new crew, at the time set in [§9.3 The Three Draws](#93-the-three-draws)); and
+  - **Watched, with a delay:** the crew's observers under [§9.3 The Three Draws](#93-the-three-draws) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
 
-<a id="85-the-drawing-rooms"></a>
-#### 8.5 The Drawing Rooms
+<a id="95-the-drawing-rooms"></a>
+#### 9.5 The Drawing Rooms
 
 *In plain terms: no signal can get in or out of the rooms, they are searched for hidden devices, and phones and other devices are handed in at the door.*
 
 Each side draws in its own room, which shares no wall, window, or air duct with the other, and these rules hold in all three draws:
 
 - **Shielded rooms:** each room is built as a Faraday cage, which blocks radio and other wireless signals. The shielding is tested just before the draw, and no cable or other link carries a signal out of the room or into it;
-- **Searched and sealed:** the on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility) searches each room for hidden devices, then seals it until the draw starts;
+- **Searched and sealed:** the on-site team of [§9.6 Certifying the Facility](#96-certifying-the-facility) searches each room for hidden devices, then seals it until the draw starts;
 - **No electronic devices:** everyone who enters, observers included, hands in every electronic device at the door and gets it back once both results are sealed. Only the draw's own recording equipment stays in the room; and
 - **Bodies and needed devices:** a medical or assistive device stays with the sentient who needs it, and a sentient who runs on electronic hardware may serve. In both cases, any link to the outside is switched off or blocked, and its absence is verified, without inspecting anyone's thoughts or private data.
 
-<a id="86-certifying-the-facility"></a>
-#### 8.6 Certifying the Facility
+<a id="96-certifying-the-facility"></a>
+#### 9.6 Certifying the Facility
 
 *In plain terms: every location has its own auditors and technical staff. They certify that the building and the drawing tools are secure, and that the recorders can be trusted, before a draw begins and again after it ends, and without both certificates the draw does not count.*
 
 Every drawing facility has an on-site team that certifies its rooms, tools, and recording equipment, as the three subsections below set out.
 
-<a id="861-the-on-site-team"></a>
-##### 8.6.1 The On-Site Team
+<a id="961-the-on-site-team"></a>
+##### 9.6.1 The On-Site Team
 
 The team has auditors and technical staff:
 
 - **Two roles, two signatures:** technical staff of the facility test and search it. Auditors sent by the Public Audit Office watch each step and repeat some of the tests themselves. Each role signs separately, and neither may sign for the other. Where the Public Audit Office takes part in the draw, or the seat is its own, the auditors come from an independent auditor outside it; and
 - **Kept apart from the draw:** no one on the team may serve on a side, have a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, or be in a drawing room during a draw. Auditors are moved between facilities by lot, so that none stays long enough to grow close to the local staff.
 
-<a id="862-recording-equipment"></a>
-##### 8.6.2 Recording Equipment
+<a id="962-recording-equipment"></a>
+##### 9.6.2 Recording Equipment
 
 Recordings let anyone check a draw afterward, so the equipment is secured as closely as the drawing tools:
 
@@ -697,8 +709,8 @@ Recordings let anyone check a draw afterward, so the equipment is secured as clo
 - **Locked away:** between draws, recorders are kept sealed at the facility, with a log of everyone who handles them; and
 - **Recordings sealed at once:** the recordings are sealed with the results. One from each room goes to the Public Archives Office, one goes to the Public Audit Office, and one stays sealed at the facility. All three are kept until they are released and compared.
 
-<a id="863-certificates-before-and-after"></a>
-##### 8.6.3 Certificates Before and After
+<a id="963-certificates-before-and-after"></a>
+##### 9.6.3 Certificates Before and After
 
 The team certifies the facility both before and after each draw:
 
@@ -709,8 +721,8 @@ The team certifies the facility both before and after each draw:
   - **Certified once more:** before anyone else enters or anything is moved, the team certifies that the seals held, the shielding still works, no hidden device is present, and the drawing tools and recording equipment are the ones certified before and show no sign of tampering; and
   - **Results wait:** the results of the selection draw are opened only once this certificate is signed or refused, so that no one can refuse it because of who won.
 
-<a id="87-who-takes-part-and-when-a-draw-fails"></a>
-#### 8.7 Who Takes Part, and When a Draw Fails
+<a id="97-who-takes-part-and-when-a-draw-fails"></a>
+#### 9.7 Who Takes Part, and When a Draw Fails
 
 *In plain terms: no institution helps to fill its own seats, the most sensitive seats get their own drawing crews, drawers and observers cannot be rewarded afterward, and a draw that goes wrong is held again from the start.*
 
@@ -718,10 +730,10 @@ These rules cover the institutions and groups that take part, and a draw that go
 
 - **Who takes part:**
   - **Oath first:** everyone who takes part in a draw first swears or affirms the oath of office under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*). No one who has not sworn may take part, and a sentient who declines is left out with no other penalty:
-    - **Who swears:** the drawers, the observers, the on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility), and the staff of the Electoral Office, the Public Archives Office, or any institution that takes their part;
+    - **Who swears:** the drawers, the observers, the on-site team of [§9.6 Certifying the Facility](#96-certifying-the-facility), and the staff of the Electoral Office, the Public Archives Office, or any institution that takes their part;
     - **When:** drawers and observers swear when they join the pool, and everyone else before their first work on a draw;
     - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
-    - **Candidates:** they swear before they enter the pool, under [§7.1 Entering the Pool](#71-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
+    - **Candidates:** they swear before they enter the pool, under [§8.1 Entering the Pool](#81-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
   - **No one runs its own draw:** where a seat to be filled is in the Electoral Office or the Public Archives Office, the Public Audit Office takes that office's part in the draw;
   - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
   - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw; and
@@ -733,8 +745,8 @@ These rules cover the institutions and groups that take part, and a draw that go
     - **A certificate is missing:** a facility certificate is missing or refused; or
     - **The draw cannot be trusted:** the two sets of codes do not match, someone who took part had not sworn the oath, or tampering is verified.
 
-<a id="88-tampering-with-a-draw"></a>
-#### 8.8 Tampering with a Draw
+<a id="98-tampering-with-a-draw"></a>
+#### 9.8 Tampering with a Draw
 
 *In plain terms: rigging a public draw is an attack on this Constitution itself. Those who do it are treated that way, and they lose their place in the positions that keep public power honest.*
 
@@ -747,8 +759,8 @@ Knowingly tampering with a public draw, or trying to, is anti-constitutional mis
 - **For the most severe cases:** [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) also decides whether a final anti-constitutional misconduct designation attaches, with its further consequences; and
 - **Honest mistakes:** a dropped token, a misread code, or another honest mistake may void the draw, but it is not tampering.
 
-<a id="89-what-is-published"></a>
-#### 8.9 What Is Published
+<a id="99-what-is-published"></a>
+#### 9.9 What Is Published
 
 *In plain terms: anyone can follow each step afterward, and every candidate can confirm that their own number was in the draw.*
 
