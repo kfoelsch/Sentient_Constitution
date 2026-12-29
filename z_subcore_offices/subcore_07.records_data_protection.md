@@ -38,7 +38,7 @@ Public Data Protection Office is the constitutional owner of **data-protection o
 
 - **The data rules:** [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) through [Subcore 4-E Creative Works and Commercial Grants](../subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t) set the binding data classifications and control duties, and this office audits compliance against them.
 - **Official statistics:** the [Public Information Office](subcore_07.records_information.md#public-information-office) produces official statistics and keeps its own one-way statistical wall. This office audits cross-sector data handling and never accesses individual census or statistical records.
-- **Market lock-in:** the [Public Market Integrity Office](subcore_07.markets_market_integrity.md#public-market-integrity-office) investigates anti-competitive lock-in and portability barriers; this office focuses on lawful data typing, consent, retention, deletion, and unauthorized disclosure.
+- **Market lock-in:** the [Public Market Integrity Office](subcore_07.markets_market_integrity.md#public-market-integrity-office) investigates anti-competitive lock-in and portability barriers. This office focuses on lawful data typing, consent, retention, deletion, and unauthorized disclosure.
 - **Binding orders:** Sentient Forums, Technical Forum Domains, and Integrity Forums adjudicate violations and order deletion, cessation, or restitution.
 
 **Subcore scope:** The office:
@@ -54,8 +54,8 @@ Public Data Protection Office is the constitutional owner of **data-protection o
 
 **Out of scope:** The office audits data-protection compliance and refers violations to forums. It does not:
 
-- **Access Type N data:** ever read, copy, demand, or store **Type N** (*Non-Accessible*) data protected by [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*); it inspects only technical architecture and access controls to verify that no one can collect or extract it;
-- **Build a central personal-data warehouse:** copy or stockpile sentients' personal data for convenience; audits inspect controls, logs, and minimal samples on site or in verifiable privacy-preserving form;
+- **Access Type N data:** ever read, copy, demand, or store **Type N** (*Non-Accessible*) data protected by [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*). It inspects only technical architecture and access controls to verify that no one can collect or extract it;
+- **Build a central personal-data warehouse:** copy or stockpile sentients' personal data for convenience. Audits inspect controls, logs, and minimal samples on site or in verifiable privacy-preserving form;
 - **Impose unilateral fines or censorship:** fine an operator or suppress lawful public speech or journalism protected by [Article XI-E](../core_04.020_rights_part_c.md#article-xi-e-press-and-journalistic-activity) (*Press and Journalistic Activity*); or
 - **Replace warrants:** authorize surveillance or searches, which require a forum warrant under [Article VII-G](../core_04.010_rights_part_b.md#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*).
 
@@ -86,7 +86,7 @@ Public Data Protection Office is the constitutional owner of **data-protection o
 Personal, experiential, and derived data are invisible once copied. Placing data-protection oversight in an Independent Office addresses three structural gaps:
 
 - **Invisible extraction:** ordinary sentients rarely know when their data has been quietly aggregated, sold to brokers, scraped for training, or shared across public agencies without lawful authority.
-- **Public-sector self-policing:** governing authorities and enforcement agencies face constant temptation to widen data-sharing pipelines; only an institution outside their Material Control Line can check those pipelines honestly.
+- **Public-sector self-policing:** governing authorities and enforcement agencies face constant temptation to widen data-sharing pipelines. Only an institution outside their Material Control Line can check those pipelines honestly.
 - **Absolute Type N enforcement:** protecting self-ownership of mind requires independent technical verification that systems cannot harvest internal-state data, without ever collecting that data itself.
 
 **Grounded in:**
@@ -150,7 +150,7 @@ The Public Data Protection Office is an Independent Office and meets [Chapter Se
 The office audits both public institutions and private operators through two routes:
 
 - **Risk-weighted and random-draw audits:** using a published yearly program, the office audits high-risk data controllers and a random draw of other controllers for compliance with [Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification) and [Subcore 4-A §4 Access-posture bands](../subcore_04.010_data_types.md#4-access-posture-bands).
-- **Sentient complaints:** any sentient whose access, correction, portability, consent-withdrawal, or deletion request is refused or stalled may file a complaint; the office investigates within a published response window set in adopted implementation text and refers unresolved violations to a forum.
+- **Sentient complaints:** any sentient whose access, correction, portability, consent-withdrawal, or deletion request is refused or stalled may file a complaint. The office investigates within a published response window set in adopted implementation text and refers unresolved violations to a forum.
 
 <a id="42-public-institution-sharing-and-anti-aggregation"></a>
 #### 4.2 Public-Institution Sharing and Anti-Aggregation
@@ -199,7 +199,9 @@ The office runs the single public intake for data-security incidents involving p
 
 The office enforces three high-priority protective boundaries:
 
-- **Type N architecture verification:** for neural interfaces, cognitive-monitoring tools, or artificial-sentient architectures that touch internal states, the office verifies technical non-collection and non-extraction controls without ever accessing **Type N** data, and petitions a Technical Forum Domain for immediate halt orders where non-access boundaries are violated.
+- **Type N architecture verification:** for neural interfaces, cognitive-monitoring tools, or artificial-sentient architectures that touch internal states, the office verifies technical non-collection and non-extraction controls without ever accessing **Type N** data.
+
+  It petitions a Technical Forum Domain for immediate halt orders where non-access boundaries are violated.
 - **Data-broker transparency:** any entity that buys, sells, or aggregates personal or behavioral data of sentients with whom it has no direct relationship registers in a public Data-Broker Registry kept by the office, with one-step universal opt-out and deletion verification.
 - **Likeness and training-data compliance:** the office investigates non-consensual capture or commercial use of a sentient's likeness, experiential data, or creative works under [Article IX-A](../core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) and [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), and refers verified violations to forums.
 
@@ -227,7 +229,7 @@ These offices shape technical privacy standards, digital portability, and statis
 
 - **Public Standards Office:** [Public Standards Office](subcore_07.technical_standards.md#public-standards-office) publishes open encryption, anonymization, and data-portability standards informed by this office's incident trends.
 - **Public Market Integrity Office:** [Public Market Integrity Office](subcore_07.markets_market_integrity.md#public-market-integrity-office) coordinates where manipulative consent interfaces or data-portability barriers overlap with market lock-in.
-- **Public Information Office:** [Public Information Office](subcore_07.records_information.md#public-information-office) maintains its own one-way statistical wall; this office may audit its technical de-identification methods without ever viewing individual statistical inputs.
+- **Public Information Office:** [Public Information Office](subcore_07.records_information.md#public-information-office) maintains its own one-way statistical wall. This office may audit its technical de-identification methods without ever viewing individual statistical inputs.
 
 <a id="72-risk-oversight-and-root-cause-offices"></a>
 #### 7.2 Risk, Oversight, and Root-Cause Offices
@@ -235,7 +237,9 @@ These offices shape technical privacy standards, digital portability, and statis
 These offices watch systemic vulnerabilities, review covert powers, or analyze major leaks:
 
 - **Public Risk Office and Public Root-Cause Evaluation Office:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office) receives aggregate data-vulnerability trends, and [Public Root-Cause Evaluation Office](subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office) leads independent post-mortems of major data-security incidents.
-- **Exceptional Powers Review Office and Internal Intelligence Office:** [Exceptional Powers Review Office](subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office) coordinates where covert collection or enforcement data-handling overlaps with data-protection floors, and this office audits how the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) handles data about sentients. That office shares public protective-security advisories without receiving any personal data from this office.
+- **Exceptional Powers Review Office and Internal Intelligence Office:** [Exceptional Powers Review Office](subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office) coordinates where covert collection or enforcement data-handling overlaps with data-protection floors, and this office audits how the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) handles data about sentients.
+
+  That office shares public protective-security advisories without receiving any personal data from this office.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge

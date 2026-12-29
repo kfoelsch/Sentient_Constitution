@@ -19,20 +19,23 @@
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*) topic router;
   - [Chapter Twenty-Three](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000) incorporation discipline and
   - [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) canonical definitions.
-- Downstream: this file's **audit process home** (what / why / how / when / sibling modes); machine-facing OP annexes in [cjs_03.110_oversight_operations.md](cjs_03.110_oversight_operations.md) (**CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) auditability terms, **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*), **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*)).
+- Downstream: this file's **audit process home** (what / why / how / when / sibling modes) and machine-facing OP annexes in [cjs_03.110_oversight_operations.md](cjs_03.110_oversight_operations.md):
+  - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) auditability terms;
+  - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) and **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
 - Read with:
   - **Constitution:**
     - **Article VII-B** (*Self-Ownership of Mind*)
-    - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor; this file owns cross-implementation *how* / *when*
+    - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor. This file owns cross-implementation *how* / *when*.
     - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
     - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
   - **Joint Structure:**
-    - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
+    - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) and **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*);
+    - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) and **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
     - **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)** (*transparency levels and audit-access terms* — annex for access levels and audit-output disclosure)
     - **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) (*independent verification and claim-integrity terms* — annex for claim checking)
     - **CJS-3.120 §10 — Participation: disclosure sufficiency and observability terms**
 - Constitutional basis:
-  - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - Constitutional frame: **Oversight** leg, **Flourishing** aim (primary). Scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - Chapter Two (*Values and Principles*) basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
@@ -125,11 +128,14 @@ A working audit process follows this chain:
     - **public baseline** where [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) or other public duties apply (**Type O** under **Subcore 4-A** (*Data Types*))
     - **qualified / structured audit access** to non-public source (**Type G** or other non-public typing) when raw public release is inappropriate
     - **forensic depth** when harm, dispute, or credible risk requires full reconstruction
-    - Access-level mechanics live in **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**; typing lives in **Subcore 4-A** (*Data Types*).
+    - Access-level mechanics live in **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**. Typing lives in **Subcore 4-A** (*Data Types*).
   - **Step 3 — Run an independent check:** Someone who is not captured by the operator or the claim under review must be able to test the evidence (**CJS-3.110 §5** (*independent verification and claim-integrity terms*); **Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*) / **XVIII-C**).
 - *Open outputs and contestability (steps 4–5):*
-  - **Step 4 — Publish usable outputs:** Findings, reports, eligibility rules for deeper access, and related artifacts must exist and remain reachable. Disclose them at the **most open feasible** level: **Type O** (including strongest feasible public substitute) where feasible; otherwise qualified **Type G** or other non-public source; forensic or more-restricted levels only as justified — see **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**.
-  - **Step 5 — Leave challenge and correction open:** Audit supports contest under **Article XVII-A** (*Reliability and Trustworthiness Baseline*); it does not replace it. Material findings must be correctable and reviewable.
+  - **Step 4 — Publish usable outputs:** Findings, reports, eligibility rules for deeper access, and related artifacts must exist and remain reachable. Disclose them at the **most open feasible** level (see **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**):
+    - **Type O** (including strongest feasible public substitute) where feasible;
+    - otherwise qualified **Type G** or other non-public source; and
+    - forensic or more-restricted levels only as justified.
+  - **Step 5 — Leave challenge and correction open:** Audit supports contest under **Article XVII-A** (*Reliability and Trustworthiness Baseline*). It does not replace it. Material findings must be correctable and reviewable.
 
 Privacy and internal-state protections (**Article VII-B** (*Self-Ownership of Mind*)) limit what may be exposed. They do **not** excuse hiding what was done, why it mattered, who or what was responsible, or what external effects followed.
 
@@ -145,7 +151,7 @@ Audit when any of the following applies (often more than one):
   - **Class, impact, or dependency requires it** — including **Class A**, **Class B**, and **Class C** systems, and institution or forum functions that materially affect sentients
   - **Material change** — capability, scope, behavior, dependency, risk, incentive structure, or governance changes enough that prior checks no longer describe reality
 - **Schedule and incidents:**
-  - **Scheduled audit** — for a system or Institution, at the audit midpoint of its class's certification interval ([Chapter Sixteen §5 Review cadence](../core_16.000_forum_families_escalation_timeliness_support.md#review-cadence)); for any other subject, on a schedule scaled to its impact
+  - **Scheduled audit** — for a system or Institution, at the audit midpoint of its class's certification interval ([Chapter Sixteen §5 Review cadence](../core_16.000_forum_families_escalation_timeliness_support.md#review-cadence)). For any other subject, on a schedule scaled to its impact.
   - **Incident, dispute, or credible risk** — including escalation to forensic depth when reconstruction is needed
 - **Monitoring and certification:**
   - **Continuous or automated monitoring** — where impact or criticality (including system class where assigned) requires ongoing detection (including systems-layer monitoring profiles such as CS-4.345 (*System lifecycle*) ACA), without treating monitoring alone as a complete audit

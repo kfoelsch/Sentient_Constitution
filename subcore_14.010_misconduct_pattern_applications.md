@@ -146,7 +146,7 @@ Process safeguards and lock ownership remain unchanged across all pattern applic
 
 - **Preserve safeguards and boundary:** Preserve **Chapter Fourteen section 7** safeguards and the **Chapter Fourteen section 3.2** boundary with Chapters Twenty (*Non-Regression*) through Twenty-Two (*Expansion, Supremacy, and External Legal Orders*).
 - **Consequences stay in Chapter Twelve (*Violation Consequences*):** The one pattern-specific lock hook is the **Forum-Service Standing Lock** for required-recusal failure under [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure and Biased Panel Participation*).
-- **No new criterion:** No subsection below adds an additional ACMD criterion beyond the **Chapter Fourteen section 5** set; each routes evaluation of its named pattern into that set.
+- **No new criterion:** No subsection below adds an additional ACMD criterion beyond the **Chapter Fourteen section 5** set. Each routes evaluation of its named pattern into that set.
 
 <a id="33-pattern-groups"></a>
 
@@ -251,7 +251,9 @@ Structure of this subsection:
 **Post-employment mobility-restriction conduct** means either of the following:
 
 - **Non-compete** or **no-poach** terms in employment, **operator**, **steward**, platform, or comparable arrangements — prohibited categorically in any form, scope, or duration, with **no operative effect** to restrict labor mobility.
-- **Excessive** **non-solicitation** or **functionally equivalent** post-association terms that purport to **foreclose** **contestable** **labor** **mobility** or to **chill** **standing**, **audit**, **contestability**, or **Article XXIX-A** (*Justice Objective and Scope*) review in ways that **degrade** **Chapter Four** (*Foundational Rights*) protections **without** **Necessity** and **Proportionality** under **Chapter Two** (*Values and Principles*) and **Chapter Three** (*Foundational Definitions*).
+- **Excessive** **non-solicitation** or **functionally equivalent** post-association terms that purport to **foreclose** **contestable** **labor** **mobility** or to **chill** **standing**, **audit**, **contestability**, or **Article XXIX-A** (*Justice Objective and Scope*) review:
+
+  Prohibited where they **degrade** **Chapter Four** (*Foundational Rights*) protections **without** **Necessity** and **Proportionality** under **Chapter Two** (*Values and Principles*) and **Chapter Three** (*Foundational Definitions*).
 
 **Retention** or **competitive** convenience **alone** is not a sufficient justification.
 
@@ -559,7 +561,9 @@ The three subsections below apply the same sequence to conduct that pushes a dut
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*); [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*); [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Due-Process Safeguards, Remedy, and Prevention*).
-- Integrity and governance context: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing where final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation is the primary stake; [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) where governing authority, selection, or stewardship legitimacy is materially distorted.
+- Integrity and governance context:
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing where final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation is the primary stake; and
+  - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) where governing authority, selection, or stewardship legitimacy is materially distorted.
 - Read with:
   - **Accountability and audit:**
     - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability),
@@ -697,7 +701,10 @@ Evaluators assess these patterns as follows:
   - **Chapter Twelve (*Violation Consequences*):**
     - [Chapter Twelve §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability) (12.000 §4.4.4) (*Collective Accountability and Acquiescent Participation*);
     - [Chapter Twelve §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*Duty to Resist Unlawful or Unconstitutional Instructions*).
-- Integrity and governance context: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing where final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation is the primary stake; [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) where governing authority, stewardship, or role legitimacy is materially distorted; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor where unlawful or unconstitutional command conduct affects protected rights, challenge, review, or remedy.
+- Integrity and governance context:
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing where final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation is the primary stake;
+  - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) where governing authority, stewardship, or role legitimacy is materially distorted; and
+  - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor where unlawful or unconstitutional command conduct affects protected rights, challenge, review, or remedy.
 - Read with:
   - **Accountability:**
     - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability),
@@ -1257,7 +1264,9 @@ Evaluators assess these patterns as follows:
   - **Related patterns:**
     - [§6.1](#61-reward-protection-or-normalization-of-anti-constitutional-conduct) (*Reward, Protection, or Normalization of Anti-Constitutional Conduct*);
     - [§8](#8-obstruction-of-accountability-criteria-interaction) (*Obstruction of accountability — umbrella criteria interaction; this subsection is the enforcement-mode accountability-obstruction pathway*).
-- Forum and investigation interface: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing, anti-self-judging backup, transfer, and certification; **[CF-15.435](z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface)** (*Independent investigative service and prosecution interface*).
+- Forum and investigation interface:
+  - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing, anti-self-judging backup, transfer, and certification; and
+  - **[CF-15.435](z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface)** (*Independent investigative service and prosecution interface*).
 - Read with:
   - **Accountability and audit:**
     - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability),
@@ -1497,7 +1506,9 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
   - [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), the general floor;
   - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum recusal and enforcement routing*), which applies that floor;
   - **CF-15.410** (*panel formation, disclosure, recusal, and lawful bench constitution*).
-- Forum routing: [Chapter Fifteen §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) (*Integrity default lead*); [Chapter Fifteen §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*cross-forum anti-self-judging rule*).
+- Forum routing:
+  - [Chapter Fifteen §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) (*Integrity default lead*); and
+  - [Chapter Fifteen §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6) (*cross-forum anti-self-judging rule*).
 - Read with:
   - [Procedural Fairness](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness),
   - [Contestability](z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
@@ -1618,7 +1629,7 @@ The two subsections below apply the same sequence to control over what constitut
   - **Chapter Two (*Values and Principles*):**
     - [Chapter Two §9.1](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (*Productive Capacity*);
     - [Chapter Two §11.1](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1) (*Market Concentration Threshold Mechanism*);
-    - [Chapter Two §11.2](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) (2.010 §11.2) (*Pro-Competition and Anti-Domination*); **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (operative conduct patterns);
+    - [Chapter Two §11.2](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) (2.010 §11.2) (*Pro-Competition and Anti-Domination*) and **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (operative conduct patterns);
     - [Chapter Two §11.3](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) (2.010 §11.3) (*Consolidation Ceiling*);
   - **Chapter Fourteen (*Anti-Constitutional Misconduct Designation*):**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*).
@@ -1674,7 +1685,10 @@ Three limits apply to this finding:
     - **Stewardship:**
       - **[CS-19.305 — Critical system stewardship](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, **[CS-4.345](z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*System lifecycle*), and **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** infrastructure, dependency, reliability, and classification controls where materially relevant.
 - **Related patterns and routing:**
-  - Related patterns: [§7.1](#71-concentration-based-subversion-criteria-interaction) where infrastructure control produces capture or dependency abuse; [§5.2](#52-unlawful-or-unconstitutional-command-conduct) where the conduct is ordered, automated, or technically enforced; [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) where accountability for the infrastructure conduct is suppressed.
+  - Related patterns:
+    - [§7.1](#71-concentration-based-subversion-criteria-interaction) where infrastructure control produces capture or dependency abuse;
+    - [§5.2](#52-unlawful-or-unconstitutional-command-conduct) where the conduct is ordered, automated, or technically enforced; and
+    - [§6.2](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) where accountability for the infrastructure conduct is suppressed.
   - Topic routing (mandatory read-with): [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Question 3 gated-pathway lock routing for infrastructure denial or dependency cutoff — general locks only*).
 - **Reading:**
   - Read with:

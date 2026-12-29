@@ -36,7 +36,9 @@ Public Archives Office is the constitutional owner of **permanent public-record 
 
 **Role:** Where it sits:
 
-- **Active registries vs. permanent archives:** offices such as Disclosure (`Public Disclosure Office`), Consular and Treaty (`Public Consular and Treaty Office`), Creation and Invention (`Public Creation and Invention Office`), and Registry and Licensing (`Public Registry and Licensing Office`) run live operational registries. This office ingests immutable archival snapshots and permanent public records automatically so nothing disappears when an office reorganizes or a website shuts down.
+- **Active registries vs. permanent archives:** offices such as Disclosure (`Public Disclosure Office`), Consular and Treaty (`Public Consular and Treaty Office`), Creation and Invention (`Public Creation and Invention Office`), and Registry and Licensing (`Public Registry and Licensing Office`) run live operational registries.
+
+  This office ingests immutable archival snapshots and permanent public records automatically so nothing disappears when an office reorganizes or a website shuts down.
 - **Official statistics:** the [Public Information Office](subcore_07.records_information.md#public-information-office) produces live official statistics and runs the census. This office preserves published historical statistical releases and methods without ever holding raw personal census inputs.
 - **Privacy and non-access walls:** the [Public Data Protection Office](subcore_07.records_data_protection.md#public-data-protection-office) audits data-type boundaries. This office preserves **Type O** public records and scheduled declassifications while strictly excluding **Type N** data and respecting personal-data retention limits.
 - **Open technical formats:** the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office) writes open, vendor-neutral preservation and cryptographic-checksum standards that keep archives readable decades later.
@@ -54,9 +56,9 @@ Public Archives Office is the constitutional owner of **permanent public-record 
 
 **Out of scope:** The office preserves and serves permanent public archives. It does not:
 
-- **Rewrite or censor history:** alter, silently replace, or delete an archived official act; corrections and retractions are appended alongside the unchanged original;
+- **Rewrite or censor history:** alter, silently replace, or delete an archived official act. Corrections and retractions are appended alongside the unchanged original;
 - **Hold Type N or unlawful personal data:** collect **Type N** (*Non-Accessible*) data or retain personal data beyond lawful retention rules;
-- **Classify or withhold on its own:** invent secrecy classifications; withholding requires a published lawful basis from the originating body or forum; or
+- **Classify or withhold on its own:** invent secrecy classifications. Withholding requires a published lawful basis from the originating body or forum; or
 - **Adjudicate disputes:** decide whether an originating body unlawfully destroyed an official public act, which belongs to an Integrity Forum.
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -86,7 +88,7 @@ Public Archives Office is the constitutional owner of **permanent public-record 
 Institutional memory is easily lost to both political convenience and ordinary technical decay. Placing permanent archival custody in an Independent Office solves three structural failures:
 
 - **Political erasure:** governing authorities tempted to hide past policy failures, broken promises, or unlawful acts cannot instruct an Independent Office to purge or bury archived files.
-- **Link rot and proprietary lock-in:** agency websites change and commercial file formats become unreadable; open, multi-site, checksum-verified archiving keeps public records usable across generations.
+- **Link rot and proprietary lock-in:** agency websites change and commercial file formats become unreadable. Open, multi-site, checksum-verified archiving keeps public records usable across generations.
 - **Forgotten secrecy holds:** without an independent custodian tracking delayed transcripts and security exceptions, temporary withholdings quietly become permanent secrecy.
 
 **Grounded in:**
@@ -121,7 +123,7 @@ The Public Archives Office is an Independent Office and meets [Chapter Seven §3
 
 - **Competency gate:** the competency gate covers archival science, digital preservation, cryptographic integrity verification, open-format engineering, privacy-redaction review, and public-records law.
 - **Named parties:** commercial archival-storage vendors, proprietary document-format providers, and any public office seeking to alter, withhold, or withdraw an official public document.
-- **Append-only integrity:** no decision-maker or staff member may silently overwrite or delete a committed archival item; lawful redactions or forum-ordered personal-data removals leave a signed, public audit entry explaining the lawful basis.
+- **Append-only integrity:** no decision-maker or staff member may silently overwrite or delete a committed archival item. Lawful redactions or forum-ordered personal-data removals leave a signed, public audit entry explaining the lawful basis.
 - **Geographic and institutional replication:** the office maintains geographically separated, verifiable mirror copies — including with consenting cross-adopter public archives where appropriate — so no local disaster or capture attempt can erase the archive.
 
 <a id="4-mandatory-archival-ingestion-and-tamper-evident-custody"></a>
@@ -182,7 +184,9 @@ The archive is built for universal, enduring access:
 
 The office holds delayed official records in independent archival escrow:
 
-- **Automatic release:** verbatim transcripts held for the transcript delay of [Subcore 7-A §7.5 Open Decisions](../subcore_07.010_independent_body_requirements.md#75-open-decisions) and items withheld under the security exception are deposited at creation with their scheduled release date. When that date arrives, the office removes personal data under [Subcore 7-A §7.1 Information Handling and Privacy](../subcore_07.010_independent_body_requirements.md#71-information-handling-and-privacy) and publishes the item automatically unless a forum orders a bounded extension.
+- **Automatic release:** verbatim transcripts held for the transcript delay of [Subcore 7-A §7.5 Open Decisions](../subcore_07.010_independent_body_requirements.md#75-open-decisions) and items withheld under the security exception are deposited at creation with their scheduled release date.
+
+  When that date arrives, the office removes personal data under [Subcore 7-A §7.1 Information Handling and Privacy](../subcore_07.010_independent_body_requirements.md#71-information-handling-and-privacy) and publishes the item automatically unless a forum orders a bounded extension.
 - **No silent extensions:** every extension order and its expiry date are logged publicly.
 
 <a id="7-working-with-the-other-offices"></a>
