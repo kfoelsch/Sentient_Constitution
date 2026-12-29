@@ -41,7 +41,7 @@ Public Ecology Office is the constitutional owner of **public ecological baselin
 - **What stays elsewhere:**
   - enacting environmental laws, land-use rules, emissions limits, and harm taxes belongs to assemblies under [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide);
   - adjudicating ecological disputes, violations, and ordered remediation belongs to [Environment Forums](../core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums);
-  - [Public Stewardship Office — Looking Ahead for Those Not yet Here](subcore_07.planning_stewardship.md#public-stewardship-office): publishing century-scale outlooks, basic research grants, and innovation prizes belongs to the Public Stewardship Office; and
+  - [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office): publishing century-scale outlooks, basic research grants, and innovation prizes belongs to the Public Stewardship Office; and
   - [Public Risk Office](subcore_07.technical_risk.md#public-risk-office): monitoring total environmental stress, watching present cross-domain risks, and issuing warnings.
 
 **Subcore scope:** The office:
@@ -238,17 +238,17 @@ The office works with other institutions in the two groups below.
 These institutions share its measurements and its restoration work:
 
 - **The Public Risk Office:** sends its field measurements to [Public Risk Office §4.5 Environmental Stress](subcore_07.technical_risk.md#45-environmental-stress), which adds up the stress from all sources and warns when it is too much. Neither office directs the other.
-- **The Public Stewardship Office:** shares ecological baseline data with [Public Stewardship Office — Looking Ahead for Those Not yet Here](subcore_07.planning_stewardship.md#public-stewardship-office) and draws on its Long-Term Risk Register to prioritize restoration, while leaving century-scale outlooks, basic research grants, and innovation prizes with Public Stewardship Office.
-- **The Public Infrastructure Office:** coordinates regional slack releases and shared natural-infrastructure projects (such as floodplains and green stormwater systems) with [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
+- **The Public Stewardship Office:** shares ecological baseline data with the [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) and draws on its Long-Term Risk Register to prioritize restoration, while leaving century-scale outlooks, basic research grants, and innovation prizes with Public Stewardship Office.
+- **The Public Infrastructure Office:** coordinates regional slack releases and shared natural-infrastructure projects (such as floodplains and green stormwater systems) with the [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
 - **The Public Contracting Office:** material restoration contracts are competed, scored, and tracked through [Public Contracting Office](subcore_07.finance_contracting.md#public-contracting-office). Repeated and urgent work may use [Public Contracting Office §4.1 Standing Contracts](subcore_07.finance_contracting.md#41-standing-contracts).
 
 #### 8.2 Standards, Checks, and Funding
 
 These institutions set its measuring standards, check its results, and route its funds:
 
-- **The Public Standards Office:** draws on ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry maintained by [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
-- **The Public Research Evaluation Office and Public Audit Office:** [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office) reviews ecological-restoration outcome claims where contested, and [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies throttle triggers, harm-tax reserve inflows, and restoration survival audits.
-- **The Public Tax Office:** [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) routes the dedicated harm-tax reserve share and coordinates recession-pause borrowing headroom.
+- **The Public Standards Office:** draws on ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry maintained by the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
+- **The Public Research Evaluation Office and Public Audit Office:** the [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office) reviews ecological-restoration outcome claims where contested, and the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies throttle triggers, harm-tax reserve inflows, and restoration survival audits.
+- **The Public Tax Office:** the [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) routes the dedicated harm-tax reserve share and coordinates recession-pause borrowing headroom.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge

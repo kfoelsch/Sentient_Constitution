@@ -242,7 +242,7 @@ The outlook also tracks ecological limits and critical-system resilience:
 
 Finally, the outlook highlights obligations carried forward to future generations and major opportunities:
 
-- **Obligations to the future:** public debt, unfunded commitments, maintenance left undone, and depleting resources that later generations will carry, using the debt path of [Public Tax Office](subcore_07.finance_tax.md#public-tax-office); and
+- **Obligations to the future:** public debt, unfunded commitments, maintenance left undone, and depleting resources that later generations will carry, using the debt path of the [Public Tax Office](subcore_07.finance_tax.md#public-tax-office); and
 - **Opportunities:** developments that could markedly improve life, and what it would take to reach them.
 
 <a id="44-scenarios-and-confidence"></a>

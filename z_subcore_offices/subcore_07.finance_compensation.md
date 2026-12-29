@@ -39,7 +39,7 @@ Public Compensation Office is the constitutional owner of the **public pay sched
 - **What stays elsewhere:**
   - assembly members' pay is fixed by [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay), and this office does not change it;
   - forfeiture of rewards gained through misconduct is decided by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](../core_12.000_violation_consequences.md#442-misaligned-rewards); and
-  - the awards of the Stewardship Fund ([Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office)) and the registries of the Public Creation and Invention Office ([Public Creation and Invention Office](subcore_07.records_creation_and_invention.md#public-creation-and-invention-office)) stay with those offices.
+  - the awards of the Stewardship Fund ([Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office)) and the registries of the [Public Creation and Invention Office](subcore_07.records_creation_and_invention.md#public-creation-and-invention-office) stay with those offices.
 
 **Subcore scope:** The office:
 
@@ -232,10 +232,10 @@ Outcome rewards are deferred and held as follows:
 
 The office works with other institutions as follows:
 
-- **Outcome data:** the Public Information Office ([Public Information Office](subcore_07.records_information.md#public-information-office)) publishes the outcome data that rewards are scored against. Where no such data exists, the office says so.
-- **The Public Audit Office:** [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies the schedule's inputs, the scores, and the deferred reward accounts.
-- **Accuracy rewards:** the accuracy rewards of the Public Risk Office ([Public Risk Office](subcore_07.technical_risk.md#public-risk-office)) and the Public Stewardship Office ([Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office)) are scored and held under this Subcore.
-- **The reserve corps:** the published scale on which the Public Backup Office ([Public Backup Office](subcore_07.planning_backup.md#public-backup-office)) pays members who answer a call is part of the public pay schedule.
+- **Outcome data:** the [Public Information Office](subcore_07.records_information.md#public-information-office) publishes the outcome data that rewards are scored against. Where no such data exists, the office says so.
+- **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies the schedule's inputs, the scores, and the deferred reward accounts.
+- **Accuracy rewards:** the accuracy rewards of the [Public Risk Office](subcore_07.technical_risk.md#public-risk-office) and the [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) are scored and held under this Subcore.
+- **The reserve corps:** the published scale on which the [Public Backup Office](subcore_07.planning_backup.md#public-backup-office) pays members who answer a call is part of the public pay schedule.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge

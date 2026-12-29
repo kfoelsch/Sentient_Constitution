@@ -2179,18 +2179,6 @@
       "snippet": "ungrouped | 8.4 Insider Reporting of a Domain Crossing | - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what "
     },
     {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::26b0493e4d5a",
-      "snippet": "ungrouped | 4.3 Institutional Forums | - an institution is a necessary party;"
-    },
-    {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::debd886c6899",
-      "snippet": "ungrouped | 5. Default Sequence | - any finding a component forum is required to give;"
-    },
-    {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::e5a8017cbbab",
-      "snippet": "ungrouped | 5. Default Sequence | 1. **Lead coordination:** An **Integrity** forum leads each pass of official constitutional alignmen"
-    },
-    {
       "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::3d88c1e51c92",
       "snippet": "ungrouped | 4.4.2 When Denial or Revocation Is Required | 1. the readiness check finds the operator able and not willing, or neither willing nor able, after n"
     },
@@ -2221,18 +2209,6 @@
     {
       "key": "subcore_10.010_standing_record_event_types_fields_custody.md::19f4b788ff49",
       "snippet": "ungrouped | 4.3 Additional Fields for Violation Standing Records | - the Question 2 violation measurement, including:"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::1d5de0578d1a",
-      "snippet": "ungrouped | 7.10 Who May Hold a Standing-Record Seat | - the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)), named b"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::36f9c95b5312",
-      "snippet": "ungrouped | 4.7 Forum Boundary | 1. A dispute is filed and the forum keeps a **forum case record**, which is not a Standing Record. O"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::d7e7d3c5e890",
-      "snippet": "ungrouped | 7.10 Who May Hold a Standing-Record Seat | - **Outside the line:** It sits outside the [Material Control Line](z_subcore_definitions/governance"
     },
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::5891d6b354d7",
@@ -2315,30 +2291,6 @@
       "snippet": "ungrouped | CF-15.405 §3 Core Structural Rule | - **Sentient** forums."
     },
     {
-      "key": "z_corpus_forum/cf_15.430_forum_forensic_analytical_support.md::b888f364427c",
-      "snippet": "ungrouped | CF-15.430 §3 When Forensic or Analytical Support Is Required | - uncertainty that could change the outcome, remedy, or protected status of a sentien"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.430_forum_forensic_analytical_support.md::d7fcf3c76c1f",
-      "snippet": "ungrouped | CF-15.430 §4 What Support Personnel May Do | - identify and preserve relevant evidence;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.430_forum_forensic_analytical_support.md::eb6aa33bf57c",
-      "snippet": "ungrouped | CF-15.430 §6 Evidence Custody and Method Records | - chain-of-custody documentation;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::00b00e81bc7b",
-      "snippet": "ungrouped | CF-15.465 §8 Non-Compliant Record Patterns | - material forum action with no attributable Forum Case Record;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::5842067cb7f5",
-      "snippet": "ungrouped | CF-15.465 §3 Minimum Record Set | - filing intake and routing decision;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::d84c39f335cd",
-      "snippet": "ungrouped | CF-15.465 §4 Required Fields | - forum family, chamber or panel, and docket identity;"
-    },
-    {
       "key": "z_corpus_forum/cf_15.475_sentience_status_record.md::5aef5918332b",
       "snippet": "ungrouped | 3. Record Format and Boundaries | - the subject entity;"
     },
@@ -2383,32 +2335,8 @@
       "snippet": "ungrouped | CI-4.235: Collective Public Health, Epidemic Response, and Addiction-Informed Care | - **The basic idea** — public-health and collective-care restri"
     },
     {
-      "key": "z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::0d3afddd9ff4",
-      "snippet": "ungrouped | CI-4.240 §3: Institutional Interfaces and Local Duties | - **application-record custody** — the official file showing how **Article VII-E** (*Adult "
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::8bbef536476b",
-      "snippet": "ungrouped | CI-4.240 §1: Purpose, Role, and Scope | - civil fines and licensing denials;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::e2efe4f5e485",
-      "snippet": "ungrouped | CI-4.240 §1: Purpose, Role, and Scope | - **The basic idea** — implement **Article VII-E** (*Adult consensual commercial sexual services and"
-    },
-    {
       "key": "z_corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::5a2a6882e274",
       "snippet": "ungrouped | CI-4.245 §1: Purpose, Role, and Scope | - **The basic idea** — when dependency chokepoints can defeat exit, reporting, or remedy, institutio"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md::83bd2390835d",
-      "snippet": "ungrouped | CI-4.250 §4: Voluntary Association and Anti-Coercion Guardrails | - **voluntary-association programs owner** — who supervises institution-linked ass"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md::b94143436c40",
-      "snippet": "ungrouped | CI-4.250 §1: Purpose, Role, and Scope | - **The basic idea** — shared spaces, civic infrastructure, cultural gathering, peaceable assembly, "
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md::e3ad2ef25090",
-      "snippet": "ungrouped | CI-4.250 §5: Referral and Escalation Interfaces | - **local procedure map** — published routing under **CI-15.205** (*Procedure integrity, contestab"
     },
     {
       "key": "z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::9447ee4c7d1a",
@@ -2419,32 +2347,8 @@
       "snippet": "ungrouped | CI-4.255 §3: Institutional Interfaces and Local Duties | - **commons-governance records recognition** — who accepts legible records of stewardship r"
     },
     {
-      "key": "z_corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md::28d21936c306",
-      "snippet": "ungrouped | CI-4.260 §1: Purpose, Role, and Scope | - **The basic idea** — place-based stewardship decisions must identify affected communities, publish"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md::51d75237a3cf",
-      "snippet": "ungrouped | CI-4.260 §3: Institutional Interfaces and Local Duties | - [**CJS-3.120 §7**](../z_corpus_joint_structure/cjs_03.120_participation_operations.md#sta"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md::ac4d173ff12b",
-      "snippet": "ungrouped | CI-4.260 §3: Institutional Interfaces and Local Duties | - **consultation-record custody** — who receives, stores, tracks versions of, and publishes"
-    },
-    {
       "key": "z_corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md::de13709d4de3",
       "snippet": "ungrouped | CI-4.270 §1: Purpose, Role, and Scope | - **The basic idea** — material empirical or analytical claims must be publishable with enough metho"
-    },
-    {
-      "key": "z_corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::20340a135940",
-      "snippet": "ungrouped | CI-6.215 §1: Controls Declaration | - a published **notification urgency framework** with the default **NU-1** through **NU-4** bands of"
-    },
-    {
-      "key": "z_corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::4568c589e7d3",
-      "snippet": "ungrouped | CI-6.215 §3: Contest-Integrity Monitoring (Class A and Class B) | - covered decisions and contest-pathway records;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::751b2f77e774",
-      "snippet": "ungrouped | CI-6.215 §3: Contest-Integrity Monitoring (Class A and Class B) | - who the monitor is;"
     },
     {
       "key": "z_corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::e75b4c4c619e",
@@ -2473,18 +2377,6 @@
     {
       "key": "z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md::fdc3a3b8ff8e",
       "snippet": "ungrouped | CI-18.210 §5: High-Impact Remedy Domains | - child protection;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::0dc38e7c9de4",
-      "snippet": "ungrouped | CI-19.205 §8: Reference Design: Tiered Assemblies | - **Local elections:** Local members are elected by ranked voting in multi-member districts, so "
-    },
-    {
-      "key": "z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::3151c89b4de7",
-      "snippet": "ungrouped | CI-19.205: Appointment, Competency, Rotation, and Removal | - **CI-19.205 §1** — shared minimum for seat staffing, competency backup, and succession"
-    },
-    {
-      "key": "z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::925cf98eca6c",
-      "snippet": "ungrouped | CI-19.205 §5: Authorized Roles and Accountability Chains | - scope and limits,"
     },
     {
       "key": "z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::ee1974a13761",
@@ -2517,18 +2409,6 @@
     {
       "key": "z_corpus_systems/cs_04.340_system_requirements.md::3ba9570fbf3b",
       "snippet": "ungrouped | CS-4.340: System Requirements | - lifecycle engineering in **[CS-4.345](cs_04.345_design_testing_verification_deployment.md#cs-4345-"
-    },
-    {
-      "key": "z_corpus_systems/cs_04.345_design_testing_verification_deployment.md::4a0074c3cae0",
-      "snippet": "ungrouped | CS-4.345 §6 Experimental Substrate Features and Systems | - **Risk profile:** proximity to foundational infrastructure requires stricter containment"
-    },
-    {
-      "key": "z_corpus_systems/cs_04.345_design_testing_verification_deployment.md::859a64f13891",
-      "snippet": "ungrouped | CS-4.345 §10 Recertification, Regression Testing, and Certification Defects | - **Forum certification and lifecycle review:** evidence packages for "
-    },
-    {
-      "key": "z_corpus_systems/cs_04.345_design_testing_verification_deployment.md::c2c40a72db49",
-      "snippet": "ungrouped | CS-4.345 §7 Non-Experimental Systems | - **Development**: construction, experimentation, and early iteration"
     },
     {
       "key": "z_subcore_definitions/accountability_and_redress.md::8641e47a3f15",
