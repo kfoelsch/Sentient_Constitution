@@ -1318,6 +1318,26 @@
       "run": "auto",
       "writes": false
     },
+    "chapter-insertion-diff-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "core-numbering-content-proof-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "renumber-corpus-chapters-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "inventory-doc-architecture-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
