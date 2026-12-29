@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2965
+# Archived doc_architecture move history: moves 2891–2966
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -163,3 +163,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and sixty-fourth move (Bullet the Subcore 19-D overview, 2026-12-29; layout only).** The list of sortition integrity topics in `subcore_19.040_sortition_integrity.md` is now bulleted for readability. No rule changed.
 
 **Two thousand nine hundred and sixty-fifth move (Group all 27 remaining single-list unsigned files — STRUCTURE-DENSITY-01 Final Batch 13, antigravity, asked in session, 2026-12-29; layout only).** Grouped all 27 remaining `STRUCTURE-DENSITY-01` ungrouped lists across all 27 unsigned single-list files (`corpus_forum.md`, `subcore_09.020`–`subcore_09.060`, `subcore_10.010`, `subcore_14.010`, `subcore_16.010`, `subcore_16.020`, `subcore_19.050`, `z_corpus_forum/cf_15.475`, `z_corpus_institutions/ci_04.245`, `ci_04.270`, `ci_08.210`, `ci_15.210`, `ci_18.210`, `z_corpus_joint_structure/cjs_03.105`, `cjs_03.110`, `cjs_03.115`, `cjs_03.120`, `z_corpus_systems/cs_00.310`, `cs_04.315`, `cs_04.330`, `cs_04.340`, `z_subcore_definitions/timing_and_urgency.md`, and `z_subcore_offices/subcore_07.oversight_audit.md`) under concise semantic sub-group headings (≤4 items per group) or short inline prose where appropriate, preserving every duty, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/structure_density.json` by 27 entries (669 → 642; ungrouped lists 492 → 465; unsigned `STRUCTURE-DENSITY-01` findings of all kinds 27 → 0 across the entire corpus) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 197/197.
+
+**Two thousand nine hundred and sixty-sixth move (Current uses of sortition in Subcore 19-D, 2026-12-29).** At the custodian's request, §3 of `subcore_19.040_sortition_integrity.md` now identifies required and optional uses and distinguishes public seats from individual assignments and samples. No rule changed.

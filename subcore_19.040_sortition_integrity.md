@@ -414,8 +414,16 @@ Neither group is told which areas the labels represent or whose entry numbers ar
 
 The polity must choose the size of each regional and national assembly to limit how far chance can shift each area's share of seats from its share of the population. Use localities for a regional assembly and regions for the national assembly.
 
-- **Set the limits:** Before setting the assembly size, publish the tolerated difference in percentage points and the maximum acceptable probability that any area exceeds it. Give reasons for both limits.
-- **Test the size:** Calculate that probability for the initial draw and over a full cycle of staggered renewals. Count all seats after each draw, including those held by continuing members. Choose a size that meets the published limits.
+**Default limits**
+
+- **Geographic tolerance:** An area's share of seats may differ from its share of the population by up to **10 percentage points** in either direction.
+- **Maximum risk:** The probability that any area exceeds the tolerance must be no more than **5%**. This limit applies separately to the initial draw and to the chance that any area exceeds the tolerance at least once during a full cycle of staggered renewals.
+
+An adopter may adjust either or both limits. Before setting the assembly size, the adopter must publish both limits and give reasons for each.
+
+**Testing the assembly size**
+
+- **Test the size:** Calculate the risk for the initial draw and for the full renewal cycle. Count all seats after each draw, including those held by continuing members. Choose a size that meets both tests.
 - **Check each draw:** Before each draw, publish the estimated probability for the resulting assembly. Use the actual population weights, eligible pools, service priorities, and seats continuing in office. Account for members leaving the pool as they are drawn and for areas running out of candidates.
 - **Show the calculation:** Publish the assumptions, inputs, and method so others can reproduce the calculation without identifying individual candidates. Use an exact calculation or a reproducible simulation that reports its statistical uncertainty.
 
@@ -502,7 +510,7 @@ At each subsequent annual draw, the seats of the group whose terms expire are fi
 - **Shortfalls, local seats, and size:**
   - **Shortfall:** In each pool, draw first from members re-elected after a full local term. If too few are available, draw from other eligible sitting local members in the same area and any applicable stratum. Time spent filling a local vacancy partway through a term does not count as a full local term. The full local term between regional and national service still applies.
   - **The local seat:** A drawn member leaves the local seat, so no one sits at two tiers at once. The seat passes to the next candidate in the election that filled it, found by recounting that election's ranked ballots without the drawn member.
-  - **Size:** Set the number of seats under [§7.1.3 Assembly Size and Geographic Representation](#713-assembly-size-and-geographic-representation). As a guide, allow 150 seats or more in each regional and national assembly.
+  - **Size:** Set the number of seats under [§7.1.3 Assembly Size and Geographic Representation](#713-assembly-size-and-geographic-representation). As a guide, allow 200 seats or more in each regional and national assembly.
 
 <a id="732-serving"></a>
 
