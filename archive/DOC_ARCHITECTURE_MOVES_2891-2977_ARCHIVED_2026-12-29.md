@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2976
+# Archived doc_architecture move history: moves 2891–2977
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -185,3 +185,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and seventy-fifth move (Priority for prior regional service, 2026-12-29).** At the custodian's request, Subcore 19-D §§3 and 6, Chapters Seventeen and Nineteen, and CI-19.205 §8 give eligible former regional representatives priority in national draws. Other eligible local members may fill remaining seats within each stratum. The intervening full local term still applies to those who serve at both tiers.
 
 **Two thousand nine hundred and seventy-sixth move (Independent offices and forums, 2026-12-29).** The custodian chose independent offices and forums for the shared category and independent offices for offices alone. The English corpus, headings, citations, guides, and BODY-QUALIFIED-01 now use that distinction. The six forum families retain all Chapter Seven protections. File paths stay stable. No rule of governance changed.
+
+**Two thousand nine hundred and seventy-seventh move (Assembly tiers by population, 2026-12-29).** The custodian set adjustable defaults of one million for regional assemblies and ten million for the national assembly. Chapters Seventeen and Nineteen, Subcore 19-D §§3 and 6, and CI-19.205 §8 keep local elections for every polity and tie the higher tiers to population. Chapter Seventeen carries forward the highest-tier rule already used for defense and security oversight.

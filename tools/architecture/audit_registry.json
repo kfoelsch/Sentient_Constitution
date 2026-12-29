@@ -1058,6 +1058,26 @@
       "run": "auto",
       "writes": false
     },
+    "ch1-ch5-alignment-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch1-ch6-alignment-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "measurement-anchor-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-measurement-coverage-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
