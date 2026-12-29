@@ -41,12 +41,14 @@ Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_s
 
 **Subcore scope:** This Subcore sets:
 
-- **Coverage:** which public bodies are covered (§3 *Which Bodies It Covers*);
-- **Command:** civilian command (§4 *Civilian Command*) and assembly oversight (§5 *The Oversight Panel*);
-- **Approval and review:** authorization in advance (§6 *Authorization in Advance*) and independent review (§7 *Independent Review*);
-- **Records and reporting:** Act Records and expiring secrecy (§8 *Act Records and Expiring Secrecy*), and protected reporting (§9 *Protected Reporting*);
-- **Those affected and the powers themselves:** notice and remedy (§10 *Notice and Remedy*), and renewal of each power (§11 *Powers That Expire*); and
-- **Monitoring:** the acts watched most closely (§12 *Acts Watched Most Closely*) and statistical process control (§13 *Statistical Process Control*).
+- *Coverage, command, and review:*
+  - **Coverage:** which public bodies are covered (§3 *Which Bodies It Covers*);
+  - **Command:** civilian command (§4 *Civilian Command*) and assembly oversight (§5 *The Oversight Panel*); and
+  - **Approval and review:** authorization in advance (§6 *Authorization in Advance*) and independent review (§7 *Independent Review*);
+- *Transparency, remedy, and monitoring:*
+  - **Records and reporting:** Act Records and expiring secrecy (§8 *Act Records and Expiring Secrecy*), and protected reporting (§9 *Protected Reporting*);
+  - **Those affected and the powers themselves:** notice and remedy (§10 *Notice and Remedy*), and renewal of each power (§11 *Powers That Expire*); and
+  - **Monitoring:** the acts watched most closely (§12 *Acts Watched Most Closely*) and statistical process control (§13 *Statistical Process Control*).
 
 **Out of scope:** This Subcore does not:
 
@@ -303,11 +305,13 @@ The review office holds investigative powers of its own, and is checked as follo
 
 Act Records and secrecy are kept on these terms:
 
-- **Act Records:** each covered body keeps an Act Record of each use of an exceptional power as **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-D (*Act Records for Exceptional Powers*) requires;
-- **A release date for every secret:** each withheld detail carries a release date when it is marked, no later than a published maximum for its kind;
-- **Release or justify again:** on that date the detail is released, unless the covered body shows the oversight panel that release would still put a sentient or a live operation at risk, in which case a new date is set and the extension is counted and published;
-- **No secret law:** the rules, limits, and authorities under which a covered body acts are always public, even when an operation is not; and
-- **Who may not mark:** a covered body may not withhold a detail to hide its own unlawful act, its error, or its embarrassment.
+- *Act Records and expiring secrecy:*
+  - **Act Records:** each covered body keeps an Act Record of each use of an exceptional power as **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-D (*Act Records for Exceptional Powers*) requires;
+  - **A release date for every secret:** each withheld detail carries a release date when it is marked, no later than a published maximum for its kind; and
+  - **Release or justify again:** on that date the detail is released, unless the covered body shows the oversight panel that release would still put a sentient or a live operation at risk, in which case a new date is set and the extension is counted and published;
+- *Public rules and non-concealment:*
+  - **No secret law:** the rules, limits, and authorities under which a covered body acts are always public, even when an operation is not; and
+  - **Who may not mark:** a covered body may not withhold a detail to hide its own unlawful act, its error, or its embarrassment.
 
 <a id="9-protected-reporting"></a>
 ### 9. Protected Reporting
@@ -444,11 +448,13 @@ Watch lists, cross-border transfers, measures touching sensitive targets, and pr
 
 For each act on the list:
 
-- **Every case reviewed:** the Exceptional Powers Review Office reviews every case, not a sample;
-- **Prompt notice:** the covered body tells the oversight panel and the review office of each case within a short published time, including a live case, whose details may be withheld from others under §8 (*Act Records and Expiring Secrecy*);
-- **Prompt review:** a challenge to any such act is heard as a Tier A matter under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
-- **Its own chart:** each kind of act on the list has its own chart under §13 (*Statistical Process Control*); and
-- **Adding to the list:** the oversight panel or the review office may add a kind of act to the list for every covered body by a published finding, and no one may remove an item this section names.
+- *Mandatory review and prompt escalation:*
+  - **Every case reviewed:** the Exceptional Powers Review Office reviews every case, not a sample;
+  - **Prompt notice:** the covered body tells the oversight panel and the review office of each case within a short published time, including a live case, whose details may be withheld from others under §8 (*Act Records and Expiring Secrecy*); and
+  - **Prompt review:** a challenge to any such act is heard as a Tier A matter under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline);
+- *Tracking and list expansion:*
+  - **Its own chart:** each kind of act on the list has its own chart under §13 (*Statistical Process Control*); and
+  - **Adding to the list:** the oversight panel or the review office may add a kind of act to the list for every covered body by a published finding, and no one may remove an item this section names.
 
 <a id="13-statistical-process-control"></a>
 ### 13. Statistical Process Control
@@ -466,11 +472,13 @@ For each act on the list:
 
 Each covered body applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its exceptional powers at Class B or higher. The oversight panel and the review office see every chart. Each covered body watches at least these processes:
 
-- **Use:** uses of force, detentions, and covert measures, by kind and by region;
-- **Acting first:** the share of measures taken before authorization, and the share of those a forum later found unjustified;
-- **Secrecy:** the number of withheld details, extensions past their first release date, and time to release;
-- **Complaints and reports:** complaints, internal reports, and claims of retaliation, and time to resolve each; and
-- **Outcomes:** deaths, injuries, and wrongful detentions, and findings against the covered body.
+- *Power use and secrecy metrics:*
+  - **Use:** uses of force, detentions, and covert measures, by kind and by region;
+  - **Acting first:** the share of measures taken before authorization, and the share of those a forum later found unjustified; and
+  - **Secrecy:** the number of withheld details, extensions past their first release date, and time to release;
+- *Complaints and harm outcomes:*
+  - **Complaints and reports:** complaints, internal reports, and claims of retaliation, and time to resolve each; and
+  - **Outcomes:** deaths, injuries, and wrongful detentions, and findings against the covered body.
 
 ---
 

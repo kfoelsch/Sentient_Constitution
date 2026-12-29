@@ -76,11 +76,13 @@ Public Stewardship Office is the constitutional owner of the **Long-Term Outlook
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- the outlook and guidance are public, with their evidence and confidence;
-- public bodies, and every system or institution of Class C or higher, public or private, submit stewardship plans that answer the outlook and report progress, with the burden scaled by class, and the office reviews, rates, and publishes them;
-- the office runs a Stewardship Fund, with its own protected budget, for incentives for technological, ecological, and social improvement, for public education and advocacy on the long term, and for basic research decided by peer review;
-- the governing authority must say in public how its strategy responds, and the office cannot write anyone's plan, command, or block; and
-- members serve terms longer than the political cycle and cannot be removed for the content of their advice.
+- *Public outlook, plans, and Stewardship Fund:*
+  - the outlook and guidance are public, with their evidence and confidence;
+  - public bodies, and every system or institution of Class C or higher, public or private, submit stewardship plans that answer the outlook and report progress, with the burden scaled by class, and the office reviews, rates, and publishes them; and
+  - the office runs a Stewardship Fund, with its own protected budget, for incentives for technological, ecological, and social improvement, for public education and advocacy on the long term, and for basic research decided by peer review;
+- *Written response and protected tenure:*
+  - the governing authority must say in public how its strategy responds, and the office cannot write anyone's plan, command, or block; and
+  - members serve terms longer than the political cycle and cannot be removed for the content of their advice.
 
 <a id="2-why-the-public-stewardship-office-exists"></a>
 
@@ -143,11 +145,13 @@ The Public Stewardship Office is an Independent Body and meets [Chapter Seven §
 
 These rules govern who may hold a seat on the office, for how long, and what its money may pay for:
 
-- **Competency gate:** the competency gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems. The members cover these fields together.
-- **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
-- **Seats and terms:** members serve the standard term of every Independent Body, under [Subcore 19-D §7.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#75-terms-and-limits).
-- **Named parties:** every planning body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
-- **Separate fund:** the office's running costs come under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding). The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
+- *Competency, youth representation, and terms:*
+  - **Competency gate:** the competency gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems. The members cover these fields together.
+  - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
+  - **Seats and terms:** members serve the standard term of every Independent Body, under [Subcore 19-D §7.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#75-terms-and-limits).
+- *Conflict scope and funding separation:*
+  - **Named parties:** every planning body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
+  - **Separate fund:** the office's running costs come under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding). The Stewardship Fund is a separate budget under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
 
 <a id="32-rewarded-for-accuracy"></a>
 
@@ -381,12 +385,14 @@ Stewards already owe a duty to the sentients their system or institution affects
 
 The subsections below cover:
 
-- [§7.1 Who Must Plan](#71-who-must-plan): who must plan;
-- [§7.2 What a Stewardship Plan Contains](#72-what-a-stewardship-plan-contains): what a plan contains;
-- [§7.3 The Yearly Planning Cycle](#73-the-yearly-planning-cycle): when plans are due;
-- [§7.4 Review and Limits](#74-review-and-limits): how the office reviews them and where its power stops;
-- [§7.5 Failure to Submit](#75-failure-to-submit): what happens when a plan is missing; and
-- [§7.6 Carried in the System Charter or Institutional Charter](#76-carried-in-the-system-charter-or-institutional-charter): how planning appears in each System Charter and Institutional Charter.
+- *Scope, contents, and schedule:*
+  - [§7.1 Who Must Plan](#71-who-must-plan): who must plan;
+  - [§7.2 What a Stewardship Plan Contains](#72-what-a-stewardship-plan-contains): what a plan contains; and
+  - [§7.3 The Yearly Planning Cycle](#73-the-yearly-planning-cycle): when plans are due;
+- *Review, non-submission, and pointer upkeep:*
+  - [§7.4 Review and Limits](#74-review-and-limits): how the office reviews them and where its power stops;
+  - [§7.5 Failure to Submit](#75-failure-to-submit): what happens when a plan is missing; and
+  - [§7.6 Carried in the System Charter or Institutional Charter](#76-carried-in-the-system-charter-or-institutional-charter): how planning appears in each System Charter and Institutional Charter.
 
 How each plan is rated, and what a low rating opens to challenge, is in [§8 Alignment Rating and Forum Contest](#8-alignment-rating-and-forum-contest).
 
@@ -468,30 +474,32 @@ Initial onboarding, adopter date adjustments, and newcomer transitions follow fi
 
 The office reviews and publishes what it receives, but the plan stays the planning body's own:
 
-- **Review:** the office reads every plan and report it receives and writes a short public review of each:
-    - **Evaluates plans:** checking whether each plan deals with the risks and priorities in the outlook that bear on the planning body, and whether its steps, timing, and resources could actually deliver what it promises;
-    - **Evaluates progress reports:** checking whether the planning body has moved forward on the indicators its own plan set, not merely been busy;
-    - **When:** the reviews of each cycle's plans and reports appear in the next Yearly Stewardship Report under §4 (*Long-Term Outlook*).
-- **Publication:** plans, reports, and reviews are published as **Type O** data under [Subcore 4-C §5 Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), following the standard data-type rules of [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
-    - **Typing first:** the planning body that writes a plan or report types its content under [Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification). Where more than one type fits, the most protective one governs;
-    - **What is withheld:** content of a type that is restricted or non-accessible by default is never published raw. Such content includes:
-        - **About sentients:**
-            - personal, relational, or identity data (Type I); and
-            - inner-state data (Type N);
-        - **About systems and safety:**
-            - non-personal system history (Type H); and
-            - security-sensitive material (Type S); and
-        - **Creative work:** a sentient's own unreleased works (Type Y).
+- *Review and public release:*
+  - **Review:** the office reads every plan and report it receives and writes a short public review of each:
+      - **Evaluates plans:** checking whether each plan deals with the risks and priorities in the outlook that bear on the planning body, and whether its steps, timing, and resources could actually deliver what it promises;
+      - **Evaluates progress reports:** checking whether the planning body has moved forward on the indicators its own plan set, not merely been busy;
+      - **When:** the reviews of each cycle's plans and reports appear in the next Yearly Stewardship Report under §4 (*Long-Term Outlook*).
+  - **Publication:** plans, reports, and reviews are published as **Type O** data under [Subcore 4-C §5 Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), following the standard data-type rules of [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
+      - **Typing first:** the planning body that writes a plan or report types its content under [Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification). Where more than one type fits, the most protective one governs;
+      - **What is withheld:** content of a type that is restricted or non-accessible by default is never published raw. Such content includes:
+          - **About sentients:**
+              - personal, relational, or identity data (Type I); and
+              - inner-state data (Type N);
+          - **About systems and safety:**
+              - non-personal system history (Type H); and
+              - security-sensitive material (Type S); and
+          - **Creative work:** a sentient's own unreleased works (Type Y).
 
-      Type G source records stay non-public but open to structured audit access;
-    - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](../subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions);
-    - **Holding back:** any withholding is narrow, documented, and challengeable, and the published version notes which type was withheld and why. No withholding may hide a material risk, a failure, or a lack of progress.
-- **Limits:**
-    - the office may say that a plan falls short and why;
-    - it may not rewrite a plan, approve or veto one, allocate resources, or impose a penalty. Its alignment rating under §8 (*Alignment Rating and Forum Contest*) is a published assessment, and any consequence of a low rating is decided by a forum, not by the office;
-    - a plan is the planning body's own: the office may not use a plan or report to direct a planning body's lawful activity; and
-    - an Independent Body's plan never overrides that Independent Body's independent judgment within its own domain.
-- **Use in the progress assessment:** plans and reports are the main evidence for the progress assessment in §6 (*Stewardship Guidance and the Governing Authority's Response*).
+        Type G source records stay non-public but open to structured audit access;
+      - **What is published instead:** the strongest feasible Type O substitute, such as aggregate, de-identified, summary, or delayed figures, under the substitute rules of [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](../subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions);
+      - **Holding back:** any withholding is narrow, documented, and challengeable, and the published version notes which type was withheld and why. No withholding may hide a material risk, a failure, or a lack of progress.
+- *Authority limits and progress assessment:*
+  - **Limits:**
+      - the office may say that a plan falls short and why;
+      - it may not rewrite a plan, approve or veto one, allocate resources, or impose a penalty. Its alignment rating under §8 (*Alignment Rating and Forum Contest*) is a published assessment, and any consequence of a low rating is decided by a forum, not by the office;
+      - a plan is the planning body's own: the office may not use a plan or report to direct a planning body's lawful activity; and
+      - an Independent Body's plan never overrides that Independent Body's independent judgment within its own domain.
+  - **Use in the progress assessment:** plans and reports are the main evidence for the progress assessment in §6 (*Stewardship Guidance and the Governing Authority's Response*).
 
 <a id="75-failure-to-submit"></a>
 

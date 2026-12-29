@@ -32,39 +32,45 @@ This file is the constitutional owner of definitions on **accountability and red
 - **Scope:** where joint invocation is met, the Accountability home for the foundational mechanisms for holding actors responsible and seeking correction of constitutional violations.
 
 **Topic group members.** This group comprises:
-- **Core accountability and process:** <!-- structure-density: keep -->
-  - [Accountability](apex_accountability_leg.md#accountability) — attribution of responsibility.
-  - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) — formal dispute-resolution pathways.
-  - [Contestability](accountability_and_redress.md#defa-s17-contestability) — ability to challenge and seek remedy.
-  - [Due Process](accountability_and_redress.md#defa-s18-due-process) — fair and reviewable process for materially rights-affecting decisions and outcomes.
-  - [Formation Check](accountability_and_redress.md#defa-s111-formation-check) — verified standing and authenticity checks for covered office-holders.
-- **Attribution and record integrity:**
-  - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action) — materially relevant action traceable to identifiable responsible actors.
-  - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — attribution chains resistant to obscuring, ambiguity, tampering, and repudiation.
-  - [Proposal Publication Integrity](accountability_and_redress.md#defa-s117-proposal-publication-integrity) — a proposal for a binding act published complete, specific, on the official record path, and in time for those affected to answer before the decision.
-  - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity) — official records that stay attributable, versioned, preserved, reconstructable, reachable, and independent of the sentient or system whose act they record.
-- **Decisions, interim controls, and enforcement:**
-  - [Binding Order](accountability_and_redress.md#defa-s14-binding-order) — a formal, binding directive requiring a named sentient, system, or institution to act or stop acting.
-  - [Enforcement Record](accountability_and_redress.md#defa-s19-enforcement-record) — a forum's written authorization for a special-enforcement step, naming the material facts it rests on.
-  - [Freeze](accountability_and_redress.md#defa-s112-freeze) — temporary pause or reliance-limit orders pending further review.
-  - [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold) — a narrow, time-bound limit on one named sentient's use of one named authority, on specific verified facts.
-  - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) — binding substantive dispositions in those dispute-resolution pathways.
-  - [Under Challenge](accountability_and_redress.md#defa-s124-under-challenge) — the status an official record carries while a challenge to it is open; it keeps the official record in view and pauses nothing without an order.
-- **Failure modes and disruption:**
-  - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) — named form of System Capture addressing outcome-determination mechanisms.
-  - [Collective Accountability Failure](accountability_and_redress.md#defa-s16-collective-accountability-failure) — care failures under diffused or collective responsibility.
-  - [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure) — exceptional external disruptions.
-  - [Negligence](accountability_and_redress.md#defa-s115-negligence) — reasonably avoidable failures of care that produce material harm.
-  - [Obstruction](accountability_and_redress.md#defa-s116-obstruction) — verifiable, knowing sabotage of due diligence or interference with safeguards, evidence, audit, review, or enforcement.
-- **Redress and remedy systems:**
-  - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) — acknowledgment and proportionate correction.
-  - [Remediation Readiness](accountability_and_redress.md#defa-s120-remediation-readiness) — evidence-based finding on willingness and capacity to correct.
-  - [Remedy System](accountability_and_redress.md#remedy-system) — the lasting capacity that makes those dispute-resolution pathways work.
-  - [Restorative Justice](accountability_and_redress.md#defa-s122-restorative-justice) — restorative priority where required.
-- **Timeliness and repair clocks:**
-  - [Class Repair Window](accountability_and_redress.md#defa-s15-class-repair-window) — answering and fixing a broken constitutional process on the clock of the responsible party's class.
-  - [Timeliness](apex_timeliness_leg.md#timeliness-constitutional) — principle-layer responsiveness across the coordination lifecycle.
-  - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) — resolution within materiality-scaled windows.
+- **Accountability, attribution, and process:**
+  - *Core accountability and adjudication:*
+    - [Accountability](apex_accountability_leg.md#accountability) — attribution of responsibility.
+    - [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) — formal dispute-resolution pathways.
+    - [Contestability](accountability_and_redress.md#defa-s17-contestability) — ability to challenge and seek remedy.
+  - *Process and office-holder checks:*
+    - [Due Process](accountability_and_redress.md#defa-s18-due-process) — fair and reviewable process for materially rights-affecting decisions and outcomes.
+    - [Formation Check](accountability_and_redress.md#defa-s111-formation-check) — verified standing and authenticity checks for covered office-holders.
+  - *Attribution and record integrity:*
+    - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action) — materially relevant action traceable to identifiable responsible actors.
+    - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity) — attribution chains resistant to obscuring, ambiguity, tampering, and repudiation.
+    - [Proposal Publication Integrity](accountability_and_redress.md#defa-s117-proposal-publication-integrity) — a proposal for a binding act published complete, specific, on the official record path, and in time for those affected to answer before the decision.
+    - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity) — official records that stay attributable, versioned, preserved, reconstructable, reachable, and independent of the sentient or system whose act they record.
+- **Decisions, enforcement, and failure modes:**
+  - *Orders and interim controls:*
+    - [Binding Order](accountability_and_redress.md#defa-s14-binding-order) — a formal, binding directive requiring a named sentient, system, or institution to act or stop acting.
+    - [Enforcement Record](accountability_and_redress.md#defa-s19-enforcement-record) — a forum's written authorization for a special-enforcement step, naming the material facts it rests on.
+    - [Freeze](accountability_and_redress.md#defa-s112-freeze) — temporary pause or reliance-limit orders pending further review.
+    - [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold) — a narrow, time-bound limit on one named sentient's use of one named authority, on specific verified facts.
+  - *Dispositions and challenge status:*
+    - [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) — binding substantive dispositions in those dispute-resolution pathways.
+    - [Under Challenge](accountability_and_redress.md#defa-s124-under-challenge) — the status an official record carries while a challenge to it is open; it keeps the official record in view and pauses nothing without an order.
+  - *Disruption and responsibility failures:*
+    - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways) — named form of System Capture addressing outcome-determination mechanisms.
+    - [Collective Accountability Failure](accountability_and_redress.md#defa-s16-collective-accountability-failure) — care failures under diffused or collective responsibility.
+    - [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure) — exceptional external disruptions.
+  - *Care and interference failures:*
+    - [Negligence](accountability_and_redress.md#defa-s115-negligence) — reasonably avoidable failures of care that produce material harm.
+    - [Obstruction](accountability_and_redress.md#defa-s116-obstruction) — verifiable, knowing sabotage of due diligence or interference with safeguards, evidence, audit, review, or enforcement.
+- **Redress, remedy, and timeliness:**
+  - *Redress and remedy systems:*
+    - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) — acknowledgment and proportionate correction.
+    - [Remediation Readiness](accountability_and_redress.md#defa-s120-remediation-readiness) — evidence-based finding on willingness and capacity to correct.
+    - [Remedy System](accountability_and_redress.md#remedy-system) — the lasting capacity that makes those dispute-resolution pathways work.
+    - [Restorative Justice](accountability_and_redress.md#defa-s122-restorative-justice) — restorative priority where required.
+  - *Timeliness and repair clocks:*
+    - [Class Repair Window](accountability_and_redress.md#defa-s15-class-repair-window) — answering and fixing a broken constitutional process on the clock of the responsible party's class.
+    - [Timeliness](apex_timeliness_leg.md#timeliness-constitutional) — principle-layer responsiveness across the coordination lifecycle.
+    - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) — resolution within materiality-scaled windows.
 
 *Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on the member definitions listed above.
 
@@ -393,12 +399,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** For each role, assess:
-    - duty;
-    - knowledge;
-    - ability to resist or escalate;
-    - command and dependency structure; and
-    - documented response pathways.
+    **Primary assessment:** For each role, assess duty, knowledge, ability to resist or escalate, command and dependency structure, and documented response pathways.
 
     Check whether actors reasonably used [Contestability](accountability_and_redress.md#defa-s17-contestability), protected reporting, challenge rights, and [Adjudication and Dispute Resolution](accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) when they faced unlawful or unconstitutional directives.
 <a id="collective-accountability-failure-c"></a>
@@ -516,12 +517,8 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="due-process-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to decide a materially impactful outcome without:
-    - timely notice;
-    - a meaningful chance to be heard;
-    - understandable reasons;
-    - impartial or appropriately independent structures where adjudication applies;
-    - a way to contest or seek secondary review; or
-    - traceability under Subcores 3-A to 3-C.
+    - *Notice, hearing, and reasons:* timely notice, a meaningful chance to be heard, or understandable reasons; or
+    - *Independent review and traceability:* impartial or appropriately independent structures where adjudication applies, a way to contest or seek secondary review, or traceability under Subcores 3-A to 3-C.
 
     A due-process label or procedure that exists only on paper and has no real effect in the situation being evaluated is also non-compliant. Emergency, automation, delegation, private ordering, or technical complexity cannot be used to defeat required process.
 
@@ -554,11 +551,8 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What it is**
   - **In scope:**
     - **Covers:** The written authorization that a forum issues for a step routed to special enforcement, entered on the Forum Case Record of the matter. It names:
-      - the [binding order](accountability_and_redress.md#defa-s14-binding-order) being carried out;
-      - the Standing Record on which that binding order rests;
-      - the enforcement body that carries it out;
-      - the steps it authorizes and their limits; and
-      - the material facts on which it rests.
+      - *Underlying authority:* the [binding order](accountability_and_redress.md#defa-s14-binding-order) being carried out, and the Standing Record on which that binding order rests; and
+      - *Execution scope and factual basis:* the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests.
 
       While those facts hold, the enforcement body acts on it, and negotiates within normal limits, without going back to the forum. A step is paused or abandoned only when a named material fact changes materially, in a way that would have led the forum to issue a different Enforcement Record or none.
     - **Rule:** Enter the forum’s written authorization for a special-enforcement step on the Forum Case Record, and classify its contents under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
@@ -583,11 +577,13 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="enforcement-record-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - a special-enforcement step taken with no Enforcement Record, or one issued late without an immediate danger to life;
-    - an Enforcement Record that does not name the Standing Record and the material facts it rests on;
-    - a challenge to enforcement taken against a step instead of the Standing Record; or
-    - a step paused, abandoned, or returned to the forum on a change that is not material, or carried on after a material change; or
-    - keeping an Enforcement Record under **Type S** after the danger or defeat risk has ended, or publishing **Type I** / **Type N** victim, witness, or private Standing Record details under **Type O** without lawful authority.
+    - *Missing or defective authorization:*
+      - a special-enforcement step taken with no Enforcement Record, or one issued late without an immediate danger to life; or
+      - an Enforcement Record that does not name the Standing Record and the material facts it rests on;
+    - *Misrouted challenge, factual change, or mishandled classification:*
+      - a challenge to enforcement taken against a step instead of the Standing Record;
+      - a step paused, abandoned, or returned to the forum on a change that is not material, or carried on after a material change; or
+      - keeping an Enforcement Record under **Type S** after the danger or defeat risk has ended, or publishing **Type I** / **Type N** victim, witness, or private Standing Record details under **Type O** without lawful authority.
 
 ---
 
@@ -719,12 +715,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A **condition-bound** temporary order that pauses or limits a specific process, action, reliance, or outcome while a named review, referral, or required finding is completed. It may:
-      - pause an action;
-      - prevent reliance on a finding;
-      - delay enforcement of a restriction;
-      - hold a component question for later referral; or
-      - postpone a certification or similar final outcome.
+    - **Covers:** A **condition-bound** temporary order that pauses or limits a specific process, action, reliance, or outcome while a named review, referral, or required finding is completed. It may pause an action, prevent reliance on a finding, delay enforcement of a restriction, hold a component question for later referral, or postpone a certification or similar final outcome.
 
       A Freeze targets a process or outcome and controls timing or sequence until its named condition is met (unlike an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which targets a sentient's role or authority on a hard lapse clock). Its underlying review remains subject to **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) so a condition cannot stall indefinitely. A Freeze never decides the main issue; any binding decision on the main issue must be issued separately as a [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) by a sentient or institution with lawful authority to make it.
     - **Rule:** Use a documented, condition-bound order naming the review, referral, or required finding that ends it to pause or limit a specific process, action, reliance, or outcome.
@@ -741,23 +732,21 @@ This file is the constitutional owner of definitions on **accountability and red
     - the lawful authority issuing the Freeze, the Freeze's scope, and the named condition (review, referral, or required finding) that lifts it, subject to **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*); and
     - whether it is proportionate under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
 
-    A Freeze may:
-    - prevent foreseeable harm;
-    - preserve evidence;
-    - prevent irreversible dependence; or
-    - allow required component review.
+    A Freeze may prevent foreseeable harm, preserve evidence, prevent irreversible dependence, or allow required component review.
 
     Separate a Freeze from a final decision, informal delay, or silence treated as approval. When substantive issues are ready, issue a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination); do not hide merits outcomes inside the Freeze. Read [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution) for challenge and review timing.
 <a id="freeze-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - use informal delay or silence instead of a documented Freeze when one is required;
-    - [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*): keep a Freeze indefinite without a documented review trigger or review begun inside the **prompt-review window**;
-    - block [Contestability](accountability_and_redress.md#defa-s17-contestability) or required component review;
-    - treat a Freeze as final approval or a merits decision;
-    - label a [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) as a Freeze;
-    - include merits outcomes without a separate merits ruling; or
-    - refuse to lift or narrow a Freeze after review is complete or the stated grounds for the Freeze no longer hold.
+    - *Informal, indefinite, or obstructive pauses:*
+      - use informal delay or silence instead of a documented Freeze when one is required;
+      - [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*): keep a Freeze indefinite without a documented review trigger or review begun inside the **prompt-review window**; or
+      - block [Contestability](accountability_and_redress.md#defa-s17-contestability) or required component review;
+    - *Conflation with merits decisions:*
+      - treat a Freeze as final approval or a merits decision;
+      - label a [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) as a Freeze; or
+      - include merits outcomes without a separate merits ruling; or
+    - *Failure to lift:* refuse to lift or narrow a Freeze after review is complete or the stated grounds for the Freeze no longer hold.
 
     A pause in name only that does not actually stop or limit anything is also non-compliant.
 
@@ -801,11 +790,8 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What it is**
   - **In scope:**
     - **Covers:** An interim order by a forum with jurisdiction that limits one named sentient's exercise of one named role, authority, gated pathway, or matter under the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), while the facts are verified. It states the specific Interim Hold ground, scope, lapse date, and review route, and it uses the lightest measure that works. It may:
-      - require disclosure and monitoring;
-      - require an independent co-holder or second key;
-      - require step-aside from one matter;
-      - require escrow or separate holding of the contested weight, funds, or keys; or
-      - restrain the exercise of the named role or authority.
+      - *Oversight and shared control:* require disclosure and monitoring, require an independent co-holder or second key, or require step-aside from one matter; or
+      - *Custody and restraint:* require escrow or separate holding of the contested weight, funds, or keys, or restrain the exercise of the named role or authority.
 
       An Interim Hold targets a named sentient's role, authority, or gated pathway and is **clock-bound by design** — it expires automatically on its lapse date unless actively renewed on fresh review (unlike a [Freeze](accountability_and_redress.md#defa-s112-freeze), which is condition-bound and pauses a process or outcome). It never decides the merits.
     - **Rule:** A forum with jurisdiction may limit a named sentient’s named role, authority, gated pathway, or matter only under the Interim Hold criteria listed here.
@@ -820,12 +806,14 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
     **Primary assessment:** Identify:
-    - the named sentient and the one role, authority, gated pathway, or matter limited;
-    - the issuing forum, and whether it is independent of the subject (outside the subject's [Material Control Line](governance_architecture.md#defa-s48-material-control-line), so the subject's own institution, appointing authority, or leadership cannot issue or control the hold);
-    - the showing for the Interim Hold and the evidence level relied on;
-    - the risk, and why it could not wait for verification;
-    - the lightest measure used and why a lighter one would not do; and
-    - the lapse date and the review route.
+    - *Subject, forum, and Interim Hold basis:*
+      - the named sentient and the one role, authority, gated pathway, or matter limited;
+      - the issuing forum, and whether it is independent of the subject (outside the subject's [Material Control Line](governance_architecture.md#defa-s48-material-control-line), so the subject's own institution, appointing authority, or leadership cannot issue or control the hold); and
+      - the showing for the Interim Hold and the evidence level relied on;
+    - *Risk, proportionality, and limits:*
+      - the risk, and why it could not wait for verification;
+      - the lightest measure used and why a lighter one would not do; and
+      - the lapse date and the review route.
 
     Test the hold under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). Separate it from a violation finding, a lock, and a penalty.
 <a id="interim-hold-c"></a>
@@ -875,14 +863,15 @@ This file is the constitutional owner of definitions on **accountability and red
     - **Covers:** A binding decision that settles the actual question at stake in a dispute — not an order about where the case goes, what happens first, or routine case management.
     - **Rule:** Only a forum with jurisdiction — or another adjudicator expressly granted merits authority by a separate lawful instrument (never a procedural, routing, monitoring, or support role) — may make a binding decision on the merits.
     - **Not a defense:** Routing, scheduling, or monitoring does not confer merits authority.
-  - A merits determination may finally resolve, for example:
-    - **Rights and obligations:** liability, entitlement, or rights restriction;
-    - **Authority and status:** validity, mandate, or classification outcome; and
-    - **Relief and comparable outcomes:** remedy or another comparable rights-affecting disposition.
-  - It does not include decisions that govern only:
-    - **Intake and forum setup:** dispute-resolution pathway integrity, panel formation, or routing;
-    - **Oversight and evidence:** monitoring or evidence preservation; and
-    - **Case management:** coordination, sequencing, or other procedural housekeeping — including [Freezes](accountability_and_redress.md#defa-s112-freeze).
+  - *Scope examples and boundaries:*
+    - A merits determination may finally resolve, for example:
+      - **Rights and obligations:** liability, entitlement, or rights restriction;
+      - **Authority and status:** validity, mandate, or classification outcome; and
+      - **Relief and comparable outcomes:** remedy or another comparable rights-affecting disposition.
+    - It does not include decisions that govern only:
+      - **Intake and forum setup:** dispute-resolution pathway integrity, panel formation, or routing;
+      - **Oversight and evidence:** monitoring or evidence preservation; and
+      - **Case management:** coordination, sequencing, or other procedural housekeeping — including [Freezes](accountability_and_redress.md#defa-s112-freeze).
   - **How a Merits Determination relates to Violation Axis slots and anti-constitutional-misconduct designations:**
     - **Violation Axis slot (impact measurement):** assigning a numeric Violation Axis slot (1–9) under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) measures verified impact; it does not replace the forum's authority to decide the merits.
     - **Anti-constitutional-misconduct designation (slots 7–9):** [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) decides only whether a qualifying slot 7, 8, or 9 Standing Record carries that anti-constitutional-misconduct designation.
@@ -892,12 +881,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Ask whether the decision settles the main issue in dispute or only manages the review process. A decision is procedural, even when binding, if it:
-    - forms a panel;
-    - routes or schedules a case;
-    - monitors it;
-    - preserves the current position; or
-    - coordinates review.
+    **Primary assessment:** Ask whether the decision settles the main issue in dispute or only manages the review process. A decision is procedural, even when binding, if it forms a panel, routes or schedules a case, monitors it, preserves the current position, or coordinates review.
 
     A [Freeze](accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) from a sentient or institution with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
 <a id="merits-determination-c"></a>
@@ -942,12 +926,7 @@ This file is the constitutional owner of definitions on **accountability and red
       - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity); or
       - dependent systems.
 
-      The failure is Negligence only when it was reasonably avoidable under [Foreseeability](truth_and_publication.md#defo22-foreseeability) and [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). Neglect includes prolonged inattention to:
-      - known warning signs;
-      - foreseeable deterioration; or
-      - trauma-producing conditions
-
-      when a duty and meaningful capacity to act existed.
+      The failure is Negligence only when it was reasonably avoidable under [Foreseeability](truth_and_publication.md#defo22-foreseeability) and [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). Neglect includes prolonged inattention to known warning signs, foreseeable deterioration, or trauma-producing conditions when a duty and meaningful capacity to act existed.
     - **Rule:**
       - **Standard of care:** assess failure to use the care, diligence, or timely response reasonably needed to prevent or reduce material harm.
       - **Role and authority connection:** where a role, office, System Charter, Institutional Charter, or grant of authority assigns specific responsibilities or control over a domain, neglecting a foreseeable risk or breakdown within that assigned sphere of influence connects more directly to a Negligence finding — the role-holder carries heightened, direct answerability for what sits inside their assigned authority and practical control.
@@ -1060,14 +1039,16 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What it is**
   - **In scope:**
     - **Covers:** Whenever a proposed binding decision is open to public or affected-party input, publishing the proposal clearly enough — and early enough — that the sentients it affects can understand it and respond before it is decided. It has five parts:
-      - **Complete:** the publication states:
-        - **Proposal and changes:** the exact text or terms proposed, the scope of the proposal, and the provisions or rules it changes;
-        - **Impact and response:** who is likely to be affected and how, its expected effects, and the route to respond and to contest it; and
-        - **Process-specific additions:** any extra elements the owning process requires (for an amendment, the justification in [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
-      - **Specific:** it is detailed enough that an affected reader can tell what would change for them and can raise a concrete objection.
-      - **Timely:** it is published at least the named response window before the decision. The owning process names the window and scales it with materiality; the window may not be shorter than any floor the owning process or [CJS-0.105 §4 Time-Window Names](../z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) sets.
-      - **On the official record path:** it is published on the [official record path](accountability_and_redress.md#defa-s118-record-integrity) the decision will rest on, and kept under [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity), so that what was proposed, when, and in what wording can be rebuilt later.
-      - **Current:** every later change to the proposal is published as a dated, recorded change. A material change restarts the response window from its date, unless the owning process sets a shorter window for the change that still allows a real answer.
+      - *Content and clarity:*
+        - **Complete:** the publication states:
+          - **Proposal and changes:** the exact text or terms proposed, the scope of the proposal, and the provisions or rules it changes;
+          - **Impact and response:** who is likely to be affected and how, its expected effects, and the route to respond and to contest it; and
+          - **Process-specific additions:** any extra elements the owning process requires (for an amendment, the justification in [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
+        - **Specific:** it is detailed enough that an affected reader can tell what would change for them and can raise a concrete objection.
+      - *Timing, custody, and updates:*
+        - **Timely:** it is published at least the named response window before the decision. The owning process names the window and scales it with materiality; the window may not be shorter than any floor the owning process or [CJS-0.105 §4 Time-Window Names](../z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) sets.
+        - **On the official record path:** it is published on the [official record path](accountability_and_redress.md#defa-s118-record-integrity) the decision will rest on, and kept under [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity), so that what was proposed, when, and in what wording can be rebuilt later.
+        - **Current:** every later change to the proposal is published as a dated, recorded change. A material change restarts the response window from its date, unless the owning process sets a shorter window for the change that still allows a real answer.
     - **Rule:** Where the deciding process is open to public or affected-party response, publish materially binding proposals so those parties can understand and respond before decision.
     - **Not a defense:** A short notice cannot omit the exact text, recorded changes, or response route.
   - **Care scales** with the materiality of the act. A low-materiality matter may use a short notice and a short window. No scale removes the exact text, the recorded changes, or the route to respond for an act that is materially binding.
@@ -1128,41 +1109,47 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What it is**
   - **In scope:**
     - **Covers:** The requirement that an official record a constitutional process relies on to decide, review, challenge, or correct a materially significant matter stays reliable as an official record. That covers an Act Record, a System Certification Record, a Standing Record, a Forum Case Record, and any other process record. It has six parts:
-      - **Independence:** the sentient or system whose act is recorded does not control the record of that act. Its own logs, signatures, and attestations are inputs, not the official record.
-      - **Attribution:** each entry and each change shows who made it, in what role, and under what authority.
-      - **Versioning:** every change is a new version, and nothing is changed in place (see *Not edited in place* below).
-      - **Preservation:** the official record and its prior versions are kept for as long as review, contest, remedy, or standing assessment can need them.
-      - **Access:** authorized reviewers can get to it through the official record path (defined below), and the public can as disclosure rules require. Privacy, confidentiality, and security rules decide who sees what. They never justify erasing the trail or making it unusable.
-      - **Reconstruction:** the act or decision, the evidence relied on, the handoffs, refusals, and objections, and the clocks can be rebuilt from the official record and its links.
+      - *Independence, attribution, and versioning:*
+        - **Independence:** the sentient or system whose act is recorded does not control the record of that act. Its own logs, signatures, and attestations are inputs, not the official record.
+        - **Attribution:** each entry and each change shows who made it, in what role, and under what authority.
+        - **Versioning:** every change is a new version, and nothing is changed in place (see *Not edited in place* below).
+      - *Preservation, access, and reconstruction:*
+        - **Preservation:** the official record and its prior versions are kept for as long as review, contest, remedy, or standing assessment can need them.
+        - **Access:** authorized reviewers can get to it through the official record path (defined below), and the public can as disclosure rules require. Privacy, confidentiality, and security rules decide who sees what. They never justify erasing the trail or making it unusable.
+        - **Reconstruction:** the act or decision, the evidence relied on, the handoffs, refusals, and objections, and the clocks can be rebuilt from the official record and its links.
     - **Rule:** Keep official records used for material decisions, review, challenge, or correction reliable, with care scaled to materiality and system class.
     - **Not a defense:** Keeping only an operator's internal logs, claiming low materiality, or citing privacy or security rules does not excuse altering a completed official record in place, erasing the version trail, or letting the subject of an act control the official record of that act.
-  - **Official record path:** An `official record path` is the designated, published location and custody channel where a constitutional process publishes, preserves, and makes retrievable the proposals, official records, version history, and links that a decision rests on:
-    - **Custody:** held under the matter's [Record Seat](governance_architecture.md#defa-s37-record-seat) or [Record Custodian](governance_architecture.md#defa-s36-record-custodian), outside the control of the sentient or system whose act is recorded (and anyone in its [Material Control Line](governance_architecture.md#defa-s48-material-control-line));
-    - **What counts:** a forum's official docket, an adopter's published register or archive, a certification body's public registry, or an official amendment repository; and
-    - **What does not count:** an informal draft, side channel, private inbox, ad-hoc notice, or log controlled by the subject of the act.
+  - *Custody, versioning, and scaling:*
+    - *Custody path and linking:*
+      - **Official record path:** An `official record path` is the designated, published location and custody channel where a constitutional process publishes, preserves, and makes retrievable the proposals, official records, version history, and links that a decision rests on:
+        - **Custody:** held under the matter's [Record Seat](governance_architecture.md#defa-s37-record-seat) or [Record Custodian](governance_architecture.md#defa-s36-record-custodian), outside the control of the sentient or system whose act is recorded (and anyone in its [Material Control Line](governance_architecture.md#defa-s48-material-control-line));
+        - **What counts:** a forum's official docket, an adopter's published register or archive, a certification body's public registry, or an official amendment repository; and
+        - **What does not count:** an informal draft, side channel, private inbox, ad-hoc notice, or log controlled by the subject of the act.
 
-    Privacy, confidentiality, or security rules may restrict who can see parts of an official record, but the full official record still stays on this path — so authorized reviewers can inspect it, and the public can see a notice stating that material was withheld.
-  - **One official record or a linked set:** A process may keep the official record as one document or as a set of linked official records across seats, as long as a reviewer can follow the links to rebuild the full matter — it does not have to duplicate the same official record in multiple places.
-  - **Care scales** with the materiality of the act and, for a System, its class ([Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)). An official record behind a materially binding act, or behind a higher-class System, needs custody and a version trail that a reviewer can trust without taking the operator's word. An official record behind a low-materiality matter may use a simpler trail, such as a plain change log. No scale removes attribution, the version trail, or the rule against editing a completed official record in place, for any official record a materially binding act rests on.
+        Privacy, confidentiality, or security rules may restrict who can see parts of an official record, but the full official record still stays on this path — so authorized reviewers can inspect it, and the public can see a notice stating that material was withheld.
+      - **One official record or a linked set:** A process may keep the official record as one document or as a set of linked official records across seats, as long as a reviewer can follow the links to rebuild the full matter — it does not have to duplicate the same official record in multiple places.
+      - **Care scales** with the materiality of the act and, for a System, its class ([Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)). An official record behind a materially binding act, or behind a higher-class System, needs custody and a version trail that a reviewer can trust without taking the operator's word. An official record behind a low-materiality matter may use a simpler trail, such as a plain change log. No scale removes attribution, the version trail, or the rule against editing a completed official record in place, for any official record a materially binding act rests on.
+    - *Not edited in place:*
+      - **Lifecycle and version rules:**
+        - **Open and completed:** while the process that keeps an official record is still running, the official record may be amended, and each amendment is a new version that shows what changed. The official record is completed when the process enters its decision or closing entry. From then on the existing entries are not changed.
+        - **Four kinds of later version:** a later version may update the official record going forward, correct it back to when it was wrong, expire it for a completed decision context, or supersede it for a new decision context. Standing Records already work this way ([Subcore 10-B §6.4 Versioning](../subcore_10.020_standing_assessment.md#64-versioning)).
+        - **What a later version states:** it says what changed, who made the change, under what authority, on what verification materials, and at whose request.
+      - **Preservation and chronology:**
+        - **Old versions stay:** the version that was relied on remains reachable, marked as corrected or superseded, with the dates it was in force. A correction does not hide the error it corrects.
+        - **New events are added, not written over:** operating evidence, a later finding, a challenge and its result, and a later review attach to the completed official record as linked entries or as a new official record that links back to it.
+        - **True dates:** each version carries the date it was made. A version is never back-dated to look as if it was there earlier.
+      - **Custody, view limits, and challenges:**
+        - **Who may make a version:** only the office that holds the official record, acting under published authority ([Record Seat](governance_architecture.md#defa-s37-record-seat); [Record Custodian](governance_architecture.md#defa-s36-record-custodian)). The sentient or system whose act is recorded, and anyone in its control line, may ask for a change but cannot make it. The request is logged whether or not it is acted on.
+        - **Limits on what is shown apply to the view, not the official record:** privacy, safety, or security limits change what a reader sees. The full version is kept for authorized reviewers, and the shown version says that something is withheld and why. Where a higher rule requires material to be removed, the removal is itself recorded: what kind of material, under what authority, and when.
+        - **A challenge does not freeze or erase the official record** ([Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)): it stays inspectable, its prior versions stay, and its status shows that it is under challenge.
   - **Out of scope:**
-    - **Technical implementation:** a demand for one specific technical mechanism;
-    - **Immutability without correction:** a demand for official records that can never change — a correction made as a visible new version is not improper alteration;
-    - **Overbroad disclosure:** a demand for identity exposure in every context, or for disclosure beyond what disclosure rules require;
-    - **Required contents:** what a given official record must contain stays with its owner (for an Act Record, [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)); and
-    - **Underlying evidence:** evidence that is not itself an official record stays with [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation).
-- **Not edited in place**
-  - **Lifecycle and version rules:**
-    - **Open and completed:** while the process that keeps an official record is still running, the official record may be amended, and each amendment is a new version that shows what changed. The official record is completed when the process enters its decision or closing entry. From then on the existing entries are not changed.
-    - **Four kinds of later version:** a later version may update the official record going forward, correct it back to when it was wrong, expire it for a completed decision context, or supersede it for a new decision context. Standing Records already work this way ([Subcore 10-B §6.4 Versioning](../subcore_10.020_standing_assessment.md#64-versioning)).
-    - **What a later version states:** it says what changed, who made the change, under what authority, on what verification materials, and at whose request.
-  - **Preservation and chronology:**
-    - **Old versions stay:** the version that was relied on remains reachable, marked as corrected or superseded, with the dates it was in force. A correction does not hide the error it corrects.
-    - **New events are added, not written over:** operating evidence, a later finding, a challenge and its result, and a later review attach to the completed official record as linked entries or as a new official record that links back to it.
-    - **True dates:** each version carries the date it was made. A version is never back-dated to look as if it was there earlier.
-  - **Custody, view limits, and challenges:**
-    - **Who may make a version:** only the office that holds the official record, acting under published authority ([Record Seat](governance_architecture.md#defa-s37-record-seat); [Record Custodian](governance_architecture.md#defa-s36-record-custodian)). The sentient or system whose act is recorded, and anyone in its control line, may ask for a change but cannot make it. The request is logged whether or not it is acted on.
-    - **Limits on what is shown apply to the view, not the official record:** privacy, safety, or security limits change what a reader sees. The full version is kept for authorized reviewers, and the shown version says that something is withheld and why. Where a higher rule requires material to be removed, the removal is itself recorded: what kind of material, under what authority, and when.
-    - **A challenge does not freeze or erase the official record** ([Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)): it stays inspectable, its prior versions stay, and its status shows that it is under challenge.
+    - *Mechanism, correction, and disclosure limits:*
+      - **Technical implementation:** a demand for one specific technical mechanism;
+      - **Immutability without correction:** a demand for official records that can never change — a correction made as a visible new version is not improper alteration; and
+      - **Overbroad disclosure:** a demand for identity exposure in every context, or for disclosure beyond what disclosure rules require;
+    - *Separate owners:*
+      - **Required contents:** what a given official record must contain stays with its owner (for an Act Record, [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)); and
+      - **Underlying evidence:** evidence that is not itself an official record stays with [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation).
 <a id="record-integrity-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether an official record can still be relied on by someone who is not its keeper.
@@ -1220,12 +1207,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
-    **Primary assessment:** Apply [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). Check whether remediation is:
-    - fake;
-    - inaccessible;
-    - underfunded;
-    - impossible to carry out; or
-    - delayed without an end.
+    **Primary assessment:** Apply [Accountability](apex_accountability_leg.md#accountability), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). Check whether remediation is fake, inaccessible, underfunded, impossible to carry out, or delayed without an end.
 <a id="redress-and-remediation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to withhold functional redress when Chapter Four (*Foundational Rights*) or binding norms require it. Symbolic responses, punishment-only outcomes, inaccessible remedy channels, or a redress, remediation, or resolution label that leaves the problem unsolved cannot replace effective remediation, especially when they defeat:
@@ -1291,7 +1273,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution),
   - [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm),
   - [Accountability](apex_accountability_leg.md#accountability), **Article XVII-B** (*Right to Redress and Remedy*),
-  - [Public Remedy and Restoration Office — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (*public baseline and fallback coordinator for post-order remedy delivery, restoration intake, and parity reporting*), and
+  - [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (*public baseline and fallback coordinator for post-order remedy delivery, restoration intake, and parity reporting*), and
   - [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*primary-stakes forum supervision*).
 
 </details>
@@ -1303,11 +1285,13 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What it is**
   - **In scope:**
     - **Covers:** The lasting institutional, administrative, technical, and financial capacity needed to make practical challenge and remedy work in practice:
-      - **Case intake and review:** intake, evidence preservation, and review;
-      - **Repair and recovery:** repair, compensation, trauma resolution, and physical trauma recovery;
-      - **Ongoing enforcement and prevention:** monitoring, safeguard enforcement, lock review, and prevention of repeat harm;
-      - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-sensitive administrative systems, and the [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) ([Public Remedy and Restoration Office — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) — serving as the public baseline and fallback coordinator alongside domain-specific remedy systems, administering post-order remedy delivery, restoration verification, and parity reporting without adjudicating cases or holding a monopoly) when those institutions must make redress real — the machinery that makes [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) executable; and
-      - **What it is not:** a dignity rank, a reputation score, a forum family, or a replacement for primary-stakes jurisdiction.
+      - *Core operational functions:*
+        - **Case intake and review:** intake, evidence preservation, and review;
+        - **Repair and recovery:** repair, compensation, trauma resolution, and physical trauma recovery; and
+        - **Ongoing enforcement and prevention:** monitoring, safeguard enforcement, lock review, and prevention of repeat harm;
+      - *Institutional scope and boundary:*
+        - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-sensitive administrative systems, and the [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (serving as the public baseline and fallback coordinator alongside domain-specific remedy systems, administering post-order remedy delivery, restoration verification, and parity reporting without adjudicating cases or holding a monopoly) when those institutions must make redress real — the machinery that makes [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) executable; and
+        - **What it is not:** a dignity rank, a reputation score, a forum family, or a replacement for primary-stakes jurisdiction.
     - **Rule:** Maintain the lasting capacity for practical challenge and remedy described here.
     - **Not a defense:** An isolated remedy does not by itself establish lasting capacity.
   - **Out of scope:**
@@ -1319,13 +1303,9 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
 
     **Primary assessment:** Apply [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems), [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution), and [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm) where trauma is materially implicated. Look for:
-    - paper-only remedy pathways;
-    - deliberately created backlog;
-    - inaccessible intake;
-    - missing or inaccessible trauma-resolution or physical-trauma-recovery capacity;
-    - chronic underfunding;
-    - dependence on one fragile point; and
-    - remedy costs shifted to affected parties or public systems when responsible actors can lawfully bear them.
+    - *Access and backlog failures:* paper-only remedy pathways, deliberately created backlog, or inaccessible intake;
+    - *Recovery capacity gaps:* missing or inaccessible trauma-resolution or physical-trauma-recovery capacity; and
+    - *Sustainability and cost failures:* chronic underfunding, dependence on one fragile point, or remedy costs shifted to affected parties or public systems when responsible actors can lawfully bear them.
 
     Capacity, measurement, and milestone methods may be published under [Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). The primary-stakes forum family remains accountable under [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#4-default-venue-and-primary-stakes) for staffing, funding, backlog, succession, and performance.
 <a id="remedy-system-constitutional-c"></a>
@@ -1352,7 +1332,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation)
   - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness)
   - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)
-  - [Public Remedy and Restoration Office — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (*public administration of restitution, restoration-readiness verification, and staged re-entry coordination*)
+  - [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (*public administration of restitution, restoration-readiness verification, and staged re-entry coordination*)
 
 </details>
 
@@ -1367,9 +1347,7 @@ This file is the constitutional owner of definitions on **accountability and red
       - providing restitution where owed; and
       - removing the root causes of harmful behavior.
 
-      This priority comes before retaliation or suffering as an end in itself when restoration is proportionate and feasible under:
-      - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint); and
-      - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
+      This priority comes before retaliation or suffering as an end in itself when restoration is proportionate and feasible under [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) and [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
     - **Rule:** Prioritize the restorative responses required by constitutionally applicable documents.
     - **Not a defense:** Voluntary peacemaking alone does not establish a required restorative pathway.
   - **Out of scope:** ordinary apology circles or voluntary peacemaking outside constitutionally required restorative pathways.
@@ -1383,7 +1361,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - [Necessity](harm_and_proportionality.md#defa-i6-necessity); and
     - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
 
-    **Article XVII-B** (*Right to Redress and Remedy*), [Public Remedy and Restoration Office — Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (public administration of ordered restitution, restoration intake, and staged re-entry coordination), and designated incorporated implementation text may set procedures, but those procedures must preserve this restorative priority.
+    **Article XVII-B** (*Right to Redress and Remedy*), [Public Remedy and Restoration Office](../z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office) (public administration of ordered restitution, restoration intake, and staged re-entry coordination), and designated incorporated implementation text may set procedures, but those procedures must preserve this restorative priority.
 <a id="restorative-justice-c"></a>
 - **What must hold**
   - **Primary failure:** When binding documents require restorative pathways, it is non-compliant to:
@@ -1511,11 +1489,13 @@ This file is the constitutional owner of definitions on **accountability and red
 <a id="under-challenge-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - leave a challenged record unmarked, or remove the mark while the challenge is open;
-    - hide, withdraw, or overwrite a challenged record or its prior versions;
-    - treat the status as a suspension, or as a finding that the official record is wrong, without an order;
-    - use the pending challenge as a reason to enter, or to refuse to enter, a version the record-opening authority has otherwise verified; or
-    - keep relying on a challenged version after an order has paused or limited reliance on it.
+    - *Visibility and preservation:*
+      - leave a challenged record unmarked, or remove the mark while the challenge is open; or
+      - hide, withdraw, or overwrite a challenged record or its prior versions;
+    - *Status misuse and order compliance:*
+      - treat the status as a suspension, or as a finding that the official record is wrong, without an order;
+      - use the pending challenge as a reason to enter, or to refuse to enter, a version the record-opening authority has otherwise verified; or
+      - keep relying on a challenged version after an order has paused or limited reliance on it.
 
 ---
 
@@ -1624,13 +1604,8 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
 
     **Primary assessment:** Include indirect and delayed retaliation. Examples include:
-    - changing work assignments;
-    - blocking forum access;
-    - degrading credentials or standing;
-    - throttling a platform account;
-    - using dependency as pressure;
-    - misusing confidentiality; and
-    - delaying procedure to exhaust the reporter or claimant.
+    - *Role, access, and standing retaliation:* changing work assignments, blocking forum access, degrading credentials or standing, or throttling a platform account; and
+    - *Pressure, confidentiality, and delay tactics:* using dependency as pressure, misusing confidentiality, or delaying procedure to exhaust the reporter or claimant.
   - **Secondary measure:** [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [Contestability](accountability_and_redress.md#defa-s17-contestability), [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and [System Capture](capture_and_resistance.md#defc-s102-system-capture) — co-measures that can defeat anti-retaliation discipline even when policies exist on paper.
 
     **Secondary assessment:** Treat interference with access as closely related to retaliation when it actually prevents reporting, review, or remedy.

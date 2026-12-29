@@ -2239,44 +2239,12 @@
       "snippet": "ungrouped | 6.1.2 Actors in Scope | - **Givers and receivers:**"
     },
     {
-      "key": "subcore_15.020_forum_case_seats_contest_routing.md::623795f8993b",
-      "snippet": "ungrouped | 5. Certification Contest Paths | - The **published record challenge path** is the ordinary first step for an ordinary dispute about t"
-    },
-    {
-      "key": "subcore_15.020_forum_case_seats_contest_routing.md::8a985f167b8d",
-      "snippet": "ungrouped | 8. Review-Body Assignment and the Constitutional Review Panel | - be selected through a published, auditable, multi-source appointment, rotation, or"
-    },
-    {
-      "key": "subcore_15.020_forum_case_seats_contest_routing.md::8f7e35298d1f",
-      "snippet": "ungrouped | 8. Review-Body Assignment and the Constitutional Review Panel | - ordinary party-bound appeals may be heard by a conflict-screened appellate or seco"
-    },
-    {
-      "key": "subcore_15.020_forum_case_seats_contest_routing.md::b11c91633411",
-      "snippet": "ungrouped | 8. Review-Body Assignment and the Constitutional Review Panel | - retry ordinary facts, credibility, sanctions, technical standards, ecological meri"
-    },
-    {
       "key": "subcore_16.010_shared_technical_standards.md::e69700e896e0",
       "snippet": "ungrouped | 6. Research and Uncertainty-Reduction Authority | - independent research;"
     },
     {
       "key": "subcore_16.020_stage_targets_outer_bounds.md::80b81a6b0bfb",
       "snippet": "ungrouped | 4. Restricted-Evidence Timing | - time to secure authorized access;"
-    },
-    {
-      "key": "subcore_16.040_forum_record_retention_custody.md::66206f57a0f7",
-      "snippet": "ungrouped | 4. Retention Classes and Physical Backup | - **When:** at closing, which is final disposition with no review pending, the system makes one phys"
-    },
-    {
-      "key": "subcore_16.040_forum_record_retention_custody.md::9bcf11e8e6b5",
-      "snippet": "ungrouped | 4. Retention Classes and Physical Backup | - a decision, order, or reasoned record that ends or shapes the merits of a matter;"
-    },
-    {
-      "key": "subcore_16.040_forum_record_retention_custody.md::9d49d8fb37d9",
-      "snippet": "ungrouped | 3. Access Classes | - **party-facing** — available to parties or affected sentients subject to lawful privacy, safety, a"
-    },
-    {
-      "key": "subcore_16.040_forum_record_retention_custody.md::d8ef43124eaf",
-      "snippet": "ungrouped | 4. Retention Classes and Physical Backup | - constitutional holdings and general doctrine, including alignment rulings that set doctrine and qu"
     },
     {
       "key": "subcore_18.010_special_enforcement.md::ecc1d84b61f4",
@@ -2327,22 +2295,6 @@
       "snippet": "overlong | 6.3 Statistical Process Control and Correction | - **Security incidents:** count, for its own cases, the exposures of protection data, unsafe contact"
     },
     {
-      "key": "subcore_18.060_exceptional_powers_oversight.md::5b917dcd0df0",
-      "snippet": "ungrouped | 8. Act Records and Expiring Secrecy | - **Act Records:** each covered body keeps an Act Record of each use of an exceptional power as **Ar"
-    },
-    {
-      "key": "subcore_18.060_exceptional_powers_oversight.md::7cf5f129125b",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **Coverage:** which public bodies are covered (§3 *Which Bodies It Covers*);"
-    },
-    {
-      "key": "subcore_18.060_exceptional_powers_oversight.md::ad357575a945",
-      "snippet": "ungrouped | 13. Statistical Process Control | - **Use:** uses of force, detentions, and covert measures, by kind and by region;"
-    },
-    {
-      "key": "subcore_18.060_exceptional_powers_oversight.md::c905b9447610",
-      "snippet": "ungrouped | 12.2 What Closer Attention Means | - **Every case reviewed:** the Exceptional Powers Review Office reviews every case, not a sample;"
-    },
-    {
       "key": "subcore_18.070_defense.md::799258275f83",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **Mission:** what the forces are for and what they may never do (§3 *Mission and Limits*);"
     },
@@ -2373,22 +2325,6 @@
     {
       "key": "z_corpus_forum/cf_15.430_forum_forensic_analytical_support.md::eb6aa33bf57c",
       "snippet": "ungrouped | CF-15.430 §6 Evidence Custody and Method Records | - chain-of-custody documentation;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md::07f2a6c9f649",
-      "snippet": "ungrouped | CF-15.435 §4 Where the Investigative Service Belongs | - independence and conflict control;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md::4096aec0a3e4",
-      "snippet": "ungrouped | CF-15.435 §5 What Investigators May Do | - receive complaints, protected disclosures, referrals, and self-initiated matters within lawful sco"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md::423c2010952b",
-      "snippet": "ungrouped | CF-15.435 §8 Rights, Secrecy, and Protected Activity | - the lawful objective;"
-    },
-    {
-      "key": "z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md::db8737bee5b0",
-      "snippet": "ungrouped | CF-15.435 §5 What Investigators May Do | - exercise arrest, detention, search, seizure, surveillance, force, compulsory-process, or secrecy-c"
     },
     {
       "key": "z_corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md::00b00e81bc7b",
@@ -2495,22 +2431,6 @@
       "snippet": "ungrouped | CI-4.260 §3: Institutional Interfaces and Local Duties | - **consultation-record custody** — who receives, stores, tracks versions of, and publishes"
     },
     {
-      "key": "z_corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md::13b74d1d0439",
-      "snippet": "ungrouped | CI-4.265 §3: Institutional Interfaces and Local Duties | - **registry owner** — who maintains the public searchable registry and entry format;"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md::3a3a7a3b0088",
-      "snippet": "ungrouped | CI-4.265 §3: Institutional Interfaces and Local Duties | - **published expiry schedule** — when each claim or exclusivity term is scheduled to end o"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md::4edc44533fb5",
-      "snippet": "ungrouped | CI-4.265 §3: Institutional Interfaces and Local Duties | - [**CJS-3.130 §17**](../z_corpus_joint_structure/cjs_03.130_continuity_operations.md#cjs-3"
-    },
-    {
-      "key": "z_corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md::db498f770f61",
-      "snippet": "ungrouped | CI-4.265 §1: Purpose, Role, and Scope | - **The basic idea** — reward real contribution and disclosure, but do not let reward become durable"
-    },
-    {
       "key": "z_corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md::de13709d4de3",
       "snippet": "ungrouped | CI-4.270 §1: Purpose, Role, and Scope | - **The basic idea** — material empirical or analytical claims must be publishable with enough metho"
     },
@@ -2611,132 +2531,8 @@
       "snippet": "ungrouped | CS-4.345 §7 Non-Experimental Systems | - **Development**: construction, experimentation, and early iteration"
     },
     {
-      "key": "z_corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md::1e26d28e3c1d",
-      "snippet": "ungrouped | 7.1 Evidence-Quality Gates and Information-Integrity Escalation (High-Impact Decisions) | - **Gate 1 (source authenticity):** claim provenance and c"
-    },
-    {
-      "key": "z_corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md::5ed7c7394d4f",
-      "snippet": "ungrouped | CS-4.355: Subversion Response, Replacement, and Reconstitution | - the definitional and scaling requirements in **Sentient Constitution Chapter Thre"
-    },
-    {
-      "key": "z_corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md::a9e762007245",
-      "snippet": "ungrouped | CS-4.355: Subversion Response, Replacement, and Reconstitution | - **CJS-3.130 §20** (*reversibility and containment terms*);"
-    },
-    {
-      "key": "z_corpus_systems/cs_04.355_subversion_response_replacement_reconstitution.md::d711a426eba2",
-      "snippet": "ungrouped | CS-4.355 §5 Replacement and Reconstitution Procedure | - **define trusted baseline and integrity acceptance criteria before re-entry**"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::12c6a06e1c6b",
-      "snippet": "ungrouped | Def.A-S1.15 Negligence | - sentients;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::1952ba1e19d2",
-      "snippet": "ungrouped | Def.A-S1.12 Freeze | - use informal delay or silence instead of a documented Freeze when one is required;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::224fa85260d2",
-      "snippet": "ungrouped | Def.A-S1.14 Merits Determination | - forms a panel;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::2c001b57e574",
-      "snippet": "ungrouped | Def.A-S1 Accountability, Contestability, and Redress Pathways | - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-p"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::2d162b246deb",
-      "snippet": "ungrouped | Def.A-S1.14 Merits Determination | - **In scope:**"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::4ddeb0efbd70",
-      "snippet": "ungrouped | Def.A-S1 Accountability, Contestability, and Redress Pathways | - [Binding Order](accountability_and_redress.md#defa-s14-binding-order) — a formal, "
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::50f791b867d1",
-      "snippet": "ungrouped | Def.A-S1.13 Interim Hold | - the named sentient and the one role, authority, gated pathway, or matter limited;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::576290ef40d3",
-      "snippet": "ungrouped | Def.A-S1.18 Record Integrity | - **Technical implementation:** a demand for one specific technical mechanism;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::7836fc27a796",
-      "snippet": "ungrouped | Def.A-S1.17 Proposal Publication Integrity | - **Complete:** the publication states:"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::7b13055ca9c6",
-      "snippet": "ungrouped | Def.A-S1.9 Enforcement Record | - a special-enforcement step taken with no Enforcement Record, or one issued late without an immedia"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::8336fddd552d",
-      "snippet": "overlong | Def.A-S1.21 Remedy System | - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-s"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::83c18322feb2",
-      "snippet": "ungrouped | Def.A-S1 Accountability, Contestability, and Redress Pathways | - [Accountability](apex_accountability_leg.md#accountability) — attribution of respo"
-    },
-    {
       "key": "z_subcore_definitions/accountability_and_redress.md::8641e47a3f15",
       "snippet": "overlong | Def.A-S1.18 Record Integrity | - **Care scales** with the materiality of the act and, for a System, its class ([Subcore 8-B §3 Syst"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::8cb75ebf1cf3",
-      "snippet": "ungrouped | Def.A-S1.18 Record Integrity | - **What it is**"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::95a4f58cc7f8",
-      "snippet": "ungrouped | Def.A-S1.22 Restorative Justice | - restoring affected sentients' agentic [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbein"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::9e51fbbb113a",
-      "snippet": "ungrouped | Def.A-S1.6 Collective Accountability Failure | - duty;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::a74f365bf9db",
-      "snippet": "ungrouped | Def.A-S1.12 Freeze | - pause an action;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::af99dadc1063",
-      "snippet": "ungrouped | Def.A-S1.21 Remedy System | - **Case intake and review:** intake, evidence preservation, and review;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::bf59810ec842",
-      "snippet": "ungrouped | Def.A-S1.19 Redress and Remediation | - fake;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::c6e5c86e42c2",
-      "snippet": "ungrouped | Def.A-S1.21 Remedy System | - paper-only remedy pathways;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::c85474afc9fa",
-      "snippet": "ungrouped | Def.A-S1.12 Freeze | - what is paused — action, reliance, finalization, or enforcement;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::d5ef4c49285b",
-      "snippet": "ungrouped | Def.A-S1.9 Enforcement Record | - the [binding order](accountability_and_redress.md#defa-s14-binding-order) being carried out;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::e93d66773265",
-      "snippet": "ungrouped | Def.A-S1.8 Due Process | - timely notice;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::eba735cfbc00",
-      "snippet": "ungrouped | Def.A-S1.13 Interim Hold | - require disclosure and monitoring;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::f3a0e205a799",
-      "snippet": "ungrouped | Def.A-S2.2 Protected Reporting Retaliation and Access Interference | - changing work assignments;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::f50a5c8623d9",
-      "snippet": "ungrouped | Def.A-S1.24 Under Challenge | - leave a challenged record unmarked, or remove the mark while the challenge is open;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::f8e81fe055dc",
-      "snippet": "ungrouped | Def.A-S1.18 Record Integrity | - **Independence:** the sentient or system whose act is recorded does not control the record of that"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::f9e325b384a8",
-      "snippet": "ungrouped | Def.A-S1.18 Record Integrity | - **In scope:**"
     },
     {
       "key": "z_subcore_definitions/adoption_and_transition.md::1ffca3524f9b",
@@ -3055,22 +2851,6 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every material public contract is competed openly on scoring weights published before bids open, w"
     },
     {
-      "key": "z_subcore_offices/subcore_07.finance_tax.md::62e186994464",
-      "snippet": "ungrouped | 9. Working with the Other Offices | - **The Public Audit Office:** verifies the office's certified figures and its payments in order und"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.finance_tax.md::759736cf9c3a",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - only an assembly sets a tax, and the office applies the rules the same way for everyone, with no p"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.finance_tax.md::9f5d84dc7757",
-      "snippet": "ungrouped | 6.1 Raising the Money | - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Sc"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.finance_tax.md::a1507632191a",
-      "snippet": "ungrouped | 10. Records, Audit, and Challenge | - **Public trail:** its forecasting and certification methods, published before it uses them, and ea"
-    },
-    {
       "key": "z_subcore_offices/subcore_07.living_health.md::c2f870d1537f",
       "snippet": "ungrouped | 4.1 What It Watches | - **Disease:** infectious disease, outbreaks, and resistance to treatment;"
     },
@@ -3079,40 +2859,8 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - no institution can start, end, or avoid a duty, or gain funds, promotions, or powers, on a figure "
     },
     {
-      "key": "z_subcore_offices/subcore_07.planning_policy.md::09e74525443b",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every evaluation is public, with its data, methods, and confidence;"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.planning_policy.md::bc509062e1af",
-      "snippet": "ungrouped | 9.4 Blind Evaluation | - **Where possible:** evaluators work from a copy of the proposal with the sponsor's name, party, an"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.planning_policy.md::de6081b43d04",
-      "snippet": "ungrouped | 7. Timing, Response, and No Veto | - [§7.1 Before the Decision](#71-before-the-decision): when the evaluation must be published;"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.planning_policy.md::e6b0c93d45e7",
-      "snippet": "ungrouped | 10. Open Decision-Making Models | - [§10.1 What Is Published](#101-what-is-published): the models, data, and guides;"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.planning_stewardship.md::35300bfb56b4",
-      "snippet": "ungrouped | 7. Stewardship Plans and Progress Reports | - [§7.1 Who Must Plan](#71-who-must-plan): who must plan;"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.planning_stewardship.md::920d45aec17f",
-      "snippet": "ungrouped | 3.1 Who Sits | - **Competency gate:** the competency gate covers foresight and scenario methods, ecology, demograph"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.planning_stewardship.md::99e0b654e9a4",
-      "snippet": "ungrouped | 7.4 Review and Limits | - **Review:** the office reads every plan and report it receives and writes a short public review of"
-    },
-    {
       "key": "z_subcore_offices/subcore_07.planning_stewardship.md::bc3474d2521e",
       "snippet": "overlong-prose | 2. Why the Public Stewardship Office Exists | Those who govern answer to the sentients alive and able to vote now, over terms of a few years. C"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.planning_stewardship.md::e21154239b7d",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - the outlook and guidance are public, with their evidence and confidence;"
     },
     {
       "key": "z_subcore_offices/subcore_07.records_creation_and_invention.md::203cb24e5afe",
