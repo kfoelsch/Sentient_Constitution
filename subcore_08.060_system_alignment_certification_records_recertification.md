@@ -38,7 +38,9 @@
 
 Subcore 8-F is the constitutional owner of these parts of system alignment certification:
 
-- **Phase V, Record:** the **System Certification Record** ([§3 System Certification Record](#3-system-certification-record)), the single home for what goes on the System Certification Record. The findings from the Subcore 8-B evaluations are recorded there. That section completes the one System Certification Record opened for forum review, so no separate System Certification Record is made for the decision;
+- **Phase V, Record:** the **System Certification Record** ([§3 System Certification Record](#3-system-certification-record)), the single home for what goes on the System Certification Record. The findings from the Subcore 8-B evaluations are recorded there.
+
+  That section completes the one System Certification Record opened for forum review, so no separate System Certification Record is made for the decision;
 - **Phase VIa, Operate and recertify:** **recertification and reopening** ([§4 Recertification and Reopening](#4-recertification-and-reopening)) and the **challenge path** ([§5 Challenging a Certification](#5-challenging-a-certification)); and
 - **Phase VIb, Standing bridge** ([§6 Relationship to Standing](#6-relationship-to-standing)): the **standing bridge**.
 
@@ -144,7 +146,8 @@ Systems change after they are certified: new versions ship, owners change, and r
     - [Materially Binding Act Record](z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
     - [Record Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity) (*the reliability rule this section applies to the System Certification Record*);
   - **Act records and oversight:**
-    - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9); Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
+    - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9);
+    - Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*);
     - [**Def.O1** *Transparency, Auditability, and Verification*](z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - Downstream: [§4](#4-recertification-and-reopening) (*recertification and reopening*); [§6.3](#63-verified-input-gate) (*verified-input gate*); [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*forum case records, Standing-Record contests*).
 - Read with:
@@ -177,9 +180,11 @@ A **System Certification Record** is bounded, reviewable, scope-bound, time-boun
     - **A new pass is a new decision** ([§4 Recertification and Reopening](#4-recertification-and-reopening)): a [later certification pass](z_subcore_definitions/system_certification.md#defc-i8-certification-pass) is a new decision context and opens a new System Certification Record.
   - **material-impact profile:** how much the system can affect sentients.
   - **System Version:** which version of the system is being certified.
-    - **Dependencies go with the System Version:** the System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance that sentients place on it (its dependency types, recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)). A material change in either can reopen review ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
+    - **Dependencies go with the System Version:** the System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance that sentients place on it (its dependency types, recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)).
+
+      A material change in either can reopen review ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
     - **Two kinds of versions:** the System Version is the one listed above, while the System Certification Record has its own **Record Versions**:
-      - Correcting a finished System Certification Record adds a new Record Version of the same System Certification Record; it does not change the System Version and does not open a new System Certification Record, because the decision it supports is the same.
+      - Correcting a finished System Certification Record adds a new Record Version of the same System Certification Record. It does not change the System Version and does not open a new System Certification Record, because the decision it supports is the same.
       - The Record Version that was relied on stays on file, marked as corrected ([Record Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity)).
 - **Who and what:**
   - **operator or steward:** who runs or looks after the system.
@@ -435,7 +440,9 @@ Classification misalignment, overdue reviews, System Charter mismatches, or inst
   - classification misalignment.
 - **System Charter and operator governance:**
   - a [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) amendment, a mismatch between the System Charter and behavior, operation materially outside chartered scope, or an overdue scheduled System Charter review;
-  - a governance violation of an Institution whose [portfolio](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i33-portfolio) includes the System (a determination that its governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or a cause finding that places another System's misalignment in the Institution), as [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) defines it. Only a material one reopens.
+  - a governance violation of an Institution whose [portfolio](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i33-portfolio) includes the System, as [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) defines it (a determination that its governance failed, a denial or revocation of the Institution on a governance-related ground, or a cause finding that places another System's misalignment in the Institution).
+
+    Only a material one reopens.
 
 <a id="423-evaluation-misalignment-and-continuity"></a>
 

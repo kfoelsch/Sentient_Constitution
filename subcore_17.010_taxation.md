@@ -276,7 +276,9 @@ A tax may be used on purpose to make those who cause a measurable harm to others
 **Discouragement rule.** Where the purpose of a tax is to discourage an activity that adults may lawfully choose, such as gambling or the use of intoxicants, the rate follows these rules instead of the cost-of-harm rate above:
 
 - **High enough to discourage:** the rate is set to make the activity noticeably costlier, so that it is discouraged.
-- **Not high enough to feed crime:** the rate stays below the level at which the activity moves to unlicensed, smuggled, or criminal supply. Each year the revenue office publishes an estimate of the share of each taxed activity that takes place outside lawful supply. Where that part is material or rising, the assembly lowers the rate or strengthens enforcement against unlawful supply, and says which in its Act Record.
+- **Not high enough to feed crime:** the rate stays below the level at which the activity moves to unlicensed, smuggled, or criminal supply.
+
+  Each year the revenue office publishes an estimate of the share of each taxed activity that takes place outside lawful supply. Where that part is material or rising, the assembly lowers the rate or strengthens enforcement against unlawful supply, and says which in its Act Record.
 - **Not a ban:** a discouragement tax does not forbid the activity, and its rate is never set so high that it works as a ban in place of a general rule.
 - **Help, not only price:** the assembly reports with each budget what it spends on prevention and on treatment for dependence, alongside what the tax raises.
 
@@ -357,7 +359,9 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 
 Tax incentives are restricted to technologies and industries on the independent strategic-development list:
 
-- **The stewardship list:** a tax incentive may support only a technology or industry on the **strategic-development list** that the [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office) publishes with its stewardship guidance under [Public Stewardship Office §6.2 Strategic-Development List](z_subcore_offices/subcore_07.planning_stewardship.md#62-strategic-development-list), drawing on its Long-Term Outlook. The office is independent of the assemblies that grant incentives, so no assembly can add an entry for those it wishes to favor. Each entry states:
+- **The stewardship list:** a tax incentive may support only a technology or industry on the **strategic-development list** that the [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office) publishes with its stewardship guidance under [Public Stewardship Office §6.2 Strategic-Development List](z_subcore_offices/subcore_07.planning_stewardship.md#62-strategic-development-list), drawing on its Long-Term Outlook.
+
+  The office is independent of the assemblies that grant incentives, so no assembly can add an entry for those it wishes to favor. Each entry states:
   - the technology or industry, defined so that any taxpayer can tell whether its activity qualifies;
   - why its development serves the [Flourishing](core_00.000_preamble.md#flourishing) or [Continuity](core_00.000_preamble.md#continuity) aim, such as clean energy, public-health capacity, supply of what the polity cannot safely do without, or research that markets underfund;
   - why markets will not develop it enough without help, and why a tax incentive serves better than a grant, a loan, a public purchase, or a rule; and
@@ -444,7 +448,9 @@ Permit allocation protects survival needs first, auctions the remainder, and cap
 
 A steep local surcharge prevents permit trading from concentrating harm in particular places:
 
-- **When it applies:** on top of the permit, a holder pays a concentration charge for each unit it releases or uses in a place where harm is concentrated. It counts the local harm that comes with the traded pressure too, such as the soot released along with a greenhouse gas. It applies to old and new sources alike, and never to what sentients need to survive.
+- **When it applies:** on top of the permit, a holder pays a concentration charge for each unit it releases or uses in a place where harm is concentrated.
+
+  It counts the local harm that comes with the traded pressure too, such as the soot released along with a greenhouse gas. It applies to old and new sources alike, and never to what sentients need to survive.
 - **How high it is:** it starts well before a place reaches its local limit and climbs steeply from there. The assembly sets it by a published schedule, high enough that cutting the harm is almost always cheaper than concentrating it, and raises it whenever the results show it is too low.
 - **What it never buys:** paying it never allows a place to go over its local limit.
 - **Where the money goes:** first to protecting and repairing the places and communities that bear the harm.
@@ -527,7 +533,7 @@ Taxation requires an enacted general rule within the tier's matters and prospect
 
 - **Tax without a general rule:** levy a tax, or set or change a rate, base, or tax break, other than by the assembly's general rule.
   - An executive may not be given power to set rates.
-  - A standby tax schedule under [Public Tax Office §7.4 The Standby Tax Schedule](z_subcore_offices/subcore_07.finance_tax.md#74-the-standby-tax-schedule) is a general rule, and the office that switches it on sets no rate; its notice may be served in advance, as [Public Tax Office §7.3 Early Warning](z_subcore_offices/subcore_07.finance_tax.md#73-early-warning) provides.
+  - A standby tax schedule under [Public Tax Office §7.4 The Standby Tax Schedule](z_subcore_offices/subcore_07.finance_tax.md#74-the-standby-tax-schedule) is a general rule, and the office that switches it on sets no rate. Its notice may be served in advance, as [Public Tax Office §7.3 Early Warning](z_subcore_offices/subcore_07.finance_tax.md#73-early-warning) provides.
 - **Tax outside its tier:** tax a matter outside the tier's published matters under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers).
 - **Tax in an emergency without a rule:** an emergency under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) does not unlock any power to tax.
 - **Tax backward:** impose a new tax, a higher rate, or a narrower tax break on income, transactions, or holdings from before the rule was enacted. A change that only lowers tax may apply backward.
@@ -673,7 +679,10 @@ The revenue office answers non-compliance with the lightest step that will work,
 
 Penalties and interest follow these rules:
 
-- **Proportionate:** a penalty fits the fault and the amount. **Default ceilings:** no penalty for an honest mistake; up to twenty percent of the shortfall for carelessness; up to seventy-five percent for deliberate concealment.
+- **Proportionate:** a penalty fits the fault and the amount. **Default ceilings:**
+  - no penalty for an honest mistake;
+  - up to twenty percent of the shortfall for carelessness; and
+  - up to seventy-five percent for deliberate concealment.
 - **Reduced for coming forward:** a taxpayer who discloses a shortfall before the office finds it pays a reduced penalty or none.
 - **Interest is not a penalty:** interest on late tax is set by a published measure of the cost of money, not to punish.
 - **Same for all:** the schedule applies alike to sentients and institutions of every size.

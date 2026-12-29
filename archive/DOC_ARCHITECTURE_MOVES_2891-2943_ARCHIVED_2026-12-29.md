@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2942
+# Archived doc_architecture move history: moves 2891–2943
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -117,3 +117,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and forty-first move (Chapter Eleven sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_11.000_contribution_consequences.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.
 
 **Two thousand nine hundred and forty-second move (Chapter Thirteen sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_13.000_final_effect_restoration_enforcement.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.
+
+**Two thousand nine hundred and forty-third move (Chapter Nineteen sign-off renewed, custodian, asked in the project thread, 2026-12-28; wording and record only).** In `core_19.000_governance.md`, three office names that appeared twice in a row after the renaming of move 2919 now appear once. No rule changed. The custodian renewed sign-off for `core_19.000_governance.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.

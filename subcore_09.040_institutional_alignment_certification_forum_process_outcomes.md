@@ -188,7 +188,9 @@ Urgent safeguards, contestability, and anti-bypass rules apply throughout:
 
 A forum host, a certifying body, an Institutional Certification Record office, a verifying authority, or any other organized body that takes part in certifications is an [Institution](z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution) where it meets that definition, and this file applies to it as to any other Institution of its class.
 
-- **No self-judging:** Its own pass is led and reviewed by a forum outside it and outside its [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line). Where the question is the forum family's own bias, capture, conflict, or process abuse, the backup routing of the [Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) cross-forum anti-self-judging rule and [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) applies.
+- **No self-judging:** Its own pass is led and reviewed by a forum outside it and outside its [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
+
+  Where the question is the forum family's own bias, capture, conflict, or process abuse, the backup routing of the [Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) cross-forum anti-self-judging rule and [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) applies.
 - **No circle:** A participating body does not hold a seat in the certification of an institution that holds a seat in its own, directly or through a chain of institutions that returns to the first within one recertification cycle. A certification pass that would close a circle routes to an institution outside it.
 - **Seats stay apart:** Taking part in another institution's certification, including by holding a seat in it, gives a participating body no advantage of its own.
   - **No hold over the other institution:** it gives no power over how that institution responds to its certification, such as its answer to findings, certification conditions, or challenges.
@@ -204,7 +206,9 @@ A forum host, a certifying body, an Institutional Certification Record office, a
 
 - Upstream:
   - **Outcomes and status:**
-    - [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4), including [Subcore 8-D §4.2](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction), [Subcore 8-D §4.3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct), [Subcore 8-D §4.4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation), and [Subcore 8-D §4.5](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation);
+    - [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (S8-D §4), including:
+      - [Subcore 8-D §4.2](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) and [Subcore 8-D §4.3](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct);
+      - [Subcore 8-D §4.4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation) and [Subcore 8-D §4.5](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation);
     - [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification);
   - **Governance evidence:**
     - [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline);
@@ -257,7 +261,9 @@ An Institution of Class A, B, or C waits to begin operations until it is found r
 
 **Go-live still gates the Systems.** A new System, or a material expansion of one, goes live only through its own certification, whatever the Institution's status. The Institution's status can inform that decision, but it can never make it:
 
-- **Evidence, not an outcome for the System:** When one of the Institution's Systems is up for certification, the Institution's status is one piece of evidence about how that System is run, what drives it, and whether sentients can challenge it ([Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline)). On its own it never certifies a System and never blocks one.
+- **Evidence, not an outcome for the System:** When one of the Institution's Systems is up for certification, the Institution's status is one piece of evidence about how that System is run, what drives it, and whether sentients can challenge it ([Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline)).
+
+  On its own it never certifies a System and never blocks one.
 - **A higher bar after a denial or revocation:** If the Institution has been denied or has lost its certification, anyone asking to launch a new System or make a major expansion that depends on it has more to prove:
   - They have to show that what they are relying on about the Institution is still solid enough, even with that finding on record ([§4.5 Effects of Denial and Revocation for an Institution](#45-effects-of-denial-and-revocation-for-an-institution), effect item 3).
 
@@ -327,7 +333,7 @@ Two points are specific to an Institution:
 
 [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) applies to an Institution, with the roles and added factors set out in full in [Subcore 9-C §5 Remediation Readiness Factors](subcore_09.030_institutional_certification_seats_sequence_readiness.md#5-remediation-readiness-factors). Its guarantees are:
 
-- **No judging its own readiness:** the Institution's governing authority carries the case and supplies the evidence; the lead Integrity Forum decides the finding.
+- **No judging its own readiness:** the Institution's governing authority carries the case and supplies the evidence. The lead Integrity Forum decides the finding.
 - **Institution-specific factors:** willingness and capacity are judged on Subcore 8-D's factors and on what only an Institution can do, such as changing its own reward structure, replacing an office-holder found not authentic, restoring independent seat placements, and having the authority, funds, staff, and succession plan for the work.
 - **Verifiable correction only:** a correction that no independent verifying authority can test, with the access and time it is actually given, is not capacity.
 - **One System, one readiness check:** an Institution that runs exactly one System gets one readiness check, which states its denial grounds separately for the System and the Institution.
@@ -355,7 +361,7 @@ Denial and revocation grounds bind the forum, and protection comes before status
 
 Fair process applies before an outcome is final, and an Institution may reapply afterward:
 
-- **Fair process:** the Institution gets notice of the finding and the evidence, a window to answer, the contestability chain, and reasons on the Institutional Certification Record; urgent protection may be ordered at once and the process runs afterward.
+- **Fair process:** the Institution gets notice of the finding and the evidence, a window to answer, the contestability chain, and reasons on the Institutional Certification Record. Urgent protection may be ordered at once and the process runs afterward.
 - **Not a permanent bar:** after a denial or revocation, the Institution may seek certification again.
 
 <a id="443-one-system-and-effects"></a>
@@ -377,7 +383,7 @@ Single-System Institutions are evaluated on separate denial or revocation ground
 
 - *Status, notice, and portfolio weight (items 1–3):*
   - **Item 1 — Status:** The Institution is published as Not Certified and may not describe itself as certified.
-  - **Item 2 — Notice:** Those who rely on the Institution are told, and so are the forums of each System in its portfolio; the lead forum that publishes the outcome sees that this is done:
+  - **Item 2 — Notice:** Those who rely on the Institution are told, and so are the forums of each System in its portfolio. The lead forum that publishes the outcome sees that this is done:
     - Where [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) applies, the same notice carries the request to reopen and runs on the giver, clock, and defaults of that section, and the *Systems notified* entry of the Institutional Certification Record covers both.
   - **Item 3 — Weight in its Systems' certifications:**
     - The status is adverse evidence under [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) when each System in its portfolio is certified.
@@ -393,7 +399,9 @@ Single-System Institutions are evaluated on separate denial or revocation ground
 
       That forum alone decides any suspension, receivership, structural separation, or dissolution. This file creates none of them.
     - **To the forum over a named sentient:** If the certification finding turns on an unauthentic holder or a sentient using the Institution to commit a violation, the lead forum also refers those facts to the sentient's forum.
-    - **To a lock or an Interim Hold:** For a verified finding of violation, the matter goes to the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). If an institutional case meets only the [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) grounds, use the procedure in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold rests on that sentient's authority, never on the Institution.
+    - **To a lock or an Interim Hold:** For a verified finding of violation, the matter goes to the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
+
+      If an institutional case meets only the [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) grounds, use the procedure in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold rests on that sentient's authority, never on the Institution.
   - **Item 6 — Standing:** Only through [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). This holds for a denial of a first certification too: the findings behind it may supply input under [Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome), on the same terms as any other.
 
 An Institution that is Not Certified may continue to exist, publish its Institutional Charter, operate, and apply again on the terms of Subcore 8-D §4.4.5 (*Not a Permanent Bar*). It may not exercise new material authority until a recertification clears that authority ([Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)).
