@@ -212,7 +212,7 @@ The vote or decision is recorded on the Forum Case Record, with dissent recorded
   - A steward decision needs the recorded agreement of every steward then holding the role. An abstention or a missing vote is not agreement.
 - **No manufactured result:**
   - Creating, appointing, or seating members, decision-makers, or stewards in order to form a majority or a unanimous decision is non-compliant conduct by whoever does it.
-  - Removing, suspending, or replacing a steward in order to reach a unanimous decision is also non-compliant conduct by whoever does it, and a decision reached that way does not meet the hearing gate.
+  - Removing, holding out, or replacing a steward in order to reach a unanimous decision is also non-compliant conduct by whoever does it, and a decision reached that way does not meet the hearing gate.
 - **Separate decision:** A **Constitutional Forum** panel that voted to bring a proposal to hearing does not decide it. The determination is made by a panel with no overlapping decision-makers, drawn from the constitutional-review reserve roster maintained under **CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 
 ##### 3.2.5 Amendment Comment Window
