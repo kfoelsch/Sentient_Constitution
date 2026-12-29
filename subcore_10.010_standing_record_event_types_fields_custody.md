@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 10-A is the constitutional owner of four pieces of Standing Record detail: the **event-type tables** that help name what kind of help or harm a verified Standing Record describes, the **fields** each Standing Record must carry, where a Standing Record goes when a **System Charter or Institutional Charter leaves a seat unnamed**, and how **informal and small-scope work** is verified and held.
+Subcore 10-A is the constitutional owner of four pieces of Standing Record detail. It holds the **event-type tables** that help name what kind of help or harm a verified Standing Record describes, and the **fields** each Standing Record must carry. It also covers where a Standing Record goes when a **System Charter or Institutional Charter leaves a seat unnamed**, and how **informal and small-scope work** is verified and held.
 
 ---
 

@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 9-C is the constitutional owner of the **detailed adaptations of Subcore 8-D to an Institution's certification**: who holds each of the four seats, which forum family leads and which holds each component, how participation, urgent protection, and contest apply, which added factors decide an Institution's remediation readiness, and how denial and revocation grounds are applied, including the one-System rule.
+Subcore 9-C is the constitutional owner of the **detailed adaptations of Subcore 8-D to an Institution's certification**. It names who holds each of the four seats, which forum family leads and which holds each component, and how participation, urgent protection, and contest apply. It also sets which added factors decide an Institution's remediation readiness, and how denial and revocation grounds are applied, including the one-System rule.
 
 ---
 

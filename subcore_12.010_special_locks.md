@@ -157,7 +157,7 @@ Lifting or narrowing the lock requires an independent restoration record outside
 
 ##### 3.2.1 Trigger and What the Lock Closes
 
-This lock is triggered by a verified violation finding that the subject corrupted, captured, coerced, gamed, or otherwise materially abused a **stakeholder-participation** pathway — including false or inflated stake claims, coercive participation-weight extraction, vote-buying or comparable influence-buying in binding stakeholder choice, concealment of material conflicts in stakeholder representation, or using stakeholder voice to capture the affected system, institution, or bounded decision domain.
+This lock is triggered by a verified violation finding that the subject corrupted, captured, coerced, gamed, or otherwise materially abused a **stakeholder-participation** pathway. Covered abuses include false or inflated stake claims, coercive participation-weight extraction, vote-buying or comparable influence-buying in binding stakeholder choice, concealment of material conflicts in stakeholder representation, or using stakeholder voice to capture the affected system, institution, or bounded decision domain.
 
 It closes the affected stakeholder-participation pathway without touching governance voting or Rights-Floor minimums:
 
