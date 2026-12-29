@@ -883,6 +883,21 @@
       "run": "auto",
       "writes": false
     },
+    "trace-routing-prose-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "support-doc-pointer-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "custodian-signoff-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
