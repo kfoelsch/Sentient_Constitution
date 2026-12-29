@@ -1178,6 +1178,26 @@
       "run": "auto",
       "writes": false
     },
+    "corpus-paths-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "archive-logs-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "scoring-v1-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "definition-index-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
