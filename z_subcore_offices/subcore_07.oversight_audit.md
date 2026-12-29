@@ -166,7 +166,7 @@ This section lists the figures the office verifies, says how audit information r
 
 *In plain terms: these are the numbers the office checks.*
 
-The office verifies figures across capacity, funding and deadlines, public pay, and certification and disclosure.
+The office verifies figures across capacity, funding and deadlines, public pay, and certification and disclosure. It also checks the access that the watchers of shared record networks hold.
 
 <a id="411-capacity"></a>
 ##### 4.1.1 Capacity
@@ -204,6 +204,11 @@ The office verifies challenged certification figures, higher-class process monit
 - **Process monitoring:** the statistical method of each Class B process, and the method and figures of each Class A process, under [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires);
 - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-F §8 Disclosure Audits](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences; and
 - **Integrity maps and trigger logs:** the integrity control map and integrity trigger log of each institution of Class L or higher and each covered body, by random and pinpointed audit under [Subcore 4-F §3.6 Outside Checks](../subcore_04.060_integrity_triggers_enforcement.md#36-outside-checks). The office sees every log in full at any time. It does not investigate the triggers.
+
+<a id="415-access-held-by-the-watchers"></a>
+##### 4.1.5 Access Held by the Watchers
+
+The office checks the permissions held by the [Public Data Protection Office](subcore_07.records_data_protection.md#public-data-protection-office) and by the steward of each shared record network, so that neither builds up surveillance access, under [Subcore 4-B §8.5 No One Builds Up Access](../subcore_04.020_data_governance_and_control.md#85-no-one-builds-up-access).
 
 Implementation text may add figures to the list. It may not remove one.
 

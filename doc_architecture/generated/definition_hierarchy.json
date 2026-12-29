@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:54:24+00:00",
+  "generated_at": "2026-12-29T00:20:50+00:00",
   "source": "ai_corpus/indexes/definition_registry.json",
   "overrides": "tools/architecture/hierarchy_overrides.json",
   "entry_count": 358,
@@ -1203,15 +1203,12 @@
       "term": "Covered Body",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#covered-body",
-      "line_start": 639,
+      "line_start": 641,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -1266,15 +1263,12 @@
       "term": "Decentralization",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#decentralization",
-      "line_start": 688,
+      "line_start": 690,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -2175,15 +2169,12 @@
       "term": "Governance",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#governance",
-      "line_start": 748,
+      "line_start": 750,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -2403,15 +2394,12 @@
       "term": "Independence",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#independent",
-      "line_start": 816,
+      "line_start": 818,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -2663,15 +2651,12 @@
       "term": "Integrity Trigger",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#integrity-trigger",
-      "line_start": 882,
+      "line_start": 884,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -2694,15 +2679,12 @@
       "term": "Interested Party",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#interested-party",
-      "line_start": 936,
+      "line_start": 938,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -2896,15 +2878,12 @@
       "term": "Major Influencer",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#major-influencer",
-      "line_start": 1004,
+      "line_start": 1006,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -2959,15 +2938,12 @@
       "term": "Material Control Line",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#material-control-line",
-      "line_start": 1052,
+      "line_start": 1054,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -3997,15 +3973,12 @@
       "term": "Public Figure",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#public-figure",
-      "line_start": 1116,
+      "line_start": 1118,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -4135,15 +4108,12 @@
       "term": "Record Seat",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#record-seat",
-      "line_start": 447,
+      "line_start": 449,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -4151,15 +4121,12 @@
       "term": "Record-Opening Authority",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#record-opening-authority",
-      "line_start": 500,
+      "line_start": 502,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -4718,15 +4685,12 @@
       "term": "Standardization",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#standardization",
-      "line_start": 1163,
+      "line_start": 1165,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },
@@ -5374,15 +5338,12 @@
       "term": "Verify-or-Authorize Seat",
       "canonical_file": "z_subcore_definitions/governance_architecture.md",
       "anchor": "#verify-or-authorize-seat",
-      "line_start": 564,
+      "line_start": 566,
       "definition_class": "semi_independent",
-      "tetrad_leg": "Accountability",
+      "tetrad_leg": "cross-leg",
       "primary_aim": "cross-cutting",
       "aim_role": "cluster_member",
-      "ch00_measurement": [
-        "3.6 Accountability",
-        "3.7 Timeliness"
-      ],
+      "ch00_measurement": [],
       "cluster_id": null,
       "notes": ""
     },

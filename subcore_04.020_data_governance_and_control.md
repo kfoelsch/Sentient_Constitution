@@ -17,8 +17,9 @@
 - proportional access and handling;
 - cross-domain governance of typed data;
 - separation of data domains;
-- the **Type O** public baseline; and
-- sentients' control over their own data.
+- the **Type O** public baseline;
+- sentients' control over their own data; and
+- shared record networks for important public records.
 
 ### 1. Purpose, Role, and Scope
 <details>
@@ -31,11 +32,11 @@
 
 <br>
 
-*In plain terms: once data has a type, this Subcore says how it must be handled: the more a system affects others, the stricter its access, audit, and record-keeping; data domains stay apart; high-impact systems publish a public baseline; and sentients keep control of the data about themselves, including the right to see what is collected, take it with them, and have it deleted.*
+*In plain terms: once data has a type, this Subcore says how it must be handled: the more a system affects others, the stricter its access, audit, and record-keeping; data domains stay apart; high-impact systems publish a public baseline; and sentients keep control of the data about themselves, including the right to see what is collected, take it with them, and have it deleted. Important public records are kept on shared networks that no office owns.*
 
 **Purpose:** **Subcore 4-B** sets the handling rules that apply across all data types, so that typing data has real effect on how systems use it.
 
-**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) says how data is typed and which band each type sits in; [Subcore 4-C Open and Audit-Accessible Data Types](subcore_04.030_data_types_open_and_audit.md#subcore-4-c-open-and-audit-accessible-data-types-e-g-o), [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s), and [Subcore 4-E Creative Works and Commercial Grants](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t) set the duties of each type. **Subcore 4-B** sets what every type shares: proportional access, lifecycle and audit governance, separation and attribution, the **Type O** public baseline, and sentients' control over their own data.
+**Role:** [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) says how data is typed and which band each type sits in; [Subcore 4-C Open and Audit-Accessible Data Types](subcore_04.030_data_types_open_and_audit.md#subcore-4-c-open-and-audit-accessible-data-types-e-g-o), [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s), and [Subcore 4-E Creative Works and Commercial Grants](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t) set the duties of each type. **Subcore 4-B** sets what every type shares: proportional access, lifecycle and audit governance, separation and attribution, the **Type O** public baseline, sentients' control over their own data, and shared record networks.
 
 **Subcore scope:** Every system and institution that holds or processes data about sentients, the environment, or the info-sphere, with duties scaled to its class under **Subcore 8-A** (*System Classification*). The procedures for recording, disclosing, auditing, and challenging a system's handling stay in the systems corpus.
 
@@ -546,6 +547,93 @@ An operator may refuse or limit deletion only where **Necessity** requires, for:
   - functionality the sentient still wants, kept only with their ongoing consent — a deletion request withdraws that consent for the data it covers
 
 Each refusal must state its basis, what is kept, and for how long. Kept data must be limited to what the refusal requires and must not be used for anything else. Refusals are challengeable under **Article XVII-A** (*Reliability and Trustworthiness Baseline*).
+
+<a id="8-shared-record-networks"></a>
+### 8. Shared Record Networks
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*); [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
+- Read with: [Subcore 8-G §9 Failure and Recovery](subcore_08.070_duties_by_system_class.md#9-failure-and-recovery); **CS-4.330** (*Decentralized continuity and partition resilience*).
+- Downstream: [Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network).
+
+</details>
+
+<br>
+
+*In plain terms: no office owns the public's important records. Each kind of record has its own network, spread across many places and operators, so losing one loses nothing. An office can do only what its permission allows, and every use leaves a trace.*
+
+A **shared record network** is a protected part of the info-sphere that keeps one kind of public record. A public record is kept on one when several offices depend on it, or when losing or altering it could cost a sentient a right.
+
+Each kind of record comes under this section through a published rule that states what its network holds, which offices may do what, its system class, and its steward.
+
+<a id="81-permission-not-ownership"></a>
+
+#### 8.1 Permission, Not Ownership
+
+*In plain terms: offices use the network. They do not own it or the public records on it.*
+
+No office, operator, or adopter owns a shared record network:
+
+- **What an office holds:** a permission to do one kind of act, such as enter, check, or correct a public record, or ask a question of it. Each permission is published, limited to a stated purpose, and open to challenge, and it is withdrawn when misused.
+- **No one changes a public record alone:** the network refuses an entry that lacks the permissions it needs. No single operator can add, alter, or remove one.
+- **Corrections leave a trail:** a corrected version replaces the old one in use, and the earlier version stays in the trail.
+- **Every use is logged:** the log names who acted and under which permission.
+
+<a id="82-spread-so-that-nothing-is-lost"></a>
+
+#### 8.2 Spread So That Nothing Is Lost
+
+*In plain terms: the network has no single place, company, or office whose failure would take the public's records with it.*
+
+A shared record network survives the loss of any one of its parts:
+
+- **Spread three ways:** the network's connections, computing, and storage are each spread across independent operators in distant regions. The spread grows with the system class.
+- **The test:** the loss, seizure, or capture of any one operator, supplier, or region does not stop the network, and does not lose or change what it keeps.
+- **Working when cut off:** a region that is cut off keeps protecting rights. What it enters meanwhile is provisional until it is checked against the rest of the network.
+
+<a id="83-private-by-design"></a>
+
+#### 8.3 Private by Design
+
+*In plain terms: spreading copies widely must not spread what they say.*
+
+These limits hold however many copies exist:
+
+- **Operators cannot read private records:** those who run the machines hold only locked data, and no one holds a key that opens private records in bulk.
+- **The smallest answer:** an office that needs one fact gets that fact, often only a yes or no, and nothing more.
+- **Open to the sentient it is about:** each sentient can see what is kept about them and who used it. Other sentients' data stays protected, and only a forum may delay notice of a use, for a stated time.
+- **One network for each kind of record:** networks may share a design and machines, but never their contents. No one may search across them, or join them into one profile of a sentient. A link between two networks needs its own published rule under [§5.2 Constraint on cross-domain linkage](#52-constraint-on-cross-domain-linkage).
+
+<a id="84-someone-answers-for-it"></a>
+
+#### 8.4 Someone Answers for It
+
+*In plain terms: no owner does not mean no one is responsible.*
+
+Each network has someone who answers for it in public:
+
+- **Open design:** each network runs on a published design that independent experts can test and any qualified operator can run.
+- **Named steward:** each network has a steward that answers for its security and upkeep and publishes how it performs. The steward cannot read, enter, or change what the network keeps, and holds no other permission on that network.
+- **Shared by adopters:** adopters may run a network together. Sharing machines gives neither adopter a permission on what the other keeps there.
+
+<a id="85-no-one-builds-up-access"></a>
+
+#### 8.5 No One Builds Up Access
+
+*In plain terms: many small permissions can add up to surveillance. Access is therefore counted for each sentient who holds it, across every role and network, and an outside office watches the total.*
+
+Access is limited by its total, not one permission at a time:
+
+- **What is limited:**
+  - **The limit:** no sentient, team, or system may hold permissions that together would let them follow or profile another sentient, even where each permission is proper alone.
+  - **Every source counts:** permissions from every role, office, and network count together, including those held through someone they direct or a tool they control.
+  - **Earlier access counts:** what they could see under earlier roles counts while it could still be combined with the new permission.
+- **How it is enforced:**
+  - **Checked before it starts:** each new permission is checked against those already held, and the network refuses one that would cross the limit. A permission ends the day its role ends.
+  - **Watched from outside:** the [Public Data Protection Office](z_subcore_offices/subcore_07.records_data_protection.md#public-data-protection-office) watches who holds which permissions and how they are used, across all networks. It grants no permission on any network, and it never sees what the networks keep.
+  - **When the total looks too high:** the newest permission is paused, and the office that granted it must narrow or withdraw it. If they disagree, an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) decides.
+  - **The watcher is watched:** the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) watches the Public Data Protection Office and each network's steward in the same way.
 
 ---
 

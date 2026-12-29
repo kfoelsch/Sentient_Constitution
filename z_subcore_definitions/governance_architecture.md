@@ -415,13 +415,13 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 
 <br>
 
-*In plain terms: the Record Custodian is the office or institution that enters, keeps, and amends a Standing Record after an authority has authorized it. It keeps what was verified. It does not verify, and it does not hear a challenge. It cannot be the official record's subject, a claimant, a challenger, or anyone who controls or is controlled by them.*
+*In plain terms: the Record Custodian is the office or institution permitted to enter and amend a Standing Record after an authority has authorized it. The Standing Record itself is kept on a shared network that no office owns. The custodian does not verify, and it does not hear a challenge. It cannot be the official record's subject, a claimant, a challenger, or anyone who controls or is controlled by them.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The office or institution that holds the [Record Seat](governance_architecture.md#defa-s37-record-seat) for a [Standing Record](standing.md#defa312-standing-record): it enters each authorized version, holds it, controls versioning, publishes the challenge path, and answers for the official record's continuity. It may be placed by a [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](../subcore_10.020_standing_assessment.md#94-backup-record-custodian)).
+    - **Covers:** The office or institution that holds the [Record Seat](governance_architecture.md#defa-s37-record-seat) for a [Standing Record](standing.md#defa312-standing-record): it enters each authorized version, controls versioning, publishes the challenge path, and answers for the official record being complete and current. It may be placed by a [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), be a substitute holder for one official record, or be the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](../subcore_10.020_standing_assessment.md#94-backup-record-custodian)).
     - **Rule:** Assign the office or institution responsible for the Record Seat for the Standing Record.
-    - **Not a defense:** A copy holder or registrar does not by itself hold the Record Seat.
+    - **Not a defense:** A copy holder, registrar, or operator of the Standing Network ([Subcore 10-B §7.11 The Standing Network](../subcore_10.020_standing_assessment.md#711-the-standing-network)) does not by itself hold the Record Seat.
   - **Out of scope:** The [Record-Opening Authority](governance_architecture.md#defa-s38-record-opening-authority) that verifies and authorizes. The Contest Seat. A registrar that files and receipts. Incidental storage or a copy held without authority over the official record.
 <a id="record-custodian-a"></a>
 - **How to measure and assess**
@@ -430,7 +430,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     **Primary assessment:** Identify who holds each official record and each version. Check that the custodian was named before it acted, sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, claimant, and challenger, is not the authority for the same official record, and keeps version history and the published challenge path.
   - **Secondary measure:** [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Auditability](transparency_and_audit.md#defo11-auditability), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures for integrity, reconstruction, and correction.
 
-    **Secondary assessment:** Test whether a challenge was logged on receipt, whether custody passed with its full trail when a conflict or gap arose, and whether the custodian applied no effect and withheld no path.
+    **Secondary assessment:** Test whether a challenge was logged on receipt, whether custody passed by a logged transfer when a conflict or gap arose, and whether the custodian applied no effect and withheld no path.
 <a id="record-custodian-c"></a>
 - **What must hold**
   - **Primary failure:** any of these conditions applies
