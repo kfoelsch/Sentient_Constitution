@@ -529,7 +529,13 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§7.3 Dissent and Peaceful Protest](core_02.000_values_principles.md#73-dissent-and-peaceful-protest),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
-- Downstream: **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association, **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage, **Article XXVII-E** (*Safeguards on Covert Measures*) protected-activity shield, **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation, **Article XXVIII** (*Standing and Participation Status*), and the dissent protections in **Chapters Eight, Ten, Thirteen, and Fifteen**.
+- Downstream:
+  - **Article III-C** (*Labor and Economic Floor*) strikes and collective work stoppage;
+  - **Article XII-B** (*Non-Imposition and Consent in Association*) consent in association;
+  - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) stakeholder participation;
+  - **Article XXVII-E** (*Safeguards on Covert Measures*) protected-activity shield;
+  - **Article XXVIII** (*Standing and Participation Status*); and
+  - dissent protections in **Chapter Eight** (*System Alignment Certification*), **Chapter Ten** (*Standing Assessment*), **Chapter Thirteen** (*Final Standing Effect, Restoration, and Enforcement*), and **Chapter Fifteen** (*Standards, Routing, and Forum Cases*).
 - Read with: Chapter Three *Assembly*, [Public and Shared Spaces](z_subcore_definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces), [Chapter Three *Assembly, Collective Organization, and Institutional Formation*](z_subcore_definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) (where materially implicated); **Article XI-B** (*Ordinary Expression*).
 </details>
 

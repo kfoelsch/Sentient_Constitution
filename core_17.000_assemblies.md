@@ -340,13 +340,16 @@ Draws stay open, bounded to the response, and backed by refill and higher-tier s
 No emergency, however grave, unlocks these, and an election may be postponed only under a narrow rule:
 
 - **Never allowed under any type:**
-  - suspending the Rights Floor of Chapter Four;
-  - suspending forums or contest routes;
-  - detention without individual process;
-  - punishing peaceful dissent or protest under [Article XII-A](core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*);
-  - censorship, except narrow, time-limited operational secrets;
-  - extending any assembly or executive term, or changing the draw for sitting members; and
-  - postponing an election, except as *Elections* below allows.
+  - *Rights and due process:*
+    - suspending the Rights Floor of Chapter Four (*Foundational Rights*);
+    - suspending forums or contest routes; and
+    - detention without individual process.
+  - *Dissent and speech:*
+    - punishing peaceful dissent or protest under [Article XII-A](core_04.020_rights_part_c.md#article-xii-a-assembly-dissent-and-peaceful-protest) (*Assembly, Dissent, and Peaceful Protest*); and
+    - censorship, except narrow, time-limited operational secrets.
+  - *Terms and elections:*
+    - extending any assembly or executive term, or changing the draw for sitting members; and
+    - postponing an election, except as *Elections* below allows.
 - **Elections:** an election may be postponed only during mass displacement (including displacement caused by war or invasion), or an infrastructure or system failure, that makes a fair election impossible in the affected area. The Electoral Office, not the executive, certifies whether it does, under [Electoral Office §6 Emergencies](z_subcore_offices/subcore_07.services_electoral.md#6-emergencies).
   - Sitting members hold over only until the postponed election.
   - The election is held within 90 days after the emergency ends, and the draws for the upper assemblies resume with it.

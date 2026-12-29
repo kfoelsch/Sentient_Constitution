@@ -40,7 +40,7 @@ Chapter Twenty-One (*Amendment and Ratification*) is the constitutional owner of
 
 *In plain terms: a change can be substantively fine and still fail because of how it was made. This chapter is the procedural and paperwork spine for legitimate change, and it holds amendments to a procedure that is real: a published proposal, a clear chain of authority and custody that proves the text is the real one, and a contest path that works, so that independent reviewers and the public can challenge the change. A rights-affecting update must not snap irreversibly into place before those guardrails have actually run. Ticking procedural boxes cannot save a change that fails the substance check or the publication, custody, or contestability tests.*
 
-**Purpose:** This Constitution, including its [subcore](z_subcore_definitions/corpus_and_authority.md#subcore), and the implementation text in its [Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) may be amended to improve protection, clarity, binding effect, or institutional fitness under changing conditions. All three are amended by the one procedure in **section 3**. Every amendment is subject to **Chapter Twenty** (non-regression), **Chapter Twenty-Two** (supremacy and external-order interface), and the validity conditions in this chapter.
+**Purpose:** This Constitution, including its [subcore](z_subcore_definitions/corpus_and_authority.md#subcore), and the implementation text in its [Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) may be amended to improve protection, clarity, binding effect, or institutional fitness under changing conditions. All three are amended by the one procedure in **section 3**. Every amendment is subject to **Chapter Twenty** (*Non-Regression and Substantive Amendment Validity*), **Chapter Twenty-Two** (*Expansion, Supremacy, and External Legal Orders*), and the validity conditions in this chapter.
 
 **Role:** The chapter is the procedural half of change validity. It covers whether a change was made the right way, and what happens when it was not:
 
@@ -540,7 +540,7 @@ Adopters must maintain an identifiable adoption document. Examples include **joi
 
 - identify the custodian of the authoritative edition of this Constitution and its integrated implementation files.
 - be consistent with document-control expectations in [README.md](README.md) and the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) (authoritative corpus, edition identifier, custody chain).
-- be consistent with **Corpus** in Chapter Three ([core_03.000_definitions_home.md](z_subcore_definitions/corpus_and_authority.md#defi13-corpus)).
+- be consistent with **Corpus** in Chapter Three (*Foundational Definitions*) ([core_03.000_definitions_home.md](z_subcore_definitions/corpus_and_authority.md#defi13-corpus)).
 - where [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) is in adoption scope, name the reduction, cap, or interruption measures required by that Article in the adoption document or in incorporated implementation it pins — not a core-chosen numeric target.
 - point to the adopter's published [Adoption Transition Record](z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and, once it is published, its [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter), so a reader can find them ([§12.4 Adoption Transition Record and Adoption Charter](#124-adoption-transition-record-and-adoption-charter)).
 
@@ -588,6 +588,8 @@ The Adoption Transition Record is kept during the transition:
 
 The Adoption Charter is published at the final phase gate:
 
+**Gate and contents**
+
 - **The final phase gate:** When the adopter passes the final phase gate into the steady-state phase, it publishes an [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) that confirms or replaces the provisional entries, and the Adoption Transition Record is closed and archived. The steady-state phase does not begin until the Adoption Charter is published.
 - **Contents:** the Adoption Charter states:
   - **Who the adopter is and what it runs:**
@@ -604,7 +606,13 @@ The Adoption Charter is published at the final phase gate:
     - the [Level of Trust](z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust) extended to each other adopter, with its reasons, the technical advice it rests on, and any reasons for departing from that advice;
     - each [Inter-Adopter Standard](z_subcore_definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) agreed with other adopters;
     - the rules on which the adopter admits additional parties under [§12.3 Joining by Additional Parties](#123-joining-by-additional-parties), where it admits any.
-- **The gatekeeper contact:** The office-level contact for gatekeeper checks is a routing contact. It either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that apply and, where a map names no custodian for stakeholder Standing Records, the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian); [Chapter Five §6.6.2 Stakeholder Standing Records](core_05.000_charters.md#662-stakeholder-standing-records)). Its answer times are set by the check-answer window in [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+
+**Gatekeeper contact and publication**
+
+- **The gatekeeper contact:** The office-level contact for gatekeeper checks is a routing contact:
+  - it either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that apply;
+  - where a map names no custodian for stakeholder Standing Records, it routes to the Backup Record Custodian under [Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian) and [Chapter Five §6.6.2 Stakeholder Standing Records](core_05.000_charters.md#662-stakeholder-standing-records); and
+  - its answer times are set by the check-answer window in [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
 - **How it is published:** It is published as [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) and names offices and roles only. A named sentient's address, phone number, or other contact details are never published in it.
 
 <a id="1243-changes-vacancies-and-review"></a>

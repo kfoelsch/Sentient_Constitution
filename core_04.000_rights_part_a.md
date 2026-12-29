@@ -55,7 +55,7 @@ Chapter Four (*Foundational Rights*) is the constitutional owner of **Rights Flo
 
 **Role:** Where it sits:
 
-- It is read together with Chapters Two and Three: the principles, the definition rules, and the definitions, as set out below.
+- It is read together with Chapter Two (*Values, Principles, and Stewardship*) and Chapter Three (*Foundational Definitions*): the principles, the definition rules, and the definitions, as set out below.
 - Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters. Chapter Four (*Foundational Rights*) may point to them but must not restate or move their duties (**section 2.2**).
 - A verified violation can lead to a lock under Chapter Twelve (*Violation Consequences*), and verified danger can lead to detention, imprisonment, or another liberty restriction. Chapter Four (*Foundational Rights*) sets what each may reach: a lock may close a gated pathway tied to the verified risk, a liberty restriction must meet the restriction floors, and neither may push a sentient below the Rights Floor (**section 2.3**).
 
@@ -90,7 +90,7 @@ To legitimately pursue these Rights Floors, four duties must be followed, with t
 
 <a id="interpretive-boundaries"></a>
 
-**Interpretive Boundaries:** The rest of the Constitution sets the chapter-wide rules for reading Rights Floors together with Chapters Two and Three and locating their lawful boundaries — how this floor is understood, where its limits are, how it is checked, and how it is enforced. Unless a specific provision in this chapter says differently, every Rights Floor in Chapter Four (*Foundational Rights*) must be read together with:
+**Interpretive Boundaries:** The rest of the Constitution sets the chapter-wide rules for reading Rights Floors together with Chapter Two (*Values, Principles, and Stewardship*) and Chapter Three (*Foundational Definitions*) and locating their lawful boundaries — how this floor is understood, where its limits are, how it is checked, and how it is enforced. Unless a specific provision in this chapter says differently, every Rights Floor in Chapter Four (*Foundational Rights*) must be read together with:
 - **Chapter Two** (*Values and Principles*), including:
   - **value constraints** — Safety, Truth, Necessity, Proportionality, and weighing effects locally, in total, over time, and across systems;
   - **interaction discipline** — [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process);
@@ -196,10 +196,10 @@ Enforcement depends on real checks, not just rules on paper:
   - **Systems get verified before they go live:** [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) make sure materially impactful systems actually meet the rules before anyone relies on them at scale.
   - **You can challenge and audit unreliable systems:** **Article XVII** (*Right to Reliable and Trustworthy Systems*) gives sentients the right to challenge and audit systems that affect them.
 - **Challenging decisions and keeping access open**
-  - **Sentients can push back on certification decisions:** Chapters Eight to Ten also provide ways to contest the System Certification Record, demand stakeholder and accessibility review, keep supervisory sequencing in place, and challenge alignment decisions that do not hold up.
+  - **Sentients can push back on certification decisions:** Chapter Eight (*System Alignment Certification*) through Chapter Ten (*Standing Assessment*) also provide ways to contest the System Certification Record, demand stakeholder and accessibility review, keep supervisory sequencing in place, and challenge alignment decisions that do not hold up.
   - **Bureaucracy cannot block survival access:** **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*) prevents standing limits from becoming a back door that cuts sentients off from survival-critical protections.
 - **How the later chapters relate to this one**
-  - **Chapters Eight through Twenty form the practical pipeline:** Together they supply the key processes for contestability, verified classification, forum supervision, and timely remedy.
+  - **Chapter Eight (*System Alignment Certification*) through Chapter Twenty (*Non-Regression and Substantive Amendment Validity*) form the practical pipeline:** Together they supply the key processes for contestability, verified classification, forum supervision, and timely remedy.
   - **These tools enforce Chapter Four (*Foundational Rights*) — they do not replace it:** They help make Rights Floors real, but they may not shrink, bypass, or relocate the protections stated in this chapter.
 
 ##### 2.1.3 Interpretive Hubs
@@ -527,7 +527,9 @@ This Article sets out the floor that protects future generations:
 
 This Article sets out when highest scrutiny applies to existential and ecological-recovery risk, what the evaluation requires, who carries the burden, and how environmental stress from many sources is limited:
 
-- **Key terms:** This Article turns on two terms defined in Chapter Three:
+**Scope, scrutiny, and burden**
+
+- **Key terms:** This Article turns on two terms defined in Chapter Three (*Foundational Definitions*):
   - **[Existential Risk](z_subcore_definitions/safety_resilience_emergency.md#defc-s63-existential-risk):** the risk of harm large enough to threaten civilization-scale or survival-critical layers of sentient life, including rare, low-probability paths that would be catastrophic if they occurred. It does not cover ordinary local harm, reversible operational incidents, or routine safety issues.
   - **[Ecological Recovery Capacity](z_subcore_definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity):** the ability of ecosystems, living systems, and the environmental preconditions they support to regenerate, restore function, and keep sustaining sentient life after severe harm, depletion, or disruption. It does not mean operational system restore after a fault ([Self-Healing](z_subcore_definitions/safety_resilience_emergency.md#defc-s68-self-healing)), rollback of specific states ([Reversibility](z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility)), or commercial cost recovery.
 - **Scrutiny trigger:** Review under [highest scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#highest-scrutiny) is mandatory where a system, policy, infrastructure, coordinated activity, or governance decision creates a credible causal pathway to **Existential Risk** or to irreversible loss of **Ecological Recovery Capacity**.
@@ -544,6 +546,9 @@ This Article sets out when highest scrutiny applies to existential and ecologica
   - monitoring can detect the causal pathway early enough to interrupt it **before harm becomes irreversible**, and a named actor holds both the authority and the practical capacity to interrupt it.
   
   The burden is continuing: it must be met again on new material evidence, on expansion, and at intervals proportionate to the risk. Where it is not met, the activity is non-compliant, and consequences follow [Subcore 3-B §5 — Non-Compliance Findings, Violation Findings, and Standing](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing). Each authorization, continuation, or expansion determination under this Article is a [materially binding act](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act). Its [Act Record](z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record) must link the actor's showing and the reviewer's assessment, and must openly state uncertainty, assumptions, evidence limits, disagreement, and material gaps.
+
+**Limits, named measures, and environmental stress**
+
 - **Present benefit limit:** Present benefit does not justify disproportionate exposure of future sentients, systems critical to ecological recovery, or life-supporting ecological conditions to civilization-scale or survival-critical harm, or any natural ecosystem, at any scale, to irreversible loss of its [Ecological Recovery Capacity](z_subcore_definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity).
 - **Named measures:** Anyone seeking authorization, continuation, or expansion under this Article must name specific reduction, cap, or interruption measures in their [adoption document](core_21.000_amendment_ratification.md#122-adoption-document) or in incorporated implementation text within adoption scope — including harm to the climate system as an [Environmental Preconditions](z_subcore_definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) factor. Those measures must match the scale of the risk.
   - This Article still does not set a numeric target.

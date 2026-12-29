@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Nineteen** (*Governance and Legitimacy*), the **Constitutional Contract Layer** — constitutional legitimacy and stewardship requirements for governing authority, distinct from **Stakeholder System Participation** in already-authorized systems ([Preamble](core_00.000_preamble.md#preamble--foundational-requirements)). Amendment and adoption validity controls continue in [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Nineteen** (*Governance and Legitimacy*), the **Constitutional Contract Layer** — constitutional legitimacy and stewardship requirements for governing authority, distinct from **Stakeholder System Participation** in already-authorized systems ([Preamble](core_00.000_preamble.md#preamble--foundational-requirements)). Amendment and adoption validity controls continue in [Chapter Twenty — Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) through Chapter Twenty-Two (*Expansion, Supremacy, and External Legal Orders*). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
@@ -46,11 +46,11 @@ Chapter Nineteen (*Governance and Legitimacy*) is the constitutional owner of **
 
 - It takes the integrated constraint stack in [Chapter Two Values and Principles](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) and the [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floor as fixed.
 - **Sections 3 to 7** carry its stewardship and collective-choice requirements, and **section 8** keeps public functions running when the institution that holds them cannot.
-- Amendment and adoption validity continue in [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity).
+- Amendment and adoption validity continue in [Chapter Twenty — Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) through Chapter Twenty-Two (*Expansion, Supremacy, and External Legal Orders*).
 
 **Chapter scope:** The chapter sets constitutional requirements, not full operating detail. It leaves:
 
-- participation, due-process, and binding-adoption gates to Chapter Four (especially **Article XIV-A** (*Stakeholder System Participation and Representation*));
+- participation, due-process, and binding-adoption gates to Chapter Four (*Foundational Rights*) (especially **Article XIV-A** (*Stakeholder System Participation and Representation*));
 - **general** standing measurement to [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (Contribution Axis and Violation Axis: contribution **state**, violation nature, and every numeric impact slot);
 - **final anti-constitutional-misconduct designation (ACMD)** for qualifying **Violation Axis slot 7, 8, or 9** findings to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), which does not assign or move the numeric slot; and
 - detailed procedure, staffing, voting implementation, and execution protocols to designated implementation layers.
@@ -164,11 +164,16 @@ Sortition is governed by these rules:
 
 The active mechanism must be open to verification, and nothing short of it counts as authorization:
 
-- **Publication and Proportionality:** The active mechanism must be auditable. Audit records must include:
+- **Publication and audit records:** The active mechanism must be auditable. Audit records must include:
   - scope;
   - renewal or reauthorization cadence; and
   - material limits on delegated power.
-  Auditability must be proportionate to the classification under [CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and to **material impact** under Chapter Three ([*Material*](z_subcore_definitions/materiality_and_scrutiny.md#defo-s12-material), [*Dependency*](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency), [*Stakeholder*](z_subcore_definitions/collective_choice_and_association.md#defp-s61-stakeholder)).
+- **Proportionality of auditability:** Auditability must be proportionate to:
+  - the classification under [CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification); and
+  - **material impact** under Chapter Three (*Foundational Definitions*):
+    - [*Material*](z_subcore_definitions/materiality_and_scrutiny.md#defo-s12-material);
+    - [*Dependency*](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency); and
+    - [*Stakeholder*](z_subcore_definitions/collective_choice_and_association.md#defp-s61-stakeholder).
 - **Non-Usurpation:** Governing bodies may not treat silence, usage alone, or **marketing alignment** as substitute authorization. Deliberate adoption remains governed by [**Chapter twenty-one §12** (*Ratification and Adoption*)](core_21.000_amendment_ratification.md#12-ratification-and-adoption).
 
 <a id="314-contestation-correction-and-pluralism"></a>
@@ -216,7 +221,10 @@ Age is not a qualification for governing or for critical stewardship:
     - The same prohibition applies to roles under **Critical System Stewardship** as defined in **[CS-19.305 — Critical system stewardship](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**.
     - **Youth seat:** an institution may keep a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat) where the file that creates the institution requires one, or where [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) makes it the representation pathway. A youth seat is not an age requirement under this section, because it turns on developing status and not on age, it is a minority of the institution's seats, and no other seat on the institution is closed to anyone by age, life stage, or developing status.
     - **Competency**, **succession readiness**, and **fitness** standards remain governed by **Chapter Nineteen** (*Governance and Legitimacy*), section **6** (*Authorized Roles, Competency Development, and Contribution*), **[CS-19.305 — Critical system stewardship](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)**, designated implementation text, and the institutional family (e.g. appointment and role-pathway mechanics under **[CI-19.205](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*) and related sections) as applicable.
-    - Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, subject to [**Substantive Fairness**](z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), and [**Necessity**](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) in Chapter Three, and not used as **proxies** for age-based exclusion.
+    - Those standards must be **demonstrated** under **Subcores 3-A to 3-C**, and not used as **proxies** for age-based exclusion. They are subject to Chapter Three (*Foundational Definitions*):
+      - [**Substantive Fairness**](z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness);
+      - [**Proportionality**](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality); and
+      - [**Necessity**](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity).
 
 <a id="323-contested-selection-opposition-protection-and-peaceful-succession"></a>
 
@@ -307,12 +315,14 @@ Forums judge the very authorities that govern, so those authorities must not get
         - authority that is materially misaligned or captured;
         - denial of the peaceful-succession pathway; or
         - a threat to the **Rights Floor**, handled under **Chapter Four** (*Foundational Rights*) and adopted implementation procedure.
-    - **Stepped requirements:** designated implementation text may set requirements that step down as the term goes on, if they meet [**Substantive Fairness**](z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity), and [**Proportionality**](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) under **Chapter Two** and **Chapter Three, including its subcore**.
+    - **Stepped requirements:** designated implementation text may set requirements that step down as the term goes on, if they meet the standards under **Chapter Two** (*Values, Principles, and Stewardship*) and **Chapter Three** (*Foundational Definitions*), including its subcore:
+      - [**Substantive Fairness**](z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness);
+      - [**Necessity**](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity); and
+      - [**Proportionality**](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality).
 - **Procedural fairness:** Recall-class procedures must meet:
-    - the applicable **Chapter Four** requirements of the **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) family; and
+    - the applicable **Chapter Four** (*Foundational Rights*) requirements of the **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*) family; and
     - **Article XIV-C** (*Internal Roles, Accountability, and Due-Process Requirements*) where internal role process applies.
-
-    A recall must not stand in for removal for cause or discipline of one role holder where that conduct belongs in:
+- **Not a substitute for removal for cause:** A recall must not stand in for removal for cause or discipline of one role holder where that conduct belongs in:
     - the removal pathway of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways);
     - **[CI-19.205](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*); or
     - other incorporated procedure.
@@ -409,7 +419,7 @@ Direction must remain outcome-oriented rather than institution-preserving for it
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate); [Chapter Two §9.1](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (*Productive Capacity* as instrumental good).
-- Downstream: Outcome and proxy discipline continues through [§6](#6-voting-and-binding-collective-choice-protocols)–[§7](#7-authorized-roles-competency-development-and-contribution); Chapter Three (*Proxy Divergence*; *Constitutional Efficiency*; *Avoidable Burden*) as named in operative text.
+- Downstream: Outcome and proxy discipline continues through [§6](#6-voting-and-binding-collective-choice-protocols)–[§7](#7-authorized-roles-competency-development-and-contribution); Chapter Three (*Foundational Definitions*) (*Proxy Divergence*; *Constitutional Efficiency*; *Avoidable Burden*) as named in operative text.
 - Read with: [*Productive Capacity*](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) and related bounding definitions in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 </details>
 
@@ -419,7 +429,11 @@ Direction must remain outcome-oriented rather than institution-preserving for it
 
 **Value** is the durable creation and maintenance of constitutional outcomes. Those outcomes include survival-relevant and dignity-respecting conditions, trustworthy coordination, ecological and informational integrity, meaningful agency, and **preservation and durable expansion of productive capacity** as defined in **Chapter Three** (*Productive Capacity*) and **Chapter Two**, section 7.1.
 
-Productive capacity enters ecosystem value as an **instrumental good** supporting the other outcomes named in this subsection. It does not rank with Safety, Truth, or the Rights Floor in **Chapter Four**, and it is not satisfied by raw throughput, utilization, headcount, revenue, or other proxies that diverge from the underlying outcomes ([*Proxy Divergence*](z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence); [*Constitutional Efficiency*](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency); [*Avoidable Burden*](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+Productive capacity enters ecosystem value as an **instrumental good** supporting the other outcomes named in this subsection. It does not rank with Safety, Truth, or the Rights Floor in **Chapter Four** (*Foundational Rights*), and it is not satisfied by raw throughput, utilization, headcount, revenue, or other proxies that diverge from the underlying outcomes:
+
+- [*Proxy Divergence*](z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence);
+- [*Constitutional Efficiency*](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency); and
+- [*Avoidable Burden*](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
 
 Proxy indicators (financial or otherwise) may inform decisions only where they remain traceable to these outcomes and do not substitute for them.
 
@@ -463,7 +477,7 @@ These institutions are bounded:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§3](#3-authorization-and-legitimacy-of-governing-authority) documented legitimacy mechanism; [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) stewardship alignment for collective decisions.
-- Downstream: Subsections [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-stakeholder-choice); adoption documents, supremacy, and non-regression in [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md) as summarized in the **Cross-reference (Chapter Nineteen (*Governance and Legitimacy*))** note at the end of this section.
+- Downstream: Subsections [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-stakeholder-choice); adoption documents, supremacy, and non-regression in [Chapter Twenty — Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md) (20.000) through Chapter Twenty-Two (*Expansion, Supremacy, and External Legal Orders*) as summarized in the **Cross-reference (Chapter Nineteen (*Governance and Legitimacy*))** note at the end of this section.
 - Read with: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), especially [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) and related subarticles cited in §6.
 </details>
 
@@ -621,7 +635,9 @@ The seat types and boundaries are fixed in [Subcore 6-A §7 Seat Catalog — Pro
 
 Staffing and backup scale with the class of the system, through class-scaled seat staffing and competency-redundancy interlocks:
 
-- **What they combine:** the system class under **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, with the seat design under **[CI-19.205](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*); and
+- **What they combine:**
+  - the system class under **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery)** (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification); with
+  - the seat design under **[CI-19.205](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal)** (*Appointment, competency, rotation, and removal*); and
 - **Where they are applied:** through **CJS-23.110 §4** (*Class-Scaled Seat Staffing and Competency Redundancy*) and its routed owner hooks.
 
 <a id="72-development-pathways-and-incentives"></a>
