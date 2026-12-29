@@ -1118,6 +1118,26 @@
       "run": "auto",
       "writes": false
     },
+    "audit-scope-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "copy-suffix-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "best-practices-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "scenario-catalog-check-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
