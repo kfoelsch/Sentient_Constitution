@@ -202,10 +202,7 @@ Where a system materially affects how a community governs itself, Sentient Forum
 Where an institution is involved, Institutional Forums:
 
 - Supply the component findings on what the institution is allowed and charged to do, the scope it is supervised under, how it is classified, and whether it is meeting its duties, when those questions arise in a certification; and
-- Decide whether certification would preserve or defeat constitutionally protected floors. This applies when those floors are materially involved and any of these is true:
-  - an institution is a necessary party;
-  - the operator or steward is institutional; or
-  - institutional mandate or supervised compliance is the primary stake.
+- Decide whether certification would preserve or defeat constitutionally protected floors. This applies when those floors are materially involved and an institution is a necessary party, the operator or steward is institutional, or institutional mandate or supervised compliance is the primary stake.
 
   The floors are the Chapter Four Rights Floors in the [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) table. The decision includes evaluation under the matching domain section there, where its trigger applies. The floors are:
   - **Survival and education:**
@@ -250,29 +247,31 @@ Where an institution is involved, Institutional Forums:
 
 The **supervisory sequence** is the step-by-step order in which forums supervise a System Certification Record. Chapter Fifteen (*Standards, Routing, and Forum Cases*) may require a different lawful order when primary stakes, anti-self-judging protection, or certification routing applies. Otherwise, the default sequence is:
 
-1. **Lead coordination:** An **Integrity** forum leads each pass of official constitutional alignment certification, validation, or recertification, including a certification pass that ends in withdrawal or non-certification (except where Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lawful lead for the primary stake):
-   - It directs the record seat holder (see [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)) to open and maintain the one coordinated System Certification Record for that pass, which is completed in Phase V (see step 6).
-2. **Component findings:** Technical, Environment, Institutional, Sentient, Constitutional, and other assigned forum families each produce bounded component findings within their lawful jurisdiction:
-   - **Technical and environmental:**
-     - **Technical Forums** supply specifications, methods, tests, and technical adequacy findings. That includes [Sentience Status Adjudication](z_subcore_definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) component findings where [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) assigns that stake;
-     - **Environment Forums** supply required environmental-alignment component findings where there is material ecological exposure. That includes [Ecological Footprint](z_subcore_definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) evaluation under [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation) where attributable environmental burdens are material;
-   - **Institutional and community:**
-     - **Institutional Forums** supply required institutional-mandate and Rights Floor component findings where [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) assigns those stakes;
-     - **Sentient Forums** supply community-governance findings where the system materially affects how a community governs itself, and the Rights Floor component for community-level stakes, with Institutional Forums having the final say where the two conflict ([§4.2 Sentient Forums](#42-sentient-forums)); and
-   - **Constitutional and others:**
-     - **Constitutional** and other assigned forum families supply component findings for stakes that Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns to them.
-3. **Referral, sending for ruling, and freeze:** The lead forum must refer, send for ruling, or [freeze](z_subcore_definitions/accountability_and_redress.md#defa-s112-freeze) any component question that belongs mainly to another forum family. Until the required component work behind an authorization is finished, the lead forum cannot authorize the affected scope, and it cannot remove or significantly loosen the certification conditions of the affected scope. Required component work includes:
-   - any finding a component forum is required to give;
-   - a decision on any material objection (one that could affect the outcome);
-   - verification that any certification condition required before authorization has been met; and
-   - the answer to any question sent to another forum (a question for ruling), if the authorization depends on that answer.
-
-   Two rules keep this from being bypassed or from stalling the process:
-   - **Limited operation needs a completed finding:** A component authority may issue a completed finding that supports operation within set limits, under stated continuing certification conditions or corrective work (see [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate)). The finding must say why the permitted scope still protects the applicable Rights Floors, and what remains to be verified.
-   - **Silence is not approval:** An unanswered objection, a missing finding, or a component's silence never counts as authorization.
-4. **Integration for decision:** The lead forum integrates the component findings for decision. The record seat holder enters them in the one System Certification Record opened at step 1. The System Certification Record then states, as things stand when the decision is made: which forum or authority gave each component finding, what each finding says, every unresolved item, every certification condition, and every reliance limit.
-5. **Constitutional disposition:** If constitutional meaning, validity, or class-wide structural remedy is materially at issue, the lead forum must send the question for ruling or escalate under Chapter Fifteen (*Standards, Routing, and Forum Cases*) before treating the matter as finally resolved on that point.
-6. **Hand-off to Phase IV and Phase V:** The lead forum states the outcome under [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (Phase IV, Decide). The record seat holder then completes the System Certification Record under [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (Phase V, Record) by entering the outcome and the concerns raised in reaching it. No second record is opened for the decision.
+- *Intake, component findings, and holds (steps 1–3):*
+  - **Step 1 — Lead coordination:** An **Integrity** forum leads each pass of official constitutional alignment certification, validation, or recertification, including a certification pass that ends in withdrawal or non-certification (except where Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lawful lead for the primary stake):
+    - It directs the record seat holder (see [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)) to open and maintain the one coordinated System Certification Record for that pass, which is completed in Phase V (see step 6).
+  - **Step 2 — Component findings:** Technical, Environment, Institutional, Sentient, Constitutional, and other assigned forum families each produce bounded component findings within their lawful jurisdiction:
+    - **Technical and environmental:**
+      - **Technical Forums** supply specifications, methods, tests, and technical adequacy findings. That includes [Sentience Status Adjudication](z_subcore_definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) component findings where [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) assigns that stake;
+      - **Environment Forums** supply required environmental-alignment component findings where there is material ecological exposure. That includes [Ecological Footprint](z_subcore_definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) evaluation under [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation) where attributable environmental burdens are material;
+    - **Institutional and community:**
+      - **Institutional Forums** supply required institutional-mandate and Rights Floor component findings where [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) assigns those stakes;
+      - **Sentient Forums** supply community-governance findings where the system materially affects how a community governs itself, and the Rights Floor component for community-level stakes, with Institutional Forums having the final say where the two conflict ([§4.2 Sentient Forums](#42-sentient-forums)); and
+    - **Constitutional and others:**
+      - **Constitutional** and other assigned forum families supply component findings for stakes that Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns to them.
+  - **Step 3 — Referral, sending for ruling, and freeze:** The lead forum must refer, send for ruling, or [freeze](z_subcore_definitions/accountability_and_redress.md#defa-s112-freeze) any component question that belongs mainly to another forum family. Until the required component work behind an authorization is finished, the lead forum cannot authorize the affected scope, and it cannot remove or significantly loosen the certification conditions of the affected scope.
+    - *Required component work:*
+      - any finding a component forum is required to give;
+      - a decision on any material objection (one that could affect the outcome);
+      - verification that any certification condition required before authorization has been met; and
+      - the answer to any question sent to another forum (a question for ruling), if the authorization depends on that answer.
+    - *Anti-bypass and anti-stall rules:*
+      - **Limited operation needs a completed finding:** A component authority may issue a completed finding that supports operation within set limits, under stated continuing certification conditions or corrective work (see [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate)). The finding must say why the permitted scope still protects the applicable Rights Floors, and what remains to be verified.
+      - **Silence is not approval:** An unanswered objection, a missing finding, or a component's silence never counts as authorization.
+- *Integration, constitutional ruling, and completion (steps 4–6):*
+  - **Step 4 — Integration for decision:** The lead forum integrates the component findings for decision. The record seat holder enters them in the one System Certification Record opened at step 1. The System Certification Record then states, as things stand when the decision is made: which forum or authority gave each component finding, what each finding says, every unresolved item, every certification condition, and every reliance limit.
+  - **Step 5 — Constitutional disposition:** If constitutional meaning, validity, or class-wide structural remedy is materially at issue, the lead forum must send the question for ruling or escalate under Chapter Fifteen (*Standards, Routing, and Forum Cases*) before treating the matter as finally resolved on that point.
+  - **Step 6 — Hand-off to Phase IV and Phase V:** The lead forum states the outcome under [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) (Phase IV, Decide). The record seat holder then completes the System Certification Record under [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (Phase V, Record) by entering the outcome and the concerns raised in reaching it. No second record is opened for the decision.
 
 ---
 
