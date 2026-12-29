@@ -1762,9 +1762,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2813–2890:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md) (base commit `7905011e`). Entries retain their original wording.
 
-**Historical moves 2891–2908:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2908_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2908_ARCHIVED_2026-12-29.md) (base commit `c2897ce12`). Entries retain their original wording.
-
-**Two thousand nine hundred and ninth move (Chapter Seven §8.1 chart names each office's subcore, custodian, asked in the project thread, 2026-12-28).** Each of the 39 boxes now shows the office's subcore and the start of its file name under the title. The notes below the chart cited §5, §5.2, §6, and §6.4 as if they were still in the chapter; they now link to Subcore 7-AN, completing move 2906.
+**Historical moves 2891–2909:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2909_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2909_ARCHIVED_2026-12-29.md) (base commit `38f2bd0e2`). Entries retain their original wording.
 
 **Two thousand nine hundred and tenth move (Chapter Seven §8.1 chart drops the file numbers, custodian, asked in the project thread, 2026-12-28).** Each box keeps the office title and its subcore, such as "Subcore 7-H". The file numbers added in move 2909 are gone.
 
@@ -1863,5 +1861,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand nine hundred and fifty-seventh move (Sign-off renewed for eleven office files, custodian, asked in the project thread, 2026-12-29; record only).** The custodian renewed sign-off for `z_subcore_offices/subcore_07.finance_compensation.md`, `z_subcore_offices/subcore_07.finance_contracting.md`, `z_subcore_offices/subcore_07.living_health.md`, `z_subcore_offices/subcore_07.planning_policy.md`, `z_subcore_offices/subcore_07.planning_stewardship.md`, `z_subcore_offices/subcore_07.records_information.md`, `z_subcore_offices/subcore_07.resilience_ecology.md`, `z_subcore_offices/subcore_07.resilience_infrastructure.md`, `z_subcore_offices/subcore_07.services_consular_and_treaty.md`, `z_subcore_offices/subcore_07.services_electoral.md`, and `z_subcore_offices/subcore_07.technical_risk.md`, covering each whole file as of this move, after reviewing the changes made since each was last signed.
 
 **Two thousand nine hundred and fifty-eighth move (Correct three pointers in Subcore 7-A before the custodian's review, 2026-12-29; wording only).** In `subcore_07.010_independent_body_requirements.md`, the placement note now says that it is the first subcore of Chapter Seven, and §6.3 cites §5.2.4 and §5.2.2 by their current names. No rule changes.
+
+**Two thousand nine hundred and fifty-ninth move (Sign-off for Subcore 7-A, custodian, asked in the project thread, 2026-12-29; record only).** The custodian signed off on `subcore_07.010_independent_body_requirements.md`, covering the whole file as of this move, after reviewing how its text changed since it was last signed as part of Chapter Seven.
 
 **Next file:** [README.md](README.md)
