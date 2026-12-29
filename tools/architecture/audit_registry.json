@@ -938,6 +938,26 @@
       "run": "auto",
       "writes": false
     },
+    "ch5-entry-format-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-omac-format-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-single-definition-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch5-depends-on-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
