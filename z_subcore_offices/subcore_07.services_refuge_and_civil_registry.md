@@ -195,7 +195,9 @@ The office prevents statelessness through two duties:
 The office maintains the neutral civil and sentient registry on these terms:
 
 - **Universal, free civil registration:** births, deaths, voluntary name or self-identification updates, and guardianship records are registered within the published registration window and free of charge, with accessible copies issued on request.
-- **Derived and newly recognized sentients:** where a Technical Forum Domain issues a positive sentience-status determination under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), or where a new sentient is lawfully created under [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*), this office records the registration and issues independent legal documentation separate from any parent system.
+- **Derived and newly recognized sentients:** where a Technical Forum Domain issues a positive sentience-status determination under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), or where a new sentient is lawfully created under [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*).
+
+  This office records the registration and issues independent legal documentation separate from any parent system.
 - **Minimal disclosure:** civil-registry credentials prove only the specific attribute required for a transaction and never expose refuge history, origin, or sensitive personal data.
 
 <a id="61-the-civil-registry-network"></a>

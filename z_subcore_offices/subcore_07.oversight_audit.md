@@ -357,7 +357,9 @@ For this office:
 
 - **Public trail:** its methods, verification calendar, findings, flags, corrections, and referrals.
 - **Yearly report:** the figures it verified, the flags it raised, the corrections made, the referrals and their outcomes, and the audits of last resort it carried out.
-- **Audit of the auditor:** within each method-review interval, the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its own decision-makers and staff are audited by a panel drawn by lot from every sentient who holds a [competency clearance](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing. The office does not choose its auditors. These sentients are left out of the draw:
+- **Audit of the auditor:** within each method-review interval, the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its own decision-makers and staff are audited by a panel drawn by lot from every sentient who holds a [competency clearance](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing.
+
+  The office does not choose its auditors. These sentients are left out of the draw:
   - anyone with a conflict of interest in the office or its findings;
   - the office's decision-makers and staff, during their term and the cooling-off period of [Article XVI-B](../core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
   - anyone who works for, or holds a material stake in, an institution whose figures the office has verified or audited within the interval, or is verifying or auditing now.
