@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T08:57:06+00:00",
+  "generated_at": "2026-12-29T09:08:19+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3073,8 +3073,11 @@
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":28,"line_end":46,"anchor":null},
         {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":47,"line_end":76,"anchor":null},
         {"header":"3. Anti-Capture Uses","level":3,"line_start":77,"line_end":147,"anchor":"#3-anti-capture-uses"},
-        {"header":"3.1 Money and Favors","level":4,"line_start":129,"line_end":138,"anchor":"#31-money-and-favors"},
-        {"header":"3.2 Gatekeeping and Bribery","level":4,"line_start":139,"line_end":147,"anchor":"#32-gatekeeping-and-bribery"},
+        {"header":"3.1 Public Office Seats, Forums, and Oversight","level":4,"line_start":96,"line_end":106,"anchor":"#31-public-office-seats-forums-and-oversight"},
+        {"header":"3.2 From Local Elections to Regional and National Assemblies","level":4,"line_start":107,"line_end":117,"anchor":"#32-from-local-elections-to-regional-and-national-assemblies"},
+        {"header":"3.3 Public Decisions and Constitutional Participation","level":4,"line_start":118,"line_end":127,"anchor":"#33-public-decisions-and-constitutional-participation"},
+        {"header":"3.4 Funding, Evaluation, and Audit","level":4,"line_start":128,"line_end":137,"anchor":"#34-funding-evaluation-and-audit"},
+        {"header":"3.5 Protecting the Draw Itself","level":4,"line_start":138,"line_end":147,"anchor":"#35-protecting-the-draw-itself"},
         {"header":"4. Published Integrity Rules","level":3,"line_start":148,"line_end":213,"anchor":"#4-published-integrity-rules"},
         {"header":"4.1 Selection","level":4,"line_start":165,"line_end":174,"anchor":"#41-selection"},
         {"header":"4.2 Service Terms","level":4,"line_start":175,"line_end":184,"anchor":"#42-service-terms"},

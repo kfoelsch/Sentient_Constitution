@@ -10,7 +10,8 @@ all where one body funds or checks another.
 
 The audit reads each line (AUDIT-SCOPE-01). It flags the noun **body** / **bodies**
 when the word before it is a determiner or a modifier that does not say what kind
-of body it is (a, the, this, each, another, own, named, separate, ...).
+of body it is (a, the, this, each, another, own, named, separate, specified, ...). It also catches generic selection instructions
+such as "select bodies" and "choose a governing body".
 
 A qualified form is accepted: *Independent Body*, *public body*, *enforcement body*,
 *governing body*, *covered body*, *triage body*.
@@ -64,8 +65,14 @@ _BARE_PRECEDERS = frozenset(
     either both same other such own one two three first second third only sole main further additional
     separate different listed named relevant stated all more most few several many or and but nor on
     for in under by with from to at as when if where is are was were be between among across against
-    certain particular whole new s
+    certain particular whole new specified select selects choose chooses chose s
     """.split()
+)
+
+# A generic selection instruction still leaves the institution unnamed.
+_SELECTION = re.compile(
+    r"\b(?:choos(?:e|es|ing)|chose|chosen|select(?:s|ed|ing)?)\s+(?:(?:a|the)\s+)?governing\s+$",
+    re.IGNORECASE,
 )
 
 # A body of law or evidence, and the physical body.
@@ -85,7 +92,7 @@ def _blank(match: re.Match[str]) -> str:
     return "x" * len(match.group(0))
 
 ADVICE = (
-    "bare 'body': say which kind (Independent Body, enforcement body, governing body, ...) "
+    "bare 'body': say which kind (Independent Body, enforcement body, ...) "
     "or use a plainer word such as institution, office, or forum"
 )
 
@@ -106,7 +113,15 @@ def bare_body_phrases(check_line: str) -> list[str]:
     phrases: list[str] = []
     for match in _BODY_WORD.finditer(check_line):
         word = _pathway_preceding_word(check_line, match.start())
-        if word not in _BARE_PRECEDERS or _OTHER_SENSE.match(check_line[match.end() :]):
+        if _OTHER_SENSE.match(check_line[match.end() :]):
+            continue
+        if word == "governing":
+            selection = _SELECTION.search(check_line[:match.start()].rstrip("*_"))
+            if selection:
+                word = selection.group().strip().lower()
+            else:
+                continue
+        elif word not in _BARE_PRECEDERS:
             continue
         phrases.append(f"{word} {match.group(1)}")
     return phrases

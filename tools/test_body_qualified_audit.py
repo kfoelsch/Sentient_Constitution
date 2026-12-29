@@ -23,6 +23,20 @@ class BodyQualifiedTests(unittest.TestCase):
         self.assertEqual(phrases("Each named body replies."), ["named body"])
         self.assertEqual(phrases("It shares clerks with other bodies."), ["other bodies"])
 
+    def test_generic_selection_phrases(self) -> None:
+        for line in (
+            "Sortition may be used for a specified body.",
+            "A civic lottery for specified bodies.",
+            "Sortition may select bodies that set agendas.",
+            "A polity may use a civic lottery to choose a governing body.",
+            "They select governing bodies.",
+        ):
+            with self.subTest(line=line):
+                self.assertTrue(phrases(line))
+        self.assertEqual(phrases("The selecting body checks eligibility."), [])
+        self.assertEqual(phrases("Members select an Independent Body chair."), [])
+        self.assertEqual(phrases("They select a body of evidence."), [])
+
     def test_accepts_a_named_kind(self) -> None:
         self.assertEqual(phrases("Each Independent Body and every public body publishes it."), [])
         self.assertEqual(phrases("The enforcement body reports to the governing body."), [])

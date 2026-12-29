@@ -125,7 +125,7 @@ Recognized mechanism families fall into three groups:
 - **Selecting, renewing, and replacing those who govern:**
   - representative elections or consent renewal;
   - **community-initiated early transfer or reauthorization** (*recall-class* pathways) for **continuing mandates** between ordinary selection or reauthorization events, governed by [§3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails); and
-  - **sortition** or civic lottery for specified bodies, under [§3.1.2 Sortition Integrity and Anti-Capture Use](#312-sortition-integrity-and-anti-capture-use).
+  - **sortition** or civic lottery for specified institutions and panels, under [§3.1.2 Sortition Integrity and Anti-Capture Use](#312-sortition-integrity-and-anti-capture-use).
 - **Recorded agreement among members or parties:**
   - **federated ratification** by network members or member bodies under published rules; and
   - **treaty, compact, or Constitutional Charter** adoption with recorded assent.
@@ -141,7 +141,7 @@ Recognized mechanism families fall into three groups:
 
 Sortition is governed by these rules:
 
-- **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism for specified bodies where random selection materially reduces predictable capture. The institutions it may serve and the capture routes it guards against are listed in [Subcore 19-D §3 Anti-Capture Uses](subcore_19.040_sortition_integrity.md#3-anti-capture-uses).
+- **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism for specified institutions and panels where random selection materially reduces predictable capture. The institutions it may serve and the capture routes it guards against are listed in [Subcore 19-D §3 Anti-Capture Uses](subcore_19.040_sortition_integrity.md#3-anti-capture-uses).
 - **Required use for Independent Bodies:** The decision-makers of every Independent Body are drawn by lot from the candidates who pass its competency gate, as [Chapter Seven §4 Appointment by Sortition](core_07.000_independent_bodies.md#4-appointment-by-sortition) requires and [Subcore 19-D §7 Seats on Independent Bodies](subcore_19.040_sortition_integrity.md#7-seats-on-independent-bodies) sets out.
 - **One set of rules:** Every draw that fills a public seat is held under [Subcore 19-D §8 Public Draws](subcore_19.040_sortition_integrity.md#8-public-draws). No other text may set a different method.
 - **Integrity requirement:** A sortition mechanism that exercises or materially shapes **governing authority** must publish auditable rules for how members are selected, excluded, replaced, supported, briefed, and protected, and contest routes for selection failure, manipulation, capture, or procedural distortion. The full list is in [Subcore 19-D §4 Published Integrity Rules](subcore_19.040_sortition_integrity.md#4-published-integrity-rules).

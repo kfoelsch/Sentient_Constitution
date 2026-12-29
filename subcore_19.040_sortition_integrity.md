@@ -87,61 +87,61 @@ Sortition protects against capture only while the draw is verifiable and the mem
 
 *In plain terms: drawing names by lot can keep those with money or power from choosing who governs, who checks their work, or who hears a case against them.*
 
-Sortition may be used for a specified body where random selection materially reduces the risks of corruption or capture described in [§3.1 Money and Favors](#31-money-and-favors) and [§3.2 Gatekeeping and Bribery](#32-gatekeeping-and-bribery).
+Decision seats in every office listed in [Chapter Seven §8.3 The Offices](core_07.000_independent_bodies.md#83-the-offices) are filled by lot under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies). These include the Electoral Office, the Public Archives Office, the Public Audit Office, the Public Standards Office, the Public Stewardship Office, and the Public Root-Cause Evaluation Office.
 
-**Public office seats, forums, and oversight**
+Sortition may replace an election or appointment where a draw materially reduces a predictable risk of capture. A draw can reduce dependence on campaign money, incumbents, or patrons. It can also make it harder for a faction to control who gets a seat or for a candidate to buy one in advance.
 
-- Decision-makers for every public office and all six forum families listed in [Chapter Seven §8 The Bodies This Constitution Creates](core_07.000_independent_bodies.md#8-the-bodies-this-constitution-creates) are drawn by lot from qualified candidates under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies). Temporary staff promotions cannot bypass the draw for a decision seat. The draw also fills the separate panels of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions). Forum case panels come from the drawn members.
+<a id="31-public-office-seats-forums-and-oversight"></a>
+
+#### 3.1 Public Office Seats, Forums, and Oversight
+
+The share of seats filled by lot depends on the institution.
+
+- Public office decision-makers are drawn from candidates who pass the office's competency gate. Temporary staff promotions cannot bypass the draw. Each technical division of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions) has its own panel drawn by lot.
+- All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§7 Seats on Independent Bodies](#7-seats-on-independent-bodies). Case panels come from those members.
 - A fresh draw fills a vacant Independent Body seat for the rest of its term. Members may also draw their head or chair from among themselves under [§7.4 Once Drawn](#74-once-drawn).
 - At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
 
-**From local elections to regional and national assemblies**
+<a id="32-from-local-elections-to-regional-and-national-assemblies"></a>
 
-A polity may use a civic lottery to choose a governing body. Where it draws a wider assembly from elected members of smaller assemblies, [§6 Lot Drawn from an Elected Pool](#6-lot-drawn-from-an-elected-pool) applies. The following steps describe the optional model in [CI-19.205 §8 Reference Design: Tiered Assemblies](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-8-reference-design-tiered-assemblies).
+#### 3.2 From Local Elections to Regional and National Assemblies
+
+A polity may use a civic lottery to fill seats in an assembly or another governing institution. Where it draws a wider assembly from elected members of smaller assemblies, [§6 Lot Drawn from an Elected Pool](#6-lot-drawn-from-an-elected-pool) applies. The following steps describe the optional model in [CI-19.205 §8 Reference Design: Tiered Assemblies](z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-8-reference-design-tiered-assemblies).
 
 - Local voters elect members by ranked voting in multi-member districts. Members enter the pool after serving a full two-year local assembly term and winning re-election. A partial term filling a vacancy does not count.
 - As second local terms begin each year, separate draws fill regional and national seats directly from the local pool. Regional service is no prerequisite for national service. If the pool falls short, the remaining seats are drawn from other sitting local members using the same strata.
 - Each member drawn leaves the local seat. The ranked ballots from the election just held are recounted without that member to find the successor.
 - The regional assembly term is three years, with a third of seats drawn each year. The national assembly term is five years, with a fifth drawn each year. A member may serve once at each higher tier in a lifetime, with at least one full local term between them.
 
-**Public decisions and constitutional participation**
+<a id="33-public-decisions-and-constitutional-participation"></a>
 
-- Sortition may select bodies that set agendas, decide procurement, conduct audits, oversee public work, or review decisions.
+#### 3.3 Public Decisions and Constitutional Participation
+
+A civic lottery can give affected sentients a role in public decisions.
+
+- A draw may choose who will set agendas, decide procurement, conduct audits, oversee public work, or review decisions.
 - A deliberative assembly or panel drawn to consider an amendment or a Foundational Constitutional Choice fills at least one [Youth Seat](#45-youth-seat-in-constitutional-deliberation) by a separate draw.
 - A jurisdiction or polity may use sortition as its published check on affected sentients’ participation in adoption under [Chapter Twenty-One §12.1 Deliberate Adoption](core_21.000_amendment_ratification.md#121-deliberate-adoption).
 
-**Funding, evaluation, and audit**
+<a id="34-funding-evaluation-and-audit"></a>
+
+#### 3.4 Funding, Evaluation, and Audit
+
+Drawing reviewers by lot limits the power of an office to choose who will judge its work or distribute its funds.
 
 - The separately drawn Stewardship Fund board under [Public Stewardship Office §9.4 Fair Awards and Accountability](z_subcore_offices/subcore_07.planning_stewardship.md#94-fair-awards-and-accountability) decides incentive programs and fund shares. Research panels under [Public Stewardship Office §10 Basic Research](z_subcore_offices/subcore_07.planning_stewardship.md#10-basic-research) are drawn by lot to decide grants and rate completed work. A separate panel decides grants for unconventional research.
 - A panel drawn by lot audits the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#9-records-audit-and-challenge) itself. The office may also draw qualified auditors for disclosure audit fieldwork under [Subcore 4-F §8.4 Who Does the Work, and What Follows](subcore_04.060_integrity_triggers_enforcement.md#84-who-does-the-work-and-what-follows).
 - The [Public Root-Cause Evaluation Office](z_subcore_offices/subcore_07.technical_root_cause_evaluation.md#4-the-evaluator-roster) draws an independent lead from its screened roster when one is required. A separate draw selects a different evaluator to audit the correction under [Subcore 2-B §8.3 Who Audits](subcore_02.020_root_cause_analysis_and_corrective_action.md#83-who-audits).
 
-**Protecting the draw itself**
+<a id="35-protecting-the-draw-itself"></a>
+
+#### 3.5 Protecting the Draw Itself
 
 The Electoral Office runs public draws under [§8 Public Draws](#8-public-draws). When a seat in the Electoral Office or the Public Archives Office is being filled, the Public Audit Office takes that office’s part in the draw.
 
 Preliminary draws select the facility, drawers, and observers. Each side’s tools are chosen by lot from certified sets. Auditors rotate between facilities by lot.
 
 [§8.1 Which Draws](#81-which-draws) distinguishes filling a public seat from assigning one matter or choosing a sample for audit or inspection. A draw that fills no seat follows the rules of the text that calls for it.
-
-<a id="31-money-and-favors"></a>
-
-#### 3.1 Money and Favors
-
-Random selection may replace selection processes vulnerable to financial or patronage capture:
-
-- campaign finance;
-- incumbency dependence; and
-- patronage.
-
-<a id="32-gatekeeping-and-bribery"></a>
-
-#### 3.2 Gatekeeping and Bribery
-
-Random selection may also replace selection processes vulnerable to factional control or pre-selection corruption:
-
-- factional gatekeeping; or
-- pre-selection bribery.
 
 <a id="4-published-integrity-rules"></a>
 
