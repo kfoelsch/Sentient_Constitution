@@ -44,12 +44,17 @@ Chapter Twenty-One (*Amendment and Ratification*) is the constitutional owner of
 
 **Role:** The chapter is the procedural half of change validity. It covers whether a change was made the right way, and what happens when it was not:
 
+**Making, examining, and testing a change**
+
 - **How a change is made:** the one procedure by which a change is proposed, heard, answered, decided, and recorded (**section 3**).
 - **How closely a change is examined:** changes that affect rights get a harder review (**section 4**), whoever proposes a change must justify it in public (**section 5**), and a change that fails **Chapter Twenty** (*Non-Regression*) or any procedural test is invalid even if every step was followed (*Validity floor* below).
 - **The three procedural tests:** each asks a different question about how the change was made.
   - **Procedural Test 2:** was the proposal properly published, with enough detail and time for **affected** **parties** to respond? (**section 6**)
   - **Procedural Test 3:** can anyone tell which text is authoritative, who approved it, and when it took effect? (**section 7**)
   - **Procedural Test 4:** did **affected** **parties** get a real chance to object, with independent review where this chapter requires it? (**section 8**)
+
+**Review, failure, and adoption**
+
 - **When a change needs review or fails:** some kinds of change automatically get the harder review (**section 9**), a high-stakes change cannot become irreversible before review has run (**section 10**), and an invalid change is unwound and remedied, with any serious bad faith referred to the chapters that decide it (**section 11**).
 - **How adoption works:** how a community or institution adopts this Constitution (**section 12**).
 
@@ -58,9 +63,14 @@ Chapter Twenty-One (*Amendment and Ratification*) is the constitutional owner of
 
 **Chapter scope:** The chapter covers:
 
+**Procedure, scrutiny, and procedural tests**
+
 - amendment procedure requirements (**section 3**);
 - high scrutiny and the burden of justification (**section 4** and **section 5**), and the validity floor (*Validity floor* above);
 - Procedural Tests 2 to 4 (**section 6** to **section 8**);
+
+**Review triggers, invalid changes, and adoption**
+
 - review triggers, the provisional effect rule, continuity of supremacy and challenge rights during amendment, invalid-change handling, and the referral of serious bad-faith conduct (**section 9** to **section 11**);
 - ratification and adoption (**section 12**), where an adopter binds itself to this Constitution only by adopting through this chapter (**Chapter Twenty-Two section 7**).
 
@@ -511,9 +521,14 @@ The referral record goes to the chapters that measure, integrate, and designate 
 
 This Constitution binds a steward, organization, federation of bodies, or jurisdiction only when adoption is deliberate, documented, and auditable:
 
+**General adoption standard**
+
 - **Auditable to scale:** auditability must meet a standard proportionate to system class, material impact, and dependency under **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
 - **No shield without obligations:** informal, partial, or undisclosed adoption is insufficient to claim constitutional protections as a shield while denying corresponding obligations.
 - **When a steward is bound:** a steward is bound when a qualifying adopter records a valid adoption document under this section and [Chapter Twenty-Three §5 Adoption Framing and Scope of Authority](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority). Listing a steward as a party bound by adoption does not make that steward themselves a qualifying adopter.
+
+**Adopter categories**
+
 - **Jurisdictions and polities:** when the adopter is a jurisdiction or polity, the recorded mechanism must include a published affected-sentient participation check, such as:
   - a contested election;
   - sortition;
@@ -538,9 +553,14 @@ This Constitution binds a steward, organization, federation of bodies, or jurisd
 
 Adopters must maintain an identifiable adoption document. Examples include **joining** by additional parties (with recorded assent), treaty or compact ratification, corporate or intergovernmental resolution, federated registry entry, or equivalent. The adoption document must state the adopting entity, scope of adoption, and effective date. It must:
 
+**Custody and corpus consistency**
+
 - identify the custodian of the authoritative edition of this Constitution and its integrated implementation files.
 - be consistent with document-control expectations in [README.md](README.md) and the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) (authoritative corpus, edition identifier, custody chain).
 - be consistent with **Corpus** in Chapter Three (*Foundational Definitions*) ([core_03.000_definitions_home.md](z_subcore_definitions/corpus_and_authority.md#defi13-corpus)).
+
+**Required measures and adoption records**
+
 - where [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) is in adoption scope, name the reduction, cap, or interruption measures required by that Article in the adoption document or in incorporated implementation it pins — not a core-chosen numeric target.
 - point to the adopter's published [Adoption Transition Record](z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and, once it is published, its [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter), so a reader can find them ([§12.4 Adoption Transition Record and Adoption Charter](#124-adoption-transition-record-and-adoption-charter)).
 
@@ -596,10 +616,11 @@ The Adoption Charter is published at the final phase gate:
     - a pointer to the adopter's adoption document under [§12.2 Adoption Document](#122-adoption-document), so a reader can see who adopted and what the adoption covers;
     - the institutions roster: each Independent Office or Forum that [Chapter Seven §8 The Offices and Forums This Constitution Creates](core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) requires, the forum families included, each marked as the adopter's own, shared with named adopters, or used from another adopter, with a [Charter Pointer](z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each published sharing agreement and to each sortition pool shared with other adopters;
     - a [Charter Pointer](z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each [Charter Role Map](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that applies to the adopter's systems and institutions;
-  - **Who decides and whom other adopters contact:**
+  - **Who decides and holds Standing Records:**
     - the [Forum Authority Assignment](z_subcore_definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment);
     - the record custodian for Standing Records and the office-level contact for a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check);
     - the Backup Record Custodian the adopter keeps under [Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian);
+  - **Cross-adopter contacts:**
     - the office that receives another adopter's decision packages for recognition under [CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls](z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls);
     - the cross-adopter liaison of the Public Consular and Treaty Office under [Public Consular and Treaty Office §6 Compliance Reporting and Cross-Adopter Liaison](z_subcore_offices/subcore_07.services_consular_and_treaty.md#6-compliance-reporting-and-cross-adopter-liaison), and a pointer to its public register under [Public Consular and Treaty Office §5 Public Treaty and External-Obligations Register](z_subcore_offices/subcore_07.services_consular_and_treaty.md#5-public-treaty-and-external-obligations-register);
   - **Terms with other adopters:**
@@ -621,7 +642,9 @@ The Adoption Charter is published at the final phase gate:
 The following rules apply to both documents:
 
 - **Changes:** A change to either document takes effect as a new dated version, published, and the earlier versions stay available.
-- **An unplanned vacancy:** If the record custodian or the office-level contact becomes vacant or cannot act, that is a seat vacancy under [Chapter Six §6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule). The adopter publishes a new dated version naming the replacement within its [Class Repair Window](z_subcore_definitions/accountability_and_redress.md#defa-s15-class-repair-window), and meanwhile the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) answers gatekeeper checks for that adopter.
+- **An unplanned vacancy:** If the record custodian or the office-level contact becomes vacant or cannot act, that is a seat vacancy under [Chapter Six §6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule):
+  - the adopter publishes a new dated version naming the replacement within its [Class Repair Window](z_subcore_definitions/accountability_and_redress.md#defa-s15-class-repair-window); and
+  - meanwhile the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) answers gatekeeper checks for that adopter.
 - **Review:** Once the Adoption Charter is published, the adopter confirms it, with its record custodian and office-level contact, at least once in each **Adoption Charter review interval**, which is twelve months, and publishes the confirmation as a new dated version.
 
 ---

@@ -48,12 +48,20 @@ Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assemb
 
 **Chapter scope:** Every polity adopter elects local assemblies. It seats each higher tier at the next annual draw after reaching the applicable population threshold under [Subcore 19-D §7.3 Tiered Assemblies](subcore_19.040_sortition_integrity.md#73-tiered-assemblies). This chapter applies to every assembly that holds governing authority for the polity. It covers:
 
+**Powers, tiers, and procedure**
+
 - what assemblies decide (**section 3**);
 - how work is divided between local, regional, and national tiers (**section 4**);
 - how assemblies decide (**section 5**);
+
+**Executives, referendums, and emergencies**
+
 - executives (**section 6**);
 - community referendums (**section 7**);
 - emergencies (**section 8**);
+
+**Limits, pay, and foreign affairs**
+
 - the limits on every assembly (**section 9**);
 - members' pay (**section 10**); and
 - foreign affairs, treaties, and diplomatic service (**section 11**).
@@ -89,10 +97,18 @@ General rules and budgets bind everyone, so they must be made in the open by an 
 
 Within the matters assigned to its tier under section 4, an assembly:
 
+**Rules, taxation, budget, and spending**
+
 - **Makes general rules:** enacts binding general rules that implement, and never narrow, this Constitution. These include the limits that [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) requires on environmental stress.
-- **Sets tax policy:** decides the tier's tax policy by general rule: what is taxed, at what rates, and with what exemptions and credits, read with [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). No tax is levied except by an assembly's general rule, and each tier taxes only within its matters under section 4. Every tax meets [Subcore 17-A — Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation): the tests of a fair and simple tax, the barred tax designs, the enforcement limits, and the rights of those who owe tax.
+- **Sets tax policy:** decides the tier's tax policy by general rule, read with [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*):
+  - sets what is taxed, at what rates, and with what exemptions and credits;
+  - no tax is levied except by an assembly's general rule, and each tier taxes only within its matters under section 4; and
+  - every tax meets [Subcore 17-A — Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation): the tests of a fair and simple tax, the barred tax designs, the enforcement limits, and the rights of those who owe tax.
 - **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget. Revenue is assessed and collected, and public debt is kept below the debt ceiling, under [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office).
 - **Times and balances its spending:** aims to keep public spending within the spending range in normal years, moves it with the economic gauges, and balances it between regions, under [Subcore 17-B Public Spending and the Economic Cycle](subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle).
+
+**Oversight, constitutional assent, and emergencies**
+
 - **Chooses and oversees the executive:** chooses the tier's executive under section 6, questions it, holds inquiries, and may remove it.
 - **Chooses and oversees the Defense Commissioner:** where an adopter keeps defense forces, the national assembly elects the civilian who commands them, and may remove that civilian, under [Subcore 18-G §4.3 The Defense Commissioner](subcore_18.070_defense.md#43-the-defense-commissioner).
 - **Gives the polity's assent:** gives the polity's assent to adoption or amendment where [Chapter Twenty-One §12 Ratification and Adoption](core_21.000_amendment_ratification.md#12-ratification-and-adoption) calls for it.
@@ -113,9 +129,14 @@ Until a higher tier is seated, its duties and powers fall to the highest existin
 
 Matters are divided between tiers by these rules:
 
+**Assigning matters by tier**
+
 - **Lowest capable tier:** a matter is decided at the lowest tier that can handle it.
 - **National matters:** defense and foreign policy are national. The polity publishes any other national matters with its reasons.
 - **Regional matters:** matters that cross local boundaries within a region, such as shared infrastructure, are regional where the polity publishes them as such.
+
+**Exceptions and disputes**
+
 - **Reaching up:** a higher tier may act on a matter not on its published list only by two-thirds of its members, stating in its Act Record why the lower tier cannot handle it.
 - **Conflicts:** a higher-tier rule prevails within that tier's published matters. A dispute over which tier a matter belongs to goes to a **Constitutional** forum under [Chapter Sixteen §3.6 Constitutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#36-constitutional-forums).
 
@@ -126,16 +147,23 @@ Matters are divided between tiers by these rules:
 
 Every assembly decides by these rules:
 
+**Openness, voting, and majorities**
+
 - **In public:** sessions and their papers are public, except narrow, time-limited operational secrets under section 8.
 - **Recorded votes:** every member's vote on every [materially binding act](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act) is recorded in its Act Record.
 - **Majorities:** a general rule, a budget, and the choice or removal of an executive pass by a majority of members. These need two-thirds of members:
-  - any act that limits a right;
-  - any assent under [Chapter Twenty-One §12 Ratification and Adoption](core_21.000_amendment_ratification.md#12-ratification-and-adoption);
-  - a declaration of war by the national assembly, beyond responding to an armed attack under the war-or-armed-attack emergency of section 8;
-  - ratification of a treaty or binding international agreement that touches rights, defense, or long-term binding commitments under section 11;
-  - a change to the election method or the draw rules within the limits of this Constitution, which takes effect only for future terms; and
-  - acting on a matter outside the tier's published list under section 4.
+  - *Rights, constitutional assent, and war:*
+    - any act that limits a right;
+    - any assent under [Chapter Twenty-One §12 Ratification and Adoption](core_21.000_amendment_ratification.md#12-ratification-and-adoption); and
+    - a declaration of war by the national assembly, beyond responding to an armed attack under the war-or-armed-attack emergency of section 8.
+  - *Treaties, election rules, and tier exceptions:*
+    - ratification of a treaty or binding international agreement that touches rights, defense, or long-term binding commitments under section 11;
+    - a change to the election method or the draw rules within the limits of this Constitution, which takes effect only for future terms; and
+    - acting on a matter outside the tier's published list under section 4.
 - **Tied votes:** where a decision needs a majority of members and exactly half of all members vote for it and half against, the tier's executive casts the deciding vote under section 6.3.
+
+**Gates, agenda, and contact**
+
 - **Legitimacy gate:** a high-impact act passes the gate of [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*) before it binds.
 - **Shared agenda:** no officer, faction, or staff member controls the agenda alone. A published share of members can place a matter on it.
 - **Contact:** members are covered by [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 19-D §7 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#7-lot-drawn-from-an-elected-pool).
@@ -185,9 +213,14 @@ The executive casts one deciding vote when its assembly is tied under section 5.
 
 A community referendum follows these rules:
 
+**Petition and forum screening**
+
 - **Petition:** a referendum goes on the ballot of a tier when sentients making up 2% of that tier's population request it.
 - **Forum screening:** before it goes on the ballot, a **Constitutional** forum screens it. The question must be consistent with this Constitution and must fall within the tier's matters under section 4. The forum publishes its reasons, and a refusal may be contested.
 - **Fair question:** the forum may require the wording to be clear and neutral.
+
+**Voting and effect**
+
 - **Voting:** the vote follows the rules of [Subcore 19-F — Binding Collective Choice](subcore_19.060_binding_collective_choice.md#subcore-19-f-binding-collective-choice).
 - **Binding result:** a referendum binds when a majority of those voting support it and the votes in support are at least one third of the tier's electorate. Otherwise it is advisory.
 - **Changing a binding result:** the assembly may amend or repeal a binding referendum result only by two-thirds of its members.
@@ -403,8 +436,13 @@ The Public Information Office's figures are verified by the [Public Audit Office
 
 The bonds a member receives as pay are held on these terms:
 
+**Terms and lock**
+
 - **Ordinary bonds:** they pay a fixed amount and are not protected against inflation, at the interest rate of comparable public bonds when issued.
 - **Locked:** they cannot be sold, transferred, or pledged as security until the **bond lock period** has passed, which is ten years from the day the member leaves office. On a member's death they pass to the heirs on the same terms.
+
+**Restrictions and conflict rule**
+
 - **No hedging:** neither the member nor anyone in the member's household may sell short, insure, or otherwise offset the value of the polity's debt. Doing so is a violation, answered for under [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
 - **No better treatment:** if the polity's debt is restructured or not paid in full, members' bonds bear at least the same loss as every other holder's, never less.
 - **A permitted stake:** holding these bonds is not a conflict of interest under [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*). Any other holding of the polity's debt by a member is governed by that sub-Article as usual.
@@ -461,9 +499,14 @@ The national executive conducts foreign policy and diplomatic negotiations, subj
 
 No treaty or binding international agreement binds the polity unless it meets all of the following:
 
+**Publication, evaluation, and ratification**
+
 - **No secret treaties:** the full text of every negotiated treaty or binding international agreement is published before ratification. Narrow, time-limited operational annexes (such as defense deployment coordinates) may be withheld from public release only on the operational-secrecy standard of [§8 Emergencies](#8-emergencies), and must still be disclosed in full to the national assembly's oversight members and to the [Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office) for independent review.
 - **Pre-ratification evaluation:** before the national assembly votes, the [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office) publishes an evaluation of the agreement's material effects, and the agreement is screened against the Chapter Four Rights Floor and [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders).
 - **Assembly ratification:** an ordinary binding international agreement requires ratification by a majority of the national assembly. Any treaty or agreement that touches Chapter Four (*Foundational Rights*) rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
+
+**Registration and constitutional floor**
+
 - **Public registration:** every ratified agreement, reservation, amendment, and notice of withdrawal is entered in the public Treaty and External-Obligations Register kept by the [Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office).
 - **Rights Floor preserved:** no treaty or executive agreement may narrow the Chapter Four Rights Floor or bypass [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity). Where an external obligation conflicts with this Constitution, [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) governs.
 
