@@ -71,11 +71,13 @@ Public Policy Office is the constitutional owner of **policy impact evaluation**
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- every evaluation is public, with its data, methods, and confidence;
-- the office creates and publishes open decision-making models, free for anyone to use, check, and improve;
-- the office uses the same methods for every sponsor and does not rank political aims;
-- the office may obtain from any public body and from a proposal's sponsor the information its evaluations need; and
-- the governing authority must answer every material finding in writing, and the office cannot block a decision.
+- *Open evaluations, models, and even-handed methods:*
+  - every evaluation is public, with its data, methods, and confidence;
+  - the office creates and publishes open decision-making models, free for anyone to use, check, and improve; and
+  - the office uses the same methods for every sponsor and does not rank political aims;
+- *Information access and written response:*
+  - the office may obtain from any public body and from a proposal's sponsor the information its evaluations need; and
+  - the governing authority must answer every material finding in writing, and the office cannot block a decision.
 
 <a id="2-why-the-public-policy-office-exists"></a>
 
@@ -455,11 +457,13 @@ A proposal above the threshold comes with its sponsor's own account of what it w
 
 Each evaluation is timed to inform the decision, and the office advises without deciding. This section has five parts:
 
-- [§7.1 Before the Decision](#71-before-the-decision): when the evaluation must be published;
-- [§7.2 Late Evaluation](#72-late-evaluation): what happens when the office misses its time limit;
-- [§7.3 Amended Proposals](#73-amended-proposals): how an amendment after the evaluation is covered;
-- [§7.4 Response](#74-response): how the governing authority answers the findings; and
-- [§7.5 No Veto](#75-no-veto): which steps bind and which findings do not.
+- *Timing, delays, and amendments:*
+  - [§7.1 Before the Decision](#71-before-the-decision): when the evaluation must be published;
+  - [§7.2 Late Evaluation](#72-late-evaluation): what happens when the office misses its time limit; and
+  - [§7.3 Amended Proposals](#73-amended-proposals): how an amendment after the evaluation is covered;
+- *Response and non-binding status:*
+  - [§7.4 Response](#74-response): how the governing authority answers the findings; and
+  - [§7.5 No Veto](#75-no-veto): which steps bind and which findings do not.
 
 <a id="71-before-the-decision"></a>
 
@@ -590,11 +594,13 @@ Any sponsor may ask the office for technical help in drafting a proposal, such a
 
 Wherever it can, the office evaluates a proposal without its evaluators knowing who proposed it, to keep bias out of the findings:
 
-- **Where possible:** evaluators work from a copy of the proposal with the sponsor's name, party, and anything else that would show who proposed it removed, unless that detail bears on the proposal's effects.
-- **Kept apart:** staff who take no part in the evaluation prepare the blind copy and hold the full record. A member who gave drafting help on a proposal under §9.3 (*Drafting Help*) does not evaluate it.
-- **Revealed after the findings:** the sponsor is revealed to the evaluators only after the findings are recorded. Any change to a finding after that is published with its reason.
-- **Where it cannot be done:** where the sponsor cannot be hidden, such as a proposal only the governing authority can make or one already debated in public, the evaluation says so and why.
-- **Reported:** the yearly accuracy report in §11 (*Records, Audit, and Challenge*) states how many evaluations were done blind and why the others were not.
+- *Blind preparation, separation, and reveal:*
+  - **Where possible:** evaluators work from a copy of the proposal with the sponsor's name, party, and anything else that would show who proposed it removed, unless that detail bears on the proposal's effects.
+  - **Kept apart:** staff who take no part in the evaluation prepare the blind copy and hold the full record. A member who gave drafting help on a proposal under §9.3 (*Drafting Help*) does not evaluate it.
+  - **Revealed after the findings:** the sponsor is revealed to the evaluators only after the findings are recorded. Any change to a finding after that is published with its reason.
+- *Exceptions and reporting:*
+  - **Where it cannot be done:** where the sponsor cannot be hidden, such as a proposal only the governing authority can make or one already debated in public, the evaluation says so and why.
+  - **Reported:** the yearly accuracy report in §11 (*Records, Audit, and Challenge*) states how many evaluations were done blind and why the others were not.
 
 <a id="10-open-decision-making-models"></a>
 
@@ -614,12 +620,14 @@ Wherever it can, the office evaluates a proposal without its evaluators knowing 
 
 The office creates and publishes **open decision-making models**: the models, data, and tools on which its evaluations rest. The foundations of its work are made as widely available as possible, so that anyone can check an evaluation and anyone can use the same tools to test a proposal of their own. This section has six parts:
 
-- [§10.1 What Is Published](#101-what-is-published): the models, data, and guides;
-- [§10.2 Open to All](#102-open-to-all): the license, the software, and reproducibility;
-- [§10.3 Open to Improvement](#103-open-to-improvement): how anyone may propose a correction;
-- [§10.4 No Closed Foundations](#104-no-closed-foundations): no evaluation rests on anything that cannot be published;
-- [§10.5 Security-Sensitive Data](#105-security-sensitive-data): the one narrow case where data may be held back; and
-- [§10.6 Advice, Not Command](#106-advice-not-command): what a model's output may and may not do.
+- *Publication, open license, and improvement:*
+  - [§10.1 What Is Published](#101-what-is-published): the models, data, and guides;
+  - [§10.2 Open to All](#102-open-to-all): the license, the software, and reproducibility; and
+  - [§10.3 Open to Improvement](#103-open-to-improvement): how anyone may propose a correction;
+- *Openness limits and advisory role:*
+  - [§10.4 No Closed Foundations](#104-no-closed-foundations): no evaluation rests on anything that cannot be published;
+  - [§10.5 Security-Sensitive Data](#105-security-sensitive-data): the one narrow case where data may be held back; and
+  - [§10.6 Advice, Not Command](#106-advice-not-command): what a model's output may and may not do.
 
 <a id="101-what-is-published"></a>
 

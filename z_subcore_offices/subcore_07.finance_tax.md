@@ -60,11 +60,13 @@ Public Tax Office is the constitutional owner of **revenue administration**, **f
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- only an assembly sets a tax, and the office applies the rules the same way for everyone, with no pay by results;
-- payments that keep sentients at the survival floor, essential treatment, [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education), the protected funding floors, and the emergency capacity reserves are paid before other spending;
-- public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
-- the office warns well before debt reaches the ceiling, and the moment debt passes it, taxes the assembly enacted in advance switch on, step by step, only on those most able to pay and never below the survival floor, until the assembly replaces them with measures of its own; and
-- the office sets no tax, adopts no budget, and borrows nothing, and its figures are verified by the Public Audit Office.
+- *Tax authority and payment priority:*
+  - only an assembly sets a tax, and the office applies the rules the same way for everyone, with no pay by results; and
+  - payments that keep sentients at the survival floor, essential treatment, [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education), the protected funding floors, and the emergency capacity reserves are paid before other spending;
+- *Debt ceiling, standby brake, and audit:*
+  - public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
+  - the office warns well before debt reaches the ceiling, and the moment debt passes it, taxes the assembly enacted in advance switch on, step by step, only on those most able to pay and never below the survival floor, until the assembly replaces them with measures of its own; and
+  - the office sets no tax, adopts no budget, and borrows nothing, and its figures are verified by the Public Audit Office.
 
 <a id="2-why-the-public-tax-office-exists"></a>
 ### 2. Why the Public Tax Office Exists
@@ -248,11 +250,13 @@ The office pays revenue into the governing authority's accounts under the enacte
 
 Where a shortfall in the protected floors or reserve contributions of line 2 is not covered by measures the assembly enacts within the Tier A outer bound, the office acts without discretion:
 
-- **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the Independent Bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
-- **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The Independent Bodies' reserves keep their floors paid until then, under [Subcore 7-A §5.3 Shortfalls](../subcore_07.010_independent_body_requirements.md#53-shortfalls).
-- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the economic gauges allow.
-- **No more than needed:** the office collects for an Independent Body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Subcore 7-A §5.2 The Reserve](../subcore_07.010_independent_body_requirements.md#52-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
-- **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
+- *Activation, notice, and emergency pause:*
+  - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the Independent Bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
+  - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The Independent Bodies' reserves keep their floors paid until then, under [Subcore 7-A §5.3 Shortfalls](../subcore_07.010_independent_body_requirements.md#53-shortfalls).
+  - **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the economic gauges allow.
+- *Scope cap and switch-off:*
+  - **No more than needed:** the office collects for an Independent Body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Subcore 7-A §5.2 The Reserve](../subcore_07.010_independent_body_requirements.md#52-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
+  - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
 
 <a id="7-the-debt-ceiling-and-the-fiscal-brake"></a>
 ### 7. The Debt Ceiling and the Fiscal Brake
@@ -423,12 +427,14 @@ While the brake is paused or below full strength:
 
 The office works with the other institutions as follows:
 
-- **The Public Audit Office:** verifies the office's certified figures and its payments in order under [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
-- **The Public Stewardship Office:** the office's debt path feeds the long-term outlook of [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) on obligations to the future.
-- **The Public Policy Office:** the office's costings are available to [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) evaluations of tax rules.
-- **The Public Infrastructure Office:** coordinates reserve accounting, debt-ceiling headroom, and recession-pause borrowing limits with [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
-- **The Public Ecology Office:** routes the dedicated harm-tax share into the Countercyclical Ecology Reserve and coordinates recession-pause borrowing headroom with [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office).
-- **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
+- *Oversight and planning offices:*
+  - **The Public Audit Office:** verifies the office's certified figures and its payments in order under [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
+  - **The Public Stewardship Office:** the office's debt path feeds the long-term outlook of [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) on obligations to the future.
+  - **The Public Policy Office:** the office's costings are available to [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) evaluations of tax rules.
+- *Resilience offices and assemblies:*
+  - **The Public Infrastructure Office:** coordinates reserve accounting, debt-ceiling headroom, and recession-pause borrowing limits with [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
+  - **The Public Ecology Office:** routes the dedicated harm-tax share into the Countercyclical Ecology Reserve and coordinates recession-pause borrowing headroom with [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office).
+  - **Assemblies and governing authorities:** the office pays assembly members' pay, including the bond part, under [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay). It answers an assembly's questions on revenue, forecasts, and the brake, and takes no direction from them on any of those.
 
 <a id="10-records-audit-and-challenge"></a>
 ### 10. Records, Audit, and Challenge
@@ -453,11 +459,13 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** its forecasting and certification methods, published before it uses them, and each forecast and certified figure, early warning, ceiling notice, step switched on or off, shortfall and the lines reduced, and pause, subject to Subcore 17-A §9 (*To privacy*).
-- **Yearly report:** revenue collected, the cost of collection and of complying, and the state of the brake.
-- **Audit:** its certified figures are also verified by the Public Audit Office.
-- **Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, an early warning, a ceiling notice, or a step switched on may challenge it. A step stays in effect during the challenge unless the forum orders otherwise.
-- **Scaling:** a shared office keeps each adopter's ceiling, schedule, and taxpayer rights separate.
+- *Public trail, reporting, and audit:*
+  - **Public trail:** its forecasting and certification methods, published before it uses them, and each forecast and certified figure, early warning, ceiling notice, step switched on or off, shortfall and the lines reduced, and pause, subject to Subcore 17-A §9 (*To privacy*).
+  - **Yearly report:** revenue collected, the cost of collection and of complying, and the state of the brake.
+  - **Audit:** its certified figures are also verified by the Public Audit Office.
+- *Challenge and scaling:*
+  - **Challenge:** an assembly, a governing authority, a taxpayer, or any sentient affected by a certified figure, an early warning, a ceiling notice, or a step switched on may challenge it. A step stays in effect during the challenge unless the forum orders otherwise.
+  - **Scaling:** a shared office keeps each adopter's ceiling, schedule, and taxpayer rights separate.
 
 <a id="11-statistical-process-control"></a>
 ### 11. Statistical Process Control

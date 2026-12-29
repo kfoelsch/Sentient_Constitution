@@ -153,27 +153,29 @@ Who holds the seats also depends on who is being heard:
 
 A certification contest is a [Review Case](z_subcore_definitions/forums_and_routing.md#defa215-review-case). A System or Institutional Certification Record names four challenge paths ([Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths); [Subcore 9-F §5.2 Contestability Paths](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)). The paths apply [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) under **Chapter Fifteen section 4**. They are routes into the forums, not a new forum, and Chapter Fifteen (*Standards, Routing, and Forum Cases*) decides which forum takes each:
 
-- The **published record challenge path** is the ordinary first step for an ordinary dispute about the Certification Record. A challenge raised there is logged on the Certification Record, and the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from its receipt. Internal operator review, vendor attestation, or technical sign-off is not this path.
-- The **component forum path** takes a challenge to one certification finding to the forum family that has jurisdiction over it under the default venue table in [Subcore 15-A — §5 Default Venue Table](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table).
-  - Examples:
-    - **Technical Forum Domains** for specifications, methods, and evidence standards;
-    - **Environment** for the environmental-alignment component; and
-    - **Institutional** for the institutional mandate and duty-compliance components of an Institution's certification.
-  - The challenge stays with that family for primary-stakes merits.
-- The **lead-integrity path** takes a challenge to how the lead forum ran the process.
-  - Examples:
-    - capture;
-    - hidden information;
-    - reviewing its own work; or
-    - calling certification finished too soon.
-  - It goes through **Integrity** routing, with a backup forum so the lead forum does not judge itself, under:
-    - the cross-forum anti-self-judging rule in **Chapter Fifteen section 6**; and
-    - backup routing in **Chapter Sixteen section 4**.
-- The **escalation path** moves a dispute to a different or higher forum, where the main stakes belong elsewhere or constitutional validity is in question. It uses one of the moves between forums in **Chapter Sixteen section 4** ([Ways a Matter Moves Between Forums](core_16.000_forum_families_escalation_timeliness_support.md#ways-a-matter-moves-between-forums)):
-  - transfer;
-  - question for ruling;
-  - backup routing; or
-  - family-to-family escalation.
+- *First-step and component paths:*
+  - The **published record challenge path** is the ordinary first step for an ordinary dispute about the Certification Record. A challenge raised there is logged on the Certification Record, and the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from its receipt. Internal operator review, vendor attestation, or technical sign-off is not this path.
+  - The **component forum path** takes a challenge to one certification finding to the forum family that has jurisdiction over it under the default venue table in [Subcore 15-A — §5 Default Venue Table](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table).
+    - Examples:
+      - **Technical Forum Domains** for specifications, methods, and evidence standards;
+      - **Environment** for the environmental-alignment component; and
+      - **Institutional** for the institutional mandate and duty-compliance components of an Institution's certification.
+    - The challenge stays with that family for primary-stakes merits.
+- *Process-integrity and escalation paths:*
+  - The **lead-integrity path** takes a challenge to how the lead forum ran the process.
+    - Examples:
+      - capture;
+      - hidden information;
+      - reviewing its own work; or
+      - calling certification finished too soon.
+    - It goes through **Integrity** routing, with a backup forum so the lead forum does not judge itself, under:
+      - the cross-forum anti-self-judging rule in **Chapter Fifteen section 6**; and
+      - backup routing in **Chapter Sixteen section 4**.
+  - The **escalation path** moves a dispute to a different or higher forum, where the main stakes belong elsewhere or constitutional validity is in question. It uses one of the moves between forums in **Chapter Sixteen section 4** ([Ways a Matter Moves Between Forums](core_16.000_forum_families_escalation_timeliness_support.md#ways-a-matter-moves-between-forums)):
+    - transfer;
+    - question for ruling;
+    - backup routing; or
+    - family-to-family escalation.
 
 While a challenge is pending:
 
@@ -321,33 +323,41 @@ This section sets who reviews a forum decision. The [binding orders](z_subcore_d
 
 **Review-body assignment.** Adopting documents must publish which review body hears each appeal, secondary review, emergency review, and manifest-constitutional-error review. The assignment must identify the reviewer by forum family, panel type, appointing or selection method, and independence safeguards. Unless a more specific constitutional rule controls:
 
-- ordinary party-bound appeals may be heard by a conflict-screened appellate or secondary-review panel within the same forum family, if that panel did not participate in the challenged decision and has authority to correct material error;
-- high-impact, Rights-Floor, constitutional, structurally precedential, or hard-to-reverse determinations must be reviewed by a meaningfully independent secondary-review body, ordinarily in the same forum family when an independent panel can be constituted;
-- constitutional-meaning, constitutional-validity, supremacy, action-beyond-lawful-authority, or class-wide structural-remedy issues must be sent for ruling or appealed to the **Constitutional** forum family, subject to [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*) and [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling);
-- manifest constitutional error in a non-Constitutional Forum ruling is reviewed by the forum family that would have had lawful authority over the controlling constitutional issue, with **Constitutional** forums deciding constitutional meaning, validity, supremacy, and class-wide structural remedy;
-- manifest constitutional error in a **Constitutional** forum ruling is reviewed by a specially constituted **Constitutional Review Panel** that is structurally separate from the originating panel, has no overlapping decision-makers, and is selected under published rotation, recusal, and conflict-screening rules sufficient to prevent the originating body or appointing chain from controlling the review;
-- where the claimed error is capture, conflict, recusal failure, biased panel participation, evidence-control dependency, retaliation, or the forum judging its own integrity violation, reviewer assignment follows **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) anti-self-judging and backup-routing rules before any merits review proceeds; and
-- where no independent same-family reviewer can lawfully be constituted in time to prevent material harm, backup routing, sending a question for ruling, emergency adjudication, or external assurance must be used only to the extent needed to preserve a lawful and contestable merits review.
+- *Ordinary and high-impact reviews:*
+  - ordinary party-bound appeals may be heard by a conflict-screened appellate or secondary-review panel within the same forum family, if that panel did not participate in the challenged decision and has authority to correct material error; and
+  - high-impact, Rights-Floor, constitutional, structurally precedential, or hard-to-reverse determinations must be reviewed by a meaningfully independent secondary-review body, ordinarily in the same forum family when an independent panel can be constituted;
+- *Constitutional and manifest-error reviews:*
+  - constitutional-meaning, constitutional-validity, supremacy, action-beyond-lawful-authority, or class-wide structural-remedy issues must be sent for ruling or appealed to the **Constitutional** forum family, subject to [Article XXXI-B](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review) (*Challenge Rights and Independent Review*) and [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling);
+  - manifest constitutional error in a non-Constitutional Forum ruling is reviewed by the forum family that would have had lawful authority over the controlling constitutional issue, with **Constitutional** forums deciding constitutional meaning, validity, supremacy, and class-wide structural remedy; and
+  - manifest constitutional error in a **Constitutional** forum ruling is reviewed by a specially constituted **Constitutional Review Panel** that is structurally separate from the originating panel, has no overlapping decision-makers, and is selected under published rotation, recusal, and conflict-screening rules sufficient to prevent the originating body or appointing chain from controlling the review;
+- *Integrity conflicts and emergency fallback:*
+  - where the claimed error is capture, conflict, recusal failure, biased panel participation, evidence-control dependency, retaliation, or the forum judging its own integrity violation, reviewer assignment follows **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) anti-self-judging and backup-routing rules before any merits review proceeds; and
+  - where no independent same-family reviewer can lawfully be constituted in time to prevent material harm, backup routing, sending a question for ruling, emergency adjudication, or external assurance must be used only to the extent needed to preserve a lawful and contestable merits review.
 
 **Constitutional Review Panel staffing and status.** The **Constitutional Review Panel** for manifest constitutional error is a special review panel inside the **Constitutional** forum family. It is not a seventh forum family, not a permanent superior forum over all other families, and not an ordinary merits adjudicative layer. Each adopting system must maintain, under **CF-15.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*) and **CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*), a published **constitutional-review reserve roster** sufficient to form that panel on short notice. The roster must:
 
-- be selected through a published, auditable, multi-source appointment, rotation, or sortition-compatible method that prevents durable control by the originating panel, a single appointing authority, an interested institution, or a stakeholder bloc;
-- include only adjudicators who satisfy Constitutional Forum competence requirements, including competence in constitutional interpretation, authority-stack analysis, Rights-Floor review, remedy limits, and forum-family routing;
-- include enough reserve and substitute members to survive foreseeable recusal, incapacity, emergency, and capture-sensitive cases without repeatedly returning to the same small cadre;
-- exclude any member of the originating panel, anyone who materially participated in the challenged ruling, and anyone in a dependency, supervisory, appointment, disciplinary, or promotion chain that would make review functionally controlled by the originating body;
-- apply the disclosure, recusal, panel-formation, inability-to-form, and backup-activation rules in **CF-15.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*) and **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) before merits review;
-- use independent clerical, records, accessibility, and forensic-support arrangements where ordinary Constitutional Forum administration is materially implicated in the challenged error; and
-- publish a panel-formation record identifying the roster source, selection method, recusals, substitutions, competence basis, independence safeguards, and any reason emergency or reduced-panel procedures were used.
+- *Selection, competence, and reserve depth:*
+  - be selected through a published, auditable, multi-source appointment, rotation, or sortition-compatible method that prevents durable control by the originating panel, a single appointing authority, an interested institution, or a stakeholder bloc;
+  - include only adjudicators who satisfy Constitutional Forum competence requirements, including competence in constitutional interpretation, authority-stack analysis, Rights-Floor review, remedy limits, and forum-family routing; and
+  - include enough reserve and substitute members to survive foreseeable recusal, incapacity, emergency, and capture-sensitive cases without repeatedly returning to the same small cadre;
+- *Exclusions and conflict screening:*
+  - exclude any member of the originating panel, anyone who materially participated in the challenged ruling, and anyone in a dependency, supervisory, appointment, disciplinary, or promotion chain that would make review functionally controlled by the originating body; and
+  - apply the disclosure, recusal, panel-formation, inability-to-form, and backup-activation rules in **CF-15.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*) and **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) before merits review;
+- *Independent support and formation transparency:*
+  - use independent clerical, records, accessibility, and forensic-support arrangements where ordinary Constitutional Forum administration is materially implicated in the challenged error; and
+  - publish a panel-formation record identifying the roster source, selection method, recusals, substitutions, competence basis, independence safeguards, and any reason emergency or reduced-panel procedures were used.
 
 Adopting documents may use Constitutional Forum members, reserve Constitutional adjudicators, qualified retired or former Constitutional adjudicators, qualified cross-region Constitutional adjudicators, or other adjudicators who independently satisfy the Constitutional Forum competence and independence requirement. Cross-family adjudicators may serve only if they meet that requirement and if their service does not transfer constitutional-meaning authority out of the **Constitutional** forum family. Technical, Institutional, Environment, Sentient, or Integrity expertise may be supplied through questions for ruling, specialist assistance, or component findings, but those roles do not vote on the constitutional disposition unless the member is lawfully seated as a Constitutional review-panel adjudicator.
 
 **Relationship to other forums.** The Constitutional Review Panel reviews only the manifest constitutional-error question and remedies necessary to prevent the challenged ruling from hardening unlawfully. It may freeze, suspend, narrow, vacate, remand, send a question for ruling, or state a corrected constitutional rule within that limited review. It must not:
 
-- retry ordinary facts, credibility, sanctions, technical standards, ecological merits, institutional mandate, alignment certification, or other primary-stakes questions assigned to another forum family, except to the extent a constitutional floor makes the challenged disposition unlawful;
-- displace another forum family's lawful jurisdiction after the constitutional error is corrected;
-- convert specialist evidence or component findings into general constitutional doctrine without the publication, decision, and disposition-effect records required by **CF-15.420 §3** (*Disposition-Effect Categories and Record Labels*) and Chapter Fifteen (*Standards, Routing, and Forum Cases*);
-- retain supervision over implementation except for compliance milestones necessary to effectuate its freeze, remand, vacatur, correction, or restoration order; or
-- use manifest-error review to bypass **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) where the real issue is capture, recusal failure, retaliation, evidence-control dependency, or self-judging.
+- *Jurisdiction and doctrine boundaries:*
+  - retry ordinary facts, credibility, sanctions, technical standards, ecological merits, institutional mandate, alignment certification, or other primary-stakes questions assigned to another forum family, except to the extent a constitutional floor makes the challenged disposition unlawful;
+  - displace another forum family's lawful jurisdiction after the constitutional error is corrected; or
+  - convert specialist evidence or component findings into general constitutional doctrine without the publication, decision, and disposition-effect records required by **CF-15.420 §3** (*Disposition-Effect Categories and Record Labels*) and Chapter Fifteen (*Standards, Routing, and Forum Cases*);
+- *Supervision and integrity-lane boundaries:*
+  - retain supervision over implementation except for compliance milestones necessary to effectuate its freeze, remand, vacatur, correction, or restoration order; or
+  - use manifest-error review to bypass **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) where the real issue is capture, recusal failure, retaliation, evidence-control dependency, or self-judging.
 
 Other forum families must treat the Constitutional Review Panel's constitutional holding, freeze, and remand instructions as binding within the disposition-effect category assigned on the Forum Case Record. They retain authority over their assigned component or merits questions unless the panel's constitutional ruling lawfully narrows, vacates, or remands that action.
 
