@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2980
+# Archived doc_architecture move history: moves 2891–2981
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -193,3 +193,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and seventy-ninth move (First draw and continuity of assembly tiers, 2026-12-29).** At the custodian's request, Subcore 19-D §6.3 requires each new tier to be seated at the next annual draw after the published count reaches its threshold, or after adoption if already met. The tier remains in place through later population declines. Chapters Seventeen and Nineteen, Subcore 19-D §3.2, and CI-19.205 §8 reflect the change.
 
 **Two thousand nine hundred and eightieth move (Clear all heavy-bullet and inline-list advisory findings in CJS-14.105 and sentience_and_personhood — readability batch 4, antigravity, asked in session, 2026-12-29; formatting and readability only).** Split all 23 heavy bullets (>350 visible characters) and all 33 inline-list bullets across `z_corpus_joint_structure/cjs_14.105_application_vignettes.md` (12 heavy, 9 inline → 0/0) and `z_subcore_definitions/sentience_and_personhood.md` (11 heavy, 24 inline → 0/0), preserving all rules, duties, thresholds, clocks, and scope unchanged. Reduced corpus-wide `HEAVY-BULLET` by 23 and `INLINE-LIST` by 33, with zero signed-off files touched and zero new shrink-only baseline keys added; verified `make audit-report` passes 197/197 and `make corpus-markdown-audit` passes.
+
+**Two thousand nine hundred and eighty-first move (Staggered first assembly terms, 2026-12-29).** At the custodian's request, Subcore 19-D §6.3.1 fills every seat in a new higher assembly at the first draw and assigns initial terms by lot in groups differing by at most one seat. Regional terms run from one to three years and national terms from one to five. Full terms follow as each group turns over.

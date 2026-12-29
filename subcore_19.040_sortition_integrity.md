@@ -428,7 +428,7 @@ Each regional assembly and the national assembly has **200 seats** by default. O
 
 A gap that falls within these exceptions does not by itself invalidate a fair draw or establish capture.
 
-For other draws from elected pools, stratify the draw by area so each area's share of seats matches its share of the population served within a published tolerance.
+**Other institutions.** An institution other than a regional or national assembly may also fill seats by lot from elected members. It divides those seats among the areas it serves by population, then draws the members for each area's seats from that area. For example, an area with 30% of the population served gets about 30% of the seats. Before the draw, the institution publishes how far an area's percentage of seats may differ from its percentage of the population served.
 
 <a id="714-risk-of-coordinated-control"></a>
 
