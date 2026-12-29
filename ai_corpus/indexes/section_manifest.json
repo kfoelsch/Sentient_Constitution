@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-29T09:42:29+00:00",
+  "generated_at": "2026-12-29T09:45:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -5079,25 +5079,25 @@
       ]
     },
     "z_subcore_definitions/systems_institutions_charters.md": {
-      "total_lines": 883,
+      "total_lines": 907,
       "sections": [
-        {"header":"DEFINITIONS: SYSTEMS INSTITUTIONS CHARTERS","level":1,"line_start":2,"line_end":883,"anchor":"#definitions-systems-institutions-charters"},
+        {"header":"DEFINITIONS: SYSTEMS INSTITUTIONS CHARTERS","level":1,"line_start":2,"line_end":907,"anchor":"#definitions-systems-institutions-charters"},
         {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.C-I11 Cited System","level":3,"line_start":27,"line_end":77,"anchor":"#cited-system"},
-        {"header":"Def.C-I31 Operator","level":3,"line_start":78,"line_end":125,"anchor":"#operator"},
-        {"header":"Def.C-S9 System Boundaries, Integrity, and Exit","level":3,"line_start":126,"line_end":883,"anchor":"#system-boundaries-integrity-and-exit"},
-        {"header":"Def.C-S9.1 Charter Pointer","level":4,"line_start":161,"line_end":224,"anchor":"#charter-pointer"},
-        {"header":"Def.C-S9.2 Charter Role Map","level":4,"line_start":225,"line_end":312,"anchor":"#charter-role-map"},
-        {"header":"Def.C-S9.3 Chartered Party","level":4,"line_start":313,"line_end":377,"anchor":"#chartered-party"},
-        {"header":"Def.C-S9.4 Constitutional Charter","level":4,"line_start":378,"line_end":427,"anchor":"#constitutional-charter"},
-        {"header":"Def.C-S9.5 Institution","level":4,"line_start":428,"line_end":489,"anchor":"#institution"},
-        {"header":"Def.C-S9.6 Institutional Charter","level":4,"line_start":490,"line_end":563,"anchor":"#institutional-charter"},
-        {"header":"Def.C-S9.7 Process","level":4,"line_start":564,"line_end":623,"anchor":"#process"},
-        {"header":"Def.C-S9.8 System","level":4,"line_start":624,"line_end":662,"anchor":"#system-definition"},
-        {"header":"Def.C-S9.9 System Boundaries","level":4,"line_start":663,"line_end":698,"anchor":"#system-boundaries"},
-        {"header":"Def.C-S9.10 System Boundary Integrity","level":4,"line_start":699,"line_end":738,"anchor":"#system-boundary-integrity"},
-        {"header":"Def.C-S9.11 System Charter","level":4,"line_start":739,"line_end":824,"anchor":"#system-charter"},
-        {"header":"Def.C-S9.12 Systemic Lock-In","level":4,"line_start":825,"line_end":883,"anchor":"#systemic-lock-in"}
+        {"header":"Def.C-I11 Cited System","level":3,"line_start":27,"line_end":78,"anchor":"#cited-system"},
+        {"header":"Def.C-I31 Operator","level":3,"line_start":79,"line_end":127,"anchor":"#operator"},
+        {"header":"Def.C-S9 System Boundaries, Integrity, and Exit","level":3,"line_start":128,"line_end":907,"anchor":"#system-boundaries-integrity-and-exit"},
+        {"header":"Def.C-S9.1 Charter Pointer","level":4,"line_start":163,"line_end":228,"anchor":"#charter-pointer"},
+        {"header":"Def.C-S9.2 Charter Role Map","level":4,"line_start":229,"line_end":318,"anchor":"#charter-role-map"},
+        {"header":"Def.C-S9.3 Chartered Party","level":4,"line_start":319,"line_end":388,"anchor":"#chartered-party"},
+        {"header":"Def.C-S9.4 Constitutional Charter","level":4,"line_start":389,"line_end":442,"anchor":"#constitutional-charter"},
+        {"header":"Def.C-S9.5 Institution","level":4,"line_start":443,"line_end":508,"anchor":"#institution"},
+        {"header":"Def.C-S9.6 Institutional Charter","level":4,"line_start":509,"line_end":581,"anchor":"#institutional-charter"},
+        {"header":"Def.C-S9.7 Process","level":4,"line_start":582,"line_end":641,"anchor":"#process"},
+        {"header":"Def.C-S9.8 System","level":4,"line_start":642,"line_end":680,"anchor":"#system-definition"},
+        {"header":"Def.C-S9.9 System Boundaries","level":4,"line_start":681,"line_end":716,"anchor":"#system-boundaries"},
+        {"header":"Def.C-S9.10 System Boundary Integrity","level":4,"line_start":717,"line_end":756,"anchor":"#system-boundary-integrity"},
+        {"header":"Def.C-S9.11 System Charter","level":4,"line_start":757,"line_end":848,"anchor":"#system-charter"},
+        {"header":"Def.C-S9.12 Systemic Lock-In","level":4,"line_start":849,"line_end":907,"anchor":"#systemic-lock-in"}
       ]
     },
     "z_subcore_definitions/timing_and_urgency.md": {
@@ -5277,18 +5277,18 @@
       ]
     },
     "z_corpus_joint_structure/cjs_03.125_accountability_operations.md": {
-      "total_lines": 1352,
+      "total_lines": 1379,
       "sections": [
-        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1352,"anchor":null},
+        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1379,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":48,"anchor":null},
-        {"header":"CJS-3.125 §11 Accountability: Distributed and Proportional Authority Terms","level":2,"line_start":49,"line_end":408,"anchor":null},
+        {"header":"CJS-3.125 §11 Accountability: Distributed and Proportional Authority Terms","level":2,"line_start":49,"line_end":420,"anchor":null},
         {"header":"CJS-3.125 §11.1 Market Concentration Threshold-Setting Discipline (Adopter-Tunable)","level":3,"line_start":118,"line_end":161,"anchor":"#distributed-and-proportional-authority-terms-c"},
-        {"header":"CJS-3.125 §11.2 Anti-Domination Conduct and Remediation Catalog","level":3,"line_start":162,"line_end":221,"anchor":"#market-concentration-threshold-activation-c"},
-        {"header":"CJS-3.125 §11.3 Consolidation Ceiling-Setting Discipline (Adopter-Tunable)","level":3,"line_start":222,"line_end":408,"anchor":"#anti-domination-conduct-and-remediation-catalog-c"},
-        {"header":"CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms","level":2,"line_start":409,"line_end":678,"anchor":"#stewardship-role-depth-and-non-symbolic-governance-boundary-c"},
-        {"header":"CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms","level":2,"line_start":679,"line_end":966,"anchor":"#temporal-discipline-and-revalidation-c"},
-        {"header":"CJS-3.125 §14 Accountability: Intervention Governance and Override-Authorization Terms","level":2,"line_start":967,"line_end":1129,"anchor":"#uncertainty-safeguards-and-anti-abuse-minimum-c"},
-        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1130,"line_end":1352,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
+        {"header":"CJS-3.125 §11.2 Anti-Domination Conduct and Remediation Catalog","level":3,"line_start":162,"line_end":227,"anchor":"#market-concentration-threshold-activation-c"},
+        {"header":"CJS-3.125 §11.3 Consolidation Ceiling-Setting Discipline (Adopter-Tunable)","level":3,"line_start":228,"line_end":420,"anchor":"#anti-domination-conduct-and-remediation-catalog-c"},
+        {"header":"CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms","level":2,"line_start":421,"line_end":695,"anchor":"#stewardship-role-depth-and-non-symbolic-governance-boundary-c"},
+        {"header":"CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms","level":2,"line_start":696,"line_end":987,"anchor":"#temporal-discipline-and-revalidation-c"},
+        {"header":"CJS-3.125 §14 Accountability: Intervention Governance and Override-Authorization Terms","level":2,"line_start":988,"line_end":1150,"anchor":"#uncertainty-safeguards-and-anti-abuse-minimum-c"},
+        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1151,"line_end":1379,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
       ]
     },
     "z_corpus_joint_structure/cjs_03.130_continuity_operations.md": {

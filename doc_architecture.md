@@ -1762,11 +1762,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2813–2890:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2890_ARCHIVED_2026-12-28.md) (base commit `7905011e`). Entries retain their original wording.
 
-**Historical moves 2891–2927:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2927_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2927_ARCHIVED_2026-12-29.md) (base commit `4964e3a3de`). Entries retain their original wording.
+**Historical moves 2891–2928:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2928_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2928_ARCHIVED_2026-12-29.md) (base commit `c107b30af4`). Entries retain their original wording.
 
-**Historical moves 2891–2927:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2927_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2927_ARCHIVED_2026-12-29.md) (base commit `4964e3a3de`). Entries retain their original wording.
-
-**Two thousand nine hundred and twenty-eighth move (Chapter Seven §8.3.8 points to the Defense Office, custodian, asked in the project thread, 2026-12-28; no change of meaning).** The Security section now says where the Defense Office's rules are and why it is not an Independent Body.
+**Historical moves 2891–2928:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2928_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2928_ARCHIVED_2026-12-29.md) (base commit `c107b30af4`). Entries retain their original wording.
 
 **Two thousand nine hundred and twenty-ninth move (Chapter Seven sign-off renewed, custodian, 2026-12-28; record only).** The custodian renewed sign-off for `core_07.000_independent_bodies.md`, covering the whole file as of move 2928. The sign-off does not cover Subcore 7-A or the office files.
 
@@ -1865,5 +1863,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand nine hundred and seventy-sixth move (Independent offices and forums, 2026-12-29).** The custodian chose independent offices and forums for the shared category and independent offices for offices alone. The English corpus, headings, citations, guides, and BODY-QUALIFIED-01 now use that distinction. The six forum families retain all Chapter Seven protections. File paths stay stable. No rule of governance changed.
 
 **Two thousand nine hundred and seventy-seventh move (Assembly tiers by population, 2026-12-29).** The custodian set adjustable defaults of one million for regional assemblies and ten million for the national assembly. Chapters Seventeen and Nineteen, Subcore 19-D §§3 and 6, and CI-19.205 §8 keep local elections for every polity and tie the higher tiers to population. Chapter Seventeen carries forward the highest-tier rule already used for defense and security oversight.
+
+**Two thousand nine hundred and seventy-eighth move (Clear all heavy-bullet and non-router inline-list advisory findings in CJS-3.125 and systems_institutions_charters — readability batch 3, antigravity, asked in session, 2026-12-29; formatting and readability only).** Split all 31 heavy bullets (>350 visible characters) and all 35 non-router inline-list bullets across `z_corpus_joint_structure/cjs_03.125_accountability_operations.md` (16 heavy → 0, 27 inline → 10 auto-generated Topic routing lines) and `z_subcore_definitions/systems_institutions_charters.md` (15 heavy → 0, 18 inline → 0), repairing two broken Downstream lines in `systems_institutions_charters.md` while keeping all rules, duties, thresholds, clocks, and scope unchanged. Reduced corpus-wide `HEAVY-BULLET` by 31 and `INLINE-LIST` by 35, with zero signed-off files touched and zero new shrink-only baseline keys added; verified `make audit-report` passes 197/197 and `make corpus-markdown-audit` passes.
 
 **Next file:** [README.md](README.md)
