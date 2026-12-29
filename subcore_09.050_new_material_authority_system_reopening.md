@@ -151,7 +151,10 @@ The notice, the comparison of the new authority with the Institutional Charter a
     - **Confirmation timing and independence:** The intake target still applies to the confirmation. The reviewer sits in the lead forum, which already holds the verify-or-authorize seat and must be independent of the Institution ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)).
   - **Classes L and P:** An automated clearance counts as the official response without confirmation. A Class P Institution is reclassified to at least Class L when it gives the notice ([Subcore 9-B §2.1 Who Is Certified](subcore_09.020_institutional_alignment_certification_evaluation.md#21-who-is-certified)), so for it this is the Class L rule.
 - **Exceptions and the Institutional Certification Record:**
-  - **Exceptional circumstances:** A sentient reviewer takes the matter instead, in any class when the screen flags a possible blocker, when the screen cannot tell whether the authority is covered or material, when evidence of a risk of Irreversible Harm or catastrophic harm has been filed, when the risk plan is unorthodox, or when the Institution or an affected sentient asks for review.
+  - **Exceptional circumstances:** A sentient reviewer takes the matter instead, in any class, when:
+    - the screen flags a possible blocker or cannot tell whether the authority is covered or material;
+    - evidence of a risk of Irreversible Harm or catastrophic harm has been filed, or the risk plan is unorthodox; or
+    - the Institution or an affected sentient asks for review.
   - **Review-request timing:** A request for review is answered by the [matching intake target](z_subcore_definitions/timing_and_urgency.md#defc-i41-tier-window), counted from the request. It does not extend the tier window.
   - **Same Institutional Certification Record:** The Institutional Certification Record shows the checks that were run, so an automated clearance can be challenged like any other decision.
   - **Same clocks and forum responsibility:** Automation does not extend the intake target or the tier window, and a screen that is down or fails to answer is a missed response under the provision below. The forum answers for the screen as for any System it uses ([Subcore 9-D §3.3 Forums, Certifiers, and Record Offices as Institutions](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#33-forums-certifiers-and-record-offices-as-institutions)).
@@ -181,7 +184,8 @@ First use is verified automatically where feasible, and new authority is presume
 - **Checked at first use:** The moment the new authority is claimed or put into use, it is checked, whether the certification is provisional or full.
   - **At that moment:** an automated verification, wherever feasible, confirms that the clearance is in force, that it covers what is claimed, and that every certification condition required before the authority is exercised is met. Where it fails, the authority is not exercised, and exercising it is practice outside the Institutional Charter.
   - **From that moment** ([§3.4.4 Checking That the Plan Works](#344-checking-that-the-plan-works)): the lead forum begins to check whether the plan for the risks works in practice.
-- **Presumed cleared:** The authority is presumed cleared. The lead forum declines to clear it only where it shows, on evidence stated on the Institutional Certification Record, a blocker listed in [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority). Where certification conditions tied to the blocker could contain it, the authority is cleared with those certification conditions and not refused.
+- **Presumed cleared:** The authority is presumed cleared. The lead forum declines to clear it only where it shows, on evidence stated on the Institutional Certification Record, a blocker listed in [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority).
+  - Where certification conditions tied to the blocker could contain it, the authority is cleared with those certification conditions and not refused.
 - **What cleared means:** The recertification ends in provisional or full certification, with or without certification conditions, and every certification condition required before the authority is exercised has been independently verified.
 
 <a id="325-late-response-refusal-or-skipped-notice"></a>
@@ -190,13 +194,16 @@ First use is verified automatically where feasible, and new authority is presume
 
 Missed forum clocks escalate, a refusal leaves existing status intact, and exercising uncertified authority is outside the Institutional Charter:
 
-- **If the forum does not respond in time:** The lead forum owes an official response by the matching intake target ([Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)). The response clears the authority, clears it with certification conditions, or states a blocker with the evidence it rests on. A response that states a blocker gives the Institution its chance to answer, and the forum decides inside the tier window above.
-  - **Handed on first:** If no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the request is handed to another forum as below, and the Institution waits for it.
-  - **Cleared for the time being:** If that forum also misses its target or window, the authority is cleared for the time being under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*When a sentient waits for a go-ahead*), and the request escalates again:
-    - the interim protection and reliance limits of [Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) apply; and
-    - silence clears nothing that [§3.4.2 When Silence Does Not Clear](#342-when-silence-does-not-clear) or [§3.4.3 Unorthodox Risk Plans](#343-unorthodox-risk-plans) keeps from clearing.
-  - **A forum defect:** The missed target or window is a forum defect, not a fault of the Institution. It is logged, corrected, and reviewed as an overrun under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Overrun review*).
-  - **Handed to another forum:** The recertification request is transferred to another forum in the same family ([Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)). That forum carries the recertification on the regular windows for the Institution's class, counted from the transfer.
+- **If the forum does not respond in time:** The lead forum owes an official response by the matching intake target ([Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)).
+  - *Response and hand-off:*
+    - **What the response does:** It clears the authority, clears it with certification conditions, or states a blocker with the evidence it rests on. A response that states a blocker gives the Institution its chance to answer, and the forum decides inside the tier window above.
+    - **Handed on first:** If no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the request is handed to another forum as below, and the Institution waits for it.
+    - **Handed to another forum:** The recertification request is transferred to another forum in the same family ([Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)). That forum carries the recertification on the regular windows for the Institution's class, counted from the transfer.
+  - *Second miss and forum defect:*
+    - **Cleared for the time being:** If that forum also misses its target or window, the authority is cleared for the time being under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*When a sentient waits for a go-ahead*), and the request escalates again:
+      - the interim protection and reliance limits of [Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) apply; and
+      - silence clears nothing that [§3.4.2 When Silence Does Not Clear](#342-when-silence-does-not-clear) or [§3.4.3 Unorthodox Risk Plans](#343-unorthodox-risk-plans) keeps from clearing.
+    - **A forum defect:** The missed target or window is a forum defect, not a fault of the Institution. It is logged, corrected, and reviewed as an overrun under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Overrun review*).
 - **If it is not cleared:**
   - The Institution does not exercise the authority and may apply again on the terms of Subcore 8-D §4.4.5 (*Not a Permanent Bar*).
   - Not clearing the new authority is not by itself a denial or revocation of the status the Institution holds for what it already does. That status changes only on a finding under [Subcore 9-D §4.3 Remediation Readiness for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-for-an-institution) and [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution).
@@ -297,7 +304,7 @@ Silence does not clear authority that is credibly shown to risk [Irreversible Ha
 
 - **Who may show it:** an affected sentient, an auditor, a forum, or the [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) may file the evidence before the authority is cleared. An assertion alone is not enough.
 - **Who decides:** the request goes at once to another forum in the same family:
-  - Inside the Tier A intake target, a sentient reviewer there decides whether the risk is credibly shown; if it is not, the authority is cleared for the time being.
+  - Inside the Tier A intake target, a sentient reviewer there decides whether the risk is credibly shown. If it is not, the authority is cleared for the time being.
   - If it is, that forum decides the request inside the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), whatever the Institution's class.
 - **If that forum is silent too:** the request goes to the next forum in the family on the same clocks, and each missed clock is a forum defect. The wait continues until a forum decides.
 
@@ -311,18 +318,22 @@ A risk plan is unorthodox where it relies, for a material part of preventing, de
 
 - **High scrutiny:** a sentient reviewer, and not an automated screen, examines the method, and the Institution shows on evidence why it is likely to work, how it could fail, and what protects others if it does.
 - **A Technical Forum decides:** a technical specialist forum under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) decides whether to approve the method, inside the tier windows. Silence does not approve it: the question goes to another technical specialist forum on the same windows, and each missed window is a forum defect.
-- **Probationary approval only:** where it is approved, the authority is cleared with provisional certification, and the approval is a certification condition for a probationary period the forum sets, with reasons, in proportion to the Institution's class and to the harm at stake, and no shorter than one certification interval of that class. It may limit the scale at which the method is used.
+- **Probationary approval only:** where it is approved, the authority is cleared with provisional certification, and the approval is a certification condition for a probationary period the forum sets, with reasons, in proportion to the Institution's class and to the harm at stake, and no shorter than one certification interval of that class.
+  - The forum may limit the scale at which the method is used.
 
 **Audit and the end of probation:**
 
 - **Ongoing audit:** until the probationary period is over, an auditor outside the Institution's control line verifies continuously, by automated means wherever feasible, that the method works and that what protects others stands ready. Results are published as they come.
 - **If it does not work:** the forum narrows or suspends the part of the authority that depends on the method, or requires a verified one, after a safe handover. Going on with the method against that order is a failure that counts under [Subcore 12-A §3.9 Risk Authority Standing Lock](subcore_12.010_special_locks.md#39-risk-authority-standing-lock).
-- **When the period ends:** the forum finds whether the method is verified for that kind of risk. If it is, the probation ends and the finding is published for others to use. If it is not, the period ends without approval, or the technical specialist forum extends it, with reasons. One extension is recommended, and whether to allow another is for that forum.
+- **When the period ends:** the forum finds whether the method is verified for that kind of risk.
+  - If it is, the probation ends and the finding is published for others to use.
+  - If it is not, the period ends without approval, or the technical specialist forum extends it, with reasons (one extension is recommended, and whether to allow another is for that forum).
 
 **Limits:**
 
 - **Unorthodox is not wrong:** that a method is new, unfamiliar, or unlike what others do is never by itself a blocker, a defect, or evidence of bad faith. What is judged is whether it protects others.
-- **Plans stated at formation:** an unorthodox plan in a System Charter or Institutional Charter is examined the same way at the first certification pass, or in the readiness review of [§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations) where that review applies. It does not stop the Chartered Party from forming, and outside that review it does not stop it from operating. Interim protection stays available.
+- **Plans stated at formation:** an unorthodox plan in a System Charter or Institutional Charter is examined the same way at the first certification pass, or in the readiness review of [§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations) where that review applies.
+  - It does not stop the Chartered Party from forming, and outside that review it does not stop it from operating. Interim protection stays available.
 
 <a id="344-checking-that-the-plan-works"></a>
 
@@ -367,7 +378,8 @@ A sentient reviewer in the lead forum decides readiness on proportionate evidenc
   - **Opening the review:** Lodging the Institutional Charter under [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due) opens the review, which goes to the lead forum of institutional alignment certification. The registrar still only checks that nothing is missing.
   - **Who shows it:** The Institution shows its readiness on evidence, in proportion to its class and to the harm at stake. A short plan is enough where the risks are small, and the plan is judged against the risks of that authority and not against what larger or richer Institutions do.
   - **Who decides:** A sentient reviewer in the lead forum decides. An automated screen may check that the plan and its verification records are complete, but it never finds an Institution ready or not ready. An unorthodox plan goes through [§3.4.3 Unorthodox Risk Plans](#343-unorthodox-risk-plans).
-  - **What may be found:** Only two findings can keep the Institution waiting: blocker 6, *Not ready for the risks*, and blocker 4, *Concealment*, of [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority). What that section says is not a blocker cannot keep the Institution waiting either. Other questions about the Institution go to its first certification pass and do not keep it waiting.
+  - **What may be found:** Only two findings can keep the Institution waiting: blocker 6, *Not ready for the risks*, and blocker 4, *Concealment*, of [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority).
+    - What that section says is not a blocker cannot keep the Institution waiting either. Other questions about the Institution go to its first certification pass and do not keep it waiting.
 - **Certification conditions and refusal:**
   - **Certification conditions:** The forum may find the Institution ready subject to certification conditions. A certification condition required before operations must be independently verified before the Institution begins.
   - **Before a refusal:** The Institution is told what is missing and the evidence, and may answer inside the tier window. The decision states on the Institutional Certification Record what is missing and what would supply it, and the Institution may supply it and ask again at any time.
@@ -382,7 +394,8 @@ Readiness review runs on class-matched clocks, escalates on missed windows, and 
   - **The clock:** The forum decides inside the outer bound of the tier with the same letter as the Institution's class, counted from the lodging ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)).
   - **Silence never approves on a first miss:**
     - If the forum misses its clock, the review goes at once to another forum in the same family, which decides inside the Tier A outer bound, and the Institution waits.
-    - If that forum also misses, the Institution may begin under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*When a sentient waits for a go-ahead*), the review escalates again, and the heavier consequences of a second miss apply, unless the plan concerns risk credibly shown to be of Irreversible Harm or catastrophic harm, in which case the Institution waits for the Integrity Forum.
+    - If that forum also misses, the Institution may begin under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*When a sentient waits for a go-ahead*), the review escalates again, and the heavier consequences of a second miss apply:
+      - The exception is where the plan concerns risk credibly shown to be of Irreversible Harm or catastrophic harm, in which case the Institution waits for the Integrity Forum.
     - Each missed clock is a forum defect. The Institution keeps everything that stays open in the meantime.
   - **Fees and waits:** The review's cost and depth follow [Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and [Classification-Scaled Governance](z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), and they may not become a barrier.
 - **Challenge and the role of others:**
@@ -397,7 +410,8 @@ Institutions already exercising material authority do not stop and are evaluated
 
 - **No stop:** An Institution of Class A, B, or C that is already exercising material authority when this section takes effect, or that reaches Class A, B, or C while operating, does not stop.
 - **Next certification:** Its readiness is decided at its next certification pass, by the test in this section. Until then a plan that falls short of [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks) is a certification defect to correct.
-- **If it is not ready then:** The forum sets certification conditions with deadlines for what is missing, and a deadline missed is handled under *A plan for every class* below. Narrowing what it does before then needs an Interim Hold or interim protection on their own terms, and the continuity of services in [Chapter Twelve §4.1.8 Continuity of Services](core_12.000_violation_consequences.md#418-continuity-of-services) applies.
+- **If it is not ready then:** The forum sets certification conditions with deadlines for what is missing, and a deadline missed is handled under *A plan for every class* below.
+  - Narrowing what it does before then needs an Interim Hold or interim protection on their own terms, and the continuity of services in [Chapter Twelve §4.1.8 Continuity of Services](core_12.000_violation_consequences.md#418-continuity-of-services) applies.
 
 <a id="355-a-plan-for-every-class-and-due-process"></a>
 
@@ -406,14 +420,15 @@ Institutions already exercising material authority do not stop and are evaluated
 Every Institution exercising material authority must keep a proportionate risk plan, with full due process and graduated consequences if it falls short:
 
 - **The duty and due process:**
-  - **Every class:** Every Institution that exercises material authority over others has a plan for its risks that meets [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks), in proportion to its class and to the harm at stake, in place before it begins to exercise that authority. For Class L, no forum approves the plan first; it is examined at the first certification pass.
+  - **Every class:** Every Institution that exercises material authority over others has a plan for its risks that meets [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks), in proportion to its class and to the harm at stake, in place before it begins to exercise that authority. For Class L, no forum approves the plan first — it is examined at the first certification pass.
   - **How a shortfall comes to the forum:** at a certification pass, on a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing), or on evidence from an affected sentient, an auditor, or the Public Risk Office.
   - **Due process:** Before the lead forum finds that a plan is missing or not reasonable, it follows these steps:
     - **Notice:** it gives the Institution written notice with its reasons and the evidence it relies on;
     - **Hearing:** the Institution may answer and be heard inside the response window of the tier matching its class;
     - **Decision:** it decides on the Institutional Certification Record, with reasons, stating what is missing and what would supply it; and
     - **Challenge:** the Institution or an affected sentient may challenge the decision under [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
-  - **Deadline to fix:** The decision sets a deadline to fix the plan: the resolution window of the tier matching the Institution's class, shorter where the harm at stake requires it. Until the plan is fixed, the Institution may not take on new material authority, and any it has asked for is not cleared (blocker 6 of [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority)).
+  - **Deadline to fix:** The decision sets a deadline to fix the plan: the resolution window of the tier matching the Institution's class, shorter where the harm at stake requires it.
+    - Until the plan is fixed, the Institution may not take on new material authority, and any it has asked for is not cleared (blocker 6 of [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority)).
 - **Dissolution:**
   - **Grounds for dissolution:** Each of these is a ground for a consequence matter that can end in dissolution, under [Subcore 12-C §3 Opening a Consequence Matter](subcore_12.030_consequence_orders_dissolution.md#3-opening-a-consequence-matter) item 8:
     - the plan is not fixed by the deadline;
@@ -466,7 +481,7 @@ When an Institution has a **governance violation**, review of each System in its
 
   The determination may be made in the Institution's certification pass, in a recertification or reopened review, or in a forum case. Where it is made in a certification evaluation it counts even if the result is only that the Institution is not yet aligned, which is not a violation for standing ([Subcore 8-F §6.2 Every Certification Outcome](subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome)).
 - **A denial or revocation of the Institution** on a denial or revocation ground that lies in the matters above, or in the conduct of its governing authority (the denial or revocation grounds that are that conduct are the ones in the *Both* provision of [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution)).
-- **An institutional cause:** a cause finding under rule 2 of [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications) that places the cause of a cited System's misalignment in the Institution. That System is already in review; every other System in its portfolio reopens.
+- **An institutional cause:** a cause finding under rule 2 of [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications) that places the cause of a cited System's misalignment in the Institution. That System is already in review, and every other System in its portfolio reopens.
 
 Item 6 (currency of each cited System certification) is not a governance violation of its own. It comes from the Systems' own System Certification Records, and [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications) carries it.
 

@@ -1187,7 +1187,7 @@
       "title": "Participation: Quorum and Participatory Legitimacy Terms",
       "file": "z_corpus_joint_structure/cjs_03.120_participation_operations.md",
       "start_line": 48,
-      "end_line": 303,
+      "end_line": 317,
       "read_with": [],
       "direct_ch1_refs": [
         "12.2",
@@ -1236,7 +1236,7 @@
         },
         {
           "label": "Community and associational pathway integrity",
-          "line": 116,
+          "line": 121,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1247,7 +1247,7 @@
         },
         {
           "label": "Eligibility and engagement pathway check",
-          "line": 133,
+          "line": 139,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1258,7 +1258,7 @@
         },
         {
           "label": "Foundational constitutional choice equality floor",
-          "line": 150,
+          "line": 156,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1269,7 +1269,7 @@
         },
         {
           "label": "Governance-layer assignment (Constitutional Contract Layer vs Stakeholder System Participation)",
-          "line": 167,
+          "line": 175,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1280,7 +1280,7 @@
         },
         {
           "label": "Impact coverage",
-          "line": 184,
+          "line": 192,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1291,7 +1291,7 @@
         },
         {
           "label": "Notification and participation-pathway integrity",
-          "line": 201,
+          "line": 209,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1302,7 +1302,7 @@
         },
         {
           "label": "Participation-window timing",
-          "line": 218,
+          "line": 226,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1313,7 +1313,7 @@
         },
         {
           "label": "Quorum source and binding-effect gate",
-          "line": 235,
+          "line": 243,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1324,7 +1324,7 @@
         },
         {
           "label": "Stakeholder oversight and binding-governance pathway integrity",
-          "line": 252,
+          "line": 262,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1335,7 +1335,7 @@
         },
         {
           "label": "Stakeholder System Participation floor",
-          "line": 269,
+          "line": 280,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1346,7 +1346,7 @@
         },
         {
           "label": "Weighted participation",
-          "line": 286,
+          "line": 300,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1364,8 +1364,8 @@
       "cluster_id": "CJS-3.120 \u00a78",
       "title": "Participation: Comprehensibility and Cognitive Accessibility Terms",
       "file": "z_corpus_joint_structure/cjs_03.120_participation_operations.md",
-      "start_line": 304,
-      "end_line": 521,
+      "start_line": 318,
+      "end_line": 535,
       "read_with": [],
       "direct_ch1_refs": [
         "12.2",
@@ -1388,7 +1388,7 @@
       "op_rules": [
         {
           "label": "comprehensibility and cognitive accessibility terms",
-          "line": 334,
+          "line": 348,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1399,7 +1399,7 @@
         },
         {
           "label": "Adaptive participation and support controls",
-          "line": 351,
+          "line": 365,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1410,7 +1410,7 @@
         },
         {
           "label": "Behavior and structure representation adequacy",
-          "line": 368,
+          "line": 382,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1421,7 +1421,7 @@
         },
         {
           "label": "Cognitive overload barrier controls",
-          "line": 385,
+          "line": 399,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1432,7 +1432,7 @@
         },
         {
           "label": "High-impact drill-down and assisted evaluation",
-          "line": 402,
+          "line": 416,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1443,7 +1443,7 @@
         },
         {
           "label": "Institutional participation and challenge-pathway accessibility minimum",
-          "line": 419,
+          "line": 433,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1454,7 +1454,7 @@
         },
         {
           "label": "Interpretation support fidelity",
-          "line": 436,
+          "line": 450,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1465,7 +1465,7 @@
         },
         {
           "label": "Layering and access",
-          "line": 453,
+          "line": 467,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1476,7 +1476,7 @@
         },
         {
           "label": "Meaningful transparency minimum",
-          "line": 470,
+          "line": 484,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1487,7 +1487,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 487,
+          "line": 501,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1498,7 +1498,7 @@
         },
         {
           "label": "Summary integrity",
-          "line": 504,
+          "line": 518,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1516,8 +1516,8 @@
       "cluster_id": "CJS-3.120 \u00a79",
       "title": "Participation: Attention Integrity and Allocation Terms",
       "file": "z_corpus_joint_structure/cjs_03.120_participation_operations.md",
-      "start_line": 522,
-      "end_line": 731,
+      "start_line": 536,
+      "end_line": 745,
       "read_with": [],
       "direct_ch1_refs": [
         "14",
@@ -1541,7 +1541,7 @@
       "op_rules": [
         {
           "label": "attention integrity and allocation terms",
-          "line": 561,
+          "line": 575,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1552,7 +1552,7 @@
         },
         {
           "label": "Anti-manipulation and prohibited-pattern controls",
-          "line": 578,
+          "line": 592,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1563,7 +1563,7 @@
         },
         {
           "label": "Attention integrity minimum",
-          "line": 595,
+          "line": 609,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1574,7 +1574,7 @@
         },
         {
           "label": "Detection, mitigation, and corrective response",
-          "line": 612,
+          "line": 626,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1585,7 +1585,7 @@
         },
         {
           "label": "Engagement-conflict priority rule",
-          "line": 629,
+          "line": 643,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1596,7 +1596,7 @@
         },
         {
           "label": "Explainability and disclosure sufficiency",
-          "line": 646,
+          "line": 660,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1607,7 +1607,7 @@
         },
         {
           "label": "Incentives and adversarial resilience",
-          "line": 663,
+          "line": 677,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1618,7 +1618,7 @@
         },
         {
           "label": "Material-visibility and risk legibility controls",
-          "line": 680,
+          "line": 694,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1629,7 +1629,7 @@
         },
         {
           "label": "Proportional application",
-          "line": 697,
+          "line": 711,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1640,7 +1640,7 @@
         },
         {
           "label": "User agency and control",
-          "line": 714,
+          "line": 728,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1658,8 +1658,8 @@
       "cluster_id": "CJS-3.120 \u00a710",
       "title": "Participation: Disclosure Sufficiency and Observability Terms",
       "file": "z_corpus_joint_structure/cjs_03.120_participation_operations.md",
-      "start_line": 732,
-      "end_line": 909,
+      "start_line": 746,
+      "end_line": 927,
       "read_with": [],
       "direct_ch1_refs": [
         "14",
@@ -1686,7 +1686,7 @@
       "op_rules": [
         {
           "label": "disclosure sufficiency and observability terms",
-          "line": 771,
+          "line": 785,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1697,7 +1697,7 @@
         },
         {
           "label": "Impact- and dependency-proportional disclosure sufficiency",
-          "line": 788,
+          "line": 802,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1708,7 +1708,7 @@
         },
         {
           "label": "Minimum disclosure content set",
-          "line": 805,
+          "line": 819,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1719,7 +1719,7 @@
         },
         {
           "label": "Private internal-state boundary and external observability attribution",
-          "line": 822,
+          "line": 836,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1730,7 +1730,7 @@
         },
         {
           "label": "Product and service health and safety information",
-          "line": 839,
+          "line": 853,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1741,7 +1741,7 @@
         },
         {
           "label": "Ratings, rankings, and paid promotion",
-          "line": 870,
+          "line": 885,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1752,7 +1752,7 @@
         },
         {
           "label": "Verification and comparative interpretation enablement",
-          "line": 889,
+          "line": 907,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
