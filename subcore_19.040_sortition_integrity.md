@@ -111,7 +111,7 @@ The share of seats filled by lot depends on the institution.
 
 Every polity adopter elects local assemblies. At the next annual draw after reaching a population threshold under [§7.3 Tiered Assemblies](#73-tiered-assemblies), the polity seats the new tier by lot from local representatives. Once seated, the tier remains in place even if the population falls below its threshold.
 
-The national draw gives priority to eligible local representatives who have experience deciding matters across local boundaries through service in a regional assembly. If too few are available, the draw fills the remaining seats from other eligible local representatives.
+Within each region, the national draw gives priority to eligible local representatives who have experience deciding matters across local boundaries through service in a regional assembly. If too few are available, the draw fills the remaining seats from other eligible local representatives.
 
 <a id="33-funding-evaluation-and-audit"></a>
 
@@ -366,7 +366,7 @@ Protected reporting and response procedures address suspected capture:
 
 <br>
 
-*In plain terms: voters elect local members. When the population reaches a threshold, the next annual draw seats the new tier. The tier stays in place even if the population falls. Local members can be drawn for regional service. The national draw gives eligible local members who have served regionally first priority. Other eligible local members can fill the remaining seats. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
+*In plain terms: voters elect local members. When the population reaches a threshold, the next annual draw seats the new tier. The tier stays in place even if the population falls. Local members can be drawn for regional service. The larger an area’s population, the greater its chance of being drawn for each seat. Within each region, eligible local members who have served regionally have first priority in the national draw. Other eligible local members can fill the remaining seats. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
 
 The pool and accountability rules below apply to every draw from an elected pool. The rules for tiered assemblies apply to every polity adopter. All these draws also follow:
 
@@ -385,12 +385,20 @@ For each draw from an elected pool, the published rules under [§5.1 Selection](
 - **When members qualify:** Only a sentient elected to a qualifying seat may be drawn, either while holding that seat or as that elected term ends. If a sentient stands for election without winning the seat, that does not make them a candidate for the draw or qualify them to enter it.
 - **Regional and national assemblies:** Both tiers draw from elected local assembly members. Prior regional service gives eligible local members priority in the national draw. [§7.3.1 Choosing Members](#731-choosing-members) sets the term requirements, order of selection, and rules for shortfalls.
 
-**Fairness and verification**
+**Population weighting for assembly draws**
 
-The seat and population calculations below use the institution whose seats the draw fills. For a regional draw, count the seats in that regional assembly and the population of that region. For a national draw, count the seats in the national assembly and the population of the whole polity.
+For each open seat, draw an area first, then a member from that area. Population determines the chance of drawing each area. Actual seat shares may vary.
 
-- **A draw fair to every place:** The draw is stratified by area so that each area's share of seats matches its share of the population served, within a published tolerance. The mechanism publishes any further strata it uses and its reasons.
-- **Size against chance:** Before each draw, the mechanism publishes the chance that a bloc holding less than half of the pool wins a majority of all seats in the assembly or other institution being filled by lot. It sets the number of seats or the strata so that this chance stays below a bound it publishes with its reasons.
+- **Regional assembly:** Draw a locality within the region, then an eligible elected local member from that locality.
+- **National assembly:** Draw a region within the polity, then an eligible elected local member from that region. Apply the priority for prior regional service within the selected region.
+- **For each seat:** Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies). Each area's chance equals its population divided by the combined population of all areas with eligible members remaining. An area can be drawn again with its full population weight until it runs out of eligible members.
+- **Within the area:** Apply the priorities and shortfall rules in [§7.3.1 Choosing Members](#731-choosing-members). Give each member in the applicable pool an equal chance. Remove each selected member from the draw.
+
+**Fairness and verification for all elected pools**
+
+- **Other draws from elected pools:** For seats outside the regional and national assemblies, stratify the draw by area so each area's share of seats matches its share of the population served within a published tolerance.
+- **Published rules:** Before the draw, publish the population counts, how they determine each area's chances or seat share, and any further strata and the reasons for them.
+- **Size against chance:** Before each draw, the mechanism accounts for any population weighting and publishes the chance that a bloc holding less than half of the pool wins a majority of all seats in the assembly or other institution being filled by lot. It sets the number of seats or the strata so that this chance stays below a bound it publishes with its reasons.
 - **A draw anyone can check:** The Electoral Office runs the draw under [§9 Public Draws](#9-public-draws) as a three-round blind draw. The method and the numbered list of entrants are published before the draw, and the codes and recordings after it, so that anyone can confirm the result.
 
 <a id="72-accountability-and-representation"></a>
@@ -449,9 +457,9 @@ At each subsequent annual draw, the seats of the group whose terms expire are fi
 - **Local elections and eligibility:**
   - **Local elections:** Local members are elected by ranked voting in multi-member districts, so that voters choose among several candidates and dispersed minorities are not left without seats. The adopter publishes its count rules.
   - **Regional draw:** Local members enter the draw as they begin their second local term after serving a full local term and winning re-election.
-  - **National draw:** Within each stratum, draw first from eligible local members with prior regional service. If seats remain after that pool is exhausted, draw from eligible local members without prior regional service. This priority also applies when filling vacancies.
+  - **National draw:** Within each selected region and any further stratum, draw first from eligible local members with prior regional service. If seats remain after that pool is exhausted, draw from eligible local members without prior regional service. This priority also applies when filling vacancies.
 - **Shortfalls, local seats, and size:**
-  - **Shortfall:** In each pool, draw first from members re-elected after a full local term. If too few are available, draw from other eligible sitting local members in the same strata. Time spent filling a local vacancy partway through a term does not count as a full local term. The full local term between regional and national service still applies.
+  - **Shortfall:** In each pool, draw first from members re-elected after a full local term. If too few are available, draw from other eligible sitting local members in the same area and any applicable stratum. Time spent filling a local vacancy partway through a term does not count as a full local term. The full local term between regional and national service still applies.
   - **The local seat:** A drawn member leaves the local seat, so no one sits at two tiers at once. The seat passes to the next candidate in the election that filled it, found by recounting that election's ranked ballots without the drawn member.
   - **Size:** Regional and national assemblies are large enough to meet the bound in [§7.1 Pool and Draw](#71-pool-and-draw). As a guide, 150 seats or more.
 
@@ -668,9 +676,17 @@ The **randomizer draw** picks the crew for the selection draw, just before that 
 The **selection draw** fills the seat:
 
 - **Straight after:** it begins as soon as the randomizer draw has named its crew;
-- **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat;
+- **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat, using the area rule below for regional and national assemblies;
 - **Strata:** where the draw is stratified, each stratum has its own set of codes; and
 - **Last of the sitting:** where a sitting has more than one selection draw, only the last one picks the crew for the next sitting.
+
+**Regional and national assembly seats**
+
+The picking group applies [§7.1 Pool and Draw](#71-pool-and-draw) within the selection draw. The two groups use matching sets of codes for each area and priority group. The sets carry anonymous labels until both results are opened.
+
+- **Choose the area:** For each seat, assign each remaining area a range of consecutive numbers, one number per resident, in the published order of the labels. Use the certified physical method to draw one number with equal chances across the combined range. Its range identifies the area.
+- **Choose the member:** Draw one unused code from the selected area's highest remaining priority group. When an area has no eligible codes left, omit it and recalculate the ranges for the next seat.
+- **Verify the result:** Publish the counts by label before the draw. When the results open, publish the areas behind the labels, the ranges for each seat, and the numbers drawn alongside the codes under [§9.9 What Is Published](#99-what-is-published).
 
 <a id="94-keeping-the-two-groups-apart"></a>
 #### 9.4 Keeping the Two Groups Apart
