@@ -5544,7 +5544,7 @@ if you are changing something that touches rights, forums' paths, or integrity r
 
 #### 5. Burden of Justification and Public Traceability
 
-proposals have to show their work — who is affected, what might go wrong, and why the change still clears the non-regression bar — vague hand-waving about "necessity" is not enough. For any significant amendment, the independent Public Policy Office checks that work in public before the decision.
+proposals have to show their work — who is affected, what might go wrong, and why the change still clears the non-regression bar — vague hand-waving about "necessity" is not enough. For any significant amendment, the independent Public Policy Office checks that work in public before the decision. If that office is the one proposing, someone independent of it does the evaluation instead.
 
 [Source](../../core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)
 
