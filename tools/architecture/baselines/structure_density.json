@@ -2627,116 +2627,12 @@
       "snippet": "ungrouped | CS-4.355 §5 Replacement and Reconstitution Procedure | - **define trusted baseline and integrity acceptance criteria before re-entry**"
     },
     {
-      "key": "z_subcore_definitions/accountability_and_redress.md::12c6a06e1c6b",
-      "snippet": "ungrouped | Def.A-S1.15 Negligence | - sentients;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::1952ba1e19d2",
-      "snippet": "ungrouped | Def.A-S1.12 Freeze | - use informal delay or silence instead of a documented Freeze when one is required;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::224fa85260d2",
-      "snippet": "ungrouped | Def.A-S1.14 Merits Determination | - forms a panel;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::2c001b57e574",
-      "snippet": "ungrouped | Def.A-S1 Accountability, Contestability, and Redress Pathways | - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-p"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::2d162b246deb",
-      "snippet": "ungrouped | Def.A-S1.14 Merits Determination | - **In scope:**"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::4ddeb0efbd70",
-      "snippet": "ungrouped | Def.A-S1 Accountability, Contestability, and Redress Pathways | - [Binding Order](accountability_and_redress.md#defa-s14-binding-order) — a formal, "
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::50f791b867d1",
-      "snippet": "ungrouped | Def.A-S1.13 Interim Hold | - the named sentient and the one role, authority, gated pathway, or matter limited;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::576290ef40d3",
-      "snippet": "ungrouped | Def.A-S1.18 Record Integrity | - **Technical implementation:** a demand for one specific technical mechanism;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::7836fc27a796",
-      "snippet": "ungrouped | Def.A-S1.17 Proposal Publication Integrity | - **Complete:** the publication states:"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::7b13055ca9c6",
-      "snippet": "ungrouped | Def.A-S1.9 Enforcement Record | - a special-enforcement step taken with no Enforcement Record, or one issued late without an immedia"
-    },
-    {
       "key": "z_subcore_definitions/accountability_and_redress.md::8336fddd552d",
       "snippet": "overlong | Def.A-S1.21 Remedy System | - **Covered bodies:** forums, oversight bodies, complaint offices, technical review bodies, rights-s"
     },
     {
-      "key": "z_subcore_definitions/accountability_and_redress.md::83c18322feb2",
-      "snippet": "ungrouped | Def.A-S1 Accountability, Contestability, and Redress Pathways | - [Accountability](apex_accountability_leg.md#accountability) — attribution of respo"
-    },
-    {
       "key": "z_subcore_definitions/accountability_and_redress.md::8641e47a3f15",
       "snippet": "overlong | Def.A-S1.18 Record Integrity | - **Care scales** with the materiality of the act and, for a System, its class ([Subcore 8-B §3 Syst"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::8cb75ebf1cf3",
-      "snippet": "ungrouped | Def.A-S1.18 Record Integrity | - **What it is**"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::95a4f58cc7f8",
-      "snippet": "ungrouped | Def.A-S1.22 Restorative Justice | - restoring affected sentients' agentic [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbein"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::9e51fbbb113a",
-      "snippet": "ungrouped | Def.A-S1.6 Collective Accountability Failure | - duty;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::a74f365bf9db",
-      "snippet": "ungrouped | Def.A-S1.12 Freeze | - pause an action;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::af99dadc1063",
-      "snippet": "ungrouped | Def.A-S1.21 Remedy System | - **Case intake and review:** intake, evidence preservation, and review;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::bf59810ec842",
-      "snippet": "ungrouped | Def.A-S1.19 Redress and Remediation | - fake;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::c6e5c86e42c2",
-      "snippet": "ungrouped | Def.A-S1.21 Remedy System | - paper-only remedy pathways;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::c85474afc9fa",
-      "snippet": "ungrouped | Def.A-S1.12 Freeze | - what is paused — action, reliance, finalization, or enforcement;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::d5ef4c49285b",
-      "snippet": "ungrouped | Def.A-S1.9 Enforcement Record | - the [binding order](accountability_and_redress.md#defa-s14-binding-order) being carried out;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::e93d66773265",
-      "snippet": "ungrouped | Def.A-S1.8 Due Process | - timely notice;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::eba735cfbc00",
-      "snippet": "ungrouped | Def.A-S1.13 Interim Hold | - require disclosure and monitoring;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::f3a0e205a799",
-      "snippet": "ungrouped | Def.A-S2.2 Protected Reporting Retaliation and Access Interference | - changing work assignments;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::f50a5c8623d9",
-      "snippet": "ungrouped | Def.A-S1.24 Under Challenge | - leave a challenged record unmarked, or remove the mark while the challenge is open;"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::f8e81fe055dc",
-      "snippet": "ungrouped | Def.A-S1.18 Record Integrity | - **Independence:** the sentient or system whose act is recorded does not control the record of that"
-    },
-    {
-      "key": "z_subcore_definitions/accountability_and_redress.md::f9e325b384a8",
-      "snippet": "ungrouped | Def.A-S1.18 Record Integrity | - **In scope:**"
     },
     {
       "key": "z_subcore_definitions/adoption_and_transition.md::1ffca3524f9b",

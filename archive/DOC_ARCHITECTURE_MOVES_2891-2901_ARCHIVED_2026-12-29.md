@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–2900
+# Archived doc_architecture move history: moves 2891–2901
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -29,3 +29,5 @@ It also completes move 2896. Chapter Seven §5.2.2 now says that the change to o
 **Two thousand eight hundred and ninety-ninth move (Chapter Seven §6.1 names its thresholds, custodian, asked in the project thread, 2026-12-28; wording only).** Chapter Seven §6.1.2 is now *How Capacity and Alert Thresholds Are Set*, and §6.1.1 to §6.1.3 say *capacity threshold* or *lower alert threshold* wherever a bare "threshold" left the reader to guess which. No figure, trigger, or duty changed.
 
 **Two thousand nine hundredth move (BODY-QUALIFIED-01 batches 3 and 4, the other subcores, the definitions, and the corpus files, custodian, asked in the project thread, 2026-12-28; wording only).** The backlog of bare "body" uses is cleared and the audit's baseline is empty, so any new one fails. The terms chosen are *covered body* where the rules on decision-makers, seats, or exceptional powers apply; *organized body* where the word must stay as wide as possible, such as who may adopt the Constitution, who can hold exceptional powers, or what a youth seat sits on; *enforcement body*, *planning body*, *interpretive body*, *sortition body*, *triage body*, and *relying body* in the files about them; *physical body* for the flesh; and *institution* elsewhere. The Backup Record Custodian and the other three record offices in [Subcore 10-B](../subcore_10.020_standing_assessment.md) §9 are named instead of "this body". No rule changed.
+
+**Two thousand nine hundred and first move (An Independent Body pays moving costs, custodian, asked in the project thread, 2026-12-28; new duty).** Chapter Seven §4.3 *When Candidates Are Scarce* gains *Moving costs paid*: where a drawn member must relocate for the seat, the Independent Body pays the reasonable cost of moving them and their household, by a published schedule that is the same for every seat, and the cost never counts against a candidate. Cost therefore does not decide who can serve.
