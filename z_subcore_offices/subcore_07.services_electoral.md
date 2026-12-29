@@ -354,7 +354,8 @@ The office keeps the disclosure register of [Subcore 19-B §3 Disclosure Registe
 
 The office's duties under the register are:
 
-- **Timely entries:** each gift is entered within the **register entry period**, which is seven days, or twenty-four hours for a gift received within the fourteen days before a vote.
+- **Timely entries:** each gift is entered within the **register entry period**, which is seven days. No gift may be given in the **no-gift period**, the fourteen days before a vote, under [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](../core_19.000_governance.md#324-selection-funding-boundaries), so every gift is public before the vote.
+  - **Late gifts:** a gift that arrives in the no-gift period is returned to the donor within the **gift return period**, which is twenty-four hours, and the register shows the gift and its return.
 - **Protected-identity panel:** the "independent seat" of Subcore 19-B §3 *Disclosure Register and Protected-Identity Route* is a panel of the office drawn separately from its other seats. Its members see the donor's identity and the risk, never a campaign's plans, and do not sit on decisions about that campaign's other filings.
 - **Apparent violations:** the office publishes each apparent violation of a cap or limit and refers it to the forum that hears it. It does not itself impose a sanction.
 - **Filed with the Public Disclosure Office:** the office files each entry that concerns an [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) with the Public Disclosure Office, under [Public Disclosure Office §4 What It Collects](subcore_07.records_disclosure.md#4-what-it-collects), keeping the protected-identity route.
