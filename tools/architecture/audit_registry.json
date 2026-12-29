@@ -1238,6 +1238,26 @@
       "run": "auto",
       "writes": false
     },
+    "emit-architecture-index-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "ch1-principle-definition-map-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "measurement-rollout-status-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
+    "load-config-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "purpose-echo-audit-test": {
       "category": "tests",
       "run": "auto",
