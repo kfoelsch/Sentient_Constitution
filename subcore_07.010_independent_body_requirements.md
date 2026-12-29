@@ -193,11 +193,13 @@ Each Independent Body applies [Subcore 2-A — Process Monitoring and Statistica
 
 Where an Independent Body is a forum family, it judges cases, and the standard requirements apply to it as follows:
 
-- **Rulings are reviewed on appeal:** a ruling in a forum case is reviewed through appeal and secondary review under [CF-15.420](z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*), not through *Challenge* in [§7.4 Audit and Challenge](#74-audit-and-challenge). *Challenge* covers its other materially binding acts, such as a refusal of entry to its pool, a draw, its seat map, and how it spends its funding;
-- **Panels come from the drawn members:** the panel for each case is formed from the drawn members under [CF-15.410](z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*), never chosen by a party, the governing authority, or anyone the case is about;
-- **The ruling is the record of a case:** each ruling is published with its reasons, the vote of each panel member, and any dissent, under Chapter Fifteen (*Standards, Routing, and Forum Cases*). *Minutes* and *Transcripts* in [§7.5 Open Decisions](#75-open-decisions) apply to its decision meetings on its own administration, not to a panel's deliberation in a case;
-- **No one answers for a ruling outside it:** in the open public session under *Reports and hearings* in [§7.5 Open Decisions](#75-open-decisions), it explains its work, workload, delays, and accounts. It does not discuss a pending case, and it does not defend or explain a ruling beyond the ruling's published reasons; and
-- **Checks on the checker:** a challenge to an act of an Integrity Forum, and an appeal from an Integrity Forum ruling about itself, goes to an independent backup forum under *No self-judging* in [§7.4 Audit and Challenge](#74-audit-and-challenge).
+- *Appeal, drawn panels, and published rulings:*
+  - **Rulings are reviewed on appeal:** a ruling in a forum case is reviewed through appeal and secondary review under [CF-15.420](z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*), not through *Challenge* in [§7.4 Audit and Challenge](#74-audit-and-challenge). *Challenge* covers its other materially binding acts, such as a refusal of entry to its pool, a draw, its seat map, and how it spends its funding;
+  - **Panels come from the drawn members:** the panel for each case is formed from the drawn members under [CF-15.410](z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*), never chosen by a party, the governing authority, or anyone the case is about; and
+  - **The ruling is the record of a case:** each ruling is published with its reasons, the vote of each panel member, and any dissent, under Chapter Fifteen (*Standards, Routing, and Forum Cases*). *Minutes* and *Transcripts* in [§7.5 Open Decisions](#75-open-decisions) apply to its decision meetings on its own administration, not to a panel's deliberation in a case.
+- *Public-session limits and anti-self-judging:*
+  - **No one answers for a ruling outside it:** in the open public session under *Reports and hearings* in [§7.5 Open Decisions](#75-open-decisions), it explains its work, workload, delays, and accounts. It does not discuss a pending case, and it does not defend or explain a ruling beyond the ruling's published reasons; and
+  - **Checks on the checker:** a challenge to an act of an Integrity Forum, and an appeal from an Integrity Forum ruling about itself, goes to an independent backup forum under *No self-judging* in [§7.4 Audit and Challenge](#74-audit-and-challenge).
 
 <a id="38-scaling-and-shared-bodies"></a>
 #### 3.8 Scaling and Shared Bodies
@@ -255,11 +257,13 @@ Every Independent Body named under [Chapter Seven §3 What Makes a Body Independ
 The floor is set on its own track, apart from those the Independent Body checks:
 
 - **How the floor is set and changed:**
-  - **Own track:** its funding floor is set on its own published track, by a published formula tied to its duties, separate from the budgets of the institutions it serves, funds, checks, or measures;
-  - **Not set by those it checks:** no institution it funds, checks, measures, or decides about may set, reduce, delay, or condition its funding;
-  - **Mutual checks:** where two Independent Bodies check or fund each other, neither sets the other's floor;
-  - **No punishment:** its floor may never be cut in response to its findings, decisions, or advice; and
-  - **Cycle protection:** the floor may not be reduced during a [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) except as a last resort under [§5.3 Shortfalls](#53-shortfalls), and a change to the formula takes effect no earlier than the next cycle; and
+  - *Independent formula:*
+    - **Own track:** its funding floor is set on its own published track, by a published formula tied to its duties, separate from the budgets of the institutions it serves, funds, checks, or measures;
+    - **Not set by those it checks:** no institution it funds, checks, measures, or decides about may set, reduce, delay, or condition its funding; and
+    - **Mutual checks:** where two Independent Bodies check or fund each other, neither sets the other's floor.
+  - *Protection against retaliation and mid-cycle cuts:*
+    - **No punishment:** its floor may never be cut in response to its findings, decisions, or advice; and
+    - **Cycle protection:** the floor may not be reduced during a [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) except as a last resort under [§5.3 Shortfalls](#53-shortfalls), and a change to the formula takes effect no earlier than the next cycle; and
 - **Where the money comes from:**
   - **Funding integrity:** the funding-integrity floor of [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*) applies to whoever funds it, whether or not the Independent Body decides for others;
   - **Not paid by those it deals with:** no part of the Independent Body's funding comes from fees, charges, or gifts from an institution or party it serves, funds, checks, measures, or decides about, except where its designating text provides for operating income under *Self-funded bodies*; and
@@ -340,14 +344,16 @@ An Independent Body's reserve, a tier's emergency response reserve, and a tier's
 
 Where the money for its floor or its programs falls short, the payer raises the money before the reserve bears the loss, in this order:
 
-1. **Published:** whoever pays the Independent Body publishes the shortfall and its cause.
-2. **Bridged:** the reserve keeps the floor and the Independent Body's programs paid at once, so that its work does not stop while money is raised.
-3. **Raised:** the governing authority covers the shortfall, and refills what the reserve paid, within the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the assembly does not act in time, the Public Tax Office switches on standby tax steps to cover it under [Public Tax Office §6.1 Raising the Money](z_subcore_offices/subcore_07.finance_tax.md#61-raising-the-money).
-4. **Last resort:** the floor is reduced only where the reserve has fallen to zero and the standby tax schedule is fully switched on and still falls short. Any reduction:
-   - is made by a rule published in advance that applies alike to every Independent Body paid from the same source, never case by case;
-   - cuts last the functions the designating text names as most urgent; and
-   - has an end date.
-5. **Restored:** when money returns, floors are restored first and reserves are refilled next.
+- *Publish, bridge, and raise funds:*
+  1. **Published:** whoever pays the Independent Body publishes the shortfall and its cause.
+  2. **Bridged:** the reserve keeps the floor and the Independent Body's programs paid at once, so that its work does not stop while money is raised.
+  3. **Raised:** the governing authority covers the shortfall, and refills what the reserve paid, within the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the assembly does not act in time, the Public Tax Office switches on standby tax steps to cover it under [Public Tax Office §6.1 Raising the Money](z_subcore_offices/subcore_07.finance_tax.md#61-raising-the-money).
+- *Last-resort reduction and restoration:*
+  4. **Last resort:** the floor is reduced only where the reserve has fallen to zero and the standby tax schedule is fully switched on and still falls short. Any reduction:
+     - is made by a rule published in advance that applies alike to every Independent Body paid from the same source, never case by case;
+     - cuts last the functions the designating text names as most urgent; and
+     - has an end date.
+  5. **Restored:** when money returns, floors are restored first and reserves are refilled next.
 
 An Independent Body whose funding falls short must still meet its own deadlines, and a missed deadline is not excused because money was short. Where the rules that set a deadline let the Independent Body ask for more time, the shortfall is a reason it may give, and is weighed like any other reason those rules accept.
 
@@ -419,13 +425,15 @@ A surge is paid for from the reserve first, down to its minimum, then by the gov
 A surge adds qualified staff quickly without lowering the bar or packing the Independent Body:
 
 - **Accelerated training and temporary promotions:** the Independent Body may add qualified staff faster, on equal published terms:
-  - **Accelerated training:** it may run funded, accelerated reserve training;
-  - **Early advancement:** it may advance operational or specialist staff before the ordinary waiting period ends, but only staff who already pass the same published competency bar under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances). A surge shortens the wait; it never lowers the bar;
-  - **No shortcut to decision seats:** temporary promotions never bypass sortition for decision seats and may not be used to pack the Independent Body;
-  - **After the surge:** a temporary promotion stands only if confirmed by the ordinary route within one funding cycle. Otherwise the sentient returns to the prior seat without penalty, and acts done in good faith stand;
-  - **Surge experience counts:** time served in a temporary promotion, and the competence shown in it, is recorded under Chapter Eleven §3.2 (*Competency Bars and Clearances*) and counts toward the ordinary route:
-    - Among candidates who meet the same published bar for that role, a sentient whose surge service in it met the published standard is considered first for the next opening.
-    - This priority never applies to a decision seat, which is filled only by the Independent Body's own draw; and
+  - *Adding staff without lowering standards:*
+    - **Accelerated training:** it may run funded, accelerated reserve training;
+    - **Early advancement:** it may advance operational or specialist staff before the ordinary waiting period ends, but only staff who already pass the same published competency bar under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances). A surge shortens the wait; it never lowers the bar; and
+    - **No shortcut to decision seats:** temporary promotions never bypass sortition for decision seats and may not be used to pack the Independent Body.
+  - *Post-surge confirmation and credit:*
+    - **After the surge:** a temporary promotion stands only if confirmed by the ordinary route within one funding cycle. Otherwise the sentient returns to the prior seat without penalty, and acts done in good faith stand; and
+    - **Surge experience counts:** time served in a temporary promotion, and the competence shown in it, is recorded under Chapter Eleven §3.2 (*Competency Bars and Clearances*) and counts toward the ordinary route:
+      - Among candidates who meet the same published bar for that role, a sentient whose surge service in it met the published standard is considered first for the next opening.
+      - This priority never applies to a decision seat, which is filled only by the Independent Body's own draw; and
 - **Forum-specific additions:** for forum families, [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) adds emergency panels and preliminary rulings on top of this floor.
 
 **Contracted work:** an institution that needs outside work at short notice uses standing contracts agreed in advance under [Public Contracting Office §4.1 Standing Contracts](z_subcore_offices/subcore_07.finance_contracting.md#41-standing-contracts).
@@ -488,12 +496,14 @@ Under the [One-Way Statistics Rule](z_subcore_definitions/transparency_and_audit
   - **Kinds:** counts, rates, performance metrics, trend lines, control charts, demand and workload forecasts, and risk assessments built from data held for statistics, research, or measurement, published in a form that identifies no sentient; and
   - **Never about one sentient:** no output is broken down so finely that it singles out a sentient. Where an output prompts an inquiry into anyone, the inquiry works only from original records under *The original keeps its own uses*, never from the statistical data.
 - **What statistical outputs may be used for:**
-  - **Constitutional alignment:** measuring how well public work serves the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), meets the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), follows the principles of this Constitution, and keeps every sentient at or above the Rights Floor;
-  - **Policy and budgets:** they may be used to set and evaluate policy, budgets, funding formulas, and published standards;
-  - **Capacity:** they may be used to forecast demand and size staffing and capacity, including the capacity figures and thresholds of [§6.1 Capacity Figures and Thresholds](#61-capacity-figures-and-thresholds);
-  - **Process monitoring:** they may be charted under [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control), and a signal may prompt the Independent Body to investigate its own process;
-  - **Risk and results:** they may feed the risk findings and outlooks of the offices that assess risk, safety, and constitutional results, and the evaluations of policies and programs; and
-  - **About a named public body:** outputs about a named public body or Operating Party, such as its metrics, trends, and process signals, may be published with its name and acted on through its ordinary routes: its own correction, an audit, a certification review, or a forum.
+  - *Alignment, policy, and capacity:*
+    - **Constitutional alignment:** measuring how well public work serves the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), meets the four duties of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), follows the principles of this Constitution, and keeps every sentient at or above the Rights Floor;
+    - **Policy and budgets:** they may be used to set and evaluate policy, budgets, funding formulas, and published standards; and
+    - **Capacity:** they may be used to forecast demand and size staffing and capacity, including the capacity figures and thresholds of [§6.1 Capacity Figures and Thresholds](#61-capacity-figures-and-thresholds).
+  - *Monitoring, risk, and named public bodies:*
+    - **Process monitoring:** they may be charted under [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control), and a signal may prompt the Independent Body to investigate its own process;
+    - **Risk and results:** they may feed the risk findings and outlooks of the offices that assess risk, safety, and constitutional results, and the evaluations of policies and programs; and
+    - **About a named public body:** outputs about a named public body or Operating Party, such as its metrics, trends, and process signals, may be published with its name and acted on through its ordinary routes: its own correction, an audit, a certification review, or a forum.
 
 <a id="72-access-to-information"></a>
 #### 7.2 Access to Information
@@ -588,11 +598,13 @@ A forum that upholds a challenge corrects the act within limits:
 
 An Independent Body decides in the open:
 
-- **Calendar:** where it decides on a regular cycle, it publishes the calendar of decisions in advance and keeps to it, publishing any departure with reasons;
-- **Votes and reasons:** each materially binding decision is published when it is made, with its reasons and the vote of each decision-maker, and any dissent with its reasons;
-- **Minutes:** minutes of each decision meeting are published within the minutes window (by default, three weeks);
-- **Transcripts:** verbatim transcripts are published at the end of the transcript delay (by default, five years), with personal data removed under [§7.1 Information Handling and Privacy](#71-information-handling-and-privacy); and
-- **Reports and hearings:** it publishes a report for each reporting year on its work, its accounts, and how it met its duties, and in each reporting year it appears at least once in an open public session of the governing authority to explain its decisions and answer questions.
+- *Schedules, votes, and minutes:*
+  - **Calendar:** where it decides on a regular cycle, it publishes the calendar of decisions in advance and keeps to it, publishing any departure with reasons;
+  - **Votes and reasons:** each materially binding decision is published when it is made, with its reasons and the vote of each decision-maker, and any dissent with its reasons; and
+  - **Minutes:** minutes of each decision meeting are published within the minutes window (by default, three weeks).
+- *Transcripts and annual accountability:*
+  - **Transcripts:** verbatim transcripts are published at the end of the transcript delay (by default, five years), with personal data removed under [§7.1 Information Handling and Privacy](#71-information-handling-and-privacy); and
+  - **Reports and hearings:** it publishes a report for each reporting year on its work, its accounts, and how it met its duties, and in each reporting year it appears at least once in an open public session of the governing authority to explain its decisions and answer questions.
 
 **Security exception:** where publishing part of a decision, its reasons, minutes, or transcript would help someone use a security weakness or defeat a safety or security control, only that part may wait, under *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support). It applies on these terms:
 

@@ -56,7 +56,7 @@ Subcore 17-B is the constitutional owner of **how much the public spends, when, 
 
 - **Set what is owed:** the Rights Floors stay in [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), and no rule here lowers them;
 - **Set taxes:** [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation) governs them; or
-- **Set interest rates or the supply of money:** these stay with [Public Archives Office](z_subcore_offices/subcore_07.records_archives.md#public-archives-office).
+- **Set interest rates or the supply of money:** these stay with the [Public Monetary Office](z_subcore_offices/subcore_07.finance_monetary.md#public-monetary-office).
 
 **Adopters without an economy of their own:** an adopter with no territory, or whose members earn their living elsewhere, applies the spending groups to its own budget. It may leave out the range, the gauges, and the reserve by a published statement of why they do not fit.
 
