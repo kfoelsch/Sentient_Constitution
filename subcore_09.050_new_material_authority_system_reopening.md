@@ -167,6 +167,10 @@ The Institution waits on the new authority while its existing operations continu
 
 - **The wait:** The Institution does not exercise the new authority until the recertification clears it.
   - **Every class waits:** No class is exempt, and neither emergency nor urgency lifts the wait.
+  - **Worker unions:** A [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) of any class does not wait to take on new material authority for organizing, bargaining, representing workers, or striking, under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*):
+    - It gives the notice in [§3.2.1 How It Opens and Runs](#321-how-it-opens-and-runs), and the recertification runs while the work goes on. Doing that work after notice and before clearance is not practice outside the Institutional Charter.
+    - If the authority is not cleared, any limit the forum places on the work must pass [high scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+    - Any other new material authority waits, including that of a separate enterprise the union owns or runs.
   - **Everything else continues:** What the Institution already does goes on ([Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running)).
   - **Protection does not wait:** The forums' urgent protection of affected sentients does not wait for the recertification ([Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence)). That protects sentients and is not a ground for the Institution to exercise the authority early.
 - **Published when cleared:** The lead forum publishes each clearance as soon as it is given, including a clearance for the time being, with the challenge path of [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification) open.

@@ -1023,7 +1023,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 <br>
 
-*In plain terms: an institution that takes on new material authority changes its Institutional Charter to say so, and waits for recertification before it uses that authority. Everything else it does goes on, and the wait cannot stop anyone from starting or running an institution or business.*
+*In plain terms: an institution that takes on new material authority changes its Institutional Charter to say so, and waits for recertification before it uses that authority. A worker union does not wait to do its union work. Everything else an institution does goes on, and the wait cannot stop anyone from starting or running an institution or business.*
 
 [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) states the right to form and run institutions and enterprises. This Article sets out one wait, for new material authority. It is not a gate on forming or running one:
 
@@ -1033,6 +1033,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 
 - **New and material:** The authority is over others, is material under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and is not covered by the Institution's [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter) and current Institutional Certification Record. The Institution takes it on by amending its Institutional Charter, and publishing the amendment does not by itself let it exercise the authority. [Subcore 9-E §3.1 What Counts as New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority) defines it.
 - **Every class waits:** No class is exempt, and neither emergency nor urgency lifts the wait.
+- **Worker unions:** Whatever its class, a [Worker Union](z_subcore_definitions/collective_choice_and_association.md#defp-s27-worker-union) does not wait to take on new material authority for organizing, bargaining, representing workers, or striking, under [**Article III-C** (*Labor and Economic Floor*)](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor). Any other new material authority waits, including that of a separate enterprise the union owns or runs.
 - **Only that authority waits:** The Institution keeps forming, publishing its Institutional Charter, and running everything it already does. The wait never stops anyone from forming, running, joining, working in, or being served by an Operating Party, and it never bars a sentient from forming a different Operating Party.
 
 **How the authority is cleared:**
