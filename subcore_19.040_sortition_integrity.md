@@ -108,7 +108,7 @@ The share of seats filled by lot depends on the institution.
 
 #### 3.2 From Local Elections to Regional and National Assemblies
 
-Every polity adopter elects local assemblies. As the population reaches the published thresholds in [§6.3 Tiered Assemblies](#63-tiered-assemblies), the polity adds regional assemblies and then a national assembly. Each higher tier draws its members by lot from local representatives.
+Every polity adopter elects local assemblies. At the next annual draw after reaching a population threshold under [§6.3 Tiered Assemblies](#63-tiered-assemblies), the polity seats the new tier by lot from local representatives. Once seated, the tier remains in place even if the population falls below its threshold.
 
 The national draw gives priority to eligible local representatives who have experience deciding matters across local boundaries through service in a regional assembly. If too few are available, the draw fills the remaining seats from other eligible local representatives.
 
@@ -268,7 +268,7 @@ Protected reporting and response procedures address suspected capture:
 
 <br>
 
-*In plain terms: voters elect local members. The polity adds higher tiers as its population grows. Local members can be drawn for regional service. The national draw gives eligible local members who have served regionally first priority. Other eligible local members can fill the remaining seats. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
+*In plain terms: voters elect local members. When the population reaches a threshold, the next annual draw seats the new tier. The tier stays in place even if the population falls. Local members can be drawn for regional service. The national draw gives eligible local members who have served regionally first priority. Other eligible local members can fill the remaining seats. Each draw must be fair to every place and group, and the members it picks must answer for what they do.*
 
 The pool and accountability rules below apply to every draw from an elected pool. The rules for tiered assemblies apply to every polity adopter. All these draws also follow:
 
@@ -306,12 +306,16 @@ Recorded votes, end-of-term review, removal for cause, affected-group representa
 
 #### 6.3 Tiered Assemblies
 
-Every polity adopter has elected local assemblies. At adoption and whenever a new population count is published, the polity must establish each higher tier whose threshold it meets or exceeds.
+Every polity adopter has elected local assemblies. At adoption and whenever a new population count is published, the polity checks the count against the threshold for each higher tier.
 
 - **Regional assemblies** are required at 1,000,000 residents by default.
 - **A national assembly** is required at 10,000,000 residents by default.
 
 An adopter may set and publish a different threshold for either tier. The regional threshold must be lower than the national threshold. The count is the resident population of the whole polity, as published by the Office of the Census under [Public Information Office §7 Office of the Census](z_subcore_offices/subcore_07.records_information.md#7-office-of-the-census).
+
+**When a tier begins.** If the published count meets or exceeds the threshold for a tier that does not yet exist, the polity must seat that tier at the next annual draw after publication. If the threshold is already met at adoption, the polity must seat the tier at the next annual draw after adoption.
+
+**Continuity.** Once established, a tier remains in place even if the population later falls below its threshold.
 
 The elections and draws follow [§6.1 Pool and Draw](#61-pool-and-draw) and [§6.2 Accountability and Representation](#62-accountability-and-representation).
 
@@ -327,7 +331,7 @@ The polity publishes any changes it makes within these rules and its reasons for
 
 ##### 6.3.1 Choosing Members
 
-Each higher tier holds its draw annually once required. A sentient may serve at most one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
+After the first draw, each higher tier continues to draw members annually. A sentient may serve at most one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
 
 - **Local elections and eligibility:**
   - **Local elections:** Local members are elected by ranked voting in multi-member districts, so that voters choose among several candidates and dispersed minorities are not left without seats. The adopter publishes its count rules.

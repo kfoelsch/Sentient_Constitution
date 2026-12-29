@@ -96,3 +96,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and twenty-seventh move (Chapter Seven §8.1 chart links Planning to Living Needs, Finance, and Services to Sentients, custodian, asked in the project thread, 2026-12-28; no change of meaning).** Those three categories form the chart's second row. Oversight stays in the center and now links to six of the other categories.
 
 **Two thousand nine hundred and twenty-eighth move (Chapter Seven §8.3.8 points to the Defense Office, custodian, asked in the project thread, 2026-12-28; no change of meaning).** The Security section now says where the Defense Office's rules are and why it is not an Independent Body.
+
+**Two thousand nine hundred and twenty-ninth move (Chapter Seven sign-off renewed, custodian, 2026-12-28; record only).** The custodian renewed sign-off for `core_07.000_independent_bodies.md`, covering the whole file as of move 2928. The sign-off does not cover Subcore 7-A or the office files.
