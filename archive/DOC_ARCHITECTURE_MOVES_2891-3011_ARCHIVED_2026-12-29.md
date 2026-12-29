@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–3010
+# Archived doc_architecture move history: moves 2891–3011
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -265,3 +265,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 - **Steward removal:** Chapter Twenty-One §3.2.4 bars removing, suspending, or replacing a steward to reach a unanimous decision. A decision reached that way does not meet the hearing gate.
 - **No self-evaluation:** the Public Policy Office does not evaluate an amendment that it proposed or brought to hearing. The Constitutional Forum names an independent evaluator, who follows the same methods and publication rules (Chapter Twenty-One §5 and Public Policy Office §4.6). The custodian chose the rule. Having the forum name the evaluator is the drafting session's choice, so that the office does not pick its own.
 - **Sign-off:** the Public Policy Office file comes off the sign-off ledger, and Chapter Twenty-One stays off it, until the custodian renews them.
+
+**Three thousand and eleventh move (Representation and coordinated control in elected pools, 2026-12-29).** At the custodian's request, Subcore 19-D §7.1 now has five numbered subsections. Assembly sizing tests geographic representation across staggered draws. Evidence of coordinated control follows the existing capture safeguards. The former minority-bloc probability test is removed. Sections 7.3.1 and 9.3.3 point to the relevant subsections.
