@@ -434,11 +434,28 @@ A gap that falls within these exceptions does not by itself invalidate a fair dr
 
 ##### 7.1.4 Risk of Coordinated Control
 
-For this section, a **bloc** is a group of candidates or serving members who act under common direction or have a demonstrable agreement to exercise their public authority together.
+Belonging to a political party is not the same as being controlled by one. Members may share a party and its views, as long as each remains free to decide their own vote.
 
-- **Evidence:** Common control, binding voting agreements, or coordinated conduct may show that a bloc exists. Shared residence, political affiliation, profession, beliefs, or similar votes alone do not establish coordination.
+For this section, a **bloc** is a group of candidates or serving members whose votes or other public authority are controlled by a party, another organization, or a sentient, or by a binding agreement among themselves.
+
+**Membership is not control**
+
+- **What members may do:** A candidate or serving member may belong to a political party, support its program, meet and plan with its other members, and choose to vote with them.
+- **What proves nothing alone:** Party membership, shared residence, profession, beliefs, or similar votes alone do not show that a bloc exists. Neither does one party's members holding a majority of seats.
+- **No sorting by party:** The Electoral Office must not classify candidates by political allegiance to administer the draw.
+
+**Signs of control**
+
+Evidence of any of these may show that a party or anyone else controls a member's vote:
+
+- **Binding orders:** the member must vote as instructed, or has signed a pledge or agreement that removes the freedom to vote otherwise;
+- **Threats or rewards:** the member's seat, pay, job, or safety, or a payment or benefit, depends on how the member votes; or
+- **Hidden direction:** someone else secretly directs how the member uses the seat.
+
+**What follows from control**
+
+- **Same test for everyone:** These rules apply equally to every party, employer, funder, association, and other organization.
 - **Review:** Evidence that a bloc controls the draw or compromises members' independent judgment triggers the safeguards in [§6.3 Escalation and Response](#63-escalation-and-response). Anyone may contest suspected capture under [§5.4 Lobbying and Contest](#54-lobbying-and-contest).
-- **Political independence:** The Electoral Office must not classify candidates by political allegiance to administer the draw. A majority of seats alone does not establish capture.
 
 <a id="715-public-verification"></a>
 
