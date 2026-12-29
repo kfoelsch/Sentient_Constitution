@@ -162,13 +162,15 @@ On the Institution's side:
 
 - **An Institutional Certification Record cites a System's and does not redo it:** It cites the System Certification Record by link and names its version. This file never re-runs a System evaluation, never re-decides a System's class, and never changes a System's outcome, status, or certification conditions.
 - **The Institution's certification cannot lift a System's:** A System that is Not Certified stays Not Certified whatever the Institution's status. A System that holds certification gains no protection from an Institution's finding.
-- **Institutional facts are found once:** Where [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) asks about the operator's governance and incentives, a current Institutional Certification Record for the operator may supply those facts by link. The System's forums still decide whether those facts are enough for that System. Any departure from those recorded institutional facts must be explained on the System Certification Record.
+- **Institutional facts are found once:** Where [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) asks about the operator's governance and incentives, a current Institutional Certification Record for the operator may supply those facts by link.
+
+  The System's forums still decide whether those facts are enough for that System. Any departure from those recorded institutional facts must be explained on the System Certification Record.
 
 On the System's side:
 
 - **The System Certification Record belongs to the System:** It is the System's own System Certification Record under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - **One System Certification Record may be cited by several Institutions:** A System can be operated, stewarded, or materially controlled by more than one Institution under [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required). Each cites the same System Certification Record.
-- **A System need not sit under any Institution:** A single sentient is not an Institution, so a System may have none. A System is certified under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) either way; this file adds a separate record for an Institution and is never a step in a System's own certification.
+- **A System need not sit under any Institution:** A single sentient is not an Institution, so a System may have none. A System is certified under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) either way. This file adds a separate record for an Institution and is never a step in a System's own certification.
 
 **Grounded in:**
 
@@ -283,7 +285,9 @@ A first Institutional Certification Record is due within a window the adopting d
     - Without the reauthorization [Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*) requires, an Institution that misses this Adoption Transition milestone has a milestone failure and enters the ordinary compliance and violation route in [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
     - The restraint duties in that Article apply from the effective date, and the gap does not become the new normal by lasting. This mirrors [Subcore 8-D §4.1.1 Systems Already Operating](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#411-systems-already-operating). It is not a formation gate.
   - **The certification pass:** It is decided like any other. It can end in any outcome in [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes), including Not Certified, with the effects in [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution).
-  - **Sanctions and dissolution:** This file creates none. Suspension, receivership, structural separation, and dissolution stay with the forum with jurisdiction under [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution). That forum receives a referral only on the referral grounds in [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) (item 5, *Referral*).
+  - **Sanctions and dissolution:** This file creates none. Suspension, receivership, structural separation, and dissolution stay with the forum with jurisdiction under [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution).
+
+    That forum receives a referral only on the referral grounds in [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution) (item 5, *Referral*).
 
 <a id="3-institution-class-evaluation"></a>
 
@@ -319,7 +323,7 @@ This section is **Phase I, Frame** for an Institution.
 The factors in full are in [Subcore 9-A — §3 Institution Class Factors](subcore_09.010_institution_class_evaluation_items.md#3-institution-class-factors). Their guarantees are:
 
 - **At least its highest System:** an Institution's class is at least the highest class of any System it runs, found from observed operation, so a System missing from the Institutional Charter still counts.
-- **Its own impact counts:** what the Institution itself decides and holds, whether it is material in any domain, and how much depends on it set its class whether or not it runs a System. Material in any one domain means at least Class L; freely offered aid binds no one and is not a Materially Binding Act.
+- **Its own impact counts:** what the Institution itself decides and holds, whether it is material in any domain, and how much depends on it set its class whether or not it runs a System. Material in any one domain means at least Class L. Freely offered aid binds no one and is not a Materially Binding Act.
 - **No splitting:** Operating Parties under common practical control are classified together, and dividing an Operating Party so that no part reaches Class L is an evasion.
 - **Stated and reassessed:** the class is stated with reasons on the Institutional Certification Record and reassessed on the reopening triggers in [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
 
@@ -330,7 +334,9 @@ The factors in full are in [Subcore 9-A — §3 Institution Class Factors](subco
 The institution class scales the depth of evidence, the independence of the review, the default certification interval, and the disclosure on the Institutional Certification Record, in the way [Subcore 8-B §3.2 How system class scales every evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation) does. The certification intervals are in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*); the adopting document may set shorter intervals and sets the number of clean provisional recertifications.
 
 - **Class A, B, and C:** all eight items in [§4 Whole-Institution Certification Evaluation](#4-whole-institution-certification-evaluation), with evidence and independence in proportion to the class.
-- **Class L:** the same eight items, simplified, with simpler records and a longer default certification interval where [Classification-Scaled Governance](z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) allows. The core of a Class L pass is the Institutional Charter against practice, the Role Map, the formation check statement, and the currency of the cited System certifications. No item may be omitted, and an item with nothing to find is stated in a line.
+- **Class L:** the same eight items, simplified, with simpler records and a longer default certification interval where [Classification-Scaled Governance](z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) allows.
+
+  The core of a Class L pass is the Institutional Charter against practice, the Role Map, the formation check statement, and the currency of the cited System certifications. No item may be omitted, and an item with nothing to find is stated in a line.
 - **Class P:** voluntary, as [§2.1 Who Is Certified](#21-who-is-certified) states.
 
 **A host in a joint professional practice.** Where an Institution is a host ([Subcore 6-A §6 advisory seat](subcore_06.010_constitutional_lanes.md#ci-46-seat-advisory) (*Practice License, Practice Clearance, and Joint Professional Practice*)), its certification also samples members' acts against the seats the host carries and reads the members' adoption notices against what the host does. A finding about one member's act is a finding about that member, and it reaches the host only where a seat the host carries failed.
@@ -374,7 +380,7 @@ The full tests for each item, and for the two further parts of [Subcore 8-B §4 
   - **Item 2 — Portfolio and aggregate effect:** each System traces to the Institution's stated purpose, and the evaluation looks across its Systems for shared dependencies, aggregate reliance, cumulative extraction, and splitting one function to escape a class or a duty.
   - **Item 3 — Accountable authority:** every authority over others traces to a named, answerable office, and a change of ownership, control, or structure does not release responsibility.
 - *Incentives, custody, and System currency (items 4–6):*
-  - **Item 4 — Rewards and incentives:** what the Institution rewards is put to the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions); rewarding misalignment, hiding it, or short-horizon results at long-horizon cost is a finding even where every System is certified.
+  - **Item 4 — Rewards and incentives:** what the Institution rewards is put to the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions). Rewarding misalignment, hiding it, or short-horizon results at long-horizon cost is a finding even where every System is certified.
   - **Item 5 — Role Map and custody:** the Charter Role Map names real offices, independent of the Institution for its own certification, and the independent route works in fact.
   - **Item 6 — Currency of each cited System certification:** each System it runs has a certification in force or inside its Adoption Transition window, and the Institution meets what that certification requires of it.
 - *Office-holders and institutional duties (items 7–8):*
@@ -383,7 +389,9 @@ The full tests for each item, and for the two further parts of [Subcore 8-B §4 
     - staff without a covered office are covered by the staff safeguards check;
     - findings attach to a named sentient only through the verified-input gate; and
     - the formation check is never a test of belief.
-  - **Item 8 — The Institution's own institutional duties:** its oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer within stated times no longer than the floor timing for its class. Its own processes are monitored as Subcore 2-A (*Process Monitoring and Statistical Process Control*) requires, and where it is a Critical System Steward, it meets those duties in practice.
+  - **Item 8 — The Institution's own institutional duties:** its oversight, accountability, participation, and timeliness routes exist, can be used in fact, and answer within stated times no longer than the floor timing for its class.
+
+    Its own processes are monitored as Subcore 2-A (*Process Monitoring and Statistical Process Control*) requires, and where it is a Critical System Steward, it meets those duties in practice.
 
 **Two more parts.** Systemic scope and risk factors, and data types and handling, are evaluated on the Institution's own conduct where each one's trigger is met, under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), and an evaluation already made on a cited System Certification Record is not made again.
 

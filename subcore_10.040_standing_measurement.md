@@ -163,9 +163,11 @@ The following limits apply whenever LEQU is used.
 
 - **Not a score or a metric:**
   - **Not a net-score rule:** You cannot "cancel out" violations with contributions or vice versa. Each axis stands alone.
-  - **Not a mandatory human-life metric:** The LEQU is sentient-generic; it applies to any conscious being, not just humans.
+  - **Not a mandatory human-life metric:** The LEQU is sentient-generic. It applies to any conscious being, not just humans.
   - **Not an accusation metric:** Allegations, intake tags, routing decisions, reputation, disfavored status, or moral dislike do not supply Contribution Axis benefit or Violation Axis severity without verified inputs under **Subcore 10-B section 4.5** and calibration under **section 8**.
-  - **Classification and monitoring, not coercion:** a process's yearly LEQU at risk may set a class floor under the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line) and monitoring duties under [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control). Those are duties of care, review, and disclosure on the Operating Party. They restrain no sentient and are not a coercive use.
+  - **Classification and monitoring, not coercion:** a process's yearly LEQU at risk may set a class floor under the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line) and monitoring duties under [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
+
+    Those are duties of care, review, and disclosure on the Operating Party. They restrain no sentient and are not a coercive use.
 - **Not a trade, with two exceptions:**
   - **Not a license to trade rights:** Claims framed as efficiency, productive capacity, innovation, burden reduction, security, retaliation, emergency response, or institutional necessity must be discounted or rejected where they depend on:
     - **Coercion and burden:**
@@ -183,7 +185,9 @@ The following limits apply whenever LEQU is used.
       - loss of contestability; or
       - unreviewable aggregation.
   - **One pricing use, for contribution credit only:** LEQU may price what a use of contribution credit takes from others, under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit), and nothing else. That price trades no right, sets no slot, and stays subject to every other limit in this section.
-  - **One coercive use, for public health only:** The one coercive use of LEQU this Constitution permits is the harm balance for a public-health requirement under [**Article VII-A**](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*). There LEQU compares the harm a requirement is expected to prevent for other sentients with the harm it is expected to cause those who must comply. The same comparison sizes any exposure limits placed on sentients who decline.
+  - **One coercive use, for public health only:** The one coercive use of LEQU this Constitution permits is the harm balance for a public-health requirement under [**Article VII-A**](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*).
+
+    There LEQU compares the harm a requirement is expected to prevent for other sentients with the harm it is expected to cause those who must comply. The same comparison sizes any exposure limits placed on sentients who decline.
     - The harm to those who must comply counts both the health risk of the measure and the loss of control over one's own body. Loss of bodily control is never counted as zero.
     - The estimates are published and open to challenge, so the comparison is reviewable aggregation, not the unreviewable aggregation barred above.
     - The comparison stays subject to every condition **Article VII-A** (*Self-Ownership of Body*) sets. It sets nothing on the Contribution Axis or the Violation Axis, and it does not loosen any other limit in this section.
@@ -266,7 +270,9 @@ Reminder: none of this cancels out an open violation record. The no-offset rule 
 **1. Check how it was produced.** The two axes treat this differently:
 
 - **Contribution (conduct quality):** this may add to or limit how much benefit counts: was it traceable, did it avoid pushing costs onto others, was it done with care, and does it fit the Constitution? The five checks are in [§4.2.1 How the Way a Benefit Was Produced Affects What Counts](#421-how-the-way-a-benefit-was-produced-affects-what-counts).
-- **Violation (conduct character):** this is recorded separately from how big the impact is. Duty, negligence, deception, concealment, obstruction of accountability, coercion, violence, intent, cruelty, and structural enablement shape who is responsible, what safeguards are needed, and how to respond. The rule that none of them moves the slot, and the rules for recording each, are in [§4.2.2 How the Way a Harm Was Caused Is Recorded](#422-how-the-way-a-harm-was-caused-is-recorded).
+- **Violation (conduct character):** this is recorded separately from how big the impact is. Duty, negligence, deception, concealment, obstruction of accountability, coercion, violence, intent, cruelty, and structural enablement shape who is responsible, what safeguards are needed, and how to respond.
+
+  The rule that none of them moves the slot, and the rules for recording each, are in [§4.2.2 How the Way a Harm Was Caused Is Recorded](#422-how-the-way-a-harm-was-caused-is-recorded).
 
 **2. Size it: how big is the benefit or loss?** This is what sets the slot.
 
@@ -366,7 +372,7 @@ Conduct-character facts are recorded as separately traceable descriptors. They m
 - **How descriptors work:**
   - Descriptors stack, and no descriptor excludes another: one Standing Record may carry several where the verified facts warrant.
   - They rank below the slot: the slot says how big the benefit or harm was, and descriptors add detail about how it happened but never replace it.
-  - The listed descriptors are a base, not the full set; the catalog does not rule out other kinds of benefit or harm.
+  - The listed descriptors are a base, not the full set. The catalog does not rule out other kinds of benefit or harm.
 - **Identifiers and verification:**
   - Implementations may use stable identifiers (fixed IDs of their own) mapped to the catalog, but must not create a conflicting taxonomy whose categories are exclusive, so that a Standing Record can carry only one.
   - Before the facts are verified, an alleged descriptor may support lawful evidence preservation, sorting the case, or temporary safeguards.
@@ -470,9 +476,11 @@ Slot assignment, conduct-character separation, and unrealized danger follow thes
   - Estimate integrated verified benefit or loss in LEQU under Proportionality (for a violation, the larger of LEQU loss and [LEQU at risk](#lequ-at-risk)), then assign the one slot whose numeric band contains that magnitude.
   - The same thresholds apply on both axes.
   - If independent estimates of one verified benefit or loss fall on both sides of a slot boundary, assign the lower slot unless the higher one is shown on the Standing Record by the applicable evidence standard. Record the spread of estimates and the reasons with the slot.
-  - Contribution slots retain the applicable baseline and constitutional-alignment requirements; satisfying a numeric threshold cannot make externalized or constitutionally defeated output count as contribution.
-- **Character separation:** Keep applicable benefit-route, harm-route, conduct-quality, and conduct-character descriptors stacked in the Standing Record. Duty, negligence, deception, aggravation, coercion, violence, intent, or structural enablement may affect attribution, safeguards, or Question 3 consequences, but none raises or lowers the LEQU impact slot.
-- **Anti-Constitutional Misconduct Review boundary:** Verified Violation Axis loss may reach slot 7–9 by impact whether or not anti-constitutional misconduct is established. Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) does not replace the impact assignment; it independently determines whether the corresponding ACMD attaches.
+  - Contribution slots retain the applicable baseline and constitutional-alignment requirements. Satisfying a numeric threshold cannot make externalized or constitutionally defeated output count as contribution.
+- **Character separation:** Keep applicable benefit-route, harm-route, conduct-quality, and conduct-character descriptors stacked in the Standing Record.
+
+  Duty, negligence, deception, aggravation, coercion, violence, intent, or structural enablement may affect attribution, safeguards, or Question 3 consequences, but none raises or lowers the LEQU impact slot.
+- **Anti-Constitutional Misconduct Review boundary:** Verified Violation Axis loss may reach slot 7–9 by impact whether or not anti-constitutional misconduct is established. Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) does not replace the impact assignment. It independently determines whether the corresponding ACMD attaches.
 
 If a danger has not actually happened yet, record each of these separately:
 
@@ -516,7 +524,10 @@ LEQU at risk and LEQU loss are never double-counted and stay distinct on the Sta
 
 Consent, honest error, attribution, calibration, and non-coercion limit how LEQU at risk is used:
 
-- **What does not count:** a risk that falls only on the one who took it; a risk disclosed to, and consented to by, those who bore it, and managed with care; and an honest error, which opens no actor-specific violation Standing Record.
+- **What does not count:**
+  - a risk that falls only on the one who took it;
+  - a risk disclosed to, and consented to by, those who bore it, and managed with care; and
+  - an honest error, which opens no actor-specific violation Standing Record.
 - **Attribution:** [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) applies. It is recorded against those who made, drove, or approved the choice, never against one who had no power to refuse it or who raised the risk, and the party that asserts it bears the burden.
 - **Calibration:** adopted implementation may publish a risk calibration (a method for converting risk into LEQU) that anyone can inspect. It may refine the estimate, and it may not exclude what this rule counts.
 - **No force from a number:** LEQU at risk sets the Standing Record, and a process's yearly LEQU at risk sets the class floor of the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line) and the monitoring duties of [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control). Neither authorizes any restraint, and the limit on coercive use in this subcore stands.
@@ -752,7 +763,7 @@ Adopted implementation may publish LEQU estimates and keyed display labels. Thos
 Adopted implementation may publish **standard contribution measures**: a default Question 2 estimate — LEQU, scope, and benefit-route descriptors — for verified performance of a defined recurring task at a defined scope, such as a litter pickup along a stated segment, a waterway-restoration work unit, a land-recovery plot, or a maintenance rotation. Standards make routine stewardship legible and worth repeating under [Chapter Two §3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) without a bespoke estimate for every instance. A standard is a measurement helper under **Subcore 10-B section 6.5**, and:
 
 - **How a standard applies**
-  - It applies only to work verified under Question 1 through **Subcore 10-B section 7**; a standard never substitutes for verification that the task was done, to the stated scope, by the named subject.
+  - It applies only to work verified under Question 1 through **Subcore 10-B section 7**. A standard never substitutes for verification that the task was done, to the stated scope, by the named subject.
   - It is a **floor for standard performance, not a cap**:
     - Work whose verified impact exceeds the standard's assumed impact — a better method, a more durable result, less externalized burden, a wider or deeper benefit — is measured on its actual verified impact under **section 6.2**, so the incentive to do the task better than the standard stays alive.
     - Work that verifiably falls short of the standard's assumed scope or durability is measured on what was verified, not on the label.
@@ -762,8 +773,8 @@ Adopted implementation may publish **standard contribution measures**: a default
   - A revision must be evidence-based, published, and contestable.
   - A revision may not be used to suppress recognition of a class of work, a community, or a group, or to ratchet a standard down faster than the verified efficiency gain it rests on ([Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture)).
 - **Safeguards against misuse and over-reach**
-  - A standard creates no quota, no duty to perform, and no competency bar under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances); **Subcore 10-B section 4.2** *Silence is the default* controls, and a sentient who never performs a standard task has no record for that reason.
-  - The office that sets or revises a standard holds the direction-and-policy seat under **Subcore 10-B section 7.1** *Separation of duties*; it is not the office that verifies performance against the standard, and neither is a party whose recognition the standard measures.
+  - A standard creates no quota, no duty to perform, and no competency bar under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances). **Subcore 10-B section 4.2** *Silence is the default* controls, and a sentient who never performs a standard task has no record for that reason.
+  - The office that sets or revises a standard holds the direction-and-policy seat under **Subcore 10-B section 7.1** *Separation of duties*. It is not the office that verifies performance against the standard, and neither is a party whose recognition the standard measures.
 
 Standards may not override **section 8**, **Chapter Two** (*Values and Principles*), or the **Chapter Four** (*Foundational Rights*) Rights Floor. A reference method and a worked schedule live in [LEQU_CALIBRATION_REFERENCE.md](implementation/LEQU_CALIBRATION_REFERENCE.md) (*process support; cannot assign a live record*).
 
