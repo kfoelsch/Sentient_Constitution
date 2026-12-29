@@ -455,6 +455,7 @@ Evidence of any of these may show that a party or anyone else controls a member'
 
 **What follows from control**
 
+- **Never allowed:** No party or anyone else may control how a member votes. A party that disagrees with a member's votes may expel the member, but may not direct the seat.
 - **Same test for everyone:** These rules apply equally to every party, employer, funder, association, and other organization.
 - **Review:** Evidence that a bloc controls the draw or compromises members' independent judgment triggers the safeguards in [§6.3 Escalation and Response](#63-escalation-and-response). Anyone may contest suspected capture under [§5.4 Lobbying and Contest](#54-lobbying-and-contest).
 

@@ -251,7 +251,7 @@ Money given or spent to influence a selection is limited by these rules:
     - **Political parties:** A [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) may campaign with the candidates and nominees it openly supports, and pass on money and in-kind support to them, such as the time of its staff.
         - **Eligible gifts only:** It uses only gifts from eligible sources, kept apart from its other income. Each counts toward the original donor's cap, together with that donor's direct gifts, and is disclosed under the donor's name or the protected-identity route.
         - **Counted once:** What it spends with a candidate or nominee counts as their spending, not as third-party spending.
-        - **No votes bought:** Its support may not depend on how the candidate or nominee would vote in office. Sharing a party's program is not by itself a conflict.
+        - **No votes bought:** Its support may not be given in return for a promise about a vote in office. It may choose whom to support by their views and record. Sharing a party's program is not by itself a conflict.
     - **Outside the authorizing community:** No money, in-kind support, or organized campaign activity may come from outside the authorizing community, whether directly, through a third party, or through any other intermediary.
     - **Anti-circumvention:** Directed or reimbursed gifts, bundling, gifts in another's name, soft loans, and in-kind support all count toward these limits, as [Subcore 19-B §4 Anti-Circumvention](subcore_19.020_selection_funding.md#4-anti-circumvention) sets out.
 - **How much may be given and spent:**

@@ -646,7 +646,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 
 <br>
 
-*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. A political party may organize and campaign without waiting for approval. It may expel a member, but that never costs the member a public seat. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
+*In plain terms: no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. A political party may organize and campaign without waiting for approval. It may expel a member, including for their votes, but it may not control how they use a public seat or take the seat away. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.*
 
 This Article sets out the floors for non-imposition and consent in association:
 
@@ -686,7 +686,9 @@ A [Political Party](z_subcore_definitions/collective_choice_and_association.md#d
   - **Never for opposition:** No limit may be placed because a party opposes those in power or their policies.
   - **Doubt favors the party:** An organization that claims to be a political party is treated as one until a forum finds that it is not.
   - **Funding rules stand:** The limits in [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) apply as written.
-- **Public seats belong to members:** The authority of a public seat belongs to the member who holds it. It does not count toward a party's class or its material authority, unless the party controls how the member uses the seat ([Subcore 19-D §7.1.4 Risk of Coordinated Control](subcore_19.040_sortition_integrity.md#714-risk-of-coordinated-control)).
+- **Public seats belong to members:** The authority of a public seat belongs to the member who holds it, and it never counts toward a party's class or its material authority. A party may not control how a member uses the seat, as [Subcore 19-D §7.1.4 Risk of Coordinated Control](subcore_19.040_sortition_integrity.md#714-risk-of-coordinated-control) describes control.
+  - **What a party may do:** It may state its positions, try to persuade the member, expel a member who votes against the party, and choose not to support them in a later selection.
+  - **What it may not do:** It may not give a binding order, or make the member's seat, pay, job, or safety depend on a vote. A pledge or agreement to vote as told has no effect.
 - **Membership and expulsion:** A party may set its own membership terms and expel a member under them, including for dissent or for how the member votes in public office.
   - Expulsion ends party membership only. It does not remove the member from a public seat or reduce the pay, protections, or powers that come with it.
   - The terms are published to members in advance, and may not discriminate contrary to **Article VI-C** (*Nondiscrimination*).
