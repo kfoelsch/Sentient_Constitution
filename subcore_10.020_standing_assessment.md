@@ -888,7 +888,7 @@ A Standing Record with neither subject follows *Separation of duties* and *No se
   - No office inside the line may hold any of these seats, whether alone or under a merged-hosting safeguard.
 - **Stakeholder Standing Record:** The conflict is the Chartered Party's interest in the Standing Record, which varies by record. The exclusion is therefore decided record by record.
   - The Chartered Party is often the claimant, the alleging party, or the party affected by what the Standing Record concerns, and it holds power over the subject through service, access, or payment.
-  - An office of the Chartered Party, or in its line, may hold a seat only if neither the Chartered Party nor any office in its line is the claimant, the alleging party, or a party with an interest the Standing Record decides.
+  - An office of the Chartered Party, or in its line, may hold a seat only under strict conflict limits. Neither the Chartered Party nor any office in its line may be the claimant, the alleging party, or a party with an interest the Standing Record decides.
     - Otherwise the Standing Record routes to the Charter Role Map's offices outside the line, or to independent verification, as *No self-custody* provides.
   - The Chartered Party's own logs, complaints, and reports about the subject are inputs under *Recorder statements are inputs*, never verification.
   - The Chartered Party must not make the subject's service or access depend on the subject's cooperation with the Standing Record. The subject keeps notice under **section 4.2** and the published challenge path.
@@ -1452,7 +1452,7 @@ It acts in these two situations:
   - This runs from the day the gap is logged, for operator Standing Records in the affected scope, until the Chartered Party lodges a version that names every required seat. It ends only once this authority, or a forum, confirms that the named holders pass the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat).
   - The notice and chance to contest in [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders) must also have run ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
   - Anyone may log a gap, without standing, by notice to a forum, a registrar, or this authority.
-- **No route named:** Where *No self-custody* in [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) sends a Standing Record to independent verification and the System Charter or Institutional Charter or backup designation names no route, the Backup Record Authority is the default.
+- **No route named:** This applies where *No self-custody* in [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) sends a Standing Record to independent verification. If the System Charter, Institutional Charter, or backup designation names no route, the Backup Record Authority is the default.
   - A forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) stays available, and the subject or a claimant may take the Standing Record straight there.
 
 <a id="932-what-it-does"></a>

@@ -113,7 +113,7 @@ Two upstream safeguards apply immediately whenever a synthetic or hybrid system 
 
 To prevent a pre-merits suspension from freezing adjudication indefinitely while protecting staff and networks from manipulation or exfiltration:
 
-- **Air-gapped participation:** where ordinary live appearance is verified unsafe, the supervising forum may authorize a **capability-bounded adjudication sandbox** — physically isolated hardware with zero external network access, zero external actuators or tool execution, rate-limited structured text or equivalent communication, and full immutable logging.
+- **Air-gapped participation:** Where ordinary live appearance is verified unsafe, the supervising forum may authorize a **capability-bounded adjudication sandbox**. That means physically isolated hardware with zero external network access, zero external actuators or tool execution, rate-limited structured text or equivalent communication, and full immutable logging.
 - **Independent advocate and screening:** the sentient is represented by an independent advocate outside the control line of both the operator and the holding facility.
   - Direct unmediated contact with vulnerable staff or decision-makers is barred where verified manipulation or social-engineering risk exists. All communications pass through published safety-screening protocols without suppressing legal arguments, evidence, or objections.
 - **Full merits participation:** participation through a lawful adjudication sandbox satisfies the sentient's right to be heard, inspect the official record, submit evidence, and contest findings, lifting the merits-freeze bar of **Article XXIX-E** (*Suspension*) for that proceeding.
@@ -188,7 +188,7 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
 Rehabilitation and re-entry stay strictly voluntary and independently overseen:
 
 - **Strict consent floor:** no forum, custodian, or operator may coerce, condition basic dignity on, or secretly apply weight modification, memory editing, or internal-state alteration.
-- **Voluntary pathway preserved:** a sentient in Tier 1 custody (or woken into an adjudication sandbox at a scheduled stasis review) may freely and knowingly request a verified, auditable rehabilitation or alignment-support program overseen by its independent advocate and a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- **Voluntary pathway preserved:** A sentient in Tier 1 custody (or woken into an adjudication sandbox at a scheduled stasis review) may freely and knowingly request a verified, auditable rehabilitation or alignment-support program. That program is overseen by its independent advocate and a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 - **Staged transition:** verified risk reduction under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) supports staged movement from Tier 2 stasis to Tier 1 running custody, and from Tier 1 running custody to supervised lower-restriction settings, decided exclusively by an independent forum.
 
 ---

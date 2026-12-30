@@ -104,7 +104,7 @@ The defense forces may be used only to:
 
 The defense forces may never:
 
-- **Police at home:** enforce the law against the adopter's own sentients, control crowds, or break up assemblies, except as a typed emergency under Chapter Seventeen §8 (*Emergencies*) expressly allows, and then under civilian command and the rules of the Special Enforcement Office;
+- **Police at home:** enforce the law against the adopter's own sentients, control crowds, or break up assemblies. The sole exception is where a typed emergency under Chapter Seventeen §8 (*Emergencies*) expressly allows it, under civilian command and the rules of the Special Enforcement Office;
 - **Take part in politics:** act for or against any party, candidate, or lawful political cause, or take any role in an election beyond the logistics the Electoral Office asks for;
 - **Watch the adopter's own sentients:** collect information about the adopter's own sentients, except about a member of the forces under §7 (*Oversight*); or
 - **Hold weapons of mass harm** except as [Weapons of Mass Harm](z_subcore_definitions/force_and_coercion.md#defa46-weapons-of-mass-harm) and **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*) allow.
@@ -235,7 +235,7 @@ What the forces need, and how ready they are, is judged by others as well as by 
 
 Arms are bought and transferred openly:
 
-- **Open procurement:** the forces buy through the Public Contracting Office, including by [Public Contracting Office §4.1 Standing Contracts](z_subcore_offices/subcore_07.finance_contracting.md#41-standing-contracts), and a purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
+- **Open procurement:** The forces buy through the Public Contracting Office, including by [Public Contracting Office §4.1 Standing Contracts](z_subcore_offices/subcore_07.finance_contracting.md#41-standing-contracts). A purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
 - **Arms transfers:** The adopter sells or gives arms abroad only by a published decision of the assembly. It never transfers arms where they are likely to be used against **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*).
 
 <a id="7-oversight"></a>

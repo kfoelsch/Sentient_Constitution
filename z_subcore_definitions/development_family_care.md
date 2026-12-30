@@ -644,7 +644,7 @@ See **Anti-Segmentation Principle**.
     - best-interest decisions made *about* a developing sentient — those remain under [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard).
 <a id="graduated-capability-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether scaling tracks demonstrated capability that can be reviewed and revised — not gamed tests, substrate bias, or age proxies.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether scaling tracks demonstrated capability that can be reviewed and revised, not gamed tests, substrate bias, or age proxies.
 
     **Primary assessment:** Detect capability-test gaming used to disenfranchise sentients, capability-assessment biases contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), and proxy-age or proxy-instantiation-date rules dressed as capability tests.
     - Assessments must be:

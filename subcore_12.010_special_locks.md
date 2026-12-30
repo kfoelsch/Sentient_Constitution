@@ -804,7 +804,7 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
 
 The lock denies outside means for unlawful or negligently unsafe instantiation without intruding into any sentient's body or mind:
 
-- **Gated pathway** ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)): creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct — directly or through an intermediary, affiliate, shell, successor, or controlled system.
+- **Gated pathway** ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)): creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct. This applies directly or through an intermediary, affiliate, shell, successor, or controlled system.
 - **Finding:** a verified violation finding — still open or not repaired in a way that matters — of:
   - [*Instantiation Consent*](z_subcore_definitions/development_family_care.md#defp-s43-instantiation-consent) or one of the Articles below, including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote:
     - **Article VIII-C** (*Creating New Sentients*) (for a gap in required teaching, only where the creator refuses or keeps failing to fix it);

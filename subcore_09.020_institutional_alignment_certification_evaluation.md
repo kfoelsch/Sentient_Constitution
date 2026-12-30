@@ -234,7 +234,7 @@ Forming and operating do not wait on certification, and an outcome has only its 
 
 - **Starting and operating:**
   - An Institution forms, publishes its Institutional Charter, begins to exercise authority, and keeps operating without first holding certification, and no outcome grants or withholds that right.
-  - The one exception on starting is readiness: an Institution of Class A, B, or C begins to exercise material authority over others only once it is found ready for its risks under [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). Forming and getting ready are never held up.
+  - The one exception on starting is readiness. An Institution of Class A, B, or C begins to exercise material authority over others only once found ready for its risks under [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). Forming and getting ready are never held up.
 - **Effect of an outcome:** An outcome has only the effects in [Subcore 9-D §4.1 Go-Live for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#41-go-live-for-an-institution).
 
 <a id="222-gates-and-waits"></a>

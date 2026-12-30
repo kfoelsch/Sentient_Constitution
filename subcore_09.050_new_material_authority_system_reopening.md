@@ -147,7 +147,7 @@ The notice, the comparison of the new authority with the Institutional Charter a
 - **What a screen may do and by class:**
   - **Clears, does not refuse:** An automated screen may clear the new authority, either outright or with the certification conditions the current Institutional Certification Record already supports.
   - **Blockers require a sentient reviewer:** It may not, on its own, state a blocker (one of those in [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority)) or decline to clear. The screen may flag a possible blocker, but only a sentient reviewer in the lead forum may state one, after looking at what the screen flagged.
-  - **Classes A, B, and C:** A sentient reviewer in the lead forum confirms every clearance before it counts as the official response, both for an Institution in one of those classes and for one that the new authority would bring into one.
+  - **Classes A, B, and C:** A sentient reviewer in the lead forum confirms every clearance before it counts as the official response. That applies both for an Institution in one of those classes and for one that the new authority would bring into one.
     - **Confirmation timing and independence:** The intake target still applies to the confirmation. The reviewer sits in the lead forum, which already holds the verify-or-authorize seat and must be independent of the Institution ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)).
   - **Classes L and P:** An automated clearance counts as the official response without confirmation. A Class P Institution is reclassified to at least Class L when it gives the notice ([Subcore 9-B §2.1 Who Is Certified](subcore_09.020_institutional_alignment_certification_evaluation.md#21-who-is-certified)), so for it this is the Class L rule.
 - **Exceptions and the Institutional Certification Record:**
@@ -205,7 +205,7 @@ Missed forum clocks escalate, a refusal leaves existing status intact, and exerc
     - **Handed on first:** If no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the request is handed to another forum as below, and the Institution waits for it.
     - **Handed to another forum:** The recertification request is transferred to another forum in the same family ([Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)). That forum carries the recertification on the regular windows for the Institution's class, counted from the transfer.
   - *Second miss and forum defect:*
-    - **Cleared for the time being:** If that forum also misses its target or window, the authority is cleared for the time being under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*When a sentient waits for a go-ahead*), and the request escalates again:
+    - **Cleared for the time being:** If that forum also misses its target or window, the authority is cleared for the time being. That follows [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (*When a sentient waits for a go-ahead*), and the request escalates again:
       - the interim protection and reliance limits of [Subcore 8-D §4.2 Certification Defects and Correction](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction) apply; and
       - silence clears nothing that [§3.4.2 When Silence Does Not Clear](#342-when-silence-does-not-clear) or [§3.4.3 Unorthodox Risk Plans](#343-unorthodox-risk-plans) keeps from clearing.
     - **A forum defect:** The missed target or window is a forum defect, not a fault of the Institution. It is logged, corrected, and reviewed as an overrun under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Overrun review*).
@@ -337,7 +337,7 @@ A risk plan is unorthodox where it relies, for a material part of preventing, de
 **Limits:**
 
 - **Unorthodox is not wrong:** that a method is new, unfamiliar, or unlike what others do is never by itself a blocker, a defect, or evidence of bad faith. What is judged is whether it protects others.
-- **Plans stated at formation:** an unorthodox plan in a System Charter or Institutional Charter is examined the same way at the first certification pass, or in the readiness review of [§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations) where that review applies.
+- **Plans stated at formation:** An unorthodox plan in a System Charter or Institutional Charter is examined the same way at the first certification pass. Where the readiness review of [§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations) applies, it is examined there.
   - It does not stop the Chartered Party from forming, and outside that review it does not stop it from operating. Interim protection stays available.
 
 <a id="344-checking-that-the-plan-works"></a>
@@ -428,7 +428,7 @@ Every Institution exercising material authority must keep a proportionate risk p
 
 - **The duty and due process:**
   - **Every class:** Every Institution that exercises material authority over others must have a plan for its risks in place before it begins to exercise that authority. That plan must meet [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks), in proportion to its class and to the harm at stake; for Class L, no forum approves it first, and it is examined at the first certification pass.
-  - **How a shortfall comes to the forum:** at a certification pass, on a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing), or on evidence from an affected sentient, an auditor, or the Public Risk Office.
+  - **How a shortfall comes to the forum:** A shortfall may come up at a certification pass or on a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing). It may also come on evidence from an affected sentient, an auditor, or the Public Risk Office.
   - **Due process:** Before the lead forum finds that a plan is missing or not reasonable, it follows these steps:
     - **Notice:** it gives the Institution written notice with its reasons and the evidence it relies on;
     - **Hearing:** the Institution may answer and be heard inside the response window of the tier matching its class;

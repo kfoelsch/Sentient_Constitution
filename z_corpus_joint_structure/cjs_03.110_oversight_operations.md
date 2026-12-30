@@ -763,7 +763,7 @@ Structured claim-testing, reliance, and correction integrity
     **Primary assessment:** Evaluation must verify provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, and data or lawful access limits. It must also verify reviewer independence and conflicts, replication or adversarial-review status where material, and a searchable record of corrections, retractions, expressions of concern, or superseding claims.
 <a id="structured-claim-testing-reliance-and-correction-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** Give durable implementation reliance to material claims that are opaque, unverifiable where verification is feasible, stripped of correction history, protected by prestige or ranking proxies instead of evidence quality, or shielded from good-faith replication, reanalysis, methodological critique, or adversarial review.
+  - **Primary failure:** Give durable implementation reliance to material claims that are opaque, unverifiable where verification is feasible, or stripped of correction history. The same failure applies to claims protected by prestige or ranking proxies instead of evidence quality, or shielded from good-faith replication, reanalysis, methodological critique, or adversarial review.
 
 <a id="structured-review-and-incentive-integrity-minimum"></a>
 Structured review and incentive-integrity minimum

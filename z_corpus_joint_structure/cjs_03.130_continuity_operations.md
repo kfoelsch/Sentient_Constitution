@@ -112,7 +112,7 @@ Care, respite, and support-dependency adequacy
 *In plain terms: Where care or support is a material dependency, the map must treat it as operational capacity and identify coverage, relief, and accessibility constraints.*
 
 - **What it is**
-  - **In scope:** Where a service pathway, institution, or supervised system materially depends on unpaid care, paid care, respite, elder or disability support, substrate maintenance, or comparable dependency labor, the dependency map must treat that support as operational capacity rather than private background:
+  - **In scope:** This applies where a service pathway, institution, or supervised system materially depends on unpaid care, paid care, respite, elder or disability support, substrate maintenance, or comparable dependency labor. The dependency map must treat that support as operational capacity rather than private background:
     - It must identify substitution pathways, respite availability, crisis coverage, and accessibility constraints.
     - It must identify whether carers or dependents can access relief without abandonment, retaliation, or unreasonable eligibility burden.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in care, respite, and support-dependency adequacy.
