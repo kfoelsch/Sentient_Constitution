@@ -54,7 +54,7 @@ Subcore 20-A is the constitutional owner of **how a non-regression determination
 
 *In plain terms: a protection is only as safe as the rule for deciding whether it was weakened, so that question goes to an independent forum and never to the side that gains.*
 
-Protections are lost as easily through who decides as through what is written. If the institution whose power is at issue, or the proposer of a change, could settle by its own say-so whether the change weakens a protection, the floor in Chapter Twenty (*Non-Regression*) would hold only as long as they wished. This file puts that question before an independent forum, on published rules, with the minority favored where classes are traded against each other, so that a label can never stand in for the effect.
+Protections are lost as easily through who decides as through what is written. If the institution whose power is at issue, or the proposer of a change, could settle by its own say-so whether the change weakens a protection, the floor in Chapter Twenty (*Non-Regression*) would hold only as long as they wished. This file puts that question before an independent forum on published rules, with the minority favored where classes are traded against each other. A label can never stand in for the effect.
 
 **Grounded in:**
 

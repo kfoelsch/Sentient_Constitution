@@ -673,7 +673,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 <br>
 
-*In plain terms: a covered body is any organized body that decides, judges, or interprets for others: every forum, every group through which stakeholders take part in governing a system, and the institutions that choose, seat, and remove their members. All of them are held to the same rules. **Article XV** (*Non-Capture and Integrity of Office*) protects these covered bodies from being captured from within, and **Article XVI** (*Influence and Anti-Corruption Safeguards*) from being steered from outside.*
+*In plain terms: a covered body is any organized body that decides, judges, or interprets for others. That includes every forum, every group through which stakeholders take part in governing a system, and the institutions that choose, seat, and remove their members. All of them are held to the same rules. **Article XV** (*Non-Capture and Integrity of Office*) protects these covered bodies from being captured from within, and **Article XVI** (*Influence and Anti-Corruption Safeguards*) from being steered from outside.*
 
 - **What it is**
   - **In scope:**

@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 17-A is the constitutional owner of the **standard detail of taxation**. It sets the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor, and the limits on tax incentives. It also covers the safeguards for environmental permit markets, the order in which taxes are lowered, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
+Subcore 17-A is the constitutional owner of the **standard detail of taxation**. It sets the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor, and the limits on tax incentives. It also covers the safeguards for environmental permit markets, the order in which taxes are lowered, the ease-of-use duties, and the enforcement rules. Finally, it sets the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
 
 ---
 

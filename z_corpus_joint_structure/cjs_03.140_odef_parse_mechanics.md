@@ -60,7 +60,7 @@ This file is the joint-structure implementation home for **CJS-3.140 §13** (*Op
 
 <br>
 
-*In plain terms: How to read each **oDef** entry: **What it is** says what the rule covers, **How to measure and assess** says what evidence to check and how reviewers verify it, and **What must hold** states the binding failure modes.*
+*In plain terms: here is how to read each **oDef** entry. **What it is** says what the rule covers, **How to measure and assess** says what evidence to check and how reviewers verify it, and **What must hold** states the binding failure modes.*
 
 **oDef** entries use a local joint operational rule format. Reader-facing headers match the Chapter Three (*Foundational Definitions*) guidepost presentation so the same O/M/A/C scan path works across layers; the entries remain joint-operational rules, not constitutional dictionary entries.
 

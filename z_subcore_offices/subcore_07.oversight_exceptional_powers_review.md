@@ -83,7 +83,7 @@ Exceptional Powers Review Office is the constitutional owner of the **independen
 
 *In plain terms: an exceptional-powers body that investigates its own use of force rarely finds itself at fault. One office, outside every such exceptional-powers body, applying one standard to all of them, does.*
 
-Bodies that use force or secret powers have every reason to clear themselves, and colleagues are slow to find against colleagues. Separate review offices for police, the military, and security services apply different standards and leave gaps where work moves between them. Experience with independent police complaints bodies, inspectors-general for intelligence services, and death-in-custody investigations shows that review works when the reviewer is outside the institution under review, has full access, starts without waiting to be asked, and publishes what it finds.
+Bodies that use force or secret powers have every reason to clear themselves, and colleagues are slow to find against colleagues. Separate review offices for police, the military, and security services apply different standards and leave gaps where work moves between them. Experience with independent police complaints bodies, inspectors-general for intelligence services, and death-in-custody investigations shows what makes review work. The reviewer must sit outside the institution under review, have full access, start without waiting to be asked, and publish what it finds.
 
 **Grounded in:**
 

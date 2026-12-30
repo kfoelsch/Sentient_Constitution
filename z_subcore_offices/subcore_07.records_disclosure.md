@@ -28,7 +28,7 @@ Public Disclosure Office is the constitutional owner of **the influence register
 
 <br>
 
-*In plain terms: each covered body that decides for others already records who approaches it. Those influence records sit in many places, so no one can see that the same party is working several covered bodies at once, or how much it is spending to do it. This office gathers every influence record into one public register, organized by who is trying to influence whom, checks what the parties say against what the covered bodies recorded, and sends anything that does not match to the integrity process. It decides nothing and punishes no one.*
+*In plain terms: each covered body that decides for others already records who approaches it. Those influence records sit in many places, so no one can see that the same party is working several covered bodies at once, or how much it is spending to do it. This office gathers every influence record into one public register, organized by who is trying to influence whom. It checks what the parties say against what the covered bodies recorded, and sends anything that does not match to the integrity process. It decides nothing and punishes no one.*
 
 **Purpose:** The Public Disclosure Office makes sure that every sentient can see who is trying to influence the covered bodies that decide for others. It shows which covered bodies and matters they approach and how much effort they spend, so that influence cannot hide by being spread thin.
 

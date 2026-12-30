@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3081
+# Archived doc_architecture move history: moves 3017–3082
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -162,3 +162,5 @@ Other rules already cover the rest. Chapter Seventeen §3 bars an assembly from 
 - **Moved §4.2 Moving to the Backup Office:** from Subcore 19-D §8.6, with no change of meaning. Subcore 7-A and the Public Backup Office file point to the new home. Subcore 7-A keeps its sign-off, because only that pointer changed.
 
 This move also corrects the number in the heading of the entry for move 3080. Chapter Seven stays unsigned until the custodian renews it.
+
+**Three thousand and eighty-second move (Reorder Subcore 19-D §9.3 and clarify the secret drawing place, custodian, asked in session, 2026-12-29; no change of meaning).** At the custodian's request, §9.3 The Three Draws now ends with the edge case of the first sitting, renamed "The first sitting after adoption". The Facilities rule moves from §9.3.1 The Location Draw to the start of §9.3, because every draw uses a facility. In §9.3.1, "Announced late" is now "Kept secret until the crew travels" and gives its reason: no one should have time to tamper with the place or to pressure the crew there.

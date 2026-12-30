@@ -94,7 +94,7 @@ Restricted evidence is not a ground for either setting ([§4 Restricted-Evidence
 
 The stage targets at Settings 2 and 3 need not add up to the outer bound; the difference is slack, not an extra stage. The setting is published at routing, before the later stages start, and can be challenged through ordinary routes.
 
-**Emergency setting.** Where loss of life, serious injury, or irreversible rights loss is imminent, is verified or credibly alleged, and was not created by the party or forum relying on it, a **Tier A** matter runs at the **Emergency setting**. The protective steps are containment screening, the interim protection decision, the start of independent review of the measure, and the restoration of notice and challenge after a deferral.
+**Emergency setting.** A **Tier A** matter runs at the **Emergency setting** where loss of life, serious injury, or irreversible rights loss is imminent. That harm must be verified or credibly alleged, and not created by the party or forum relying on it. The protective steps are containment screening, the interim protection decision, the start of independent review of the measure, and the restoration of notice and challenge after a deferral.
 
 They must finish within **3 calendar days** of the start of the measure or of the deferral, whichever is earlier. Independent review of the measure must begin sooner, inside the **prompt-review window** of 24 hours (see **Prompt review** below). The finding steps keep these targets, and the matter keeps the **Tier A** outer bound of 7 calendar days as its compliance line:
 
