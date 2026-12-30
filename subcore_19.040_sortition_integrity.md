@@ -1404,9 +1404,9 @@ The Electoral Office follows [§7.1.2 Population Weighting for Assembly Draws](#
 
 **Setting the targets**
 
-1. **Population totals:** Let *S* be the number of seats in the assembly and *T* the total resident population of its areas.
-2. **Random offset:** Read the fewest consecutive two-digit numbers needed to cover 0 through *T* − 1. Join the digits, keeping leading zeros. If the result is at least *T*, record the rejection and repeat with the next numbers. Use the first accepted result as the offset for every area.
-3. **Seat targets:** Start at zero. For each area, let *C* be the population through that area in the sealed label order. Round (*S* × *C* + offset) / *T* down to a whole number. The increase over the previous total is that area's seat target.
+1. **Population totals:** Let *S* be the number of seats in the assembly and *P* the total resident population of its areas.
+2. **Random offset:** Read the fewest consecutive two-digit numbers needed to cover 0 through *P* − 1. Join the digits, keeping leading zeros. If the result is at least *P*, record the rejection and repeat with the next numbers. Use the first accepted result as the offset for every area.
+3. **Seat targets:** Start at zero. For each area, let *C* be the population through that area in the sealed label order. Round (*S* × *C* + offset) / *P* down to a whole number. The increase over the previous total is that area's seat target.
 
 **Filling the seats**
 
