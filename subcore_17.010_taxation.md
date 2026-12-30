@@ -427,7 +427,7 @@ Permits shrink over time, expire without creating property claims, and never exc
 - **Fewer every year:** the number of permits never exceeds the limit, and falls every year until the total is within what living systems can recover from. After that it stays within it.
 - **Permits, not property:** a permit expires at the end of its stated period. The assembly may cut the number faster when the evidence calls for it, and owes holders no compensation for the cut.
 - **No loopholes:** paying for a reduction somewhere else (an offset) never takes the place of a permit, and no permit is borrowed from a later year.
-- **What it does not do:** a permit never makes lawful a harm that this Constitution or the assembly's rules forbid, and it does not reduce the holder's [Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
+- **What it does not do:** A permit never makes lawful a harm that this Constitution or the assembly's rules forbid. It also does not reduce the holder's [Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
 
 <a id="473-fair-sale-and-use"></a>
 
@@ -559,7 +559,7 @@ Hidden charges, secret deals, location bidding, tax holidays, and commission-bas
   - **Hide a tax:** raise general revenue through a fee, fine, charge, or price that is not enacted and reported as a tax.
   - **Make secret deals:** agree a tax treatment with one taxpayer that is not published. A ruling given to one taxpayer is published within a set time, with identifying details removed, and applies to every taxpayer in the same position.
 - **Bidding and rewards:**
-  - **Bid for location:** offer a tax break, or a deal on tax with one taxpayer, to draw a business, its profits, or its headquarters to the polity or tier, or to keep it from leaving, except a tax incentive that meets [§4.6 Tax Incentives](#46-tax-incentives).
+  - **Bid for location:** offer a tax break, or a deal on tax with one taxpayer, to draw a business, its profits, or its headquarters to the polity or tier, or to keep it from leaving. The sole exception is a tax incentive that meets [§4.6 Tax Incentives](#46-tax-incentives).
   - **Grant tax holidays:** exempt a taxpayer from tax on its profits for a period because it is new, has newly arrived, or has invested, rather than giving an incentive tied to qualifying spending under [§4.6 Tax Incentives](#46-tax-incentives).
   - **Pay collectors by results:** pay, promote, rate, or reward any official, contractor, or system by the amount of tax assessed, collected, or penalized, or set collection quotas. This includes private tax collection on a share of what is collected.
 
@@ -786,7 +786,7 @@ Tax increases require advance notice and a recorded vote:
 
 Shared bases are coordinated across tiers and remain open to forum challenge:
 
-- **Coordinated tiers:** where more than one tier taxes the same base, they use the same definitions and, where feasible, one return and one collection channel, and each tier credits tax paid to another on the same income or transaction where double taxation would otherwise result.
+- **Coordinated tiers:** Where more than one tier taxes the same base, they use the same definitions and, where feasible, one return and one collection channel. Each tier credits tax paid to another on the same income or transaction where double taxation would otherwise result.
 - **Contestable:** any taxpayer may challenge a tax rule in a forum as inconsistent with this file or with this Constitution, under [Chapter Seventeen §9 Limits on Every Assembly](core_17.000_assemblies.md#9-limits-on-every-assembly).
 
 <a id="9-taxpayer-rights"></a>

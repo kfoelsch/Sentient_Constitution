@@ -427,7 +427,7 @@ Institutions already exercising material authority do not stop and are evaluated
 Every Institution exercising material authority must keep a proportionate risk plan, with full due process and graduated consequences if it falls short:
 
 - **The duty and due process:**
-  - **Every class:** Every Institution that exercises material authority over others has a plan for its risks that meets [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks), in proportion to its class and to the harm at stake, in place before it begins to exercise that authority. For Class L, no forum approves the plan first — it is examined at the first certification pass.
+  - **Every class:** Every Institution that exercises material authority over others must have a plan for its risks in place before it begins to exercise that authority. That plan must meet [§3.4.1 Readiness for the Risks](#341-readiness-for-the-risks), in proportion to its class and to the harm at stake; for Class L, no forum approves it first, and it is examined at the first certification pass.
   - **How a shortfall comes to the forum:** at a certification pass, on a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing), or on evidence from an affected sentient, an auditor, or the Public Risk Office.
   - **Due process:** Before the lead forum finds that a plan is missing or not reasonable, it follows these steps:
     - **Notice:** it gives the Institution written notice with its reasons and the evidence it relies on;
