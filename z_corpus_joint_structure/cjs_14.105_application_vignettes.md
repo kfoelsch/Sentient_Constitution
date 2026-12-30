@@ -326,7 +326,7 @@ Each of the following would be a failure in this scenario:
 
 ### Situation
 
-An adult rents a flat, holds a job that gives them authority over no one, uses a Class B transit network and a Class A water utility, talks to an AI assistant most days, volunteers at a food-distribution table on weekends, and — over the whole year — never files a case, never sits on a panel, and never seeks a trust-sensitive role.
+An adult rents a flat, holds a job that gives them authority over no one, uses a Class B transit network and a Class A water utility, talks to an AI assistant most days, and volunteers at a food-distribution table on weekends. Over the whole year, they never file a case, never sit on a panel, and never seek a trust-sensitive role.
 
 Two things happen *to* them: in spring a fellow tenant accuses them, in writing to the building's dispute intake, of damaging a shared bicycle store; in autumn the water utility has a Tier A contamination incident that affects their street. The question this vignette answers is the one the standing chapters are most often read as failing to answer: **what does this sentient see of the standing pipeline in a year, and what exists about them at the end of it?**
 

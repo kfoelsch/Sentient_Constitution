@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–3018
+# Archived doc_architecture move history: moves 2891–3019
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -279,3 +279,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Three thousand and sixteenth move (Assembly representation defaults, 2026-12-29).** At the custodian's request, Subcore 19-D §7.1.3 sets a default geographic tolerance of 10 percentage points and a default maximum risk of 5% for the initial draw and separately for a full renewal cycle. Adopters may adjust either or both and must publish their reasons. Section 7.3.1 raises the regional and national assembly size guideline from 150 to 200 seats.
 
 **Three thousand and eighteenth move (Add unit tests for ch5-entry-format, ch5-omac-format, ch5-single-definition, and ch5-depends-on audits — audit test batch 4, antigravity, asked in session, 2026-12-29; tooling tests only).** Added self-contained `unittest` suites `tools/test_ch5_entry_format_audit.py`, `tools/test_ch5_omac_format_audit.py`, `tools/test_ch5_single_definition_audit.py`, and `tools/test_ch5_depends_on_audit.py` and registered `ch5-entry-format-audit-test`, `ch5-omac-format-audit-test`, `ch5-single-definition-audit-test`, and `ch5-depends-on-audit-test` in `Makefile` and `tools/architecture/audit_registry.json`, lifting `Unit tests of the audits` from 88 to 92 and `make audit-report` to 212/212 PASS; zero constitutional or signed-off files touched.
+
+**Three thousand and nineteenth move (Apply assembly weights after joint opening, 2026-12-29).** At the custodian's request, Subcore 19-D §§7.1.2, 7.1.5, and 9.3.3 separate the blind generation of codes and numbers from the public calculation of assembly seats. The area and priority assignments are sealed independently before the draw. Population weighting, randomized rounding, and selection occur only after both groups seal their results and the Public Archives Office opens all three records together.
