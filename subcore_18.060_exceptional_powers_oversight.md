@@ -470,7 +470,7 @@ For each act on the list:
 
 <br>
 
-*In plain terms: the panel and the review office track how often each covered body uses its powers, how often it acts before approval, and how long its secrets stay secret, and look for real changes rather than chance ups and downs.*
+*In plain terms: the panel and the review office track how often each covered body uses its powers, how often it acts before approval, and how long its secrets stay secret. They look for real changes rather than chance ups and downs.*
 
 Each covered body applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its exceptional powers at Class B or higher. The oversight panel and the review office see every chart. Each covered body watches at least these processes:
 

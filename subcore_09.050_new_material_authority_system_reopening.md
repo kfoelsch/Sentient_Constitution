@@ -462,7 +462,7 @@ Every Institution exercising material authority must keep a proportionate risk p
 
 <br>
 
-*In plain terms: when an institution is found to have governed badly in a way that matters, each of its systems is reopened for a fresh look as soon as notice is given, unless that system's own review is already under way. That is a fresh look and not an outcome. Each system keeps its status until its own review decides.*
+*In plain terms: when an institution is found to have governed badly in a way that matters, each of its systems is reopened for a fresh look as soon as notice is given. That does not apply where a system's own review is already under way. That is a fresh look and not an outcome. Each system keeps its status until its own review decides.*
 
 <a id="41-what-counts-as-a-governance-violation"></a>
 

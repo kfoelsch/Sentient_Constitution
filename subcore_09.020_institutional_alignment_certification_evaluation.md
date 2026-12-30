@@ -367,7 +367,7 @@ The institution class scales the depth of evidence, the independence of the revi
 
 <br>
 
-*In plain terms: check the things that belong to the institution and not to any one of its systems: whether it keeps to its Institutional Charter, who answers for its authority, what it rewards, and whether the independent checks on it work.*
+*In plain terms: check the things that belong to the institution and not to any one of its systems. Verify whether it keeps to its Institutional Charter, who answers for its authority, what it rewards, and whether the independent checks on it work.*
 
 This section is **Phase II, Evaluate** for an Institution.
 

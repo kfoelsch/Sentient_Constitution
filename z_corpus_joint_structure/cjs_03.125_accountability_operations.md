@@ -1275,7 +1275,7 @@ Material classification-record honesty (correction, precautionary default, and n
 
 *In plain terms: when a material class, type, or status file is wrong or incomplete, fix it honestly — default protectively under uncertainty, and do not quietly dial protections down without evidence and review. This shared discipline applies across owner-layer classification files; the data-types and system-classification homes keep domain-specific anti-evasion lists and field contents.*
 
-Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive — including the [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), the [System Data Types Record](../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner files:
+Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive. That includes the [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), the [System Data Types Record](../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner files:
 
 - **Subcore 4-A** (*Data Types*);
 - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and peers.

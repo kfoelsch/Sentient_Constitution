@@ -506,7 +506,7 @@ When a System Certification Record the Institution cites **fails** (a recertific
 
 #### 4.6 Reopening the Institution's Systems
 
-*In plain terms: when an institution is found to have governed badly in a way that matters, each of its systems is reopened for a fresh look as soon as notice is given, unless that system's own review is already under way. That is a fresh look and not an outcome. Each system keeps its status until its own review decides.*
+*In plain terms: when an institution is found to have governed badly in a way that matters, each of its systems is reopened for a fresh look as soon as notice is given. That does not apply where a system's own review is already under way. That is a fresh look and not an outcome. Each system keeps its status until its own review decides.*
 
 When an Institution has a **governance violation**, review of each System in its portfolio reopens. What counts as one, and how each reopening runs, are set out in full in [Subcore 9-E §4 Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#4-reopening-the-institutions-systems). Its guarantees are:
 

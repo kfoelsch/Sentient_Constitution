@@ -391,7 +391,7 @@ Lifting the lock requires correction, corroboration, and an independent restorat
 
 #### 3.5 Anti-Constitutional Trust Lock
 
-*In plain terms: after a final anti-constitutional misconduct designation, or a verified violation finding that a sentient knowingly tampered with a public draw, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
+*In plain terms: this lock applies after a final anti-constitutional misconduct designation, or a verified violation finding that a sentient knowingly tampered with a public draw. The sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
 
 <a id="351-trigger-and-what-the-lock-closes"></a>
 

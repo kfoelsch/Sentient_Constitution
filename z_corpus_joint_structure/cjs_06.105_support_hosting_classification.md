@@ -68,7 +68,7 @@ Roles that monitor, review how challenge or review routes perform, provide foren
 
 Institutions must publish what each role may do and what it may **not** decide — including who the role reports to, how often it reports, and how it connects to assurance work. Oversight and support roles must not quietly take over merits decisions assigned to a lawfully constituted forum family under **Chapter Fifteen** (*Standards, Routing, and Forum Cases*).
 
-A separate lawful grant of limited decision-making authority remains subject to [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and its independence, substitution, and hosting rules: the role may not verify its own act, hear its own challenge, or acquire a prohibited seat combination. Its [Act Record](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) must identify that authority and the seats used. A support-role title or delegation does not waive those requirements.
+A separate lawful grant of limited decision-making authority remains subject to [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and its independence, substitution, and hosting rules. The role may not verify its own act, hear its own challenge, or acquire a prohibited seat combination. Its [Act Record](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) must identify that authority and the seats used. A support-role title or delegation does not waive those requirements.
 
 Related provisions:
 

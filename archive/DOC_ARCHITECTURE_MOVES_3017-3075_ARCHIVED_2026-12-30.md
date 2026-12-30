@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3074
+# Archived doc_architecture move history: moves 3017–3075
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -135,3 +135,11 @@ The three files were signed off, so their sign-off is removed until the custodia
 **Three thousand and seventy-third move (Record the custodian's renewed sign-off on three office files, custodian, asked in session, 2026-12-29; record only, no text changes).** The custodian renewed sign-off for the Public Information Office, the Public Stewardship Office, and the Public Risk Office, covering each whole file with the assembly briefing duties that move 3071 added. The note and list in `tools/architecture/custodian_signoff.json` are updated.
 
 **Three thousand and seventy-fourth move (Split 12 score-13 unsigned pure-prose very-long-sentence readability candidates — readability top-candidates batch 8, antigravity, asked in session, 2026-12-29; readability only, zero meaning change).** Split 12 score-13 unsigned pure-prose `very-long-sentence` candidates into shorter sentences across `subcore_17.010_taxation.md`, `subcore_18.060_exceptional_powers_oversight.md`, `z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md`, `z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md`, `z_corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md`, `z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md` (2), `z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md` (3), `z_corpus_institutions/ci_12.210_institutional_failure_dissolution.md`, and `z_corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md` (reducing the unsigned pure-prose `very-long-sentence` backlog from 35 to 23, and shrinking `tools/time_reference_baseline.json` from 78 to 77); refreshed AI indexes (`validate_ai_manifests.py --refresh`). Zero constitutional meaning changed and zero custodian-signed-off files touched.
+
+**Three thousand and seventy-fifth move (Move assembly briefings and accountability to Chapter Seventeen, mark briefing sheets as Type O, and split Subcore 19-D §8.1, custodian, asked in session, 2026-12-29; changes meaning).** Three requests by the custodian:
+
+- **Moved:** Subcore 19-D §7.3.4 Briefings and §7.3.5 Accountability are now Chapter Seventeen §5.1 Briefings and §5.2 Accountability of Drawn Members, because they say how an assembly works, not how its members are drawn. Subcore 19-D points to them. The three office files that cite the briefing rule point to its new home.
+- **Type O:** the briefing sheets are now marked as Type O data under Subcore 4-C §5. Restricted information keeps its own type, and the sheet gives a Type O substitute for it.
+- **Split:** Subcore 19-D §8.1 Entering the Pool now has four numbered subsections, with no change of meaning: Competency Gate, Open Entry, Oath before Entry, and Conflict Screen.
+
+Chapter Seventeen was signed off, so its sign-off is removed until the custodian renews it. The three office files keep theirs, because only their pointers changed.

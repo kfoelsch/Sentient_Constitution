@@ -273,7 +273,7 @@ Independent-representative appointment remains the merits forum's duty ([CF-15.4
 
 ### Legacy Failure Mode
 
-Two arguments cancel each other and nothing moves: the operator uses the sentience claim to keep the product running, the public uses the harm finding to demand deletion, and the entity whose status is in question has no one speaking for it. Whichever side wins, an irreversible step is taken before the status question is answered.
+Two arguments cancel each other and nothing moves. The operator uses the sentience claim to keep the product running, the public uses the harm finding to demand deletion, and the entity whose status is in question has no one speaking for it. Whichever side wins, an irreversible step is taken before the status question is answered.
 
 ### Pipeline Pass
 
@@ -326,7 +326,7 @@ Each of the following would be a failure in this scenario:
 
 ### Situation
 
-An adult rents a flat, holds a job that gives them authority over no one, uses a Class B transit network and a Class A water utility, talks to an AI assistant most days, and volunteers at a food-distribution table on weekends. Over the whole year, they never file a case, never sit on a panel, and never seek a trust-sensitive role.
+An adult rents a flat and holds a job that gives them authority over no one. They use a Class B transit network and a Class A water utility, talk to an AI assistant most days, and volunteer at a food-distribution table on weekends. Over the whole year, they never file a case, never sit on a panel, and never seek a trust-sensitive role.
 
 Two things happen *to* them: in spring a fellow tenant accuses them, in writing to the building's dispute intake, of damaging a shared bicycle store; in autumn the water utility has a Tier A contamination incident that affects their street. The question this vignette answers is the one the standing chapters are most often read as failing to answer: **what does this sentient see of the standing pipeline in a year, and what exists about them at the end of it?**
 
@@ -350,7 +350,7 @@ Conventional systems answer the same question badly in the opposite direction. A
 
 The pipeline is not weightless. Its weight simply does not fall here — it falls on those who carry consequential authority or who are verified to have caused harm.
 
-Had this tenant applied for the school-shuttle driving shift they considered in the summer, they would have met a **published competency bar** for that trust-sensitive gated pathway. That bar must say why the gated pathway is trust-sensitive, accept informal experience on equivalent terms, and disclose its result to them and to that gatekeeper only ([Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)).
+Had this tenant applied for the school-shuttle driving shift they considered in the summer, they would have met a **published competency bar** for that trust-sensitive gated pathway. That bar must say why the gated pathway is trust-sensitive and accept informal experience on equivalent terms. It must disclose its result to them and to that gatekeeper only ([Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)).
 
 Had a forum verified the bicycle-store damage, a **standing lock** could have closed a real door for a stated time, with a plain statement of what, how long, and where to contest ([Chapter Thirteen §3.2 Plain Statement of Effect and Burden](../core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden)). Adopters must describe both the limits and the weight of standing to the sentients under it; describing only the limits is a [Truth](../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) defect.
 

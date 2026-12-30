@@ -28,7 +28,7 @@ Public Tax Office is the constitutional owner of **revenue administration**, **f
 
 <br>
 
-*In plain terms: an independent office collects the taxes the assembly enacts, forecasts revenue and debt honestly, and pays the protected commitments first. If public debt climbs past a ceiling, the office at once switches on taxes the assembly chose in advance, on those most able to pay, until the books are back in surplus or the assembly puts its own measures in their place. It never sets a tax itself.*
+*In plain terms: an independent office collects the taxes the assembly enacts, forecasts revenue and debt honestly, and pays the protected commitments first. If public debt climbs past a ceiling, the office at once switches on taxes the assembly chose in advance, on those most able to pay. Those taxes stay on until the books are back in surplus or the assembly puts its own measures in their place. It never sets a tax itself.*
 
 **Purpose:** The Public Tax Office makes sure that public revenue is collected fairly and forecast honestly, that the commitments this Constitution protects are paid first, and that public debt stays low enough to leave room to borrow in a crisis.
 

@@ -552,7 +552,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used together to test whether each change to a Standing Record was authorized by a named office or institution that is independent of the official record's subject, claimant, and challenger.
 
-    **Primary assessment:** Identify who authorized each opening, correction, expiry, or supersession. Check that the authority was named before it acted, that it sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, the claimant, and the challenger, that the facts were verified to the standard the governing process sets, and that it gave reasons.
+    **Primary assessment:** Identify who authorized each opening, correction, expiry, or supersession. Check that the authority was named before it acted and sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, the claimant, and the challenger. Also check that the facts were verified to the standard the governing process sets, and that it gave reasons.
   - **Secondary measure:** co-measures for traceability and correction:
     - [Auditability](transparency_and_audit.md#defo11-auditability) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity);
     - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation).
