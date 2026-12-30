@@ -14,7 +14,7 @@
 
 <br>
 
-Subcore 15-B is the constitutional owner of the **detail of forum cases**: the intake table, who holds each of the four seats for each kind of case and party, the four certification contest paths and who takes each, the full rules for contesting a Standing Record or an Adoption Transition Record, review-body assignment, and the objective assignment of matters among forums, regions, and chambers.
+Subcore 15-B is the constitutional owner of the **detail of forum cases**. It holds the intake table, names who holds each of the four seats for each kind of case and party, and sets out the four certification contest paths and who takes each. It also sets the full rules for contesting a Standing Record or an Adoption Transition Record, review-body assignment, and the objective assignment of matters among forums, regions, and chambers.
 
 ---
 
