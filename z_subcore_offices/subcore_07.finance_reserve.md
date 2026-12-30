@@ -32,7 +32,7 @@ Public Reserve Office is the constitutional owner of the **custody of every Inde
 
 *In plain terms: every Independent Office or Forum keeps a reserve so that a fiscal failure by whoever pays it cannot starve it. One office holds all of them together, invests them as one safe pool, keeps a separate account for each independent office or forum, and pays each independent office or forum its own money when the rules say it may draw. It never decides whether an independent office or forum deserves its money.*
 
-**Purpose:** The Public Reserve Office holds the reserve of every Independent Office or Forum under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding), so that those reserves are kept safe at the lower cost and greater skill that one pooled holder brings, and stay out of reach of whoever pays the Independent Offices and Forums.
+**Purpose:** The Public Reserve Office holds the reserve of every Independent Office or Forum under [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding). Pooling them keeps those reserves safe at lower cost and with greater skill, and keeps them out of reach of whoever pays the Independent Offices and Forums.
 
 **Role:** Where it sits:
 

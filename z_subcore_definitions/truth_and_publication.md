@@ -61,7 +61,7 @@ This file is the constitutional owner of definitions on **truth and publication*
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used alongside any other relevant measures to assess responsibility.
 
-    **Primary assessment:** For each requirement to testify or answer, check who required it and in what proceeding, whether immunity was granted and published in the forum case record before the testimony was given, and whether the testimony, or anything found through it, was later used against the sentient who gave it.
+    **Primary assessment:** For each requirement to testify or answer, check who required it and in what proceeding, and whether immunity was granted and published in the forum case record before the testimony was given. Also check whether the testimony, or anything found through it, was later used against the sentient who gave it.
 <a id="compelled-testimony-c"></a>
 - **What must hold**
   - **Primary failure:** Requiring Compelled Testimony without the immunity **Article XI-D** (*Right of Silence*) requires, or using it, or anything found through it, against the sentient who gave it. Calling required testimony voluntary to avoid these rules is also non-compliant.
