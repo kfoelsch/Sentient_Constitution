@@ -982,7 +982,7 @@ The rules for Standing Records under such a System Charter or Institutional Char
 
 #### 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record
 
-Where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns, as with an institution below the Class L line that has published none, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
+This rule applies where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns — as with an institution below the Class L line that has published none. In that case, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
 
 - **Published seat placement:**
   - **Record-opening authority:** The office named to hold the Verify-or-Authorize seat for the system, institution, or business the Standing Record concerns. That office verifies the factual basis and authorizes the entry ([§7.2 Named Record-Opening Authority](#72-named-record-opening-authority)). It does not enter or hold the Standing Record.

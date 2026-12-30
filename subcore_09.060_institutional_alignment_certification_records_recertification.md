@@ -378,7 +378,7 @@ How the risks of new material authority are handled is stated in full in [Subcor
 
 #### 4.3 Provisional and Full Certification
 
-*In plain terms: institutional status follows the same two-tier ladder as Subcore 8-F — new institutions and those returning from a failed review begin on shorter provisional intervals, and move to full certification only after clean reviews with no open defects or warning signs.*
+*In plain terms: institutional status follows the same two-tier ladder as Subcore 8-F. New institutions and those returning from a failed review begin on shorter provisional intervals, and move to full certification only after clean reviews with no open defects or warning signs.*
 
 The status rules of [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) apply to an Institutional Certification Record, with the substitutions in [§4.1 Monitoring, Recertification, and Status](#41-monitoring-recertification-and-status). This subsection summarizes them and sets out what is specific to an Institution.
 

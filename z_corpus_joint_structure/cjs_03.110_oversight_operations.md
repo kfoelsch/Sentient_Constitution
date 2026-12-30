@@ -760,7 +760,7 @@ Structured claim-testing, reliance, and correction integrity
 - **How to measure and assess**
   - **Primary measure:** provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, data or lawful access limits, reviewer independence and conflicts, replication or adversarial-review status where material, and a searchable record of corrections, retractions, expressions of concern, or superseding claims
 
-    **Primary assessment:** Evaluation must verify provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, data or lawful access limits, reviewer independence and conflicts, replication or adversarial-review status where material, and a searchable record of corrections, retractions, expressions of concern, or superseding claims.
+    **Primary assessment:** Evaluation must verify provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, and data or lawful access limits. It must also verify reviewer independence and conflicts, replication or adversarial-review status where material, and a searchable record of corrections, retractions, expressions of concern, or superseding claims.
 <a id="structured-claim-testing-reliance-and-correction-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** Give durable implementation reliance to material claims that are opaque, unverifiable where verification is feasible, stripped of correction history, protected by prestige or ranking proxies instead of evidence quality, or shielded from good-faith replication, reanalysis, methodological critique, or adversarial review.
@@ -958,7 +958,7 @@ Control-failure declaration chain
 - **How to measure and assess**
   - **Primary measure:** the declaration identifies reporting period, accountable publisher, affected scope, affected class or stewardship level where relevant, operating status, detection and onset dates where known, containment actions, review invocation, remediation owner, target dates, dependency risks, and recurrence against prior commitments
 
-    **Primary assessment:** Evaluation must verify the declaration identifies reporting period, accountable publisher, affected scope, affected class or stewardship level where relevant, operating status, detection and onset dates where known, containment actions, review invocation, remediation owner, target dates, dependency risks, and recurrence against prior commitments.
+    **Primary assessment:** Evaluation must verify that the declaration identifies reporting period, accountable publisher, affected scope, affected class or stewardship level where relevant, operating status, and detection and onset dates where known. It must also verify containment actions, review invocation, remediation owner, target dates, dependency risks, and recurrence against prior commitments.
 <a id="control-failure-declaration-chain-c"></a>
 - **What must hold**
   - **Primary failure:** Use a control declaration as reputational narration, to omit ongoing failure status, to hide delayed detection or concealment, or to publish remediation claims that cannot be compared against prior commitments and supporting records.

@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**: for each, its trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point.
+Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**. For each lock, it states the trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point.
 
 ---
 
@@ -308,7 +308,7 @@ The lock operates strictly within its gated pathway and never triggers on honest
 
 #### 3.4 Perjury Standing Lock
 
-*In plain terms: a sentient who knowingly lied on a material point under oath or attestation can still speak and be heard, but the sentient's own word counts only with independent corroboration, and the sentient cannot hold the seats that decide what is verified.*
+*In plain terms: a sentient who knowingly lied on a material point under oath or attestation can still speak and be heard. However, the sentient's own word counts only with independent corroboration, and the sentient cannot hold the seats that decide what is verified.*
 
 <a id="341-trigger"></a>
 

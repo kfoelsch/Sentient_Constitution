@@ -766,7 +766,7 @@ Findings made during the certification process feed standing on the same terms f
 
 A certification finding that a system is not yet aligned is not a violation by itself. A certification pass is where problems are meant to be found and fixed. Where the operator makes consistent, honest efforts toward alignment and is not negligent, a violation finding is unlikely.
 
-Standing input needs facts that support an adverse classification and attribution to the actor ([§6.5 Violation Standing Record](#65-violation-standing-record)), and a readiness finding that the operator was willing but not able to correct a problem supplies none ([Subcore 8-D §4.5 Effects of Denial and Revocation](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation)). None of this covers negligence, concealment, or false evidence.
+Standing input needs facts that support an adverse classification and attribution to the actor ([§6.5 Violation Standing Record](#65-violation-standing-record)). A readiness finding that the operator was willing but not able to correct a problem supplies none ([Subcore 8-D §4.5 Effects of Denial and Revocation](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation)). None of this covers negligence, concealment, or false evidence.
 
 <a id="63-verified-input-gate"></a>
 

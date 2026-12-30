@@ -84,7 +84,7 @@ Governing power is legitimate only while those it affects can see how it is used
 
 <br>
 
-*In plain terms: every institution must publish a standard governance report on a fixed schedule — not a marketing brochure, but a checklist covering what it oversees, what went wrong, what it is fixing, who had conflicts, and what outside reviewers or supervisors found.*
+*In plain terms: every institution must publish a standard governance report on a fixed schedule, not a marketing brochure. It serves as a checklist covering what the institution oversees, what went wrong, what it is fixing, who had conflicts, and what outside reviewers or supervisors found.*
 
 Each institution publishes a standard governance report on a fixed schedule. At minimum, the report contains:
 

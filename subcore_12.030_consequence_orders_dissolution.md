@@ -14,7 +14,7 @@
 
 <br>
 
-Subcore 12-C is the constitutional owner of **consequence orders against a Chartered Party and the Systems it runs**: when a matter opens, the findings and notice each order needs, the ladder from directed correction to dissolution, emergency containment, and how each order is reviewed.
+Subcore 12-C is the constitutional owner of **consequence orders against a Chartered Party and the Systems it runs**. It sets when a matter opens, the findings and notice each order needs, the ladder from directed correction to dissolution, emergency containment, and how each order is reviewed.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -120,7 +120,7 @@ Before ordering any rung of the ladder, the lead forum records these **pre-order
 <a id="5-notice-response-and-resolution"></a>
 ### 5. Notice, Response, and Resolution
 
-*In plain terms: the Chartered Party is told what is wrong and what a resolution looks like, gets a short window to answer and a longer one to fix it, both set by how critical it is, and a verified resolution ends the matter.*
+*In plain terms: the Chartered Party is told what is wrong and what a resolution looks like. It gets a short window to answer and a longer one to fix the problem, both set by how critical it is, and a verified resolution ends the matter.*
 
 The Chartered Party is told what is wrong, answers, and gets a bounded window to resolve it, on these terms:
 
@@ -151,7 +151,7 @@ The Chartered Party is told what is wrong, answers, and gets a bounded window to
 
 Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)).
 
-The forum moves up a rung when the resolution window lapses without a verified resolution, when it finds on the Forum Case Record that the lighter rung cannot work, or when resistance of the kind in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1 recurs. It moves down or out when a resolution is verified.
+The forum moves up a rung when the resolution window lapses without a verified resolution, or when it finds on the Forum Case Record that the lighter rung cannot work. It also moves up when resistance of the kind in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1 recurs. It moves down or out when a resolution is verified.
 
 It may skip a lower rung on the emergency showing in [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution) item 6, or on a documented finding that the lower rung would plainly fail or cannot be carried out safely. In either case, the reasons must be recorded under [§4 Findings Before Any Order](#4-findings-before-any-order). A Class P Operating Party is already below every line, so rung 3 has nothing to remove from it.
 
