@@ -798,7 +798,10 @@ The sentients who hold a draw are its drawers, and those who watch it are its ob
 
 Each facility has its own pool of drawers and observers:
 
-- **Who is in it:** the drawers and observers for a facility come from its own pool of sentients who live in its region, chosen under [§10.2 Filling the Pools](#102-filling-the-pools), from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
+- **Who is in it:**
+  - **Residents of the region:** the drawers and observers for a facility come from its own pool of sentients who live in its region. Those who asked to serve come first, and other residents fill any places left, under [§10.2 Filling the Pools](#102-filling-the-pools);
+  - **From many institutions:** they come from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
+- **No trans-regional travel:** drawers and observers serve only at the facility of their own region, so none of them has to travel to another region to serve;
 - **Size:** each pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
 - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, is left out.
 
@@ -808,7 +811,7 @@ Each facility has its own pool of drawers and observers:
 
 *In plain terms: helping with a public draw is an honor. Sentients ask to serve for the coming calendar year, and those with the most contribution credit have priority for half of the places. The other half go by lot. Only if too few ask are others called by lot, as for jury duty.*
 
-The [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) fills every pool anew for each calendar year, before that year starts. Wherever these rules choose by lot, the choice is made in the pool draw of [§12.1 The Pool Draw](#121-the-pool-draw). The [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) checks the list of entrants before that draw and the filled pool after it.
+The [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) fills every pool anew for each calendar year, before that year starts. The places go first to those who asked to serve. Only the places they leave open are filled from the region's other residents. Wherever these rules choose by lot, the choice is made in the pool draw of [§12.1 The Pool Draw](#121-the-pool-draw). The [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) checks the list of entrants before that draw and the filled pool after it.
 
 <a id="1021-asking-to-serve"></a>
 
@@ -874,7 +877,7 @@ Each draw has its own crew:
   - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three; and
   - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
 - **Which draws a crew serves:**
-  - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row. Standing by without serving does not count;
+  - **Once each calendar year:** no one serves in more than one crew in a calendar year, whichever of the four draws it is for. No one serves in two crews in a row, even when a new calendar year starts between them. The entry number of anyone who has served is taken out before a later crew is drawn. Standing by without serving does not count;
   - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share facilities and their pools of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
   - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw.
 
@@ -882,11 +885,14 @@ Each draw has its own crew:
 
 #### 10.5 Picking the Next Crew
 
-After its own result, each crew draws a later crew in the same way, with a separate set of codes for each crew:
+After its own result, the crew of each draw held at a sitting draws a later crew in the same way, with a separate set of codes for each crew:
 
-- **From one pool draw to the next:** each pool draw picks the crew for the next year's pool draw at the same facility, from the pool it has just filled;
 - **Ready at each facility:** for every facility that could be chosen, the location draw picks a **standby group** of a published size from that facility's own pool. The first codes drawn form the crew for the randomizer draw. Only the group at the chosen facility serves;
-- **Then from the same place:** the randomizer draw picks the crew for the selection draw from the rest of that group. The selection draw picks the crew for the next sitting's location draw from the pool of the same facility; and
+- **Then from the same place:** the randomizer draw picks the crew for the selection draw from the rest of that group. The selection draw picks the crew for the next sitting's location draw from the pool of the same facility;
+- **For the pool draws:**
+  - **Picked at a monthly draw:** the location draw of the last monthly sitting before the pool draws also picks a crew for each facility's pool draw, from that facility's current pool;
+  - **Requests close first:** requests for the new pool close before that location draw, and anyone who asked for a place in it is left out; and
+  - **Held even with no vacancy:** if no seat is vacant that month, this location draw is still held. It then picks no facility for a sitting, but it also picks the crew for the next location draw; and
 - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must report to its facility or start.
 
 <a id="106-pay-and-protection"></a>
@@ -977,7 +983,7 @@ The Electoral Office holds a vacancy draw every month. It fills the vacant seats
 
 **When each draw is held**
 
-- **Fixed days:** Before each calendar year, the office publishes the day of each monthly draw and the day its pools close. If no seat is vacant, that draw is not held.
+- **Fixed days:** Before each calendar year, the office publishes the day of each monthly draw and the day its pools close. If no seat is vacant, that draw is not held, except for the location draw that picks the pool-draw crews under [§10.5 Picking the Next Crew](#105-picking-the-next-crew).
 - **Which draw fills a seat:** A vacancy logged before the pools close goes into that month's draw. A later one goes into the next month's.
 - **No choosing the time:** No one may delay logging a vacancy, move a published day, or call an extra draw to change who is in a pool.
 
@@ -1003,7 +1009,7 @@ The monthly schedule sets the time for filling these seats, in place of the reso
 
 <br>
 
-*In plain terms: each calendar year, a draw helps to fill the pool of sentients who hold and watch the draws. Then, at each sitting, one draw picks the place, the next picks the sentients who will hold the last draw, and the last fills the seat. Each draw also picks who will hold and watch a later one.*
+*In plain terms: each calendar year, a draw helps to fill the pool of sentients who hold and watch the draws. Then, at each sitting, one draw picks the place, the next picks the sentients who will hold the last draw, and the last fills the seat. No one serves in more than one crew in a calendar year.*
 
 Filling a seat takes four draws. The pool draw is held each calendar year and serves every sitting of the calendar year that follows. The other three are held at each sitting, one after the other. Each uses the method of [§11.2 How Each Draw Works](#112-how-each-draw-works), and each has its own crew, picked by an earlier draw under [§10.5 Picking the Next Crew](#105-picking-the-next-crew).
 
@@ -1016,12 +1022,12 @@ Filling a seat takes four draws. The pool draw is held each calendar year and se
 The **pool draw** fills by lot the places in a facility's pool that [§10.2 Filling the Pools](#102-filling-the-pools) leaves to chance:
 
 - **Holding the draw:**
-  - **When and where:** each facility holds its own before each new calendar year starts. The Electoral Office publishes its day together with the days of the monthly draws under [§11.4 Monthly Vacancy Draws](#114-monthly-vacancy-draws). No location draw is needed, because each facility fills its own pool;
+  - **When and where:** each facility holds its own in the last month of each calendar year, for the pool of the next one. The Electoral Office publishes its day together with the days of the monthly draws under [§11.4 Monthly Vacancy Draws](#114-monthly-vacancy-draws). No location draw is needed, because each facility fills its own pool;
   - **The two sides:** the coding group gives each entrant's number a code, and the picking group draws the codes for the open places; and
-  - **Who is left out:** no one who asked for a place in the new pool serves in the crew. A spare steps in;
+  - **The crew:** a monthly location draw picks it from the facility's current pool, shortly beforehand, under [§10.5 Picking the Next Crew](#105-picking-the-next-crew). No one who asked for a place in the new pool serves in it;
 - **What it decides:**
   - **Equal balances first:** where sentients with equal contribution credit balances compete for the last places given by priority, a first round settles who gets them;
-  - **The places left to lot:** the next round fills them from everyone else who asked or, where too few asked, from those who may be called;
+  - **Requests first, then residents:** the next round fills the places left to lot from everyone else who asked. Only where too few asked, it fills the places still open from the region's other residents, under [§10.2.3 When Too Few Ask](#1023-when-too-few-ask);
   - **Replacements:** it also draws more entrants, in order, to replace anyone who is excused or cannot serve; and
   - **The institution limit:** an entrant who would take an institution past its published limit is passed over, and the office publishes the entry number and the reason; and
 - **Long lists:** where a list is too long for one token per entrant, the two sides draw numbers digit by digit instead. The coding group draws one secret number and adds it to every entry number to make the codes, starting again from the first number once it passes the last. The picking group draws numbers in the same range and skips any repeat.
