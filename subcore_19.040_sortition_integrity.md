@@ -1398,28 +1398,61 @@ For example, the sealed list may say that entry number 417 has label C and has s
   - **The random numbers:** it draws from 100 tokens numbered 00 through 99, writes the number down, puts the token back, and mixes all 100 again before the next. These numbers later settle fractions of a seat and ties between areas.
 - **Joint opening:** the Public Archives Office opens both results and the sealed list together in public, under [§13.3 Keeping the Two Groups Apart](#133-keeping-the-two-groups-apart). Before then, no one may work out how many seats an area gets, match a code to an area, or name a winner.
 
-**Dividing the seats after opening**
+**After the opening: dividing the seats**
 
-The Electoral Office follows [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws) in public. Read the number sequence strictly in order. Steps 1 to 3 apply only when targets are due to be set. Otherwise, use the current targets.
+The Electoral Office does all of the following in public, under [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws). It uses the picking group's random numbers strictly in the order they were drawn.
 
-**Setting the targets**
+An area's fair share of the seats is rarely a whole number. A share of 4.8 seats must become either 4 or 5, and chance decides which.
 
-1. **Population totals:** Let *S* be the number of seats in the assembly and *P* the total resident population of its areas.
-2. **Random offset:** Read the fewest consecutive two-digit numbers needed to cover 0 through *P* − 1. Join the digits, keeping leading zeros. If the result is at least *P*, record the rejection and repeat with the next numbers. Use the first accepted result as the offset for every area.
-3. **Seat targets:** Start at zero. For each area, let *C* be the population through that area in the sealed label order. Round (*S* × *C* + offset) / *P* down to a whole number. The increase over the previous total is that area's seat target.
+**How many seats each area is due**
 
-**Filling the seats**
+These steps set each area's seat target. They are used only when new targets are due. At any other draw, the current targets stay.
 
-4. **Open seats:** Fill one open seat at a time. Among areas that are below their targets and have eligible members left, choose the one whose seats held, including those just filled, are furthest below its exact share. If there is none, give the seat to the area with eligible members that is least above its exact share.
-5. **Equal gaps:** If areas are equally far from their exact shares, give each an equal chance using the next numbers in the sequence, by the published procedure.
+1. **Make one long line:** place the areas end to end, in the order on the sealed list. Each area takes up one place in the line for each of its residents.
+2. **Find the step:** divide the total population by the number of seats. One seat is due for every step along the line.
+3. **Mark the line from a random start:** use the random numbers to pick a place within the first step, and put a mark there. Then put one more mark at every step after it. There are exactly as many marks as seats.
+4. **Count the marks:** each area's seat target is the number of marks that fall within its part of the line.
 
-The single random offset gives every area an average target equal to its exact share. For example, an area whose exact share is 0.8 of a seat has an 80% chance of a target of one seat and a 20% chance of a target of none.
+For example, an assembly has 10 seats, and its three areas have 1,000 residents. The step is 100, so there is one seat for every 100 residents. The random start is 63, so the marks fall at 63, 163, 263, and so on up to 963:
 
-**Selecting the member and checking the draw**
+| Area | Residents | Places in the line | Fair share | Marks | Seat target |
+|---|---|---|---|---|---|
+| A | 480 | 1 to 480 | 4.8 | 63, 163, 263, 363, 463 | 5 |
+| B | 370 | 481 to 850 | 3.7 | 563, 663, 763 | 3 |
+| C | 150 | 851 to 1,000 | 1.5 | 863, 963 | 2 |
 
-- **Member:** In the sealed code order, take the first unselected eligible candidate in the chosen area's highest applicable priority group and stratum. Skip other codes without removing them. Remove only the selected member and repeat for the next seat.
-- **Reserve numbers:** Publish the batch size before the draw. Keep the same picking group isolated from the opening and the calculation until enough numbers are available. If the sequence runs out, the group seals another batch of that size. The Public Archives Office opens it in public. Append it in order and resume at the first missing number without repeating any selection.
-- **Public verification:** Publish the opened assignments by entry number, the full code order and number sequence, and each calculation, rejection, seat target, and selection under [§15.1 What Is Published](#151-what-is-published). Anyone must be able to reproduce the result without access to the names of unselected candidates.
+Every place in the first step is equally likely to be the start. A start of 90 would have given A 4 seats, B 4, and C 2. No area can end up a full seat or more away from its fair share, and over many draws each area averages exactly its fair share.
+
+Two rules keep the count exact:
+
+- **Reading the start:**
+  - **How many digits:** read the random numbers one digit at a time, taking as many digits as the largest number below the step has. For a step of 100, that is two digits;
+  - **All zeros:** the start is then the last place in the first step; and
+  - **Too large:** if the digits make a number as large as the step or larger, skip them, publish that they were skipped, and read the next ones; and
+- **When the step is not a whole number:** give each resident as many places in the line as there are seats. The step is then the total population, which is always a whole number.
+
+**Which area gets each open seat**
+
+The open seats are filled one at a time:
+
+- **The area furthest behind goes first:** compare the seats each area holds now, including those just filled, with its fair share. Among the areas that are below their target and still have eligible members, the one furthest below its fair share gets the seat;
+- **If no such area is left:** the seat goes to the area with eligible members that is least above its fair share; and
+- **Ties:** areas that are equally far behind have an equal chance, settled with the next random numbers by the published procedure.
+
+To continue the example, 7 of the 10 seats are held by members whose terms go on: 3 in A, 3 in B, and 1 in C. Three seats are open. A is 1.8 seats behind and C is 0.5 behind, while B has reached its target. The first seat goes to A, which is then 0.8 behind. The second also goes to A, which reaches its target. The third goes to C.
+
+**Which member gets the seat**
+
+- **First in the random order:** the office goes down the code order from the top. The seat goes to the first candidate from the chosen area who is eligible and not yet selected. Where the area has priority groups or strata, only those in the highest group that applies are considered.
+- **The others stay in place:** candidates who are passed over keep their place in the order for the later seats. Only the one selected is removed.
+
+**If the random numbers run out**
+
+The Electoral Office publishes before the draw how many random numbers make up a batch. The picking group stays apart from the opening and the count until enough numbers have been drawn. If they run out, the group seals another batch of the same size, and the Public Archives Office opens it in public. The count goes on from where it stopped, and no selection is repeated.
+
+**Checking the result**
+
+The office publishes the sealed list by entry number, the full code order, all the random numbers, and each step of the count, under [§15.1 What Is Published](#151-what-is-published). That includes any digits skipped, each seat target, and each selection. Anyone must be able to repeat the count and get the same result without learning the names of candidates who were not selected.
 
 <a id="146-the-first-sitting-after-adoption"></a>
 

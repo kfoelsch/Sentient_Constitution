@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-30T23:29:34+00:00",
+  "generated_at": "2026-12-30T23:32:51+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3116,9 +3116,9 @@
       ]
     },
     "subcore_19.040_sortition_integrity.md": {
-      "total_lines": 1498,
+      "total_lines": 1531,
       "sections": [
-        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":1498,"anchor":"#subcore-19-d-sortition-integrity"},
+        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":1531,"anchor":"#subcore-19-d-sortition-integrity"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":29,"line_end":47,"anchor":null},
         {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":48,"line_end":77,"anchor":null},
         {"header":"3. Anti-Capture Uses","level":3,"line_start":78,"line_end":137,"anchor":"#3-anti-capture-uses"},
@@ -3216,17 +3216,17 @@
         {"header":"13.2 How Each Draw Works","level":4,"line_start":1262,"line_end":1272,"anchor":"#132-how-each-draw-works"},
         {"header":"13.3 Keeping the Two Groups Apart","level":4,"line_start":1273,"line_end":1289,"anchor":"#133-keeping-the-two-groups-apart"},
         {"header":"13.4 Monthly Vacancy Draws","level":4,"line_start":1290,"line_end":1311,"anchor":"#134-monthly-vacancy-draws"},
-        {"header":"14. The Draws at Each Sitting","level":3,"line_start":1312,"line_end":1438,"anchor":"#14-the-draws-at-each-sitting"},
+        {"header":"14. The Draws at Each Sitting","level":3,"line_start":1312,"line_end":1471,"anchor":"#14-the-draws-at-each-sitting"},
         {"header":"14.1 The Location Draw","level":4,"line_start":1330,"line_end":1343,"anchor":"#141-the-location-draw"},
         {"header":"14.2 The Randomizer Crew Draw","level":4,"line_start":1344,"line_end":1349,"anchor":"#142-the-randomizer-crew-draw"},
         {"header":"14.3 The Selection Crew Draw","level":4,"line_start":1350,"line_end":1355,"anchor":"#143-the-selection-crew-draw"},
         {"header":"14.4 The Candidate Draw","level":4,"line_start":1356,"line_end":1365,"anchor":"#144-the-candidate-draw"},
-        {"header":"14.5 Regional and National Assembly Seats","level":4,"line_start":1366,"line_end":1425,"anchor":"#145-regional-and-national-assembly-seats"},
-        {"header":"14.6 The First Sitting after Adoption","level":4,"line_start":1426,"line_end":1438,"anchor":"#146-the-first-sitting-after-adoption"},
-        {"header":"15. After the Draw","level":3,"line_start":1439,"line_end":1498,"anchor":"#15-after-the-draw"},
-        {"header":"15.1 What Is Published","level":4,"line_start":1457,"line_end":1470,"anchor":"#151-what-is-published"},
-        {"header":"15.2 Void Draws","level":4,"line_start":1471,"line_end":1480,"anchor":"#152-void-draws"},
-        {"header":"15.3 Tampering with a Draw","level":4,"line_start":1481,"line_end":1498,"anchor":"#153-tampering-with-a-draw"}
+        {"header":"14.5 Regional and National Assembly Seats","level":4,"line_start":1366,"line_end":1458,"anchor":"#145-regional-and-national-assembly-seats"},
+        {"header":"14.6 The First Sitting after Adoption","level":4,"line_start":1459,"line_end":1471,"anchor":"#146-the-first-sitting-after-adoption"},
+        {"header":"15. After the Draw","level":3,"line_start":1472,"line_end":1531,"anchor":"#15-after-the-draw"},
+        {"header":"15.1 What Is Published","level":4,"line_start":1490,"line_end":1503,"anchor":"#151-what-is-published"},
+        {"header":"15.2 Void Draws","level":4,"line_start":1504,"line_end":1513,"anchor":"#152-void-draws"},
+        {"header":"15.3 Tampering with a Draw","level":4,"line_start":1514,"line_end":1531,"anchor":"#153-tampering-with-a-draw"}
       ]
     },
     "subcore_19.050_role_holders_interpretive_bodies.md": {
