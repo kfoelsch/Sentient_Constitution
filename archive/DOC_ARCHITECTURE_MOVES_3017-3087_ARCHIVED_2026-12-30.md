@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3086
+# Archived doc_architecture move history: moves 3017–3087
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -172,3 +172,7 @@ This move also corrects the number in the heading of the entry for move 3080. Ch
 **Three thousand and eighty-fifth move (Split all 10 remaining score 16–20 unsigned pure-prose very-long-sentence readability candidates — readability top-candidates batch 12, antigravity, asked in session, 2026-12-29; readability only, zero meaning change).** Split all 10 remaining score 16–20 unsigned pure-prose `very-long-sentence` candidates (surfaced by widening `--top-candidates` to 1000) into shorter sentences across `subcore_10.020_standing_assessment.md`, `subcore_11.010_recency_competency_clearance.md`, `subcore_12.030_consequence_orders_dissolution.md`, `z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md`, `z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md`, `z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md`, `z_corpus_joint_structure/cjs_03.125_accountability_operations.md`, `z_corpus_joint_structure/cjs_06.105_support_hosting_classification.md`, `z_corpus_systems/cs_04.345_design_testing_verification_deployment.md`, and `z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md` (clearing 100% of unsigned pure-prose `very-long-sentence` items with score ≥ 14 across the entire binding corpus); refreshed AI indexes (`validate_ai_manifests.py --refresh`). Zero constitutional meaning changed and zero custodian-signed-off files touched.
 
 **Three thousand and eighty-sixth move (Record the custodian's renewed sign-off on Chapter Seven, custodian, asked in session, 2026-12-29; record only, no text changes).** The custodian renewed sign-off for Chapter Seven, covering the whole file with §4.1 Seats and Leadership and §4.2 Moving to the Backup Office. All 35 core files are signed off again.
+
+**Three thousand and eighty-seventh move (Extend the ten-seat default to forums and division panels, custodian, asked in session, 2026-12-29; changes meaning).** The custodian asked for ten seats in forums and in the division panels of the Public Standards Office too, unless there was a reason against it. Chapter Seven §4.1 now covers both, with the same elected head and tie-break.
+
+There are two limits. A caseload that ten members cannot carry is named as a reason to publish a different number. The head's tie-break does not apply in a case, because a case panel follows its family's own rules and the head may not sit on it. Chapter Seven's sign-off is removed until the custodian renews it.

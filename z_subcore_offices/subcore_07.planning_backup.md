@@ -144,7 +144,7 @@ The corps supports public institutions in four ways:
 - **Moving to permanent staff:** where a surge persists under [Subcore 7-A §6.5 Persistent Surge](../subcore_07.010_independent_body_requirements.md#65-persistent-surge), a member lent to that Independent Office or Forum may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
 - **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](../subcore_19.070_public_function_handover.md#8-the-receiving-body).
 
-The corps also has a standing place in public draws. At least one member trained in audit work is always among the auditors of each drawing facility, under [Subcore 19-D §9.5 The On-Site Team](../subcore_19.040_sortition_integrity.md#95-the-on-site-team).
+The corps also has a standing place in public draws. At each drawing facility, at least one trained member is always among the technical staff, and another is among the auditors, under [Subcore 19-D §9.5 The On-Site Team](../subcore_19.040_sortition_integrity.md#95-the-on-site-team).
 
 <a id="42-what-it-never-takes-on"></a>
 #### 4.2 What It Never Takes On

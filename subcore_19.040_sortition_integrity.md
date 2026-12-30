@@ -797,20 +797,21 @@ Recordings let anyone check a draw afterward, so the equipment is secured as clo
 
 #### 9.5 The On-Site Team
 
-*In plain terms: the Electoral Office staffs each facility, and auditors from the Public Audit Office and the Public Backup Office check its work. At least one auditor always holds a youth seat. Each tests the building separately, and none of them may take part in the draw.*
+*In plain terms: the Electoral Office staffs each facility, and auditors sent by the Public Audit Office check its work. Each of the two groups always has a youth seat and a member from the Public Backup Office. Each tests the building separately, and none of them may take part in the draw.*
 
 Every drawing facility has an on-site team that certifies its rooms, tools, and recording equipment. The team comes from more than one office, so that no office certifies its own work alone:
 
 - **Where the team comes from:**
-  - **Technical staff:** the [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) assigns them from its own staff to each facility. They look after the facility, and they test and search it;
+  - **Technical staff:** the [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) assigns them from its own staff to each facility, apart from the seat kept for the Public Backup Office. They look after the facility, and they test and search it;
   - **Auditors:** the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) sends them, apart from the seat kept for the Public Backup Office. They watch each step and repeat some of the tests themselves; and
   - **When an office's own seat is filled:** where the seat is in the Electoral Office, the Public Audit Office assigns the technical staff in its place. Where the Public Audit Office takes part in the draw, or the seat is its own, the auditors come from an independent auditor outside it;
-- **Two signatures:** the technical staff and the auditors sign separately, and neither may sign for the other;
-- **Who the auditors are:** each facility has at least three auditors at a time:
-  - **A youth seat:** at least one, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because what the sentients seated by a draw decide falls longest on the young;
-  - **From the Public Backup Office:** at least one is a trained member of the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), which gives them no direction on what they find. Where a seat in that office is filled, another auditor takes their place; and
-  - **Moved by lot:** auditors, these two included, are moved between facilities by lot, so that none stays long enough to grow close to the local staff; and
-- **Kept apart from the draw:** no one on the team may serve on a side, have a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, or be in a drawing room during a draw.
+- **Who is in each group:** each facility has at least three technical staff and at least three auditors at a time. In each of the two groups:
+  - **A youth seat:** at least one member, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat), because what the sentients seated by a draw decide falls longest on the young; and
+  - **From the Public Backup Office:** at least one other is a trained member of the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), which gives them no direction on what they find. Where a seat in that office is filled, someone else from the group's main office takes their place; and
+- **Keeping the team independent:**
+  - **Two signatures:** the technical staff and the auditors sign separately, and neither may sign for the other;
+  - **Auditors moved by lot:** every auditor, whichever seat they hold, is moved between facilities by lot, so that none stays long enough to grow close to the local staff; and
+  - **Kept apart from the draw:** no one on the team may serve on a side, have a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, or be in a drawing room during a draw.
 
 <a id="96-certificates-before-and-after"></a>
 
