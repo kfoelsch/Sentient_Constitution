@@ -489,7 +489,7 @@ See **Anti-Segmentation Principle**.
     - **Covers:** disclosure that can enable someone to exploit safeguards, including how good-faith security researchers publish their findings.
     - **Rule:**
       - **a real route for researchers:** good-faith security researchers must have a usable route, free of retaliation, to publish low-risk information, including notice that a flaw exists and detail that does not enable an exploit. Publication by researchers is not itself prohibited disclosure; and
-      - **dangerous detail waits:** detail that enables an exploit, or is otherwise high-risk, must wait until the fix is complete, or until the justification for a **Type S** (or equivalent) restriction ends under the Subcore 4-A (*Data Types*) **Type O** summary rules.
+      - **dangerous detail waits:** detail that enables an exploit, or is otherwise high-risk, must wait until the fix is complete. Alternatively, it waits until the justification for a **Type S** (or equivalent) restriction ends under the Subcore 4-A (*Data Types*) **Type O** summary rules.
   - **Out of scope:** this entry does not govern:
     - blanket secrecy with no trade-off against exploitation;
     - ordinary transparency disclosure that does not help anyone get around safeguards; or
@@ -593,7 +593,7 @@ See **Anti-Segmentation Principle**.
 <a id="communication-confidence-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether those who rely on a system learned of an issue as soon as it could be told accurately, and whether what they were told was accurate about what was known and what was uncertain.
+    - **use it here to ask:** whether those who rely on a system learned of an issue as soon as it could be told accurately. Check also whether what they were told was accurate about what was known and what was uncertain.
 
     **Primary assessment:** compare, from the record of the issue:
     - when the issue was found;

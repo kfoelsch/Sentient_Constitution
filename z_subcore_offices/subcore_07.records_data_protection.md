@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Data Protection Office**, which follows Public Market Integrity Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Data Protection Office**, which follows Public Market Integrity Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Data Protection Office*); [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types); [Subcore 4-B Data Governance, Type O Baseline, and Sentient Control](../subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient-control).
 > **Read with:** [Subcore 4-D Restricted and Non-Accessible Data Types (F, H, I, K, N, S)](../subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s), [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*), and [Article IX](../core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*).
@@ -126,7 +126,7 @@ The Public Data Protection Office is an Independent Office and meets [Chapter Se
 
 - **Competency gate:** the competency gate covers privacy engineering, cryptography, information security, data-governance auditing, human-centered consent design, and constitutional data-protection law.
 - **Named parties:** data brokers, digital platforms, advertising networks, hosted-data operators, artificial-intelligence training operators, and any public agency or institution operating large personal-data systems.
-- **Strict data minimization:** the office applies the strictest data-minimization and retention rules to its own complaint and audit files, never copies **Type N** data, and shares no personal data with enforcement or intelligence bodies except under a lawful warrant.
+- **Strict data minimization:** the office applies the strictest data-minimization and retention rules to its own complaint and audit files and never copies **Type N** data. It shares no personal data with enforcement or intelligence bodies except under a lawful warrant.
 - **No outcome quota:** no decision-maker or auditor is paid or ranked by the number of audits opened or referrals filed.
 
 <a id="4-data-type-and-sentient-control-audits"></a>

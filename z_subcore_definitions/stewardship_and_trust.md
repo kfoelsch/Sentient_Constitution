@@ -752,7 +752,7 @@ See **Anti-Segmentation Principle**.
   - whether trust and trustworthiness requirements must be evaluated together.
 
   Outside that cluster's scope, supporting definitions in other clusters may apply without importing this cluster's full joint-invocation discipline.
-- **Scope:** where admission scope is met, the canonical O/M/A/C home for **Trust**, **Trustworthiness**, and **Trust Degradation and Misleading Reliance** — and the joint-invocation home for justified reliance and demonstrable system reliability where coordination, participation, or oversight materially rests on:
+- **Scope:** where admission scope is met, the canonical O/M/A/C home for **Trust**, **Trustworthiness**, and **Trust Degradation and Misleading Reliance**. It is also the joint-invocation home for justified reliance and demonstrable system reliability where coordination, participation, or oversight materially rests on:
   - represented behavior;
   - limits;
   - uncertainty treatment; and

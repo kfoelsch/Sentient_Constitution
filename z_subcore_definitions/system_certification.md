@@ -498,7 +498,7 @@ This file is the constitutional owner of definitions on **system certification**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A [Go-Live](system_certification.md#defc-i18-go-live) limited by a certified scope, a population, and a duration stated in advance on its own [System Certification Record](system_certification.md#defc-s82-system-certification-record), run ahead of full deployment, in which the system actually affects sentients or sentients actually rely on it:
+    - **Covers:** A [Go-Live](system_certification.md#defc-i18-go-live) limited by a certified scope, a population, and a duration stated in advance on its own [System Certification Record](system_certification.md#defc-s82-system-certification-record). Run ahead of full deployment, it is one in which the system actually affects sentients or sentients actually rely on it:
       - A pilot is a go-live in every respect that matters to certification. Its certification covers only the certified scope, population, and duration stated on that System Certification Record, and operation beyond them is a further go-live, as a material expansion, needing its own certification.
       - Whether a release is a pilot is decided by actual operation and effect, not by label: a live release called a "beta," "trial," "preview," "early access," or "limited release" is at least a pilot.
     - **Rule:** Bound Go-Live by the certified scope, population, and duration stated in its own System Certification Record.
@@ -635,7 +635,7 @@ This file is the constitutional owner of definitions on **system certification**
 
     **Primary assessment:** Evaluate whether:
     1. the [System Certification Record](system_certification.md#defc-s82-system-certification-record) states a certification interval scaled to the system's class, and the interval has been kept;
-    2. each recertification repeated the evaluations the System Certification Record requires at class-scaled depth — including regression testing and re-verification of the [System Classification Record](system_certification.md#defc-s83-system-classification-record) and [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) findings — and did not carry earlier findings forward unchanged; and
+    2. each recertification repeated the evaluations the System Certification Record requires at class-scaled depth, without carrying earlier findings forward unchanged. That includes regression testing and re-verification of the [System Classification Record](system_certification.md#defc-s83-system-classification-record) and [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) findings; and
     3. the results and outcome are on the System Certification Record, and an expired or overdue certification is not relied on as proof that sentients are getting Rights-Floor essentials today.
 <a id="recertification-c"></a>
 - **What must hold**
@@ -681,7 +681,7 @@ This file is the constitutional owner of definitions on **system certification**
 <a id="voluntary-discontinuation-constitutional-o"></a>
 - **What it is**
   - **In scope:**
-    - **Covers:** A sentient's freely formed, substantively informed decision to discontinue their own existence or comparable self-directed exit from continued participation, evaluated under [Consent](agency_consent_expression.md#defp-s12-consent), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and distinct from [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure) or involuntary deprivation of life.
+    - **Covers:** A sentient's freely formed, substantively informed decision to discontinue their own existence or comparable self-directed exit from continued participation. It is evaluated under [Consent](agency_consent_expression.md#defp-s12-consent), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and is distinct from [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure) or involuntary deprivation of life.
     - **Rule:** Assess whether the decision is freely formed and substantively informed under the consent and procedural-fairness rules.
     - **Not a defense:** Coercion or manipulation does not establish a voluntary decision.
   - **Out of scope:**

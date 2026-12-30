@@ -291,7 +291,7 @@ For this office:
 
 - **Public trail:** policy calendar, votes, dissents, minutes, transcripts, weekly balance-sheet summaries, collateral schedules, payment-rail access rules, and delayed emergency-liquidity disclosures.
 - **Yearly report:** inflation and stability outcomes against the published target range, forecast accuracy scores in both directions, payment-rail uptime and access denials, emergency facilities opened and closed, and audited financial statements.
-- **Challenge:** any sentient or institution denied access to the public payment rail, subjected to discriminatory collateral or settlement terms, or affected by an unlawful violation of the monetary-financing bar may challenge the act before an Integrity Forum or Technical Forum Domain.
+- **Challenge:** any sentient or institution denied access to the public payment rail or subjected to discriminatory collateral or settlement terms may challenge the act. So may any sentient or institution affected by an unlawful violation of the monetary-financing bar, before an Integrity Forum or Technical Forum Domain.
 
   Policy-rate choices made within the office's published mandate and rules are not overruled on the merits under [Subcore 7-A §7.4.3 Outcome of a Challenge](../subcore_07.010_independent_body_requirements.md#743-outcome-of-a-challenge).
 

@@ -176,7 +176,7 @@ Where sentients have the money but find nothing to buy, the office tells the one
 
 The office supports care relationships on three principles:
 
-- **Caregiver recognition and respite:** family and community caregivers providing intensive care for developing, elderly, or disabled sentients qualify for direct care stipends, scheduled respite care, and emergency backup care so caregivers can rest under [Article III-E](../core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
+- **Caregiver recognition and respite:** family and community caregivers providing intensive care for developing, elderly, or disabled sentients qualify for direct care stipends, scheduled respite care, and emergency backup care. This ensures caregivers can rest under [Article III-E](../core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
 - **Non-separation first:** when a household with developing or dependent sentients faces material strain, the office supplies material, housing-linked, and respite support first. Lack of income or disability is never treated as a basis to separate a family.
 - **Graduated voice:** support plans for developing sentients involve them directly in proportion to their growing capability under [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
 

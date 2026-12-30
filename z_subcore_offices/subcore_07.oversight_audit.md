@@ -306,7 +306,7 @@ The office publishes and refers as follows:
 
 - **Published:** each verified figure, each correction, and each flag is published with its method and how sure the office is.
 - **Before naming:** before it publishes a finding that an institution misstated a figure, it gives the institution the draft and a chance to answer within a published time, and publishes the answer with the finding.
-- **Referral:** where it finds a figure was misstated to start, prolong, or avoid a duty, or to gain funds, promotions, or powers, it refers the matter to a forum with jurisdiction, which decides whether a violation or misconduct took place.
+- **Referral:** where it finds a figure was misstated to start, prolong, or avoid a duty, or to gain funds, promotions, or powers, it refers the matter to a forum with jurisdiction. That forum decides whether a violation or misconduct took place.
 
 <a id="8-working-with-the-other-offices"></a>
 ### 8. Working with the Other Offices

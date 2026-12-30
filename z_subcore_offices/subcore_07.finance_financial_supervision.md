@@ -159,7 +159,7 @@ The office examines every regulated financial institution on a risk-weighted and
 
 The office tests resilience against severe, realistic shocks:
 
-- **Public stress tests:** on a published cycle set in adopted implementation text, the office runs stress tests using severe macroeconomic, interest-rate, climate, and cyber-outage scenarios developed with input from the [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), and publishes the methods and institution-level results.
+- **Public stress tests:** on a published cycle set in adopted implementation text, the office runs stress tests using severe macroeconomic, interest-rate, climate, and cyber-outage scenarios. Those scenarios are developed with input from the [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), and the office publishes the methods and institution-level results.
 - **Independent solvency opinion:** before the [Public Monetary Office](subcore_07.finance_monetary.md#public-monetary-office) extends emergency liquidity under [Public Monetary Office §6.1 Bounded Emergency Liquidity](subcore_07.finance_monetary.md#61-bounded-emergency-liquidity), this office issues an independent written assessment of whether the institution is solvent.
 
 <a id="5-deposit-protection-and-orderly-resolution"></a>
@@ -183,7 +183,7 @@ The office tests resilience against severe, realistic shocks:
 The office administers a pre-funded depositor-protection guarantee for ordinary sentients:
 
 - **Continuous access:** when a depository institution fails, covered deposits up to the published statutory protection floor are transferred or made available without interruption through the public payment rail or a healthy bridge institution.
-- **Industry-funded insurance pool, separate from office operations:** the depositor-protection fund is financed by risk-based statutory assessments collected through the [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) and held separately from this office's operating budget, so supervisory funding never depends on the size of the industry.
+- **Industry-funded insurance pool, separate from office operations:** the depositor-protection fund is financed by risk-based statutory assessments collected through the [Public Tax Office](subcore_07.finance_tax.md#public-tax-office). It is held separately from this office's operating budget, so supervisory funding never depends on the size of the industry.
 
 <a id="52-orderly-resolution-without-bailouts"></a>
 #### 5.2 Orderly Resolution Without Bailouts

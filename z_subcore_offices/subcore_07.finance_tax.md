@@ -65,7 +65,7 @@ Public Tax Office is the constitutional owner of **revenue administration**, **f
   - payments that keep sentients at the survival floor, essential treatment, [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education), the protected funding floors, and the emergency capacity reserves are paid before other spending;
 - *Debt ceiling, standby brake, and audit:*
   - public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
-  - the office warns well before debt reaches the ceiling. The moment debt passes it, taxes the assembly enacted in advance switch on step by step — only on those most able to pay and never below the survival floor — until the assembly replaces them with measures of its own; and
+  - the office warns well before debt reaches the ceiling. The moment debt passes it, taxes the assembly enacted in advance switch on step by step until the assembly replaces them with measures of its own. Those taxes fall only on those most able to pay and never below the survival floor; and
   - the office sets no tax, adopts no budget, and borrows nothing, and its figures are verified by the Public Audit Office.
 
 <a id="2-why-the-public-tax-office-exists"></a>
@@ -350,7 +350,7 @@ The office applies the schedule as written, without discretion:
     - **Without it:** otherwise they take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends, counted from the first notice of them.
 - **More if needed:** at each later certification, if debt is still above the ceiling and the forecast balance is still in deficit, the office switches on the next step.
 - **Replaced by the assembly:** at any time, the assembly may enact measures of its own, by spending, by taxes it enacts under [Subcore 17-A Taxation](../subcore_17.010_taxation.md#subcore-17-a-taxation), or both.
-    - **When steps switch off:** where the office certifies, and the Public Audit Office verifies, that they improve the cyclically adjusted balance by at least as much as switched-on steps, those steps switch off, highest-numbered first, when the measures take effect.
+    - **When steps switch off:** the office certifies, and the Public Audit Office verifies, that the measures improve the cyclically adjusted balance by at least as much as switched-on steps. Those steps then switch off, highest-numbered first, when the measures take effect.
 - **Off:** the steps still on switch off only once both of these are certified:
     - **Debt down:** public debt is back below four fifths of the ceiling, which is twenty percent of trend output under the ceiling of §7.1 (*The Ceiling*); and
     - **Surplus without the steps:** the office's forecast shows a cyclically adjusted surplus continuing over its debt path without any of the standby steps still on, so that the surplus does not depend on them.
@@ -464,7 +464,7 @@ These apply in full:
 For this office:
 
 - *Public trail, reporting, and audit:*
-  - **Public trail:** its forecasting and certification methods, published before it uses them, and each forecast and certified figure, early warning, ceiling notice, step switched on or off, shortfall and the lines reduced, and pause, subject to Subcore 17-A §9 (*To privacy*).
+  - **Public trail:** its forecasting and certification methods, published before it uses them, plus each forecast, certified figure, early warning, and ceiling notice. It also publishes each step switched on or off, each shortfall and the lines reduced, and each pause, subject to Subcore 17-A §9 (*To privacy*).
   - **Yearly report:** revenue collected, the cost of collection and of complying, and the state of the brake.
   - **Audit:** its certified figures are also verified by the Public Audit Office.
 - *Challenge and scaling:*

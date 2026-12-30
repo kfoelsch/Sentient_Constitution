@@ -337,7 +337,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality),
   - [Governance](governance_architecture.md#defa-s43-governance), and
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line).
-- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the System Charter or Institutional Charter it holds or must hold, so that one term covers both, and it adds no duty, no class, and no formation gate.
+- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the System Charter or Institutional Charter it holds or must hold, so that one term covers both. It adds no duty, no class, and no formation gate.
   - Whether a System Charter or Institutional Charter is required, and what it must state, are fixed in [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000), and the class that triggers the duty is fixed under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), not in this entry.
 
 </details>
@@ -539,7 +539,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The published, amendable scope document of an [Institution](systems_institutions_charters.md#defc-s95-institution), including a business or comparable stewarded organizational form that is itself an Institution, that operates, stewards, or materially controls more than one [System](systems_institutions_charters.md#defc-s98-system), or no System that needs a [System Charter](systems_institutions_charters.md#defc-s911-system-charter). An Institutional Charter states:
+    - **Covers:** The published, amendable scope document of an [Institution](systems_institutions_charters.md#defc-s95-institution), including a business or comparable stewarded organizational form that is itself an Institution. It applies to one that operates, stewards, or materially controls more than one [System](systems_institutions_charters.md#defc-s98-system), or no System that needs a [System Charter](systems_institutions_charters.md#defc-s911-system-charter). An Institutional Charter states:
       - the Institution's own purpose, in-scope activities, out-of-scope limits, amendment authority, [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), and Standing-Record custody, as listed for a System Charter;
       - every System Charter in force for the Systems the Institution operates, stewards, or materially controls, included in full or by a [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) that resolves to the current published version;
       - the **portfolio rationale**: why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share; and

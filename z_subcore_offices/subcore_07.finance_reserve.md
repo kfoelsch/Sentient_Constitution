@@ -277,7 +277,7 @@ The office works with other institutions as follows:
 
 - **The Public Tax Office:** [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) pays each scheduled contribution and refill to the office as a protected commitment, and the office tells it at once of any contribution missed or short.
 - **The Public Audit Office:** [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies each funding cycle the office's balances, contributions, returns, releases, and costs, and verifies the surge figures a surge draw relied on.
-- **The Public Backup Office:** [Public Backup Office](subcore_07.planning_backup.md#public-backup-office) may see each Independent Office's or Forum's reserve balance as part of its staffing view, so that it can see where an Independent Office's or Forum's money for surge staff is running low.
+- **The Public Backup Office:** [Public Backup Office](subcore_07.planning_backup.md#public-backup-office) may see each Independent Office's or Forum's reserve balance as part of its staffing view. That lets it see where an Independent Office's or Forum's money for surge staff is running low.
 - **Other adopters' offices:** adopters may share one Public Reserve Office under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums), and offices may hold one another's own reserves under §3 (*Independence and Placement*).
 
 <a id="8-records-audit-and-challenge"></a>
@@ -310,7 +310,7 @@ For this office:
   - each contribution, missed month, and release;
   - the investment policy, what the pool holds, and the pool's returns; and
   - the office's costs.
-- **Challenge:** an Independent Office or Forum whose reserve the office holds, a payer, or any sentient affected by the office's acts, including a refusal or delay to release funds, may challenge them before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window.
+- **Challenge:** an Independent Office or Forum whose reserve the office holds, a payer, or any sentient affected by the office's acts may challenge them. That includes a refusal or delay to release funds, heard before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control

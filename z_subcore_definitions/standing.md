@@ -460,14 +460,14 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:**
-      - A [Gated Pathway](standing.md#defa35-gated-pathway) by which a sentient seeks to shape a decision made by an institution, office-holder, or system that decides, reviews, audits, procures, selects, or supports a decision, other than by open advocacy on that matter's open Forum Case Record.
+      - A [Gated Pathway](standing.md#defa35-gated-pathway) by which a sentient seeks to shape a decision made by an institution, office-holder, or system that decides, reviews, audits, procures, selects, or supports a decision. Open advocacy on that matter's open Forum Case Record is excluded.
       - It has five kinds of route:
         - *Direct access and contact:*
           - **Contact:** influence contact under [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
           - **Access:** private channels, briefings, advisory or liaison seats, insider information, introductions, and brokered meetings.
         - *Benefits, manufactured support, and pressure:*
           - **Benefit exchange:** offering, promising, giving, soliciting, accepting, or routing anything of value tied to a matter, as [Subcore 14-A §5.1 Bribery and Improper Benefit Exchange](../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) describes it.
-            - That covers a quid pro quo and non-financial value such as gifts, hospitality, travel, favors, jobs and prospective roles, contracts, endorsements, information, threat-relief, and favorable treatment, whether given directly, through an intermediary, affiliate, or shell, or deferred until after the decision.
+            - That covers a quid pro quo and non-financial value such as gifts, hospitality, travel, favors, jobs and prospective roles, contracts, endorsements, information, threat-relief, and favorable treatment. It applies whether given directly, through an intermediary, affiliate, or shell, or deferred until after the decision.
           - **Manufactured support:** fabricated voices, front groups, bulk campaigns passed off as support, undisclosed sponsorship of seemingly independent experts or research, and steering a system on the deciding side.
           - **Pressure:** threats and retaliation.
       - Contact and access are those of an [Interested Party](governance_architecture.md#defa-s46-interested-party). Benefit exchange, manufactured support, and pressure reach any sentient who takes part in them, including anyone who receives or routes the benefit.
@@ -1122,7 +1122,7 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - State the incident boundary, material facts, evidence source, implicated criteria, independently proven elements, review status, contest path, and overlap among named patterns.
-    - Count a conduct element toward more than one Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criterion or named pattern only when the Unified Incident Record shows separate actions taken toward differing objectives — not when one undifferentiated course of conduct is given several labels.
+    - Count a conduct element toward more than one Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criterion or named pattern only when the Unified Incident Record shows separate actions taken toward differing objectives. Do not double-count one undifferentiated course of conduct given several labels.
 <a id="unified-record-c"></a>
 <a id="unified-incident-record-c"></a>
 - **What must hold**

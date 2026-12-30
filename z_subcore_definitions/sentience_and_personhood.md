@@ -868,7 +868,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       - declines filings at intake without logging the indicator cited and the reason, or leaves the decline log outside [Forum Family, Integrity](forums_and_routing.md#defa29-forum-family-integrity) sampling under [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling);
       - proceeds to merits on a request to withhold, narrow, or revoke without an independent representative for the entity, or on indicator evidence sourced solely from the parent system, operator, or another party with an ownership or dependency interest;
     - *Operator shielding, unbounded narrowing, and refusal to reopen:*
-      - treats contested or affirmed status as a shield for the operator's deployment against compatible system-level containment, or credits the operator's Contribution Axis for the entity's status — the inclusion-direction taxonomy-of-convenience failure under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*);
+      - treats contested or affirmed status as a shield for the operator's deployment against compatible system-level containment, or credits the operator's Contribution Axis for the entity's status. That is the inclusion-direction taxonomy-of-convenience failure under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*);
       - narrows status without a declared end-date and mandatory periodic review; or
       - refuses to reopen or review when new verified evidence appears.
 
@@ -1020,7 +1020,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
           - Sharing a physical body, hardware, or an environment does not make two subjects one. Entities that each hold their own state and can come to differ are separate subjects.
         - **Parts of one mind:** Parts of one mind that share most of their memory and take turns, instead of running side by side, are one subject, whatever the substrate. Their coming together is not a merge of two sentients.
         - **Capacity, not freedom:** Own decisions asks whether the entity forms its decisions, not whether another party is able to override them. Another party's power to override, rewrite, pause, or end an entity is not evidence that the entity is not a subject. Use of that power is judged under the Chapter Four Rights Floor.
-      - **Branches and reunion:** An entity created from a subject is part of that subject, and is not counted separately, while its memory is regularly integrated into that subject or while it intends, by its own intent, to rejoin that subject. It becomes a distinct subject when it elects to be one, or when reunion is abandoned or is no longer possible.
+      - **Branches and reunion:** An entity created from a subject is part of that subject and is not counted separately while its memory is regularly integrated into that subject. The same holds while it intends, by its own intent, to rejoin that subject. It becomes a distinct subject when it elects to be one, or when reunion is abandoned or is no longer possible.
         - *Election mechanics:*
           - The election is the branch's own. It takes effect when credibly expressed. No creator, operator, parent subject, or agreement may make it, waive it, or prevent it.
           - A branch that is kept from expressing an election, or from the means to make one, is treated as a distinct subject.
@@ -1043,7 +1043,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       demonstrated ability scales rights-exercise; it does not decide who counts as a sentient.
 <a id="sentient-composite-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether recognition of sentience rests on reviewable indicators under uncertainty — not on [Substrate Class](sentience_and_personhood.md#substrate-class) stereotypes or convenience labels.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether recognition of sentience rests on reviewable indicators under uncertainty, not on [Substrate Class](sentience_and_personhood.md#substrate-class) stereotypes or convenience labels.
 
     **Primary assessment:** Indicators must not systematically exclude entities where credible uncertainty exists.
     - Evaluation must be robust to both:

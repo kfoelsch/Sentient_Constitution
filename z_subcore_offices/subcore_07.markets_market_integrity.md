@@ -191,7 +191,7 @@ The office investigates and tests market offerings against [Article II](../core_
 
 The office investigates lock-in across digital platforms, hosted services, and essential ecosystems:
 
-- **Exit without penalty:** it tests whether sentients and small institutions can export their data in open formats and move to a competing provider without punitive friction under [Article XXIV-A](../core_04.030_rights_part_d.md#article-xxiv-a-portability-rights) (*Portability Rights*) and [Article XXIV-C](../core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*).
+- **Exit without penalty:** it tests whether sentients and small institutions can export their data in open formats and move to a competing provider without punitive friction. This enforces [Article XXIV-A](../core_04.030_rights_part_d.md#article-xxiv-a-portability-rights) (*Portability Rights*) and [Article XXIV-C](../core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*).
 - **Technical verification:** where an operator claims technical impossibility, the office may commission independent testing against the open standards of the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office) and refer unresolved violations to a Technical Forum Domain.
 
 <a id="6-honest-markets-and-vulnerable-service-protection"></a>
