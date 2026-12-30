@@ -482,7 +482,7 @@ See **Anti-Segmentation Principle**.
 
 <strong><span style="color: #2563eb;">Implementation:</span></strong> [Integrative Cross-Leg Operations (oDef.22–oDef.23)](../z_corpus_joint_structure/cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 
-*In plain terms: weigh the benefit of disclosure against the risk that it helps someone break safeguards or game the system — give good-faith security researchers (white hats) a real route to publish low-risk findings, and wait to publish exploit-enabling detail until the fix is in place.*
+*In plain terms: weigh the benefit of disclosure against the risk that it helps someone break safeguards or game the system. Give good-faith security researchers (white hats) a real route to publish low-risk findings, and wait to publish exploit-enabling detail until the fix is in place.*
 
 - **What it is**
   - **In scope:**

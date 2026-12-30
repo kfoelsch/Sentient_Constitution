@@ -789,7 +789,7 @@ Chasing short-term results is not acceptable if it can reasonably be expected to
 
 <strong><span style="color: #2563eb;">Implementation:</span></strong> [System Data Types Record Governance](z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 
-*In plain terms: certification also has to look at what kinds of data the system touches and whether it handles them appropriately — including whether types are still right on the current review cycle, and whether the underlying infrastructure is strong enough for that data at that system class. The type rules and the System Data Types Record live in the systems corpus; certification checks that the rules were actually applied and that the System Certification Record is honest.*
+*In plain terms: certification also has to look at what kinds of data the system touches and whether it handles them appropriately. That includes whether types are still right on the current review cycle, and whether the underlying infrastructure is strong enough for that data at that system class. The type rules and the System Data Types Record live in the systems corpus; certification checks that the rules were actually applied and that the System Certification Record is honest.*
 
 System alignment certification must evaluate **data types and handling** as part of every materially impactful System Certification Record. This section states what certification must verify. The type taxonomy and handling mechanics live in [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and its implementation text, together with:
 

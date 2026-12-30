@@ -26,7 +26,7 @@ Core home: 03
 
 This file is the joint-structure implementation home for **Participation leg (CJS-3.120 §7 (*Participation: Quorum and Participatory Legitimacy Terms*)–CJS-3.120 §10 (*Participation: Disclosure Sufficiency and Observability Terms*) / oDef.7–oDef.10)**.
 
-*In plain terms: These clusters carry the **Participation** leg into working terms: who must be in the room for a decision to count, whether what is disclosed can actually be understood, whether important information is buried under trivia, and whether enough is visible to contest an outcome at all.*
+*In plain terms: These clusters carry the **Participation** leg into working terms. They cover who must be in the room for a decision to count, whether what is disclosed can actually be understood, whether important information is buried under trivia, and whether enough is visible to contest an outcome at all.*
 
 ## Purpose, Role, and Scope
 

@@ -247,7 +247,7 @@ Commissioned studies are pre-registered and published in full:
 <a id="53-missing-materials"></a>
 #### 5.3 Missing Materials
 
-Where a claim is relied on for a public decision or high-impact system and underlying materials are withheld without a narrow lawful justification under **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*), the office records that access gap and reflects it in the claim's confidence rating.
+This rule applies when a claim is relied on for a public decision or high-impact system and underlying materials are withheld without a narrow lawful justification under **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*). The office records that access gap and reflects it in the claim's confidence rating.
 
 <a id="6-public-registry-of-replications-null-results-and-corrections"></a>
 ### 6. Public Registry of Replications, Null Results, and Corrections
