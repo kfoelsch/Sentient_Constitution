@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3082
+# Archived doc_architecture move history: moves 3017–3083
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -164,3 +164,5 @@ Other rules already cover the rest. Chapter Seventeen §3 bars an assembly from 
 This move also corrects the number in the heading of the entry for move 3080. Chapter Seven stays unsigned until the custodian renews it.
 
 **Three thousand and eighty-second move (Reorder Subcore 19-D §9.3 and clarify the secret drawing place, custodian, asked in session, 2026-12-29; no change of meaning).** At the custodian's request, §9.3 The Three Draws now ends with the edge case of the first sitting, renamed "The first sitting after adoption". The Facilities rule moves from §9.3.1 The Location Draw to the start of §9.3, because every draw uses a facility. In §9.3.1, "Announced late" is now "Kept secret until the crew travels" and gives its reason: no one should have time to tamper with the place or to pressure the crew there.
+
+**Three thousand and eighty-third move (Give each drawing facility its own standby group, and pay everyone who reports, custodian, asked in session, 2026-12-29; changes meaning).** The custodian asked that no drawing crew have to travel and that each regional location have crews ready. In Subcore 19-D §9.3, each facility now has its own pool of drawers and observers from its region. The location draw picks a standby group at every facility that could be chosen, and only the group at the chosen one serves. The randomizer draw picks the selection crew from that group, so its members are already there. The place stays secret until every group has reported. The first sitting after adoption also picks its facility by lot. As with jury duty, §9.7 now pays every drawer and observer who reports a daily rate, chosen or not, and twice that rate to those who serve. The Public Tax Office pays them, at the rate the Public Compensation Office publishes.
