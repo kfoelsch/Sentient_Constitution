@@ -9,7 +9,7 @@
 
 <br>
 
-This file is the constitutional owner of definitions on **systems, institutions, and charters** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions); it has the same binding force as that chapter and is read together with the core and the rest of the subcore.
+This file is the constitutional owner of definitions on **systems, institutions, and charters** under [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions). It has the same binding force as that chapter and is read together with the core and the rest of the subcore.
 
 ### Contents
 

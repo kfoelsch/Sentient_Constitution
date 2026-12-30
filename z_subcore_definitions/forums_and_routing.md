@@ -129,7 +129,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Check that each sealed item is intact against its hash, that lawful access works, that each item has its marker in the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library), and that the custodian is independent of the forum family that made the entries.
+    **Primary assessment:** Check that each sealed item is intact against its hash and that lawful access works. Also verify that each item has its marker in the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library), and that the custodian is independent of the forum family that made the entries.
 <a id="constitutional-archive-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to use the Archive to hide that a decision exists, to seal more than the lawful restriction reaches, or to let sealing end the later review or reconstruction path.

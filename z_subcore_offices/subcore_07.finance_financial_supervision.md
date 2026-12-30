@@ -32,7 +32,7 @@ Public Financial Supervision Office is the constitutional owner of **prudential 
 
 *In plain terms: when banks and insurers take hidden risks with other sentients' savings, a collapse hurts everyone who played by the rules. One independent office examines financial institutions, stress-tests their books, protects ordinary depositors, and winds down failing institutions cleanly without taxpayer bailouts.*
 
-**Purpose:** The Public Financial Supervision Office supervises banks, credit unions, insurers, clearing houses, payment intermediaries, and systemic financial institutions so that they stay solvent, honest about risk, and resolvable without harming ordinary depositors or shifting private losses onto the public.
+**Purpose:** The Public Financial Supervision Office supervises banks, credit unions, insurers, clearing houses, payment intermediaries, and systemic financial institutions. Its work keeps them solvent, honest about risk, and resolvable without harming ordinary depositors or shifting private losses onto the public.
 
 **Role:** Where it sits:
 

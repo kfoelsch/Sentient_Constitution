@@ -238,7 +238,7 @@ The two rungs differ in how much of the Chartered Party the forum places under i
 <a id="9-dissolution"></a>
 ### 9. Dissolution
 
-*In plain terms: dissolution is for a Chartered Party that has had its chances, where nothing short of winding it down protects others, and where the wind-down can be done without leaving those who relied on it with nothing. The dissolved Chartered Party may not come back under any name or form while the lock on it stands, and permanently only where a permanent-lock ground is established, though the sentients in it stay free to start something different.*
+*In plain terms: dissolution is for a Chartered Party that has had its chances, where nothing short of winding it down protects others, and where the wind-down can be done without leaving those who relied on it with nothing. The dissolved Chartered Party may not come back under any name or form while the lock on it stands, and permanently only where a permanent-lock ground is established. The sentients in it stay free to start something different.*
 
 Dissolution follows the four subsections below.
 
@@ -322,7 +322,7 @@ These rules apply on the trigger in [§3 Opening a Consequence Matter](#3-openin
 
 *In plain terms: if serious harm that cannot be undone is about to happen, the forum can act at once, but only with something lighter than dissolution and only for a short, reviewed time.*
 
-Where imminent irreversible harm to others is shown on the Forum Case Record, the forum may order a time-boxed measure lighter than dissolution: a freeze on named functions, escrow, a pause on the harmful activity, or an interim steward. The measure carries a default expiry and independent review that begins inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)). It continues only on the burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden). Emergency containment is not dissolution, never reaches survival-critical access, and is not a finding.
+Where imminent irreversible harm to others is shown on the Forum Case Record, the forum may order a time-boxed measure lighter than dissolution. Options include a freeze on named functions, escrow, a pause on the harmful activity, or an interim steward. The measure carries a default expiry and independent review that begins inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)). It continues only on the burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden). Emergency containment is not dissolution, never reaches survival-critical access, and is not a finding.
 
 <a id="11-systems-under-consequence-orders"></a>
 ### 11. Systems under Consequence Orders

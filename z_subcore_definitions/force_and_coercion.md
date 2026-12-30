@@ -351,7 +351,7 @@ See **Anti-Segmentation Principle**.
     - [Voluntary Discontinuation](system_certification.md#defc-i43-voluntary-discontinuation) (the sentient's own freely-formed decision under [Article VII-D](../core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) (*Voluntary Discontinuation of One's Own Existence*)); and
     - overt [Use of Force](force_and_coercion.md#defa45-use-of-force) and [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm), along with [Autonomous Lethal System](force_and_coercion.md#defa42-autonomous-lethal-system) or [Autonomous Coercion Tool](force_and_coercion.md#defa41-autonomous-coercion-tool) operation.
 
-      These are governed by **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) under their own owner-floor discipline even where effects are irreversible, without read-across authorizing a deprivation measure.
+      These are governed by **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) under their own owner-floor discipline. That holds even where effects are irreversible, without read-across authorizing a deprivation measure.
 <a id="irreversible-deprivation-measure-measurements"></a>
 <a id="irreversible-deprivation-measure-constitutional-a"></a>
 - **How to measure and assess**

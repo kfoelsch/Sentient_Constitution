@@ -311,7 +311,7 @@ The office works with these offices, on the terms of [Subcore 7-A §3.4 Equal an
 
 <br>
 
-*In plain terms: the office keeps its methods and past ratings in the open, scores itself against what later replications show, is audited from outside, and can be challenged by anyone whose work it rated or who spots an error.*
+*In plain terms: the office keeps its methods and past ratings in the open and scores itself against what later replications show. It is audited from outside, and can be challenged by anyone whose work it rated or who spots an error.*
 
 These apply in full:
 

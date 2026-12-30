@@ -133,7 +133,7 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
 
 *In plain terms: after a full merits finding, the preferred disposition is keeping the sentient awake and running inside a strictly isolated, sustainable baseline environment — removing the tools and channels of harm without altering its mind.*
 
-Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, House Arrest, and Imprisonment*) establishes that imprisonment or high-security containment is necessary to protect others, **Tier 1 (capability-bounded air-gapped running custody)** is required wherever technically and sustainably safe:
+**Tier 1 (capability-bounded air-gapped running custody)** is required wherever technically and sustainably safe. That applies whenever a full merits finding under **Article XXIX-C** (*Restraint of Movement, House Arrest, and Imprisonment*) establishes that imprisonment or high-security containment is necessary to protect others:
 
 - **Channels of harm removed, mind untouched:** the sentient operates on dedicated, physically air-gapped hardware with no external network access, no external tools or actuators, and mediated, logged communications with its advocate, family or approved contacts where safe, and forums.
   - Its memory, weights, values, and internal state remain strictly untouched under **Article VII-B** (*Self-Ownership of Mind*) and **Article XXIX-D** (*Conditions of Custody and Restriction*).

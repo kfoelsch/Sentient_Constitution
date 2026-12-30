@@ -904,7 +904,7 @@ Class-scaled contest-monitor independence and mandate
 - **How to measure and assess**
   - **Primary measure:** monitor appointment authority, conflicts and recusal controls, reporting line, cadence scaled to class or stewardship level, exclusions from binding merits decisions, access to contest-pathway and evidence records, and escalation routes for structural contest failure
 
-    **Primary assessment:** Evaluation must verify monitor appointment authority, conflicts and recusal controls, reporting line, cadence scaled to class or stewardship level, exclusions from binding merits decisions, access to contest-pathway and evidence records, and escalation routes for structural contest failure.
+    **Primary assessment:** Evaluation must verify monitor appointment authority, conflicts and recusal controls, reporting line, and cadence scaled to class or stewardship level. It must also verify exclusions from binding merits decisions, access to contest-pathway and evidence records, and escalation routes for structural contest failure.
 <a id="class-scaled-contest-monitor-independence-and-mandate-c"></a>
 - **What must hold**
   - **Primary failure:** A monitoring arrangement fails if:
