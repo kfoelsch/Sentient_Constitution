@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **359** registry terms carry a source gloss.
+Coverage: **0** of **362** registry terms carry a source gloss.
 
 ## Start here
 
@@ -89,6 +89,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Compelled Testimony | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defa-i1-compelled-testimony) |
 | Competency Bar | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa32-competency-bar) |
 | Competency Clearance | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa33-competency-clearance) |
+| Competency Gate | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s310-competency-gate) |
 | Consent | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent) |
 | Consent, Sexual | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual) |
 | Consolidation Ceiling | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling) |
@@ -293,6 +294,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Proxy Divergence | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) |
 | Psychological Harm | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/harm_and_proportionality.md#defa17-psychological-harm) |
 | Public and Shared Spaces | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) |
+| Public Draw | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s311-public-draw) |
 | Public Figure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s49-public-figure) |
 | Public Oversight Baseline Disclosure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) |
 | Publication Truthfulness and Recklessness Floor | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) |
@@ -335,6 +337,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Shared-System Capacity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s25-shared-system-capacity) |
 | Short-Horizon Governance Failure | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/stewardship_and_trust.md#defc35-short-horizon-governance-failure) |
 | Single Catastrophic Incident | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/standing.md#defa39-single-catastrophic-incident) |
+| Sortition | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/governance_architecture.md#defa-s312-sortition) |
 | Stakeholder | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp-s61-stakeholder) |
 | Stakeholder Emergency and Contingency | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) |
 | Stakeholder Representation and Weight Limits (Binding Stakeholder Choice) | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) |

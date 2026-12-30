@@ -51,6 +51,10 @@ This file is the constitutional owner of definitions on **governance architectur
   - *Record and contest seats:*
     - [Record Seat](governance_architecture.md#defa-s37-record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
     - [Contest Seat](governance_architecture.md#defa-s31-contest-seat) — the role that receives and reviews a challenge, orders correction or limits where authorized, and routes issues outside its authority.
+  - *Filling seats:*
+    - [Competency Gate](governance_architecture.md#defa-s310-competency-gate) — the published test of readiness that a sentient passes before they enter the pool for a seat or take up a role.
+    - [Public Draw](governance_architecture.md#defa-s311-public-draw) — a draw by lot that fills a public seat, with every draw that leads to it.
+    - [Sortition](governance_architecture.md#defa-s312-sortition) — choosing sentients by lot from a pool of those eligible.
 
 *Measurements (family routing):* Measured under the Accountability measurement family. Find the concrete measures on [Material Control Line](governance_architecture.md#defa-s48-material-control-line), [Interested Party](governance_architecture.md#defa-s46-interested-party), the four seat definitions, [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure), and [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) below.
 
@@ -67,7 +71,7 @@ This file is the constitutional owner of definitions on **governance architectur
 
 ### Def.A-S3 Governance Seats, Records, and Binding Acts
 
-The [shared governance rule](#governance-architecture-decentralization-and-concentration) sets the group’s scope and joint invocation conditions for all three parts of this group.
+The [shared governance rule](#governance-architecture-decentralization-and-concentration) sets the group’s scope and joint invocation conditions for all four parts of this group.
 
 - **Four-seat architecture:**
   - [Contest Seat](#defa-s31-contest-seat)
@@ -81,6 +85,62 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - **Record custody and opening:**
   - [Record Custodian](#defa-s36-record-custodian)
   - [Record-Opening Authority](#defa-s38-record-opening-authority)
+- **Filling seats:**
+  - [Competency Gate](#defa-s310-competency-gate)
+  - [Public Draw](#defa-s311-public-draw)
+  - [Sortition](#defa-s312-sortition)
+
+---
+
+
+<a id="competency-gate"></a>
+
+#### Def.A-S3.10 Competency Gate
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - [Subcore 19-D §8.1.1 Competency Gate](../subcore_19.040_sortition_integrity.md#811-competency-gate) (S19-D §8.1.1);
+  - [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) (S19-E §3).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Competency Bar](standing.md#defa32-competency-bar),
+  - [Competency Clearance](standing.md#defa33-competency-clearance),
+  - [Graduated Capability](development_family_care.md#defp33-graduated-capability), and
+  - [Sortition](governance_architecture.md#defa-s312-sortition).
+
+</details>
+
+<br>
+
+*In plain terms: a competency gate is the published test of readiness that a sentient passes before they can hold a seat or role. It asks only whether they can do the work, never who they know or who supports them.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the published step at which a sentient shows that they meet the [Competency Bar](standing.md#defa32-competency-bar) for a seat or role, before they enter the pool for it or take it up. The bar is the standard. The competency gate is where the standard is applied to one sentient.
+    - **Rule:**
+      - **Published first:** its fields and standards are public before anyone is tested.
+      - **Readiness only:** it tests what the seat or role needs, and nothing else.
+      - **Open to all:** anyone may try to pass it, no sponsor is needed, and a refusal gives its reason and can be challenged.
+      - **Scaled for the developing:** a developing sentient meets it as [Graduated Capability](development_family_care.md#defp33-graduated-capability) scales it.
+    - **Not a defense:** calling a test a competency gate does not justify screening by prestige, sponsorship, wealth, or opinion.
+  - **Out of scope:** this entry does not govern:
+    - how high the bar is, which [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) governs;
+    - which fields a public office tests, which the file that creates the office sets; or
+    - the oath, the conflict screen, and the check for a standing lock, which are separate steps.
+<a id="competency-gate-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether those who hold seats and roles were admitted on readiness alone.
+
+    **Primary assessment:** Compare the published fields and standards with the reasons given for admitting or refusing each candidate. Look for:
+    - a requirement that the work does not need;
+    - a requirement added or changed after candidates were known; and
+    - a refusal with no reason, or with no way to challenge it.
+<a id="competency-gate-c"></a>
+- **What must hold**
+  - **Primary failure:** a competency gate keeps out sentients who are ready for the work, or lets in one who is not.
+  - **Secondary failure:** whoever runs the competency gate uses it to choose who may hold the seat or role.
 
 ---
 
@@ -395,6 +455,55 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 ---
 
 
+<a id="public-draw"></a>
+
+#### Def.A-S3.11 Public Draw
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](../core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) (19.000 §3.1.2).
+- Downstream:
+  - [Electoral Office §8 Public Draws](../z_subcore_offices/subcore_07.services_electoral.md#8-public-draws);
+  - [Subcore 14-A §5.3 Tampering with a Public Draw](../subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw) (S14-A §5.3);
+  - [Subcore 19-D §11 Public Draws](../subcore_19.040_sortition_integrity.md#11-public-draws) (S19-D §11).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](../subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock) (S12-A §3.5), and
+  - [Sortition](governance_architecture.md#defa-s312-sortition).
+
+</details>
+
+<br>
+
+*In plain terms: a public draw is the official lottery that fills a public seat. It includes the smaller draws that lead up to it, because rigging any of them could decide who gets the seat.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** a draw by lot that fills a public seat, such as a seat in a regional or national assembly or a decision seat in an Independent Office or Forum. It includes every draw that leads to it: the pool draw, the location draw, the randomizer draw, and the selection draw.
+    - **Rule:**
+      - **One method:** every public draw follows [Subcore 19-D §11 Public Draws](../subcore_19.040_sortition_integrity.md#11-public-draws), and no other text may set a different one.
+      - **Not run by its own beneficiary:** no institution runs the draw for its own seat.
+    - **Not a defense:** a draw that filled the seat with a qualified sentient is still tampered with if anyone steered it, or tried to.
+  - **Out of scope:** this entry does not govern a draw that leads to no public seat, such as one that picks a sample for audit or assigns one matter. The text that calls for it sets its rules.
+  - **Depends on:**
+    - [Sortition](governance_architecture.md#defa-s312-sortition)
+<a id="public-draw-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether anyone can confirm that a public seat was filled by an untampered draw.
+
+    **Primary assessment:** Check the published codes, recordings, and facility certificates against each other:
+    - whether the two groups' sealed results match the published result;
+    - whether every safeguard was certified before and after the draw; and
+    - whether a draw that failed a safeguard was declared void and held again.
+<a id="public-draw-c"></a>
+- **What must hold**
+  - **Primary failure:** a public seat is filled by a draw that someone steered, or that no one can check.
+  - **Secondary failure:** a void draw is treated as valid, or a public seat that must be filled by lot is filled another way.
+
+---
+
+
 <a id="record-custodian"></a>
 
 #### Def.A-S3.6 Record Custodian
@@ -569,6 +678,57 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - the official record omits the authority, its reason, or the version of the System Charter or Institutional Charter in force
     - a conflicted authority does not decline and route
     - the Chartered Party chooses, appoints, or funds a backup authority through a channel it controls
+
+---
+
+
+<a id="sortition"></a>
+
+#### Def.A-S3.12 Sortition
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](../core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) (19.000 §3.1.2).
+- Downstream:
+  - [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition) (7.000 §4);
+  - [Subcore 19-D Sortition Integrity](../subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Competency Gate](governance_architecture.md#defa-s310-competency-gate),
+  - [Public Draw](governance_architecture.md#defa-s311-public-draw), and
+  - [System Capture](capture_and_resistance.md#defc-s102-system-capture).
+
+</details>
+
+<br>
+
+*In plain terms: sortition means choosing sentients by lottery instead of by election or appointment. Chance decides, so no one can pick a friend or buy a seat.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** choosing by lot which sentients, from a pool of those eligible, fill a seat or serve on a panel.
+    - **Rule:**
+      - **Chance decides:** once the pool is closed, no one's choice affects who is drawn.
+      - **Rules set first:** who is eligible, and how any places are divided among areas or groups, is published before the draw.
+      - **Open to checking:** anyone can confirm afterward that the draw followed its published rules.
+    - **Not a defense:** drawing by lot does not make a selection fair where someone handpicked the pool, or controls what those drawn may see or decide.
+  - **Out of scope:** this entry does not govern:
+    - election, or appointment by an official;
+    - picking a sample of records or cases by chance for an audit or inspection; or
+    - the detailed rules of sortition, which [Subcore 19-D Sortition Integrity](../subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds.
+<a id="sortition-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether chance, and not influence, decided who was chosen.
+
+    **Primary assessment:** Check whether:
+    - the pool held everyone who was eligible and asked to enter;
+    - the published rules were fixed before the draw and followed in it; and
+    - the results, over many draws, fit what chance would give.
+<a id="sortition-c"></a>
+- **What must hold**
+  - **Primary failure:** someone can choose, predict, or steer who is drawn.
+  - **Secondary failure:** a lottery is used as legitimacy theater, while an interested party controls the pool or what those drawn may do.
 
 ---
 

@@ -701,7 +701,7 @@ See **Anti-Segmentation Principle**.
     - **Rule:**
       - **Minority:** youth seats are a minority of an organized body's seats, and no other seat on the organized body is closed to anyone by age, life stage, or developing status.
       - **Full term:** a holder who leaves the window during the term serves the term out.
-      - **Competency:** the holder meets the organized body's competency gate as scaled under [Graduated Capability](development_family_care.md#defp33-graduated-capability), with support from the organized body. The specialist fields of the competency gate are covered by the members together, and the holder of the youth seat need not cover one alone.
+      - **Competency:** the holder meets the organized body's [competency gate](governance_architecture.md#defa-s310-competency-gate) as scaled under [Graduated Capability](development_family_care.md#defp33-graduated-capability), with support from the organized body. The specialist fields of the competency gate are covered by the members together, and the holder of the youth seat need not cover one alone.
       - **Equal voice:** the holder's vote and voice count the same as any other member's.
     - **Not a defense:** a youth seat does not justify keeping young or developing sentients out of any other seat, and filling it does not show that an organized body has heard them.
   - **Out of scope:**

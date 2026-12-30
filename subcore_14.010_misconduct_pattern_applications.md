@@ -960,7 +960,7 @@ Evaluators assess these patterns as follows:
 
 *In plain terms: public draws decide who sits in forums, oversight bodies, and assemblies. Whoever rigs one can pick the judges, the auditors, or the lawmakers, so tampering with a draw is treated as an attack on this Constitution, even when it is caught in time.*
 
-**Tampering with a public draw** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Tampering with a public draw** ([Public Draw](z_subcore_definitions/governance_architecture.md#defa-s311-public-draw)) is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 <a id="531-covered-conduct"></a>
 

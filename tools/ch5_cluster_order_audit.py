@@ -59,14 +59,17 @@ EXPECTED_TOPIC_GROUPS = {'### Def.A-S1 Accountability, Contestability, and Redre
                                                                                                  'Def.A-S6.5 '
                                                                                                  'Settlement '
                                                                                                  'Source'],
- '### Def.A-S3 Governance Seats, Records, and Binding Acts': ['Def.A-S3.1 Contest Seat',
+ '### Def.A-S3 Governance Seats, Records, and Binding Acts': ['Def.A-S3.10 Competency Gate',
+                                                              'Def.A-S3.1 Contest Seat',
                                                               'Def.A-S3.2 Initiating Seat',
                                                               'Def.A-S3.3 Materially Binding Act',
                                                               'Def.A-S3.4 Materially Binding Act Record',
                                                               'Def.A-S3.5 Primary Role',
+                                                              'Def.A-S3.11 Public Draw',
                                                               'Def.A-S3.6 Record Custodian',
                                                               'Def.A-S3.7 Record Seat',
                                                               'Def.A-S3.8 Record-Opening Authority',
+                                                              'Def.A-S3.12 Sortition',
                                                               'Def.A-S3.9 Verify-or-Authorize Seat'],
  '### Def.A-S4 Governance, Covered Bodies, and Influence': ['Def.A-S4.1 Covered Body',
                                                             'Def.A-S4.2 Decentralization',

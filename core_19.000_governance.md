@@ -141,7 +141,7 @@ Every polity adopter elects local assemblies and seats each higher tier at the n
 
 <strong><span style="color: #2563eb;">Implementation:</span></strong> [Conflict Integrity, Anti-Capture, and Anti-Corruption](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption).
 
-Sortition is governed by these rules:
+[Sortition](z_subcore_definitions/governance_architecture.md#defa-s312-sortition) is governed by these rules:
 
 - **Anti-capture function:** Sortition may be used as an anti-corruption and anti-capture mechanism for specified institutions and panels where random selection materially reduces predictable capture. The institutions it may serve and the capture routes it guards against are listed in [Subcore 19-D §3 Anti-Capture Uses](subcore_19.040_sortition_integrity.md#3-anti-capture-uses).
 - **Public participation and oversight:** [Subcore 19-D §4 Public Decisions and Constitutional Participation](subcore_19.040_sortition_integrity.md#4-public-decisions-and-constitutional-participation) provides for advisory panels, special inspections, and investigations. Special oversight panels need express authority to issue binding decisions, which an independent forum may overturn.
