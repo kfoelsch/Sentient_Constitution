@@ -719,7 +719,7 @@ Each facility also has its own pool of drawers and observers from its region, un
 
 #### 9.2 The Drawing Rooms
 
-*In plain terms: no signal can get in or out of the rooms, they are searched for hidden devices, and phones and other devices are handed in at the door.*
+*In plain terms: no signal can get in or out of the rooms, they are searched for hidden devices, and phones and other devices are handed in at the door. Clear, raised rooms are recommended, so that everyone can see nothing is hidden.*
 
 Each side draws in its own room, which shares no wall, window, or air duct with the other, and these rules hold in all four draws:
 
@@ -728,13 +728,20 @@ Each side draws in its own room, which shares no wall, window, or air duct with 
 - **No electronic devices:** everyone who enters, observers included, hands in every electronic device at the door and gets it back once both results are sealed. Only the draw's own recording equipment stays in the room; and
 - **Bodies and needed devices:** a medical or assistive device stays with the sentient who needs it, and a sentient who runs on electronic hardware may serve. In both cases, any link to the outside is switched off or blocked, and its absence is verified, without inspecting anyone's thoughts or private data.
 
+**Recommended, not required:** each room is built of transparent material and raised above the floor or land beneath it, so that everyone can see under it, around it, and through its roof. A hidden cable, device, or sentient then has nowhere to go unseen. A room built this way still meets every rule above:
+
+- **Shielding:** it is a Faraday cage all the same, for example by a fine metal mesh or a clear metal coating;
+- **A safe inside:** the room may hold a safe that no one can see into, where the tokens and the recorders are kept between draws. The on-site team searches and certifies it with the room; and
+- **Codes stay secret:** until both results are sealed, no one outside can read a code, and no one inside can be sent a signal from outside.
+
 <a id="93-drawing-tools"></a>
 
 #### 9.3 Drawing Tools
 
 These rules protect the tools used in all four draws:
 
-- **Tamper-resistant tools:** the tokens, containers, and every other tool used to draw are built so that tampering is hard to do and leaves a visible mark. The on-site team of [§9.5 The On-Site Team](#95-the-on-site-team) certifies them before and after the draw. It confirms that the tokens match in size, weight, and feel, and that no container or tool favors any of them; and
+- **Tamper-resistant tools:** the tokens, containers, and every other tool used to draw are built so that tampering is hard to do and leaves a visible mark. The on-site team of [§9.5 The On-Site Team](#95-the-on-site-team) certifies them before and after the draw. It confirms that the tokens match in size, weight, and feel, and that no container or tool favors any of them;
+- **Drawn unseen:** tokens are mixed in, and drawn from, a cloth bag or something similar that no one can see into. The empty bag is turned inside out and shown to the observers before the tokens go in and again after the draw; and
 - **Set picked by lot:** several sets of tools are sealed after they are certified, and the set each side uses is picked by lot just before the draw.
 
 <a id="94-recording-equipment"></a>
@@ -745,7 +752,7 @@ Recordings let anyone check a draw afterward, so the equipment is secured as clo
 
 - **Three in each room:** each room has three recorders for each draw, and no two depend on each other. One failure, or one altered recording, then does not lose the evidence;
 - **Simple devices:** a recorder has no wireless parts and does nothing but record;
-- **Locked away:** between draws, recorders are kept sealed at the facility, with a log of everyone who handles them; and
+- **Locked away:** between draws, recorders are kept sealed at the facility, in a safe, with a log of everyone who handles them; and
 - **Recordings sealed at once:** the recordings are sealed with the results. One from each room goes to the Public Archives Office, one goes to the Public Audit Office, and one stays sealed at the facility. All three are kept until they are released and compared.
 
 <a id="95-the-on-site-team"></a>
