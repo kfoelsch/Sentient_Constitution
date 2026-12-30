@@ -928,7 +928,8 @@ The youth places of a pool are filled first, on these terms:
 
 Priority for half of the places follows contribution credit:
 
-- **By balance:** those who ask for priority are placed in order of their contribution credit balance under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit), highest first. Equal balances are settled by lot. Joining a pool spends no credit; and
+- **By balance:** those who ask for priority are placed in order of their contribution credit balance under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit), highest first. Equal balances are settled by lot;
+- **Serving changes nothing:** joining a pool, reporting, or serving neither earns contribution credit nor spends it. The pay under [§10.7 Pay and Protection](#107-pay-and-protection) covers the work in full, so no benefit beyond it is left to earn credit under [Chapter Eleven §4.6.1 How Credit Is Earned](core_11.000_contribution_consequences.md#461-how-credit-is-earned); and
 - **Private:** the office receives only the order, from the network of [Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network) or, if it has failed, from the record custodians who keep the balances by hand. It never learns a balance, and may use the order only to fill the pool.
 
 <a id="1024-when-too-few-ask"></a>
