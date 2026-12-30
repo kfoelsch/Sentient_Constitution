@@ -20,7 +20,7 @@ Subcore 16-A is the constitutional owner of the **rules for shared technical sta
 
 *In plain terms: technical forums keep shared standards that many other forums apply. This file says how those standards must be made, how far they bind, when a forum may depart from one, when a standard from elsewhere is recognized, and when a technical forum may pay for research.*
 
-**Purpose:** Subcore 16-A states the rules for the shared standards that [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) places in the care of technical forums: how they are made, their binding force and the Forum Case Record a departure needs, recognition across adopters, and the limits on research funding.
+**Purpose:** Subcore 16-A states the rules for the shared standards that [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) places in the care of technical forums. It covers how they are made, their binding force and the Forum Case Record a departure needs, recognition across adopters, and the limits on research funding.
 
 **Role:** These rules are the same for every adopter. Which chambers an adopter creates, how cases are routed to them, and how panels are staffed stay in **CF-15.440** (*Technical specialist forums and specialist chambers*).
 

@@ -154,7 +154,7 @@ The office audits employer compliance through two channels:
 <a id="42-forum-referral-for-back-pay"></a>
 #### 4.2 Forum Referral for Back Pay
 
-Where an audit uncovers unpaid wages or systemic scheduling violations, the office publishes its factual assessment after giving the employer the required reply window under [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections), and petitions a Sentient Forum or Institutional Forum for full restitution, back pay, and prospective compliance orders.
+Where an audit uncovers unpaid wages or systemic scheduling violations, the office publishes its factual assessment after giving the employer the required reply window under [Subcore 7-A §7.3 Open Work and Corrections](../subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections). It then petitions a Sentient Forum or Institutional Forum for full restitution, back pay, and prospective compliance orders.
 
 <a id="5-anti-coercion-nondiscrimination-and-workplace-accessibility"></a>
 ### 5. Anti-Coercion, Nondiscrimination, and Workplace Accessibility
