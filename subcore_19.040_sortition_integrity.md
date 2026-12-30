@@ -629,20 +629,33 @@ The members are drawn from the certified pool by the public draw:
 
 *In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent office or forum pays for the move there and back.*
 
-A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). These rules then apply:
+A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). The three subsections below then apply.
 
-- **Finding more candidates:**
-  - **Wider call:** the office or forum widens and reopens the call, including to the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
-  - **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
-    - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
-    - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool;
-    - **Moving costs paid:** the office or forum pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, and of moving them back when their service ends, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
-    - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
-  - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Public Backup Office §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.planning_backup.md#54-thin-candidate-pools);
-- **While the pool is thin:**
-  - **No shortcut:** the office or forum may not lower the competency gate or appoint someone directly; and
-  - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution); and
-- **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool still too small after candidates from farther away have joined it, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
+<a id="831-finding-more-candidates"></a>
+##### 8.3.1 Finding More Candidates
+
+The office or forum looks for more candidates in these ways:
+
+- **Wider call:** the office or forum widens and reopens the call, including to the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
+- **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
+  - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
+  - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool;
+  - **Moving costs paid:** the office or forum pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, and of moving them back when their service ends, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
+  - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
+- **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Public Backup Office §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.planning_backup.md#54-thin-candidate-pools).
+
+<a id="832-while-the-pool-is-thin"></a>
+##### 8.3.2 While the Pool Is Thin
+
+Until enough candidates are found:
+
+- **No shortcut:** the office or forum may not lower the competency gate or appoint someone directly; and
+- **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution).
+
+<a id="833-other-methods"></a>
+##### 8.3.3 Other Methods
+
+A designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool still too small after candidates from farther away have joined it, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
 
 <a id="84-once-drawn"></a>
 #### 8.4 Once Drawn
