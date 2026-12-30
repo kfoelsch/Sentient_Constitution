@@ -766,7 +766,7 @@ Every seat is filled by three draws, one after the other. Each uses the method o
 <a id="101-facilities-pools-and-crews"></a>
 #### 10.1 Facilities, Pools, and Crews
 
-The four subsections below set where the draws are held and who takes part in them.
+The five subsections below set where the draws are held and who takes part in them.
 
 <a id="1011-facilities"></a>
 ##### 10.1.1 Facilities
@@ -778,12 +778,36 @@ Each region keeps a drawing facility, in its capital unless the adopter publishe
 
 Each facility has its own pool of drawers and observers:
 
-- **Who is in it:** the drawers and observers for a facility come from its own pool of sentients who live in its region and agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
+- **Who is in it:** the drawers and observers for a facility come from its own pool of sentients who live in its region, chosen under [§10.1.3 Filling the Pools](#1013-filling-the-pools), from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
 - **Size:** each pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
 - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, is left out.
 
-<a id="1013-crews"></a>
-##### 10.1.3 Crews
+<a id="1013-filling-the-pools"></a>
+##### 10.1.3 Filling the Pools
+
+*In plain terms: helping with a public draw is an honor. Sentients ask to serve for the coming calendar year, and those with the greatest verified contributions have priority for half of the places. Only if too few ask are others called by lot, as for jury duty.*
+
+The [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) fills every pool anew for each calendar year, before that year starts. It uses a published random method wherever it chooses by lot, and the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) checks the result:
+
+- **Asking to serve:**
+  - **Who may ask:** any sentient on the electorate roll who lives in the region may ask to serve in the next year's pool. One request is allowed each year, and no one has to ask;
+  - **Screened first:** the office gives a place only to a sentient who swears the oath of [§11.4 Who Takes Part, and When a Draw Fails](#114-who-takes-part-and-when-a-draw-fails), and who is under no [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock) or [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to taking part in a public draw. It also keeps to the published limit on sentients from any one institution;
+  - **Half by contribution:** where more ask than there are places, half of the places go to those with the greatest verified contributions, as set out below; and
+  - **Half by lot:** the other half are drawn by lot from everyone else who asked, so that no one can work out in advance who will be in the pool;
+- **How contribution counts:**
+  - **One contribution, not a total:** the office ranks each sentient by the highest slot, on [Subcore 10-D §8.3 Table 2 — Nine-Slot Scale](subcore_10.040_standing_measurement.md#83-table-2--nine-slot-scale), of any one verified contribution that still has weight under [Chapter Eleven §3.1 Recency and Currentness](core_11.000_contribution_consequences.md#31-recency-and-currentness). Equal slots are settled by lot. Contributions are never added up into a score; and
+  - **Private:** the record custodian looks up a slot only when the sentient asks for priority. It tells the office that slot and nothing else, and the office uses it only to fill the pool;
+- **When too few ask:**
+  - **Called by lot:** the office first repeats the call for volunteers. If places are still open, it fills them by lot from the other eligible sentients on the region's electorate roll, screened in the same way;
+  - **Who is excused:** a [developing sentient](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) is not called, and neither is anyone who served in the year before. The office excuses anyone who objects on grounds of conscience, which includes declining the oath, or for whom serving would harm their health, their care for others, or their livelihood; and
+  - **Refusing without a reason:** a sentient who is called, is not excused, and does not serve may be fined, but never more than the daily rate paid to a drawer who reports. Refusing has no other effect on their standing, vote, or rights. A refused excuse or a fine may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge); and
+- **During the year and after:**
+  - **Kept private:** the names in a pool stay sealed until the year ends, except as [§11.6 What Is Published](#116-what-is-published) names those drawn. Anyone in it can check their own place;
+  - **Job protected:** an employer gives a member of the pool the time off to report and serve, and may not penalize them for it. The [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office) investigates violations and refers them to a forum; and
+  - **Thanked:** when the year ends, the office thanks each member, publicly if they wish. A crew picked before then still serves at its sitting.
+
+<a id="1014-crews"></a>
+##### 10.1.4 Crews
 
 Each draw has its own crew:
 
@@ -791,8 +815,8 @@ Each draw has its own crew:
 - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row. Standing by without serving does not count; and
 - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again.
 
-<a id="1014-picking-the-next-crew"></a>
-##### 10.1.4 Picking the Next Crew
+<a id="1015-picking-the-next-crew"></a>
+##### 10.1.5 Picking the Next Crew
 
 After its own result, each crew draws the next crew in the same way, with a separate set of codes for each crew:
 
@@ -865,7 +889,7 @@ The single random offset gives every area an average target equal to its exact s
 <a id="105-the-first-sitting-after-adoption"></a>
 #### 10.5 The First Sitting after Adoption
 
-No earlier sitting has picked a facility or a crew for this one. A one-time draw by the same method, run by the Public Audit Office, picks one facility and then, from its pool, the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where that office is not yet seated, a second independent auditor takes its part.
+No earlier sitting has picked a facility or a crew for this one. The first pools are filled under [§10.1.3 Filling the Pools](#1013-filling-the-pools), and the Public Audit Office fills them where the Electoral Office is not yet seated. A one-time draw by the same method, run by the Public Audit Office, picks one facility and then, from its pool, the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where the Public Audit Office is not yet seated, a second independent auditor takes its part.
 
 <a id="11-draw-safeguards"></a>
 
@@ -900,8 +924,8 @@ These rules hold in all three draws:
 - **Secrecy until both results are sealed:**
   - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
   - **Fixed times:** both sides start at the same published time and hand over their sealed results at the same published time. Neither is told when the other has finished;
-  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for a facility or a new crew, at the time set in [§10.1.4 Picking the Next Crew](#1014-picking-the-next-crew)); and
-  - **Watched, with a delay:** the crew's observers under [§10.1.3 Crews](#1013-crews) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
+  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for a facility or a new crew, at the time set in [§10.1.5 Picking the Next Crew](#1015-picking-the-next-crew)); and
+  - **Watched, with a delay:** the crew's observers under [§10.1.4 Crews](#1014-crews) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
 
 <a id="112-the-drawing-rooms"></a>
 #### 11.2 The Drawing Rooms

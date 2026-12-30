@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-30T03:37:25+00:00",
+  "generated_at": "2026-12-30T13:07:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3075,9 +3075,9 @@
       ]
     },
     "subcore_19.040_sortition_integrity.md": {
-      "total_lines": 1011,
+      "total_lines": 1035,
       "sections": [
-        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":1011,"anchor":"#subcore-19-d-sortition-integrity"},
+        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":1035,"anchor":"#subcore-19-d-sortition-integrity"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":29,"line_end":47,"anchor":null},
         {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":48,"line_end":77,"anchor":null},
         {"header":"3. Anti-Capture Uses","level":3,"line_start":78,"line_end":137,"anchor":"#3-anti-capture-uses"},
@@ -3133,26 +3133,27 @@
         {"header":"9.1 Which Draws","level":4,"line_start":705,"line_end":717,"anchor":"#91-which-draws"},
         {"header":"9.2 How Each Draw Works","level":4,"line_start":718,"line_end":727,"anchor":"#92-how-each-draw-works"},
         {"header":"9.3 Monthly Vacancy Draws","level":4,"line_start":728,"line_end":749,"anchor":"#93-monthly-vacancy-draws"},
-        {"header":"10. The Three Draws","level":3,"line_start":750,"line_end":871,"anchor":"#10-the-three-draws"},
-        {"header":"10.1 Facilities, Pools, and Crews","level":4,"line_start":767,"line_end":803,"anchor":"#101-facilities-pools-and-crews"},
+        {"header":"10. The Three Draws","level":3,"line_start":750,"line_end":895,"anchor":"#10-the-three-draws"},
+        {"header":"10.1 Facilities, Pools, and Crews","level":4,"line_start":767,"line_end":827,"anchor":"#101-facilities-pools-and-crews"},
         {"header":"10.1.1 Facilities","level":5,"line_start":772,"line_end":776,"anchor":"#1011-facilities"},
         {"header":"10.1.2 Pools","level":5,"line_start":777,"line_end":785,"anchor":"#1012-pools"},
-        {"header":"10.1.3 Crews","level":5,"line_start":786,"line_end":794,"anchor":"#1013-crews"},
-        {"header":"10.1.4 Picking the Next Crew","level":5,"line_start":795,"line_end":803,"anchor":"#1014-picking-the-next-crew"},
-        {"header":"10.2 The Location Draw","level":4,"line_start":804,"line_end":814,"anchor":"#102-the-location-draw"},
-        {"header":"10.3 The Randomizer Draw","level":4,"line_start":815,"line_end":819,"anchor":"#103-the-randomizer-draw"},
-        {"header":"10.4 The Selection Draw","level":4,"line_start":820,"line_end":865,"anchor":"#104-the-selection-draw"},
-        {"header":"10.5 The First Sitting after Adoption","level":4,"line_start":866,"line_end":871,"anchor":"#105-the-first-sitting-after-adoption"},
-        {"header":"11. Draw Safeguards","level":3,"line_start":872,"line_end":1011,"anchor":"#11-draw-safeguards"},
-        {"header":"11.1 Keeping the Two Groups Apart","level":4,"line_start":889,"line_end":906,"anchor":"#111-keeping-the-two-groups-apart"},
-        {"header":"11.2 The Drawing Rooms","level":4,"line_start":907,"line_end":918,"anchor":"#112-the-drawing-rooms"},
-        {"header":"11.3 Certifying the Facility","level":4,"line_start":919,"line_end":955,"anchor":"#113-certifying-the-facility"},
-        {"header":"11.3.1 The On-Site Team","level":5,"line_start":926,"line_end":933,"anchor":"#1131-the-on-site-team"},
-        {"header":"11.3.2 Recording Equipment","level":5,"line_start":934,"line_end":943,"anchor":"#1132-recording-equipment"},
-        {"header":"11.3.3 Certificates Before and After","level":5,"line_start":944,"line_end":955,"anchor":"#1133-certificates-before-and-after"},
-        {"header":"11.4 Who Takes Part, and When a Draw Fails","level":4,"line_start":956,"line_end":980,"anchor":"#114-who-takes-part-and-when-a-draw-fails"},
-        {"header":"11.5 Tampering with a Draw","level":4,"line_start":981,"line_end":994,"anchor":"#115-tampering-with-a-draw"},
-        {"header":"11.6 What Is Published","level":4,"line_start":995,"line_end":1011,"anchor":"#116-what-is-published"}
+        {"header":"10.1.3 Filling the Pools","level":5,"line_start":786,"line_end":809,"anchor":"#1013-filling-the-pools"},
+        {"header":"10.1.4 Crews","level":5,"line_start":810,"line_end":818,"anchor":"#1014-crews"},
+        {"header":"10.1.5 Picking the Next Crew","level":5,"line_start":819,"line_end":827,"anchor":"#1015-picking-the-next-crew"},
+        {"header":"10.2 The Location Draw","level":4,"line_start":828,"line_end":838,"anchor":"#102-the-location-draw"},
+        {"header":"10.3 The Randomizer Draw","level":4,"line_start":839,"line_end":843,"anchor":"#103-the-randomizer-draw"},
+        {"header":"10.4 The Selection Draw","level":4,"line_start":844,"line_end":889,"anchor":"#104-the-selection-draw"},
+        {"header":"10.5 The First Sitting after Adoption","level":4,"line_start":890,"line_end":895,"anchor":"#105-the-first-sitting-after-adoption"},
+        {"header":"11. Draw Safeguards","level":3,"line_start":896,"line_end":1035,"anchor":"#11-draw-safeguards"},
+        {"header":"11.1 Keeping the Two Groups Apart","level":4,"line_start":913,"line_end":930,"anchor":"#111-keeping-the-two-groups-apart"},
+        {"header":"11.2 The Drawing Rooms","level":4,"line_start":931,"line_end":942,"anchor":"#112-the-drawing-rooms"},
+        {"header":"11.3 Certifying the Facility","level":4,"line_start":943,"line_end":979,"anchor":"#113-certifying-the-facility"},
+        {"header":"11.3.1 The On-Site Team","level":5,"line_start":950,"line_end":957,"anchor":"#1131-the-on-site-team"},
+        {"header":"11.3.2 Recording Equipment","level":5,"line_start":958,"line_end":967,"anchor":"#1132-recording-equipment"},
+        {"header":"11.3.3 Certificates Before and After","level":5,"line_start":968,"line_end":979,"anchor":"#1133-certificates-before-and-after"},
+        {"header":"11.4 Who Takes Part, and When a Draw Fails","level":4,"line_start":980,"line_end":1004,"anchor":"#114-who-takes-part-and-when-a-draw-fails"},
+        {"header":"11.5 Tampering with a Draw","level":4,"line_start":1005,"line_end":1018,"anchor":"#115-tampering-with-a-draw"},
+        {"header":"11.6 What Is Published","level":4,"line_start":1019,"line_end":1035,"anchor":"#116-what-is-published"}
       ]
     },
     "subcore_19.050_role_holders_interpretive_bodies.md": {
