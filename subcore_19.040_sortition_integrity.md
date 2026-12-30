@@ -771,7 +771,8 @@ If any token does not pass, the draw stops until the whole set is replaced.
 These rules hold from the first token drawn to the last one counted:
 
 - **Drawn unseen:** tokens are mixed in, and drawn from, a cloth bag or something similar that no one can see into. The empty bag is turned inside out and shown to the observers before the tokens go in and again after the draw;
-- **Empty hands:** before each reach, a drawer rolls up any sleeves and shows the observers that their hands, or whatever else they draw with, are empty; and
+- **Sleeveless dress code:** drawers wear nothing that covers the arm, or arm-equivalent, that they draw with, so that no token can be hidden or caught in clothing. A medical or assistive device stays on under [§9.2 The Drawing Rooms](#92-the-drawing-rooms);
+- **Shown empty:** before each reach, a drawer shows the observers that this arm or arm-equivalent holds nothing; and
 - **Counted again:** after the draw, every token goes back into the tray, drawn or not, and the count must match the first one.
 
 <a id="94-recording-equipment"></a>
