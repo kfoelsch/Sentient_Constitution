@@ -370,7 +370,7 @@ The governing authority answers the guidance, and the office follows up on it:
 
 #### 6.5 Assembly Briefings
 
-The office briefs the regional and national assemblies on long-term effects, under [Subcore 19-D §7.3.4 Briefings](../subcore_19.040_sortition_integrity.md#734-briefings):
+The office briefs the regional and national assemblies on long-term effects, under [Chapter Seventeen §5.1 Briefings](../core_17.000_assemblies.md#51-briefings):
 
 - **Its own sheet:** it publishes its briefing sheet, drawn from the Long-Term Outlook and the Long-Term Risk Register.
 - **Weekly and monthly:** it writes the part of the official briefing on long-term effects.

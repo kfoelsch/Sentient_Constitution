@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–3024
+# Archived doc_architecture move history: moves 2891–3026
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -285,3 +285,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Three thousand and twenty-second move (Open Subcore 19-D §7.1.2 with the rounding rule, custodian, asked in session, 2026-12-29; layout only).** The *Rounding to 100 chances* paragraph in *Population Weighting for Assembly Draws* moves from the end of the section to its opening, because it is the topic paragraph. Its wording is unchanged, and no duty, authority, threshold, or scope changes.
 
 **Three thousand and twenty-fourth move (Add unit tests for footer, retired-layer, cjs-operational-cluster, and cjs3-cluster-term-order audits — audit test batch 8, antigravity, asked in session, 2026-12-29; tooling tests only).** Added four self-contained `unittest` suites under `tools/` (covering `footer_audit.py`, the retired-layer audit, `cjs_operational_cluster_audit.py`, and `cjs3_cluster_term_order_audit.py`) and registered their four `-test` targets in `Makefile` and `tools/architecture/audit_registry.json`, lifting `Unit tests of the audits` from 104 to 108 and `make audit-report` to 228/228 PASS; zero constitutional or signed-off files touched.
+
+**Three thousand and twenty-sixth move (Move the rounding explanation to Subcore 19-D §9.3.3 and put it in plain terms, custodian, asked in session, 2026-12-29; layout and wording only).** The *Rounding to 100 chances* paragraph leaves §7.1.2, where move 3022 had made it the opener, and now introduces the steps under *Applying the population weights after opening* in §9.3.3. Text that repeated those steps is dropped. The sentence saying that randomized rounding "preserves each area's exact chance on average" now says that a random number decides whether each percentage is rounded up or down, so rounding does not change any area's overall chance, with an example. Section 7.1.2 opens again with drawing an area first and then a member, and its *For each seat* bullet points to §9.3.3 for the rounding. The draw procedure is unchanged, and no duty, authority, threshold, or scope changes.

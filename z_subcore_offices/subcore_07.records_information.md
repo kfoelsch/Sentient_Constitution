@@ -188,7 +188,7 @@ The office includes the program's results, material gaps, and changes in its yea
 
 *In plain terms: the office gathers what every office reports into one official briefing on the facts, so that members and the public start from the same evidence.*
 
-The office prepares the official briefings on the facts for the regional and national assemblies, under [Subcore 19-D §7.3.4 Briefings](../subcore_19.040_sortition_integrity.md#734-briefings):
+The office prepares the official briefings on the facts for the regional and national assemblies, under [Chapter Seventeen §5.1 Briefings](../core_17.000_assemblies.md#51-briefings):
 
 - **Weekly and monthly:** it combines the briefing sheets of the Independent Offices, its own included, into one briefing. It rates the evidence on the confidence ladder (§5 *The Confidence Ladder*).
 - **Before each decision:** with the [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), it prepares a briefing on each matter an assembly will decide.

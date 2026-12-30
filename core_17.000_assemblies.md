@@ -168,6 +168,44 @@ Every assembly decides by these rules:
 - **Shared agenda:** no officer, faction, or staff member controls the agenda alone. A published share of members can place a matter on it.
 - **Contact:** members are covered by [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and, where drawn by lot, by [Subcore 19-D §7 Lot Drawn from an Elected Pool](subcore_19.040_sortition_integrity.md#7-lot-drawn-from-an-elected-pool).
 
+<a id="51-briefings"></a>
+#### 5.1 Briefings
+
+*In plain terms: every office reports on its own field on a regular schedule, in public. Anyone may write a briefing from those reports, and named offices write the official ones that members work from.*
+
+**What every office publishes**
+
+Each Independent Office publishes a **briefing sheet** on its own field. It is **Type O** data, open to everyone, under [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data). It goes to assembly members and to the public at the same time, with its sources:
+
+- **Daily, when needed:** an urgent change that members should know about at once. On a day without one, no sheet is due.
+- **Weekly:** what changed, and what decisions are coming.
+- **Monthly:** the key figures and trends, the main risks, and what is still uncertain or disputed.
+
+Information that the law restricts keeps its own data type and is left out. The sheet gives the strongest feasible Type O substitute, such as a summary or totals, and says that something was left out and why.
+
+**The official briefings**
+
+Each regional assembly and the national assembly receives official briefings. They are public, so local assemblies may use them too.
+
+- **Weekly and monthly:** The [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office) combines the sheets into one official briefing on the facts, and shows how strong the evidence is. The [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office) writes the part on long-term effects.
+- **Risk briefings:** The [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) may add its own part to any official briefing, or publish a separate one whenever it judges that members should know about a risk.
+- **Before each decision:** The Public Information Office and the Public Stewardship Office also prepare a briefing on each matter the assembly will decide, and publish it before debate opens. It includes any evaluation by the [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office) and the strongest case for each main position.
+- **Facts kept apart from advice:** Each briefing marks what is advice, names who gave it, and does not tell members how to vote.
+
+**Everyone else's briefings**
+
+- **Open to anyone:** Anyone may prepare a briefing from the sheets and submit it to the open briefing record, where members and the public can read it. It names its author and discloses any conflict of interest.
+- **Corrections:** Anyone may challenge an error in a sheet or an official briefing. A correction is published where the error appeared.
+
+**Assembly staff.** Staff who help members use these briefings are rotated and are not chosen by members.
+
+<a id="52-accountability-of-drawn-members"></a>
+#### 5.2 Accountability of Drawn Members
+
+Members drawn by lot answer publicly for their decisions.
+
+- **Answering for the term:** Recorded votes, the published end-of-term review, and removal for cause apply as [Subcore 19-D §7.2 Accountability and Representation](subcore_19.040_sortition_integrity.md#72-accountability-and-representation) requires. After the term, the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to any paid role with an interested party.
+
 <a id="6-executives"></a>
 ### 6. Executives
 

@@ -332,7 +332,7 @@ Two things happen *to* them: in spring a fellow tenant accuses them, in writing 
 
 ### Legacy Failure Mode
 
-Conventional systems answer the same question badly in the opposite direction. A credit score, a tenant-screening file, a platform reputation rating, and a background-check product all exist about this sentient whether or not anything ever happened, are built by aggregation, are consulted by gatekeepers who did not produce them, and are learned about only through their consequences — a declined lease, a silently lowered offer. The sentient is measured continuously and told nothing.
+Conventional systems answer the same question badly in the opposite direction. A credit score, a tenant-screening file, a platform reputation rating, and a background-check product all exist about this sentient whether or not anything ever happened. They are built by aggregation, consulted by gatekeepers who did not produce them, and learned about only through their consequences — a declined lease, a silently lowered offer. The sentient is measured continuously and told nothing.
 
 ### What the Year Looks Like
 
