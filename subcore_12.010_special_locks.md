@@ -747,7 +747,7 @@ The lock's base term scales with the criticality of the risk mishandled and doub
 
 - **How long it lasts:**
   - **Setting the term:**
-    - **The base term follows the class:** it is five times a certification interval of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class, so that the more critical the system or Institution that carried the risk, the longer the term.
+    - **The base term follows the class:** It is five times a certification interval of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class. Thus, the more critical the system or Institution that carried the risk, the longer the term.
 
       A shorter certification interval that an adopter sets does not shorten it:
       - **Classes A, B, and C:**

@@ -414,7 +414,7 @@ Material changes in the system, its dependency profile, or observed behavior reo
 
 - **Change in the system or its context:**
   - a material change in the system, its use, or its operating context;
-  - dependency growth, including growing reliance on the system and growing extraction from shared foundations, and including concentration past a threshold an adopter has set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (the step-up does not wait for a threshold: [Subcore 8-B §3.2 How System Class Scales Every Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation));
+  - dependency growth, including growing reliance on the system, growing extraction from shared foundations, and concentration past a threshold an adopter set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable). The step-up does not wait for a threshold ([Subcore 8-B §3.2 How System Class Scales Every Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation));
   - a significant fall in the system's return flows (what it puts back into those foundations), under [Proportionate Cross-System Support](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support).
 - **Something observed or reported:**
   - **Non-compliance and concealment:**

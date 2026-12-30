@@ -449,7 +449,7 @@ A joint professional practice lets a sentient or small practice of Class L or hi
   - **Any work, with more for listed acts:** A practitioner may adopt a host for any acts its documents cover, so a practice with both listed and unlisted work can use one host for all of it.
     - For an act listed for a practice license or practice clearance, the host's standards come from the technical forum finding, the host check on holders applies, and a host of last resort is designated.
     - For other work none of those applies.
-    - The host admits and refuses only under the admission limits in [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats held in common*, *Admission limits*), it may not write competence criteria that keep a sentient out of work the Constitution does not gate, and the direct route stays open.
+    - The host admits and refuses only under the admission limits in [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats held in common*, *Admission limits*). It may not write competence criteria that keep a sentient out of work the Constitution does not gate, and the direct route stays open.
   - **Class does not move:** The practice keeps the class its own acts give it. Adopting a host's published documents fills its seats and meets its duties. It does not lower the class or remove a duty.
   - **The adoption notice:**
     - The practitioner publishes a one-page notice that names the acts covered, the host and the version of its documents, who holds each seat, the practitioner's own substitute and independent route, how to leave, and the date.
@@ -468,7 +468,7 @@ A joint professional practice lets a sentient or small practice of Class L or hi
       - The technical forum maintains them (**CF-15.440 §9** (*Shared Standards and Decentralized Enforcement*)), hears a challenge to whether a standard is valid, and answers technical questions a lead forum refers to it about whether a host's requirement matches the standard.
         - It sits on a panel independent of the hosts it concerns (**CF-15.440 §14** (*Independence and Composition*)).
     - **What the institutional forums decide:**
-      - A dispute about a host's conduct, such as a refused admission, a discipline or removal, dues, a closed-shop practice, or a host's failure, goes to the Institutional Forum family as lead forum, which applies the technical forum's standard to the facts where one applies (**CF-15.440 §10** (*Institutional-Forum Interface*)).
+      - A dispute about a host's conduct — such as a refused admission, a discipline or removal, dues, a closed-shop practice, or a host's failure — goes to the Institutional Forum family as lead forum. That forum applies the technical forum's standard to the facts where one applies (**CF-15.440 §10** (*Institutional-Forum Interface*)).
       - The technical forum does not accredit hosts, admit or remove members, set dues, or hear routine host disputes, and it may not be used as a licensing body ([Subcore 16-A §3 Standard-Setting Constraints](subcore_16.010_shared_technical_standards.md#3-standard-setting-constraints)).
 
 <a id="465-safeguards-against-capture"></a>

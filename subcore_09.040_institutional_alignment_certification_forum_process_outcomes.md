@@ -261,7 +261,7 @@ An Institution of Class A, B, or C waits to begin operations until it is found r
 
 **Go-live still gates the Systems.** A new System, or a material expansion of one, goes live only through its own certification, whatever the Institution's status. The Institution's status can inform that decision, but it can never make it:
 
-- **Evidence, not an outcome for the System:** When one of the Institution's Systems is up for certification, the Institution's status is one piece of evidence about how that System is run, what drives it, and whether sentients can challenge it ([Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline)).
+- **Evidence, not an outcome for the System:** When one of the Institution's Systems is up for certification, the Institution's status is one piece of evidence. It bears on how that System is run, what drives it, and whether sentients can challenge it ([Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline)).
 
   On its own it never certifies a System and never blocks one.
 - **A higher bar after a denial or revocation:** If the Institution has been denied or has lost its certification, anyone asking to launch a new System or make a major expansion that depends on it has more to prove:

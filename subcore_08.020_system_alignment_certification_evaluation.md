@@ -2044,7 +2044,7 @@ A system's class decides how deep the review goes. It never makes a durable-use 
 
 - This applies where the products supply, monitor, or control survival essentials or Safe Conditions (such as heating, water treatment, medical devices, or the equipment of a livelihood). In those cases, the System Certification Record must carry the strongest evidence that they can be repaired and will keep working or hand off cleanly if the operator stops.
   - **Article III-A** (*Survival*) is at stake.
-- Where many sentients or systems rely on one operator's services to keep their products working, certification must examine continuity plans and shutdown paths at a depth that matches that dependency, and reconsider the system's class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation) where the dependency is hard to replace.
+- Where many sentients or systems rely on one operator's services to keep their products working, certification must examine continuity plans and shutdown paths at a depth matching that dependency. Where the dependency is hard to replace, it must also reconsider the system's class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation).
 
 <a id="674-defects-and-misalignment"></a>
 ##### 6.7.4 Defects and Misalignment

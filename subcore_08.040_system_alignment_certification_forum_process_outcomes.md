@@ -300,7 +300,7 @@ The **supervisory sequence** is the step-by-step order in which forums supervise
 - *Lead coordination, component findings, and holds (steps 1–3):*
   - **Step 1 — Integrity leads:** an Integrity Forum leads each certification pass, including one that ends in withdrawal or non-certification, unless Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lead for the primary stake, and one coordinated System Certification Record is opened for that pass.
   - **Step 2 — Bounded component findings:** each assigned forum family gives its findings only within its lawful jurisdiction.
-  - **Step 3 — Nothing authorized before the work is done:** the lead forum refers, sends for ruling, or stays any component question that belongs mainly to another family, and it cannot authorize an affected scope, or remove or significantly loosen its certification conditions, until the required component work is finished.
+  - **Step 3 — Nothing authorized before the work is done:** The lead forum refers, sends for ruling, or stays any component question that belongs mainly to another family. It cannot authorize an affected scope, or remove or significantly loosen its certification conditions, until the required component work is finished.
     - Limited operation needs a completed finding, and silence is never approval.
 - *Decision transparency, constitutional rulings, and single file (steps 4–6):*
   - **Step 4 — Everything stated at decision:** the System Certification Record states who gave each component finding, what it says, and every unresolved item, certification condition, and reliance limit.

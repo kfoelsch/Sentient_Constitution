@@ -816,7 +816,7 @@ This applies [Chapter Six §3 *Four-Seat Constitutional Requirement*](core_06.00
 Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)):
 
 - **Seats held apart:**
-  - **Sharing a seat:** No office holds two of these seats on the same Standing Record unless the institution has published a merged-hosting safeguard for that pairing under **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CI-6.205 §2** (*Functional Separation and Seat Placement*) that is auditable and contestable.
+  - **Sharing a seat:** No office holds two of these seats on the same Standing Record unless the institution has published a merged-hosting safeguard for that pairing. That safeguard must follow **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) and **CI-6.205 §2** (*Functional Separation and Seat Placement*) and be auditable and contestable.
   - **Never merged:** No office ever both verifies and enters the same Standing Record, or both verifies and hears the contest of it.
   - **The operator never verifies:** The office that runs the system a Standing Record concerns holds the Initiating seat for that system and therefore never verifies Standing Records about it.
 - **Exceptions and stakes:**
@@ -1063,7 +1063,7 @@ These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody]
   - *Transparency, advance naming, and pre-action verification:*
     - **Disclosure:** Before it acts, it publishes who funds it, who governs it, and any dealing it has with the Chartered Party, a claimant, or a challenger, so that outsiders can test the other tests.
     - **Named in advance:** It is named in the Charter Role Map before it acts, and a change of holder is a new dated version of the map that takes effect under [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders).
-    - **Checked before it acts:** Except for the Backup Record Authority and the Backup Record Custodian (named by reference), the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) or a forum confirms that a holder passes these tests before the holder first acts, and the confirmation is published with the map version:
+    - **Checked before it acts:** Except for the Backup Record Authority and Backup Record Custodian (named by reference), the Backup Record Authority ([§9.3 Backup Record Authority](#93-backup-record-authority)) or a forum confirms that a holder passes these tests before it first acts. That confirmation is published with the map version:
       - The Chartered Party carries the burden of showing that each test is met.
       - A later determination that a holder fails stops it acting at once, and custody of its Standing Records passes to the Backup Record Custodian.
 
@@ -1592,7 +1592,7 @@ The Backup Record Custodian holds no verification, contest, effect-application, 
 
 - **No verification, contests, or wholesale takeover:**
   - It does not verify or authorize a Standing Record, and it does not hear a contest of a Standing Record it holds.
-    - A contest goes to the contest seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) and **CF-15.420** (*Appeal, secondary review, and exhaustion pathways*), in a forum outside the family that keeps the Backup Record Custodian, such as the Integrity family, never in a panel of the keeping family.
+    - A contest goes to the contest seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) and **CF-15.420** (*Appeal, secondary review, and exhaustion pathways*). It must sit in a forum outside the family that keeps the Backup Record Custodian, such as the Integrity family, never in a panel of the keeping family.
   - It takes custody only of the Standing Records named above, and never of part of a Standing Record.
   - It does not apply a Chapter Ten (*Standing Assessment*) standing effect, decide a merits question, or measure how good or bad the Standing Record is.
 - **No validity ruling, operational gate, fee, or outside instruction:**

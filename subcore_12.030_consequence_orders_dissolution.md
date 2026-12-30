@@ -250,7 +250,7 @@ Dissolution is the last rung, and it is available on these terms:
 - **What must be shown:** the Forum Case Record shows both of these, and the forum names why contraction or separation would not protect others:
   - rungs 1 to 5 of the ladder in [§6 Correction and Constrained Authority](#6-correction-and-constrained-authority) were tried and failed, or would plainly fail or cannot be carried out safely; and
   - the Chartered Party's continued existence is what keeps the risk alive, for example defiance of a contraction order or a structure that exists to evade.
-- **Who proposes it:** the proposal for rung 5 or 6 comes from an institution other than the deciding forum, such as the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) or another referring body, and the order records the lighter rung that was considered and rejected, with reasons.
+- **Who proposes it:** The proposal for rung 5 or 6 comes from an institution other than the deciding forum, such as the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) or another referring body. The order records the lighter rung that was considered and rejected, with reasons.
 - **No reasonable plan for its risks:** on the ground in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 8, the lighter rungs count as having failed where the Institution still has no reasonable plan for its risks when the resolution window of a directed-correction order (rung 1) ends.
 
 <a id="92-a-lower-bar-where-abuse-is-proven"></a>
@@ -304,9 +304,9 @@ These rules apply on the trigger in [§3 Opening a Consequence Matter](#3-openin
         - pervasive anti-constitutional conduct (requiring a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation and a pervasive-conduct finding); or
         - unremedied Irreversible Harm (recorded or confirmed at final accounting under [Chapter Thirteen §4.2 Permanent Locks](core_13.000_final_effect_restoration_enforcement.md#42-permanent-locks)).
       - **Duration and lifting:**
-        - *When permanent:* if either permanent-lock ground is established, the lock is permanent — time, a resolved cause, or a change of holders does not lift it, and it ends only if set aside under [§12 Review, Fairness, and Enforcement](#12-review-fairness-and-enforcement) or material new verified facts show the violation finding was wrong.
+        - *When permanent:* If either permanent-lock ground is established, the lock is permanent, and time, a resolved cause, or a change of holders does not lift it. It ends only if set aside under [§12 Review, Fairness, and Enforcement](#12-review-fairness-and-enforcement) or material new verified facts show the violation finding was wrong.
         - *When restorable:* otherwise, the lock ends on an independent finding that the cause is resolved, the remedy is delivered, safeguards against repetition are in place, and a return is safer than continued exclusion.
-      - **Who is not reached:** the lock does not reach the receiver, liquidator, or successor named to carry services forward, a good-faith purchaser, a successor created by a rung 5 order, a workers' cooperative formed by the workers, or a single sentient or group of sentients acting together as such.
+      - **Who is not reached:** The lock does not reach the receiver, liquidator, or successor named to carry services forward, a good-faith purchaser, or a successor created by a rung 5 order. It also does not reach a workers' cooperative formed by the workers, or a single sentient or group of sentients acting together as such.
         - It bars no sentient from forming a different Operating Party.
       - **Burden and interim operation:** the party that says an entity is caught carries the burden, on verified facts, and the entity may keep operating while the forum decides unless the forum finds a specific risk.
 

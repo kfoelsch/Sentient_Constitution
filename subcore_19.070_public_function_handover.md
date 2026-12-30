@@ -180,7 +180,7 @@ Automatic transfer follows these rules:
 - **No order needed:** when a trigger is met, the work moves to the next receiver in the handover line at once. No forum, backup, or governing authority has to order it, and no one may hold it back.
 - **Asking early:** an institution that sees it will not finish in time or fairly hands the work over before the window ends, and publishes that it has done so. Handing over early is never held against it.
 - **Anyone may point it out:** any affected sentient, and any institution that oversees the institution, may tell the institution and the next receiver that a trigger is met. Where the institution disputes it, the work moves meanwhile and the dispute goes to a forum.
-- **Forums only for disputes and chronic problems:** a forum takes part only to settle a dispute about a handover under §6 (*Sentients and Clocks*) or §7 (*Resources Follow the Work*), or, as an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), to examine an institution whose handovers have become chronic under §10 (*Watching Handover Patterns*).
+- **Forums only for disputes and chronic problems:** A forum takes part only to settle a dispute about a handover under §6 (*Sentients and Clocks*) or §7 (*Resources Follow the Work*). As an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), it may also examine an institution whose handovers have become chronic under §10 (*Watching Handover Patterns*).
 
 <a id="44-overflow"></a>
 #### 4.4 Overflow
