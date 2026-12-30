@@ -738,12 +738,41 @@ Each side draws in its own room, which shares no wall, window, or air duct with 
 
 #### 9.3 Drawing Tools
 
-These rules protect the tools used in all four draws:
+*In plain terms: the tokens are counted, measured, and weighed in front of everyone just before the draw, so that none is missing, added, or easy to pick out by touch.*
 
-- **Tamper-resistant tools:** the tokens, containers, and every other tool used to draw are built so that tampering is hard to do and leaves a visible mark. The on-site team of [§9.5 The On-Site Team](#95-the-on-site-team) certifies them before and after the draw. It confirms that the tokens match in size, weight, and feel, and that no container or tool favors any of them;
-- **Weighed first:** each room has a mechanical scale with no electronic parts, which is checked against known weights. Just before use, the tokens are weighed on it in front of the observers, and any token that does not match the others stops the draw until the set is replaced;
-- **Drawn unseen:** tokens are mixed in, and drawn from, a cloth bag or something similar that no one can see into. The empty bag is turned inside out and shown to the observers before the tokens go in and again after the draw; and
+These rules protect the tools used in all four draws, in the order they apply.
+
+<a id="931-preparing-the-tools"></a>
+
+##### 9.3.1 Preparing the Tools
+
+The tools are built, certified, and sealed well before the draw:
+
+- **Tamper-resistant tools:** the tokens, containers, and every other tool used to draw are built so that tampering is hard to do and leaves a visible mark. The on-site team of [§9.5 The On-Site Team](#95-the-on-site-team) certifies them before and after the draw. It confirms that the tokens match in size, weight, and feel, and that no container or tool favors any of them; and
 - **Set picked by lot:** several sets of tools are sealed after they are certified, and the set each side uses is picked by lot just before the draw.
+
+<a id="932-testing-the-tokens"></a>
+
+##### 9.3.2 Testing the Tokens
+
+Each room has a counting tray, a size gauge, a magnet, and a scale. Just before the tokens are used, the drawers test them in front of the observers:
+
+- **Counted:** the tokens are laid out in the numbered slots of the tray, so that everyone can see that none is missing, extra, or repeated;
+- **Measured and tested for metal:** every token passes through the gauge, and the magnet is passed over it to find metal hidden inside;
+- **Weighed:** the tokens are weighed on the scale, which is mechanical with no electronic parts and is checked against known weights; and
+- **Same temperature:** the tokens rest together until none is warmer or cooler to the touch than the others.
+
+If any token does not pass, the draw stops until the whole set is replaced.
+
+<a id="933-during-and-after-the-draw"></a>
+
+##### 9.3.3 During and after the Draw
+
+These rules hold from the first token drawn to the last one counted:
+
+- **Drawn unseen:** tokens are mixed in, and drawn from, a cloth bag or something similar that no one can see into. The empty bag is turned inside out and shown to the observers before the tokens go in and again after the draw;
+- **Empty hands:** before each reach, a drawer rolls up any sleeves and shows the observers that their hands, or whatever else they draw with, are empty; and
+- **Counted again:** after the draw, every token goes back into the tray, drawn or not, and the count must match the first one.
 
 <a id="94-recording-equipment"></a>
 

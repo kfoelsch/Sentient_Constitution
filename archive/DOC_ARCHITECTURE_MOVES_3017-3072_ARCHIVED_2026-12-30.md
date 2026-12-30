@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3071
+# Archived doc_architecture move history: moves 3017–3072
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -129,3 +129,5 @@ Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 - **Public Risk Office (new §5.6):** may brief on risk when it chooses. Its rules on naming an institution still apply.
 
 The three files were signed off, so their sign-off is removed until the custodian renews it.
+
+**Three thousand and seventy-second move (Split 12 score-13 unsigned pure-prose very-long-sentence readability candidates in subcore files — readability top-candidates batch 7, antigravity, asked in session, 2026-12-29; readability only, zero meaning change).** Split 12 score-13 unsigned pure-prose `very-long-sentence` candidates into shorter sentences across `subcore_09.010_institution_class_evaluation_items.md`, `subcore_09.050_new_material_authority_system_reopening.md`, `subcore_09.060_institutional_alignment_certification_records_recertification.md`, `subcore_10.020_standing_assessment.md`, `subcore_10.040_standing_measurement.md`, `subcore_12.010_special_locks.md` (3), `subcore_12.030_consequence_orders_dissolution.md` (2), `subcore_14.010_misconduct_pattern_applications.md`, and `subcore_15.020_forum_case_seats_contest_routing.md` (reducing the unsigned pure-prose `very-long-sentence` backlog from 47 to 35); refreshed `ai_corpus/indexes/section_manifest.json`. Zero constitutional meaning changed and zero custodian-signed-off files touched.
