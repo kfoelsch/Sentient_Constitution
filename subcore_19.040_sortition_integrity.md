@@ -797,11 +797,15 @@ Recordings let anyone check a draw afterward, so the equipment is secured as clo
 
 #### 9.5 The On-Site Team
 
-*In plain terms: every facility has its own auditors and technical staff. Each checks the building separately, and none of them may take part in the draw.*
+*In plain terms: the Electoral Office staffs each facility, and the Public Audit Office checks its work. Each tests the building separately, and none of them may take part in the draw.*
 
-Every drawing facility has an on-site team that certifies its rooms, tools, and recording equipment. The team has auditors and technical staff:
+Every drawing facility has an on-site team that certifies its rooms, tools, and recording equipment. The team comes from two offices, so that neither certifies its own work alone:
 
-- **Two roles, two signatures:** technical staff of the facility test and search it. Auditors sent by the Public Audit Office watch each step and repeat some of the tests themselves. Each role signs separately, and neither may sign for the other. Where the Public Audit Office takes part in the draw, or the seat is its own, the auditors come from an independent auditor outside it; and
+- **Where the team comes from:**
+  - **Technical staff:** the [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) assigns them from its own staff to each facility. They look after the facility, and they test and search it;
+  - **Auditors:** the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) sends them. They watch each step and repeat some of the tests themselves; and
+  - **When an office's own seat is filled:** where the seat is in the Electoral Office, the Public Audit Office assigns the technical staff in its place. Where the Public Audit Office takes part in the draw, or the seat is its own, the auditors come from an independent auditor outside it;
+- **Two signatures:** the technical staff and the auditors sign separately, and neither may sign for the other; and
 - **Kept apart from the draw:** no one on the team may serve on a side, have a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, or be in a drawing room during a draw. Auditors are moved between facilities by lot, so that none stays long enough to grow close to the local staff.
 
 <a id="96-certificates-before-and-after"></a>

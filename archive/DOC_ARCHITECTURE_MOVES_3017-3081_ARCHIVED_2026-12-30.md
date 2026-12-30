@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3080
+# Archived doc_architecture move history: moves 3017–3081
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -155,3 +155,10 @@ Chapter Seventeen was signed off, so its sign-off is removed until the custodian
 **Three thousand and eightieth move (Take the veto wording out of the rules for drawn members, custodian, asked in session, 2026-12-29; changes meaning).** The custodian questioned the "No veto" rule in Subcore 19-D §8.4, because this Constitution defines no veto power and naming one could suggest that it exists. The rule is replaced by a short positive one: the result of the draw seats the member, and no one's approval is needed. The line in Chapter Seven §4 that summarized the old rule now matches.
 
 Other rules already cover the rest. Chapter Seventeen §3 bars an assembly from appointing or confirming these members, and Electoral Office §8 bars that office from departing from the draw rules. Chapter Seven was signed off, so its sign-off is removed until the custodian renews it.
+
+**Three thousand and eighty-first move (Set the seats and leadership of Independent Offices, and move the Backup Office rule to Chapter Seven, custodian, asked in session, 2026-12-29; changes meaning).** Two requests by the custodian, both in Chapter Seven §4:
+
+- **New §4.1 Seats and Leadership:** each Independent Office has ten decision seats by default, because one fifth of the seats change every two years. The members elect a head, whose side prevails in a tie, and a deputy who stands in. The default does not cover forums or the division panels of the Public Standards Office. Subcore 19-D §8.4 points there, and the length of the leadership term stays in §8.5.
+- **Moved §4.2 Moving to the Backup Office:** from Subcore 19-D §8.6, with no change of meaning. Subcore 7-A and the Public Backup Office file point to the new home. Subcore 7-A keeps its sign-off, because only that pointer changed.
+
+This move also corrects the number in the heading of the entry for move 3080. Chapter Seven stays unsigned until the custodian renews it.
