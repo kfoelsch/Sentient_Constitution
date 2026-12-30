@@ -724,7 +724,7 @@ Each draw is named for what it picks. A **sitting** is one occasion for filling 
   - **Location draw:** picks the facility where the seat is filled;
   - **Randomizer crew draw:** picks the randomizer crew, which holds the next draw;
   - **Selection crew draw:** picks the selection crew, which holds the last draw; and
-  - **Candidate draw:** picks the candidate who fills the seat.
+  - **Candidate draw:** picks who fills each open seat, in the regional and national assemblies and in Independent Offices and Forums.
 
 <a id="912-those-who-take-part"></a>
 
@@ -1073,17 +1073,20 @@ At the sitting, the crews hold these draws:
 
 | Draw | Who holds it | What it picks |
 |---|---|---|
-| Location draw | The location crew | The facility where the seat is filled |
+| Location draw | The location crew | The facility where the seats are filled |
 | Randomizer crew draw | The location crew | The randomizer crew, from the standby randomizer group at that facility |
 | Selection crew draw | The randomizer crew | The selection crew, from the standby selection group at that facility |
-| Candidate draw | The selection crew | The candidate who fills the seat |
+| Candidate draw | The selection crew | Who fills each open seat: regional and national assembly seats throughout the nation, and seats in Independent Offices and Forums |
 
-For example, suppose the last sitting was held in the North region, and one seat is to be filled in May. Early in May, the North's location pool draw picks the location crew. Every region also picks its two standby groups. On the day of the sitting:
+For example, suppose the last sitting was held in the North region. The May sitting must fill four vacant seats: one in the West's regional assembly, two in the national assembly, and one in the Public Labor Office. Early in May, the North's location pool draw picks the location crew. Every region also picks its two standby groups. On the day of the sitting:
 
-1. **Location draw:** in the North, the location crew draws the facility. The East is drawn.
+1. **Location draw:** in the North, the location crew draws the facility. The West is left out, because one of the seats serves that region. The East is drawn.
 2. **Randomizer crew draw:** the location crew then draws the randomizer crew from the standby randomizer group already waiting in the East.
 3. **Selection crew draw:** in the East, the randomizer crew draws the selection crew from the standby selection group waiting there.
-4. **Candidate draw:** the selection crew draws the candidate who fills the seat.
+4. **Candidate draw:** in the East, the selection crew fills all four seats, in one draw for each pool of candidates. It sees only entry numbers, so it does not know which seats it is filling:
+   - **Regional assembly seat:** goes to an eligible local assembly member from the West;
+   - **Two national assembly seats:** go to eligible local assembly members from anywhere in the nation; and
+   - **Public Labor Office seat:** goes to a candidate who passed that office's competency gate.
 
 The first sitting has no earlier one to follow, so [§13.6 The First Sitting after Adoption](#136-the-first-sitting-after-adoption) sets how it starts.
 
@@ -1297,7 +1300,7 @@ The **selection crew draw** picks the selection crew from the standby selection 
 
 #### 13.4 The Candidate Draw
 
-The **candidate draw** fills the seat. The selection crew holds it:
+The **candidate draw** fills every open seat assigned to the sitting. These may be regional and national assembly seats from anywhere in the nation, and seats in Independent Offices and Forums. The selection crew holds a separate draw for each pool of candidates:
 
 - **Straight after:** it begins as soon as the selection crew is named;
 - **The two sides:** the coding group gives each candidate's entry number a code. The picking group draws one code for each open seat except in the regional and national assembly draws described in [§13.5 Regional and National Assembly Seats](#135-regional-and-national-assembly-seats); and
