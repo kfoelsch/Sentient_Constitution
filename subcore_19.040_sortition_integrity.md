@@ -727,24 +727,25 @@ Each draw has two sides that work at the same time and apart. One side gives eac
 <a id="93-the-three-draws"></a>
 #### 9.3 The Three Draws
 
-*In plain terms: the first draw picks the place, the second picks the sentients who will fill the seat's draw, and the third fills the seat. Each draw also picks, from one shared pool, everyone who will draw and watch in the next one.*
+*In plain terms: the first draw picks the place, the second picks the sentients who will fill the seat's draw, and the third fills the seat. Each draw also picks everyone who will draw and watch in the next one. Every region has its own pool of sentients for this, so no crew has to travel to another region.*
 
 Every seat is filled by three draws, one after the other. Each uses the method of [§9.2 How Each Draw Works](#92-how-each-draw-works), and each has its own crew, picked by the draw before it:
 
 - **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§9.6 Certifying the Facility](#96-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
-- **One pool:**
-  - **Who is in it:** drawers and observers come from one pool of sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
-  - **Size:** the pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
+- **One pool for each facility:**
+  - **Who is in it:** the drawers and observers for a facility come from its own pool of sentients who live in its region and agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
+  - **Size:** each pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
   - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
 - **One crew for each draw:**
   - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three;
-  - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row; and
+  - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row. Standing by without serving does not count; and
   - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
-- **Each draw picks the next crew:** after its own result, each crew draws the next crew in the same way, with a separate set of codes:
-  - **Order:** the location draw picks the crew for the randomizer draw, which picks the crew for the selection draw, which picks the crew for the next sitting's location draw; and
-  - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must set out or start.
+- **Each draw picks the next crew:** after its own result, each crew draws the next crew in the same way, with a separate set of codes for each crew:
+  - **Ready at each facility:** for every facility that could be chosen, the location draw picks a **standby group** of a published size from that facility's own pool. The first codes drawn form the crew for the randomizer draw. Only the group at the chosen facility serves;
+  - **Then from the same place:** the randomizer draw picks the crew for the selection draw from the rest of that group. The selection draw picks the crew for the next sitting's location draw from the pool of the same facility; and
+  - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must report to its facility or start.
 
-**The first sitting after adoption.** A one-time draw by the same method, run by the Public Audit Office, picks the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where that office is not yet seated, a second independent auditor takes its part.
+**The first sitting after adoption.** A one-time draw by the same method, run by the Public Audit Office, picks one facility and then, from its pool, the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where that office is not yet seated, a second independent auditor takes its part.
 
 <a id="931-the-location-draw"></a>
 ##### 9.3.1 The Location Draw
@@ -755,12 +756,12 @@ The **location draw** picks the drawing facility where the other two draws are h
   - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
   - **Where:** this draw is held at the facility used for the sitting before;
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
-- **Kept secret until the crew travels:** the facility is not announced when it is drawn, so that no one has time to tamper with it or wait there to pressure the crew. The Public Archives Office keeps both results sealed. It opens them and announces the facility only when the next crew must set out.
+- **Kept secret until everyone is ready:** the facility is not announced when it is drawn, so that no one has time to tamper with it or wait there to pressure the crew. The Public Archives Office keeps both results sealed until every standby group has reported to its own facility. It then opens them and announces the facility, and the other groups are released.
 
 <a id="932-the-randomizer-draw"></a>
 ##### 9.3.2 The Randomizer Draw
 
-The **randomizer draw** picks the crew for the selection draw, just before that draw starts, so that no one knows in advance who will help to fill the seat. The coding group gives each member of the pool a code, and the picking group draws the codes of the new crew.
+The **randomizer draw** picks the crew for the selection draw, just before that draw starts, so that no one knows in advance who will help to fill the seat. The coding group gives each remaining member of the standby group a code, and the picking group draws the codes of the new crew.
 
 <a id="933-the-selection-draw"></a>
 ##### 9.3.3 The Selection Draw
@@ -889,9 +890,10 @@ These rules cover the institutions and groups that take part, and a draw that go
     - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
     - **Candidates:** they swear before they enter the pool, under [§8.1 Entering the Pool](#81-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
   - **No one runs its own draw:** where a seat to be filled is in the Electoral Office or the Public Archives Office, the Public Audit Office takes that office's part in the draw;
-  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
+  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share facilities and their pools of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
   - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw; and
-- **Afterward:**
+- **Pay and afterward:**
+  - **Paid for showing up:** every drawer and observer who reports is paid a daily rate, even if they are released without serving. Those who serve are paid twice that rate, whatever the result of the draw. The [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office) pays them, at the rate set in the published pay schedule of the [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office);
   - **No reward:** for the **no-reward period** after the draw (by default, five years), no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution;
   - **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
   - **Void draw:** a void draw is held again from the location draw, with new crews, and the reason is published. A draw is void where:
