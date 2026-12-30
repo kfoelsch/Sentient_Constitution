@@ -1139,15 +1139,29 @@ At the sitting, the crews hold these draws:
 | Selection crew draw | The randomizer crew | The selection crew, from the standby selection group at that facility |
 | Candidate draw | The selection crew | Who fills each open seat: regional and national assembly seats throughout the nation, and seats in Independent Offices and Forums |
 
-For example, suppose the last sitting was held in the North region. The May sitting must fill four vacant seats: one in the West's regional assembly, two in the national assembly, and one in the Public Labor Office. Early in May, the North's location pool draw picks the location crew. Every region also picks its two standby groups. On the day of the sitting:
+**Example: an ordinary month**
 
-1. **Location draw:** in the North, the location crew draws the facility. The West is left out, because one of the seats serves that region. The East is drawn.
+The last sitting was held in the North region. In May, four seats are vacant:
+
+- one in the regional assembly of the West;
+- two in the national assembly; and
+- one in the Public Labor Office.
+
+Early in May, the location pool draw in the North picks the location crew. In every region, the other two pool draws pick the standby randomizer group and the standby selection group. On the day of the sitting:
+
+1. **Location draw:** in the North, the location crew draws the facility. The West is left out, because one of the seats serves that region, and all the other regions are in the draw. The East is drawn.
 2. **Randomizer crew draw:** the location crew then draws the randomizer crew from the standby randomizer group already waiting in the East.
 3. **Selection crew draw:** in the East, the randomizer crew draws the selection crew from the standby selection group waiting there.
 4. **Candidate draw:** in the East, the selection crew fills all four seats, in one draw for each pool of candidates. It sees only entry numbers, so it does not know which seats it is filling:
    - **Regional assembly seat:** goes to an eligible local assembly member from the West;
    - **Two national assembly seats:** go to eligible local assembly members from anywhere in the nation; and
    - **Public Labor Office seat:** goes to a candidate who passed that office's competency gate.
+
+**Example: a national sitting**
+
+In a regular draw, seats in every regional assembly may be filled at the same sitting. Every region is then home to one of the seats, so leaving out the home regions would leave no facility at all. All the regions go back into the location draw, under [§14.1 The Location Draw](#141-the-location-draw). The other steps are the same.
+
+**The first sitting**
 
 The first sitting has no earlier one to follow, so [§14.6 The First Sitting after Adoption](#146-the-first-sitting-after-adoption) sets how it starts.
 
@@ -1320,7 +1334,9 @@ The **location draw** picks the drawing facility where the seat will be filled, 
 - **Holding the draw:**
   - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
   - **Where:** this draw is held at the facility used for the sitting before;
-- **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
+- **Not at home:**
+  - **Home regions left out:** where a seat serves one region, or a place within it, that region's facility is left out; and
+  - **When too few are left:** if this would leave one facility or none, no region is left out for this reason, and all of them are in the draw. This happens when seats in every region, or in all but one, are filled at the same sitting. With only one facility left, everyone would know the place in advance; and
 - **Kept secret until everyone is ready:** the facility is not announced when it is drawn, so that no one has time to tamper with it or wait there to pressure the crew. The Public Archives Office keeps both results sealed until the roll has been called at every facility under [§11.4 Alternates](#114-alternates). It then opens them and announces the facility, and the other groups are released.
 
 <a id="142-the-randomizer-crew-draw"></a>
