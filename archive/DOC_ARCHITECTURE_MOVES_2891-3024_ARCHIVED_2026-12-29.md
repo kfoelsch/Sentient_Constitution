@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2891–3022
+# Archived doc_architecture move history: moves 2891–3024
 
 Archived on 2026-12-29 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -283,3 +283,5 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Three thousand and nineteenth move (Apply assembly weights after joint opening, 2026-12-29).** At the custodian's request, Subcore 19-D §§7.1.2, 7.1.5, and 9.3.3 separate the blind generation of codes and numbers from the public calculation of assembly seats. The area and priority assignments are sealed independently before the draw. Population weighting, randomized rounding, and selection occur only after both groups seal their results and the Public Archives Office opens all three records together.
 
 **Three thousand and twenty-second move (Open Subcore 19-D §7.1.2 with the rounding rule, custodian, asked in session, 2026-12-29; layout only).** The *Rounding to 100 chances* paragraph in *Population Weighting for Assembly Draws* moves from the end of the section to its opening, because it is the topic paragraph. Its wording is unchanged, and no duty, authority, threshold, or scope changes.
+
+**Three thousand and twenty-fourth move (Add unit tests for footer, retired-layer, cjs-operational-cluster, and cjs3-cluster-term-order audits — audit test batch 8, antigravity, asked in session, 2026-12-29; tooling tests only).** Added four self-contained `unittest` suites under `tools/` (covering `footer_audit.py`, the retired-layer audit, `cjs_operational_cluster_audit.py`, and `cjs3_cluster_term_order_audit.py`) and registered their four `-test` targets in `Makefile` and `tools/architecture/audit_registry.json`, lifting `Unit tests of the audits` from 104 to 108 and `make audit-report` to 228/228 PASS; zero constitutional or signed-off files touched.

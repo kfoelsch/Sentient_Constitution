@@ -900,7 +900,7 @@ Yearly reporting accounts for tax breaks, the profits-tax floor, and strategic i
 
 #### 10.5 Periodic Revalidation
 
-At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. A rising tax gap, a rising cost of complying, a fall in the share of taxpayers filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal is evidence that the rules need changing, and the assembly must say in its Act Record what it will change.
+At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. Several signals show that the rules need changing: a rising tax gap, a rising cost of complying, a fall in the share of taxpayers filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal. Where any of those appear, the assembly must say in its Act Record what it will change.
 
 ---
 

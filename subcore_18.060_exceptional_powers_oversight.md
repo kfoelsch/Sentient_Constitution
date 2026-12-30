@@ -29,7 +29,7 @@ Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_s
 
 <br>
 
-*In plain terms: the public bodies that can use force, hold sentients, or work in secret are the most dangerous a government has. Every one of them answers to the same rules: an accountable civilian commander, an oversight panel of the assembly that sees everything, approval before intrusive steps, review by an office it does not control, records that cannot be erased, secrecy that runs out, safe channels for staff who see wrongdoing, and a remedy for those harmed.*
+*In plain terms: the public bodies that can use force, hold sentients, or work in secret are the most dangerous a government has. Every one of them answers to the same rules. Each must have an accountable civilian commander, an oversight panel of the assembly that sees everything, approval before intrusive steps, and review by an office it does not control. Each must also keep records that cannot be erased, secrecy that runs out, safe channels for staff who see wrongdoing, and a remedy for those harmed.*
 
 **Purpose:** Subcore 18-F gives one standard for overseeing every organized body that holds exceptional powers, so that no public body escapes oversight because of its name, its secrecy, or the urgency of its work.
 
