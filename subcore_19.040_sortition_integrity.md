@@ -939,7 +939,10 @@ Priority for half of the places follows contribution credit:
 If too few sentients ask to serve, others are called, on these terms:
 
 - **Called by lot:** the office first repeats the call for volunteers. If places are still open, the pool draw fills them by lot from the other eligible sentients on the region's electorate roll, screened in the same way;
-- **Who is excused:** a [developing sentient](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) is not called, and neither is anyone who served in the year before. The office excuses anyone who objects on grounds of conscience, which includes declining the oath, or for whom serving would harm their health, their care for others, or their livelihood; and
+- **Who is excused:**
+  - **Developing sentients:** a [developing sentient](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) who has not asked to serve is never called. One who asks may serve in a youth place under [§10.2.2 Youth Places](#1022-youth-places);
+  - **Recent service:** anyone who served in the year before is not called; and
+  - **Conscience or hardship:** the office excuses anyone who objects on grounds of conscience, which includes declining the oath, or for whom serving would harm their health, their care for others, or their livelihood; and
 - **Refusing without a reason:** a sentient who is called, is not excused, and does not serve may be fined, but never more than the daily rate paid to a drawer who reports. Refusing has no other effect on their standing, vote, or rights. A refused excuse or a fine may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
 
 <a id="1025-during-the-year-and-after"></a>
@@ -957,18 +960,44 @@ These rules cover the members of a pool once it is filled:
 
 *In plain terms: each calendar year, every region holds its own draw for the sentients who will hold and watch the next calendar year's draws. It is held as strictly as a draw for a seat, because whoever could choose the pool could try to steer every draw after it.*
 
-The **pool draw** fills by lot the places in a facility's pool that [§10.2 Filling the Pools](#102-filling-the-pools) leaves to chance:
+The **pool draw** fills by lot the places in a facility's pool that [§10.2 Filling the Pools](#102-filling-the-pools) leaves to chance.
 
-- **Holding the draw:**
-  - **When and where:** each facility holds its own in the last month of each calendar year, for the pool of the next one. The Electoral Office publishes its day together with the days of the monthly draws under [§11.4 Monthly Vacancy Draws](#114-monthly-vacancy-draws). No location draw is needed, because each facility fills its own pool;
-  - **The two sides:** the coding group gives each entrant's number a code, and the picking group draws the codes for the open places; and
-  - **The crew:** a monthly location draw picks it from the facility's current pool, shortly beforehand, under [§10.6 Picking the Next Crew](#106-picking-the-next-crew). No one who asked for a place in the new pool serves in it;
-- **What it decides:**
-  - **Youth places, then equal balances:** the first round fills the youth places under [§10.2.2 Youth Places](#1022-youth-places). Where sentients with equal contribution credit balances compete for the last places given by priority, another round settles who gets them;
-  - **Requests first, then residents:** the next round fills the places left to lot from everyone else who asked. Only where too few asked, it fills the places still open from the region's other residents, under [§10.2.4 When Too Few Ask](#1024-when-too-few-ask);
-  - **Replacements:** it also draws more entrants, in order, to replace anyone who is excused or cannot serve; and
-  - **The institution limit:** an entrant who would take an institution past its published limit is passed over, and the office publishes the entry number and the reason; and
-- **Long lists:** where a list is too long for one token per entrant, the two sides draw numbers digit by digit instead. The coding group draws one secret number and adds it to every entry number to make the codes, starting again from the first number once it passes the last. The picking group draws numbers in the same range and skips any repeat.
+<a id="1031-when-and-where"></a>
+
+##### 10.3.1 When and Where
+
+Each facility holds its own pool draw in the last month of each calendar year, for the pool of the next one. The Electoral Office publishes its day together with the days of the monthly draws under [§11.4 Monthly Vacancy Draws](#114-monthly-vacancy-draws). No location draw is needed, because each facility fills its own pool.
+
+<a id="1032-who-runs-it"></a>
+
+##### 10.3.2 Who Runs It
+
+A crew from the facility's current pool runs the draw:
+
+- **Picking the crew:** a monthly location draw picks it shortly beforehand, under [§10.6 Picking the Next Crew](#106-picking-the-next-crew). No one who asked for a place in the new pool serves in it; and
+- **The two sides:** the coding group gives each entrant's number a code, and the picking group draws the codes for the open places.
+
+<a id="1033-the-rounds"></a>
+
+##### 10.3.3 The Rounds
+
+The places are filled in this order:
+
+1. **Youth places:** the first round fills the youth places under [§10.2.2 Youth Places](#1022-youth-places).
+2. **Equal balances:** where sentients with equal contribution credit balances compete for the last places given by priority, another round settles who gets them.
+3. **Requests, then residents:** the next round fills the places left to lot from everyone else who asked. Only where too few asked, it fills the places still open from the region's other residents, under [§10.2.4 When Too Few Ask](#1024-when-too-few-ask).
+4. **Replacements:** the last round draws more entrants, in order, to replace anyone who is excused or cannot serve.
+
+In every round, an entrant who would take an institution past its published limit is passed over, and the office publishes the entry number and the reason.
+
+<a id="1034-long-lists"></a>
+
+##### 10.3.4 Long Lists
+
+Where a list is too long for one token per entrant, the two sides draw numbers digit by digit instead:
+
+- **Coding:** the coding group draws one secret number and adds it to every entry number to make the codes, starting again from the first number once it passes the last; and
+- **Picking:** the picking group draws numbers in the same range and skips any repeat.
 
 <a id="104-oath-and-conflicts"></a>
 
