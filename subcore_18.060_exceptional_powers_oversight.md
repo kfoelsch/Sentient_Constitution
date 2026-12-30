@@ -118,7 +118,7 @@ These covered bodies are named now, each for the exceptional powers it holds:
   - the Special Enforcement Office under [Subcore 18-A §3.4 Special Enforcement Office](subcore_18.010_special_enforcement.md#34-special-enforcement-office); and
   - the Domestic Enforcement Office under [Subcore 18-C §5.1 Domestic Enforcement Office](subcore_18.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office);
 - **Defense:** the defense forces under [Subcore 18-G Defense](subcore_18.070_defense.md#subcore-18-g-defense);
-- **Intelligence and security:** the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office), for its counter-espionage investigations and its protective-security work, and any other public body that uses a counter-espionage power under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
+- **Intelligence and security:** the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office), for its counter-espionage investigations and its protective-security work. This also covers any other public body that uses a counter-espionage power under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
 - **Review:** the Exceptional Powers Review Office, for its own investigative powers, under §7.3 (*Who Reviews the Reviewer*).
 
 <a id="4-civilian-command"></a>
@@ -241,7 +241,7 @@ The Defense Office, the [Defense Readiness Office](z_subcore_offices/subcore_07.
 
 Intrusive steps are approved on these terms:
 
-- **Who approves:** a covert or intrusive measure, a detention beyond the first hours, and any use of force that is planned rather than immediate is authorized in advance by a forum, never by the covered body or its commanding authority;
+- **Who approves:** a covert or intrusive measure, a detention beyond the first hours, and any planned rather than immediate use of force must be authorized in advance by a forum. The covered body or its commanding authority never authorizes them;
   - **Searches and seizures:** entering a home, or searching or taking what belongs to a sentient, also meets [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). The forum's approval for it is a [warrant](z_subcore_definitions/privacy_and_information.md#defo-i9-warrant);
 - **What the request shows:** each request shows the facts, the authority, why less intrusive means will not do, how long the measure lasts, and who it reaches;
 - **Emergencies:** Where delay would defeat the purpose, the covered body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows. The measure ends unless a forum confirms it within the prompt-review window.
@@ -353,7 +353,7 @@ Reporting from inside is protected on these terms:
 Those affected are told and can seek a remedy on these terms:
 
 - **Notice:** A sentient subject to a covert measure is told what was done, by whom, and how to challenge it once the measure's release date under §8 (*Act Records and Expiring Secrecy*) arrives. That applies unless the oversight panel extends it on the same terms;
-- **Cleared sentients:** where an investigation closes without a finding against the sentient, it is told so, and its access, standing, and Act Records are restored as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-B (*Counter-Espionage Scope and Pre-Crisis Protocols*) requires;
+- **Cleared sentients:** where an investigation closes without a finding against the sentient, it is told so. Its access, standing, and Act Records are restored as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-B (*Counter-Espionage Scope and Pre-Crisis Protocols*) requires;
 - **Challenge:** any sentient affected may challenge a covered body's act before the forum the matter belongs to, and the covered body may not answer only that the matter is secret; and
 - **Remedy:** a remedy ordered is tracked to delivery by the Public Remedy and Restoration Office.
 

@@ -1386,7 +1386,7 @@ This subsection adds no duty to audit: the duty and its timing are in that revie
 The Integrity registrar handles audit intake, access-class registration, and non-adjudicative referrals:
 
 - **Intake and receipts:**
-  - It receives the result with the audited party, the period and scope covered, the method, the date, who commissioned and paid for the audit, any tie between the auditor and the audited party, the findings, and the audited party's response.
+  - It receives the result with the audited party, the period and scope covered, the method, and the date. The submission also includes who commissioned and paid for the audit, any tie between the auditor and the audited party, the findings, and the audited party's response.
   - It checks completeness only: each of those items is present, and the one lodging is the auditor, the audited party, or a forum or certifier that holds the result.
   - It gives a dated receipt that says the lodging is complete or lists what is missing.
 - **Register, routing, and notice:**
@@ -1554,7 +1554,7 @@ It is a separate office from the Backup Record Authority. Staff of one do not st
 
 It acts and takes custody in these four situations:
 
-- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, it enters and holds each version that a record-opening authority authorizes for a Standing Record it holds. Each Standing Record stays whole with one custodian.
+- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, it handles operator Standing Records in the affected scope. It enters and holds each version that a record-opening authority authorizes for a Standing Record it holds. Each Standing Record stays whole with one custodian.
   - **Custody during the gap:**
     - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) passes to its custody. Those offices are already excluded from every operator Standing Record, and that office enters no further version.
     - A custodian outside the line keeps custody and, during the gap, enters each version that the Backup Record Authority or a forum authorizes.
@@ -1567,7 +1567,7 @@ It acts and takes custody in these four situations:
       - the notice and chance to contest in [Chapter Five §6.5 Changing Seat Rules and Seat Holders](core_05.000_charters.md#65-changing-seat-rules-and-seat-holders) have run; and
       - the named custodian takes custody by a logged transfer.
 - **An excluded custodian with no substitute:** This applies where the named custodian is excluded for one Standing Record under *Conflicted custodian on a single Standing Record*. If the System Charter, Institutional Charter, or Charter Role Map names no substitute holder, it holds that Standing Record and no other.
-- **A custodian that cannot continue:** Where a forum finds that the named custodian is dissolved, captured, or unable to hold records, and no successor is named, it takes custody of the Standing Records that custodian held, so custody does not lapse.
+- **A custodian that cannot continue:** A forum may find that the named custodian is dissolved, captured, or unable to hold records, with no successor named. It then takes custody of the Standing Records that custodian held, so custody does not lapse.
 - **No route named:** It is the default custodian where *No self-custody* sends a Standing Record to independent verification and the System Charter or Institutional Charter or backup designation names none. A forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) stays available.
 
 <a id="942-what-it-does"></a>

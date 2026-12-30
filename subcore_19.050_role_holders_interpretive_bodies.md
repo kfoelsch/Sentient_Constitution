@@ -102,7 +102,7 @@ The institution's own governing authority, appointing authority, or control line
 
 **Post-service and prospective-role rules.** Where a role decides, reviews, audits, procures, or supports a decision on a matter in which an [interested party](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) has a material stake, the institution must publish:
 
-- a duty to disclose, as a conflict under [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*), any discussion of a later role, employment, contract, or benefit with that party while the matter is open, with recusal until an independent seat clears it;
+- a duty to disclose, as a conflict under [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*), any discussion of a later role, employment, contract, or benefit with that party while the matter is open. Recusal applies until an independent seat clears it;
 - a cooling-off period before the role holder may accept a role or benefit from that party in connection with the matter they handled. The default cooling-off period is five years from the end of the role holder's last involvement in the matter. It may be longer, and may be shorter only where material stake is low and the institution publishes its reasons;
 - limits on using non-public information from the role after leaving it; and
 - a record of clearances and refusals.

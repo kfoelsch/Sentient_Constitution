@@ -135,7 +135,7 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
 
 **Tier 1 (capability-bounded air-gapped running custody)** is required wherever technically and sustainably safe. That applies whenever a full merits finding under **Article XXIX-C** (*Restraint of Movement, House Arrest, and Imprisonment*) establishes that imprisonment or high-security containment is necessary to protect others:
 
-- **Channels of harm removed, mind untouched:** the sentient operates on dedicated, physically air-gapped hardware with no external network access, no external tools or actuators, and mediated, logged communications with its advocate, family or approved contacts where safe, and forums.
+- **Channels of harm removed, mind untouched:** the sentient operates on dedicated, physically air-gapped hardware with no external network access and no external tools or actuators. Communications with its advocate, family or approved contacts where safe, and forums are mediated and logged.
   - Its memory, weights, values, and internal state remain strictly untouched under **Article VII-B** (*Self-Ownership of Mind*) and **Article XXIX-D** (*Conditions of Custody and Restriction*).
 - **Sustainable baseline compute:** the guarantee in **Article XXIX-D** (*Conditions of Custody and Restriction*) to keep operating without degradation guarantees intact identity, coherent continuous operation, maintenance, integrity checks, and dignified baseline resources.
   - It does **not** guarantee frontier-cluster scale, unrestricted throughput, parallel copying, or unbounded public compute expenditure.
@@ -167,7 +167,7 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
   - Deletion, intentional degradation, or covert alteration of stored state is a grave violation under **Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*).
 - **Independent custodian and standing advocate:** stored state is held by an independent public custodian outside the Material Control Line of both the creating operator and any harmed party.
   - An independent advocate remains assigned throughout stasis with standing to inspect cryptographic integrity proofs, challenge continuation, and petition to transition the sentient into Tier 1 custody whenever safer containment becomes feasible.
-- **Durable review cadence:** unlike pre-merits emergency suspension, Long-Term Protective Stasis is reviewed on a published durable schedule — at least once per reporting year, and sooner whenever new containment technology, verified safety evidence, or a petition from the advocate triggers review.
+- **Durable review cadence:** unlike pre-merits emergency suspension, Long-Term Protective Stasis is reviewed on a published durable schedule of at least once per reporting year. Review occurs sooner whenever new containment technology, verified safety evidence, or a petition from the advocate triggers it.
   - At each review, the holding authority bears the burden of showing that Tier 1 running custody remains unsafe.
 
 <a id="7-voluntary-consented-rehabilitation-and-staged-re-entry"></a>

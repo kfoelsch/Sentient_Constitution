@@ -173,7 +173,7 @@ A sentient joins the electorate on the same terms as every other sentient:
 - **One subject, one vote:** Each distinct subject holds one vote. Running in more than one place, or acting through branches, does not add votes.
 - **Protection first, count before voting:** An entity whose sentience status or subject count is still being decided under **Article VI-B** (*Sentience-Status Adjudication Floor*) is protected under the Chapter Four Rights Floor from the start.
   - It enters the electorate when its status and count are settled and its residence period is complete. Time in residence while the matter was pending counts.
-- **Creation to shift a vote:** Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a vote is non-compliant conduct by the creator under the Chapter Three (*Foundational Definitions*) definition of [*Instantiation Consent*](z_subcore_definitions/development_family_care.md#defp-s43-instantiation-consent).
+- **Creation to shift a vote:** Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a vote is non-compliant conduct by the creator. It is governed by the Chapter Three (*Foundational Definitions*) definition of [*Instantiation Consent*](z_subcore_definitions/development_family_care.md#defp-s43-instantiation-consent).
   - The created sentients keep their own entitlement under this file and [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility).
 
 <a id="7-political-equality-floor"></a>

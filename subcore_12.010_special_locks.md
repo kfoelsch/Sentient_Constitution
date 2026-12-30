@@ -719,7 +719,7 @@ The lock attaches to each sentient whose own verified conduct was such a failure
 A risk is *at scale* when it is material to others under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and either what carries it is Class C or higher, or it could cause [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) to anyone. The lock closes risk-management influence at scale and reduces ongoing operations to a safe scale without touching ordinary work or passive holdings:
 
 - **Gated pathway:**
-  - **Positions:** every office, seat, role, contract, or arrangement, in any field, through which the subject can decide, approve, direct, set the conditions for, advise on, audit, or otherwise influence how a material risk at scale to others is taken or managed;
+  - **Positions:** every office, seat, role, contract, or arrangement in any field through which the subject can decide, approve, direct, or set the conditions for material risk at scale to others. This also includes positions that advise on, audit, or otherwise influence how such risk is taken or managed;
   - **Expansion:** beginning or expanding material risk-taking at scale, in any field, by taking on new authority, by forming, leading, controlling, or owning an Operating Party that does, or by more reach, users, automation, speed, or leverage;
   - **Money for control:** funding such risk-taking in exchange for control over it; and
   - **Through others:** doing any of these through a nominee, proxy, system, or successor.
@@ -735,7 +735,7 @@ A risk is *at scale* when it is material to others under [Domain-Specific Materi
   - **Holdings and protections:**
     - passive holdings, such as shares, savings, and funds:
       - **What is open:** the subject may keep and acquire them, and receive what they pay.
-      - **What is closed:** the subject may not use them for any influence over risk. The subject may not vote them on how material risks at scale are taken or managed or on who holds the positions that manage them, take a board seat on their strength, give directions, or attach conditions to the money. Money given in exchange for control stays closed.
+      - **What is closed:** the subject may not use them for any influence over risk. The subject may not vote them on how material risks at scale are taken or managed, or on who holds the positions that manage them. Nor may the subject take a board seat on their strength, give directions, or attach conditions to the money. Money given in exchange for control stays closed.
       - **Sway in practice:** a holding that gives sway in practice, such as by its size, a side agreement, a debt, or a threat to withdraw it, is not passive; or
     - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict), including speech, petition, testimony, defense, protected reporting, and the subject's own vote.
 
@@ -839,7 +839,7 @@ Lifting the lock requires independent technical verification of structural safet
 The lock never reaches bodily reproduction and never harms or deletes any existing sentient:
 
 - **Never bodily reproduction:** this lock never reaches bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*) for every sentient.
-- **Never harms existing sentients** (**Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*)): it never reduces the rights of, or authorizes deleting, terminating, or altering, any sentient already created.
+- **Never harms existing sentients** (**Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*)): it never reduces the rights of any sentient already created. Nor does it authorize deleting, terminating, or altering any such sentient.
 - **Protections preserved:** [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) applies in full.
 
 ---

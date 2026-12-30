@@ -334,7 +334,7 @@ The effective tax rate is measured across the full corporate group and treats pa
 Top-up collection and shared minimum agreements keep the floor binding:
 
 - **Top-up:** where a business's effective tax rate falls below the profits-tax floor, the revenue office collects the difference as a top-up tax. Every polity that taxes profits enacts the top-up by general rule.
-- **Shared minimum agreements:** a polity joins, and collects top-up tax under, any agreement among polities that sets a minimum tax on profits at or above the profits-tax floor, and never sets its own floor lower than such an agreement.
+- **Shared minimum agreements:** a polity joins, and collects top-up tax under, any agreement among polities that sets a minimum tax on profits at or above the profits-tax floor. It never sets its own floor lower than such an agreement.
 
 <a id="454-outside-the-floor"></a>
 

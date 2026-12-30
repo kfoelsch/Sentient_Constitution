@@ -264,7 +264,7 @@ Structure of this subsection:
 Provisions and conditions within [§4.1.1 Rights-Floor Waiver Conduct](#411-rights-floor-waiver-conduct) through [§4.1.3 Post-Employment Mobility-Restriction Conduct](#413-post-employment-mobility-restriction-conduct) are **never binding** and have **no operative effect**.
 
 - They do not defeat, narrow, or foreclose Rights-Floor protections, challenge or **standing** rights, audit or verification rights, or **Article XXIX-A** (*Justice Objective and Scope*) pathways.
-- **NDAs** and **confidentiality** terms are **void** and **without operative effect** to the extent they would **suppress** **disclosure** or **cooperation** necessary for **accountability** for **criminal** conduct (including **reporting** to **competent** **criminal** or **oversight** process) or for **anti-constitutional misconduct** within **this file’s** scope.
+- **NDAs** and **confidentiality** terms are **void** and **without operative effect** where they would **suppress** **disclosure** or **cooperation** necessary for **accountability** for **criminal** conduct. This includes **reporting** to **competent** **criminal** or **oversight** process, as well as **anti-constitutional misconduct** within **this file’s** scope.
 - Actors must not treat them as lawful authority for selective compliance, evidence destruction, forum shopping, or reincorporation arbitrage.
 
 <a id="415-criteria-routing"></a>

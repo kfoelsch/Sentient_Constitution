@@ -331,7 +331,7 @@ Every decision follows one fixed processing order of eight steps, set out in [Su
 - **How the tracks meet:**
   - **Independence:** remedy, correction, safeguards, and locks come from the violation Standing Record alone, and contribution is not an input to them ([Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)). The one exception is help given after the violation, which can count as restitution under [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy).
   - **Lock precedence** ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)): an applicable standing lock controls the gated pathway it attaches to, and no contribution result opens a blocked gated pathway.
-  - **Enforceable, and routed only when it qualifies:** practical enforceability is verified before the decision stands, and only a qualifying Violation Axis slot 7–9 finding goes to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), where anti-constitutional-misconduct designation (ACMD) is at issue.
+  - **Enforceable, and routed only when it qualifies:** practical enforceability is verified before the decision stands. Only a qualifying Violation Axis slot 7–9 finding goes to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), where anti-constitutional-misconduct designation (ACMD) is at issue.
 
 <a id="45-inspection-and-outage-continuity"></a>
 #### 4.5 Inspection and Outage Continuity
