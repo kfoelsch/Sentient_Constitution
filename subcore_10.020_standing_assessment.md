@@ -1092,7 +1092,7 @@ The network keeps everything the standing system runs on:
 Each office does its own part and sees no more than that part needs:
 
 - **Four seats, four permissions:** each seat in [§7.1 Separation of Duties](#71-separation-of-duties) is a separate permission. The network refuses an act that would put seats together that must stay apart, or that [§7.4 No Self-Custody](#74-no-self-custody) excludes.
-- **What a gatekeeper sees:** the answer to a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) for one gated pathway, and never the Standing Record. Those who run a waiting line learn only whether credit covers that use, and those who fill a pool under [Subcore 19-D §10.1.3 Filling the Pools](subcore_19.040_sortition_integrity.md#1013-filling-the-pools) learn only the order of priority.
+- **What a gatekeeper sees:** the answer to a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) for one gated pathway, and never the Standing Record. Those who run a waiting line learn only whether credit covers that use, and those who fill a pool under [Subcore 19-D §10.2 Filling the Pools](subcore_19.040_sortition_integrity.md#102-filling-the-pools) learn only the order of priority.
 
 <a id="7113-custody-means-permission"></a>
 ##### 7.11.3 Custody Means Permission

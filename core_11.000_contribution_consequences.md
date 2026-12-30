@@ -317,7 +317,7 @@ Credit stays personal, private, and apart from standing:
   - **Personal:** it belongs to the sentient who earned it. It cannot be sold, given away, inherited, bought, or turned into money.
   - **Kept on the Standing Network:** no office owns the balance. It is an account of its own on the shared network that keeps Standing Records ([Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network)).
 - **What it may be used for:**
-  - **Two uses only:** the balance may be spent under section 4.6.3, and it may set the order of priority among those who ask to join a pool under [Subcore 19-D §10.1.3 Filling the Pools](subcore_19.040_sortition_integrity.md#1013-filling-the-pools). Joining a pool spends no credit.
+  - **Two uses only:** the balance may be spent under section 4.6.3, and it may set the order of priority among those who ask to join a pool under [Subcore 19-D §10.2 Filling the Pools](subcore_19.040_sortition_integrity.md#102-filling-the-pools). Joining a pool spends no credit.
   - **Every other use is banned:** no one may ask for, disclose, rank by, or rely on a balance for any other purpose, such as a job, a loan, insurance, or a judgment of someone's worth. The sentient's consent does not change this.
   - **Misuse is a violation:** any other use is violation conduct, on the same terms as the prohibited aggregation in [Chapter Thirteen §3.1.2 What No One May Do](core_13.000_final_effect_restoration_enforcement.md#312-what-no-one-may-do).
 - **What it never touches:**

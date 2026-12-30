@@ -950,7 +950,7 @@ Evaluators assess these patterns as follows:
   - [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*);
   - [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Due-Process Safeguards, Remedy, and Prevention*).
 - Read with:
-  - [Subcore 19-D §9 Public Draws](subcore_19.040_sortition_integrity.md#9-public-draws);
+  - [Subcore 19-D §11 Public Draws](subcore_19.040_sortition_integrity.md#11-public-draws);
   - [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity); and
   - [Chapter Seven §4 Appointment by Sortition](core_07.000_independent_bodies.md#4-appointment-by-sortition) (7.000 §4).
 
