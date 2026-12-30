@@ -500,7 +500,7 @@ Class-aligned revenue and access-burden minimum
     - Commercial API, compute, bandwidth, queue-priority, model-access, or high-volume interface charges should be assessed against whether they place costs on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access.
     - Where a **Class C** system becomes de facto necessary for **Class A** or **Class B** dependents, fiscal treatment must be reviewed with classification.
 
-    **Primary assessment:** Reviewers must evaluate classification, essentiality, dependency, fee basis, disclosure, contestability, priority rules, externalized costs, commercial-scale use, concentration or gatekeeper rents, and reclassification evidence together. Commercial API, compute, bandwidth, queue-priority, model-access, or high-volume interface charges should be assessed against whether they place costs on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access. Where a **Class C** system becomes de facto necessary for **Class A** or **Class B** dependents, fiscal treatment must be reviewed with classification.
+    **Primary assessment:** Reviewers must evaluate classification, essentiality, dependency, fee basis, disclosure, contestability, priority rules, externalized costs, commercial-scale use, concentration or gatekeeper rents, and reclassification evidence together. Assess commercial API, compute, bandwidth, queue-priority, model-access, and high-volume interface charges against who bears them. Those costs must fall on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access. Where a **Class C** system becomes de facto necessary for **Class A** or **Class B** dependents, fiscal treatment must be reviewed with classification.
 <a id="class-aligned-revenue-and-access-burden-minimum-c"></a>
 - **What must hold**
   - **Primary failure:** A revenue or charge structure fails if it:
@@ -688,7 +688,7 @@ Temporal discipline and revalidation
 - **How to measure and assess**
   - **Primary measure:** the restriction category, affected parties, rights-collision analysis where applicable, sunset date or event, review cadence, reauthorization rule, forum-review route, and evidence that the restriction remains necessary and least-restrictive during each review period
 
-    **Primary assessment:** Evaluation must verify the restriction category, affected parties, rights-collision analysis where applicable, sunset date or event, review cadence, reauthorization rule, forum-review route, and evidence that the restriction remains necessary and least-restrictive during each review period.
+    **Primary assessment:** Evaluation must verify the restriction category, affected parties, rights-collision analysis where applicable, sunset date or event, and review cadence. It must also verify the reauthorization rule, forum-review route, and evidence that the restriction remains necessary and least-restrictive during each review period.
 <a id="temporal-discipline-and-revalidation-c"></a>
 - **What must hold**
   - **Primary failure:** Temporary, emergency, access, disclosure, participation, interoperability, exit, restoration, standing, or governance restrictions that persist by inertia, convenience, unresolved ownership, cost avoidance, or unfinished migration.

@@ -148,7 +148,7 @@ Every method must satisfy four core constraints:
 
 *In plain terms: serious collective decisions need a real process: hear affected parties first, publish how weighting works, handle rights conflicts openly, treat emergencies as narrow and temporary, and leave the door open when reality diverges from the plan.*
 
-Where material disagreement requires a **binding stakeholder choice** within an already-authorized system, institution, or bounded decision domain, the process must comply with the following Chapter Three (*Foundational Definitions*) definitions (operative specification and O/M/A/C decomposition reside there):
+This section applies where material disagreement requires a **binding stakeholder choice** within an already-authorized system, institution, or bounded decision domain. The process must comply with the following Chapter Three (*Foundational Definitions*) definitions (operative specification and O/M/A/C decomposition reside there):
 
 - **Structured sequence, local deliberation first, plural evaluation, reopening:** [Binding Stakeholder Choice — Decision-Resolution Requirements](z_subcore_definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
 - **Stakeholder representation and weight limits:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](z_subcore_definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (also cross-referenced from [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility)).

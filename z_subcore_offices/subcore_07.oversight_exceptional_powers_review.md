@@ -13,7 +13,7 @@
 
 <br>
 
-Exceptional Powers Review Office is the constitutional owner of the **independent review of how every exceptional-powers body uses force, detention, and covert measures**, and of the **investigation of deaths, serious injuries, and complaints of abuse** by those exceptional-powers bodies.
+Exceptional Powers Review Office is the constitutional owner of the **independent review of how every exceptional-powers body uses force, detention, and covert measures**. It also owns the **investigation of deaths, serious injuries, and complaints of abuse** by those exceptional-powers bodies.
 
 ---
 

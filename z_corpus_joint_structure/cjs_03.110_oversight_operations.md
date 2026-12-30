@@ -1082,7 +1082,7 @@ Integrity-trigger routing chain
 - **How to measure and assess**
   - **Primary measure:** intake, triage, evidence custody, independence review, recusal or anti-self-judging controls, cross-institution escalation, forum or specialist support, remediation, disclosure, and referral duties are assigned to the correct owner sections and remain auditable across transfers
 
-    **Primary assessment:** Evaluation must verify that intake, triage, evidence custody, independence review, recusal or anti-self-judging controls, cross-institution escalation, forum or specialist support, remediation, disclosure, and referral duties are assigned to the correct owner sections and remain auditable across transfers.
+    **Primary assessment:** Evaluation must verify that intake, triage, evidence custody, independence review, recusal or anti-self-judging controls, and cross-institution escalation are assigned to the correct owner sections. It must also verify forum or specialist support, remediation, disclosure, and referral duties remain auditable across transfers.
 <a id="integrity-trigger-routing-chain-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -1142,7 +1142,7 @@ Selection-funding integrity controls
 <a id="shared-anti-capture-control-stack"></a>
 Shared anti-capture control stack
 
-*In plain terms: where corruption, fraud, self-dealing, procurement or assurance capture, concealed-interest abuse, retaliation-linked concealment, or similar failures could materially affect implementation, the owner text must map controls, protect intake and evidence, and assign accountable response duties.*
+*In plain terms: this rule applies where corruption, fraud, self-dealing, procurement or assurance capture, concealed-interest abuse, retaliation-linked concealment, or similar failures could materially affect implementation. The owner text must map controls, protect intake and evidence, and assign accountable response duties.*
 
 - **What it is**
   - **In scope:** Where corruption, fraud, self-dealing, procurement capture, assurance capture, concealed-interest abuse, retaliation-linked concealment, or comparable integrity failure could materially affect implementation duties, the relevant owner text must maintain:

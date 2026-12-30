@@ -230,7 +230,7 @@ Classification, sanctions, standing measurement, adjudicative workflow, and proc
 
 #### 8.2 Non-Canonical Heuristics and Layer Boundaries
 
-Slot-flavored or classification-flavored language in Chapter Twenty (*Non-Regression*), in this file, or in **Chapter Twenty-One** (*Amendment and Ratification*) operates only as a **trigger or referral heuristic** for routing to canonical owners and is **non-canonical** for final offense classification.
+Slot-flavored or classification-flavored language in Chapter Twenty (*Non-Regression*), in this file, or in **Chapter Twenty-One** (*Amendment and Ratification*) operates only as a **trigger or referral heuristic** for routing to canonical owners. It is **non-canonical** for final offense classification.
 
 Cross-layer drift is **non-compliant** under this section:
 
@@ -240,7 +240,7 @@ Cross-layer drift is **non-compliant** under this section:
   - reader-guidance prose elevated to operative effect; or
   - inference from review-trigger language.
 
-Future additions that touch offense-flavored, sanction-flavored, or classification-flavored language must include an explicit non-relocation pointer to the canonical owner home in the [Chapter One (*Constitutional Map*) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), read with [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#owner-non-relocation).
+Future additions that touch offense-flavored, sanction-flavored, or classification-flavored language must include an explicit non-relocation pointer. That pointer must name the canonical owner home in the [Chapter One (*Constitutional Map*) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), read with [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Chapter Twenty (*Non-Regression*) layer routing index</span></strong></summary>

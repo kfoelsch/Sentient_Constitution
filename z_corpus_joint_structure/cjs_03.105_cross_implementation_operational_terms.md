@@ -173,7 +173,7 @@ Constitutional enforcement role
 - **How to measure and assess**
   - **Primary measure:** the constitutional source, forum or institutional authorization, technical-standard basis where material, auditability, chain of custody, dependency and system-impact analysis, disclosure limits, contest route, and coordination with the lead forum family under primary-stakes routing
 
-    **Primary assessment:** Reviewers must verify the constitutional source, forum or institutional authorization, technical-standard basis where material, auditability, chain of custody, dependency and system-impact analysis, disclosure limits, contest route, and coordination with the lead forum family under primary-stakes routing.
+    **Primary assessment:** Reviewers must verify the constitutional source, forum or institutional authorization, technical-standard basis where material, auditability, and chain of custody. They must also verify dependency and system-impact analysis, disclosure limits, contest route, and coordination with the lead forum family under primary-stakes routing.
 <a id="constitutional-enforcement-role-c"></a>
 - **What must hold**
   - **Primary failure:** Constitutional enforcement when technical complexity is used to avoid contestability, displace the lead forum, hide evidence, bypass independent investigation, weaken local rights safeguards, or convert standards maintenance into coercive command without lawful authorization.

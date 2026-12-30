@@ -245,7 +245,7 @@ This file is the constitutional owner of definitions on **institutional certific
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Verify the materially in-scope data types the Institution handles outside any System, their classification and handling, the required reevaluation schedule, and that the findings are recorded in the Institutional Certification Record without repeating a System's data evaluation.
+    **Primary assessment:** Verify the materially in-scope data types the Institution handles outside any System, their classification and handling, and the required reevaluation schedule. Confirm that the findings are recorded in the Institutional Certification Record without repeating a System's data evaluation.
 <a id="institutional-data-types-and-handling-c"></a>
 - **What must hold**
   - **Primary failure:** Omit materially in-scope data handled outside any System, apply a less restrictive classification where a more restrictive one applies, omit required reevaluation, or duplicate or replace a System's own data-types findings.

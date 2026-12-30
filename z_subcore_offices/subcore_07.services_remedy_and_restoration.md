@@ -129,7 +129,7 @@ Public Remedy and Restoration Office is the constitutional owner of **public adm
 
 <br>
 
-*In plain terms: this office meets every test for an Independent Office, receives protected funding tied to the remedy-parity floor, shares no decision-makers with enforcement or adjudicative benches, and cannot be punished for reporting backlogs or parity failures.*
+*In plain terms: this office meets every test for an Independent Office and receives protected funding tied to the remedy-parity floor. It shares no decision-makers with enforcement or adjudicative benches, and cannot be punished for reporting backlogs or parity failures.*
 
 The Public Remedy and Restoration Office is an Independent Office and meets [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) in full, and adds the two subsections below.
 
