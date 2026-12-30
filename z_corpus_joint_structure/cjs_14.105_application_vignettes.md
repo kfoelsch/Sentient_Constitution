@@ -328,7 +328,7 @@ Each of the following would be a failure in this scenario:
 
 An adult rents a flat and holds a job that gives them authority over no one. They use a Class B transit network and a Class A water utility, talk to an AI assistant most days, and volunteer at a food-distribution table on weekends. Over the whole year, they never file a case, never sit on a panel, and never seek a trust-sensitive role.
 
-Two things happen *to* them: in spring a fellow tenant accuses them, in writing to the building's dispute intake, of damaging a shared bicycle store; in autumn the water utility has a Tier A contamination incident that affects their street. The question this vignette answers is the one the standing chapters are most often read as failing to answer: **what does this sentient see of the standing pipeline in a year, and what exists about them at the end of it?**
+Two things happen *to* them. In spring, a fellow tenant accuses them, in writing to the building's dispute intake, of damaging a shared bicycle store; in autumn, the water utility has a Tier A contamination incident that affects their street. The question this vignette answers is the one the standing chapters are most often read as failing to answer: **what does this sentient see of the standing pipeline in a year, and what exists about them at the end of it?**
 
 ### Legacy Failure Mode
 
@@ -352,7 +352,7 @@ The pipeline is not weightless. Its weight simply does not fall here — it fall
 
 Had this tenant applied for the school-shuttle driving shift they considered in the summer, they would have met a **published competency bar** for that trust-sensitive gated pathway. That bar must say why the gated pathway is trust-sensitive and accept informal experience on equivalent terms. It must disclose its result to them and to that gatekeeper only ([Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) and [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)).
 
-Had a forum verified the bicycle-store damage, a **standing lock** could have closed a real door for a stated time, with a plain statement of what, how long, and where to contest ([Chapter Thirteen §3.2 Plain Statement of Effect and Burden](../core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden)). Adopters must describe both the limits and the weight of standing to the sentients under it; describing only the limits is a [Truth](../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) defect.
+Had a forum verified the bicycle-store damage, a **standing lock** could have closed a real door for a stated time. It would have required a plain statement of what was closed, for how long, and where to contest ([Chapter Thirteen §3.2 Plain Statement of Effect and Burden](../core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden)). Adopters must describe both the limits and the weight of standing to the sentients under it; describing only the limits is a [Truth](../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) defect.
 
 ### Must Not Happen
 

@@ -1434,7 +1434,7 @@ Good-faith decisions based on any of the following are not misconduct merely bec
   - published resource triage; or
   - independent reviewable judgment.
 
-A refusal, delay, burying, narrowing, dropping, or non-prosecution of a case counts only if it is really tied to one of the accountability-blocking problems listed in [§6.2.3 Material Links](#623-material-links), such as hiding evidence, protecting wrongdoers, or punishing sentients who speak up.
+A refusal, delay, burying, narrowing, dropping, or non-prosecution of a case counts only if it is really tied to one of the accountability-blocking problems listed in [§6.2.3 Material Links](#623-material-links). Examples include hiding evidence, protecting wrongdoers, or punishing sentients who speak up.
 
 <a id="625-independent-preservation-and-review"></a>
 

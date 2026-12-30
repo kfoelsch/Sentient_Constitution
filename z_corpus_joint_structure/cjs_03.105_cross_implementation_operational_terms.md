@@ -223,7 +223,7 @@ Critical system steward
 <a id="delegated-body-and-forum-role-pointer"></a>
 Delegated body and forum-role pointer
 
-*In plain terms: delegated binding bodies, lawful independent forums, backup activation, and representative treatment use the procedural definitions and compliance tests in **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*), after the role's authority, competency clearance, and standing status are checked.*
+*In plain terms: delegated binding bodies, lawful independent forums, backup activation, and representative treatment use the procedural definitions and compliance tests in **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*). Those apply after the role's authority, competency clearance, and standing status are checked.*
 
 - **What it is**
   - **In scope:** Delegated binding bodies, lawful independent forums, backup activation, and representative treatment use the procedural definitions and compliance tests in **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*) after this role preface is satisfied.

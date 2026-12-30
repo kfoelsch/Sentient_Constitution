@@ -150,7 +150,7 @@ This Subcore leaves:
 
 <br>
 
-**System alignment certification** exists to answer one question for a stated scope and review schedule: Has the system shown constitutional alignment well enough for certification, conditional certification, validation, recertification, continued reliance, deployment, or material fulfillment of or release from certification conditions?
+**System alignment certification** exists to answer one question for a stated scope and review schedule. Has the system shown constitutional alignment well enough for certification, conditional certification, validation, recertification, continued reliance, deployment, or material fulfillment of or release from certification conditions?
 
 - A certification is not a popularity score, a forever pass, or a way to skip rights review.
 - It is a time-bound, challengeable statement of what is known about the system's alignment right now.

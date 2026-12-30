@@ -388,7 +388,7 @@ These are the benefit-route descriptors and what each one measures in Question 2
 
 **Catalog completeness.** If an implementation shows several descriptors in one row or under one label, that row or label must map back to every descriptor that applies. This catalog sets only the descriptor names and what each one measures in Question 2. The Question 3 rules (attachment, remedies, locks, clearances, and other standing effects) are found only in [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
-The descriptors, one table for each of the five domains (*Bodily Safety, Relationships, Care, and Agency*, *Repair, Property, and Resources*, *Knowledge, Education, Records, and Discovery*, *Systems and Constitutional Operation*, and *Ecology and Diligence*), are in [Subcore 10-C §3 Contribution Route Descriptors](subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors).
+The descriptors appear in [Subcore 10-C §3 Contribution Route Descriptors](subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors), with one table for each of the five domains. Those domains are *Bodily Safety, Relationships, Care, and Agency*, *Repair, Property, and Resources*, *Knowledge, Education, Records, and Discovery*, *Systems and Constitutional Operation*, and *Ecology and Diligence*.
 
 #### 5.2 Violation Route Descriptor Catalog and Measurement Roles
 

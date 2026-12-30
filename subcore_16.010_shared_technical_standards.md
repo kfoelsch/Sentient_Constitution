@@ -14,7 +14,7 @@
 
 <br>
 
-Subcore 16-A is the constitutional owner of the **rules for shared technical standards kept by technical forums**: how they are made, how far they bind, when a forum may depart from one, recognition across adopters, and the limits on research funding.
+Subcore 16-A is the constitutional owner of the **rules for shared technical standards kept by technical forums**. It sets how they are made, how far they bind, when a forum may depart from one, recognition across adopters, and the limits on research funding.
 
 ### 1. Purpose, Role, and Scope
 

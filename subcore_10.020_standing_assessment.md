@@ -1548,7 +1548,7 @@ It is modeled on [§9.3 Backup Record Authority](#93-backup-record-authority) an
 
 ##### 9.4.1 Where It Sits and When It Acts
 
-The **Institutional** forum family, or the local forum where the Chartered Party acts and the sentients it affects live, keeps one Backup Record Custodian, or a functionally equivalent arrangement, with the same independence and contest expectations as an intake triage body.
+The **Institutional** forum family, or the local forum where the Chartered Party acts and the sentients it affects live, keeps one Backup Record Custodian or a functionally equivalent arrangement. That custodian carries the same independence and contest expectations as an intake triage body.
 
 It is a separate office from the Backup Record Authority. Staff of one do not staff the other, and nobody supervises both on the same Standing Record, because no office may both verify and enter a Standing Record. It is bound by the recusal and anti-self-judging rules of **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and publishes its reasons.
 

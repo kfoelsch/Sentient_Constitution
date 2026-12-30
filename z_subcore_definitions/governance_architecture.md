@@ -113,7 +113,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 <br>
 
-*In plain terms: the Contest Seat is the role that receives and reviews a challenge to a particular act or its Act Record, orders correction or limits where authorized, and sends any issue it cannot decide to the proper independent path. Receiving a complaint is not enough if the recipient cannot review or route it.*
+*In plain terms: the Contest Seat is the role that receives and reviews a challenge to a particular act or its Act Record. It orders correction or limits where authorized, and sends any issue it cannot decide to the proper independent path. Receiving a complaint is not enough if the recipient cannot review or route it.*
 
 - **What it is**
   - **In scope:**

@@ -228,7 +228,7 @@ The sending institution gives the receiving body a **handover package** for each
 - **The sentients:** who is affected, how to reach them, and any accommodation, language, or safety measure in place; and
 - **A contact:** a named role holder who answers the receiving body's questions.
 
-The package is handed over within the Tier A intake target of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the sending institution cannot or will not hand it over, the receiving body asks whoever holds the case files for them, a forum orders them released if they are refused, and the failure is a missed window of its own.
+The package is handed over within the Tier A intake target of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the sending institution cannot or will not hand it over, the receiving body asks whoever holds the case files for them. A forum orders them released if they are refused, and the failure is a missed window of its own.
 
 <a id="52-how-data-moves"></a>
 #### 5.2 How Data Moves

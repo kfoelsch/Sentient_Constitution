@@ -198,7 +198,7 @@ An institution crosses a declaration threshold when, counting together the insti
 - **net wealth** (assets less debts) exceeds 50 times the median local yearly wage; or
 - **yearly income** exceeds 50 times the median local yearly wage.
 
-An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, and is not a major influencer, does not declare; the covered body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
+An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, and is not a major influencer, does not declare. The covered body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
 <a id="44-power-to-require-exemptions-and-scaling"></a>
 #### 4.4 Power to Require, Exemptions, and Scaling
@@ -331,7 +331,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 - **What was found:**
   - every mismatch and flag about it, with its answer and the outcome.
 
-**An Essential Record:** each major-influencer record is an [Essential Record](../z_subcore_definitions/forums_and_routing.md#defa24-essential-record). Its physical backup is held as [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
+**An Essential Record:** each major-influencer record is an [Essential Record](../z_subcore_definitions/forums_and_routing.md#defa24-essential-record). Hold its physical backup as [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides. Keep it in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
 
 **Kept, not erased:** a party that stays below every threshold for a full gift-aggregation period is marked as no longer current. Its major-influencer record is kept, and is corrected only under §10 (*Records, Audit, and Challenge*).
 

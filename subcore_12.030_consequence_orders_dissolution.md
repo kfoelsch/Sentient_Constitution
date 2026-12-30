@@ -34,7 +34,7 @@ Subcore 12-C is the constitutional owner of **consequence orders against a Chart
 
 *In plain terms: without a fixed ladder, a failing Chartered Party is either left alone or ended at once. A ladder with findings first, lighter steps first, and review of every order makes consequences real and fair.*
 
-A Chartered Party that keeps breaking its constitutional obligations harms the sentients who depend on it. A forum needs measures it can order, in a fixed order from lightest to heaviest, with findings first and review of every order, so that correction is real and no adopter can soften or harden the ladder for one Chartered Party.
+A Chartered Party that keeps breaking its constitutional obligations harms the sentients who depend on it. A forum needs measures it can order in a fixed order from lightest to heaviest, with findings first and review of every order. That keeps correction real so no adopter can soften or harden the ladder for one Chartered Party.
 
 **Grounded in:**
 
