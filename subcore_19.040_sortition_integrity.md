@@ -1272,13 +1272,13 @@ Each draw has two sides that work at the same time and apart. One side gives eac
 
 #### 13.3 Keeping the Two Groups Apart
 
-*In plain terms: the two sides cannot talk to each other or to anyone outside until both results are sealed, and no one ever picks a code by choice.*
+*In plain terms: the two sides cannot talk to each other or to anyone outside until both results are sealed. Every code is drawn blind, so no one can know or choose which one comes out.*
 
 These rules hold in every draw:
 
-- **Chance, not choice:**
+- **Drawn blind:**
   - **Physical method:** codes are given and drawn by a published physical method, tested before use, such as well-mixed tokens drawn from a container;
-  - **No picking:** no one chooses, looks for, or puts back a code; and
+  - **No knowing or choosing:** no one can see or feel which code they are about to draw. No one looks for a certain code, or puts one back to draw another; and
 - **Secrecy until both results are sealed:**
   - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
   - **Fixed times:** both sides start at the same published time and hand over their sealed results at the same published time. Neither is told when the other has finished;
