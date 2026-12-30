@@ -291,7 +291,7 @@ Stakeholder System Participation floor
     - stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, and representation and weighting limits; and
     - rights-collision records, dissent or alternative records, reopening paths, and **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice.
 
-    **Primary assessment:** Evaluation must verify stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, representation and weighting limits, rights-collision records, dissent or alternative records, reopening paths, and **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice.
+    **Primary assessment:** Evaluation must verify stakeholder mapping, affected-class coverage, local deliberation where required, plural evaluation for high-impact choices, and representation and weighting limits. It must also verify rights-collision records, dissent or alternative records, reopening paths, and **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates for materially high-impact collective choice.
 <a id="stakeholder-governance-participation-floor-c"></a>
 - **What must hold**
   - **Primary failure:** Token consultation, dominance-prone weighting, missing affected classes, or stakeholder procedures that purport to authorize or reauthorize the **Constitutional Contract Layer** questions of governing authority, the legitimacy mechanism, or that authority's scope and durable terms.
