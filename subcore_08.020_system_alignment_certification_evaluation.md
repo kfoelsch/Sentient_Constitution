@@ -1069,7 +1069,7 @@ Certification must verify participation enablement, balanced open-type handling,
 - *Open and audit-accessible types.* The floors run in both directions:
   - personal or relational content inside **Type E**, **Type G**, or **Type O** material keeps its **I** handling where it concerns an identified or reasonably identifiable sentient, and internal-state content keeps its **N** handling;
   - a privacy locus does not by itself justify withholding **Type O** or **Type E** data beyond the narrow hold-backs their own rules allow; and
-  - when protecting someone's privacy and publishing what the public is owed truly pull against each other, neither side wins automatically: the conflict is decided openly and on the System Certification Record under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions).
+  - when protecting someone's privacy and publishing what the public is owed truly pull against each other, neither side wins automatically. The conflict is decided openly and on the System Certification Record under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions).
 - *Data-types evidence.* Certification must use the [System Data Types Record](z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record) verified under [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation) as evidence for each privacy locus it reaches: the types in scope and their purpose, recipients, basis, and derived data. A privacy locus may not be closed on handling that System Certification Record does not show.
 
 <a id="52-voluntary-discontinuation-major-self-modification-and-exit-rights"></a>
@@ -1247,7 +1247,7 @@ The principles in [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-
 
 A system's class decides how deeply its environmental harm must be traced and how much comparison is required. It is never a way to avoid looking at significant harm: [Chapter Two §9.1.1 Preserve, Expand, and What Does Not Count](core_02.010_values_principles_continuity_aim.md#911-preserve-expand-and-what-does-not-count) gives no credit for gains that move harm onto others or the planet.
 
-- A system must not be moved down to a lower system class while its water extraction, pollution discharge, energy use, or similar burdens are still only partly counted — especially where those burdens affect delivery of something sentients need to survive, such as safe water.
+- A system must not be moved down to a lower system class while its water extraction, pollution discharge, energy use, or similar burdens are still only partly counted. That applies especially where those burdens affect delivery of something sentients need to survive, such as safe water.
   - Counting only part of the burden is the selective reporting that [Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) rules out.
 - If a system grows (more load, or more of the hosting concentrated in one place) and its environmental harm rises significantly, the review must grow with it, and the growth is a reassessment trigger under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation).
   - That can mean going all the way up to **Class A** depth when the system's survival-essential delivery and the burdens of its sources are both involved.

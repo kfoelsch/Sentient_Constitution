@@ -801,7 +801,7 @@ Handoff continuity and authority-transfer lifecycle integrity
     **Primary assessment:** Reviewers must verify authority custody, review authority, evidence custody, interim scope, sunset and reauthorization records, unresolved-risk explanations, rollback or recovery options, and whether the handoff prevents governance vacuum, unmanaged authority transfer, or anti-constitutional lock-in.
 <a id="handoff-continuity-and-authority-transfer-lifecycle-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A handoff lifecycle fails if interim authority becomes indefinite without recorded reauthorization, if evidence or challenge pathways are lost during transfer, if unresolved risks are concealed, or if redesign creates a governance gap that makes rights, services, records, or remedies unusable in practice.
+  - **Primary failure:** A handoff lifecycle fails if interim authority becomes indefinite without recorded reauthorization, if evidence or challenge pathways are lost during transfer, or if unresolved risks are concealed. It also fails if redesign creates a governance gap that makes rights, services, records, or remedies unusable in practice.
 
 <a id="justification-and-bounded-retention-minimum"></a>
 Justification and bounded-retention minimum

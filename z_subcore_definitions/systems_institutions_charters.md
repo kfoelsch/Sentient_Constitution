@@ -571,7 +571,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - operating a System that no System Charter in force covers, while the Institutional Charter is offered as current authorization; or
     - Institutional Charter text offered as a substitute for [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) or as proof of classification under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*);
   - **Secondary failure:**
-    - a required Institutional Charter that has not been published, a missing or stale included System Charter, a portfolio rationale that is absent or no longer explains the Systems actually run, a System added or retired without amending the Institutional Charter, or an overdue scheduled review;
+    - a required Institutional Charter that has not been published, a missing or stale included System Charter, or a portfolio rationale that is absent or no longer explains the Systems actually run. It also includes a System added or retired without amending the Institutional Charter, or an overdue scheduled review;
     - a missing, dead, or stale Charter Role Map, a missing or dead Charter Pointer to the integrity control map, or a record-opening authority or record custodian inside the Institution's own control line for records about itself;
   - **Tertiary failure:** Institutional Charter text used to defeat [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity), understate class, or narrow [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) floors.
 

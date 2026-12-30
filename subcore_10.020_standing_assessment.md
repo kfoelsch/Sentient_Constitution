@@ -705,7 +705,7 @@ Mistakes made without fault are handled through root-cause analysis and remedy r
     - Where they did, the violation Standing Record opens on the institution or system as structural enablement under [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded), in a collective Standing Record under this section. A public notice under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) then names the institution or system.
   - **Those who set the conditions:** Where a sentient set or controlled those conditions with authority and control, the harm was foreseeable, and the care that sentient took fell short, that sentient's own actor-specific Standing Record follows the fault rule above.
   - **Outside an institution or system:** The analysis still names the cause. If another party owed a duty and fell short, such as a maker, owner, publisher, or provider, the same rule applies to that party. If no one did, no violation Standing Record opens.
-- **Concealment and obstruction stay individual:** A sentient who finds an honest error and then hides it, or blocks its correction or remedy, is recorded for that concealment or obstruction under [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
+- **Concealment and obstruction stay individual:** A sentient who finds an honest error and then hides it, or blocks its correction or remedy, is recorded for that conduct. That concealment or obstruction is recorded under [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
   - Any extra loss it causes is counted once. The concealment does not turn the original error into a violation by that sentient.
 
 <a id="64-versioning"></a>
@@ -1203,7 +1203,7 @@ A challenge is handled on the terms below from the moment it arrives.
 
 Receiving a challenge immediately updates the review status, notifies the parties, and routes the dispute:
 
-- **Status, not suspension:** [*Under challenge*](z_subcore_definitions/accountability_and_redress.md#defa-s124-under-challenge) is a status, not a suspension: the Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
+- **Status, not suspension:** [*Under challenge*](z_subcore_definitions/accountability_and_redress.md#defa-s124-under-challenge) is a status, not a suspension. The Standing Record stays inspectable, its prior versions stay in place, and reliance on the challenged version for a Subcore 10-F effect pauses only where the contest seat or a forum so orders.
 - **Log, set status, notify, route:** [Contestability](z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) does not begin at a forum. When an affected party disputes a Standing Record, a version, or an effect claimed from it — to the custodian, to the record-opening authority, or to any office of the institution — the custodian, the moment it is received:
   - **Log:** logs the challenge on the Standing Record under *Attributed entry* above;
   - **Set status:** sets the review status under **section 6.1** to *under challenge*;

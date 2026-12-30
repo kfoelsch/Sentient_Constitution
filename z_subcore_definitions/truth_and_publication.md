@@ -367,7 +367,7 @@ See **Anti-Segmentation Principle**.
     - ordinary disputes about truthfulness, which the [Publication Truthfulness and Recklessness Floor](truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) covers.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the primary or foreseeable effects of a publication on coordination, safety, and the integrity of the information environment stay within proportional limits on distribution.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Can sentients see, verify, and rely on what systems represent?*). Use it here to ask whether the primary or foreseeable effects of a publication on coordination, safety, and the integrity of the information environment stay within proportional limits on distribution.
 
     **Primary assessment:** consider the primary and [Reasonably Foreseeable](truth_and_publication.md#defo26-reasonably-foreseeable) effects on:
     - coordination;

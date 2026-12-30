@@ -317,7 +317,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
     **Secondary assessment:** Sample outputs described as advisory, provisional, automated, or clerical and test whether they are in practice given effect without a separate adopting act. Check that splitting or bundling process steps does not leave the step that fixes an effect without distinct seats or an Act Record.
 <a id="materially-binding-act-c"></a>
 - **What must hold**
-  - **Primary failure:** An act that meets this definition is not treated as materially binding, so it proceeds without distinct seats or an Act Record, because it is labeled advisory, provisional, automated, clerical, or emergency, or because an AI system, delegate, or automated process performed it.
+  - **Primary failure:** An act meeting this definition is not treated as materially binding, so it proceeds without distinct seats or an Act Record. That fails even if labeled advisory, provisional, automated, clerical, or emergency, or performed by an AI system, delegate, or automated process.
   - **Secondary failure:** Process steps are split or bundled so that the step that fixes an effect cannot be identified. Alternatively, the definition is stretched to treat drafts, evidence inputs, or non-material steps as materially binding acts, burying the real acts in procedure.
 
 ---
@@ -1146,7 +1146,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** For a particular matter (any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge), a sentient, institution, or system that has a [material stake](../core_00.000_preamble.md#material-stake) in the outcome, together with anyone, or any system, acting for it or inside its [Material Control Line](governance_architecture.md#defa-s48-material-control-line):
+    - **Covers:** For a particular matter (any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge), a sentient, institution, or system with a [material stake](../core_00.000_preamble.md#material-stake) in the outcome. It also covers anyone, or any system, acting for it or inside its [Material Control Line](governance_architecture.md#defa-s48-material-control-line):
       - **When a material stake exists:** where the outcome could materially change the party's rights, duties, status, standing, resources, or position, whether directly or through ownership, funding, employment, contract, or comparable [dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Depending on the matter, interested parties include:
         - the initiator, requester, claimant, subject, or challenger;
         - a bidder, counterparty, funder, or beneficiary; and

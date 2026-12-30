@@ -327,7 +327,7 @@ Every decision follows one fixed processing order of eight steps, set out in [Su
 - **Order and slots:**
   - **One order for all:** the same order binds automated and manual decisions.
   - **Slots stay fixed:** descriptors and attachments are normalized without changing either slot.
-  - **Tracks do not wait:** the contribution track and the violation track are decided from their own Standing Records, in either order or together, and both finish before the final standing effect is stated, as [Chapter Two §15.5.1 Parallelization](core_02.040_stewardship_capacity_principles.md#1551-parallelization) requires of independent steps.
+  - **Tracks do not wait:** The contribution track and the violation track are decided from their own Standing Records, in either order or together. Both finish before the final standing effect is stated, as [Chapter Two §15.5.1 Parallelization](core_02.040_stewardship_capacity_principles.md#1551-parallelization) requires of independent steps.
 - **How the tracks meet:**
   - **Independence:** remedy, correction, safeguards, and locks come from the violation Standing Record alone, and contribution is not an input to them ([Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)). The one exception is help given after the violation, which can count as restitution under [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy).
   - **Lock precedence** ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)): an applicable standing lock controls the gated pathway it attaches to, and no contribution result opens a blocked gated pathway.

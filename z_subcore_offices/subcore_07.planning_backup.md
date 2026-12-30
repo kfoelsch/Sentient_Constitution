@@ -139,7 +139,7 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 
 The corps supports public institutions in four ways:
 
-- **Lending staff:** the office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed, and to an institution that is over capacity or in handover, to work inside that institution under its rules.
+- **Lending staff:** The office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed. It also lends members to an institution that is over capacity or in handover, to work inside that institution under its rules.
 - **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its candidate pool, like any other candidate, under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition). Membership in the corps gives no seat by itself.
 - **Moving to permanent staff:** Where a surge persists under [Subcore 7-A §6.5 Persistent Surge](../subcore_07.010_independent_body_requirements.md#65-persistent-surge), a member lent to that Independent Office or Forum may move to its permanent staff by consent. The office's own funding floor rises at the same time so that it can restore its corps to its published size.
 - **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](../subcore_19.070_public_function_handover.md#8-the-receiving-body).
@@ -257,7 +257,7 @@ Once handovers happen, the office tracks them in public:
   - publishes measures of each institution's handovers against their tolerances;
   - proposes the tolerances from its register, for each governing authority to set; and
   - publishes the statistical method it uses, which the Public Audit Office verifies.
-- **Chronic handovers:** when its measures show an institution's handovers to be chronic, the office files a capacity-failure claim with an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](../core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 19-G §10.3 When Handovers Are Chronic](../subcore_19.070_public_function_handover.md#103-when-handovers-are-chronic) provides.
+- **Chronic handovers:** When its measures show an institution's handovers to be chronic, the office files a capacity-failure claim with an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums). That filing runs under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](../core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 19-G §10.3 When Handovers Are Chronic](../subcore_19.070_public_function_handover.md#103-when-handovers-are-chronic) provides.
 
 <a id="7-working-with-other-institutions"></a>
 ### 7. Working with Other Institutions

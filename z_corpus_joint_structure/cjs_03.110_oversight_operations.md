@@ -719,7 +719,7 @@ Material-claim verification scope
 
 - **What it is**
   - **In scope:** Material claims about behavior, compliance, impact, safety, reliability, environmental effects, information integrity, governance, or algorithms must be independently verifiable where feasible:
-    - The required form and degree of reproducibility, including replication where the standard calls for it, are set in published expert-evidence standards by Technical Forums under [Chapter Sixteen §3.2 (*Technical Forum Domains*)](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [CF-15.440 (*Technical specialist forums and specialist chambers*), §§3 and 7–10](../z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md#cf-15440-4-core-functions).
+    - The required form and degree of reproducibility, including replication where the standard calls for it, are set in published expert-evidence standards by Technical Forums. Those standards run under [Chapter Sixteen §3.2 (*Technical Forum Domains*)](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [CF-15.440 (*Technical specialist forums and specialist chambers*), §§3 and 7–10](../z_corpus_forum/cf_15.440_technical_specialist_forums_specialist_chambers.md#cf-15440-4-core-functions).
     - The lead forum applies the standard to the case. A stricter application remains available where the Constitution or materially distinct facts require it.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in material-claim verification scope.
 <a id="material-claim-verification-scope-a"></a>
