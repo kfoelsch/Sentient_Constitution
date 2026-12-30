@@ -26,7 +26,7 @@ Core home: 03
 
 This file is the joint-structure implementation home for **Accountability leg (CJS-3.125 §11 (*Accountability: Distributed and Proportional Authority Terms*)–CJS-3.125 §15 (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) / oDef.11–oDef.15)**.
 
-*In plain terms: These clusters carry the **Accountability** leg into working terms: how far authority may be concentrated, who must justify a decision and how heavily, what makes a procedure sound, who may authorize an override, and when a structure must be reviewed and corrected. The bigger the stake, the stronger each requirement becomes.*
+*In plain terms: These clusters carry the **Accountability** leg into working terms. They cover how far authority may be concentrated, who must justify a decision and how heavily, what makes a procedure sound, who may authorize an override, and when a structure must be reviewed and corrected. The bigger the stake, the stronger each requirement becomes.*
 
 ## Purpose, Role, and Scope
 

@@ -509,7 +509,7 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: after a verified violation finding that a sentient materially used an institution, enterprise, or office to carry out a violation, this special Standing Lock restricts only the named governing, controlling, or owning authority pathway, and forming a successor of that institution or enterprise.*
+*In plain terms: this special Standing Lock applies after a verified violation finding that a sentient materially used an institution, enterprise, or office to carry out a violation. It restricts only the named governing, controlling, or owning authority pathway and forming a successor of that institution or enterprise.*
 
 - **What it is**
   - **In scope:**

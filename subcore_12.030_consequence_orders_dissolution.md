@@ -171,7 +171,7 @@ The other rungs reach an uncharted Class P Operating Party only as [§3 Opening 
 <a id="7-contraction-order"></a>
 ### 7. Contraction Order
 
-*In plain terms: if a Chartered Party is Class L or higher and keeps putting others at risk, the forum can order it to stop, hand off, or shrink the activities that cross the line, until an independent check shows it is below every line. The Chartered Party may keep existing and may keep doing everything that is below the line.*
+*In plain terms: if a Chartered Party is Class L or higher and keeps putting others at risk, the forum can order it to stop, hand off, or shrink the activities that cross the line. That order holds until an independent check shows it is below every line. The Chartered Party may keep existing and may keep doing everything that is below the line.*
 
 <a id="71-order-contents-and-safe-handoff-rule"></a>
 

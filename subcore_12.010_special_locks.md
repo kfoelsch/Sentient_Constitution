@@ -615,7 +615,7 @@ Restoration proceeds in stages under independent review with representation for 
 
 #### 3.8 Financial Authority Standing Lock
 
-*In plain terms: a sentient who took, hid, or misused money that was not theirs, or lied to get it, loses the positions that put other sentients' or the public's money in their hands, until an independent reviewer finds it safe to give them back. The lock does not touch their own pay, their own accounts, or what they need to live. Being unable to pay back does not keep it in place, and paying back does not lift it by itself.*
+*In plain terms: a sentient who took, hid, or misused money that was not theirs, or lied to get it, loses the positions that put other sentients' or the public's money in their hands. That restriction holds until an independent reviewer finds it safe to give those positions back. The lock does not touch their own pay, their own accounts, or what they need to live. Being unable to pay back does not keep it in place, and paying back does not lift it by itself.*
 
 <a id="381-trigger-and-qualifying-conduct"></a>
 
