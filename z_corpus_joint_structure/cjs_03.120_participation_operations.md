@@ -109,7 +109,7 @@ Commons, cooperative, and mutual-aid pathway integrity
   - **Primary measure:** non-market reciprocity, fiscal treatment, access rules, exclusion decisions, informal power, and independent-review routes are assessed together:
     - this includes whether tax, zoning, funding, eligibility, or continuity rules accidentally criminalize or disable solidarity mechanisms that satisfy necessity, proportionality, and dependency-integrity requirements.
 
-    **Primary assessment:** Evaluation must verify that non-market reciprocity, fiscal treatment, access rules, exclusion decisions, informal power, and independent-review routes are assessed together, including whether tax, zoning, funding, eligibility, or continuity rules accidentally criminalize or disable solidarity mechanisms that satisfy necessity, proportionality, and dependency-integrity requirements.
+    **Primary assessment:** Evaluation must verify that non-market reciprocity, fiscal treatment, access rules, exclusion decisions, informal power, and independent-review routes are assessed together. It must also check whether tax, zoning, funding, eligibility, or continuity rules accidentally criminalize or disable solidarity mechanisms that satisfy necessity, proportionality, and dependency-integrity requirements.
 <a id="commons-cooperative-and-mutual-aid-pathway-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** A commons, cooperative, or mutual-aid pathway fails if:
