@@ -74,7 +74,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 <br>
 
-*In plain terms: a **forum authority assignment** is the adopter's published answer to "who decides how far we trust other adopters?" It names three of the adopter's own forums: the Institutional Forum that decides, the Technical Forum Domain that advises it on privacy and security, and the Integrity Forum that reviews any decision that goes against that advice. All three belong to the adopter. No question about trust is ever sent to another adopter's forum or to any forum outside the adopter.*
+*In plain terms: a **forum authority assignment** is the adopter's published rule on who decides how far to trust other adopters. It names three of the adopter's own forums: the Institutional Forum that decides, the Technical Forum Domain that advises it on privacy and security, and the Integrity Forum that reviews any decision that goes against that advice. All three belong to the adopter. No question about trust is ever sent to another adopter's forum or to any forum outside the adopter.*
 
 - **What it is**
   - **In scope:**
@@ -138,7 +138,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 <br>
 
-*In plain terms: a **gatekeeper** is whoever decides who takes or keeps a gated role or access, such as an institution hiring into a sensitive role. A **gatekeeper check** is the one narrow question it may ask the record custodian: "Does a standing lock or other standing effect apply to this subject on the gated pathway we gate?" The answer covers that one gated pathway only: whether an effect applies, what it does there, and when it ends or is next reviewed. It gives no facts or findings and says nothing about any other gated pathway. Each request is logged on the subject's Standing Record, and the custodian must answer within the check-answer window of four calendar days set in Chapter Thirteen §3.1 (*Anti-Aggregation of Gated-Pathway Effects*). When the gatekeeper belongs to another adopter, it sends the gatekeeper check to the office named in that adopter's Adoption Charter.*
+*In plain terms: a **gatekeeper** is whoever decides who takes or keeps a gated role or access, such as an institution hiring into a sensitive role. A **gatekeeper check** is the one narrow question it may ask the record custodian: whether a standing lock or other standing effect applies to this subject on the gated pathway it gates. The answer covers that one gated pathway only: whether an effect applies, what it does there, and when it ends or is next reviewed. It gives no facts or findings and says nothing about any other gated pathway. Each request is logged on the subject's Standing Record, and the custodian must answer within the check-answer window of four calendar days set in Chapter Thirteen §3.1 (*Anti-Aggregation of Gated-Pathway Effects*). When the gatekeeper belongs to another adopter, it sends the gatekeeper check to the office named in that adopter's Adoption Charter.*
 
 - **What it is**
   - **In scope:**

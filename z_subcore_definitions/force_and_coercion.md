@@ -56,7 +56,7 @@ This file is the constitutional owner of definitions on **force and coercion** u
 
 Outside that admission scope, individual definitions may operate as supporting Independent Definitions without importing the whole cluster.
 
-Where admission scope is met, this cluster is the joint-invocation home for overt force, weapons of mass harm, autonomous lethal and coercion systems, and combatant / non-combatant discipline under **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*). It also includes adjacent existential-risk, reversibility, and redress interfaces where those are materially interdependent.
+Where admission scope is met, this cluster is the joint-invocation home for overt force, weapons of mass harm, autonomous lethal and coercion systems, and combatant / non-combatant discipline. It anchors those rules under **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), along with adjacent existential-risk, reversibility, and redress interfaces where those are materially interdependent.
 
 **Cluster members.** This cluster comprises:
 

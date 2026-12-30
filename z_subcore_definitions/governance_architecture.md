@@ -320,7 +320,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Auditability](transparency_and_audit.md#defo11-auditability);
     - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution).
 
-    **Secondary assessment:** Test whether linked official records resolve to the same act without contradiction or silent gaps, whether superseded versions and corrections remain traceable, and whether an outsider with lawful access can follow the act from initiation through determination, record entry, challenge, and correction without treating a log or recorder statement as proof of the merits.
+    **Secondary assessment:** Test whether linked official records resolve to the same act without contradiction or silent gaps, and whether superseded versions and corrections remain traceable. Also verify whether an outsider with lawful access can follow the act from initiation through determination, record entry, challenge, and correction without treating a log or recorder statement as proof of the merits.
 <a id="materially-binding-act-record-c"></a>
 - **What must hold**
   - **Primary failure:** any of these conditions applies
@@ -1226,7 +1226,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
     **Primary assessment:** Identify each material variation in terms, interfaces, records, procedures, criteria, or treatment of like cases. For each, check whether a published common standard exists and whether the variation is supported by [Necessity](harm_and_proportionality.md#defa-i6-necessity), a binding safety, truth, or rights requirement, or a documented [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) reason. Where [Decentralization](governance_architecture.md#defa-s42-decentralization) places authority locally, check that local choices stay interoperable with the common standard unless a documented reason says otherwise.
   - **Secondary measure:** [Contestability](accountability_and_redress.md#defa-s17-contestability), [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture), and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — co-measures for who controls the standard, whether it can be challenged and revised, and whether it leaves real room for choice.
 
-    **Secondary assessment:** Test who writes, owns, and amends the standard; whether a dominant actor can use it to lock in dependents or exclude competitors; whether affected stakeholders can challenge it and propose revisions; and whether exit or substitution remains workable.
+    **Secondary assessment:** Test who writes, owns, and amends the standard, and whether a dominant actor can use it to lock in dependents or exclude competitors. Also test whether affected stakeholders can challenge it and propose revisions, and whether exit or substitution remains workable.
 <a id="standardization-c"></a>
 - **What must hold**
   - **Primary failure:**
