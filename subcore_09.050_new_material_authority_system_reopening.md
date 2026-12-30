@@ -28,7 +28,7 @@ Subcore 9-E is the constitutional owner of three procedures of institutional rec
 
 <br>
 
-*In plain terms: Chapter Nine (Institutional Alignment Certification) says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered, that a large new institution must show it is ready for its risks before it starts operating, and that bad governance reopens its systems. This file sets out these procedures step by step.*
+*In plain terms: Chapter Nine (Institutional Alignment Certification) says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered. It also requires a large new institution to show it is ready for its risks before starting, and reopens an institution's systems after bad governance. This file sets out these procedures step by step.*
 
 **Purpose:** Subcore 9-E sets out the step-by-step procedures for clearing new material institutional authority, pre-operation readiness, and reopening an Institution's Systems after governance failure.
 
@@ -50,7 +50,7 @@ Subcore 9-E is the constitutional owner of three procedures of institutional rec
 
 *In plain terms: if each adopter set its own rules for clearing new authority, some would wave power through and others would use the wait to block rivals.*
 
-New authority over others is where an Institution can do the most harm before anyone looks, and where a forum can do the most harm by never answering. One procedure, the same for every adopter and scaled only by institution class, keeps both risks small: the Institution waits, the forum must answer inside fixed windows or the authority clears for the time being, apart from the exceptions in [§3.4 Risks of New Material Authority](#34-risks-of-new-material-authority), and only six named blockers can stop it.
+New authority over others is where an Institution can do the most harm before anyone looks, and where a forum can do the most harm by never answering. One procedure, the same for every adopter and scaled only by institution class, keeps both risks small. The Institution waits, the forum must answer inside fixed windows or the authority clears for the time being (apart from the exceptions in [§3.4 Risks of New Material Authority](#34-risks-of-new-material-authority)), and only six named blockers can stop it.
 
 The same is true of reopening: a governance failure that matters reaches every System it touches, without stopping any of them and without letting the Institution choose which ones are looked at again.
 
