@@ -121,20 +121,20 @@ Legacy civil calendars carry four recurring failures:
 <a id="31-the-ten-day-week"></a>
 #### 3.1 The Ten-Day Week
 
-Each standard **civil week** consists of **ten consecutive days**:
+Each standard **civil week** consists of **ten named consecutive days**:
 
-- **Seven working days (Days 1–7):** the ordinary working portion of the civil week, structured under [§3.2 The Balanced Workday Cadence](#32-the-balanced-workday-cadence); and
-- **Three weekend days (Days 8–10):** the **civil weekend**, giving three consecutive civil days off for rest, recuperation, family, community, and non-productive time.
+- **Seven working days (Days 1–7):** **Firstwork**, **Firstmid**, **Forehalf**, **Halfday**, **Afterhalf**, **Secondmid**, and **Lastwork**, structured under [§3.2 The Balanced Workday Cadence](#32-the-balanced-workday-cadence); and
+- **Three weekend days (Days 8–10):** **Firstrest**, **Midrest**, and **Lastrest**—the **civil weekend**, giving three consecutive civil days off for rest, recuperation, family, community, and non-productive time.
 
 <a id="32-the-balanced-workday-cadence"></a>
 #### 3.2 The Balanced Workday Cadence
 
 To prevent cumulative fatigue across the working portion of the civil week, standard work schedules follow a balanced `3 + 0.5 + 3` cadence:
 
-- **Days 1–3 (first workday sprint):** three standard workdays;
-- **Day 4 (midweek half-day):** a half-day working period followed by a protected half-day breather for rest, care, appointments, or civic errands;
-- **Days 5–7 (second workday sprint):** three standard workdays; and
-- **Days 8–10 (civil weekend):** three consecutive civil days off.
+- **First workday sprint (Days 1–3):** **Firstwork**, **Firstmid**, and **Forehalf**—three standard workdays;
+- **Midweek half-day (Day 4):** **Halfday**—a half-day working period followed by a protected half-day breather for rest, care, appointments, or civic errands;
+- **Second workday sprint (Days 5–7):** **Afterhalf**, **Secondmid**, and **Lastwork**—three standard workdays; and
+- **Civil weekend (Days 8–10):** **Firstrest**, **Midrest**, and **Lastrest**—three consecutive civil days off.
 
 Regular full-time work follows the default regular working hours ceiling set in [§4.4 Regular Working Hours](#44-regular-working-hours) (`9` hours per full workday, `4` hours on the midweek half-day, and `58` hours per civil week). Adopters may set lower ceilings in adopted implementation text as heavy physical work is automated. High-stakes safety-critical roles (such as emergency care, surgery, transit control, and crisis response) remain bound by stricter shift-length and fatigue caps under [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
 
@@ -267,14 +267,22 @@ Each standard **civil year** consists of **four identical civil quarters of 91 d
 - **Blocks 1, 2, and 3 (pad-day blocks, 21 days each):** two ten-day civil weeks (`20` days) followed by **one Monday pad day** (`1` day) outside the civil week count (`21` days = exactly `3` seven-day liturgical cycles); and
 - **Block 4 (seasonal-break block, 28 days):** two ten-day civil weeks (`20` days) followed by **one eight-day seasonal holiday break** (`8` days, Monday through Monday) outside the civil week count (`28` days = exactly `4` seven-day liturgical cycles).
 
-Starting every block on **Tuesday** produces the following permanent repeating pattern across every civil quarter:
+Starting every block on **Firstwork = Tuesday** produces the following permanent day-by-day alignment across each civil week, pad-day block, and seasonal-break block (under the default regular working hours ceiling):
 
-| Segment | Fixed Period | Seven-Day Span | Midweek Half-Day (Day 4) | Civil Days Off |
-|---|---|---|---|---|
-| **Odd Week** | 10-day civil week | Tue – Thu | **Friday** | Tue–Wed–Thu (3-day civil weekend) |
-| **Even Week** | 10-day civil week | Fri – Sun | Monday | **Fri–Sat–Sun** (3-day civil weekend) |
-| **Pad Day** *(Blocks 1–3)* | 1-day Monday pad day | **Monday** | — | Extends civil weekend to **Fri–Sat–Sun–Mon** (4 days) |
-| **Seasonal Break** *(Block 4)* | 8-day seasonal holiday break | **Mon – Mon** | — | Extends civil weekend to **11 consecutive days off** |
+| Civil Day | Role (Regular Working Hours Ceiling) | Odd Civil Week | Even Civil Week |
+|---|---|---|---|
+| **Firstwork** (Day 1) | Workday (`9` hours) | Tuesday | Friday |
+| **Firstmid** (Day 2) | Workday (`9` hours) | Wednesday | Saturday |
+| **Forehalf** (Day 3) | Workday (`9` hours) | Thursday | Sunday |
+| **Halfday** (Day 4) | Midweek half-day (`4` hours) | **Friday** *(afternoon off)* | Monday *(afternoon off)* |
+| **Afterhalf** (Day 5) | Workday (`9` hours) | Saturday | Tuesday |
+| **Secondmid** (Day 6) | Workday (`9` hours) | Sunday | Wednesday |
+| **Lastwork** (Day 7) | Workday (`9` hours) | Monday | Thursday |
+| **Firstrest** (Day 8) | Civil weekend (off) | **Tuesday** | **Friday** |
+| **Midrest** (Day 9) | Civil weekend (off) | **Wednesday** | **Saturday** |
+| **Lastrest** (Day 10) | Civil weekend (off) | **Thursday** | **Sunday** |
+| *After Lastrest (Blocks 1–3)* | **Monday pad day** (`1` day off) | — | **Monday** *(extends to `4`-day `Fri–Mon` weekend)* |
+| *After Lastrest (Block 4)* | **Seasonal holiday break** (`8` days off) | — | **Mon – Mon** *(extends to `11` consecutive days off)* |
 
 <a id="52-permanent-alignment-with-seven-day-liturgical-cycles"></a>
 #### 5.2 Permanent Alignment with Seven-Day Liturgical Cycles
@@ -333,7 +341,7 @@ Because pure lunar holidays (such as Eid al-Fitr and Eid al-Adha) migrate across
 Minor civic holidays are scheduled to reinforce rest and weekend alignment rather than breaking up midweek work:
 
 - **Primary home — the twelve Monday pad days:** the twelve annual Monday pad days (three per civil quarter) serve as the primary civil days off for minor civic holidays, each extending the civil weekend to a **four-day Fri–Sat–Sun–Mon weekend**;
-- **Additional minor holidays:** any additional minor civic holiday an adopter establishes must be observed on **Day 7** (the day before a civil weekend) or **Day 1** (the day after a civil weekend)—preferentially maximizing Friday, Saturday, and Sunday time off and shortening the adjacent working stretch of the civil week to six days; and
+- **Additional minor holidays:** any additional minor civic holiday an adopter establishes must be observed on **Lastwork** (Day 7, before a civil weekend) or **Firstwork** (Day 1, after a civil weekend)—preferentially maximizing Friday, Saturday, and Sunday time off and shortening the adjacent working stretch of the civil week to six days; and
 - **Commemoration vs. observance:** historical, cultural, or astronomical dates may still be commemorated on their exact calendar date while the civil day off attaches to the adjacent civil weekend.
 
 <a id="7-elections-and-public-votes-on-days-off"></a>
@@ -373,7 +381,7 @@ To maximize participation across all schedules and observances:
 
 - **Four-day weekend voting window:** in-person and accessible voting must open across the preceding **Friday–Sunday civil weekend** (at minimum) and close on the **Monday pad day**, forming a four-day **weekend voting window** so every voter can choose whichever day fits their observance and household schedule;
 - **Essential workers on Election Day:** any sentient working essential duties on Election Day receives full holiday-work pay and compensatory rest under section 8 **and** protected paid time to vote (or accessible early-voting opportunity) without loss of pay or penalty; and
-- **Clean counting clocks:** preliminary-result and certification clocks under [Electoral Office §5.2 Counting and Results](z_subcore_offices/subcore_07.services_electoral.md#52-counting-and-results) begin at the close of polls on Monday, with preliminary results published on Tuesday (Day 1 of the next civil week).
+- **Clean counting clocks:** preliminary-result and certification clocks under [Electoral Office §5.2 Counting and Results](z_subcore_offices/subcore_07.services_electoral.md#52-counting-and-results) begin at the close of polls on Monday, with preliminary results published on Tuesday (**Firstwork** of the next civil week).
 
 <a id="74-exclusion-of-seasonal-holiday-breaks"></a>
 #### 7.4 Exclusion of Seasonal Holiday Breaks
