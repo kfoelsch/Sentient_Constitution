@@ -212,7 +212,7 @@ This file is the constitutional owner of definitions on **system certification**
 
 <br>
 
-*In plain terms: **certification revocation** is taking certification back from a system that holds it, because its operator has not shown that it is both willing and able to put a problem right, or has been dishonest or has broken a certification condition. It is a real outcome, not a threat. It changes the system's certification status. It does not by itself shut the system down.*
+*In plain terms: **certification revocation** is taking certification back from a system that holds it. It applies when the operator has not shown that it is both willing and able to put a problem right, or has been dishonest or has broken a certification condition. It is a real outcome, not a threat. It changes the system's certification status. It does not by itself shut the system down.*
 
 - **What it is**
   - **In scope:**

@@ -50,7 +50,7 @@ Subcore 15-B is the constitutional owner of the **detail of forum cases**. It ho
 
 *In plain terms: who sits on a case and which forum hears a challenge decide whether the challenge is fair. Those choices cannot be left to the side with the most power.*
 
-A right to contest is only as good as the forum that hears it. If adopters could let the office that made a finding sit on its review, send challenges to captured internal bodies, or turn a Standing-Record contest into a trial of someone's whole reputation, the right would stay on paper while the outcome stayed fixed. One seat table and one set of routing rules, the same for every adopter, mean a sentient knows before filing who will hear the case and that no one will judge their own work.
+A right to contest is only as good as the forum that hears it. Otherwise, adopters could let the office that made a finding sit on its review, send challenges to captured internal bodies, or turn a Standing-Record contest into a trial of someone's whole reputation. The right would then stay on paper while the outcome stayed fixed. One seat table and one set of routing rules, the same for every adopter, mean a sentient knows before filing who will hear the case and that no one will judge their own work.
 
 **Grounded in:**
 
@@ -316,7 +316,7 @@ The forum's job is to review the contested decision or entry and the way it is b
 
 The forum must **not** set the plan, its phase-gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition. A pending contest does not suspend the restraint duties that bind from the effective date, and the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from receipt of the contest.
 
-A contest of an entry in an adopter's [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter), such as its record custodian, its gatekeeper-check contact, or its forum authority assignment, follows this section in the same way, including who hears it and what the forum may and may not do. A contest of a level of trust the adopter extends is not heard under this section; [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) governs it.
+A contest of an entry in an adopter's [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) — such as its record custodian, its gatekeeper-check contact, or its forum authority assignment — follows this section in the same way. That includes who hears the contest and what the forum may and may not do. A contest of a level of trust the adopter extends is not heard under this section; [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) governs it.
 
 <a id="8-review-body-assignment-and-the-constitutional-review-panel"></a>
 ### 8. Review-Body Assignment and the Constitutional Review Panel
