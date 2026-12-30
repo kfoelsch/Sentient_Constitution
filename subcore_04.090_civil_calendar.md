@@ -220,6 +220,30 @@ This default **regular working hours ceiling** operates on three rules:
 - **Lower ceilings permitted:** adopters may enact lower regular working hours ceilings—generally or by sector as heavy physical labor is automated—and must maintain stricter fatigue caps for safety-critical roles under [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*); and
 - **Overtime and rest floor:** hours worked beyond the applicable regular working hours ceiling require overtime compensation under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and may not be structured to defeat [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
 
+<a id="45-productivity-fatigue-and-empirical-review"></a>
+#### 4.5 Productivity, Fatigue, and Empirical Review
+
+<details>
+<summary><strong><span style="color: #2563eb;">Empirical background (non-operative): working hours, fatigue, and productivity</span></strong></summary>
+
+> Large-scale labor and public-health studies show that output does not scale linearly with hours worked—and that reducing annual working hours while expanding predictable recovery can maintain or raise overall productivity:
+>
+> - **Nonlinear fatigue and diminishing returns (Pencavel, 2015, Stanford / *The Economic Journal*):** analysis of output against hours worked shows that beyond a fatigue threshold, marginal output falls steeply, error rates climb, and additional hours beyond a sustainable regular working hours ceiling can reduce net total output.
+> - **National public-sector trials (Iceland, 2015–2019; over 2,500 workers):** reducing standard legacy schedules from `40` to `35–36` hours per seven-day liturgical cycle at full pay kept public-service productivity steady or higher while significantly improving worker health and wellbeing, leading most of Iceland's workforce to adopt shorter regular working hours ceilings permanently.
+> - **Multi-sector trial (UK Four-Day Week Pilot, 2022–2023; University of Cambridge, Boston College, and Autonomy; 61 organizations):** cutting working time by roughly `20%` at full pay reduced burnout by `71%`, sick leave by `65%`, and resignations by `57%`, while organization revenues remained steady or rose slightly (`+1.4%` average); over `90%` of participating organizations retained the shorter regular working hours ceiling.
+> - **Health and attrition costs of overwork (WHO/ILO Joint Estimates, 2021):** sustained schedules of `55` or more hours per seven-day liturgical cycle carry sharply elevated cardiovascular and stroke mortality risks, showing that chronic overwork destroys both health and long-term workforce capacity.
+> - **Interaction with the `3 + 0.5 + 3` cadence:** most legacy shorter-week trials used `8`-hour days, whereas the Subcore 4-I default regular working hours ceiling pairs `9`-hour full workdays with `3`-day workday sprints, a `4`-hour midweek half-day, `3`-day civil weekends, four eleven-day seasonal holiday breaks, and `144` fewer working hours per civil year (`−7.2%`). Because late-day fatigue can still vary by sector, empirical review under this section enables adopters to lower daily ceilings further where output or wellbeing improves.
+
+</details>
+
+<br>
+
+Reducing annual working hours while structuring predictable recovery is not only a rest protection—it is designed to sustain or raise overall productivity across a civil year by lowering burnout, errors, absenteeism, and turnover:
+
+- **Why the civil week can raise output:** separating work into two `3`-day workday sprints around a midweek half-day, paired with `3`-day civil weekends and four seasonal holiday breaks, keeps biological sentients below cumulative fatigue thresholds where extra hours yield diminishing or negative net output;
+- **Periodic empirical review:** [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office) and [Public Research Evaluation Office](z_subcore_offices/subcore_07.technical_research_evaluation.md#public-research-evaluation-office) periodically evaluate sector-level productivity, error rates, workplace injury, absenteeism, and wellbeing under the default regular working hours ceiling and publish their findings as **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications); and
+- **Evidence-based lowering:** where empirical review shows that `9`-hour full workdays produce measurable late-day fatigue or net output loss in a sector or across the economy, adopters should lower the applicable regular working hours ceiling in adopted implementation text without reducing baseline compensation floors under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
+
 <a id="5-the-perennial-year-quarterly-rhythm-and-leap-weeks"></a>
 ### 5. The Perennial Year, Quarterly Rhythm, and Leap Weeks
 
