@@ -827,7 +827,7 @@ Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling 
 
 #### 7.2 Named Record-Opening Authority
 
-Every opening, correction, expiry, or supersession of a Standing Record is authorized by a [**record-opening authority**](z_subcore_definitions/governance_architecture.md#defa-s38-record-opening-authority): a role, office, forum, or institution whose authority to verify the factual basis under Subcores 3-A to 3-C and authorize the change is published before it acts.
+Every opening, correction, expiry, or supersession of a Standing Record is authorized by a [**record-opening authority**](z_subcore_definitions/governance_architecture.md#defa-s38-record-opening-authority). That is a role, office, forum, or institution whose authority to verify the factual basis under Subcores 3-A to 3-C and authorize the change is published before it acts.
 
 - **Named in the System Charter or Institutional Charter:** Where the Standing Record concerns a system, institution, or business that holds a [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter):
   - [Chapter Five §6.6 Standing-Record Custody](core_05.000_charters.md#66-standing-record-custody) and **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*): that System Charter or Institutional Charter names the record-opening authority and record custodian for Standing Records concerning its chartered scope, or points to the published document that names them.

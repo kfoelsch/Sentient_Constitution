@@ -553,7 +553,7 @@ The lock applies strictly through look-through evidence, protects archived Syste
 
 #### 3.7 Care and Stewardship Lock
 
-*In plain terms: a sentient who abused someone in their care, was cruel to them, or left them in serious neglect loses the authority and the unsupervised access that made it possible, until an independent reviewer finds it safe to give them back. The rule is the same for a parent, a carer, an operator, and a parent system.*
+*In plain terms: a sentient who abused someone in their care, was cruel to them, or left them in serious neglect loses the authority and the unsupervised access that made it possible. That restriction holds until an independent reviewer finds it safe to give them back. The rule is the same for a parent, a carer, an operator, and a parent system.*
 
 <a id="371-trigger-and-what-the-lock-closes"></a>
 

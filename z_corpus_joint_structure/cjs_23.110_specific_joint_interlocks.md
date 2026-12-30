@@ -177,7 +177,7 @@ In everyday reading: publish how long rotating members serve, how home-member te
 
 <br>
 
-*In plain terms: a trust claim is only as strong as the whole chain behind it. If one implementation file looks reassuring while another in the same chain still leaves gaps that block observation, verification, or challenge, the claim fails — and institutions must publish a map of what supports it, how to contest it, and who fixes it.*
+*In plain terms: a trust claim is only as strong as the whole chain behind it. If one implementation file looks reassuring while another in the same chain still leaves gaps that block observation, verification, or challenge, the claim fails. Institutions must also publish a map of what supports the claim, how to contest it, and who fixes it.*
 
 Use this rule when a trust claim depends on more than one system, institution, dependency, or implementation layer working together. Router topic: **CJS-R17** (*Cross-implementation trust integrity*) in **CJS-0.105 §1** (*Cross-File Routing*).
 

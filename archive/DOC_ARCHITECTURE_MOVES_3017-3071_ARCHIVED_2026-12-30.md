@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3070
+# Archived doc_architecture move history: moves 3017–3071
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -121,3 +121,11 @@ Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 - **Pay and jobs (§7.3.3):** the custodian found "The adopter pays members in full and protects their job and income for the term" vague. The Public Tax Office is now named as the payer, by the Chapter Seventeen §10 formula, which already gave it that duty. Job protection is now a duty on the employer to hold the job. The Public Labor Office investigates violations, and its §5 lists that duty.
 - **Vacancies (new §9.10):** one draw a month fills vacant seats filled by lot in regional and national assemblies and in Independent Offices and Forums. Days are published a year ahead, so no one can time a draw. §3.1, §7.3.3, and §8.4 point to it. The schedule replaces the resolution part of the class repair window for these seats, as Chapter Six §6.3 allows. Local seats are elected and are not covered.
 - **Briefings (§7.3.4):** the custodian found the "independent briefing service" too vague to be useful. Every Independent Office now publishes a daily (when needed), weekly, and monthly briefing sheet. The Public Information Office and the Public Stewardship Office prepare the official briefings, the Public Risk Office may add to them or brief separately, and anyone may prepare and submit one. "Answering for the term" moves unchanged to a new §7.3.5 Accountability.
+
+**Three thousand and seventy-first move (Give three offices their assembly briefing duties, custodian, asked in session, 2026-12-29; changes meaning).** Move 3070 put the briefing rules in Subcore 19-D §7.3.4 only. At the custodian's request, the duty now also appears in the files of the offices that carry it:
+
+- **Public Information Office (new §4.2):** prepares the official briefings on the facts, keeps other offices' findings as written, and uses a statistic only after its release to everyone.
+- **Public Stewardship Office (new §6.5):** writes the part on long-term effects.
+- **Public Risk Office (new §5.6):** may brief on risk when it chooses. Its rules on naming an institution still apply.
+
+The three files were signed off, so their sign-off is removed until the custodian renews it.

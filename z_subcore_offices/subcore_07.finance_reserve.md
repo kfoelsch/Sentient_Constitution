@@ -194,7 +194,7 @@ The pool is invested for safety, not for gain:
 
 <br>
 
-*In plain terms: the office watches every monthly payment into every reserve, says at once in public when one is missed or short, and tells the Public Tax Office when an account reaches its target, so that no more is collected for it. It also warns early when a community's emergency money is running low.*
+*In plain terms: the office watches every monthly payment into every reserve and says at once in public when one is missed or short. It also tells the Public Tax Office when an account reaches its target, so that no more is collected for it. It also warns early when a community's emergency money is running low.*
 
 The office tracks contributions, and watches whether each tier's emergency money is ready, under the two subsections below.
 
