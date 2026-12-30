@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-30T17:29:32+00:00",
+  "generated_at": "2026-12-30T17:44:12+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3076,9 +3076,9 @@
       ]
     },
     "subcore_19.040_sortition_integrity.md": {
-      "total_lines": 1315,
+      "total_lines": 1334,
       "sections": [
-        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":1315,"anchor":"#subcore-19-d-sortition-integrity"},
+        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":1334,"anchor":"#subcore-19-d-sortition-integrity"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":29,"line_end":47,"anchor":null},
         {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":48,"line_end":77,"anchor":null},
         {"header":"3. Anti-Capture Uses","level":3,"line_start":78,"line_end":137,"anchor":"#3-anti-capture-uses"},
@@ -3144,7 +3144,7 @@
         {"header":"9.5 Recording Equipment","level":4,"line_start":815,"line_end":830,"anchor":"#95-recording-equipment"},
         {"header":"9.6 The On-Site Team","level":4,"line_start":831,"line_end":850,"anchor":"#96-the-on-site-team"},
         {"header":"9.7 Certificates Before and After","level":4,"line_start":851,"line_end":865,"anchor":"#97-certificates-before-and-after"},
-        {"header":"10. Drawers and Observers","level":3,"line_start":866,"line_end":1064,"anchor":"#10-drawers-and-observers"},
+        {"header":"10. Drawers and Observers","level":3,"line_start":866,"line_end":1083,"anchor":"#10-drawers-and-observers"},
         {"header":"10.1 Pools","level":4,"line_start":884,"line_end":897,"anchor":"#101-pools"},
         {"header":"10.2 Filling the Pools","level":4,"line_start":898,"line_end":960,"anchor":"#102-filling-the-pools"},
         {"header":"10.2.1 Asking to Serve","level":5,"line_start":906,"line_end":916,"anchor":"#1021-asking-to-serve"},
@@ -3158,24 +3158,26 @@
         {"header":"10.3.3 The Rounds","level":5,"line_start":984,"line_end":996,"anchor":"#1033-the-rounds"},
         {"header":"10.3.4 Long Lists","level":5,"line_start":997,"line_end":1005,"anchor":"#1034-long-lists"},
         {"header":"10.4 Oath and Conflicts","level":4,"line_start":1006,"line_end":1020,"anchor":"#104-oath-and-conflicts"},
-        {"header":"10.5 Crews","level":4,"line_start":1021,"line_end":1037,"anchor":"#105-crews"},
-        {"header":"10.6 Picking the Next Crew","level":4,"line_start":1038,"line_end":1051,"anchor":"#106-picking-the-next-crew"},
-        {"header":"10.7 Pay and Protection","level":4,"line_start":1052,"line_end":1064,"anchor":"#107-pay-and-protection"},
-        {"header":"11. Public Draws","level":3,"line_start":1065,"line_end":1151,"anchor":"#11-public-draws"},
-        {"header":"11.1 Which Draws","level":4,"line_start":1088,"line_end":1101,"anchor":"#111-which-draws"},
-        {"header":"11.2 How Each Draw Works","level":4,"line_start":1102,"line_end":1112,"anchor":"#112-how-each-draw-works"},
-        {"header":"11.3 Keeping the Two Groups Apart","level":4,"line_start":1113,"line_end":1129,"anchor":"#113-keeping-the-two-groups-apart"},
-        {"header":"11.4 Monthly Vacancy Draws","level":4,"line_start":1130,"line_end":1151,"anchor":"#114-monthly-vacancy-draws"},
-        {"header":"12. The Draws at Each Sitting","level":3,"line_start":1152,"line_end":1255,"anchor":"#12-the-draws-at-each-sitting"},
-        {"header":"12.1 The Location Draw","level":4,"line_start":1170,"line_end":1181,"anchor":"#121-the-location-draw"},
-        {"header":"12.2 The Randomizer Draw","level":4,"line_start":1182,"line_end":1187,"anchor":"#122-the-randomizer-draw"},
-        {"header":"12.3 The Selection Draw","level":4,"line_start":1188,"line_end":1198,"anchor":"#123-the-selection-draw"},
-        {"header":"12.4 Regional and National Assembly Seats","level":4,"line_start":1199,"line_end":1242,"anchor":"#124-regional-and-national-assembly-seats"},
-        {"header":"12.5 The First Sitting after Adoption","level":4,"line_start":1243,"line_end":1255,"anchor":"#125-the-first-sitting-after-adoption"},
-        {"header":"13. After the Draw","level":3,"line_start":1256,"line_end":1315,"anchor":"#13-after-the-draw"},
-        {"header":"13.1 What Is Published","level":4,"line_start":1274,"line_end":1287,"anchor":"#131-what-is-published"},
-        {"header":"13.2 Void Draws","level":4,"line_start":1288,"line_end":1297,"anchor":"#132-void-draws"},
-        {"header":"13.3 Tampering with a Draw","level":4,"line_start":1298,"line_end":1315,"anchor":"#133-tampering-with-a-draw"}
+        {"header":"10.5 Crews","level":4,"line_start":1021,"line_end":1056,"anchor":"#105-crews"},
+        {"header":"10.5.1 Making Up a Crew","level":5,"line_start":1027,"line_end":1045,"anchor":"#1051-making-up-a-crew"},
+        {"header":"10.5.2 Which Draws a Crew Serves","level":5,"line_start":1046,"line_end":1056,"anchor":"#1052-which-draws-a-crew-serves"},
+        {"header":"10.6 Picking the Next Crew","level":4,"line_start":1057,"line_end":1070,"anchor":"#106-picking-the-next-crew"},
+        {"header":"10.7 Pay and Protection","level":4,"line_start":1071,"line_end":1083,"anchor":"#107-pay-and-protection"},
+        {"header":"11. Public Draws","level":3,"line_start":1084,"line_end":1170,"anchor":"#11-public-draws"},
+        {"header":"11.1 Which Draws","level":4,"line_start":1107,"line_end":1120,"anchor":"#111-which-draws"},
+        {"header":"11.2 How Each Draw Works","level":4,"line_start":1121,"line_end":1131,"anchor":"#112-how-each-draw-works"},
+        {"header":"11.3 Keeping the Two Groups Apart","level":4,"line_start":1132,"line_end":1148,"anchor":"#113-keeping-the-two-groups-apart"},
+        {"header":"11.4 Monthly Vacancy Draws","level":4,"line_start":1149,"line_end":1170,"anchor":"#114-monthly-vacancy-draws"},
+        {"header":"12. The Draws at Each Sitting","level":3,"line_start":1171,"line_end":1274,"anchor":"#12-the-draws-at-each-sitting"},
+        {"header":"12.1 The Location Draw","level":4,"line_start":1189,"line_end":1200,"anchor":"#121-the-location-draw"},
+        {"header":"12.2 The Randomizer Draw","level":4,"line_start":1201,"line_end":1206,"anchor":"#122-the-randomizer-draw"},
+        {"header":"12.3 The Selection Draw","level":4,"line_start":1207,"line_end":1217,"anchor":"#123-the-selection-draw"},
+        {"header":"12.4 Regional and National Assembly Seats","level":4,"line_start":1218,"line_end":1261,"anchor":"#124-regional-and-national-assembly-seats"},
+        {"header":"12.5 The First Sitting after Adoption","level":4,"line_start":1262,"line_end":1274,"anchor":"#125-the-first-sitting-after-adoption"},
+        {"header":"13. After the Draw","level":3,"line_start":1275,"line_end":1334,"anchor":"#13-after-the-draw"},
+        {"header":"13.1 What Is Published","level":4,"line_start":1293,"line_end":1306,"anchor":"#131-what-is-published"},
+        {"header":"13.2 Void Draws","level":4,"line_start":1307,"line_end":1316,"anchor":"#132-void-draws"},
+        {"header":"13.3 Tampering with a Draw","level":4,"line_start":1317,"line_end":1334,"anchor":"#133-tampering-with-a-draw"}
       ]
     },
     "subcore_19.050_role_holders_interpretive_bodies.md": {

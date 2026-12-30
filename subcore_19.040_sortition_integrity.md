@@ -1020,18 +1020,37 @@ These rules cover everyone who takes part in a draw:
 
 #### 10.5 Crews
 
-Each draw has its own crew:
+Each draw has its own crew, picked by lot from the facility's pool.
 
-- **Making up a crew:**
-  - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three;
-  - **A youth seat in each group:** at least one member of each of the four groups, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). These seats are drawn first, with their own set of codes, from the members who hold the pool's youth places. They have their own spares;
-  - **Observing instead of drawing:** a sentient who cannot follow the dress code of [§9.4.3 During and after the Draw](#943-during-and-after-the-draw) for reasons of faith or conscience says so when they join the pool. If drawn as a drawer, they trade places with the first observer drawn in the same kind of seat who can. No one chooses who trades, and their pay and standing are the same; and
-  - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
-- **Which draws a crew serves:**
-  - **Once each calendar year:** no one serves in more than one crew in a calendar year, whichever of the four draws it is for. No one serves in two crews in a row, even when a new calendar year starts between them. The entry number of anyone who has served is taken out before a later crew is drawn. Standing by without serving does not count;
-  - **Picked twice:** someone picked for two crews serves in the first, and a spare takes their place in the other;
-  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share facilities and their pools of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
-  - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw.
+<a id="1051-making-up-a-crew"></a>
+
+##### 10.5.1 Making Up a Crew
+
+A crew has four groups, two that draw and two that watch:
+
+- **The four groups:**
+  - **Coding group:** gives each entry number a code by lot, and is not told who holds which number;
+  - **Picking group:** works in a separate room and draws the codes that are chosen, without knowing which entry number has which code;
+  - **Observers of the coding group:** watch only the coding group; and
+  - **Observers of the picking group:** watch only the picking group;
+- **How the groups are filled:**
+  - **Size:** each group has a published size of at least three, so a crew has at least twelve members, not counting spares;
+  - **Youth seats first:** at least one member of each of the four groups, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). These seats are drawn first, with their own set of codes, from the members who hold the pool's youth places. They have their own spares;
+  - **Then the other seats:** the codes drawn next fill the other seats one group at a time, in the order listed above; and
+  - **Example:** in groups of three with one youth seat each, the first two codes drawn complete the coding group, and the next two complete the picking group;
+- **Observing instead of drawing:** a sentient who cannot follow the dress code of [§9.4.3 During and after the Draw](#943-during-and-after-the-draw) for reasons of faith or conscience says so when they join the pool. If drawn as a drawer, they trade places with the first observer drawn in the same kind of seat who can. No one chooses who trades, and their pay and standing are the same; and
+- **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again.
+
+<a id="1052-which-draws-a-crew-serves"></a>
+
+##### 10.5.2 Which Draws a Crew Serves
+
+These rules limit which draws a crew, and each of its members, may serve:
+
+- **Once each calendar year:** no one serves in more than one crew in a calendar year, whichever of the four draws it is for. No one serves in two crews in a row, even when a new calendar year starts between them. The entry number of anyone who has served is taken out before a later crew is drawn. Standing by without serving does not count;
+- **Picked twice:** someone picked for two crews serves in the first, and a spare takes their place in the other;
+- **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share facilities and their pools of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
+- **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw.
 
 <a id="106-picking-the-next-crew"></a>
 
