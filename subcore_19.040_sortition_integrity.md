@@ -102,7 +102,7 @@ The share of seats filled by lot depends on the institution.
 
 - Public office decision-makers are drawn from candidates who pass the office's competency gate. Temporary staff promotions cannot bypass the draw. Each technical division of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions) has its own panel drawn by lot.
 - All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§8 Seats in Independent Offices and Forums](#8-seats-in-independent-offices-and-forums). Case panels come from those members.
-- The monthly draw of [§11.4 Monthly Vacancy Draws](#114-monthly-vacancy-draws) fills a vacant decision seat in an independent office or forum for the rest of its term. Members choose their head or chair from among themselves under [Chapter Seven §4.1 Seats and Leadership](core_07.000_independent_bodies.md#41-seats-and-leadership).
+- The monthly draw of [§12.4 Monthly Vacancy Draws](#124-monthly-vacancy-draws) fills a vacant decision seat in an independent office or forum for the rest of its term. Members choose their head or chair from among themselves under [Chapter Seven §4.1 Seats and Leadership](core_07.000_independent_bodies.md#41-seats-and-leadership).
 - At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
 
 <a id="32-from-local-elections-to-regional-and-national-assemblies"></a>
@@ -127,11 +127,11 @@ Drawing reviewers by lot limits the power of an office to choose who will judge 
 
 #### 3.4 Protecting the Draw Itself
 
-The Electoral Office runs public draws under [§11 Public Draws](#11-public-draws). When a seat in the Electoral Office or the Public Archives Office is being filled, the Public Audit Office takes that office’s part in the draw.
+The Electoral Office runs public draws under [§12 Public Draws](#12-public-draws). When a seat in the Electoral Office or the Public Archives Office is being filled, the Public Audit Office takes that office’s part in the draw.
 
 Preliminary draws select the facility, drawers, and observers. Each side’s tools are chosen by lot from certified sets. Auditors rotate between facilities by lot.
 
-[§11.1 Which Draws](#111-which-draws) distinguishes filling a public seat from assigning one matter or choosing a sample for audit or inspection. A draw that fills no seat follows the rules of the text that calls for it.
+[§12.1 Which Draws](#121-which-draws) distinguishes filling a public seat from assigning one matter or choosing a sample for audit or inspection. A draw that fills no seat follows the rules of the text that calls for it.
 
 <a id="4-public-decisions-and-constitutional-participation"></a>
 
@@ -159,7 +159,7 @@ An assembly, public office, or other institution responsible for a public decisi
 - Before the draw, publish the question, who convened the panel, who will act on its report, and where affected sentients can [submit comments, objections, and evidence](#411-comments-objections-and-evidence).
 - Publish who is eligible, how the pool represents the affected communities, and how many seats are drawn. Preserve each materially affected class's right to representation under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*).
 - Apply [§5 Published Integrity Rules](#5-published-integrity-rules) and [§6 Operational Safeguards](#6-operational-safeguards). Give members independent briefings that present the evidence for competing positions and disclose conflicts of interest.
-- Fill public seats under [§11 Public Draws](#11-public-draws). Neither the institution under review nor an interested party may pick the reviewers or control what evidence reaches them.
+- Fill public seats under [§12 Public Draws](#12-public-draws). Neither the institution under review nor an interested party may pick the reviewers or control what evidence reaches them.
 
 <a id="411-comments-objections-and-evidence"></a>
 
@@ -191,7 +191,7 @@ A drawn panel gives affected sentients another way to take part in constitutiona
 
 #### 4.4 Special Inspectors and Investigators
 
-An assembly or public office may commission a special inspection or investigation of a matter within its responsibilities without first creating a standing office or granting anyone binding authority. A panel under this section may do the same within its assigned question. [§11.1 Which Draws](#111-which-draws) distinguishes filling a public seat from assigning a single matter.
+An assembly or public office may commission a special inspection or investigation of a matter within its responsibilities without first creating a standing office or granting anyone binding authority. A panel under this section may do the same within its assigned question. [§12.1 Which Draws](#121-which-draws) distinguishes filling a public seat from assigning a single matter.
 
 The commission must state when the inquiry begins. The **special inquiry period** runs for one year from that date unless the commission sets a different fixed period. The inquiry and its power to compel testimony or records end when the work is complete or the current deadline passes, whichever comes first. The forum may [extend the deadline](#442-extending-an-inquiry).
 
@@ -329,7 +329,7 @@ Every sortition mechanism keeps the safeguards in the subsections below. Impleme
 
 Verification and conflict checks guard the draw itself:
 
-- the blind draw of [§11 Public Draws](#11-public-draws), for every draw that fills a seat;
+- the blind draw of [§12 Public Draws](#12-public-draws), for every draw that fills a seat;
 - conflict screening;
 - the oath of office for everyone who takes part in such a draw, before they take part; and
 - randomization verification.
@@ -360,7 +360,7 @@ Protected reporting and response procedures address suspected capture:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) (19.000 §3.2).
-- Read with: [§11 Public Draws](#11-public-draws).
+- Read with: [§12 Public Draws](#12-public-draws).
 
 </details>
 
@@ -397,14 +397,14 @@ For each draw from an elected pool, the published rules under [§5.1 Selection](
 
 Divide an assembly's seats among its areas by population, then draw a member by lot for each seat. An area with 20% of the population holds 40 seats in a 200-seat assembly. Chance decides how fractions of a seat are rounded and which members serve.
 
-**Double-blind selection.** The same coding and picking groups drawn for [§12.4 The Candidate Draw](#124-the-candidate-draw) produce the two results. [§9.1 Draw Terms](#91-draw-terms) explains these groups and the other terms used for a draw. The coding group assigns codes to entry numbers. The picking group draws the codes in random order and records a separate sequence of random numbers. Neither group receives the geographic or priority assignments.
+**Double-blind selection.** The same coding and picking groups drawn for [§13.4 The Candidate Draw](#134-the-candidate-draw) produce the two results. [§9.1 Draw Terms](#91-draw-terms) explains these groups and the other terms used for a draw. The coding group assigns codes to entry numbers. The picking group draws the codes in random order and records a separate sequence of random numbers. Neither group receives the geographic or priority assignments.
 
 Only after the Public Archives Office holds both sealed results and opens them together with the sealed area and eligibility assignments does the Electoral Office divide the seats by population and identify the selected members in public.
 
 **Setting the seat targets**
 
 - **Areas:** Divide a regional assembly's seats among the localities in the region, and the national assembly's seats among the regions. Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies).
-- **Seat targets:** An area's exact share is its percentage of the population multiplied by the number of seats. Its **seat target** is the same number, rounded up or down by lot under [§12.5 Regional and National Assembly Seats](#125-regional-and-national-assembly-seats). The targets always add up to the full assembly.
+- **Seat targets:** An area's exact share is its percentage of the population multiplied by the number of seats. Its **seat target** is the same number, rounded up or down by lot under [§13.5 Regional and National Assembly Seats](#135-regional-and-national-assembly-seats). The targets always add up to the full assembly.
 - **How long targets last:** Set the targets at an assembly's first draw. Keep them for one full round of renewals, until every renewal group under [§7.3.1 Choosing Members](#731-choosing-members) has been replaced once. At the next annual draw, set new targets from the latest published population count and begin another round.
   - **Regional assembly:** it has three renewal groups, so each set of targets covers three annual renewals.
   - **National assembly:** it has five renewal groups, so each set of targets covers five annual renewals.
@@ -463,10 +463,10 @@ Evidence of any of these may show that a party or anyone else controls a member'
 
 ##### 7.1.5 Public Verification
 
-The Electoral Office runs every draw from an elected pool as a blind draw under [§11 Public Draws](#11-public-draws).
+The Electoral Office runs every draw from an elected pool as a blind draw under [§12 Public Draws](#12-public-draws).
 
 - **Before the draw:** Publish the method, the numbered list of entrants, the population counts, how they determine each area's seat share, and any further strata and the reasons for them.
-- **After the draw:** Publish the codes and recordings so anyone can confirm the result. For regional and national assemblies, disclose the assignments and calculations only after opening under [§12.5 Regional and National Assembly Seats](#125-regional-and-national-assembly-seats).
+- **After the draw:** Publish the codes and recordings so anyone can confirm the result. For regional and national assemblies, disclose the assignments and calculations only after opening under [§13.5 Regional and National Assembly Seats](#135-regional-and-national-assembly-seats).
 
 <a id="72-accountability-and-representation"></a>
 
@@ -549,7 +549,7 @@ Members drawn for regional or national service have the following duties and pro
 
 - **Serving when drawn:** A drawn member serves unless one of the published grounds for declining applies, such as care duties, health, or a conflict that recusal cannot resolve.
 - **Orientation:** Newly drawn members receive paid orientation before they vote.
-- **Vacancies:** The next monthly draw under [§11.4 Monthly Vacancy Draws](#114-monthly-vacancy-draws) fills a vacant seat for the rest of its term, from the current eligible pool for that tier.
+- **Vacancies:** The next monthly draw under [§12.4 Monthly Vacancy Draws](#124-monthly-vacancy-draws) fills a vacant seat for the rest of its term, from the current eligible pool for that tier.
 
 **Pay and job protection**
 
@@ -621,7 +621,7 @@ The conflict screen is open to challenge.
 
 The members are drawn from the certified pool by the public draw:
 
-- **One kind of draw:** the office or forum certifies its pool, and the seats are filled from it by the blind draw of [§11 Public Draws](#11-public-draws); and
+- **One kind of draw:** the office or forum certifies its pool, and the seats are filled from it by the blind draw of [§12 Public Draws](#12-public-draws); and
 - **Balance:** the draw may be stratified so that the office or forum reflects the fields or places it serves, but only by criteria published before the pool opens.
 
 <a id="83-when-candidates-are-scarce"></a>
@@ -662,7 +662,7 @@ A designating text may use another method for a seat only where it publishes why
 
 These rules apply once members are drawn:
 
-- **Vacancy:** a seat that falls vacant is filled from the current pool by the next monthly draw under [§11.4 Monthly Vacancy Draws](#114-monthly-vacancy-draws), never by appointment, for the rest of its term, so that the staggering holds;
+- **Vacancy:** a seat that falls vacant is filled from the current pool by the next monthly draw under [§12.4 Monthly Vacancy Draws](#124-monthly-vacancy-draws), never by appointment, for the rest of its term, so that the staggering holds;
 - **Seated by the draw:** the result of the draw seats the member, and no one's approval is needed; and
 - **Leadership:** the members choose their head or chair from among themselves, under [Chapter Seven §4.1 Seats and Leadership](core_07.000_independent_bodies.md#41-seats-and-leadership).
 
@@ -700,7 +700,7 @@ One standard covers the decision seats of every Independent Office or Forum, how
 
 *In plain terms: every public draw is held in a secure building that is tested before and after, so no one can tamper with it, listen in, or alter the recordings.*
 
-Filling a public seat by lot takes several draws, all held in the secure facilities that this section describes. Its first subsection explains the terms used for them. [§10.3 The Membership Draw and the Pool Draws](#103-the-membership-draw-and-the-pool-draws) and [§12 The Draws at Each Sitting](#12-the-draws-at-each-sitting) set out the draws themselves.
+Filling a public seat by lot takes several draws, all held in the secure facilities that this section describes. Its first subsection explains the terms used for them. The draws themselves are set out in the sections that follow: [§10.3 The Membership Draw](#103-the-membership-draw) fills the pools, [§11 Crews and Pool Draws](#11-crews-and-pool-draws) covers the crews, and the draws at a sitting come last.
 
 <a id="91-draw-terms"></a>
 
@@ -753,7 +753,7 @@ These terms name what the two groups work with:
 
 Each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§9.7 Certificates Before and After](#97-certificates-before-and-after), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums).
 
-Each facility also has its own pool of drawers and observers from its region, under [§10.1 Pools](#101-pools). The draws that fill that pool and pick from it are held at the facility itself, under [§10.3 The Membership Draw and the Pool Draws](#103-the-membership-draw-and-the-pool-draws).
+Each facility also has its own pool of drawers and observers from its region, under [§10.1 Pools](#101-pools). The draws that fill that pool and pick from it are held at the facility itself.
 
 <a id="93-the-drawing-rooms"></a>
 
@@ -813,7 +813,7 @@ These rules hold from the first token drawn to the last one counted:
 - **Drawn unseen:** tokens are mixed in, and drawn from, a cloth bag or something similar that no one can see into. The empty bag is turned inside out and shown to the observers before the tokens go in and again after the draw;
 - **Dress code:** the arm, or arm-equivalent, that a drawer draws with is bare or in a clear sleeve, so that no token can be hidden or caught in clothing:
   - **Clear sleeve:** it is see-through along its whole length and fits closely, with no fold or gap that could hold a token. The facility supplies it, and the on-site team certifies it with the drawing tools; and
-  - **Exceptions:** a medical or assistive device stays on under [§9.3 The Drawing Rooms](#93-the-drawing-rooms), and anyone who stays covered for reasons of faith or conscience observes instead under [§10.5 Crews](#105-crews);
+  - **Exceptions:** a medical or assistive device stays on under [§9.3 The Drawing Rooms](#93-the-drawing-rooms), and anyone who stays covered for reasons of faith or conscience observes instead under [§11.2 Crews](#112-crews);
 - **Shown empty:** before each reach, a drawer shows the observers that this arm or arm-equivalent holds nothing; and
 - **Counted again:** after the draw, every token goes back into the tray, drawn or not, and the count must match the first one.
 
@@ -868,9 +868,9 @@ The team certifies the facility both before and after each draw:
   - **Certified once more:** before anyone else enters or anything is moved, the team certifies that the seals held, the shielding still works, no hidden device is present, and the drawing tools and recording equipment are the ones certified before and show no sign of tampering; and
   - **Results wait:** the results of a membership draw, a pool draw, or a candidate draw are opened only once this certificate is signed or refused, so that no one can refuse it because of who won.
 
-<a id="10-drawers-and-observers"></a>
+<a id="10-pools-of-drawers-and-observers"></a>
 
-### 10. Drawers and Observers
+### 10. Pools of Drawers and Observers
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -882,9 +882,9 @@ The team certifies the facility both before and after each draw:
 
 <br>
 
-*In plain terms: every region has its own pool of sentients who hold and watch the draws, so no crew has to travel to another region. Who serves in each draw is itself picked by lot, and every group in a crew has a youth seat.*
+*In plain terms: every region has its own pool of sentients who hold and watch the draws, so no crew has to travel to another region. Sentients ask to join, and a draw each month fills the places that open.*
 
-The sentients who hold a draw are its drawers, and those who watch it are its observers. This section sets how they are chosen, what bars them, and how they are paid and protected.
+The sentients who hold a draw are its drawers, and those who watch it are its observers. This section sets who is in each region's pool, how its places are filled, what bars a member from serving, and how members are paid and protected. [§11 Crews and Pool Draws](#11-crews-and-pool-draws) sets how crews are picked from the pool.
 
 <a id="101-pools"></a>
 
@@ -906,7 +906,7 @@ Each facility has its own pool of drawers and observers:
 
 *In plain terms: helping with a public draw is an honor. Sentients ask to serve, and places open every month. Those with the most contribution credit have priority for half of them. The other half go by lot. Only if too few ask are others called by lot, as for jury duty.*
 
-The [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) fills the open places in every pool each month. The places go first to those who asked to serve. Only the places they leave open are filled from the region's other residents. Wherever these rules choose by lot, the choice is made in the membership draw, which the next subsection, [§10.3 The Membership Draw and the Pool Draws](#103-the-membership-draw-and-the-pool-draws), sets out. The [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) checks the list of entrants before that draw and the filled pool after it.
+The [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) fills the open places in every pool each month. The places go first to those who asked to serve. Only the places they leave open are filled from the region's other residents. Wherever these rules choose by lot, the choice is made in the membership draw, which the next subsection, [§10.3 The Membership Draw](#103-the-membership-draw), sets out. The [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) checks the list of entrants before that draw and the filled pool after it.
 
 <a id="1021-asking-to-serve"></a>
 
@@ -936,7 +936,7 @@ The open youth places of a pool are filled first each month, on these terms:
 Priority for half of the places follows contribution credit:
 
 - **By balance:** those who ask for priority are placed in order of their contribution credit balance under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit), highest first. Equal balances are settled by lot;
-- **Serving changes nothing:** joining a pool, reporting, or serving neither earns contribution credit nor spends it. The pay under [§10.7 Pay and Protection](#107-pay-and-protection) covers the work in full, so no benefit beyond it is left to earn credit under [Chapter Eleven §4.6.1 How Credit Is Earned](core_11.000_contribution_consequences.md#461-how-credit-is-earned); and
+- **Serving changes nothing:** joining a pool, reporting, or serving neither earns contribution credit nor spends it. The pay under [§10.5 Pay and Protection](#105-pay-and-protection) covers the work in full, so no benefit beyond it is left to earn credit under [Chapter Eleven §4.6.1 How Credit Is Earned](core_11.000_contribution_consequences.md#461-how-credit-is-earned); and
 - **Private:** the office receives only the order, from the network of [Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network) or, if it has failed, from the record custodians who keep the balances by hand. It never learns a balance, and may use the order only to fill the pool.
 
 <a id="1024-when-too-few-ask"></a>
@@ -960,42 +960,39 @@ These rules cover the members of a pool once they have a place:
 
 - **How long a place lasts:** a member keeps a place for one **pool term** (by default, twelve months), so about one twelfth of the places open each month;
 - **Leaving early:** a member leaves sooner if they serve in a crew or move out of the region, and their place opens for the next membership draw. They may ask for a place again, but one who has served may not take it before the next calendar year;
-- **Kept private:** a member's name stays sealed until they have left the pool and any crew they were picked for has served, except as [§13.1 What Is Published](#131-what-is-published) names those drawn. Anyone in it can check their own place; and
+- **Kept private:** a member's name stays sealed until they have left the pool and any crew they were picked for has served, except as [§14.1 What Is Published](#141-what-is-published) names those drawn. Anyone in it can check their own place; and
 - **Thanked:** when a member leaves, the office thanks them, publicly if they wish. A member picked for a standby group before their pool term ends still reports with it.
 
-<a id="103-the-membership-draw-and-the-pool-draws"></a>
+<a id="103-the-membership-draw"></a>
 
-#### 10.3 The Membership Draw and the Pool Draws
+#### 10.3 The Membership Draw
 
-*In plain terms: each month, every region draws new members for its pool. Before a sitting, three more draws pick which members must report, one draw for each crew. All four are held as strictly as a draw for a seat, because whoever could choose these members could try to steer every draw after them.*
+*In plain terms: each month, every region draws new members for its pool. This draw is held as strictly as a draw for a seat, because whoever could choose the pool could try to steer every draw after it.*
 
-The membership draw decides who is in a facility's pool. The three pool draws decide who from that pool must report for a sitting.
+The **membership draw** fills by lot the open places in a facility's pool that [§10.2 Filling the Pools](#102-filling-the-pools) leaves to chance.
 
 <a id="1031-when-and-where"></a>
 
 ##### 10.3.1 When and Where
 
-Each facility holds these draws for its own pool. The Electoral Office publishes their days together with the days of the monthly draws under [§11.4 Monthly Vacancy Draws](#114-monthly-vacancy-draws):
+Each facility holds a membership draw for its own pool every month. Requests for the open places close before it. The Electoral Office publishes its day together with the days of the monthly draws under [§12.4 Monthly Vacancy Draws](#124-monthly-vacancy-draws).
 
-- **Membership draw:** held every month. Requests for the open places close before it; and
-- **Pool draws:** held one after the other before each sitting, on the same day as that month's membership draw.
+<a id="1032-who-runs-it"></a>
 
-<a id="1032-who-runs-them"></a>
+##### 10.3.2 Who Runs It
 
-##### 10.3.2 Who Runs Them
-
-No crew from the pool can hold these draws, because they are the draws that supply the crews. Two offices hold them instead, and members of the public watch:
+No crew from the pool can hold this draw, because it supplies the members from whom crews are picked. Two offices hold it instead, and members of the public watch. The same groups hold and watch the pool draws of [§11.3 The Three Pool Draws](#113-the-three-pool-draws):
 
 - **Coding group:** staff of the [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) give each entrant's number a code;
 - **Picking group:** trained members of the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office) draw the codes, in a separate room, so that neither office can decide the result alone;
 - **Observers:** members of the facility's last standby groups who have not served watch both sides. They are taken in the order they were drawn, and watching a day's draws counts as serving in a crew; and
-- **Size and youth seats:** the four groups follow the size and youth seat rules of [§10.5.1 Making Up a Crew](#1051-making-up-a-crew). Each office fills the youth seat in its own group.
+- **Size and youth seats:** the four groups follow the size and youth seat rules of [§11.2.1 Making Up a Crew](#1121-making-up-a-crew). Each office fills the youth seat in its own group.
 
-<a id="1033-the-membership-draw"></a>
+<a id="1033-the-rounds"></a>
 
-##### 10.3.3 The Membership Draw
+##### 10.3.3 The Rounds
 
-The **membership draw** fills by lot the open places in a facility's pool that [§10.2 Filling the Pools](#102-filling-the-pools) leaves to chance. It fills them in this order:
+The open places are filled in this order:
 
 1. **Youth places:** the first round fills the open youth places under [§10.2.2 Youth Places](#1022-youth-places).
 2. **Equal balances:** where sentients with equal contribution credit balances compete for the last places given by priority, another round settles who gets them.
@@ -1004,21 +1001,9 @@ The **membership draw** fills by lot the open places in a facility's pool that [
 
 In every round, an entrant who would take an institution past its published limit is passed over, and the office publishes the entry number and the reason.
 
-<a id="1034-the-three-pool-draws"></a>
+<a id="1034-long-lists"></a>
 
-##### 10.3.4 The Three Pool Draws
-
-Each pool draw picks members for one crew and no other:
-
-- **Location pool draw:** picks the location crew and its spares. Only the facility used for the sitting before holds it, because the location draw takes place there;
-- **Randomizer pool draw:** picks a **standby randomizer group** at every facility. The randomizer crew is later drawn from the group at the chosen facility; and
-- **Selection pool draw:** picks a **standby selection group** at every facility. The selection crew is later drawn from the group at the chosen facility.
-
-A member picked in one pool draw is taken out before the next, so no one is in two groups. Those who gain a place in the same day's membership draw can be picked from the next month.
-
-<a id="1035-long-lists"></a>
-
-##### 10.3.5 Long Lists
+##### 10.3.4 Long Lists
 
 Where a list is too long for one token per entrant, the two sides draw numbers digit by digit instead:
 
@@ -1040,53 +1025,40 @@ These rules cover everyone who takes part in a draw:
   - **Candidates:** they swear before they enter the pool, under [§8.1 Entering the Pool](#81-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter; and
 - **No one runs its own draw:** where a seat to be filled is in the Electoral Office, the Public Archives Office, or the Public Backup Office, the Public Audit Office takes that office's part in the draws. No office takes more than one part in a draw, and an independent auditor takes any part left over.
 
-<a id="105-crews"></a>
+<a id="105-pay-and-protection"></a>
 
-#### 10.5 Crews
+#### 10.5 Pay and Protection
 
-Three crews hold the draws at a sitting: the location crew, the randomizer crew, and the selection crew. Each comes from its own pool draw and is picked by lot, under [§10.6 Who Holds Each Draw](#106-who-holds-each-draw).
+*In plain terms: everyone who reports is paid, those who serve are paid double, and no one may be punished or rewarded for their part in a draw.*
 
-<a id="1051-making-up-a-crew"></a>
+These rules pay and protect drawers and observers:
 
-##### 10.5.1 Making Up a Crew
+- **Paid for showing up:** every drawer and observer who reports is paid a daily rate, even if they are released without serving. Those who serve are paid twice that rate, whatever the result of the draw. The [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office) pays them, at the rate set in the published pay schedule of the [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office);
+- **Job protected:** an employer gives a member of the pool the time off to report and serve, and may not penalize them for it. The [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office) investigates violations and refers them to a forum;
+- **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
+- **No reward:** for the **no-reward period** after the draw (by default, five years), no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution.
 
-A crew has four groups, two that draw and two that watch:
+<a id="11-crews-and-pool-draws"></a>
 
-- **The four groups:**
-  - **Coding group:** gives each entry number a code by lot, and is not told who holds which number;
-  - **Picking group:** works in a separate room and draws the codes that are chosen, without knowing which entry number has which code;
-  - **Observers of the coding group:** watch only the coding group; and
-  - **Observers of the picking group:** watch only the picking group;
-- **How the groups are filled:**
-  - **Size:** each group has a published size of at least three, so a crew has at least twelve members, not counting spares;
-  - **Youth seats first:** at least one member of each of the four groups, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). These seats are drawn first, with their own set of codes, from the members who hold the pool's youth places. They have their own spares;
-  - **Then the other seats:** the codes drawn next fill the other seats one group at a time, in the order listed above; and
-  - **Example:** in groups of three with one youth seat each, the first two codes drawn complete the coding group, and the next two complete the picking group;
-- **Observing instead of drawing:** a sentient who cannot follow the dress code of [§9.4.3 During and after the Draw](#943-during-and-after-the-draw) for reasons of faith or conscience says so when they join the pool. If drawn as a drawer, they trade places with the first observer drawn in the same kind of seat who can. No one chooses who trades, and their pay and standing are the same; and
-- **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again.
+### 11. Crews and Pool Draws
 
-<a id="1052-which-draws-a-crew-serves"></a>
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-##### 10.5.2 Which Draws a Crew Serves
+- Upstream: [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) (19.000 §3.1.2).
+- Read with: [Electoral Office §8 Public Draws](z_subcore_offices/subcore_07.services_electoral.md#8-public-draws).
 
-These rules limit which draws a crew, and each of its members, may serve:
+</details>
 
-- **Once each calendar year:** no one serves in more than one crew in a calendar year, whichever crew it is. No one serves in two crews in a row, even when a new calendar year starts between them. The entry number of anyone who has served is taken out before a later crew is drawn. Standing by without serving does not count;
-- **The location crew holds two:** it holds the location draw and then the randomizer crew draw. It stays under the bar on contact of [§11.3 Keeping the Two Groups Apart](#113-keeping-the-two-groups-apart) until both are sealed;
-- **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share facilities and their pools of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
-- **A crew of its own for the most sensitive seats:** each candidate draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own selection crew. The randomizer crew holds a separate selection crew draw for each.
-
-<a id="106-who-holds-each-draw"></a>
-
-#### 10.6 Who Holds Each Draw
+<br>
 
 *In plain terms: the draws run in a fixed order, and each is named for what it picks. No one chooses who holds a draw that fills a seat. Each crew comes from its own pool draw, and the names stay secret until those members are needed.*
 
-Two offices hold the draws before a sitting. Three crews from the public, each picked by lot, hold the draws at the sitting.
+This section sets which draw picks which crew, how a crew is made up, and when its members learn that they were picked. Two offices hold the draws before a sitting. Three crews from the public, each picked by lot, hold the draws at the sitting.
 
-<a id="1061-the-draws-in-order"></a>
+<a id="111-the-draws-in-order"></a>
 
-##### 10.6.1 The Draws in Order
+#### 11.1 The Draws in Order
 
 Before a sitting, the Electoral Office and the Public Backup Office hold these draws at the facilities:
 
@@ -1113,53 +1085,88 @@ For example, suppose the last sitting was held in the North region, and one seat
 3. **Selection crew draw:** in the East, the randomizer crew draws the selection crew from the standby selection group waiting there.
 4. **Candidate draw:** the selection crew draws the candidate who fills the seat.
 
-The first sitting has no earlier one to follow, so [§12.6 The First Sitting after Adoption](#126-the-first-sitting-after-adoption) sets how it starts.
+The first sitting has no earlier one to follow, so [§13.6 The First Sitting after Adoption](#136-the-first-sitting-after-adoption) sets how it starts.
 
-<a id="1062-standby-groups"></a>
+<a id="112-crews"></a>
 
-##### 10.6.2 Standby Groups
+#### 11.2 Crews
+
+Three crews hold the draws at a sitting: the location crew, the randomizer crew, and the selection crew. Each comes from its own pool draw and is picked by lot, under [§11.3 The Three Pool Draws](#113-the-three-pool-draws).
+
+<a id="1121-making-up-a-crew"></a>
+
+##### 11.2.1 Making Up a Crew
+
+A crew has four groups, two that draw and two that watch:
+
+- **The four groups:**
+  - **Coding group:** gives each entry number a code by lot, and is not told who holds which number;
+  - **Picking group:** works in a separate room and draws the codes that are chosen, without knowing which entry number has which code;
+  - **Observers of the coding group:** watch only the coding group; and
+  - **Observers of the picking group:** watch only the picking group;
+- **How the groups are filled:**
+  - **Size:** each group has a published size of at least three, so a crew has at least twelve members, not counting spares;
+  - **Youth seats first:** at least one member of each of the four groups, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). These seats are drawn first, with their own set of codes, from the members who hold the pool's youth places. They have their own spares;
+  - **Then the other seats:** the codes drawn next fill the other seats one group at a time, in the order listed above; and
+  - **Example:** in groups of three with one youth seat each, the first two codes drawn complete the coding group, and the next two complete the picking group;
+- **Observing instead of drawing:** a sentient who cannot follow the dress code of [§9.4.3 During and after the Draw](#943-during-and-after-the-draw) for reasons of faith or conscience says so when they join the pool. If drawn as a drawer, they trade places with the first observer drawn in the same kind of seat who can. No one chooses who trades, and their pay and standing are the same; and
+- **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again.
+
+<a id="1122-which-draws-a-crew-serves"></a>
+
+##### 11.2.2 Which Draws a Crew Serves
+
+These rules limit which draws a crew, and each of its members, may serve:
+
+- **Once each calendar year:** no one serves in more than one crew in a calendar year, whichever crew it is. No one serves in two crews in a row, even when a new calendar year starts between them. The entry number of anyone who has served is taken out before a later crew is drawn. Standing by without serving does not count;
+- **The location crew holds two:** it holds the location draw and then the randomizer crew draw. It stays under the bar on contact of [§12.3 Keeping the Two Groups Apart](#123-keeping-the-two-groups-apart) until both are sealed;
+- **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share facilities and their pools of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums); and
+- **A crew of its own for the most sensitive seats:** each candidate draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own selection crew. The randomizer crew holds a separate selection crew draw for each.
+
+<a id="113-the-three-pool-draws"></a>
+
+#### 11.3 The Three Pool Draws
+
+The three **pool draws** decide which members of a pool must report for a sitting. They are held one after the other before each sitting, on the same day as that month's membership draw and by the same groups, under [§10.3.2 Who Runs It](#1032-who-runs-it). Each picks members for one crew and no other:
+
+- **Location pool draw:** picks the location crew and its spares. Only the facility used for the sitting before holds it, because the location draw takes place there;
+- **Randomizer pool draw:** picks a **standby randomizer group** at every facility. The randomizer crew is later drawn from the group at the chosen facility; and
+- **Selection pool draw:** picks a **standby selection group** at every facility. The selection crew is later drawn from the group at the chosen facility.
+
+A member picked in one pool draw is taken out before the next, so no one is in two groups. Those who gain a place in the same day's membership draw can be picked from the next month.
+
+<a id="114-standby-groups"></a>
+
+#### 11.4 Standby Groups
 
 A **standby group** is made up of the pool members who must report to their own facility for a sitting. Every facility has two, a standby randomizer group and a standby selection group:
 
 - **Why every facility has them:** no one knows beforehand which facility will be used, so members must be ready at each one. A facility left out of the location draw has them too, so that no one can guess from this which region the seat serves;
 - **Size:** each group has a published size, larger than the crews drawn from it and their spares, so that no one knows in advance who will serve. It includes enough holders of youth places to fill the youth seats; and
-- **All report, one facility serves:** both groups report to their own facility on the day of the sitting. When the chosen facility is announced under [§12.1 The Location Draw](#121-the-location-draw), its two groups stay, and the others are released.
+- **All report, one facility serves:** both groups report to their own facility on the day of the sitting. When the chosen facility is announced under [§13.1 The Location Draw](#131-the-location-draw), its two groups stay, and the others are released.
 
-<a id="1063-how-a-crew-is-picked"></a>
+<a id="115-how-a-crew-is-picked"></a>
 
-##### 10.6.3 How a Crew Is Picked
+#### 11.5 How a Crew Is Picked
 
 Every crew is picked by the same blind method as any other result:
 
 1. **Codes:** the coding group gives a new code to the entry number of each member who may be picked. No code from an earlier draw is used again.
-2. **Drawing the members:** the picking group, in its own room, draws from a matching new set of codes. It draws enough to fill every seat in the crew and its spares, in the order set by [§10.5.1 Making Up a Crew](#1051-making-up-a-crew).
+2. **Drawing the members:** the picking group, in its own room, draws from a matching new set of codes. It draws enough to fill every seat in the crew and its spares, in the order set by [§11.2.1 Making Up a Crew](#1121-making-up-a-crew).
 3. **Sealing the result:** each side seals its own half and hands it to the Public Archives Office. Neither half names anyone without the other.
 
-<a id="1064-when-the-names-are-opened"></a>
+<a id="116-when-the-names-are-opened"></a>
 
-##### 10.6.4 When the Names Are Opened
+#### 11.6 When the Names Are Opened
 
 Until the two halves are opened together, no one knows who was picked, including those who drew them and the members themselves. The Public Archives Office opens them only when the members are needed:
 
 - **The location crew and the standby groups:** the results are opened when the members must report. The Electoral Office then calls them in; and
 - **The randomizer crew and the selection crew:** their members are already waiting at the chosen facility, so each result is opened just before the crew starts.
 
-<a id="107-pay-and-protection"></a>
+<a id="12-public-draws"></a>
 
-#### 10.7 Pay and Protection
-
-*In plain terms: everyone who reports is paid, those who serve are paid double, and no one may be punished or rewarded for their part in a draw.*
-
-These rules pay and protect drawers and observers:
-
-- **Paid for showing up:** every drawer and observer who reports is paid a daily rate, even if they are released without serving. Those who serve are paid twice that rate, whatever the result of the draw. The [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office) pays them, at the rate set in the published pay schedule of the [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office);
-- **Job protected:** an employer gives a member of the pool the time off to report and serve, and may not penalize them for it. The [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office) investigates violations and refers them to a forum;
-- **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
-- **No reward:** for the **no-reward period** after the draw (by default, five years), no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution.
-
-<a id="11-public-draws"></a>
-
-### 11. Public Draws
+### 12. Public Draws
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1176,13 +1183,13 @@ These rules pay and protect drawers and observers:
 The Electoral Office runs every [public draw](z_subcore_definitions/governance_architecture.md#defa-s311-public-draw) that fills a seat, and the membership and pool draws that come before them. This section says which draws these are, how each one works, how its two groups are kept apart, and when vacant seats are filled. These sections are also part of the rules for every public draw:
 
 - [§9 Drawing Facilities](#9-drawing-facilities);
-- [§10 Drawers and Observers](#10-drawers-and-observers);
-- [§12 The Draws at Each Sitting](#12-the-draws-at-each-sitting); and
-- [§13 After the Draw](#13-after-the-draw).
+- [§10 Pools of Drawers and Observers](#10-pools-of-drawers-and-observers) and [§11 Crews and Pool Draws](#11-crews-and-pool-draws);
+- [§13 The Draws at Each Sitting](#13-the-draws-at-each-sitting); and
+- [§14 After the Draw](#14-after-the-draw).
 
-<a id="111-which-draws"></a>
+<a id="121-which-draws"></a>
 
-#### 11.1 Which Draws
+#### 12.1 Which Draws
 
 *In plain terms: every seat filled by lot is filled this way, from the smallest office to a national assembly.*
 
@@ -1194,9 +1201,9 @@ The blind draw set out here fills every seat that this Constitution fills by lot
 
 The membership draw and the pool draws fill no seat, but they supply the crews that do, so the same rules cover them. Any other draw that does not fill a seat, such as one that picks a sample for audit or assigns one matter, follows the rules of the text that calls for it.
 
-<a id="112-how-each-draw-works"></a>
+<a id="122-how-each-draw-works"></a>
 
-#### 11.2 How Each Draw Works
+#### 12.2 How Each Draw Works
 
 *In plain terms: in each draw, one side hands out codes, the other side draws codes, and neither knows what the other did.*
 
@@ -1205,9 +1212,9 @@ Each draw has two sides that work at the same time and apart. One side gives eac
 - **Entry numbers, not names:** the institution that certifies a pool gives each entrant a private entry number and publishes the list of numbers, without names, before the draw. No one who takes part in the draw is told whose number is whose; and
 - **Seat not named:** no drawer or observer is told which seat is being filled until both results are opened. Their stakes are screened from what they disclosed when they joined the pool, so the screening does not name the seat.
 
-<a id="113-keeping-the-two-groups-apart"></a>
+<a id="123-keeping-the-two-groups-apart"></a>
 
-#### 11.3 Keeping the Two Groups Apart
+#### 12.3 Keeping the Two Groups Apart
 
 *In plain terms: the two sides cannot talk to each other or to anyone outside until both results are sealed, and no one ever picks a code by choice.*
 
@@ -1219,12 +1226,12 @@ These rules hold in every draw:
 - **Secrecy until both results are sealed:**
   - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
   - **Fixed times:** both sides start at the same published time and hand over their sealed results at the same published time. Neither is told when the other has finished;
-  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for a facility or a new crew, at the time set in [§10.6 Who Holds Each Draw](#106-who-holds-each-draw)); and
-  - **Watched, with a delay:** the crew's observers under [§10.5 Crews](#105-crews) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
+  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for a facility or a new crew, at the time set in [§11.6 When the Names Are Opened](#116-when-the-names-are-opened)); and
+  - **Watched, with a delay:** the crew's observers under [§11.2 Crews](#112-crews) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
 
-<a id="114-monthly-vacancy-draws"></a>
+<a id="124-monthly-vacancy-draws"></a>
 
-#### 11.4 Monthly Vacancy Draws
+#### 12.4 Monthly Vacancy Draws
 
 *In plain terms: seats that fall empty early are filled at monthly public sittings, on days fixed well in advance, so that no seat waits long and no one can time a draw to help a candidate.*
 
@@ -1244,9 +1251,9 @@ The Electoral Office holds a vacancy draw every month. It fills the vacant seats
 
 The monthly schedule sets the time for filling these seats, in place of the resolution part of the [Class Repair Window](z_subcore_definitions/accountability_and_redress.md#defa-s15-class-repair-window). The response part still applies: the vacancy is logged and the stand-in is named on time.
 
-<a id="12-the-draws-at-each-sitting"></a>
+<a id="13-the-draws-at-each-sitting"></a>
 
-### 12. The Draws at Each Sitting
+### 13. The Draws at Each Sitting
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1260,11 +1267,11 @@ The monthly schedule sets the time for filling these seats, in place of the reso
 
 *In plain terms: at each sitting, one draw picks the place, two pick the crews, and the last fills the seat. No one serves in more than one crew in a calendar year.*
 
-The membership draw and the pool draws of [§10.3 The Membership Draw and the Pool Draws](#103-the-membership-draw-and-the-pool-draws) are held before the sitting. The four draws below are held at the sitting, one after the other, by the crews named in [§10.6 Who Holds Each Draw](#106-who-holds-each-draw). Each uses the method of [§11.2 How Each Draw Works](#112-how-each-draw-works).
+The membership draw and the pool draws are held before the sitting. The four draws below are held at the sitting, one after the other, by the crews named in [§11.1 The Draws in Order](#111-the-draws-in-order). Each uses the method of [§12.2 How Each Draw Works](#122-how-each-draw-works).
 
-<a id="121-the-location-draw"></a>
+<a id="131-the-location-draw"></a>
 
-#### 12.1 The Location Draw
+#### 13.1 The Location Draw
 
 The **location draw** picks the drawing facility where the seat will be filled, so that no one can prepare a place in advance. The location crew holds it:
 
@@ -1274,35 +1281,35 @@ The **location draw** picks the drawing facility where the seat will be filled, 
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
 - **Kept secret until everyone is ready:** the facility is not announced when it is drawn, so that no one has time to tamper with it or wait there to pressure the crew. The Public Archives Office keeps both results sealed until all the standby groups have reported to their own facilities. It then opens them and announces the facility, and the other groups are released.
 
-<a id="122-the-randomizer-crew-draw"></a>
+<a id="132-the-randomizer-crew-draw"></a>
 
-#### 12.2 The Randomizer Crew Draw
+#### 13.2 The Randomizer Crew Draw
 
 The **randomizer crew draw** picks the randomizer crew from the standby randomizer group waiting at the chosen facility. The location crew holds it, as soon as the facility is announced and without leaving its own rooms. The Public Archives Office opens the result and sends the entry numbers drawn to the chosen facility.
 
-<a id="123-the-selection-crew-draw"></a>
+<a id="133-the-selection-crew-draw"></a>
 
-#### 12.3 The Selection Crew Draw
+#### 13.3 The Selection Crew Draw
 
 The **selection crew draw** picks the selection crew from the standby selection group waiting at the chosen facility. The randomizer crew holds it, just before the candidate draw starts, so that no one knows in advance who will help to fill the seat.
 
-<a id="124-the-candidate-draw"></a>
+<a id="134-the-candidate-draw"></a>
 
-#### 12.4 The Candidate Draw
+#### 13.4 The Candidate Draw
 
 The **candidate draw** fills the seat. The selection crew holds it:
 
 - **Straight after:** it begins as soon as the selection crew is named;
-- **The two sides:** the coding group gives each candidate's entry number a code. The picking group draws one code for each open seat except in the regional and national assembly draws described in [§12.5 Regional and National Assembly Seats](#125-regional-and-national-assembly-seats); and
+- **The two sides:** the coding group gives each candidate's entry number a code. The picking group draws one code for each open seat except in the regional and national assembly draws described in [§13.5 Regional and National Assembly Seats](#135-regional-and-national-assembly-seats); and
 - **Strata:** each stratum has its own set of codes except in those assembly draws, which use one set across all areas and priority groups.
 
-<a id="125-regional-and-national-assembly-seats"></a>
+<a id="135-regional-and-national-assembly-seats"></a>
 
-#### 12.5 Regional and National Assembly Seats
+#### 13.5 Regional and National Assembly Seats
 
 *In plain terms: one draw fills all the open seats of a regional or national assembly at once, and the areas divide them by population.*
 
-These rules add to [§12.4 The Candidate Draw](#124-the-candidate-draw) where it fills regional or national assembly seats.
+These rules add to [§13.4 The Candidate Draw](#134-the-candidate-draw) where it fills regional or national assembly seats.
 
 **Before the draw**
 
@@ -1315,7 +1322,7 @@ The Electoral Office publishes the population counts by place, the number of sea
 
 - **Coding group:** Assign one distinct code at random to each entry number. Seal the complete pairing of numbers and codes.
 - **Picking group:** Draw the entire matching set of codes in random order without replacement. Separately, record a sequence of numbers drawn from 100 equally likely tokens numbered 00 through 99. Restore all 100 number tokens and mix them after each pick. Seal the code order and number sequence together.
-- **Joint opening:** The Public Archives Office opens both results and the sealed assignments together in public under [§11.3 Keeping the Two Groups Apart](#113-keeping-the-two-groups-apart). No one may set seat targets, match codes to areas, or determine winners before this opening.
+- **Joint opening:** The Public Archives Office opens both results and the sealed assignments together in public under [§12.3 Keeping the Two Groups Apart](#123-keeping-the-two-groups-apart). No one may set seat targets, match codes to areas, or determine winners before this opening.
 
 **Dividing the seats after opening**
 
@@ -1338,11 +1345,11 @@ The single random offset gives every area an average target equal to its exact s
 
 - **Member:** In the sealed code order, take the first unselected eligible candidate in the chosen area's highest applicable priority group and stratum. Skip other codes without removing them. Remove only the selected member and repeat for the next seat.
 - **Reserve numbers:** Publish the batch size before the draw. Keep the same picking group isolated from the opening and the calculation until enough numbers are available. If the sequence runs out, the group seals another batch of that size. The Public Archives Office opens it in public. Append it in order and resume at the first missing number without repeating any selection.
-- **Public verification:** Publish the opened assignments by entry number, the full code order and number sequence, and each calculation, rejection, seat target, and selection under [§13.1 What Is Published](#131-what-is-published). Anyone must be able to reproduce the result without access to the names of unselected candidates.
+- **Public verification:** Publish the opened assignments by entry number, the full code order and number sequence, and each calculation, rejection, seat target, and selection under [§14.1 What Is Published](#141-what-is-published). Anyone must be able to reproduce the result without access to the names of unselected candidates.
 
-<a id="126-the-first-sitting-after-adoption"></a>
+<a id="136-the-first-sitting-after-adoption"></a>
 
-#### 12.6 The First Sitting after Adoption
+#### 13.6 The First Sitting after Adoption
 
 The first membership draws, pool draws, and sitting have nothing earlier to rely on, so they start this way:
 
@@ -1353,9 +1360,9 @@ The first membership draws, pool draws, and sitting have nothing earlier to rely
 
 Where an office named here is not yet seated, the Public Audit Office takes its part. Where that office is not yet seated either, or already has a part, an independent auditor does. A facility that opens later fills, spreads, and watches its first pool in the same way.
 
-<a id="13-after-the-draw"></a>
+<a id="14-after-the-draw"></a>
 
-### 13. After the Draw
+### 14. After the Draw
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1371,9 +1378,9 @@ Where an office named here is not yet seated, the Public Audit Office takes its 
 
 This section sets what is published after a draw, when a draw is void, and what follows from tampering with one.
 
-<a id="131-what-is-published"></a>
+<a id="141-what-is-published"></a>
 
-#### 13.1 What Is Published
+#### 14.1 What Is Published
 
 *In plain terms: anyone can follow each step afterward, and every candidate can confirm that their own number was in the draw.*
 
@@ -1385,9 +1392,9 @@ The Electoral Office publishes enough for anyone to confirm the result:
 
 Each Independent Office or Forum keeps its own competency gate and conflict screen. The Electoral Office does not change the pool that the office or forum certifies. A draw may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
 
-<a id="132-void-draws"></a>
+<a id="142-void-draws"></a>
 
-#### 13.2 Void Draws
+#### 14.2 Void Draws
 
 A void draw is held again, and the reason is published. A membership draw or a pool draw is held again at the same facility by other staff and observers, and until then the pool serves with the members it has, including those whose pool term has just ended. After any other void draw, the pool draws pick a new location crew and new standby groups, and the sitting starts again from the location draw. A draw is void where:
 
@@ -1395,9 +1402,9 @@ A void draw is held again, and the reason is published. A membership draw or a p
 - **A certificate is missing:** a facility certificate is missing or refused; or
 - **The draw cannot be trusted:** the two sets of codes do not match, someone who took part had not sworn the oath, or tampering is verified.
 
-<a id="133-tampering-with-a-draw"></a>
+<a id="143-tampering-with-a-draw"></a>
 
-#### 13.3 Tampering with a Draw
+#### 14.3 Tampering with a Draw
 
 *In plain terms: rigging a public draw is an attack on this Constitution itself. Those who do it are treated that way, and they lose their place in the positions that keep public power honest.*
 
