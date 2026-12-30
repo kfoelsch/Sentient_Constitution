@@ -74,7 +74,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 
 *In plain terms: an institution that falls behind, is captured, or shuts down must not take the public's work down with it. If no one has planned where the work goes, it goes nowhere, or it goes to whoever is friendliest to the party that wants it.*
 
-This Constitution gives many institutions windows to act and says that a missed window is never a decision. That rule only works if the work can actually go somewhere. Without a plan made in advance, a handover is improvised under pressure: the receiver is chosen by whoever is in a hurry, the case files arrive late or not at all, no one knows who pays, and the sentients waiting fall between two institutions. Adopters already share institutions across borders, so the same plan has to work between adopters, not only inside one.
+This Constitution gives many institutions windows to act and says that a missed window is never a decision. That rule only works if the work can actually go somewhere. Without a plan made in advance, a handover is improvised under pressure. The receiver is chosen by whoever is in a hurry, the case files arrive late or not at all, no one knows who pays, and the sentients waiting fall between two institutions. Adopters already share institutions across borders, so the same plan has to work between adopters, not only inside one.
 
 **Grounded in:**
 

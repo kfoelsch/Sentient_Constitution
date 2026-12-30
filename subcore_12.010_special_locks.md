@@ -87,7 +87,7 @@ A subject could then move to the weakest version, while a subject in a stricter 
 
 *In plain terms: each lock in full, in the order Chapter Twelve (Violation Consequences) lists them.*
 
-The rules common to every special lock are in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks): each is mandatory once its verified trigger is met, is recorded with the attachment fields, attaches only to a verified violation finding, and substitutes for no other lock, designation, or remedy.
+The rules common to every special lock are in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). Each lock is mandatory once its verified trigger is met, is recorded with the attachment fields, attaches only to a verified violation finding, and substitutes for no other lock, designation, or remedy.
 
 <a id="31-forum-service-standing-lock"></a>
 

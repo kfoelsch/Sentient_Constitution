@@ -224,7 +224,7 @@ The integration record must also identify access and review paths, and trust-sen
 
 **Periodic retesting.** Some competencies require periodic retesting; others do not. Which gated pathways require retesting, how often, and by what method is set by published standards under [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), including specialized technical forums within their lawful scope. Those standards must be role-proportionate, inspectable, and contestable.
 
-**Material capacity change.** Clearance may also be reassessed when verified facts show a material change in the capacity the gated pathway actually requires — for example loss of motion or language after a stroke, or a mental-health condition that impairs judgment needed for that role. Reassessment must:
+**Material capacity change.** Clearance may also be reassessed when verified facts show a material change in the capacity the gated pathway actually requires. Examples include loss of motion or language after a stroke, or a mental-health condition that impairs judgment needed for that role. Reassessment must:
 
 - target the role-relevant capacity at stake as it is now, not disability or health status as such, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
 - remain necessary, proportionate, open to review, and consistent with accessibility and anti-discrimination floors under Chapters Three (*Foundational Definitions*) and Four (*Foundational Rights*); and

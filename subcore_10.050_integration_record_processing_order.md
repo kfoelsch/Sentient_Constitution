@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 10-E is the constitutional owner of the **mechanics of standing integration**: the fields each Standing Record brings to a Question 3 decision, the full contents of the integration record, the eight steps of the processing order, and the manual continuity process during an outage.
+Subcore 10-E is the constitutional owner of the **mechanics of standing integration**. It covers the fields each Standing Record brings to a Question 3 decision, the full contents of the integration record, the eight steps of the processing order, and the manual continuity process during an outage.
 
 ---
 

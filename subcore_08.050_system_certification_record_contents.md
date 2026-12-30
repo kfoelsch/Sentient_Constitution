@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 8-E is the constitutional owner of the **minimum contents of a System Certification Record**: each item the Record Seat must enter, from the system's identity and system class through the findings, the four seats, every concern raised, and the outcome, to the operating plan.
+Subcore 8-E is the constitutional owner of the **minimum contents of a System Certification Record**. It lists each item the Record Seat must enter, from the system's identity and system class through the findings, the four seats, every concern raised, and the outcome, to the operating plan.
 
 ---
 

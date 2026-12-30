@@ -155,7 +155,7 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
 
 <br>
 
-*In plain terms: only if a Technical Forum and the main forum both verify that even air-gapped running custody cannot prevent severe harm may the sentient be placed in lossless, reversible stasis — checked on a durable yearly schedule, never deleted, and never silently edited.*
+*In plain terms: a sentient may be placed in lossless, reversible stasis only if a Technical Forum and the main forum both verify that even air-gapped running custody cannot prevent severe harm. Stasis is checked on a durable yearly schedule, and the sentient is never deleted and never silently edited.*
 
 **Long-Term Protective Stasis** is the last-resort post-merits containment measure, authorized only where Tier 1 air-gapped running custody is verified unsafe or unsustainable without grave harm to others:
 

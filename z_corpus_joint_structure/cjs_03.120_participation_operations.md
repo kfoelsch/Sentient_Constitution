@@ -253,7 +253,7 @@ Quorum source and binding-effect gate
     - the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, and emergency sequencing; and
     - whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
 
-    **Primary assessment:** Evaluation must verify the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, emergency sequencing, and whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
+    **Primary assessment:** Evaluation must verify the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, and emergency sequencing. It must also verify whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
 <a id="quorum-source-and-binding-effect-gate-c"></a>
 - **What must hold**
   - **Primary failure:** Post-hoc quorum formulas, undisclosed denominator changes, emergency shortcuts without mandatory forum review, or implementation of a high-impact decision before required legitimacy gates are satisfied.

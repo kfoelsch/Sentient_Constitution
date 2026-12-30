@@ -277,7 +277,7 @@ Attribution, records, and transparency defaults
 - **What it is**
   - **In scope:** Interventions must be attributable, documented, reconstructable, and transparent by default.
 
-    Any temporary restriction on notice, disclosure, participation, audit access, restoration, exit, interoperability, governance authority, or review materials must be narrow, justified, time-bound, and subject to mandatory forum review while it persists where it materially affects rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues.
+    Any temporary restriction on notice, disclosure, participation, audit access, restoration, exit, interoperability, governance authority, or review materials must be narrow, justified, and time-bound. While it persists, it is subject to mandatory forum review wherever it materially affects rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in attribution, records, and transparency defaults.
 <a id="attribution-records-and-transparency-defaults-a"></a>
 - **How to measure and assess**
