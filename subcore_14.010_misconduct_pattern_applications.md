@@ -574,7 +574,7 @@ The three subsections below apply the same sequence to conduct that pushes a dut
   - **Fairness and capture:**
     - [Procedural Fairness](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
     - [System Capture](z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Implementation context: adopted [CJS-3.110 §6 — integrity assurance and resilience operations](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) anti-corruption and undue-influence auditability controls and adopted **[CS-19.305 — Critical system stewardship](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** and **[CS-4.335](z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*) incentive-governance and funding-stewardship controls where materially relevant.
+- Implementation context: adopted [CJS-3.110 §6 — integrity assurance and resilience operations](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) anti-corruption and undue-influence auditability controls apply here. Adopted **[CS-19.305 — Critical system stewardship](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** and **[CS-4.335](z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*) incentive-governance and funding-stewardship controls also apply where materially relevant.
 
 </details>
 

@@ -359,7 +359,7 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 
 Tax incentives are restricted to technologies and industries on the independent strategic-development list:
 
-- **The stewardship list:** a tax incentive may support only a technology or industry on the **strategic-development list** that the [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office) publishes with its stewardship guidance under [Public Stewardship Office §6.2 Strategic-Development List](z_subcore_offices/subcore_07.planning_stewardship.md#62-strategic-development-list), drawing on its Long-Term Outlook.
+- **The stewardship list:** A tax incentive may support only a technology or industry on the **strategic-development list** published by the [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office). That office publishes the list with its stewardship guidance under [Public Stewardship Office §6.2 Strategic-Development List](z_subcore_offices/subcore_07.planning_stewardship.md#62-strategic-development-list), drawing on its Long-Term Outlook.
 
   The office is independent of the assemblies that grant incentives, so no assembly can add an entry for those it wishes to favor. Each entry states:
   - the technology or industry, defined so that any taxpayer can tell whether its activity qualifies;
