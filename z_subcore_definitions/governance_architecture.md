@@ -480,7 +480,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 
 - **What it is**
   - **In scope:**
-    - **Covers:** a draw by lot that fills a public seat, such as a seat in a regional or national assembly or a decision seat in an Independent Office or Forum. It includes every draw that leads to it: the pool draw, the location draw, the randomizer draw, and the selection draw.
+    - **Covers:** a draw by lot that fills a public seat, such as a seat in a regional or national assembly or a decision seat in an Independent Office or Forum. It includes every draw that leads to it: the pool draw, the location draw, the randomizer crew draw, the selection crew draw, and the candidate draw.
     - **Rule:**
       - **One method:** every public draw follows [Subcore 19-D §11 Public Draws](../subcore_19.040_sortition_integrity.md#11-public-draws), and no other text may set a different one.
       - **Not run by its own beneficiary:** no institution runs the draw for its own seat.
