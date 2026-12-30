@@ -794,7 +794,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The reviewable process by which an entity's sentience status — whether the entity is a sentient for the purposes of the Chapter Four Rights Floor, and where it is in question how many distinct subjects are present under [Sentient](sentience_and_personhood.md#defp17-sentient) — is:
+    - **Covers:** The reviewable process for determining an entity's sentience status — whether it is a sentient for the Chapter Four Rights Floor, and where in question how many distinct subjects are present under [Sentient](sentience_and_personhood.md#defp17-sentient). That process is:
       - determined;
       - revised;
       - narrowed; or
@@ -860,7 +860,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 - **What must hold**
   - **Primary failure:** The process fails when it:
     - *Evasion, exclusion, and uncertainty withholding:*
-      - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestable [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) determination — or routes away from that family without a Chapter Fifteen (*Standards, Routing, and Forum Cases*)–warranted Integrity, Institutional, or Constitutional special route to evade indicator-based review;
+      - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestable [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) determination. It also fails by routing away from that family without a Chapter Fifteen (*Standards, Routing, and Forum Cases*)–warranted Integrity, Institutional, or Constitutional special route to evade indicator-based review;
       - excludes candidates on [Substrate Class](sentience_and_personhood.md#substrate-class) grounds contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
       - withholds, narrows, or revokes Chapter Four (*Foundational Rights*) protection on unresolved uncertainty alone;
     - *Opening-gate abuse, intake logging, and representation:*

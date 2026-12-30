@@ -34,7 +34,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 - **Joint invocation:** where a gatekeeper check, a standing lock, a decision package, or a Standing Record crosses from one adopter to another, or where an adopter sets, raises, or lowers the trust it extends to another adopter, is material.
 - **Scope:** where joint invocation is met, the Continuity home for how separate adopters recognize each other's standing effects without merging their Standing Records, forums, or keys.
-- **Floor protection:** no term in this group widens what a gatekeeper check may answer under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), makes private data public, or refers a decision about trust to a forum outside the deciding adopter.
+- **Floor protection:** no term in this group widens what a gatekeeper check may answer under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects). Nor does any term make private data public or refer a decision about trust to a forum outside the deciding adopter.
 
 **Topic group members.** This group comprises:
 - **Who decides:**

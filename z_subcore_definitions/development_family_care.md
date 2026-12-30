@@ -710,7 +710,7 @@ See **Anti-Segmentation Principle**.
     - the assessment of developing status itself, which [Developing Sentient](development_family_care.md#defp32-developing-sentient) owns.
 <a id="youth-seat-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the sentients who will live longest with an organized body's decisions have a real seat on it.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether the sentients who will live longest with an organized body's decisions have a real seat on it.
 
     **Primary assessment:** Substrate-agnostic.
     - Check the holder's eligibility against a reasoned assessment of when their developing status ended. Where none exists, the selecting body makes one, and it can be challenged under [Contestability](accountability_and_redress.md#defa-s17-contestability).

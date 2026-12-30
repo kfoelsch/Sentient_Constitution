@@ -285,7 +285,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An attributable act, taken or given effect under constitutional, adopted, or delegated authority, that creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state of a sentient, system, institution, or shared resource:
+    - **Covers:** An attributable act, taken or given effect under constitutional, adopted, or delegated authority, that creates, changes, confirms, suspends, or ends a right, duty, status, standing, or permission. It also covers acts affecting an allocation, record, or operating state of a sentient, system, institution, or shared resource:
       - **Effect and reliance:** the effect is [Material](materiality_and_scrutiny.md#defo-s12-material) in at least one domain under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and others must follow it or may rely on it as settled until it is corrected, superseded, or overturned. Covered acts include those listed in [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope):
       - **Decisions and records:**
         - a decision, authorization, or certification;
@@ -1086,7 +1086,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **In scope:**
     - **Covers:** A report or sign, stating its basis, that one of these has occurred. Anyone may raise one:
       - **In or around a covered body:** a category named in [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories):
-        - for example corruption, fraud, self-dealing, capture of a procurement or an assurance, pretextual removal, suppression of a report, a threat, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices; or
+        - for example corruption, fraud, self-dealing, capture of a procurement or an assurance, pretextual removal, suppression of a report, or a threat. It also includes a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices; or
       - **In any institution:** an act that another provision of this Constitution expressly names as an integrity trigger.
     - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-F trigger category or an expressly named trigger.
     - **Not a defense:** A trigger is not a verified violation finding or misconduct designation.
@@ -1155,7 +1155,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
       Interested-party status is decided matter by matter. A sentient can be interested in one matter and not in another.
     - **Rule:** Identify material stake in the particular outcome, including those acting for or within the party’s Material Control Line.
     - **Not a defense:** General public interest or expertise alone does not establish a material stake.
-  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter:
+  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, or advocacy for a cause with no stake of the advocate's own does not make a sentient an interested party. Neither does professional association or ordinary participation alone. The stake must be material to the particular matter:
     - Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold.
     - Those rules are stated in [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above. This entry is the Chapter Three (*Foundational Definitions*) meaning only.
   - **Depends on:**
@@ -1173,7 +1173,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <a id="interested-party-c"></a>
 - **What must hold**
   - **Primary failure:** Treat a party with a material stake as not interested because of its title, legal entity, intermediary, nominal arm's length, or because it did not appear in the matter. Indirect interest through an affiliate, funder, contractor, proxy, or automated system does not resolve the failure.
-  - **Secondary failure:** Use interested-party status as a reason to keep an affected sentient from being heard, or assert the status from a general public interest, advice, or shared infrastructure alone without showing a material stake in the particular matter.
+  - **Secondary failure:** Use interested-party status as a reason to keep an affected sentient from being heard. It is also a failure to assert the status from a general public interest, advice, or shared infrastructure alone without showing a material stake in the particular matter.
 
 ---
 

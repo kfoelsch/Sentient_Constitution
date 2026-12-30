@@ -70,7 +70,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
       - **Leisure and Rest**; and
     - **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*) disciplines where those duties are materially interdependent.
 - **Anti-bypass and related reads:**
-  - **Anti-bypass:** these compartments must not be separated in a way that satisfies one component while defeating materially interdependent duties under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*):
+  - **Anti-bypass:** these compartments must not be separated in a way that satisfies one component while defeating materially interdependent duties. That applies to duties under **Article III-C** (*Labor and Economic Floor*) and **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*):
     - *Labor-floor compartments:*
       - compensation;
       - organization;

@@ -836,7 +836,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 <a id="incentive-alignment-baseline-constitutional-alignment-a"></a>
 
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether incentives stay aligned with safety, truth, trust, and meaningful agency over time — not only when short-term scores look good.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) (*Do reward structures, market power, and answerability keep duties real?*). Use it here to ask whether incentives stay aligned with safety, truth, trust, and meaningful agency over time, not only when short-term scores look good.
 
     **Primary assessment:** Apply the cluster-head primary assessment across delayed and aggregated effects under the **Depends on** bounds stated above.
 <a id="incentive-alignment-baseline-constitutional-alignment-c"></a>
@@ -881,7 +881,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Out of scope:** ordinary contracts or exchanges with fixed obligations that are not contingent claims, games of chance, or event contracts.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether bets, prediction markets, and chance-based payouts avoid rewarding unlawful harm, insider power, or twisting of public or fiduciary decisions.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) (*Do reward structures, market power, and answerability keep duties real?*). Use it here to ask whether bets, prediction markets, and chance-based payouts avoid rewarding unlawful harm, insider power, or twisting of public or fiduciary decisions.
 
     **Primary assessment:** Such systems must satisfy [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), including:
     - **what may be bet on:** apply [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) to the underlying events sentients may bet on or settle against;

@@ -593,14 +593,14 @@ Implication can exist without misalignment. Misalignment always implies material
       - any approval or license: a materiality finding classifies duties and grants no permission.
 <a id="domain-specific-materiality-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Check that the answer in each domain rests on what the Operating Party actually does, decides, holds, and affects, written down where others can verify it.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Can sentients see, verify, and rely on what systems represent?*). Check that the answer in each domain rests on what the Operating Party actually does, decides, holds, and affects, written down where others can verify it.
 
     **Primary assessment:** Walk through the nine domains based on real effects — never size, headcount, popularity, or legal label — and record each answer with a reason. For an Operating Party plainly below every line, one short written statement explaining why it is below every line is enough. Apply these six core rules across all nine domains:
     - *Trigger, licensing, and aggregation rules:*
       - **One yes is enough:** crossing any single domain makes the act or Operating Party material. A "no" in one domain never cancels a "yes" in another.
       - **A practice license settles Safety:** a technical forum finding requiring a practice license ([Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](../subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice)) settles materiality under Safety (at least Class L). A practice clearance alone does not, and being Class L never requires a license or clearance.
       - **Count related operations and shared-system strain together:**
-        - Add together Operating Parties run from one center of practical control or operating parts of one service (funding alone, shared premises/vendors, overlapping membership, or shared joint-practice charters do not merge them unless a funder can direct or override the activity).
+        - Add together Operating Parties run from one center of practical control or operating parts of one service. Funding alone, shared premises/vendors, overlapping membership, or shared joint-practice charters do not merge them unless a funder can direct or override the activity.
         - Where many Operating Parties press on an already stressed shared river, market, or network, judge each by the meaningful share it adds rather than in isolation.
     - *Vulnerability, community activity, and numeric guides:*
       - **Lower the line for vulnerable sentients and irreversible harm:** every threshold sits lower when those affected are developing, dependent, or unable to leave. For [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), a believable causal route is enough even if unlikely.
