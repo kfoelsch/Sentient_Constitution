@@ -524,7 +524,7 @@ A **[pilot](z_subcore_definitions/system_certification.md#defc-i32-pilot)** is a
 
 - A system at any system class is expected to run a pilot before full deployment. One that does not records why.
 - A pilot still needs an honest classification and every evaluation whose trigger applies, and its certified scope, population, and duration are stated on its System Certification Record.
-- It is evaluated on its own System Certification Record, at a depth scaled to its system class and to how substitutable the system is: whether a viable alternative exists for the sentients it would affect or who would rely on it, and at what cost, delay, and loss of function (see [Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency)).
+- It is evaluated on its own System Certification Record, at a depth scaled to its system class and to how substitutable the system is. That evaluation asks whether a viable alternative exists for the sentients it would affect or who would rely on it, and at what cost, delay, and loss of function (see [Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency)).
   - The more readily the system can be replaced, and the lower its system class, the lighter the pilot's evaluation may be.
   - A pilot of a system that cannot readily be replaced is evaluated at the depth its system class requires at full deployment.
 

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3089
+# Archived doc_architecture move history: moves 3017–3090
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -180,3 +180,7 @@ There are two limits. A caseload that ten members cannot carry is named as a rea
 **Three thousand and eighty-eighth move (Split 12 score-13 unsigned pure-prose very-long-sentence readability candidates in subcore_08 and subcore_09 files — readability top-candidates batch 13, antigravity, asked in session, 2026-12-29; readability only, zero meaning change).** Split 12 score-13 unsigned pure-prose `very-long-sentence` candidates into shorter sentences across `subcore_08.020_system_alignment_certification_evaluation.md` (3), `subcore_08.030_certification_seats_forum_roles_sequence.md`, `subcore_08.040_system_alignment_certification_forum_process_outcomes.md`, `subcore_08.050_system_certification_record_contents.md`, `subcore_09.020_institutional_alignment_certification_evaluation.md`, `subcore_09.050_new_material_authority_system_reopening.md` (2), and `subcore_09.060_institutional_alignment_certification_records_recertification.md` (3) (reducing the widened score-13 backlog from 68 to 56); refreshed AI indexes (`validate_ai_manifests.py --refresh`). Zero constitutional meaning changed and zero custodian-signed-off files touched.
 
 **Three thousand and eighty-ninth move (Record the custodian's renewed sign-off on Chapter Seven, custodian, asked in session, 2026-12-29; record only).** The custodian renewed the sign-off on Chapter Seven, which now sets ten seats by default for forums and for the division panels of the Public Standards Office as well as for offices (move 3087).
+
+**Three thousand and ninetieth move (Make The Three Draws a top section of Subcore 19-D, custodian, asked in session, 2026-12-29; does not change meaning).** The custodian found §9.3 The Three Draws big enough to be a top section. It is now §10, with subsections for facilities, pools, and crews, for each of the three draws, and for the first sitting after adoption, which still closes it.
+
+The subsections that followed it hold for all three draws, so they became §11 Draw Safeguards (old §9.4 to §9.9 are now §11.1 to §11.6). Monthly Vacancy Draws moved from §9.10 to §9.3, so §9 keeps which draws are held, how each works, and when vacancies are filled. Section 9 states that §10 and §11 are part of its rules, so files that cite §9 for the whole set need no change. Links to the renumbered subsections were repointed.

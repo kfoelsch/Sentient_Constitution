@@ -138,7 +138,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The level of a public institution's published capacity figures (incoming work, work in hand, staffing, and time taken against its deadlines) past which it can no longer do its work within its deadlines and to its standards, together with the lower alert threshold below which a surge or handover started by crossing it ends.
+    - **Covers:** The level of a public institution's published capacity figures (incoming work, work in hand, staffing, and time taken against its deadlines) past which it can no longer do its work within its deadlines and to its standards. It also covers the lower alert threshold below which a surge or handover started by crossing it ends.
     - **Rule:** Treat an institution as over capacity only by its published, verified capacity threshold, never by a claim made for the occasion.
     - **Not a defense:** A threshold set, changed, or left unpublished to start, prolong, or avoid a surge or handover does not establish that the institution is, or is not, over capacity.
   - **Out of scope:**

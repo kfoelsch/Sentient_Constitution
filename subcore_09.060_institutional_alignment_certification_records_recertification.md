@@ -413,7 +413,7 @@ A cited System's failed or missing regression testing is treated as the event in
 Specific to an Institution, a failed, withdrawn, or expired System certification that the Institution cites is not a recertification of the Institution, and it does not fail the Institution by itself. [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications) sets its effect in two steps:
 
 - It is always an indicator of impending misalignment of the Institution, with the effect in the provision above.
-- It counts as a failure of the Institution itself (current misalignment, so a failed recertification) only if the review of the System found that the Institution caused the problem — through how it is governed, the incentives it sets, how it resources the System, its Institutional Charter, or the portfolio of Systems it runs:
+- It counts as a failure of the Institution itself (current misalignment, so a failed recertification) only if the review of the System found that the Institution caused the problem. That includes causation through how it is governed, the incentives it sets, how it resources the System, its Institutional Charter, or the portfolio of Systems it runs:
   - If the problem came from somewhere else, the Institution is not failed on that account, and only the warning sign in the first step applies.
 
 <a id="433-cause-of-misalignment"></a>

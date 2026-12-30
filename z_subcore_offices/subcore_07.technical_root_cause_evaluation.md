@@ -166,7 +166,7 @@ Independent leads are assigned on these terms:
   - **Screened, then drawn:** the office screens qualified evaluators in the right field for the conflicts that Subcore 2-B §7 (*Independence and Conflicts of Interest*) lists, then draws one by lot, publishes the draw, and names a drawn alternate; and
   - **No repeat dependence:** no evaluator leads more than a published share of the analyses of any one Operating Party, so that no evaluator comes to depend on one institution's work;
 - **Sampling and capacity:**
-  - **Spot checks of analyses:** it draws by lot, and publishes, a sample of at least one in ten of the other Class P and L analyses opened per year, from the notices that Operating Parties give it under Subcore 2-B §7 (*Independence and Conflicts of Interest*), and assigns an independent lead to each one drawn; and
+  - **Spot checks of analyses:** It draws by lot, and publishes, a sample of at least one in ten of the other Class P and L analyses opened per year. It draws from the notices that Operating Parties give it under Subcore 2-B §7 (*Independence and Conflicts of Interest*), and assigns an independent lead to each one drawn; and
   - **Sized to demand:** because every analysis at a Class C or higher System or Institution needs an independent lead, the office keeps the roster large enough in each field to assign one without delay, and publishes any shortage with its plan to close it.
 
 <a id="43-how-a-correction-auditor-is-assigned"></a>
