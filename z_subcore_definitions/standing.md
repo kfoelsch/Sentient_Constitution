@@ -964,7 +964,7 @@ See **Anti-Segmentation Principle**.
     - *Collective linkage and custody independence:*
       - impose actor-specific adverse standing from a collective record without verified linkage;
       - let the subject, a claimant, a challenger, or an office in their control line verify the facts, enter the Standing Record, or hold custody of it;
-      - let the Chartered Party, or an office in its [Material Control Line](governance_architecture.md#defa-s48-material-control-line), verify, enter, hold, or hear the contest of an operator Standing Record, or of a stakeholder Standing Record in which it is the claimant, the alleging party, or otherwise interested;
+      - let the Chartered Party, or an office in its [Material Control Line](governance_architecture.md#defa-s48-material-control-line), verify, enter, hold, or hear the contest of an operator Standing Record. The same bar applies to a stakeholder Standing Record in which it is the claimant, the alleging party, or otherwise interested;
       - let one seat both verify and enter, or both verify and hear the contest of, the same Standing Record;
     - *Attribution and non-substitution:*
       - leave an entry unattributed to a named authority (Subcore 10-B §7 (*Record Custody and Opening Authority*)); or

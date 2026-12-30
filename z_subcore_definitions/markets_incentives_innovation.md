@@ -663,7 +663,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - credit for who made a newly created expressive work, or where it came from, under **Article XXIII-E** (*Creative and Expressive Works*), which turns on originality rather than on functional novelty.
 <a id="prior-art-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Are claims checked against real public and community knowledge before and after grant?* Use it here to test whether a claimed functional work is genuinely novel over everything already publicly accessible, not merely over formal patent databases.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Are claims checked against real public and community knowledge before and after grant?*). Use it here to test whether a claimed functional work is genuinely novel over everything already publicly accessible, not merely over formal patent databases.
   - **Primary assessment:** Assess novelty against prior art by checking:
     1. **Global and community reach:** Search technical literature, public repositories, open standards, and community-held or traditional-knowledge records — never limiting search to commercial registries.
     2. **Claimant disclosure:** Require the claimant to disclose all relevant prior art they know of at filing and during examination.

@@ -207,7 +207,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <a id="constitutional-collision-record-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
-    - **missing or incomplete:** a material Constitutional Collision is resolved without a Collision Record, or the Collision Record omits a required element, such as doing nothing among the alternatives or the review triggers, or states a conclusion without the basis for choosing it;
+    - **missing or incomplete:** A material Constitutional Collision is resolved without a Collision Record, or the Collision Record omits a required element (such as doing nothing among the alternatives or the review triggers). It also fails if it states a conclusion without the basis for choosing it;
     - **cut off from the decision:** the Collision Record is not linked to the Act Record of the resolving act, cannot be reconstructed from the official record path, or does not reflect how the collision was actually decided; or
     - **hidden:** confidentiality is used to withhold the Collision Record from independent reviewers.
 

@@ -268,7 +268,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The published, versioned placement of seats, named in or kept with a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) (or published on its own, where a Class P adopter chooses to publish one), for the materially binding acts taken within the chartered scope. For each seat it states:
+    - **Covers:** The published, versioned placement of seats for the materially binding acts taken within the chartered scope. It is named in or kept with a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) (or published on its own where a Class P adopter chooses), and for each seat it states:
       - *Scope, holders, and merged-hosting safeguards:*
         - the acts and scope for which the seat placement applies;
         - the offices or roles eligible to hold the seat, and the stewards currently authorized to hold them; and

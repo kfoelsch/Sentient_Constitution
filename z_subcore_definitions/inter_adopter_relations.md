@@ -202,7 +202,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A published standard, agreed by two or more adopters and listed in each one's [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), that sets common terms for their dealings with each other, such as custody practice, key handling, audit, or the conditions for a level of trust.
+    - **Covers:** A published standard agreed by two or more adopters and listed in each one's [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter). It sets common terms for their dealings with each other, such as custody practice, key handling, audit, or the conditions for a level of trust.
     - **Rule:** Where adopters follow an inter-adopter standard, the levels of trust between them may follow it. Each adopter still decides its own level of trust through its own [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment).
   - **Out of scope:**
     - any institution, forum, or authority above or between adopters;
@@ -276,7 +276,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
     4. the requests and answers that actually pass between the two adopters match the level of trust published.
 <a id="level-of-trust-c"></a>
 - **What must hold**
-  - **Primary failure:** treating a level of trust as permission to disclose more than [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) allows, or moving to the joint level without telling the sentient, without an agreed key plan, or without a reversible exit.
+  - **Primary failure:** Treating a level of trust as permission to disclose more than [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) allows. It also fails to move to the joint level without telling the sentient, without an agreed key plan, or without a reversible exit.
   - **Secondary failure:** a level of trust extended without published reasons, or a departure from technical advice without written reasons and review by the adopter's own Integrity Forum.
   - **Tertiary failure:** refusing a gatekeeper check that the level of trust already extended allows, such as a gatekeeper check from an adopter trusted at the query level or above, or refusing a lock check at any level of trust.
 

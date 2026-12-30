@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Reserve Office**. It was added on 2026-12-20.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Reserve Office**. It was added on 2026-12-20.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Reserve Office*); [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding).
 > **Read with:** [Public Tax Office §6 Protected Commitments Paid First](subcore_07.finance_tax.md#6-protected-commitments-paid-first) and [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
@@ -170,7 +170,7 @@ Each Independent Office or Forum owns its own reserves, even inside the pool:
 The reserves stay beyond the reach of whoever pays the Independent Offices and Forums:
 
 - **Outside the treasury:** the accounts are held outside the governing authority's own accounts and are never counted as its assets, pledged for its debts, lent to it, or open to its creditors; and
-- **Not the payer's debt:** the pool holds no debt or other asset issued by the governing authority that pays any Independent Office or Forum whose reserve it holds, or by anyone those Independent Offices and Forums fund, check, measure, or decide about.
+- **Not the payer's debt:** the pool holds no debt or other asset issued by the governing authority that pays any Independent Office or Forum whose reserve it holds. It also holds none issued by anyone those Independent Offices and Forums fund, check, measure, or decide about.
 
 <a id="43-how-it-is-invested"></a>
 #### 4.3 How It Is Invested
@@ -214,7 +214,7 @@ The office tracks each contribution on these terms:
 The office watches whether each tier could pay for an emergency today, on these terms:
 
 - **Years covered:** it publishes, and keeps current, how long each emergency response reserve would last at the tier's expected response costs, beside the emergency reserve minimum of [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding);
-- **Early warning:** when a reserve is below its minimum, or is on course to fall below it, the office publishes a warning at once and notifies the tier's assembly, the Public Tax Office, the Public Audit Office, and the Public Risk Office;
+- **Early warning:** when a reserve is below its minimum, or is on course to fall below it, the office publishes a warning at once. It also notifies the tier's assembly, the Public Tax Office, the Public Audit Office, and the Public Risk Office;
 - **Payment tested:** it tests in each [funding cycle](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) that it can pay a draw on the day it is asked, publishes the result, and fixes what fails; and
 - **Money only:** it does not judge a tier's plans, stocks, or staff, so that the office holding the money never gains a lever over how the money is used.
 

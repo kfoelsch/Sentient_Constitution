@@ -28,7 +28,7 @@ This file is the constitutional owner of definitions on **governance architectur
     - [Governance](governance_architecture.md#defa-s43-governance) — structures, rules, and processes by which systems are directed and held accountable.
     - [Standardization](governance_architecture.md#defa-s410-standardization) — the default of one common, published, openly available form for terms, interfaces, procedures, and like cases wherever no binding reason supports variation.
   - *Binding acts and records:*
-    - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state, and that others must follow or may rely on as settled.
+    - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that others must follow or may rely on as settled. It materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state.
     - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act (short form: **Act Record**).
   - *Market concentration controls:*
     - [Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling) — adopter-set early-warning trigger whose crossing presumes non-compliance until rebutted.

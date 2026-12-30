@@ -96,7 +96,7 @@ This file is the constitutional owner of definitions on **sentience and personho
     - The [**Article VII-A**](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) public-health harm balance is in scope, under the limits in [Subcore 10-D §3.2 Limits on Using LEQU](../subcore_10.040_standing_measurement.md#32-limits-on-using-lequ).
 <a id="lifespan-equivalent-unit-lequ-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether LEQU is applied only as Subcore 10-D's unified scale requires — with contribution and violation kept separate and auditable.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether LEQU is applied only as Subcore 10-D's unified scale requires, with contribution and violation kept separate and auditable.
 
     **Primary assessment:** Apply **only** as implemented consistently with the Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale, preserving separate contribution and violation records. Read with [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) where magnitude disputes are material.
 <a id="lifespan-equivalent-unit-lequ-c"></a>

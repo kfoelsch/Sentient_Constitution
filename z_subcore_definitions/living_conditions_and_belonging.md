@@ -770,7 +770,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     Climate making a place unlivable, without a showing that the origin regime is materially non-compliant, is not this definition's refuge predicate. Whether an adopter treats that displacement as a reason to grant refuge is owned at [Article XXV-B](../core_04.040_rights_part_e.md#xxiii-b-climate-unlivability-refuge-adopter-decided) (*Climate-unlivability refuge (adopter-decided)*) and does not expand or shrink this definition.
 <a id="refuge-from-non-compliance-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether refuge tracks real non-compliance and fair receiving-regime process — not the origin regime's self-description or capacity used as pretext.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether refuge tracks real non-compliance and fair receiving-regime process, not the origin regime's self-description or capacity used as pretext.
 
     **Primary assessment:** Identify non-compliance in the originating regime by substantive effect — detecting denial-by-proxy, durable Rights-Floor degradation, and structurally coercive environments, not by the originating regime's formal self-description.
     - *Receiving-regime duty, capacity, and outflow rules:*
