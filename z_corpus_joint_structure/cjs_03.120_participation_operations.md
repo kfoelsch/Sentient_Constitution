@@ -271,7 +271,7 @@ Stakeholder oversight and binding-governance pathway integrity
 - **How to measure and assess**
   - **Primary measure:** notice timing and content, affected-class coverage, participation-pathway status, weighting or entitlement rules where used, records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision
 
-    **Primary assessment:** Evaluation must verify notice timing and content, affected-class coverage, participation-pathway status, weighting or entitlement rules where used, records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision.
+    **Primary assessment:** Evaluation must verify notice timing and content, affected-class coverage, participation-pathway status, and weighting or entitlement rules where used. It must also verify records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision.
 <a id="stakeholder-oversight-and-binding-governance-pathway-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** Present symbolic consultation as binding governance, to present binding governance as optional consultation, to hide material exit or adaptation consequences, or to rely on participation records that cannot later support accountable reconstruction.

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3072
+# Archived doc_architecture move history: moves 3017–3073
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -131,3 +131,5 @@ Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 The three files were signed off, so their sign-off is removed until the custodian renews it.
 
 **Three thousand and seventy-second move (Split 12 score-13 unsigned pure-prose very-long-sentence readability candidates in subcore files — readability top-candidates batch 7, antigravity, asked in session, 2026-12-29; readability only, zero meaning change).** Split 12 score-13 unsigned pure-prose `very-long-sentence` candidates into shorter sentences across `subcore_09.010_institution_class_evaluation_items.md`, `subcore_09.050_new_material_authority_system_reopening.md`, `subcore_09.060_institutional_alignment_certification_records_recertification.md`, `subcore_10.020_standing_assessment.md`, `subcore_10.040_standing_measurement.md`, `subcore_12.010_special_locks.md` (3), `subcore_12.030_consequence_orders_dissolution.md` (2), `subcore_14.010_misconduct_pattern_applications.md`, and `subcore_15.020_forum_case_seats_contest_routing.md` (reducing the unsigned pure-prose `very-long-sentence` backlog from 47 to 35); refreshed `ai_corpus/indexes/section_manifest.json`. Zero constitutional meaning changed and zero custodian-signed-off files touched.
+
+**Three thousand and seventy-third move (Record the custodian's renewed sign-off on three office files, custodian, asked in session, 2026-12-29; record only, no text changes).** The custodian renewed sign-off for the Public Information Office, the Public Stewardship Office, and the Public Risk Office, covering each whole file with the assembly briefing duties that move 3071 added. The note and list in `tools/architecture/custodian_signoff.json` are updated.

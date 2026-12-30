@@ -892,7 +892,7 @@ Audit reconstruction and access-level continuity
 <a id="class-scaled-contest-monitor-independence-and-mandate"></a>
 Class-scaled contest-monitor independence and mandate
 
-*In plain terms: where Class A or Class B systems, high-impact institutional decisions, or forum-adjacent pathways require contest-integrity monitoring, the monitor needs a published mandate, independence from the contested operation, limits on merits decisions, and a reporting route to assurance or equivalent review.*
+*In plain terms: this rule applies where Class A or Class B systems, high-impact institutional decisions, or forum-adjacent pathways require contest-integrity monitoring. The monitor needs a published mandate, independence from the contested operation, limits on merits decisions, and a reporting route to assurance or equivalent review.*
 
 - **What it is**
   - **In scope:** Where Class A or Class B systems, high-impact institutional decisions, or forum-adjacent pathways require contest-integrity monitoring, the monitoring function must have:

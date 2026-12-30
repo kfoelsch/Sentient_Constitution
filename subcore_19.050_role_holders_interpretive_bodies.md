@@ -96,7 +96,7 @@ Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bar
 
 A sentient who declines the oath is not appointed, with no other penalty. Enforcement roles, including roles held under delegated authority, take it before first using enforcement power, with the added promises that Article requires of enforcers. For each steward role that sub-Article names, the role criteria include the stewardship oath in the same way.
 
-**Interim hold in the removal pathway.** The removal pathway must say that, while a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+**Interim hold in the removal pathway.** While a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The removal pathway must state this rule.
 
 The institution's own governing authority, appointing authority, or control line may not hold its own role holder out on its own view; it refers the facts to the forum. The first rung is step-aside from one matter. The hold ends on its own bound, creates no standing effect, and may not be used to retaliate against a reporter or a refuser of an unlawful or unconstitutional instruction.
 

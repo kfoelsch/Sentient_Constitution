@@ -1317,7 +1317,7 @@ Realignment resistance and dissolution-review trigger minimum
     - whether obstruction, concealment, retaliation, strategic delay, evidence destruction, metric gaming, dependency lock-in, or structural workaround persists after a reasonable opportunity for good-faith resolution; and
     - whether continuity-transfer safeguards preserve rights, services, records, and active challenge pathways during any escalation.
 
-    **Primary assessment:** Evaluation must verify whether obstruction, concealment, retaliation, strategic delay, evidence destruction, metric gaming, dependency lock-in, or structural workaround persists after a reasonable opportunity for good-faith resolution, and whether continuity-transfer safeguards preserve rights, services, records, and active challenge pathways during any escalation.
+    **Primary assessment:** Evaluation must verify whether obstruction, concealment, retaliation, strategic delay, evidence destruction, metric gaming, dependency lock-in, or structural workaround persists after a reasonable opportunity for good-faith resolution. It must also verify whether continuity-transfer safeguards preserve rights, services, records, and active challenge pathways during any escalation.
 <a id="realignment-resistance-and-dissolution-review-trigger-minimum-c"></a>
 - **What must hold**
   - **Primary failure:**

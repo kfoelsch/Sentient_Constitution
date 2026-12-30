@@ -151,7 +151,7 @@ The office operates a free, multi-channel navigation desk (face to face, voice, 
 <a id="42-free-representation-for-high-stakes-matters"></a>
 #### 4.2 Free Representation for High-Stakes Matters
 
-Where a sentient faces custody, involuntary health intervention, permanent or temporary displacement from home, family separation, refuge denial, standing locks, or Rights-Floor deprivation, the office assigns an independent trained advocate free of charge within the published triage period set in adopted implementation text.
+This rule applies where a sentient faces custody, involuntary health intervention, permanent or temporary displacement from home, family separation, refuge denial, standing locks, or Rights-Floor deprivation. The office must assign an independent trained advocate free of charge within the published triage period set in adopted implementation text.
 
 <a id="5-independent-advocacy-for-vulnerable-and-developing-sentients"></a>
 ### 5. Independent Advocacy for Vulnerable and Developing Sentients

@@ -221,7 +221,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 <br>
 
-*In plain terms: a materially binding act is an official step that settles something that matters — a decision, approval, finding, record change, release, payment, or ruling on a challenge — so that others must follow it or may rely on it. Because it binds, starting it, checking it, recording it, and hearing a challenge to it must stay in separate hands. Advice, drafts, and raw logs are not binding acts; the step that adopts them or gives them effect is.*
+*In plain terms: a materially binding act is an official step that settles something that matters, so that others must follow it or may rely on it. Examples include a decision, approval, finding, record change, release, payment, or ruling on a challenge. Because it binds, starting it, checking it, recording it, and hearing a challenge to it must stay in separate hands. Advice, drafts, and raw logs are not binding acts; the step that adopts them or gives them effect is.*
 
 - **What it is**
   - **In scope:**

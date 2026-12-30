@@ -32,7 +32,7 @@ Exceptional Powers Review Office is the constitutional owner of the **independen
 
 *In plain terms: one independent office looks into how police, special enforcement, defense forces, and security services use their powers. It reviews every use of force, investigates every death and serious injury, checks a sample of secret operations, and hears complaints. It reports what it finds to the forums and the public, and it cannot punish anyone.*
 
-**Purpose:** The Exceptional Powers Review Office (ERO) makes sure that every use of force, detention, or covert measure by an exceptional-powers body is reviewed by someone it does not control, and that every death, serious injury, and complaint of abuse is investigated independently.
+**Purpose:** The Exceptional Powers Review Office (ERO) makes sure that every use of force, detention, or covert measure by an exceptional-powers body is reviewed by someone it does not control. It also ensures that every death, serious injury, and complaint of abuse is investigated independently.
 
 **Role:** Where it sits:
 

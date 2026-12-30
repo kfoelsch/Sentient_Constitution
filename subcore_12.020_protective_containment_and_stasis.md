@@ -36,7 +36,7 @@ Subcore 12-B is the constitutional owner of **protective containment after a mer
 
 **Subcore scope:** This file covers upstream operator liability and creation lock, capability-bounded adjudication sandboxes, Tier 1 air-gapped running custody, Tier 2 Long-Term Protective Stasis, and voluntary, consented rehabilitation and staged re-entry.
 
-**Out of scope:** This file does not authorize pre-merits indefinite suspension (which remains governed by the Tier A emergency clocks of **Article XXIX-E** (*Suspension*)), does not authorize deletion or termination, and does not authorize involuntary rewriting of memory, weights, values, or internal state.
+**Out of scope:** This file does not authorize pre-merits indefinite suspension, which remains governed by the Tier A emergency clocks of **Article XXIX-E** (*Suspension*). It also does not authorize deletion or termination, or involuntary rewriting of memory, weights, values, or internal state.
 
 <a id="2-why-protective-containment-and-long-term-stasis-exist"></a>
 ### 2. Why Protective Containment and Long-Term Stasis Exist
@@ -183,7 +183,7 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
 
 <br>
 
-*In plain terms: no one may ever force a sentient to have its mind or weights rewritten, but a sentient in custody or stasis may freely choose a verified, advocate-overseen rehabilitation path if it wants to reduce its danger and earn staged release.*
+*In plain terms: no one may ever force a sentient to have its mind or weights rewritten. However, a sentient in custody or stasis may freely choose a verified, advocate-overseen rehabilitation path if it wants to reduce its danger and earn staged release.*
 
 Rehabilitation and re-entry stay strictly voluntary and independently overseen:
 
