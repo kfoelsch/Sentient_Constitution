@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Data Protection Office**, which follows Public Market Integrity Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Data Protection Office**, which follows Public Market Integrity Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Data Protection Office*); [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types); [Subcore 4-B Data Governance, Type O Baseline, and Sentient Control](../subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient-control).
 > **Read with:** [Subcore 4-D Restricted and Non-Accessible Data Types (F, H, I, K, N, S)](../subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s), [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*), and [Article IX](../core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*).
@@ -126,7 +126,7 @@ The Public Data Protection Office is an Independent Office and meets [Chapter Se
 
 - **Competency gate:** the competency gate covers privacy engineering, cryptography, information security, data-governance auditing, human-centered consent design, and constitutional data-protection law.
 - **Named parties:** data brokers, digital platforms, advertising networks, hosted-data operators, artificial-intelligence training operators, and any public agency or institution operating large personal-data systems.
-- **Strict data minimization:** the office applies the strictest data-minimization and retention rules to its own complaint and audit files, never copies **Type N** data, and shares no personal data with enforcement or intelligence bodies except under a lawful warrant.
+- **Strict data minimization:** the office applies the strictest data-minimization and retention rules to its own complaint and audit files and never copies **Type N** data. It shares no personal data with enforcement or intelligence bodies except under a lawful warrant.
 - **No outcome quota:** no decision-maker or auditor is paid or ranked by the number of audits opened or referrals filed.
 
 <a id="4-data-type-and-sentient-control-audits"></a>
@@ -159,7 +159,7 @@ The office audits inter-agency data transfers and cross-system linkage:
 
 - **Transfer logs:** it reviews the logged inter-institutional personal-data transfers required by [Subcore 4-B §5.5 Sharing between Public Institutions](../subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) and [Subcore 7-A §7.1.1 Collecting and Passing On](../subcore_07.010_independent_body_requirements.md#711-collecting-and-passing-on) to verify that every transfer rested on a published lawful basis.
 - **Anti-aggregation checks:** it audits standing, civic, and commercial data pipelines against [Article XXVIII-H](../core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) to detect unlawful cross-domain profiling.
-- **Built-up access:** it watches who holds which permissions on every shared record network, and how they are used, so that no sentient, team, or system gains surveillance access by adding permissions together, under [Subcore 4-B §8.5 No One Builds Up Access](../subcore_04.020_data_governance_and_control.md#85-no-one-builds-up-access). It sees permissions and logs of use, never what the networks keep.
+- **Built-up access:** it watches who holds which permissions on every shared record network and how they are used, under [Subcore 4-B §8.5 No One Builds Up Access](../subcore_04.020_data_governance_and_control.md#85-no-one-builds-up-access). That prevents any sentient, team, or system from gaining surveillance access by adding permissions together. It sees permissions and logs of use, never what the networks keep.
 
 <a id="5-unauthorized-disclosure-intake-and-public-notices"></a>
 ### 5. Unauthorized-Disclosure Intake and Public Notices
@@ -179,7 +179,7 @@ The office audits inter-agency data transfers and cross-system linkage:
 The office runs the single public intake for data-security incidents involving protected personal data:
 
 - **Mandatory reporting:** every public institution and every covered private operator reports unauthorized access, acquisition, alteration, or disclosure of protected personal data within a published notification window set in adopted implementation text.
-- **Notice to affected sentients:** the office verifies that affected sentients receive plain-language notice describing what data was exposed, the foreseeable risks, and concrete protective steps, and publishes a public Incident Register naming the affected operator and data-type band without publishing any sentient's personal data.
+- **Notice to affected sentients:** The office verifies that affected sentients receive plain-language notice describing what data was exposed, the foreseeable risks, and concrete protective steps. It also publishes a public Incident Register naming the affected operator and data-type band without publishing any sentient's personal data.
 - **Root-cause referral:** recurring or systemic data-security incidents are referred to the [Public Root-Cause Evaluation Office](subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office) and the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
 
 <a id="6-protecting-type-n-data-and-halting-unlawful-brokerage"></a>
@@ -202,8 +202,8 @@ The office enforces three high-priority protective boundaries:
 - **Type N architecture verification:** for neural interfaces, cognitive-monitoring tools, or artificial-sentient architectures that touch internal states, the office verifies technical non-collection and non-extraction controls without ever accessing **Type N** data.
 
   It petitions a Technical Forum Domain for immediate halt orders where non-access boundaries are violated.
-- **Data-broker transparency:** any entity that buys, sells, or aggregates personal or behavioral data of sentients with whom it has no direct relationship registers in a public Data-Broker Registry kept by the office, with one-step universal opt-out and deletion verification.
-- **Likeness and training-data compliance:** the office investigates non-consensual capture or commercial use of a sentient's likeness, experiential data, or creative works under [Article IX-A](../core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) and [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), and refers verified violations to forums.
+- **Data-broker transparency:** any entity that buys, sells, or aggregates personal or behavioral data of sentients with whom it has no direct relationship must register in a public Data-Broker Registry kept by the office. That registry provides one-step universal opt-out and deletion verification.
+- **Likeness and training-data compliance:** The office investigates non-consensual capture or commercial use of a sentient's likeness, experiential data, or creative works and refers verified violations to forums. Those rights sit in [Article IX-A](../core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) and [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*).
 
 <a id="7-working-with-the-other-offices"></a>
 ### 7. Working with the Other Offices

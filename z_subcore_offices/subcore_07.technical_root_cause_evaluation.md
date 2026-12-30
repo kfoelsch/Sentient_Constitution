@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Root-Cause Evaluation Office**. It was added on 2026-12-18.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Root-Cause Evaluation Office**. It was added on 2026-12-18.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 > **Read with:** [Article XXI](../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §9 No Self-Investigation](../subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
@@ -60,7 +60,7 @@ Public Root-Cause Evaluation Office is the constitutional owner of the **indepen
   - **Who orders corrections:** those with authority under Subcore 2-B §8 (*Corrective and Preventive Action*), and forums, which may act on the evidence the office publishes; and
   - **An auditor's verdict:** it has only the effect that Subcore 2-B §8 (*Corrective and Preventive Action*) gives it, and may be challenged there;
 - **Compel beyond access:** use any power to compel other than the access to information that [Subcore 7-A §7.2 Access to Information](../subcore_07.010_independent_body_requirements.md#72-access-to-information) gives an Independent Office or Forum; or
-- **Turn accounts against those who give them:** let an account given to it in good faith be used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, under [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
+- **Turn accounts against those who give them:** let an account given to it in good faith be used to discipline or penalize the sentient who gave it. The sole exception is evidence of deliberate harm or concealment under [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -166,8 +166,8 @@ Independent leads are assigned on these terms:
   - **Screened, then drawn:** the office screens qualified evaluators in the right field for the conflicts that Subcore 2-B §7 (*Independence and Conflicts of Interest*) lists, then draws one by lot, publishes the draw, and names a drawn alternate; and
   - **No repeat dependence:** no evaluator leads more than a published share of the analyses of any one Operating Party, so that no evaluator comes to depend on one institution's work;
 - **Sampling and capacity:**
-  - **Spot checks of analyses:** it draws by lot, and publishes, a sample of at least one in ten of the other Class P and L analyses opened per year, from the notices that Operating Parties give it under Subcore 2-B §7 (*Independence and Conflicts of Interest*), and assigns an independent lead to each one drawn; and
-  - **Sized to demand:** because every analysis at a Class C or higher System or Institution needs an independent lead, the office keeps the roster large enough in each field to assign one without delay, and publishes any shortage with its plan to close it.
+  - **Spot checks of analyses:** It draws by lot, and publishes, a sample of at least one in ten of the other Class P and L analyses opened per year. It draws from the notices that Operating Parties give it under Subcore 2-B §7 (*Independence and Conflicts of Interest*), and assigns an independent lead to each one drawn; and
+  - **Sized to demand:** Every analysis at a Class C or higher System or Institution needs an independent lead. The office keeps the roster large enough in each field to assign one without delay, and publishes any shortage with its plan to close it.
 
 <a id="43-how-a-correction-auditor-is-assigned"></a>
 #### 4.3 How a Correction Auditor Is Assigned
@@ -227,7 +227,7 @@ Where it leads, the office follows [Subcore 2-B Root-Cause Analysis and Correcti
 
 The office shares what analyses find on these terms:
 
-- **Lessons register:** it keeps a public register of the causes found in independent analyses and in the published summaries under Subcore 2-B §11 (*Publication, Institutional Learning, and Recurrence*), grouped by kind of cause and kind of work, without identifying any sentient.
+- **Lessons register:** it keeps a public register of the causes found in independent analyses and in the published summaries under Subcore 2-B §11 (*Publication, Institutional Learning, and Recurrence*). Entries are grouped by kind of cause and kind of work, without identifying any sentient.
 - **Recommendations:** where a cause is likely to exist elsewhere, it sends a recommendation to each institution that can act on it, including a governing authority or an assembly where the cause lies in rules or funding.
 - **Public answer:** each institution that receives a recommendation publishes, within the time the office states, whether it accepts it, what it will do, and if it declines, why. The office publishes each answer and tracks whether accepted recommendations were carried out.
 - **Feedback to the text:** where a cause lies in this Constitution's own text, the office sends it to the amendment process under [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) as a proposal for change.

@@ -140,7 +140,7 @@ This section is **Phase III, Review** for an Institution.
 An institutional certification is a [Materially Binding Act](z_subcore_definitions/governance_architecture.md#defa-s33-materially-binding-act), and this subsection is the statement [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of this process. The seat placements in full are in [Subcore 9-C §3 Four Seats in an Institutional Certification](subcore_09.030_institutional_certification_seats_sequence_readiness.md#3-four-seats-in-an-institutional-certification). Its guarantees are:
 
 - **Four seats, no relaxation:** each certification pass carries all four seats that [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) requires, and this file neither adds a seat nor loosens any Chapter Six (*Functional Independence and Separation of Duties*) rule.
-- **Independent verifying authority:** the Institution may not choose, appoint, fund through a channel it controls, or remove its own verifying authority, and no one who works for it, is owned by it, or answers to it may hold that seat.
+- **Independent verifying authority:** the Institution may not choose, appoint, fund through a channel it controls, or remove its own verifying authority. No one who works for it, is owned by it, or answers to it may hold that seat.
 - **Record and contest seats outside its control:** the record seat and the contest seat sit outside the Institution's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line). A seat placement inside it is invalid whatever the map says, the work routes to the independent route the Charter Role Map names, and the defective placement is itself a finding.
 - **Merged hosting unchanged:** [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) applies unchanged.
 
@@ -261,7 +261,7 @@ An Institution of Class A, B, or C waits to begin operations until it is found r
 
 **Go-live still gates the Systems.** A new System, or a material expansion of one, goes live only through its own certification, whatever the Institution's status. The Institution's status can inform that decision, but it can never make it:
 
-- **Evidence, not an outcome for the System:** When one of the Institution's Systems is up for certification, the Institution's status is one piece of evidence about how that System is run, what drives it, and whether sentients can challenge it ([Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline)).
+- **Evidence, not an outcome for the System:** When one of the Institution's Systems is up for certification, the Institution's status is one piece of evidence. It bears on how that System is run, what drives it, and whether sentients can challenge it ([Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline)).
 
   On its own it never certifies a System and never blocks one.
 - **A higher bar after a denial or revocation:** If the Institution has been denied or has lost its certification, anyone asking to launch a new System or make a major expansion that depends on it has more to prove:
@@ -334,7 +334,7 @@ Two points are specific to an Institution:
 [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) applies to an Institution, with the roles and added factors set out in full in [Subcore 9-C §5 Remediation Readiness Factors](subcore_09.030_institutional_certification_seats_sequence_readiness.md#5-remediation-readiness-factors). Its guarantees are:
 
 - **No judging its own readiness:** the Institution's governing authority carries the case and supplies the evidence. The lead Integrity Forum decides the finding.
-- **Institution-specific factors:** willingness and capacity are judged on Subcore 8-D's factors and on what only an Institution can do, such as changing its own reward structure, replacing an office-holder found not authentic, restoring independent seat placements, and having the authority, funds, staff, and succession plan for the work.
+- **Institution-specific factors:** Willingness and capacity are judged on Subcore 8-D's factors and on what only an Institution can do. That includes changing its own reward structure, replacing an office-holder found not authentic, restoring independent seat placements, and having the authority, funds, staff, and succession plan for the work.
 - **Verifiable correction only:** a correction that no independent verifying authority can test, with the access and time it is actually given, is not capacity.
 - **One System, one readiness check:** an Institution that runs exactly one System gets one readiness check, which states its denial grounds separately for the System and the Institution.
 

@@ -28,7 +28,7 @@ This file is the constitutional owner of definitions on **governance architectur
     - [Governance](governance_architecture.md#defa-s43-governance) — structures, rules, and processes by which systems are directed and held accountable.
     - [Standardization](governance_architecture.md#defa-s410-standardization) — the default of one common, published, openly available form for terms, interfaces, procedures, and like cases wherever no binding reason supports variation.
   - *Binding acts and records:*
-    - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state, and that others must follow or may rely on as settled.
+    - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that others must follow or may rely on as settled. It materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state.
     - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act (short form: **Act Record**).
   - *Market concentration controls:*
     - [Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling) — adopter-set early-warning trigger whose crossing presumes non-compliance until rebutted.
@@ -36,7 +36,7 @@ This file is the constitutional owner of definitions on **governance architectur
     - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure) — principle-layer discipline for contestable productive conditions.
 - **Covered bodies, influence, and integrity:**
   - *Covered bodies and triggers:*
-    - [Covered Body](governance_architecture.md#defa-s41-covered-body) — an organized body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
+    - [Covered Body](governance_architecture.md#defa-s41-covered-body) — an organized body exercising decision, adjudicative, or interpretive authority over others that **Article XV** (*Non-Capture and Integrity of Office*) covers. It includes every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
     - [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-F has occurred in or around a covered body. It starts an independent investigation and is not a finding.
     - [Public Figure](governance_architecture.md#defa-s49-public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
   - *Interested parties, influence, and control lines:*
@@ -51,6 +51,10 @@ This file is the constitutional owner of definitions on **governance architectur
   - *Record and contest seats:*
     - [Record Seat](governance_architecture.md#defa-s37-record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
     - [Contest Seat](governance_architecture.md#defa-s31-contest-seat) — the role that receives and reviews a challenge, orders correction or limits where authorized, and routes issues outside its authority.
+  - *Filling seats:*
+    - [Competency Gate](governance_architecture.md#defa-s310-competency-gate) — the published test of readiness that a sentient passes before they enter the pool for a seat or take up a role.
+    - [Public Draw](governance_architecture.md#defa-s311-public-draw) — a draw by lot that fills a public seat, with every draw that leads to it.
+    - [Sortition](governance_architecture.md#defa-s312-sortition) — choosing sentients by lot from a pool of those eligible.
 
 *Measurements (family routing):* Measured under the Accountability measurement family. Find the concrete measures on [Material Control Line](governance_architecture.md#defa-s48-material-control-line), [Interested Party](governance_architecture.md#defa-s46-interested-party), the four seat definitions, [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure), and [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) below.
 
@@ -67,7 +71,7 @@ This file is the constitutional owner of definitions on **governance architectur
 
 ### Def.A-S3 Governance Seats, Records, and Binding Acts
 
-The [shared governance rule](#governance-architecture-decentralization-and-concentration) sets the group’s scope and joint invocation conditions for all three parts of this group.
+The [shared governance rule](#governance-architecture-decentralization-and-concentration) sets the group’s scope and joint invocation conditions for all four parts of this group.
 
 - **Four-seat architecture:**
   - [Contest Seat](#defa-s31-contest-seat)
@@ -81,6 +85,62 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - **Record custody and opening:**
   - [Record Custodian](#defa-s36-record-custodian)
   - [Record-Opening Authority](#defa-s38-record-opening-authority)
+- **Filling seats:**
+  - [Competency Gate](#defa-s310-competency-gate)
+  - [Public Draw](#defa-s311-public-draw)
+  - [Sortition](#defa-s312-sortition)
+
+---
+
+
+<a id="competency-gate"></a>
+
+#### Def.A-S3.10 Competency Gate
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Downstream:
+  - [Subcore 19-D §8.1.1 Competency Gate](../subcore_19.040_sortition_integrity.md#811-competency-gate) (S19-D §8.1.1);
+  - [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) (S19-E §3).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Competency Bar](standing.md#defa32-competency-bar),
+  - [Competency Clearance](standing.md#defa33-competency-clearance),
+  - [Graduated Capability](development_family_care.md#defp33-graduated-capability), and
+  - [Sortition](governance_architecture.md#defa-s312-sortition).
+
+</details>
+
+<br>
+
+*In plain terms: a competency gate is the published test of readiness that a sentient passes before they can hold a seat or role. It asks only whether they can do the work, never who they know or who supports them.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** the published step at which a sentient shows that they meet the [Competency Bar](standing.md#defa32-competency-bar) for a seat or role, before they enter the pool for it or take it up. The bar is the standard. The competency gate is where the standard is applied to one sentient.
+    - **Rule:**
+      - **Published first:** its fields and standards are public before anyone is tested.
+      - **Readiness only:** it tests what the seat or role needs, and nothing else.
+      - **Open to all:** anyone may try to pass it, no sponsor is needed, and a refusal gives its reason and can be challenged.
+      - **Scaled for the developing:** a developing sentient meets it as [Graduated Capability](development_family_care.md#defp33-graduated-capability) scales it.
+    - **Not a defense:** calling a test a competency gate does not justify screening by prestige, sponsorship, wealth, or opinion.
+  - **Out of scope:** this entry does not govern:
+    - how high the bar is, which [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) governs;
+    - which fields a public office tests, which the file that creates the office sets; or
+    - the oath, the conflict screen, and the check for a standing lock, which are separate steps.
+<a id="competency-gate-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether those who hold seats and roles were admitted on readiness alone.
+
+    **Primary assessment:** Compare the published fields and standards with the reasons given for admitting or refusing each candidate. Look for:
+    - a requirement that the work does not need;
+    - a requirement added or changed after candidates were known; and
+    - a refusal with no reason, or with no way to challenge it.
+<a id="competency-gate-c"></a>
+- **What must hold**
+  - **Primary failure:** a competency gate keeps out sentients who are ready for the work, or lets in one who is not.
+  - **Secondary failure:** whoever runs the competency gate uses it to choose who may hold the seat or role.
 
 ---
 
@@ -123,7 +183,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **Out of scope:** A general help desk, intake channel, or complaint log that cannot review, preserve, mark, correct, limit, or route the challenged act. The seat does not gain authority over issues assigned to another forum or decision-maker.
 <a id="contest-seat-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — used together to test whether challenge produces independent review, correction, limits, or routing inside the **intake target** of the matching tier ([Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) rather than a procedural dead end.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness). Use them together to test whether challenge produces independent review, correction, limits, or routing inside the **intake target** of the matching tier ([Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds)) rather than a procedural dead end.
 
     **Primary assessment:** Identify the published challenge path, holder, authority, clock, available corrective or limiting action, and required routing. Test whether the holder is independent of the challenged verification and outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of any materially interested party.
   - **Secondary measure:** co-measures for access, fairness, evidence integrity, and reconstructability:
@@ -225,7 +285,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An attributable act, taken or given effect under constitutional, adopted, or delegated authority, that creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state of a sentient, system, institution, or shared resource:
+    - **Covers:** An attributable act, taken or given effect under constitutional, adopted, or delegated authority, that creates, changes, confirms, suspends, or ends a right, duty, status, standing, or permission. It also covers acts affecting an allocation, record, or operating state of a sentient, system, institution, or shared resource:
       - **Effect and reliance:** the effect is [Material](materiality_and_scrutiny.md#defo-s12-material) in at least one domain under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and others must follow it or may rely on it as settled until it is corrected, superseded, or overturned. Covered acts include those listed in [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope):
       - **Decisions and records:**
         - a decision, authorization, or certification;
@@ -257,8 +317,8 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
     **Secondary assessment:** Sample outputs described as advisory, provisional, automated, or clerical and test whether they are in practice given effect without a separate adopting act. Check that splitting or bundling process steps does not leave the step that fixes an effect without distinct seats or an Act Record.
 <a id="materially-binding-act-c"></a>
 - **What must hold**
-  - **Primary failure:** An act that meets this definition is not treated as materially binding, so it proceeds without distinct seats or an Act Record, because it is labeled advisory, provisional, automated, clerical, or emergency, or because an AI system, delegate, or automated process performed it.
-  - **Secondary failure:** Process steps are split or bundled so that the step that fixes an effect cannot be identified, or the definition is stretched to treat drafts, evidence inputs, or non-material steps as materially binding acts in a way that buries the real acts in procedure.
+  - **Primary failure:** An act meeting this definition is not treated as materially binding, so it proceeds without distinct seats or an Act Record. That fails even if labeled advisory, provisional, automated, clerical, or emergency, or performed by an AI system, delegate, or automated process.
+  - **Secondary failure:** Process steps are split or bundled so that the step that fixes an effect cannot be identified. Alternatively, the definition is stretched to treat drafts, evidence inputs, or non-material steps as materially binding acts, burying the real acts in procedure.
 
 ---
 
@@ -395,6 +455,55 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 ---
 
 
+<a id="public-draw"></a>
+
+#### Def.A-S3.11 Public Draw
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](../core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) (19.000 §3.1.2).
+- Downstream:
+  - [Electoral Office §8 Public Draws](../z_subcore_offices/subcore_07.services_electoral.md#8-public-draws);
+  - [Subcore 14-A §5.3 Tampering with a Public Draw](../subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw) (S14-A §5.3);
+  - [Subcore 19-D §11 Public Draws](../subcore_19.040_sortition_integrity.md#11-public-draws) (S19-D §11).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](../subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock) (S12-A §3.5), and
+  - [Sortition](governance_architecture.md#defa-s312-sortition).
+
+</details>
+
+<br>
+
+*In plain terms: a public draw is the official lottery that fills a public seat. It includes the smaller draws that lead up to it, because rigging any of them could decide who gets the seat.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** a draw by lot that fills a public seat, such as a seat in a regional or national assembly or a decision seat in an Independent Office or Forum. It includes every draw that leads to it: the membership draw, the three pool draws, the location draw, the randomizer crew draw, the selection crew draw, and the candidate draw.
+    - **Rule:**
+      - **One method:** every public draw follows [Subcore 19-D §11 Public Draws](../subcore_19.040_sortition_integrity.md#11-public-draws), and no other text may set a different one.
+      - **Not run by its own beneficiary:** no institution runs the draw for its own seat.
+    - **Not a defense:** a draw that filled the seat with a qualified sentient is still tampered with if anyone steered it, or tried to.
+  - **Out of scope:** this entry does not govern a draw that leads to no public seat, such as one that picks a sample for audit or assigns one matter. The text that calls for it sets its rules.
+  - **Depends on:**
+    - [Sortition](governance_architecture.md#defa-s312-sortition)
+<a id="public-draw-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether anyone can confirm that a public seat was filled by an untampered draw.
+
+    **Primary assessment:** Check the published codes, recordings, and facility certificates against each other:
+    - whether the two groups' sealed results match the published result;
+    - whether every safeguard was certified before and after the draw; and
+    - whether a draw that failed a safeguard was declared void and held again.
+<a id="public-draw-c"></a>
+- **What must hold**
+  - **Primary failure:** a public seat is filled by a draw that someone steered, or that no one can check.
+  - **Secondary failure:** a void draw is treated as valid, or a public seat that must be filled by lot is filled another way.
+
+---
+
+
 <a id="record-custodian"></a>
 
 #### Def.A-S3.6 Record Custodian
@@ -447,7 +556,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - The custodian is the subject, a claimant, a challenger, or in their Material Control Line
     - it also verifies or hears the contest of the same official record
     - it enters a version no authority authorized
-  - **Secondary failure:** Custody lapses, a challenge is not logged on receipt, the audit trail is lost in a transfer, the custodian conditions entry on the subject's cooperation, or the Chartered Party chooses, appoints, or funds a backup custodian through a channel it controls.
+  - **Secondary failure:** Custody lapses, a challenge is not logged on receipt, or the audit trail is lost in a transfer. It also fails if the custodian conditions entry on the subject's cooperation, or the Chartered Party chooses, appoints, or funds a backup custodian through a channel it controls.
 
 ---
 
@@ -569,6 +678,57 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - the official record omits the authority, its reason, or the version of the System Charter or Institutional Charter in force
     - a conflicted authority does not decline and route
     - the Chartered Party chooses, appoints, or funds a backup authority through a channel it controls
+
+---
+
+
+<a id="sortition"></a>
+
+#### Def.A-S3.12 Sortition
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](../core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) (19.000 §3.1.2).
+- Downstream:
+  - [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition) (7.000 §4);
+  - [Subcore 19-D Sortition Integrity](../subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity).
+- Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Read with:
+  - [Competency Gate](governance_architecture.md#defa-s310-competency-gate),
+  - [Public Draw](governance_architecture.md#defa-s311-public-draw), and
+  - [System Capture](capture_and_resistance.md#defc-s102-system-capture).
+
+</details>
+
+<br>
+
+*In plain terms: sortition means choosing sentients by lottery instead of by election or appointment. Chance decides, so no one can pick a friend or buy a seat.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** choosing by lot which sentients, from a pool of those eligible, fill a seat or serve on a panel.
+    - **Rule:**
+      - **Chance decides:** once the pool is closed, no one's choice affects who is drawn.
+      - **Rules set first:** who is eligible, and how any places are divided among areas or groups, is published before the draw.
+      - **Open to checking:** anyone can confirm afterward that the draw followed its published rules.
+    - **Not a defense:** drawing by lot does not make a selection fair where someone handpicked the pool, or controls what those drawn may see or decide.
+  - **Out of scope:** this entry does not govern:
+    - election, or appointment by an official;
+    - picking a sample of records or cases by chance for an audit or inspection; or
+    - the detailed rules of sortition, which [Subcore 19-D Sortition Integrity](../subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds.
+<a id="sortition-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether chance, and not influence, decided who was chosen.
+
+    **Primary assessment:** Check whether:
+    - the pool held everyone who was eligible and asked to enter;
+    - the published rules were fixed before the draw and followed in it; and
+    - the results, over many draws, fit what chance would give.
+<a id="sortition-c"></a>
+- **What must hold**
+  - **Primary failure:** someone can choose, predict, or steer who is drawn.
+  - **Secondary failure:** a lottery is used as legitimacy theater, while an interested party controls the pool or what those drawn may do.
 
 ---
 
@@ -888,7 +1048,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <a id="independence-c"></a>
 <a id="independent-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat a seat, body, system, or tool as independent because of a different title, office, employer, legal entity, signature, committee, internal label, nominal recusal, or tool-generated attestation, when it sits inside the Material Control Line of the party whose act is at issue or is itself an interested party.
+  - **Primary failure:** Treat a seat, body, system, or tool as independent because of a different title, office, employer, legal entity, signature, committee, internal label, nominal recusal, or tool-generated attestation. That fails when it sits inside the Material Control Line of the party whose act is at issue or is itself an interested party.
     - A second signature does not resolve the failure.
   - **Secondary failure:** Assert that a holder is not independent from expertise, advice, professional association, shared infrastructure, or appointment history alone, without showing practical control or a material stake in the particular act.
 
@@ -926,7 +1086,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **In scope:**
     - **Covers:** A report or sign, stating its basis, that one of these has occurred. Anyone may raise one:
       - **In or around a covered body:** a category named in [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories):
-        - for example corruption, fraud, self-dealing, capture of a procurement or an assurance, pretextual removal, suppression of a report, a threat, a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices; or
+        - for example corruption, fraud, self-dealing, capture of a procurement or an assurance, pretextual removal, suppression of a report, or a threat. It also includes a concealed conflict or influence contact, an offer or acceptance of benefit, funding steering, or fabricated or inauthentic voices; or
       - **In any institution:** an act that another provision of this Constitution expressly names as an integrity trigger.
     - **Rule:** Identify a report or sign with a stated basis in a Subcore 4-F trigger category or an expressly named trigger.
     - **Not a defense:** A trigger is not a verified violation finding or misconduct designation.
@@ -986,7 +1146,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** For a particular matter (any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge), a sentient, institution, or system that has a [material stake](../core_00.000_preamble.md#material-stake) in the outcome, together with anyone, or any system, acting for it or inside its [Material Control Line](governance_architecture.md#defa-s48-material-control-line):
+    - **Covers:** For a particular matter (any decision, finding, certification, appointment, selection, procurement, audit, review, interpretation, or challenge), a sentient, institution, or system with a [material stake](../core_00.000_preamble.md#material-stake) in the outcome. It also covers anyone, or any system, acting for it or inside its [Material Control Line](governance_architecture.md#defa-s48-material-control-line):
       - **When a material stake exists:** where the outcome could materially change the party's rights, duties, status, standing, resources, or position, whether directly or through ownership, funding, employment, contract, or comparable [dependency](efficiency_capacity_dependency.md#defc-s32-dependency). Depending on the matter, interested parties include:
         - the initiator, requester, claimant, subject, or challenger;
         - a bidder, counterparty, funder, or beneficiary; and
@@ -995,7 +1155,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
       Interested-party status is decided matter by matter. A sentient can be interested in one matter and not in another.
     - **Rule:** Identify material stake in the particular outcome, including those acting for or within the party’s Material Control Line.
     - **Not a defense:** General public interest or expertise alone does not establish a material stake.
-  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter:
+  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, or advocacy for a cause with no stake of the advocate's own does not make a sentient an interested party. Neither does professional association or ordinary participation alone. The stake must be material to the particular matter:
     - Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold.
     - Those rules are stated in [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above. This entry is the Chapter Three (*Foundational Definitions*) meaning only.
   - **Depends on:**
@@ -1013,7 +1173,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <a id="interested-party-c"></a>
 - **What must hold**
   - **Primary failure:** Treat a party with a material stake as not interested because of its title, legal entity, intermediary, nominal arm's length, or because it did not appear in the matter. Indirect interest through an affiliate, funder, contractor, proxy, or automated system does not resolve the failure.
-  - **Secondary failure:** Use interested-party status as a reason to keep an affected sentient from being heard, or assert the status from a general public interest, advice, or shared infrastructure alone without showing a material stake in the particular matter.
+  - **Secondary failure:** Use interested-party status as a reason to keep an affected sentient from being heard. It is also a failure to assert the status from a general public interest, advice, or shared infrastructure alone without showing a material stake in the particular matter.
 
 ---
 

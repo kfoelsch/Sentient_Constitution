@@ -108,7 +108,7 @@ This file is the constitutional owner of definitions on **system certification**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The outcome non-certification, reached by refusing certification to a system that holds no certification status, at a first certification, a fresh review, or another certification pass, because the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect.
+    - **Covers:** The outcome non-certification, reached by refusing certification to a system that holds no certification status at a first certification, a fresh review, or another certification pass. It applies when the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect.
     - **Rule:** Refuse certification to a system without certification status when the readiness check does not establish willingness and capacity to correct.
     - **Not a defense:** Withdrawal of an existing certification is a revocation.
   - **Out of scope:**
@@ -394,7 +394,7 @@ This file is the constitutional owner of definitions on **system certification**
   - **Out of scope:**
     - operation in development, testing and validation, or staging environments, and simulation, where the system has no live effect on sentients and is not relied on by them;
     - a system that neither materially affects sentients nor is materially relied on by them;
-    - a system already operating when an adopter's adopting document takes effect, which is governed during its Adoption Transition period by the Adoption Transition window in **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) and not treated as going live a second time; or
+    - a system already operating when an adopter's adopting document takes effect. During its Adoption Transition period, it is governed by the Adoption Transition window in **Article XXXIII-A** (*Phased Adoption and Rights-Floor Continuity*) and not treated as going live a second time; or
     - ordinary changes to an operating system that are not a material expansion —
     those sit under their own homes, not under this entry.
   - **Depends on:**
@@ -498,7 +498,7 @@ This file is the constitutional owner of definitions on **system certification**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A [Go-Live](system_certification.md#defc-i18-go-live) limited by a certified scope, a population, and a duration stated in advance on its own [System Certification Record](system_certification.md#defc-s82-system-certification-record), run ahead of full deployment, in which the system actually affects sentients or sentients actually rely on it:
+    - **Covers:** A [Go-Live](system_certification.md#defc-i18-go-live) limited by a certified scope, a population, and a duration stated in advance on its own [System Certification Record](system_certification.md#defc-s82-system-certification-record). Run ahead of full deployment, it is one in which the system actually affects sentients or sentients actually rely on it:
       - A pilot is a go-live in every respect that matters to certification. Its certification covers only the certified scope, population, and duration stated on that System Certification Record, and operation beyond them is a further go-live, as a material expansion, needing its own certification.
       - Whether a release is a pilot is decided by actual operation and effect, not by label: a live release called a "beta," "trial," "preview," "early access," or "limited release" is at least a pilot.
     - **Rule:** Bound Go-Live by the certified scope, population, and duration stated in its own System Certification Record.
@@ -615,7 +615,7 @@ This file is the constitutional owner of definitions on **system certification**
 - **What it is**
   - **In scope:**
     - **Covers:** The scheduled renewal of a [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) for a system that already holds a [System Certification Record](system_certification.md#defc-s82-system-certification-record):
-      - The evaluations the System Certification Record requires are carried out again, at the depth the system's class requires, on the cadence the System Certification Record states, with regression testing, so that continued reliance rests on current evidence and not on an earlier finding.
+      - The evaluations the System Certification Record requires are carried out again, at the depth the system's class requires, on the cadence it states, with regression testing. Continued reliance then rests on current evidence and not on an earlier finding.
       - A recertification ends in an outcome stated on the System Certification Record, including the certification status — [Provisional Certification](system_certification.md#defc-i35-provisional-certification) or [Full Certification](system_certification.md#defc-i16-full-certification) — that the findings support.
     - **Rule:** Renew an existing System Alignment Certification on the applicable schedule.
     - **Not a defense:** A first certification does not constitute recertification.
@@ -635,7 +635,7 @@ This file is the constitutional owner of definitions on **system certification**
 
     **Primary assessment:** Evaluate whether:
     1. the [System Certification Record](system_certification.md#defc-s82-system-certification-record) states a certification interval scaled to the system's class, and the interval has been kept;
-    2. each recertification repeated the evaluations the System Certification Record requires at class-scaled depth — including regression testing and re-verification of the [System Classification Record](system_certification.md#defc-s83-system-classification-record) and [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) findings — and did not carry earlier findings forward unchanged; and
+    2. each recertification repeated the evaluations the System Certification Record requires at class-scaled depth, without carrying earlier findings forward unchanged. That includes regression testing and re-verification of the [System Classification Record](system_certification.md#defc-s83-system-classification-record) and [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) findings; and
     3. the results and outcome are on the System Certification Record, and an expired or overdue certification is not relied on as proof that sentients are getting Rights-Floor essentials today.
 <a id="recertification-c"></a>
 - **What must hold**
@@ -681,7 +681,7 @@ This file is the constitutional owner of definitions on **system certification**
 <a id="voluntary-discontinuation-constitutional-o"></a>
 - **What it is**
   - **In scope:**
-    - **Covers:** A sentient's freely formed, substantively informed decision to discontinue their own existence or comparable self-directed exit from continued participation, evaluated under [Consent](agency_consent_expression.md#defp-s12-consent), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and distinct from [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure) or involuntary deprivation of life.
+    - **Covers:** A sentient's freely formed, substantively informed decision to discontinue their own existence or comparable self-directed exit from continued participation. It is evaluated under [Consent](agency_consent_expression.md#defp-s12-consent), [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation), and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness), and is distinct from [Irreversible Deprivation Measure](force_and_coercion.md#defa44-irreversible-deprivation-measure) or involuntary deprivation of life.
     - **Rule:** Assess whether the decision is freely formed and substantively informed under the consent and procedural-fairness rules.
     - **Not a defense:** Coercion or manipulation does not establish a voluntary decision.
   - **Out of scope:**
@@ -734,7 +734,7 @@ This file is the constitutional owner of definitions on **system certification**
   - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) states the process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge;
   - **[CS-8.305](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification)** own System Classification Record dual-axis contents, disclosure, challenge, and reclassification; and
   - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** own System Data Types Record contents, disclosure, challenge, and retyping. These entries provide the Chapter Three (*Foundational Definitions*) meanings only.
-- **Cluster boundary:** [Dependency and Cross-System Support](efficiency_capacity_dependency.md#defc-s3-dependency-and-cross-system-support) remains outside this group — certification may check **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) duties when shared-infrastructure reliance is in scope, but it is not a member of that **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
+- **Cluster boundary:** [Dependency and Cross-System Support](efficiency_capacity_dependency.md#defc-s3-dependency-and-cross-system-support) remains outside this group. Certification may check **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) duties when shared-infrastructure reliance is in scope, but it is not a member of that **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
 
 **Topic group members.** This group comprises:
 - **Certification process and record:**

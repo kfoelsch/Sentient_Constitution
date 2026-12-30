@@ -219,7 +219,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Check that the Forum Case Record names the intake kind at filing and that the lead forum was chosen by primary stake, not by the caption or the filer's preferred outcome. Check that a claim that in substance contests a Certification Record, Standing Record, or Adoption Transition Record from another process was not filed as a Direct Case to avoid its challenge path.
 <a id="direct-case-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to call a case a Direct Case in order to avoid the review rules, the seat placement, or the challenge path of a Certification Record, Standing Record, or Adoption Transition Record that it actually contests.
+  - **Primary failure:** It is non-compliant to call a case a Direct Case to avoid applicable review rules, seat placement, or challenge paths. That applies whenever the case actually contests a Certification Record, Standing Record, or Adoption Transition Record.
   - **Secondary failure:** A Direct Case, its filing, or its intake label is treated as a Standing Record or a standing effect.
 
 ---
@@ -398,7 +398,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The forum family for matters whose main stake is ecological integrity, environmental preconditions, lifecycle or system-wide ecological harm, restoration or remediation of shared systems, attributable environmental burdens, or a pattern of ecological failure material to classification or Rights-Floor enforcement.
+    - **Covers:** The forum family for matters whose main stake is ecological integrity, environmental preconditions, lifecycle or system-wide ecological harm, or restoration or remediation of shared systems. It also covers attributable environmental burdens or a pattern of ecological failure material to classification or Rights-Floor enforcement.
     - **Rule:** Route matters with ecological integrity, restoration, or related environmental stakes as primary.
     - **Not a defense:** An incidental environmental effect alone does not determine the forum family.
   - **Out of scope:** ordinary private-property or contractual disputes whose primary stake is not environmental under Chapter Fifteen §4 (*Default Venue and Primary Stakes*).
@@ -409,7 +409,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Apply Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) and Chapter Fifteen (*Standards, Routing, and Forum Cases*) enforcement hooks together with the primary-stakes tests of Chapter Fifteen (*Standards, Routing, and Forum Cases*). Preserve certification to **Constitutional** forums when validity or structural remedy merges under Chapter Sixteen §4 (*Escalation and Questions for Ruling*).
 <a id="forum-family-environment-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to treat ecological merits as a purely private dispute when Chapter Fifteen §4 (*Default Venue and Primary Stakes*) makes the primary stake environmental, or to split restoration from preconditions analysis to defeat joint ecological-merits review.
+  - **Primary failure:** It is non-compliant to treat ecological merits as a purely private dispute when Chapter Fifteen §4 (*Default Venue and Primary Stakes*) makes the primary stake environmental. It is also non-compliant to split restoration from preconditions analysis to defeat joint ecological-merits review.
 
 ---
 
@@ -431,7 +431,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The forum family for disputes where an institution is a necessary party or the main stake is what the institution may do, what it must do, how it is supervised, how adopted documents classify it, or whether it met its institutional duties.
+    - **Covers:** The forum family for disputes where an institution is a necessary party or the main stake is what the institution may or must do. It also covers how the institution is supervised, how adopted documents classify it, and whether it met its institutional duties.
     - **Rule:** Route matters with institutional authority, duties, or supervision as the primary stake.
     - **Not a defense:** An institution’s incidental presence alone does not determine the forum family.
   - **Out of scope:** purely private sentient-versus-sentient disputes with no necessary institutional party or institutional-duty stake.
@@ -493,7 +493,7 @@ See **Anti-Segmentation Principle**.
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - use an **Integrity** lead to quietly skip required **Constitutional** certification for structural validity or a class-wide remedy; or
-    - keep the case inside **Integrity** when Chapter Fifteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires a different independent family to lead — because the main accusation is that this same family is biased, captured, conflicted, or hiding the ball:
+    - keep the case inside **Integrity** when Chapter Fifteen §6 (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*) requires a different independent family to lead. That applies where the main accusation is that this same family is biased, captured, conflicted, or hiding the ball:
       - this includes refusing the written backup path that section assigns.
 
 ---
@@ -561,7 +561,7 @@ See **Anti-Segmentation Principle**.
         - [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators, expert evidence, or bounded uncertainty under [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication).
     - **Rule:** Route matters with the technical primary stakes listed here to the appropriate technical family or specialized panel.
     - **Not a defense:** Technical evidence alone does not determine the primary stake.
-  - **Out of scope:** non-technical primary questions — rights, mandate, ecological, or constitutional merits assigned to another family under Chapter Fifteen §4 (*Default Venue and Primary Stakes*), except where this family's sentience-status lead role under [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) applies.
+  - **Out of scope:** Non-technical primary questions — rights, mandate, ecological, or constitutional merits assigned to another family under Chapter Fifteen §4 (*Default Venue and Primary Stakes*). The sole exception is where this family's sentience-status lead role under [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) applies.
 <a id="forum-family-technical-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
@@ -600,7 +600,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A forum's or forum family's authority to hear a matter, decide it, and issue [binding orders](accountability_and_redress.md#defa-s14-binding-order) and interim orders, as [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
+    - **Covers:** A forum's or forum family's authority to hear a matter, decide it, and issue [binding orders](accountability_and_redress.md#defa-s14-binding-order) and interim orders. [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) assigns it through default venue, primary-stakes routing, transfer, consolidation, certification, and backup routing. Jurisdiction is:
       - assigned by this Constitution and the forum rules adopted under it, never self-declared by the forum and never conferred by a party's filing, consent, or choice of forum;
       - limited to the matter and the relief the assignment covers; and
       - separate from skill, capacity, and independence, which are measured elsewhere. Having one does not create, remove, or stand in for another.
@@ -706,7 +706,7 @@ See **Anti-Segmentation Principle**.
 - **What must hold**
   - A case must go to the forum family that Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns based on what is mainly at stake. Its caption, intake or specialty-panel label, funding incentives, or administrative convenience cannot send it elsewhere.
     - The rules of Chapter Fifteen (*Standards, Routing, and Forum Cases*) for primary stakes, transfers, certifications, and independent backup review when a forum would otherwise judge its own authority still apply.
-  - **Primary failure:** routing a case by caption, intake or specialty-panel label, funding incentive, administrative convenience, or any consideration other than the stakes-based assignment required by Chapter Fifteen (*Standards, Routing, and Forum Cases*), or bypassing required transfer, certification, or independent backup-review rules.
+  - **Primary failure:** routing a case by caption, intake or specialty-panel label, funding incentive, administrative convenience, or anything other than stakes-based assignment under Chapter Fifteen (*Standards, Routing, and Forum Cases*). Bypassing required transfer, certification, or independent backup-review rules is also a failure.
 
 ---
 
@@ -776,7 +776,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The published route, named on a Certification Record, by which a sentient contests the certification — who receives a challenge, how it is filed, and the windows — opening with the first outcome and staying open while the System has stakeholders:
+    - **Covers:** The published route, named on a Certification Record, by which a sentient contests the certification: who receives a challenge, how it is filed, and the windows. It opens with the first outcome and stays open while the System has stakeholders:
       - It is one of the **contestability paths** of [Subcore 8-F §5.2 Contestability Paths](../subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), and the routes matched to where a dispute arises are the **contestability chain** of [Subcore 8-D §3.3 Contestability Chain](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain).
     - **Rule:** Name the published challenge route on the Certification Record, including recipient and filing method.
     - **Not a defense:** An informal contact does not establish the published challenge route.

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.2.4 (*Selection-Funding Boundaries*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.2.4 (*Selection-Funding Boundaries*).
 >
 > **Upstream:** [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries).
 > **Downstream:** [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations).
@@ -91,7 +91,7 @@ The disclosure duty in [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](c
 
 - The disclosure must name the real source, not only the intermediary, and must be published in a public, searchable, machine-readable register, which the Electoral Office keeps under [Electoral Office §7 Selection-Funding Register](z_subcore_offices/subcore_07.services_electoral.md#7-selection-funding-register).
 - A donor who shows a credible risk of retaliation may use a **protected-identity route**. The amount and the fact of the gift stay public.
-  - **Credible risk:** The risk is credible if there is a reasonable likelihood, not a certainty, that disclosure would expose the donor, or those close to the donor, to harassment, threats, violence, or loss of work, housing, or benefits because of the gift.
+  - **Credible risk:** The risk is credible if there is a reasonable likelihood, not a certainty, of harm from disclosure. That includes exposing the donor, or those close to the donor, to harassment, threats, violence, or loss of work, housing, or benefits because of the gift.
 
     A pattern of retaliation against supporters of the recipient, the cause, or the group is enough, as is a specific threat. The donor need not prove past harm.
   - **Decision:** The Electoral Office's protected-identity panel, an independent seat under Electoral Office §7 *Selection-Funding Register*, decides, viewpoint-neutrally and on a recorded basis, in time for the gift to be disclosed before the selection is decided.

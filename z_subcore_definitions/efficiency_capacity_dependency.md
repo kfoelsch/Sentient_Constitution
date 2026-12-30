@@ -138,7 +138,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The level of a public institution's published capacity figures (incoming work, work in hand, staffing, and time taken against its deadlines) past which it can no longer do its work within its deadlines and to its standards, together with the lower alert threshold below which a surge or handover started by crossing it ends.
+    - **Covers:** The level of a public institution's published capacity figures (incoming work, work in hand, staffing, and time taken against its deadlines) past which it can no longer do its work within its deadlines and to its standards. It also covers the lower alert threshold below which a surge or handover started by crossing it ends.
     - **Rule:** Treat an institution as over capacity only by its published, verified capacity threshold, never by a claim made for the occasion.
     - **Not a defense:** A threshold set, changed, or left unpublished to start, prolong, or avoid a surge or handover does not establish that the institution is, or is not, over capacity.
   - **Out of scope:**
@@ -154,7 +154,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     **Primary assessment:** Evaluate whether each public institution's capacity figures and thresholds are published, set by a published method, verified, and applied as written when a surge or handover starts or ends.
 <a id="capacity-threshold-c"></a>
 - **What must hold**
-  - **Primary failure:** an institution declared over capacity, or kept from being declared so, by a threshold that is unpublished, unverified, or changed for the occasion, so that surge funding or a handover starts, lasts, or is withheld on a claim rather than by rule.
+  - **Primary failure:** An institution is declared over capacity, or kept from being declared so, by a threshold that is unpublished, unverified, or changed for the occasion. Surge funding or a handover then starts, lasts, or is withheld on a claim rather than by rule.
 
 ---
 
@@ -617,7 +617,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     **Tertiary assessment:** Apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) when those proxies substitute for outcomes — including when the score is cooked, preserved, or designed to look good while underlying constitutional outcomes stay deficient.
 <a id="constitutional-efficiency-c"></a>
 - **What must hold**
-  - **Primary failure:** efficiency claims relying on proxies materially divergent from constitutional outcomes remain invalid until corrected under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) and Subcore 3-C — including cost-cutting or speed metrics that diverge from constitutional outcomes while any of the following narrow:
+  - **Primary failure:** Efficiency claims relying on proxies materially divergent from constitutional outcomes remain invalid until corrected under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) and Subcore 3-C. That includes cost-cutting or speed metrics diverging from constitutional outcomes while any of the following narrow:
     - Rights-Floor protections;
     - audit; or
     - contestability.

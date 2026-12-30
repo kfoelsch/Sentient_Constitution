@@ -117,7 +117,7 @@ Every tax must be practical for taxpayers to understand and pay and efficient to
   - **Convenient:** the tax is collected at a time and in a way that suits those who pay it, such as at the time of payment or receipt.
 - **Efficient:**
   - **Cheap to run:** the cost of collecting the tax and the cost to taxpayers of complying are small compared with what it raises. Both are estimated and published.
-  - **Neutral:** the tax does not steer choices about work, saving, investment, or how to organize a business, except where steering is the stated purpose of a tax under [§4.3 Taxes on Harm](#43-taxes-on-harm) or of a strategic-development incentive under [§4.6 Tax Incentives](#46-tax-incentives).
+  - **Neutral:** The tax does not steer choices about work, saving, investment, or how to organize a business. The sole exception is where steering is the stated purpose of a tax under [§4.3 Taxes on Harm](#43-taxes-on-harm) or of a strategic-development incentive under [§4.6 Tax Incentives](#46-tax-incentives).
 
 <a id="33-dependable"></a>
 
@@ -325,7 +325,7 @@ The effective tax rate is measured across the full corporate group and treats pa
 - **Effective tax rate:** the tax on profits paid to every tier of the polity for the tax period, divided by the business's profit for the same period as shown in its financial accounts.
 - **The whole group:** every entity of the same group in the polity is counted together.
 - **No profit, nothing owed:** a business with no profit for the period owes nothing under the floor.
-- **Payable credits count as grants:** a credit that is paid out in cash within the **payable-credit period**, which is four years from when it is earned, whether or not tax is owed, is treated as a grant and not as a cut in tax when the floor is measured. It is reported as spending in the budget.
+- **Payable credits count as grants:** A credit paid out in cash within the **payable-credit period** (four years from when it is earned), whether or not tax is owed, counts as a grant. It is not a cut in tax when the floor is measured, and it is reported as spending in the budget.
 
 <a id="453-holding-the-floor"></a>
 
@@ -334,7 +334,7 @@ The effective tax rate is measured across the full corporate group and treats pa
 Top-up collection and shared minimum agreements keep the floor binding:
 
 - **Top-up:** where a business's effective tax rate falls below the profits-tax floor, the revenue office collects the difference as a top-up tax. Every polity that taxes profits enacts the top-up by general rule.
-- **Shared minimum agreements:** a polity joins, and collects top-up tax under, any agreement among polities that sets a minimum tax on profits at or above the profits-tax floor, and never sets its own floor lower than such an agreement.
+- **Shared minimum agreements:** a polity joins, and collects top-up tax under, any agreement among polities that sets a minimum tax on profits at or above the profits-tax floor. It never sets its own floor lower than such an agreement.
 
 <a id="454-outside-the-floor"></a>
 
@@ -359,7 +359,7 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 
 Tax incentives are restricted to technologies and industries on the independent strategic-development list:
 
-- **The stewardship list:** a tax incentive may support only a technology or industry on the **strategic-development list** that the [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office) publishes with its stewardship guidance under [Public Stewardship Office §6.2 Strategic-Development List](z_subcore_offices/subcore_07.planning_stewardship.md#62-strategic-development-list), drawing on its Long-Term Outlook.
+- **The stewardship list:** A tax incentive may support only a technology or industry on the **strategic-development list** published by the [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office). That office publishes the list with its stewardship guidance under [Public Stewardship Office §6.2 Strategic-Development List](z_subcore_offices/subcore_07.planning_stewardship.md#62-strategic-development-list), drawing on its Long-Term Outlook.
 
   The office is independent of the assemblies that grant incentives, so no assembly can add an entry for those it wishes to favor. Each entry states:
   - the technology or industry, defined so that any taxpayer can tell whether its activity qualifies;
@@ -427,7 +427,7 @@ Permits shrink over time, expire without creating property claims, and never exc
 - **Fewer every year:** the number of permits never exceeds the limit, and falls every year until the total is within what living systems can recover from. After that it stays within it.
 - **Permits, not property:** a permit expires at the end of its stated period. The assembly may cut the number faster when the evidence calls for it, and owes holders no compensation for the cut.
 - **No loopholes:** paying for a reduction somewhere else (an offset) never takes the place of a permit, and no permit is borrowed from a later year.
-- **What it does not do:** a permit never makes lawful a harm that this Constitution or the assembly's rules forbid, and it does not reduce the holder's [Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
+- **What it does not do:** A permit never makes lawful a harm that this Constitution or the assembly's rules forbid. It also does not reduce the holder's [Environmental Stress Share](z_subcore_definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress), or the system class that follows from it.
 
 <a id="473-fair-sale-and-use"></a>
 
@@ -559,7 +559,7 @@ Hidden charges, secret deals, location bidding, tax holidays, and commission-bas
   - **Hide a tax:** raise general revenue through a fee, fine, charge, or price that is not enacted and reported as a tax.
   - **Make secret deals:** agree a tax treatment with one taxpayer that is not published. A ruling given to one taxpayer is published within a set time, with identifying details removed, and applies to every taxpayer in the same position.
 - **Bidding and rewards:**
-  - **Bid for location:** offer a tax break, or a deal on tax with one taxpayer, to draw a business, its profits, or its headquarters to the polity or tier, or to keep it from leaving, except a tax incentive that meets [§4.6 Tax Incentives](#46-tax-incentives).
+  - **Bid for location:** offer a tax break, or a deal on tax with one taxpayer, to draw a business, its profits, or its headquarters to the polity or tier, or to keep it from leaving. The sole exception is a tax incentive that meets [§4.6 Tax Incentives](#46-tax-incentives).
   - **Grant tax holidays:** exempt a taxpayer from tax on its profits for a period because it is new, has newly arrived, or has invested, rather than giving an incentive tied to qualifying spending under [§4.6 Tax Incentives](#46-tax-incentives).
   - **Pay collectors by results:** pay, promote, rate, or reward any official, contractor, or system by the amount of tax assessed, collected, or penalized, or set collection quotas. This includes private tax collection on a share of what is collected.
 
@@ -786,7 +786,7 @@ Tax increases require advance notice and a recorded vote:
 
 Shared bases are coordinated across tiers and remain open to forum challenge:
 
-- **Coordinated tiers:** where more than one tier taxes the same base, they use the same definitions and, where feasible, one return and one collection channel, and each tier credits tax paid to another on the same income or transaction where double taxation would otherwise result.
+- **Coordinated tiers:** Where more than one tier taxes the same base, they use the same definitions and, where feasible, one return and one collection channel. Each tier credits tax paid to another on the same income or transaction where double taxation would otherwise result.
 - **Contestable:** any taxpayer may challenge a tax rule in a forum as inconsistent with this file or with this Constitution, under [Chapter Seventeen §9 Limits on Every Assembly](core_17.000_assemblies.md#9-limits-on-every-assembly).
 
 <a id="9-taxpayer-rights"></a>
@@ -894,7 +894,7 @@ Yearly reporting accounts for tax breaks, the profits-tax floor, and strategic i
 
 - **The tax-break report:** under [§4.4 Tax Breaks Under Review](#44-tax-breaks-under-review).
 - **The profits-tax floor:** the number of businesses below the floor before top-up, and the top-up tax collected, under [§4.5 The Profits Tax Floor](#45-the-profits-tax-floor).
-- **Tax incentives:** for each tax incentive under [§4.6 Tax Incentives](#46-tax-incentives), its cost, the number of beneficiaries, the top-up tax collected from its beneficiaries under the profits-tax floor, the sums repaid for broken commitments, and progress on the measure of success of its entry on the strategic-development list.
+- **Tax incentives:** For each tax incentive under [§4.6 Tax Incentives](#46-tax-incentives), the report covers its cost, the number of beneficiaries, and the top-up tax collected from them under the profits-tax floor. It also covers sums repaid for broken commitments and progress on the measure of success of its entry on the strategic-development list.
 
 <a id="105-periodic-revalidation"></a>
 

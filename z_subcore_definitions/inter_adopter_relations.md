@@ -34,7 +34,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 - **Joint invocation:** where a gatekeeper check, a standing lock, a decision package, or a Standing Record crosses from one adopter to another, or where an adopter sets, raises, or lowers the trust it extends to another adopter, is material.
 - **Scope:** where joint invocation is met, the Continuity home for how separate adopters recognize each other's standing effects without merging their Standing Records, forums, or keys.
-- **Floor protection:** no term in this group widens what a gatekeeper check may answer under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), makes private data public, or refers a decision about trust to a forum outside the deciding adopter.
+- **Floor protection:** no term in this group widens what a gatekeeper check may answer under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects). Nor does any term make private data public or refer a decision about trust to a forum outside the deciding adopter.
 
 **Topic group members.** This group comprises:
 - **Who decides:**
@@ -142,7 +142,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A request by the gatekeeper of a [Gated Pathway](standing.md#defa35-gated-pathway), made when it decides whether the subject takes or keeps a role or access on that gated pathway, asking the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) whether a standing lock or other standing effect applies to the subject on that gated pathway. It includes:
+    - **Covers:** A request by the gatekeeper of a [Gated Pathway](standing.md#defa35-gated-pathway) when deciding whether the subject takes or keeps a role or access on that gated pathway. The gatekeeper asks the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) whether a standing lock or other standing effect applies to the subject there. It includes:
       - a gatekeeper check at home, sent to the adopter's own record custodian;
       - a gatekeeper check across adopters, sent to the office-level contact named in the answering adopter's [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter) or [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record), as far as the [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust) extended allows; and
       - a **lock check**, the narrowest gatekeeper check, which asks only whether a standing lock applies to the asker's own gated pathway and which every adopter answers at every level of trust.
@@ -202,7 +202,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A published standard, agreed by two or more adopters and listed in each one's [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), that sets common terms for their dealings with each other, such as custody practice, key handling, audit, or the conditions for a level of trust.
+    - **Covers:** A published standard agreed by two or more adopters and listed in each one's [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter). It sets common terms for their dealings with each other, such as custody practice, key handling, audit, or the conditions for a level of trust.
     - **Rule:** Where adopters follow an inter-adopter standard, the levels of trust between them may follow it. Each adopter still decides its own level of trust through its own [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment).
   - **Out of scope:**
     - any institution, forum, or authority above or between adopters;
@@ -257,7 +257,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
       - **public level**, the default: reading the other adopter's public notices of violation findings, and answering lock checks, and nothing more;
       - **notice level:** the public level, plus recognition of the other adopter's decision packages, so that a lock or remedy can be recognized and acted on;
       - **query level:** the notice level, plus answering the other adopter's gatekeeper checks on the same terms as local ones; and
-      - **joint level:** the query level, plus a transfer of Standing Records between the adopters, or custody under one record custodian, only after the sentient is told, under a key plan agreed before the transfer, and with a reversible way for the sentient to exit.
+      - **joint level:** The query level, plus a transfer of Standing Records between the adopters or custody under one record custodian. That requires telling the sentient first, following a key plan agreed before transfer, and keeping a reversible way for the sentient to exit.
     - **Direction:** a level of trust is one-way unless the two adopters agree otherwise.
     - **Who sets it:** the Institutional Forum named in the deciding adopter's [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment), on published technical advice. A departure from that advice is reviewed by the adopter's own Integrity Forum.
   - **Out of scope:**
@@ -276,7 +276,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
     4. the requests and answers that actually pass between the two adopters match the level of trust published.
 <a id="level-of-trust-c"></a>
 - **What must hold**
-  - **Primary failure:** treating a level of trust as permission to disclose more than [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) allows, or moving to the joint level without telling the sentient, without an agreed key plan, or without a reversible exit.
+  - **Primary failure:** Treating a level of trust as permission to disclose more than [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) allows. It also fails to move to the joint level without telling the sentient, without an agreed key plan, or without a reversible exit.
   - **Secondary failure:** a level of trust extended without published reasons, or a departure from technical advice without written reasons and review by the adopter's own Integrity Forum.
   - **Tertiary failure:** refusing a gatekeeper check that the level of trust already extended allows, such as a gatekeeper check from an adopter trusted at the query level or above, or refusing a lock check at any level of trust.
 

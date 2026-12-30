@@ -129,7 +129,7 @@ A working audit process follows this chain:
     - **qualified / structured audit access** to non-public source (**Type G** or other non-public typing) when raw public release is inappropriate
     - **forensic depth** when harm, dispute, or credible risk requires full reconstruction
     - Access-level mechanics live in **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**. Typing lives in **Subcore 4-A** (*Data Types*).
-  - **Step 3 — Run an independent check:** Someone who is not captured by the operator or the claim under review must be able to test the evidence (**CJS-3.110 §5** (*independent verification and claim-integrity terms*); **Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*) / **XVIII-C**).
+  - **Step 3 — Run an independent check:** Someone not captured by the operator or the claim under review must be able to test the evidence. That enforces **CJS-3.110 §5** (*independent verification and claim-integrity terms*) and **Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*) / **XVIII-C**.
 - *Open outputs and contestability (steps 4–5):*
   - **Step 4 — Publish usable outputs:** Findings, reports, eligibility rules for deeper access, and related artifacts must exist and remain reachable. Disclose them at the **most open feasible** level (see **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)**):
     - **Type O** (including strongest feasible public substitute) where feasible;

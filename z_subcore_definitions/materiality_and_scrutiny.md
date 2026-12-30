@@ -228,7 +228,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - how systems are typed and assigned a class, which belongs to Subcore 8-A and its implementation rules.
 <a id="classification-scaled-governance-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the depth of oversight and the burden of verification match the system's real stake, impact, dependency, and risk, not a low class it gave itself.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Can sentients see, verify, and rely on what systems represent?*). Use it here to ask whether the depth of oversight and the burden of verification match the system's real stake, impact, dependency, and risk, not a low class it gave itself.
 
     **Primary assessment:**
     - **which class counts:** the system's real class under the implementation rules, read with [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity);
@@ -489,15 +489,15 @@ Implication can exist without misalignment. Misalignment always implies material
   - **In scope:**
     - **Covers:** nine domain tests answering one yes-or-no question — does a constitutional duty apply at all? Once a duty applies, how strong it is still scales to [material stake](../core_00.000_preamble.md#material-stake) under [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). The list does two jobs:
       - **The act test (is one decision big enough to need formal checks?):**
-        - If an official decision binds others (or lets them rely on it as settled) and crosses the line in any of the nine domains below, it counts as a [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — meaning it needs the four separated oversight seats and an Act Record.
+        - An official decision counts as a [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) if it binds others (or lets them rely on it as settled) and crosses the line in any of the nine domains below. That means it needs the four separated oversight seats and an Act Record.
         - If a decision stays below every line, it is not materially binding, no matter what anyone calls it.
       - **The Operating Party test (does a group or organization need to publish a System Charter or Institutional Charter?):**
-        - If what an Operating Party does in its own name (not just one member acting alone) crosses the line in even one domain and affects sentients outside its private household or circle, it becomes Class L or higher and must publish a System Charter or Institutional Charter under [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required).
+        - An Operating Party becomes Class L or higher if what it does in its own name (not just one member acting alone) crosses the line in even one domain and affects sentients outside its private household or circle. It must then publish a System Charter or Institutional Charter under [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required).
         - If it stays below every line, it remains Class P, where publishing a System Charter or Institutional Charter is optional.
     - **Rule:** Above a domain's line, its duties attach. Crossing a line never blocks forming or operating an Operating Party, subject only to the narrow limits in *No formation gate* below.
 
       Operational procedures for insider reporting of crossings and light classification challenges live in [Subcore 8-A §§8.4–9](../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing). Those for small businesses live in [Subcore 9-A §8 Small Businesses: Routine Decisions and Policy-Once Rule](../subcore_09.010_institution_class_evaluation_items.md#8-small-businesses-routine-decisions-and-policy-once-rule).
-    - <a id="domain-specific-materiality-private-unit"></a>**Private unit:** in this entry and in [Subcore 8-A — System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification), a private unit means a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it and whose acts and effects stay among them. Ordinary community activity open to others is tested by the nine domains below.
+    - <a id="domain-specific-materiality-private-unit"></a>**Private unit:** In this entry and [Subcore 8-A — System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification), a private unit means a single sentient, a household, or a tightly bounded private circle. All members must have chosen to be in it, with acts and effects staying among them; ordinary community activity open to others is tested by the nine domains below.
     - **The nine domains:** each table below states one domain's core question, when an act or ongoing activity is above the line (duties attach), what stays below it (Constitutional Constraints still bind), and where the duties live:
 
 <a id="domain-specific-materiality-survival"></a>
@@ -593,14 +593,14 @@ Implication can exist without misalignment. Misalignment always implies material
       - any approval or license: a materiality finding classifies duties and grants no permission.
 <a id="domain-specific-materiality-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Check that the answer in each domain rests on what the Operating Party actually does, decides, holds, and affects, written down where others can verify it.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Can sentients see, verify, and rely on what systems represent?*). Check that the answer in each domain rests on what the Operating Party actually does, decides, holds, and affects, written down where others can verify it.
 
     **Primary assessment:** Walk through the nine domains based on real effects — never size, headcount, popularity, or legal label — and record each answer with a reason. For an Operating Party plainly below every line, one short written statement explaining why it is below every line is enough. Apply these six core rules across all nine domains:
     - *Trigger, licensing, and aggregation rules:*
       - **One yes is enough:** crossing any single domain makes the act or Operating Party material. A "no" in one domain never cancels a "yes" in another.
       - **A practice license settles Safety:** a technical forum finding requiring a practice license ([Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](../subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice)) settles materiality under Safety (at least Class L). A practice clearance alone does not, and being Class L never requires a license or clearance.
       - **Count related operations and shared-system strain together:**
-        - Add together Operating Parties run from one center of practical control or operating parts of one service (funding alone, shared premises/vendors, overlapping membership, or shared joint-practice charters do not merge them unless a funder can direct or override the activity).
+        - Add together Operating Parties run from one center of practical control or operating parts of one service. Funding alone, shared premises/vendors, overlapping membership, or shared joint-practice charters do not merge them unless a funder can direct or override the activity.
         - Where many Operating Parties press on an already stressed shared river, market, or network, judge each by the meaningful share it adds rather than in isolation.
     - *Vulnerability, community activity, and numeric guides:*
       - **Lower the line for vulnerable sentients and irreversible harm:** every threshold sits lower when those affected are developing, dependent, or unable to leave. For [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), a believable causal route is enough even if unlikely.
@@ -624,7 +624,7 @@ Implication can exist without misalignment. Misalignment always implies material
       - **Article I-D** (*Existential Risk and Ecological Recovery Capacity*).
   - **Challenge route:** classification findings are challenged on the light, non-blocking route in [Subcore 8-A §9 Light Classification Challenge Procedure](../subcore_08.010_system_classification.md#9-light-classification-challenge-procedure).
   - **Primary failure:**
-    - **Wrong classification or missing showing:** calling an Operating Party below the line despite meeting a "Material when" test, letting a "no" cancel a "yes", claiming Class P without a written showing, or relying on an adopter numeric guide to override real facts;
+    - **Wrong classification or missing showing:** Calling an Operating Party below the line despite meeting a "Material when" test, or letting a "no" cancel a "yes". This also covers claiming Class P without a written showing, or relying on an adopter numeric guide to override real facts;
     - **Unfair or blocking misuse:** treating size, headcount, popularity, careful ecological restoration, or an unnamed challenge as a crossing, or blocking an Operating Party from forming or running because it crossed a line; or
     - **Dropping baseline protections or suppressing reports:** ignoring any Constitutional Constraint while below the line, obstructing a classification challenge, or burying or punishing an insider's crossing report (which triggers the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks)).
   - **Secondary failure:**

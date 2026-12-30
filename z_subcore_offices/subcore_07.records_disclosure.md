@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Disclosure Office**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Disclosure Office**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Disclosure Office*); [Article XVI](../core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 > **Read with:** [Subcore 4-F Integrity Triggers and Enforcement](../subcore_04.060_integrity_triggers_enforcement.md#subcore-4-f-integrity-triggers-and-enforcement), [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register), and [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
@@ -139,7 +139,7 @@ The Public Disclosure Office is an Independent Office and meets [Chapter Seven �
 
 - **Competency gate:** this competency gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
 - **No paid influence contact:** no decision-maker or senior staff member may be an interested party that files with the office or make influence contact for pay.
-- **Held as a covered body:** though it decides nothing, the office is held to every floor of [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body) is, and its members and staff are bound as a covered body's members and staff.
+- **Held as a covered body:** Though it decides nothing, the office is held to every floor of [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body). Its members and staff are bound as a covered body's members and staff.
 - **Contact with the office:** any approach to the office about a filing, a flag, or a listing, made outside its published channels, is itself recorded in the register.
 
 **Named parties:** lobbyists, paid influence agents, donor coalitions, trade associations, and covered public bodies whose influence contacts the office registers and cross-checks.
@@ -174,7 +174,7 @@ Each [covered body](../z_subcore_definitions/governance_architecture.md#defa-s41
 - each influence-contact record of [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
 - each campaign record of [Article XVI-D](../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*), with its sponsor, funding, method, volume, and number of distinct sentients verified;
 - each gift-register entry of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](../subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); and
-- each later role, employment, contract, or benefit that a member, panelist, officer, or staff member takes with an interested party within the cooling-off period of **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*), and each clearance given for one.
+- each later role, employment, contract, or benefit that a member, panelist, officer, or staff member takes with an interested party. This covers the cooling-off period of **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*) and each clearance given for one.
 
 Each funder, budget authority, or paying body of a covered body files each entry of the funding-change log it keeps under Subcore 4-F §6 (*Gifts, Apparent Conflicts, and Funding Integrity*). The covered body reports any change to its funding that the log leaves out, counted from the day it learns of the change.
 
@@ -239,8 +239,8 @@ The register is indexed so readers can look up any party, body, or matter:
 
 Each entry shows effort, publishes in time for response, and labels flags clearly:
 
-- **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
-- **In time to answer:** an entry is published within the seven-day **register entry period** of [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period.
+- **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered. Each figure is shown over the twelve-month **gift-aggregation period** and since the party's first entry.
+- **In time to answer:** An entry is published within the seven-day **register entry period** of [Electoral Office §7 Selection-Funding Register](subcore_07.services_electoral.md#7-selection-funding-register), counted from filing. For a contact made in the final decision period, it is published within the 24-hour final-period window of §4 (*What It Collects*).
 
   It is published before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
 - **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
@@ -265,7 +265,7 @@ Each entry shows effort, publishes in time for response, and labels flags clearl
 
 The office matches each declaration with the covered bodies' filings, and each filing with the declarations, for every interested party that must declare. Each of these is a **mismatch**:
 
-- a contact, gift, or campaign that a covered body filed and the party did not declare, or that the party declared and no covered body filed, and a funding change that a covered body reported and its funder did not file;
+- a contact, gift, or campaign that a covered body filed and the party did not declare, or that the party declared and no covered body filed. It also flags a funding change that a covered body reported and its funder did not file;
 - a declaration or filing that differs from the other in who, when, what was asked or offered, or how much;
 - a filing or declaration not made within the gift-register entry window, or within the final-period window for a contact made in the final decision period; and
 - a contact made in the seven-day closing window before a decision.
@@ -276,7 +276,7 @@ The office matches each declaration with the covered bodies' filings, and each f
 The office also flags these patterns across covered bodies, matters, and tiers:
 
 - **Concealment:** contacts, gifts, or later roles that appear in only one side's records, more than once;
-- **Coordinated campaigns:** similar approaches to several covered bodies by parties acting together or through intermediaries, or a campaign split up to stay below the "in volume" default of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*) or the thresholds of §7 (*Major Influencers*);
+- **Coordinated campaigns:** similar approaches to several covered bodies by parties acting together or through intermediaries. This also covers a campaign split up to stay below the "in volume" default of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*) or the thresholds of §7 (*Major Influencers*);
 - **Revolving door:** later roles going to former members, panelists, officers, or staff who handled the party's matters; and
 - **Money after a decision:** gifts, funding changes, or selection funding that follow decisions favorable or adverse to the party.
 

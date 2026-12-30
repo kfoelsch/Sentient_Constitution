@@ -323,7 +323,7 @@ Classification-scaled governance burden
     **Primary assessment:** Evaluation must verify that formation, authorization, oversight, assurance, mapping, delegated-subunit, and related institutional duties reflect the operative classification profile for affected scope.
 <a id="classification-scaled-governance-burden-c"></a>
 - **What must hold**
-  - **Primary failure:** Apply a lower institutional burden than the highest applicable class or stewardship level for affected duties, or to treat multiple classes or stewardship levels as if the lowest burden governs when a burden with the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) applies.
+  - **Primary failure:** Apply a lower institutional burden than the highest applicable class or stewardship level for affected duties. It also fails to treat multiple classes or stewardship levels as if the lowest burden governs when a burden with the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) applies.
 
 *The term Constitutional lane and functional separation moved on 2026-11-20 to [Subcore 6-A Seats and Functional Separation](../subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation), part of the Sentient Constitution.*
 
@@ -491,13 +491,13 @@ Class-aligned revenue and access-burden minimum
 *In plain terms: Charges that materially affect access must reflect system class, dependency, and rights-pathway risk without making essential or protected access practically unavailable.*
 
 - **What it is**
-  - **In scope:** Taxes, fees, subscriptions, user charges, commercial-use surcharges, priority fees, or similar revenue measures that materially affect access to a governed system, institution, forum pathway, or implementation interface must align with [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) system class, dependency, and rights-pathway risk.
+  - **In scope:** This covers taxes, fees, subscriptions, user charges, commercial-use surcharges, priority fees, or similar revenue measures that materially affect access to a governed system, institution, forum pathway, or implementation interface. They must align with [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) system class, dependency, and rights-pathway risk.
     - General extraction must not make **Class A** survival access, **Class B** normal-operation-critical access, baseline rights pathways, or ordinary access to infrastructure-like **Class C** coordination practically unavailable.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in class-aligned revenue and access-burden minimum.
 <a id="class-aligned-revenue-and-access-burden-minimum-a"></a>
 - **How to measure and assess**
   - **Primary measure:** reviewers must evaluate classification, essentiality, dependency, fee basis, disclosure, contestability, priority rules, externalized costs, commercial-scale use, concentration or gatekeeper rents, and reclassification evidence together:
-    - Commercial API, compute, bandwidth, queue-priority, model-access, or high-volume interface charges should be assessed against whether they place costs on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access.
+    - Assess commercial API, compute, bandwidth, queue-priority, model-access, or high-volume interface charges against who bears the cost. Check whether they fall on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access.
     - Where a **Class C** system becomes de facto necessary for **Class A** or **Class B** dependents, fiscal treatment must be reviewed with classification.
 
     **Primary assessment:** Reviewers must evaluate classification, essentiality, dependency, fee basis, disclosure, contestability, priority rules, externalized costs, commercial-scale use, concentration or gatekeeper rents, and reclassification evidence together. Assess commercial API, compute, bandwidth, queue-priority, model-access, and high-volume interface charges against who bears them. Those costs must fall on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access. Where a **Class C** system becomes de facto necessary for **Class A** or **Class B** dependents, fiscal treatment must be reviewed with classification.
@@ -519,7 +519,7 @@ Collective-health and emergency support-bundle minimum
 *In plain terms: Collective-health and emergency restrictions must be paired with the material support needed to make the limits necessary and proportionate.*
 
 - **What it is**
-  - **In scope:** Public-health, contagion, environmental-exposure, population-level harm, addiction-response, and comparable collective-care restrictions must pair any material liberty, movement, association, access, disclosure, or participation limit with the support needed to make the restriction necessary and proportionate:
+  - **In scope:** Public-health, contagion, environmental-exposure, population-level harm, addiction-response, and comparable collective-care restrictions may impose material liberty, movement, association, access, disclosure, or participation limits. Any such limit must be paired with the support needed to make the restriction necessary and proportionate:
     - That support includes housing, subsistence, care access, accessibility, ventilation or filtration, treatment, or stabilization support where material.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in collective-health and emergency support-bundle minimum.
 <a id="collective-health-and-emergency-support-bundle-minimum-a"></a>
@@ -530,7 +530,7 @@ Collective-health and emergency support-bundle minimum
     **Primary assessment:** Reviewers must evaluate the restriction, support bundle, stigma risk, care-first alternative, externality evidence, emergency duration, secrecy predicate, and sunset rule together. Owner-file public-health programs, addiction-informed routing, and local institutional controls remain with **CI-4.235** (*Collective public health, epidemic response, and addiction-informed care*) and other applicable **CI** sections.
 <a id="collective-health-and-emergency-support-bundle-minimum-c"></a>
 - **What must hold**
-  - **Primary failure:** A collective-health restriction fails if it uses emergency or public-health framing to impose unsupported quarantine, stigma-driven enforcement, indefinite opaque continuity, or coercive treatment where a less restrictive care or stabilization pathway can satisfy the stated protective need.
+  - **Primary failure:** A collective-health restriction fails if it uses emergency or public-health framing to impose unsupported quarantine, stigma-driven enforcement, indefinite opaque continuity, or coercive treatment. It fails whenever a less restrictive care or stabilization pathway can satisfy the stated protective need.
 
 <a id="disclosure-audit-and-challenge-sufficiency"></a>
 Disclosure, audit, and challenge sufficiency
@@ -623,7 +623,7 @@ Rights-collision and alternative-selection record
 *In plain terms: A Constitutional Collision Record must identify the conflict, affected populations, alternatives, trade-offs, least-restrictive effective selection, review triggers, and any required forum-review path.*
 
 - **What it is**
-  - **In scope:** When restrictions are justified by conflict among rights or duties, the Constitutional Collision Record must apply [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) and identify the conflict, affected populations, alternatives, trade-offs, least-restrictive effective selection, review triggers, and any required forum-review path.
+  - **In scope:** When restrictions are justified by conflict among rights or duties, the Constitutional Collision Record must apply [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test). It must identify the conflict, affected populations, alternatives, trade-offs, least-restrictive effective selection, review triggers, and any required forum-review path.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in rights-collision and alternative-selection record.
 <a id="rights-collision-and-alternative-selection-record-a"></a>
 - **How to measure and assess**
@@ -663,7 +663,7 @@ Survival-critical access and voluntary-market interface
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in the survival-critical access and voluntary-market interface.
 <a id="survival-critical-access-and-voluntary-market-interface-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified.
+  - **Primary measure:** Reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, and fraud controls. They must also check whether the floor works across regions and local costs of living, and how the system is classified.
     - Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-19.305 — Critical system stewardship**.
 
     **Primary assessment:** Reviewers must examine the whole access design in one review. That includes who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified. Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-19.305 — Critical system stewardship**.
@@ -836,7 +836,7 @@ Deposition or preserved-testimony session
   - **Primary measure:**
     - authorization or voluntary consent, notice to affected parties where material, scope of questioning, accessibility and interpretation support, protective conditions, and conflict or sponsorship disclosures;
     - objection logging, recording or transcript integrity, exhibit handling, correction rights, retention, access class, and the later use permitted for the Forum Case Record; and
-    - if a deposition is used in a forum, emergency review, sanction, governance decision, or cross-implementation audit, reviewers must verify whether the opposing or affected side had a fair chance to test material testimony or whether any limit on testing was justified and reviewable.
+    - this applies if a deposition is used in a forum, emergency review, sanction, governance decision, or cross-implementation audit. Reviewers must verify whether the opposing or affected side had a fair chance to test material testimony, or whether any limit on testing was justified and reviewable.
 
     **Primary assessment:** Evaluation must verify authorization or voluntary consent, notice to affected parties where material, scope of questioning, accessibility and interpretation support, protective conditions, and conflict or sponsorship disclosures. It must also verify objection logging, recording or transcript integrity, exhibit handling, correction rights, retention, access class, and the later use permitted for the Forum Case Record. If a deposition is used in a forum, emergency review, sanction, governance decision, or cross-implementation audit, reviewers must verify whether the opposing or affected side had a fair chance to test material testimony. Any limit on testing must be verified as justified and reviewable.
 <a id="deposition-or-preserved-testimony-session-c"></a>
@@ -1071,7 +1071,7 @@ Emergency governance limits and anti-normalization control
 *In plain terms: pre-deliberation emergency interventions must be minimal, proportionate, time-bounded, subject to mandatory forum review that starts inside the prompt-review window, and rolled back or restored where feasible.*
 
 - **What it is**
-  - **In scope:** Pre-deliberation emergency interventions must be minimal, proportionate, time-bounded, subject to mandatory forum review begun inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), and rolled back or restored where feasible.
+  - **In scope:** Pre-deliberation emergency interventions must be minimal, proportionate, time-bounded, and rolled back or restored where feasible. They are subject to mandatory forum review begun inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in emergency governance limits and anti-normalization control.
 <a id="emergency-governance-limits-and-anti-normalization-control-a"></a>
 - **How to measure and assess**
@@ -1299,7 +1299,7 @@ How System Alignment Certification treats resulting defects lives under **[Subco
     **Primary assessment:** Evaluation must verify that corrected records match observed and reasonably foreseeable effects, and that anti-evasion structure was not used to understate class, type, or status. It must also verify that precautionary findings and pending certification conditions are stated where uncertainty remains, and that any lowering path shows evidence, review, and contestability rather than quiet dial-down.
 <a id="cjs-315-material-classification-record-honesty-c"></a>
 - **What must hold**
-  - **Primary failure:** Leave known misclassification or evasion uncorrected, to game boundaries or labels to dodge stronger duties, to fill uncertainty with an optimistic understatement, or to lower protective findings by assertion or internal self-clear without the required evidence and review.
+  - **Primary failure:** Leave known misclassification or evasion uncorrected, or game boundaries or labels to dodge stronger duties. It also fails to fill uncertainty with an optimistic understatement, or to lower protective findings by assertion or internal self-clear without the required evidence and review.
 
 <a id="realignment-resistance-and-dissolution-review-trigger-minimum"></a>
 Realignment resistance and dissolution-review trigger minimum

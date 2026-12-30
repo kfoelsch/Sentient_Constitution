@@ -167,12 +167,12 @@ Every Independent Office or Forum meets the standard requirements in full. This 
 
 *In plain terms: this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve one office or forum term of ten years that cannot be renewed.*
 
-An Independent Office's or Forum's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the office or forum can pick who sits on it.
+An Independent Office's or Forum's decision-makers are chosen by lot from the sentients who pass its [competency gate](z_subcore_definitions/governance_architecture.md#defa-s310-competency-gate), not by election and not by the choice of any official, so that no one who wants to steer the office or forum can pick who sits on it.
 
 [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds the one set of rules for this. Neither this chapter nor any subcore of it adds to them or changes them, except in the two subsections below and where a subcore names the fields its competency gate covers:
 
 - **Who may be drawn:** open entry, the competency gate, the oath, and the conflict screen, under [Subcore 19-D §8.1 Entering the Pool](subcore_19.040_sortition_integrity.md#81-entering-the-pool);
-- **How they are drawn:** the four-round blind draw that fills every public seat filled by lot, under [Subcore 19-D §11 Public Draws](subcore_19.040_sortition_integrity.md#11-public-draws);
+- **How they are drawn:** the blind draw that fills every public seat filled by lot, under [Subcore 19-D §11 Public Draws](subcore_19.040_sortition_integrity.md#11-public-draws);
 - **When too few come forward:** the wider search and the narrow case for another method, under [Subcore 19-D §8.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#83-when-candidates-are-scarce); and
 - **How they serve:**
   - **Seated by the draw:** the result of the draw seats them, and no one's approval is needed, under [Subcore 19-D §8.4 Once Drawn](subcore_19.040_sortition_integrity.md#84-once-drawn);

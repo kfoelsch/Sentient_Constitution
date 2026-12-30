@@ -133,7 +133,7 @@ This file is the constitutional owner of definitions on **interpretation and com
 - **What must hold**
   - **Primary failure:** Non-compliant when:
     - **a false collision:** a collision is claimed to avoid a requirement that can in fact be honored alongside the other, or rests on barriers the operator built for its own benefit, as with infeasibility under [Feasibility](harm_and_proportionality.md#defa-i3-feasibility);
-    - **skipping the process:** a material collision is resolved outside the [Chapter Two §12 Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), or without the [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) that process requires, or with a label or record that is only for show because it does not change how the collision is actually decided; or
+    - **skipping the process:** A material collision is resolved outside the [Chapter Two §12 Constitutional Collision Resolution Process](../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), or without the [Constitutional Collision Record](interpretation_and_compliance.md#defi-i3-constitutional-collision-record) that process requires. This also covers using a label or record only for show, where it does not change how the collision is actually decided; or
     - **going too far:** a collision is used to remove a requirement entirely, to weaken a Tetrad leg below what material stake requires, or to let one value override the rest.
 
 ---
@@ -207,7 +207,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
 <a id="constitutional-collision-record-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
-    - **missing or incomplete:** a material Constitutional Collision is resolved without a Collision Record, or the Collision Record omits a required element, such as doing nothing among the alternatives or the review triggers, or states a conclusion without the basis for choosing it;
+    - **missing or incomplete:** A material Constitutional Collision is resolved without a Collision Record, or the Collision Record omits a required element (such as doing nothing among the alternatives or the review triggers). It also fails if it states a conclusion without the basis for choosing it;
     - **cut off from the decision:** the Collision Record is not linked to the Act Record of the resolving act, cannot be reconstructed from the official record path, or does not reflect how the collision was actually decided; or
     - **hidden:** confidentiality is used to withhold the Collision Record from independent reviewers.
 

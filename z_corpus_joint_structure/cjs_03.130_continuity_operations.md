@@ -112,7 +112,7 @@ Care, respite, and support-dependency adequacy
 *In plain terms: Where care or support is a material dependency, the map must treat it as operational capacity and identify coverage, relief, and accessibility constraints.*
 
 - **What it is**
-  - **In scope:** Where a service pathway, institution, or supervised system materially depends on unpaid care, paid care, respite, elder or disability support, substrate maintenance, or comparable dependency labor, the dependency map must treat that support as operational capacity rather than private background:
+  - **In scope:** This applies where a service pathway, institution, or supervised system materially depends on unpaid care, paid care, respite, elder or disability support, substrate maintenance, or comparable dependency labor. The dependency map must treat that support as operational capacity rather than private background:
     - It must identify substitution pathways, respite availability, crisis coverage, and accessibility constraints.
     - It must identify whether carers or dependents can access relief without abandonment, retaliation, or unreasonable eligibility burden.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in care, respite, and support-dependency adequacy.
@@ -169,7 +169,7 @@ Domain and sector classification mapping
 *In plain terms: Authorities must map major domains they govern or materially rely on against applicable system classes and stewardship levels, including reclassification triggers.*
 
 - **What it is**
-  - **In scope:** Where an implementation authority regulates, supervises, charters, funds, or materially relies on major domains or sectors, it must map those domains against applicable [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) classes and **CS-19.305 — Critical system stewardship** stewardship levels using the canonical domain taxonomy where one applies:
+  - **In scope:** This applies where an implementation authority regulates, supervises, charters, funds, or materially relies on major domains or sectors. It must map those domains against applicable [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) classes and **CS-19.305 — Critical system stewardship** stewardship levels using the canonical domain taxonomy where one applies:
     - The map must identify domains present in governed scope, split classifications or stewardship levels, survival-relevant, operationally critical, or coordination-critical domains, and reclassification triggers when dependency criticality, cascade risk, or historical treatment changes.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in domain and sector classification mapping.
 <a id="domain-and-sector-classification-mapping-a"></a>
@@ -372,12 +372,12 @@ Closed-format justification and open-format Adoption Transition controls
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in closed-format justification and open-format Adoption Transition.
 <a id="closed-format-justification-and-open-format-adoption-transition-controls-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the recorded justification for each material closed format, interface, or protocol, the open alternatives considered, the open export offered and its disclosed losses, format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period
+  - **Primary measure:** the recorded justification for each material closed format, interface, or protocol, the open alternatives considered, and the open export offered and its disclosed losses. It also covers format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period
 
     **Primary assessment:** Evaluation must verify the recorded justification for each material closed format, interface, or protocol, along with the open alternatives considered and the open export offered with its disclosed losses. It must also verify format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period.
 <a id="closed-format-justification-and-open-format-adoption-transition-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** A closed format, interface, or protocol kept without a current justification, justified only by convenience, operator cost savings, or incumbency, left without an open export where one can carry the data, or maintained past the applicable Adoption Transition period without a documented, reviewed extension.
+  - **Primary failure:** A closed format, interface, or protocol kept without a current justification, or justified only by convenience, operator cost savings, or incumbency. It also fails if left without an open export where one can carry the data, or maintained past the applicable Adoption Transition period without a documented, reviewed extension.
 
 <a id="collection-time-exportability-and-continuity-critical-data-integrity"></a>
 Collection-time exportability and continuity-critical data integrity
@@ -385,7 +385,7 @@ Collection-time exportability and continuity-critical data integrity
 *In plain terms: Continuity-critical data must be exportable under disclosed paths unless protected boundaries or lawful non-disclosure require a limit; disclose limits and lawful substitutes before commitment.*
 
 - **What it is**
-  - **In scope:** Systems must not collect or retain continuity-critical sentient data in forms that cannot be exported, migrated, or transferred under disclosed continuity and export paths, except where **Necessity** requires confidentiality, security, **Type N** or comparable protected-boundary constraints, or lawful non-disclosure.
+  - **In scope:** Systems must not collect or retain continuity-critical sentient data in forms that cannot be exported, migrated, or transferred under disclosed continuity and export paths. Exceptions apply only where **Necessity** requires confidentiality, security, **Type N** or comparable protected-boundary constraints, or lawful non-disclosure.
     - Where export is limited, the limitation, scope, and any lawful substitute export path must be disclosed before commitment.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in collection-time exportability and continuity-critical data integrity.
 <a id="collection-time-exportability-and-continuity-critical-data-integrity-a"></a>
@@ -610,7 +610,7 @@ Open data-format and protocol presumption
 *In plain terms: **Class A**, **Class B**, and **Class C** systems must use open data formats, schemas, APIs, and interchange protocols for material portability, audit, repair, continuity, and migration functions, unless no open alternative meets a material requirement. [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*) defines what counts as open.*
 
 - **What it is**
-  - **In scope:** **Class A**, **Class B**, and **Class C** systems must use open, documented, stable, and standards-compatible data formats, schemas, APIs, and interchange protocols for material portability, audit, repair, continuity, and migration functions unless a closed format or interface is justified under [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*):
+  - **In scope:** **Class A**, **Class B**, and **Class C** systems must use open, documented, stable, and standards-compatible data formats, schemas, APIs, and interchange protocols for material portability, audit, repair, continuity, and migration functions. Closed formats or interfaces require justification under [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*):
     - "Open" has the meaning in that sub-article: a publicly available complete specification, implementable without permission, fees, or royalties, and not changeable unilaterally by a single party unless freely forkable.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in open data-format and protocol presumption.
 <a id="open-data-format-and-protocol-presumption-a"></a>
@@ -801,7 +801,7 @@ Handoff continuity and authority-transfer lifecycle integrity
     **Primary assessment:** Reviewers must verify authority custody, review authority, evidence custody, interim scope, sunset and reauthorization records, unresolved-risk explanations, rollback or recovery options, and whether the handoff prevents governance vacuum, unmanaged authority transfer, or anti-constitutional lock-in.
 <a id="handoff-continuity-and-authority-transfer-lifecycle-integrity-c"></a>
 - **What must hold**
-  - **Primary failure:** A handoff lifecycle fails if interim authority becomes indefinite without recorded reauthorization, if evidence or challenge pathways are lost during transfer, if unresolved risks are concealed, or if redesign creates a governance gap that makes rights, services, records, or remedies unusable in practice.
+  - **Primary failure:** A handoff lifecycle fails if interim authority becomes indefinite without recorded reauthorization, if evidence or challenge pathways are lost during transfer, or if unresolved risks are concealed. It also fails if redesign creates a governance gap that makes rights, services, records, or remedies unusable in practice.
 
 <a id="justification-and-bounded-retention-minimum"></a>
 Justification and bounded-retention minimum

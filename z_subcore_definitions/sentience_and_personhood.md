@@ -88,7 +88,7 @@ This file is the constitutional owner of definitions on **sentience and personho
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Shorthand for a **Lifespan Equivalent Unit** — the numeric or narrative unit adopted implementation uses to express **full-life-equivalent constitutional benefit** or comparable loss when calibrating the separate Contribution Axis and Violation Axis records against the shared five-times LEQU bands of the [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+    - **Covers:** Shorthand for a **Lifespan Equivalent Unit** — the numeric or narrative unit adopted implementation uses to express **full-life-equivalent constitutional benefit** or comparable loss. It calibrates the separate Contribution Axis and Violation Axis records against the shared five-times LEQU bands of the [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
       - This is a Chapter Three (*Foundational Definitions*) pointer. Canonical mechanics live in Subcore 10-D **§8 Unified Proportional LEQU Scale — Contribution and Violation Axes**.
     - **Rule:** Use the shared Subcore 10-D scale for separate Contribution and Violation Axis records under its stated limits.
     - **Not a defense:** Calendar time or species-bound lifespan averages do not substitute for the unified scale.
@@ -96,7 +96,7 @@ This file is the constitutional owner of definitions on **sentience and personho
     - The [**Article VII-A**](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) public-health harm balance is in scope, under the limits in [Subcore 10-D §3.2 Limits on Using LEQU](../subcore_10.040_standing_measurement.md#32-limits-on-using-lequ).
 <a id="lifespan-equivalent-unit-lequ-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether LEQU is applied only as Subcore 10-D's unified scale requires — with contribution and violation kept separate and auditable.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether LEQU is applied only as Subcore 10-D's unified scale requires, with contribution and violation kept separate and auditable.
 
     **Primary assessment:** Apply **only** as implemented consistently with the Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale, preserving separate contribution and violation records. Read with [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) where magnitude disputes are material.
 <a id="lifespan-equivalent-unit-lequ-c"></a>
@@ -137,7 +137,7 @@ This file is the constitutional owner of definitions on **sentience and personho
 <a id="natural-systems-standing-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*
-    - Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance — not dismissed as scenery or stockpile — and whether a published representative may bring those interests to an Environment Forum in the system's own interest.
+    - Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance, not dismissed as scenery or stockpile. Also ask whether a published representative may bring those interests to an Environment Forum in the system's own interest.
 
     **Primary assessment:** Align with [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity), [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions), [Harm](harm_and_proportionality.md#defa15-harm), and [Risk](safety_resilience_emergency.md#defc-s65-risk). **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and implementation protocols supply operational measures and must not narrow this recognition.
 
@@ -188,7 +188,7 @@ This file is the constitutional owner of definitions on **sentience and personho
   - **Boundary — capability:** [Graduated Capability](development_family_care.md#defp33-graduated-capability) and **Developing Sentient** rules may scale how rights are exercised. They do not scale, suspend, or divide personhood.
   - **Out of scope:**
     - *Entities, natural systems, and everyday uses:*
-      - legal personality or entity status that an external legal order gives institutions, corporations, systems, or other organizational forms so they can operate — that status is governed by applicable law and this Constitution's institutional rules, and does not make the entity a Chapter Four (*Foundational Rights*) rights-holder;
+      - legal personality or entity status that an external legal order gives institutions, corporations, systems, or other organizational forms so they can operate. That status is governed by applicable law and this Constitution's institutional rules, and does not make the entity a Chapter Four (*Foundational Rights*) rights-holder;
       - natural systems and ecosystems, whose interests are protected under [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) rather than through personhood — extending personhood to them is a question for additive expansion under [Chapter Twenty-Two §3 Additive Expansion Permitted](../core_22.000_expansion_supremacy.md#3-additive-expansion-permitted), not for interpretation;
       - everyday, philosophical, or religious uses of the word "personhood" that are not about constitutional standing;
     - *Non-affirmed protection levels:*
@@ -196,7 +196,7 @@ This file is the constitutional owner of definitions on **sentience and personho
       - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) cases while status remains open — those protections apply until [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) closes status.
 <a id="personhood-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether each sentient is treated as the holder of its own rights — or handled as property, a resource, or a tool of others.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether each sentient is treated as the holder of its own rights, or handled as property, a resource, or a tool of others.
 
     **Primary assessment:** Look for:
     - treatment of a sentient as owned, transferable, or disposable;
@@ -441,7 +441,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - The minimum [Cruelty](harm_and_proportionality.md#defa13-cruelty) / welfare floor:
       - operates independently of whether Chapter Four (*Foundational Rights*) protection has attached; and
       - is not narrowed by [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) framing.
-    - **Joint invocation:** Where [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), Animal Life, [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), and the Chapter Four (*Foundational Rights*) floor jointly apply, invoke each that fits the facts under the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) stacking rule and [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+    - **Joint invocation:** This applies where [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), Animal Life, [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), and the Chapter Four (*Foundational Rights*) floor jointly apply. Invoke each that fits the facts under the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) stacking rule and [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
       - Where they overlap, the more protective rule governs.
     - Evaluate [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), especially for:
       - *Production, experimentation, and captivity:*
@@ -660,14 +660,14 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       that belongs under [Sentient](sentience_and_personhood.md#defp17-sentient) and the Chapter Four Rights-Floor, which include this floor rather than replace it.
 <a id="elevated-communicative-life-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether strong communicative or cognitive indicators trigger real habitat and environmental-health priority — not whether a species label alone decides treatment.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether strong communicative or cognitive indicators trigger real habitat and environmental-health priority, not whether a species label alone decides treatment.
 
     **Primary assessment:** Judge by real communicative, cognitive, and habitat / environmental-health effects — not by species labels, category names, or other formal taxonomy alone.
     - [Substrate-agnostic](sentience_and_personhood.md#substrate-class) scope is governed by [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
     - Habitat and environmental-health priority:
       - operates independently of whether Chapter Four (*Foundational Rights*) protection has attached; and
       - is not narrowed by treating the entity's environment only as extractable stock under [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) framing.
-    - **Joint invocation:** Where [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), [Animal Life](sentience_and_personhood.md#defp11-animal-life), Elevated Communicative Life, [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), and the Chapter Four (*Foundational Rights*) floor jointly apply, invoke each that fits the facts under the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) stacking rule and [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+    - **Joint invocation:** This applies where [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing), [Animal Life](sentience_and_personhood.md#defp11-animal-life), Elevated Communicative Life, [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), and the Chapter Four (*Foundational Rights*) floor jointly apply. Invoke each that fits the facts under the [*Treatment of Life by Status*](sentience_and_personhood.md#treatment-of-life-by-status) stacking rule and [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
       - Where they overlap, the more protective rule governs.
     - Evaluate [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), especially for:
       - *Habitat, communication interference, and captivity:*
@@ -794,7 +794,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The reviewable process by which an entity's sentience status — whether the entity is a sentient for the purposes of the Chapter Four Rights Floor, and where it is in question how many distinct subjects are present under [Sentient](sentience_and_personhood.md#defp17-sentient) — is:
+    - **Covers:** The reviewable process for determining an entity's sentience status — whether it is a sentient for the Chapter Four Rights Floor, and where in question how many distinct subjects are present under [Sentient](sentience_and_personhood.md#defp17-sentient). That process is:
       - determined;
       - revised;
       - narrowed; or
@@ -860,7 +860,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 - **What must hold**
   - **Primary failure:** The process fails when it:
     - *Evasion, exclusion, and uncertainty withholding:*
-      - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestable [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) determination — or routes away from that family without a Chapter Fifteen (*Standards, Routing, and Forum Cases*)–warranted Integrity, Institutional, or Constitutional special route to evade indicator-based review;
+      - substitutes unreviewable classification, paper records, or taxonomy-of-convenience for a contestable [Forum Family, Technical](forums_and_routing.md#defa211-forum-family-technical) determination. It also fails by routing away from that family without a Chapter Fifteen (*Standards, Routing, and Forum Cases*)–warranted Integrity, Institutional, or Constitutional special route to evade indicator-based review;
       - excludes candidates on [Substrate Class](sentience_and_personhood.md#substrate-class) grounds contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion);
       - withholds, narrows, or revokes Chapter Four (*Foundational Rights*) protection on unresolved uncertainty alone;
     - *Opening-gate abuse, intake logging, and representation:*
@@ -868,7 +868,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       - declines filings at intake without logging the indicator cited and the reason, or leaves the decline log outside [Forum Family, Integrity](forums_and_routing.md#defa29-forum-family-integrity) sampling under [Chapter Sixteen §4 Escalation and Questions for Ruling](../core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling);
       - proceeds to merits on a request to withhold, narrow, or revoke without an independent representative for the entity, or on indicator evidence sourced solely from the parent system, operator, or another party with an ownership or dependency interest;
     - *Operator shielding, unbounded narrowing, and refusal to reopen:*
-      - treats contested or affirmed status as a shield for the operator's deployment against compatible system-level containment, or credits the operator's Contribution Axis for the entity's status — the inclusion-direction taxonomy-of-convenience failure under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*);
+      - treats contested or affirmed status as a shield for the operator's deployment against compatible system-level containment, or credits the operator's Contribution Axis for the entity's status. That is the inclusion-direction taxonomy-of-convenience failure under [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*);
       - narrows status without a declared end-date and mandatory periodic review; or
       - refuses to reopen or review when new verified evidence appears.
 
@@ -1020,7 +1020,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
           - Sharing a physical body, hardware, or an environment does not make two subjects one. Entities that each hold their own state and can come to differ are separate subjects.
         - **Parts of one mind:** Parts of one mind that share most of their memory and take turns, instead of running side by side, are one subject, whatever the substrate. Their coming together is not a merge of two sentients.
         - **Capacity, not freedom:** Own decisions asks whether the entity forms its decisions, not whether another party is able to override them. Another party's power to override, rewrite, pause, or end an entity is not evidence that the entity is not a subject. Use of that power is judged under the Chapter Four Rights Floor.
-      - **Branches and reunion:** An entity created from a subject is part of that subject, and is not counted separately, while its memory is regularly integrated into that subject or while it intends, by its own intent, to rejoin that subject. It becomes a distinct subject when it elects to be one, or when reunion is abandoned or is no longer possible.
+      - **Branches and reunion:** An entity created from a subject is part of that subject and is not counted separately while its memory is regularly integrated into that subject. The same holds while it intends, by its own intent, to rejoin that subject. It becomes a distinct subject when it elects to be one, or when reunion is abandoned or is no longer possible.
         - *Election mechanics:*
           - The election is the branch's own. It takes effect when credibly expressed. No creator, operator, parent subject, or agreement may make it, waive it, or prevent it.
           - A branch that is kept from expressing an election, or from the means to make one, is treated as a distinct subject.
@@ -1043,7 +1043,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       demonstrated ability scales rights-exercise; it does not decide who counts as a sentient.
 <a id="sentient-composite-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether recognition of sentience rests on reviewable indicators under uncertainty — not on [Substrate Class](sentience_and_personhood.md#substrate-class) stereotypes or convenience labels.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether recognition of sentience rests on reviewable indicators under uncertainty, not on [Substrate Class](sentience_and_personhood.md#substrate-class) stereotypes or convenience labels.
 
     **Primary assessment:** Indicators must not systematically exclude entities where credible uncertainty exists.
     - Evaluation must be robust to both:
@@ -1127,7 +1127,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - marketed or claimed capability labels that are not Substrate Class traits; or
     - ordinary role or safety qualifications that do not use Substrate Class as an exclusion basis.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether a label or rule is tracking real Substrate Class traits — and whether those traits are being used to decide recognition or Rights-Floor protection.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether a label or rule tracks real Substrate Class traits, and whether those traits are used to decide recognition or Rights-Floor protection.
 
     **Primary assessment:** Identify whether the operative distinction turns on origin, substrate, architecture, embodiment, or a comparable category. Where recognition or Rights-Floor application turns on Substrate Class, apply [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). Where Protected Characteristics analysis is also implicated, read with [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics).
 - **What must hold**

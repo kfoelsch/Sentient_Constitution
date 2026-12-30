@@ -259,8 +259,12 @@
       "owner": "Subcore 19-D §8.5"
     },
     {
+      "name": "pool term",
+      "owner": "Subcore 19-D §10.2.5"
+    },
+    {
       "name": "no-reward period",
-      "owner": "Subcore 19-D §10.6"
+      "owner": "Subcore 19-D §10.7"
     },
     {
       "name": "leadership term",

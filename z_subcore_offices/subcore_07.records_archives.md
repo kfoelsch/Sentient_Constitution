@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Archives Office**, which follows Public Registry and Licensing Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Archives Office**, which follows Public Registry and Licensing Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Archives Office*); [Article XVIII-A](../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*).
 > **Read with:** [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9), [Public Information Office](subcore_07.records_information.md#public-information-office), and [Public Data Protection Office](subcore_07.records_data_protection.md#public-data-protection-office).
@@ -145,7 +145,7 @@ The office preserves public institutional output through automated ingestion:
 
 - **Standing archival feeds:** every assembly, executive body, forum family, and Independent Office pushes its published **Type O** acts, enacted texts, votes, minutes, rulings, audits, and official releases to the archive automatically upon publication.
 - **Tamper-evident proofs:** each ingested item receives a cryptographic digest anchored in an open append-only log, verified continuously against bit-rot and unauthorized modification.
-- **Missing-record alerts:** if a required feed stops or an originating body fails to deposit required archival items, the office publishes a missing-record notice and refers persistent non-delivery to an Integrity Forum as potential obstruction under [Subcore 7-A §7.2.2 Refusal and Delay](../subcore_07.010_independent_body_requirements.md#722-refusal-and-delay).
+- **Missing-record alerts:** If a required feed stops or an originating body fails to deposit required archival items, the office publishes a missing-record notice. It refers persistent non-delivery to an Integrity Forum as potential obstruction under [Subcore 7-A §7.2.2 Refusal and Delay](../subcore_07.010_independent_body_requirements.md#722-refusal-and-delay).
 
 <a id="5-open-public-access-and-durable-formats"></a>
 ### 5. Open Public Access and Durable Formats
@@ -222,7 +222,7 @@ These institutions rely on or feed the permanent historical record:
 
 - **Public Stewardship Office:** [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) uses the multi-decade archive to evaluate long-term outcomes and keep institutional memory alive for future generations.
 - **All public bodies and forums:** every Independent Office, assembly, executive body, and forum family deposits its official public acts automatically, and [Subcore 16-D Forum Record Retention and Custody](../subcore_16.040_forum_record_retention_custody.md#subcore-16-d-forum-record-retention-and-custody) governs the handoff of permanent Forum Case Records.
-- **Electoral Office:** the archive holds the sealed results of every pool draw and every public draw that fills a seat, and opens them together in public, under [Subcore 19-D §11.3 Keeping the Two Groups Apart](../subcore_19.040_sortition_integrity.md#113-keeping-the-two-groups-apart).
+- **Electoral Office:** the archive holds the sealed results of every membership draw, every pool draw, and every public draw that fills a seat, and opens them together in public, under [Subcore 19-D §11.3 Keeping the Two Groups Apart](../subcore_19.040_sortition_integrity.md#113-keeping-the-two-groups-apart).
 
 <a id="73-steward-of-the-standing-network"></a>
 #### 7.3 Steward of the Standing Network

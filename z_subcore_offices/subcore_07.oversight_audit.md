@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Audit Office**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Audit Office**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Audit Office*); [Article XVIII](../core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 > **Read with:** [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), and [Public Information Office](subcore_07.records_information.md#public-information-office).
@@ -41,7 +41,7 @@ Public Audit Office is the constitutional owner of **verified figures** and of t
 **Subcore scope:** The office:
 
 - **Checking:**
-  - verifies the figures listed in §4 (*What It Verifies*), receives audit information automatically, and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort, and audits integrity control maps and integrity trigger logs;
+  - verifies the figures listed in §4 (*What It Verifies*) and receives audit information automatically. It audits the disclosures of members, panelists, and other role holders where it is auditor of last resort, as well as integrity control maps and integrity trigger logs;
   - audits as auditor of last resort (§5 *Audit of Last Resort*);
   - deals with figures it cannot verify (§6 *Figures It Cannot Verify*);
 - **Reporting:**
@@ -195,7 +195,7 @@ The office verifies protected funding floors, missed-window logs, and fiscal fig
 The office verifies assembly pay benchmarks and places the Public Compensation Office's own roles:
 
 - **Assembly pay figures:** the area wage and real median income figures that the Public Information Office publishes to set assembly members' pay under [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay);
-- **The pay office's own pay:** the office places the roles of the Public Compensation Office in the pay categories of [Public Compensation Office §4 Public Pay Schedule](subcore_07.finance_compensation.md#4-public-pay-schedule), by the same published rule that places every other role, and verifies their pay, so that the Public Compensation Office never sets its own pay. It places no other role;
+- **The pay office's own pay:** The office places the roles of the Public Compensation Office in the pay categories of [Public Compensation Office §4 Public Pay Schedule](subcore_07.finance_compensation.md#4-public-pay-schedule), by the same published rule that places every other role. It verifies their pay so that the Public Compensation Office never sets its own pay, and places no other role;
 
 <a id="414-certification-and-disclosures"></a>
 ##### 4.1.4 Certification and Disclosures
@@ -306,7 +306,7 @@ The office publishes and refers as follows:
 
 - **Published:** each verified figure, each correction, and each flag is published with its method and how sure the office is.
 - **Before naming:** before it publishes a finding that an institution misstated a figure, it gives the institution the draft and a chance to answer within a published time, and publishes the answer with the finding.
-- **Referral:** where it finds a figure was misstated to start, prolong, or avoid a duty, or to gain funds, promotions, or powers, it refers the matter to a forum with jurisdiction, which decides whether a violation or misconduct took place.
+- **Referral:** where it finds a figure was misstated to start, prolong, or avoid a duty, or to gain funds, promotions, or powers, it refers the matter to a forum with jurisdiction. That forum decides whether a violation or misconduct took place.
 
 <a id="8-working-with-the-other-offices"></a>
 ### 8. Working with the Other Offices
@@ -330,7 +330,7 @@ The office works with the other institutions as follows:
   - **The Public Tax Office and governing authorities:** it verifies the certified fiscal figures and payment order of [Public Tax Office](subcore_07.finance_tax.md#public-tax-office), and funding floors, where a consequence turns on them, and publishes what it finds.
   - **The Public Disclosure Office:** it audits that office's reconciliations under [Subcore 4-F §8 Disclosure Audits](../subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits), and its methods and listings under [Public Disclosure Office §10 Records, Audit, and Challenge](subcore_07.records_disclosure.md#10-records-audit-and-challenge).
 - **Forums and certifiers:** it refers misstatements to forums, and verifies figures a forum or certifier asks it to.
-- **The Electoral Office:** it takes another institution's part in a public draw that would fill that institution's own seat, under [Subcore 19-D §10.3 Oath and Conflicts](../subcore_19.040_sortition_integrity.md#103-oath-and-conflicts). It also sends the auditors who certify each drawing facility before and after a draw, together with at least one from the Public Backup Office, under [Subcore 19-D §9.5 The On-Site Team](../subcore_19.040_sortition_integrity.md#95-the-on-site-team).
+- **The Electoral Office:** it takes another institution's part in a public draw that would fill that institution's own seat, under [Subcore 19-D §10.4 Oath and Conflicts](../subcore_19.040_sortition_integrity.md#104-oath-and-conflicts). It also sends the auditors who certify each drawing facility before and after a draw, together with at least one from the Public Backup Office, under [Subcore 19-D §9.6 The On-Site Team](../subcore_19.040_sortition_integrity.md#96-the-on-site-team).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
@@ -357,7 +357,7 @@ For this office:
 
 - **Public trail:** its methods, verification calendar, findings, flags, corrections, and referrals.
 - **Yearly report:** the figures it verified, the flags it raised, the corrections made, the referrals and their outcomes, and the audits of last resort it carried out.
-- **Audit of the auditor:** within each method-review interval, the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its own decision-makers and staff are audited by a panel drawn by lot from every sentient who holds a [competency clearance](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing.
+- **Audit of the auditor:** Within each method-review interval, an independent panel audits the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its decision-makers and staff. That panel is drawn by lot from every sentient who holds a [competency clearance](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing.
 
   The office does not choose its auditors. These sentients are left out of the draw:
   - anyone with a conflict of interest in the office or its findings;

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Monetary Office**, which follows Public Inspection Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Monetary Office**, which follows Public Inspection Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Monetary Office*); [Chapter Two §9.1 Productive Capacity](../core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1).
 > **Read with:** [Public Tax Office](subcore_07.finance_tax.md#public-tax-office), [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office), and [Public Information Office](subcore_07.records_information.md#public-information-office).
@@ -220,7 +220,7 @@ The office may provide emergency liquidity only under strict published condition
 
 - **Solvent and collateralized:** lending goes only to an institution independently assessed as solvent by the [Public Financial Supervision Office](subcore_07.finance_financial_supervision.md#public-financial-supervision-office), against verifiable collateral valued with published haircuts and at a penalty rate above normal market terms.
 - **No equity bailouts:** liquidity facilities never shield insolvent owners, creditors, or executives from loss. Resolution of an insolvent institution belongs to the prudential supervision and resolution process, not to monetary printing.
-- **Delayed full disclosure:** to avoid triggering a bank panic during an acute crisis, borrower identities may wait for a published emergency-disclosure lag set in adopted implementation text after facility closure, while aggregate facility volume is published weekly and the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) sees every loan in full at once.
+- **Delayed full disclosure:** To avoid triggering a bank panic during an acute crisis, borrower identities may wait for a published emergency-disclosure lag set in adopted implementation text after facility closure. Meanwhile, aggregate facility volume is published weekly and the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) sees every loan in full at once.
 
 <a id="62-prohibition-of-monetary-financing"></a>
 #### 6.2 Prohibition of Monetary Financing
@@ -228,7 +228,7 @@ The office may provide emergency liquidity only under strict published condition
 The office is strictly barred from financing public budgets:
 
 - **No direct lending to government:** the office may not grant overdrafts, direct loans, or primary-market debt purchases to any assembly, executive, or public agency.
-- **No override in a fiscal fight:** a budget deadlock or debt-ceiling violation is answered by the fiscal brake of [Public Tax Office §7 The Debt Ceiling and the Fiscal Brake](subcore_07.finance_tax.md#7-the-debt-ceiling-and-the-fiscal-brake) and the reserves held by [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office), never by ordering this office to create money for the treasury.
+- **No override in a fiscal fight:** A budget deadlock or debt-ceiling violation is answered by the fiscal brake of [Public Tax Office §7 The Debt Ceiling and the Fiscal Brake](subcore_07.finance_tax.md#7-the-debt-ceiling-and-the-fiscal-brake) and the reserves held by [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office). It is never answered by ordering this office to create money for the treasury.
 
 <a id="7-working-with-the-other-offices"></a>
 ### 7. Working with the Other Offices
@@ -291,7 +291,7 @@ For this office:
 
 - **Public trail:** policy calendar, votes, dissents, minutes, transcripts, weekly balance-sheet summaries, collateral schedules, payment-rail access rules, and delayed emergency-liquidity disclosures.
 - **Yearly report:** inflation and stability outcomes against the published target range, forecast accuracy scores in both directions, payment-rail uptime and access denials, emergency facilities opened and closed, and audited financial statements.
-- **Challenge:** any sentient or institution denied access to the public payment rail, subjected to discriminatory collateral or settlement terms, or affected by an unlawful violation of the monetary-financing bar may challenge the act before an Integrity Forum or Technical Forum Domain.
+- **Challenge:** any sentient or institution denied access to the public payment rail or subjected to discriminatory collateral or settlement terms may challenge the act. So may any sentient or institution affected by an unlawful violation of the monetary-financing bar, before an Integrity Forum or Technical Forum Domain.
 
   Policy-rate choices made within the office's published mandate and rules are not overruled on the merits under [Subcore 7-A §7.4.3 Outcome of a Challenge](../subcore_07.010_independent_body_requirements.md#743-outcome-of-a-challenge).
 

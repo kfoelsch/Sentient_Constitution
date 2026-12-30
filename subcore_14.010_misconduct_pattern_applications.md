@@ -264,7 +264,7 @@ Structure of this subsection:
 Provisions and conditions within [§4.1.1 Rights-Floor Waiver Conduct](#411-rights-floor-waiver-conduct) through [§4.1.3 Post-Employment Mobility-Restriction Conduct](#413-post-employment-mobility-restriction-conduct) are **never binding** and have **no operative effect**.
 
 - They do not defeat, narrow, or foreclose Rights-Floor protections, challenge or **standing** rights, audit or verification rights, or **Article XXIX-A** (*Justice Objective and Scope*) pathways.
-- **NDAs** and **confidentiality** terms are **void** and **without operative effect** to the extent they would **suppress** **disclosure** or **cooperation** necessary for **accountability** for **criminal** conduct (including **reporting** to **competent** **criminal** or **oversight** process) or for **anti-constitutional misconduct** within **this file’s** scope.
+- **NDAs** and **confidentiality** terms are **void** and **without operative effect** where they would **suppress** **disclosure** or **cooperation** necessary for **accountability** for **criminal** conduct. This includes **reporting** to **competent** **criminal** or **oversight** process, as well as **anti-constitutional misconduct** within **this file’s** scope.
 - Actors must not treat them as lawful authority for selective compliance, evidence destruction, forum shopping, or reincorporation arbitrage.
 
 <a id="415-criteria-routing"></a>
@@ -574,7 +574,7 @@ The three subsections below apply the same sequence to conduct that pushes a dut
   - **Fairness and capture:**
     - [Procedural Fairness](z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
     - [System Capture](z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture).
-- Implementation context: adopted [CJS-3.110 §6 — integrity assurance and resilience operations](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) anti-corruption and undue-influence auditability controls and adopted **[CS-19.305 — Critical system stewardship](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** and **[CS-4.335](z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*) incentive-governance and funding-stewardship controls where materially relevant.
+- Implementation context: adopted [CJS-3.110 §6 — integrity assurance and resilience operations](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) anti-corruption and undue-influence auditability controls apply here. Adopted **[CS-19.305 — Critical system stewardship](z_corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** and **[CS-4.335](z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*) incentive-governance and funding-stewardship controls also apply where materially relevant.
 
 </details>
 
@@ -960,7 +960,7 @@ Evaluators assess these patterns as follows:
 
 *In plain terms: public draws decide who sits in forums, oversight bodies, and assemblies. Whoever rigs one can pick the judges, the auditors, or the lawmakers, so tampering with a draw is treated as an attack on this Constitution, even when it is caught in time.*
 
-**Tampering with a public draw** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Tampering with a public draw** ([Public Draw](z_subcore_definitions/governance_architecture.md#defa-s311-public-draw)) is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 <a id="531-covered-conduct"></a>
 

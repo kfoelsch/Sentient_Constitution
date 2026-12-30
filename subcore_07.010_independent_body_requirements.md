@@ -104,7 +104,7 @@ Every Independent Office or Forum meets the eight subsections below.
 
 The shared rules are stated once, in this subcore. The §3 (*Independence and Placement*) of each independent office subcore cites [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) and adds only:
 
-- **Competency gate:** the fields its decision-makers must know, under [§4 Appointment by Sortition](#4-appointment-by-sortition);
+- **Competency gate:** the fields its decision-makers must know to pass the [competency gate](z_subcore_definitions/governance_architecture.md#defa-s310-competency-gate), under [§4 Appointment by Sortition](#4-appointment-by-sortition);
 - **Named parties:** those outside the office or forum with the most to gain from its work. The list is not complete, since the rules below cover every party the office or forum deals with, named or not. Each named party counts as one the office or forum decides about, so that:
   - it may not direct, edit, or delay the institution's work, under *No direction* in [§3.3 Independence from Control](#33-independence-from-control);
   - it may not fund the office or forum through fees, charges, or gifts, under *Not paid by those it deals with* in [§5.1 Setting the Floor](#51-setting-the-floor); and

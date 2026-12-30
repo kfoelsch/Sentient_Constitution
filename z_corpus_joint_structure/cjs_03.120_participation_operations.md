@@ -102,7 +102,7 @@ Commons, cooperative, and mutual-aid pathway integrity
 
 - **What it is**
   - **In scope:** Where an implementation scope relies on commons governance, cooperative stewardship, mutual aid, participatory budgeting, community-managed resources, or non-market reciprocity:
-    - records of stewardship rotation, mutual obligation, conflict handling, and resource allocation must be legible enough for funding, continuity, audit, fraud-control, and participation review without forcing the commons, cooperative, or mutual-aid pathway into only state, corporate, or adversarial-forum forms.
+    - records of stewardship rotation, mutual obligation, conflict handling, and resource allocation must be legible enough for funding, continuity, audit, fraud-control, and participation review. This must not force the commons, cooperative, or mutual-aid pathway into only state, corporate, or adversarial-forum forms.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in commons, cooperative, and mutual-aid pathway integrity.
 <a id="commons-cooperative-and-mutual-aid-pathway-integrity-a"></a>
 - **How to measure and assess**
@@ -269,7 +269,7 @@ Stakeholder oversight and binding-governance pathway integrity
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in stakeholder oversight and binding-governance pathway integrity.
 <a id="stakeholder-oversight-and-binding-governance-pathway-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** notice timing and content, affected-class coverage, participation-pathway status, weighting or entitlement rules where used, records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision
+  - **Primary measure:** notice timing and content, affected-class coverage, participation-pathway status, weighting or entitlement rules where used, and records of submissions and reasons. It also covers privacy or security limits on publication, plus any transition, adaptation, downgrade, transfer, or exit implications created by the decision
 
     **Primary assessment:** Evaluation must verify notice timing and content, affected-class coverage, participation-pathway status, and weighting or entitlement rules where used. It must also verify records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision.
 <a id="stakeholder-oversight-and-binding-governance-pathway-integrity-c"></a>
@@ -855,7 +855,7 @@ Product and service health and safety information
 *In plain terms: this rule applies when a system sells, ships, lists, recommends, or answers questions about products and services that can affect health or safety. What it says about safety, health, nutrition, ingredients, and allergens must be true, backed up, kept current, and usable by the sentients who need it.*
 
 - **What it is**
-  - **In scope:** Where a system sells, ships, lists, recommends, or answers about products or services affecting health or safety, its safety warnings, health claims, nutrition facts, ingredients, and allergen information (on labels, listings, apps, voice answers, or recommendations) must be accurate and actionable:
+  - **In scope:** This applies where a system sells, ships, lists, recommends, or answers about products or services affecting health or safety. Its safety warnings, health claims, nutrition facts, ingredients, and allergen information (on labels, listings, apps, voice answers, or recommendations) must be accurate and actionable:
     - It must state plainly when anything is unknown, untested, or possibly present from shared production rather than leaving a gap reading as safe.
     - *Substantiation, verification, and accessibility:*
       - Health, nutrition, and "free-from" claims must be backed by evidence.
@@ -888,7 +888,7 @@ Ratings, rankings, and paid promotion
 
 - **What it is**
   - **In scope:** Reviews, ratings, and endorsements the system shows must be real and must not be written, bought, or filtered to look better than the experience behind them. Paid placement and commercial relationships must be disclosed to the sentients relying on the result:
-    - Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option is available (**Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVII-D** (*Incentive-Alignment Constraint*)).
+    - Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option is available. This enforces **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVII-D** (*Incentive-Alignment Constraint*).
     - This is part of the information floor in **Article III-F** (*Safe Products and Health Information*).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in ratings, rankings, and paid promotion.
 <a id="ratings-rankings-and-paid-promotion-a"></a>

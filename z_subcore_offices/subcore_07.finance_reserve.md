@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Reserve Office**. It was added on 2026-12-20.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Reserve Office**. It was added on 2026-12-20.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Reserve Office*); [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding).
 > **Read with:** [Public Tax Office §6 Protected Commitments Paid First](subcore_07.finance_tax.md#6-protected-commitments-paid-first) and [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office).
@@ -170,7 +170,7 @@ Each Independent Office or Forum owns its own reserves, even inside the pool:
 The reserves stay beyond the reach of whoever pays the Independent Offices and Forums:
 
 - **Outside the treasury:** the accounts are held outside the governing authority's own accounts and are never counted as its assets, pledged for its debts, lent to it, or open to its creditors; and
-- **Not the payer's debt:** the pool holds no debt or other asset issued by the governing authority that pays any Independent Office or Forum whose reserve it holds, or by anyone those Independent Offices and Forums fund, check, measure, or decide about.
+- **Not the payer's debt:** the pool holds no debt or other asset issued by the governing authority that pays any Independent Office or Forum whose reserve it holds. It also holds none issued by anyone those Independent Offices and Forums fund, check, measure, or decide about.
 
 <a id="43-how-it-is-invested"></a>
 #### 4.3 How It Is Invested
@@ -214,7 +214,7 @@ The office tracks each contribution on these terms:
 The office watches whether each tier could pay for an emergency today, on these terms:
 
 - **Years covered:** it publishes, and keeps current, how long each emergency response reserve would last at the tier's expected response costs, beside the emergency reserve minimum of [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding);
-- **Early warning:** when a reserve is below its minimum, or is on course to fall below it, the office publishes a warning at once and notifies the tier's assembly, the Public Tax Office, the Public Audit Office, and the Public Risk Office;
+- **Early warning:** when a reserve is below its minimum, or is on course to fall below it, the office publishes a warning at once. It also notifies the tier's assembly, the Public Tax Office, the Public Audit Office, and the Public Risk Office;
 - **Payment tested:** it tests in each [funding cycle](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) that it can pay a draw on the day it is asked, publishes the result, and fixes what fails; and
 - **Money only:** it does not judge a tier's plans, stocks, or staff, so that the office holding the money never gains a lever over how the money is used.
 
@@ -241,10 +241,10 @@ The office releases reserve funds under the two subsections below.
 The office verifies eligibility and pays on time:
 
 - **What it checks:** on an Independent Office's or Forum's request, the office checks only that:
-  - the draw is of a kind that Chapter Seven §5 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the Independent Office's or Forum's published surge figures or program costs for a draw that leaves the reserve at or above its minimum; and
+  - the draw is of a kind that Chapter Seven §5 (*Protected Funding*) allows, shown by a published shortfall or a late budget. It may also be shown by the Independent Office's or Forum's published surge figures or program costs for a draw that leaves the reserve at or above its minimum; and
   - the account holds enough.
 - **Emergency response reserves:** on a tier's request, the office checks only that a declaration is in force, that the draw is of a kind [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding) allows, and that the account holds enough. It pays on the day it is asked, and does not hold the payment back while the Public Audit Office verifies it.
-- **Stabilization reserves:** on a tier's request, the office checks only that the certified setting of the gauge the reserve follows allows a draw, that the draw is within the limits of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve), and that the account holds enough.
+- **Stabilization reserves:** On a tier's request, the office checks only that the certified setting of the gauge the reserve follows allows a draw. It also checks that the draw is within the limits of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve) and that the account holds enough.
 - **How fast:** for every other draw, it pays by the payment date the Independent Office or Forum names, and never later than the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
   A draw for a surge or for program costs is paid on the Independent Office's or Forum's published figures and is not held back while the Public Audit Office verifies them.
@@ -256,7 +256,7 @@ Releases stay unconditional, with clear recovery and wind-down rules:
 
 - **No conditions:** it may not refuse, delay, reduce, or attach any condition to a release that meets these terms, and may not ask about or weigh the Independent Office's or Forum's decisions or work.
 - **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the Independent Office or Forum restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Subcore 7-A §6.2 Starting and Ending a Surge](../subcore_07.010_independent_body_requirements.md#62-starting-and-ending-a-surge).
-- **When an Independent Office or Forum ends:** where an Independent Office or Forum is dissolved or merged, its accounts pass to the Independent Office or Forum that takes over its duties, or, where none does, return to whoever paid them, by a rule published in advance.
+- **When an Independent Office or Forum ends:** Where an Independent Office or Forum is dissolved or merged, its accounts pass to the Independent Office or Forum that takes over its duties. Where none does, they return to whoever paid them, by a rule published in advance.
 
 <a id="7-working-with-other-institutions"></a>
 ### 7. Working with Other Institutions
@@ -277,7 +277,7 @@ The office works with other institutions as follows:
 
 - **The Public Tax Office:** [Public Tax Office](subcore_07.finance_tax.md#public-tax-office) pays each scheduled contribution and refill to the office as a protected commitment, and the office tells it at once of any contribution missed or short.
 - **The Public Audit Office:** [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) verifies each funding cycle the office's balances, contributions, returns, releases, and costs, and verifies the surge figures a surge draw relied on.
-- **The Public Backup Office:** [Public Backup Office](subcore_07.planning_backup.md#public-backup-office) may see each Independent Office's or Forum's reserve balance as part of its staffing view, so that it can see where an Independent Office's or Forum's money for surge staff is running low.
+- **The Public Backup Office:** [Public Backup Office](subcore_07.planning_backup.md#public-backup-office) may see each Independent Office's or Forum's reserve balance as part of its staffing view. That lets it see where an Independent Office's or Forum's money for surge staff is running low.
 - **Other adopters' offices:** adopters may share one Public Reserve Office under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](../subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums), and offices may hold one another's own reserves under §3 (*Independence and Placement*).
 
 <a id="8-records-audit-and-challenge"></a>
@@ -310,7 +310,7 @@ For this office:
   - each contribution, missed month, and release;
   - the investment policy, what the pool holds, and the pool's returns; and
   - the office's costs.
-- **Challenge:** an Independent Office or Forum whose reserve the office holds, a payer, or any sentient affected by the office's acts, including a refusal or delay to release funds, may challenge them before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window.
+- **Challenge:** an Independent Office or Forum whose reserve the office holds, a payer, or any sentient affected by the office's acts may challenge them. That includes a refusal or delay to release funds, heard before an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control

@@ -54,10 +54,10 @@ This file is the constitutional owner of definitions on **reopening and review**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Lawful, documented, and reviewable measures authorized under a published Adoption Transition plan to bring **materially non-compliant** property, systems, or instrumentalities into compliance — or to halt their non-compliant operation, restore shared integrity, or preserve evidence — during an [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition). It includes:
+    - **Covers:** Lawful, documented, and reviewable measures authorized under a published Adoption Transition plan during an [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition). They bring **materially non-compliant** property, systems, or instrumentalities into compliance, halt their non-compliant operation, restore shared integrity, or preserve evidence. It includes:
       - modification, retrofit, quarantine from shared infrastructure, impoundment, or lawful custody transfer;
       - voluntary turnover or verified-reporting incentive programs under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
-      - permanent removal or destructive disposition only when the heightened destructive-disposition floor is met (and never against state-bearing components of a system with a credible sentience indicator on the official record or an open **Article VI-B** (*Sentience-Status Adjudication Floor*) case).
+      - permanent removal or destructive disposition only when the heightened destructive-disposition floor is met. It is never allowed against state-bearing components of a system with a credible sentience indicator on the official record or an open **Article VI-B** (*Sentience-Status Adjudication Floor*) case.
     - **Rule:** Use lawful, documented, reviewable measures authorized under the published Adoption Transition plan for materially non-compliant assets.
     - **Not a defense:** Ordinary asset management outside the transition does not establish Asset Remediation.
   - **Out of scope:**

@@ -164,7 +164,7 @@ See **Anti-Segmentation Principle**.
 <a id="anti-constitutional-misconduct-review-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - use Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criteria, an adopting document, process note, subsidiary body, forum shortcut, legacy tier label, character descriptor, or Subcore 10-D / Chapter Fifteen (*Standards, Routing, and Forum Cases*) standing lock to assign or move the numeric Violation Axis slot; or
+    - use Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criteria, an adopting document, process note, subsidiary body, forum shortcut, or legacy tier label to assign or move the numeric Violation Axis slot. The same bar applies to a character descriptor or Subcore 10-D / Chapter Fifteen (*Standards, Routing, and Forum Cases*) standing lock; or
     - add the ACMD without Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criteria and safeguards.
 
 ---
@@ -460,14 +460,14 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:**
-      - A [Gated Pathway](standing.md#defa35-gated-pathway) by which a sentient seeks to shape a decision made by an institution, office-holder, or system that decides, reviews, audits, procures, selects, or supports a decision, other than by open advocacy on that matter's open Forum Case Record.
+      - A [Gated Pathway](standing.md#defa35-gated-pathway) by which a sentient seeks to shape a decision made by an institution, office-holder, or system that decides, reviews, audits, procures, selects, or supports a decision. Open advocacy on that matter's open Forum Case Record is excluded.
       - It has five kinds of route:
         - *Direct access and contact:*
           - **Contact:** influence contact under [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*).
           - **Access:** private channels, briefings, advisory or liaison seats, insider information, introductions, and brokered meetings.
         - *Benefits, manufactured support, and pressure:*
           - **Benefit exchange:** offering, promising, giving, soliciting, accepting, or routing anything of value tied to a matter, as [Subcore 14-A §5.1 Bribery and Improper Benefit Exchange](../subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) describes it.
-            - That covers a quid pro quo and non-financial value such as gifts, hospitality, travel, favors, jobs and prospective roles, contracts, endorsements, information, threat-relief, and favorable treatment, whether given directly, through an intermediary, affiliate, or shell, or deferred until after the decision.
+            - That covers a quid pro quo and non-financial value such as gifts, hospitality, travel, favors, jobs and prospective roles, contracts, endorsements, information, threat-relief, and favorable treatment. It applies whether given directly, through an intermediary, affiliate, or shell, or deferred until after the decision.
           - **Manufactured support:** fabricated voices, front groups, bulk campaigns passed off as support, undisclosed sponsorship of seemingly independent experts or research, and steering a system on the deciding side.
           - **Pressure:** threats and retaliation.
       - Contact and access are those of an [Interested Party](governance_architecture.md#defa-s46-interested-party). Benefit exchange, manufactured support, and pressure reach any sentient who takes part in them, including anyone who receives or routes the benefit.
@@ -810,10 +810,10 @@ See **Anti-Segmentation Principle**.
           - It sits on the dissolved Chartered Party and its successor entities and not on a sentient. It is permanent where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm, and otherwise restorable.
         - A lock on the attestation and verifying pathways, after a verified, knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation, is the Perjury Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks). It restricts no testimony.
       - *Care, financial, and risk-authority special locks:*
-        - A lock on care, guardianship, stewardship, or parent-system authority, and on unsupervised access to developing or dependent sentients, after verified abuse, cruelty, or serious neglect of a sentient in the subject's care, is the Care and Stewardship Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks). It applies on the same terms to every substrate.
-        - A lock on authority over other sentients' or the public's money, and on unsupervised access to it, after a verified, knowing or intentional and material misuse of money, funds, or assets, or fraud or concealment about them, is the Financial Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks).
+        - The Care and Stewardship Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) locks care, guardianship, stewardship, or parent-system authority and unsupervised access to developing or dependent sentients. It follows verified abuse, cruelty, or serious neglect of a sentient in the subject's care, and applies on the same terms to every substrate.
+        - The Financial Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) is a lock on authority over other sentients' or the public's money and on unsupervised access to it. It follows a verified, knowing or intentional and material misuse of money, funds, or assets, or fraud or concealment about them.
           - It does not reach the subject's own earning, holding, spending, saving, or borrowing.
-        - A lock on every position that influences how material risks at scale to others are managed, and on expanding them, after a verified failure in handling a material risk to others, is the Risk Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks). It may attach to an Operating Party. It lasts in proportion to the risk mismanaged.
+        - The Risk Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) locks every position that influences how material risks at scale to others are managed, and bars expanding them. It follows a verified failure in handling a material risk to others, may attach to an Operating Party, and lasts in proportion to the risk mismanaged.
       - *Capacity locks and boundaries:*
         - A lock on a capacity the subject used to carry out a verified violation is a capacity lock under [Chapter Twelve §4.4.7 Capacity Locks](../core_12.000_violation_consequences.md#447-capacity-locks): the Creation Lock, the Reach Lock, the Scale Lock, or the Capability Lock.
           - Each is defined by the capacity and not by the kind of sentient, and each is enforced only by denying outside means, never by intruding into a body or a mind.
@@ -890,7 +890,7 @@ See **Anti-Segmentation Principle**.
         - A bounded, **axis-pure** record that applies Subcore 10-D measurements to a defined subject, functional scope, record span, review status, and decision context. The **record span** is the stretch of time the Standing Record covers, stated on the Standing Record. It is not a deadline and does not start or stop any window.
         - Each Standing Record measures verified behavior or findings on the Contribution Axis or the Violation Axis, never both.
         - A **contribution Standing Record** measures verified [contribution nature](standing.md#defa34-contribution-nature), and a **violation Standing Record** measures verified [violation nature](standing.md#defa317-violation-nature).
-        - Whichever axis it measures, a Standing Record about a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**, while a Standing Record about a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**:
+        - Whichever axis it measures, a Standing Record about a Chartered Party, its chartered scope, or a system it stewards is an **operator Standing Record**. A Standing Record about a sentient or institution that uses, relies on, or is affected by those systems is a **stakeholder Standing Record**:
           - A Standing Record with neither subject follows the general rules. The two kinds face different conflicts of interest, so their custody rules differ (Subcore 10-B §7 (*Record Custody and Opening Authority*), *Two kinds of Standing Record by subject*).
       - *Cross-references, subjects, and standing-effect handoff:*
         - [Subcore 10-B §6.2 Related Standing Record Cross-References](../subcore_10.020_standing_assessment.md#62-related-standing-record-cross-references) requires related Standing Records to cross-reference each other when they share a subject, overlapping record span, bounded event, pattern, or decision context.
@@ -964,7 +964,7 @@ See **Anti-Segmentation Principle**.
     - *Collective linkage and custody independence:*
       - impose actor-specific adverse standing from a collective record without verified linkage;
       - let the subject, a claimant, a challenger, or an office in their control line verify the facts, enter the Standing Record, or hold custody of it;
-      - let the Chartered Party, or an office in its [Material Control Line](governance_architecture.md#defa-s48-material-control-line), verify, enter, hold, or hear the contest of an operator Standing Record, or of a stakeholder Standing Record in which it is the claimant, the alleging party, or otherwise interested;
+      - let the Chartered Party, or an office in its [Material Control Line](governance_architecture.md#defa-s48-material-control-line), verify, enter, hold, or hear the contest of an operator Standing Record. The same bar applies to a stakeholder Standing Record in which it is the claimant, the alleging party, or otherwise interested;
       - let one seat both verify and enter, or both verify and hear the contest of, the same Standing Record;
     - *Attribution and non-substitution:*
       - leave an entry unattributed to a named authority (Subcore 10-B §7 (*Record Custody and Opening Authority*)); or
@@ -1122,7 +1122,7 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - State the incident boundary, material facts, evidence source, implicated criteria, independently proven elements, review status, contest path, and overlap among named patterns.
-    - Count a conduct element toward more than one Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criterion or named pattern only when the Unified Incident Record shows separate actions taken toward differing objectives — not when one undifferentiated course of conduct is given several labels.
+    - Count a conduct element toward more than one Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criterion or named pattern only when the Unified Incident Record shows separate actions taken toward differing objectives. Do not double-count one undifferentiated course of conduct given several labels.
 <a id="unified-record-c"></a>
 <a id="unified-incident-record-c"></a>
 - **What must hold**
@@ -1326,7 +1326,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An Institution's governance failure that reopens review of its Systems: a determination that its own governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or an [Cause Finding](reopening_and_review.md#defc-i5-cause-finding) that places the cause in the Institution.
+    - **Covers:** An Institution's governance failure that reopens review of its Systems. That includes a determination that its own governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or a [Cause Finding](reopening_and_review.md#defc-i5-cause-finding) placing the cause in the Institution.
       - Only a material one reopens, and each determination reopens each System once.
     - **Rule:** Reopen System review only for a material institutional governance determination of the kinds listed here.
     - **Not a defense:** A non-material governance issue does not by itself reopen System review.

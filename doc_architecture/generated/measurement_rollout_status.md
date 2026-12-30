@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-30T16:32:45+00:00
+Generated: 2026-12-30T20:37:41+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **358/358** terms pass tier audit.
+Approved progress: **361/361** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -282,6 +282,7 @@ Approved progress: **358/358** terms pass tier audit.
 | Compelled Testimony | approved | primary_only | independent | `z_subcore_definitions/truth_and_publication.md` | yes | pass |
 | Competency Bar | approved | primary_only | cluster_member | `z_subcore_definitions/standing.md` | yes | pass |
 | Competency Clearance | approved | primary_only | cluster_member | `z_subcore_definitions/standing.md` | yes | pass |
+| Competency Gate | approved | primary_only | cluster_member | `z_subcore_definitions/governance_architecture.md` | yes | pass |
 | Consolidation Ceiling | approved | primary_only | cluster_member | `z_subcore_definitions/markets_incentives_innovation.md` | yes | pass |
 | Constitutional Archive | approved | primary_only | cluster_member | `z_subcore_definitions/forums_and_routing.md` | yes | pass |
 | Constitutional Collision | approved | primary_only | independent | `z_subcore_definitions/interpretation_and_compliance.md` | yes | pass |
@@ -358,6 +359,7 @@ Approved progress: **358/358** terms pass tier audit.
 | Proposal Publication Integrity | approved | primary_secondary | cluster_member | `z_subcore_definitions/accountability_and_redress.md` | yes | pass |
 | Protected Reporting (Whistleblowing) | approved | primary_secondary | cluster_member | `z_subcore_definitions/accountability_and_redress.md` | yes | pass |
 | Protected Reporting Retaliation and Access Interference | approved | primary_secondary | cluster_member | `z_subcore_definitions/accountability_and_redress.md` | yes | pass |
+| Public Draw | approved | primary_only | cluster_member | `z_subcore_definitions/governance_architecture.md` | yes | pass |
 | Public Figure | approved | primary_only | cluster_member | `z_subcore_definitions/governance_architecture.md` | yes | pass |
 | Record Custodian | approved | primary_secondary | cluster_member | `z_subcore_definitions/governance_architecture.md` | yes | pass |
 | Record Integrity | approved | primary_secondary | cluster_member | `z_subcore_definitions/accountability_and_redress.md` | yes | pass |
@@ -370,6 +372,7 @@ Approved progress: **358/358** terms pass tier audit.
 | Review Case | approved | primary_only | cluster_member | `z_subcore_definitions/forums_and_routing.md` | yes | pass |
 | Settlement Source | approved | primary_only | cluster_member | `z_subcore_definitions/markets_incentives_innovation.md` | yes | pass |
 | Single Catastrophic Incident | approved | primary_only | cluster_member | `z_subcore_definitions/standing.md` | yes | pass |
+| Sortition | approved | primary_only | cluster_member | `z_subcore_definitions/governance_architecture.md` | yes | pass |
 | Standardization | approved | primary_secondary | cluster_member | `z_subcore_definitions/governance_architecture.md` | yes | pass |
 | Standing Effect | approved | primary_only | cluster_member | `z_subcore_definitions/standing.md` | yes | pass |
 | Standing Lock | approved | primary_only | cluster_member | `z_subcore_definitions/standing.md` | yes | pass |

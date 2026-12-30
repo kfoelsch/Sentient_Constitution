@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Inspection Office**, which follows Public Housing Office. It was added on 2026-12-26. Until then its §4 to §7 were §8 of Public Safety Office.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Inspection Office**, which follows Public Housing Office. It was added on 2026-12-26. Until then its §4 to §7 were §8 of Public Safety Office.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Inspection Office*); [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
 > **Read with:** [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office) and [Public Risk Office](subcore_07.technical_risk.md#public-risk-office).
@@ -329,7 +329,7 @@ The kind of danger decides which forum reviews a stop, and the size of the dange
 - **The risk class of the danger:**
   - **How it is set:** the office estimates the yearly [Subcore 10-D LEQU at risk](../subcore_10.040_standing_measurement.md#lequ-at-risk) if the danger were left as it is, and applies the bands of [Subcore 8-A §4.1 Risk Line](../subcore_08.010_system_classification.md#41-risk-line). It measures this one danger, not the class of the system or Institution where it was found.
   - **When unsure:** the higher class applies. The estimate never delays a stop, and the forum may correct it.
-  - **Time for each full review:** at most 7 days for Class A, 14 for Class B, 30 for Class C, 60 for Class L, and 90 for Class P, the outer bounds of the tiers with the same letters in [Chapter Sixteen §5.2 Stages and Outer Bounds](../core_16.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds).
+  - **Time for each full review:** Outer bounds are at most 7 days for Class A, 14 for Class B, 30 for Class C, 60 for Class L, and 90 for Class P. Those match the tiers with the same letters in [Chapter Sixteen §5.2 Stages and Outer Bounds](../core_16.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds).
   - **Depth:** the higher the class, the larger the panel and the fuller the evidence, under the forum's published rules. Every panel is independent, whatever the class.
 
 <a id="8-working-with-the-other-offices"></a>

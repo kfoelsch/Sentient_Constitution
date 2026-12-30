@@ -180,7 +180,7 @@ A **System Certification Record** is bounded, reviewable, scope-bound, time-boun
     - **A new pass is a new decision** ([§4 Recertification and Reopening](#4-recertification-and-reopening)): a [later certification pass](z_subcore_definitions/system_certification.md#defc-i8-certification-pass) is a new decision context and opens a new System Certification Record.
   - **material-impact profile:** how much the system can affect sentients.
   - **System Version:** which version of the system is being certified.
-    - **Dependencies go with the System Version:** the System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance that sentients place on it (its dependency types, recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)).
+    - **Dependencies go with the System Version:** The System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance sentients place on it. Those dependency types are recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings).
 
       A material change in either can reopen review ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
     - **Two kinds of versions:** the System Version is the one listed above, while the System Certification Record has its own **Record Versions**:
@@ -203,7 +203,7 @@ It also records:
   - **technical evidence and review findings** ([Subcore 8-E §3.5 Technical Evidence and Review Findings](subcore_08.050_system_certification_record_contents.md#35-technical-evidence-and-review-findings)): the tests, measurements, and other evidence relied on, and the stakeholder, environmental, and integrity review.
 - **Process:**
   - **supervision, independence, and challenge paths** ([Subcore 8-E §3.6 Supervision, Independence, and Challenge Paths](subcore_08.050_system_certification_record_contents.md#36-supervision-independence-and-challenge-paths)): which forums supervised each part, who held the four seats, and how the decision can be challenged.
-  - **concerns, cause, and remediation readiness** ([Subcore 8-E §3.7 Concerns, Cause, and Remediation Readiness](subcore_08.050_system_certification_record_contents.md#37-concerns-cause-and-remediation-readiness)): every objection and dissent raised and how it was resolved, the cause of any defect found, and whether the operator or steward is willing and able to correct it.
+  - **concerns, cause, and remediation readiness** ([Subcore 8-E §3.7 Concerns, Cause, and Remediation Readiness](subcore_08.050_system_certification_record_contents.md#37-concerns-cause-and-remediation-readiness)): every objection and dissent raised and how it was resolved. It also records the cause of any defect found, and whether the operator or steward is willing and able to correct it.
 - **Outcome and plan:**
   - **outcome and reliance limits** ([Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits)): the certification outcome, the reliance limits, and the reopening triggers.
   - **operating plan** ([Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan)): the concise plan for operating and monitoring the system.
@@ -214,7 +214,7 @@ The System Certification Record must also meet [Record Integrity](z_subcore_defi
   - **Who keeps it** ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)): the [Record Seat](z_subcore_definitions/governance_architecture.md#defa-s37-record-seat) opens, enters, amends, preserves, and publishes it.
     - **Others may ask, not change:** the operator, steward, or proponent may submit evidence and ask for a change, but may not enter or change the System Certification Record.
     - **Requests are logged:** each request is logged, whether or not it is acted on.
-  - **Open and completed:** the System Certification Record is open from step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) until the Record Seat enters and publishes the outcome and operating plan (while it is open, each amendment is a new Record Version that shows what changed):
+  - **Open and completed:** The System Certification Record is open from step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) until the Record Seat enters and publishes the outcome and operating plan. While it is open, each amendment is a new Record Version that shows what changed:
     - [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) and [Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan).
 - **Changes and challenge:**
   - **Changes to a completed System Certification Record:** once the System Certification Record is completed, its existing entries are not changed in place. What follows depends on what happened:
@@ -414,7 +414,7 @@ Material changes in the system, its dependency profile, or observed behavior reo
 
 - **Change in the system or its context:**
   - a material change in the system, its use, or its operating context;
-  - dependency growth, including growing reliance on the system and growing extraction from shared foundations, and including concentration past a threshold an adopter has set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) (the step-up does not wait for a threshold: [Subcore 8-B §3.2 How System Class Scales Every Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation));
+  - dependency growth, including growing reliance on the system, growing extraction from shared foundations, and concentration past a threshold an adopter set under [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable). The step-up does not wait for a threshold ([Subcore 8-B §3.2 How System Class Scales Every Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation));
   - a significant fall in the system's return flows (what it puts back into those foundations), under [Proportionate Cross-System Support](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support).
 - **Something observed or reported:**
   - **Non-compliance and concealment:**
@@ -440,7 +440,7 @@ Classification misalignment, overdue reviews, System Charter mismatches, or inst
   - classification misalignment.
 - **System Charter and operator governance:**
   - a [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) amendment, a mismatch between the System Charter and behavior, operation materially outside chartered scope, or an overdue scheduled System Charter review;
-  - a governance violation of an Institution whose [portfolio](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i33-portfolio) includes the System, as [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) defines it (a determination that its governance failed, a denial or revocation of the Institution on a governance-related ground, or a cause finding that places another System's misalignment in the Institution).
+  - a governance violation of an Institution whose [portfolio](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i33-portfolio) includes the System, as [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) defines it. That includes a determination that its governance failed, a denial or revocation of the Institution on a governance-related ground, or a cause finding that places another System's misalignment in the Institution.
 
     Only a material one reopens.
 

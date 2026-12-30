@@ -338,7 +338,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The connection between the two facets of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): [Distributed Understanding](stewardship_and_trust.md#defc31-distributed-understanding) (what a community can check) and [Institutional Development](stewardship_and_trust.md#defc32-institutional-development) (what an institution can honestly learn from) both depend on shared systems being open enough to inspect, not just described.
+    - **Covers:** The connection between the two facets of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth). Both [Distributed Understanding](stewardship_and_trust.md#defc31-distributed-understanding) (what a community can check) and [Institutional Development](stewardship_and_trust.md#defc32-institutional-development) (what an institution can honestly learn from) depend on shared systems being open enough to inspect, not just described.
     - **Rule:** Shared systems should aspire to openness and interoperability within the limits of safety, truth, justified confidentiality, and security.
       - **Aspiration:** Shared systems should **aspire** — consistent with those two facets and with [Chapter Two §16 Consequential Stewardship](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role)'s own auditability duty, subject to that duty's scope and limits stated in [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) — to:
         - **open** hardware and software;
@@ -752,7 +752,7 @@ See **Anti-Segmentation Principle**.
   - whether trust and trustworthiness requirements must be evaluated together.
 
   Outside that cluster's scope, supporting definitions in other clusters may apply without importing this cluster's full joint-invocation discipline.
-- **Scope:** where admission scope is met, the canonical O/M/A/C home for **Trust**, **Trustworthiness**, and **Trust Degradation and Misleading Reliance** — and the joint-invocation home for justified reliance and demonstrable system reliability where coordination, participation, or oversight materially rests on:
+- **Scope:** where admission scope is met, the canonical O/M/A/C home for **Trust**, **Trustworthiness**, and **Trust Degradation and Misleading Reliance**. It is also the joint-invocation home for justified reliance and demonstrable system reliability where coordination, participation, or oversight materially rests on:
   - represented behavior;
   - limits;
   - uncertainty treatment; and

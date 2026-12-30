@@ -625,7 +625,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     **Secondary assessment:** When evaluating the primary trace, apply [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity). Local or nominal compliance is not sufficient where environmental harm is material as externalized, aggregated, or long-horizon harm.
 <a id="environmental-preconditions-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** degrading the living-system conditions this entry protects — climate, ecosystems, clean air and water, soil, habitat, or Earth's ability to regenerate — in violation of **Article I-A** (*Environmental Preconditions and Ecological Integrity*), including ecological branding that does not protect those conditions.
+  - **Primary failure:** degrading the living-system conditions this entry protects — climate, ecosystems, clean air and water, soil, habitat, or Earth's ability to regenerate. Doing so violates **Article I-A** (*Environmental Preconditions and Ecological Integrity*), including through ecological branding that does not protect those conditions.
   - **Secondary failure:** local or paper compliance offered as enough while ecosystems are actually getting worse under [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity), where whole-system analysis would treat the harm as material.
 
 ---
@@ -657,7 +657,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - **What it is**
   - **In scope:**
     - **Covers:** risk of large-scale, civilization-relevant, or survival-critical harm, including:
-      - irreversible loss of [Ecological Recovery Capacity](ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) at a scale that threatens survival-critical layers (the loss of any natural ecosystem's recovery capacity, at any scale, is a separate highest-scrutiny trigger under [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*));
+      - irreversible loss of [Ecological Recovery Capacity](ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) at a scale that threatens survival-critical layers. The loss of any natural ecosystem's recovery capacity, at any scale, is a separate highest-scrutiny trigger under [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
       - collapse of critical layers supporting sentient life;
       - failures of coordination around [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
       - rare paths that are unlikely to occur, but would cause catastrophic harm if they did.
@@ -1008,7 +1008,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Evaluation covers:**
     - **Detection and containment:** detection latency, containment scope, and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) and [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure) propagation.
     - **Safe operation and restoration:** graceful-degradation paths, safe-failure preference, and [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility) of recovery actions.
-    - **Visibility and accountable authority:** observability of recovery attempts (including suppressed attempts), [Accountability](apex_accountability_leg.md#accountability) for recovery decisions, and autonomy-scaling of the recovering system under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), consistent with [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
+    - **Visibility and accountable authority:** observability of recovery attempts (including suppressed attempts) and [Accountability](apex_accountability_leg.md#accountability) for recovery decisions. This also covers autonomy-scaling of the recovering system under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), consistent with [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
   - Incorporated implementation text must not narrow this constitutional requirement.
 <a id="self-healing-constitutional-c"></a>
 - **What must hold**

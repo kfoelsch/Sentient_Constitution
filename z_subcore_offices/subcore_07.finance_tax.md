@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Tax Office**. It was added on 2026-12-06.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Tax Office**. It was added on 2026-12-06.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Tax Office*); [Chapter Seventeen §3 What Assemblies Decide](../core_17.000_assemblies.md#3-what-assemblies-decide) (*Sets tax policy*, *Adopts the budget*).
 > **Read with:** [Subcore 17-A Taxation](../subcore_17.010_taxation.md#subcore-17-a-taxation), [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office), [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), and [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
@@ -65,7 +65,7 @@ Public Tax Office is the constitutional owner of **revenue administration**, **f
   - payments that keep sentients at the survival floor, essential treatment, [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education), the protected funding floors, and the emergency capacity reserves are paid before other spending;
 - *Debt ceiling, standby brake, and audit:*
   - public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
-  - the office warns well before debt reaches the ceiling, and the moment debt passes it, taxes the assembly enacted in advance switch on, step by step, only on those most able to pay and never below the survival floor, until the assembly replaces them with measures of its own; and
+  - the office warns well before debt reaches the ceiling. The moment debt passes it, taxes the assembly enacted in advance switch on step by step until the assembly replaces them with measures of its own. Those taxes fall only on those most able to pay and never below the survival floor; and
   - the office sets no tax, adopts no budget, and borrows nothing, and its figures are verified by the Public Audit Office.
 
 <a id="2-why-the-public-tax-office-exists"></a>
@@ -251,7 +251,7 @@ The office pays revenue into the governing authority's accounts under the enacte
 Where a shortfall in the protected floors or reserve contributions of line 2 is not covered by measures the assembly enacts within the Tier A outer bound, the office acts without discretion:
 
 - *Activation, notice, and emergency pause:*
-  - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the Independent Offices' and Forums' reserves paid in the meantime.
+  - **Steps switch on:** It switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall. It also covers refilling, on the published schedule, what the Independent Offices' and Forums' reserves paid in the meantime.
 
     This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
   - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The Independent Offices' and Forums' reserves keep their floors paid until then, under [Subcore 7-A §5.3 Shortfalls](../subcore_07.010_independent_body_requirements.md#53-shortfalls).
@@ -350,7 +350,7 @@ The office applies the schedule as written, without discretion:
     - **Without it:** otherwise they take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends, counted from the first notice of them.
 - **More if needed:** at each later certification, if debt is still above the ceiling and the forecast balance is still in deficit, the office switches on the next step.
 - **Replaced by the assembly:** at any time, the assembly may enact measures of its own, by spending, by taxes it enacts under [Subcore 17-A Taxation](../subcore_17.010_taxation.md#subcore-17-a-taxation), or both.
-    - **When steps switch off:** where the office certifies, and the Public Audit Office verifies, that they improve the cyclically adjusted balance by at least as much as switched-on steps, those steps switch off, highest-numbered first, when the measures take effect.
+    - **When steps switch off:** the office certifies, and the Public Audit Office verifies, that the measures improve the cyclically adjusted balance by at least as much as switched-on steps. Those steps then switch off, highest-numbered first, when the measures take effect.
 - **Off:** the steps still on switch off only once both of these are certified:
     - **Debt down:** public debt is back below four fifths of the ceiling, which is twenty percent of trend output under the ceiling of §7.1 (*The Ceiling*); and
     - **Surplus without the steps:** the office's forecast shows a cyclically adjusted surplus continuing over its debt path without any of the standby steps still on, so that the surplus does not depend on them.
@@ -464,7 +464,7 @@ These apply in full:
 For this office:
 
 - *Public trail, reporting, and audit:*
-  - **Public trail:** its forecasting and certification methods, published before it uses them, and each forecast and certified figure, early warning, ceiling notice, step switched on or off, shortfall and the lines reduced, and pause, subject to Subcore 17-A §9 (*To privacy*).
+  - **Public trail:** its forecasting and certification methods, published before it uses them, plus each forecast, certified figure, early warning, and ceiling notice. It also publishes each step switched on or off, each shortfall and the lines reduced, and each pause, subject to Subcore 17-A §9 (*To privacy*).
   - **Yearly report:** revenue collected, the cost of collection and of complying, and the state of the brake.
   - **Audit:** its certified figures are also verified by the Public Audit Office.
 - *Challenge and scaling:*

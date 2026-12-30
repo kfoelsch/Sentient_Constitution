@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-A**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 4 of CI-4.205 (*Transparency, participation, and accessible challenge and service pathways*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-A**. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 4 of CI-4.205 (*Transparency, participation, and accessible challenge and service pathways*).
 >
 > **Upstream:** [Chapter Nineteen Governance and Legitimacy](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), the chapter this file is attached to.
 > **Downstream:** [CI-4.205](z_corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparency, participation, and accessible challenge and service pathways*); [Governance Disclosure Template](implementation/GOVERNANCE_DISCLOSURE_TEMPLATE.md).
@@ -102,7 +102,7 @@ Each institution publishes a standard governance report on a fixed schedule. At 
 
 **Publication posture (Type O):** For **Class A**, **Class B**, and **Class C** institutions, the Governance Disclosure Report is part of [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure):
 
-- **Type O release:** it is published as **Type O** data under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) and [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), freely available online without a paywall wherever lawful publication infrastructure exists;
+- **Type O release:** It is published as **Type O** data under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) and [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data). It is freely available online without a paywall wherever lawful publication infrastructure exists;
 - **Lawful substitutes:** where raw protected or non-baseline records stay restricted, the institution publishes the strongest feasible lawful **Type O** substitute; and
 - **Certification review:** sufficiency of publication is verified during institutional alignment certification under [Subcore 9-B — Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation).
 
@@ -113,7 +113,7 @@ Each institution publishes a standard governance report on a fixed schedule. At 
 
 In addition to the Governance Disclosure Report above, every public institution (as [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution) meets two standing reporting floors:
 
-- **Dedicated reporting section:** the constitutional subcore, Institutional Charter, or adopted implementation text that governs the public institution includes a dedicated reporting section stating what it must publish, its data-type boundaries under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), and how affected sentients can audit or challenge its reports.
+- **Dedicated reporting section:** The constitutional subcore, Institutional Charter, or adopted implementation text governing the public institution includes a dedicated reporting section. It states what the institution must publish, its data-type boundaries under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), and how affected sentients can audit or challenge its reports.
 - **Yearly public report:** at least once each reporting year, the public institution publishes a plain-language yearly report covering:
   - its work, service levels, and how it met its duties;
   - its accounts, reserve balances, and material spending;
@@ -130,8 +130,8 @@ Where the public institution is an Independent Office or Forum under [Chapter Se
 Every public institution that publishes findings, ratings, assessments, or warnings meets three standing openness floors:
 
 - **Published with its basis:** each public finding, rating, assessment, or warning is published with the evidence, data, methods, assumptions, and uncertainty behind it, subject to [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
-- **Public reply when named:** when a public institution names an institution or sentient in an adverse finding, rating, or warning, it gives that named party the draft and a published window to respond — or invites a simultaneous reply where an urgent safety or continuity warning cannot wait — and publishes the reply alongside the finding.
-- **Open corrections and track record:** errors are corrected openly with the earlier version left visible, and any public institution that issues forecasts, warnings, ratings, or estimates scores its past work against what actually happened — including where it proved wrong in either direction — in its yearly report.
+- **Public reply when named:** When a public institution names an institution or sentient in an adverse finding, rating, or warning, it gives that named party the draft and a published window to respond. Where an urgent safety or continuity warning cannot wait, it invites a simultaneous reply, and publishes the reply alongside the finding.
+- **Open corrections and track record:** Errors are corrected openly with the earlier version left visible. Any public institution that issues forecasts, warnings, ratings, or estimates scores its past work against what actually happened — including where it proved wrong in either direction — in its yearly report.
 
 For Independent Offices and Forums, [Subcore 7-A §7.3 Open Work and Corrections](subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections) applies these floors alongside its audit and challenge rules for independent offices and forums.
 

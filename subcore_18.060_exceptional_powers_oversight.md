@@ -118,7 +118,7 @@ These covered bodies are named now, each for the exceptional powers it holds:
   - the Special Enforcement Office under [Subcore 18-A §3.4 Special Enforcement Office](subcore_18.010_special_enforcement.md#34-special-enforcement-office); and
   - the Domestic Enforcement Office under [Subcore 18-C §5.1 Domestic Enforcement Office](subcore_18.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office);
 - **Defense:** the defense forces under [Subcore 18-G Defense](subcore_18.070_defense.md#subcore-18-g-defense);
-- **Intelligence and security:** the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office), for its counter-espionage investigations and its protective-security work, and any other public body that uses a counter-espionage power under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
+- **Intelligence and security:** the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office), for its counter-espionage investigations and its protective-security work. This also covers any other public body that uses a counter-espionage power under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
 - **Review:** the Exceptional Powers Review Office, for its own investigative powers, under §7.3 (*Who Reviews the Reviewer*).
 
 <a id="4-civilian-command"></a>
@@ -241,13 +241,13 @@ The Defense Office, the [Defense Readiness Office](z_subcore_offices/subcore_07.
 
 Intrusive steps are approved on these terms:
 
-- **Who approves:** a covert or intrusive measure, a detention beyond the first hours, and any use of force that is planned rather than immediate is authorized in advance by a forum, never by the covered body or its commanding authority;
+- **Who approves:** a covert or intrusive measure, a detention beyond the first hours, and any planned rather than immediate use of force must be authorized in advance by a forum. The covered body or its commanding authority never authorizes them;
   - **Searches and seizures:** entering a home, or searching or taking what belongs to a sentient, also meets [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). The forum's approval for it is a [warrant](z_subcore_definitions/privacy_and_information.md#defo-i9-warrant);
 - **What the request shows:** each request shows the facts, the authority, why less intrusive means will not do, how long the measure lasts, and who it reaches;
-- **Emergencies:** where delay would defeat the purpose, the covered body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows, and the measure ends unless a forum confirms it within the prompt-review window.
+- **Emergencies:** Where delay would defeat the purpose, the covered body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows. The measure ends unless a forum confirms it within the prompt-review window.
 
   The Internal Intelligence Office obtains advance forum approval for every covert measure, including in an emergency; and
-- **Repeated emergencies:** where a covered body's emergency uses are found unjustified, or rise out of control on its charts under §13 (*Statistical Process Control*), the oversight panel publishes the finding and the covered body may not act first until a forum restores the shortcut.
+- **Repeated emergencies:** This applies where a covered body's emergency uses are found unjustified, or rise out of control on its charts under §13 (*Statistical Process Control*). The oversight panel publishes the finding, and the covered body may not act first until a forum restores the shortcut.
 
 <a id="7-independent-review"></a>
 ### 7. Independent Review
@@ -310,7 +310,7 @@ Act Records and secrecy are kept on these terms:
 - *Act Records and expiring secrecy:*
   - **Act Records:** each covered body keeps an Act Record of each use of an exceptional power as **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-D (*Act Records for Exceptional Powers*) requires;
   - **A release date for every secret:** each withheld detail carries a release date when it is marked, no later than a published maximum for its kind; and
-  - **Release or justify again:** on that date the detail is released, unless the covered body shows the oversight panel that release would still put a sentient or a live operation at risk, in which case a new date is set and the extension is counted and published;
+  - **Release or justify again:** On that date the detail is released unless the covered body shows the oversight panel that release would still put a sentient or a live operation at risk. If it shows that risk, a new date is set and the extension is counted and published;
 - *Public rules and non-concealment:*
   - **No secret law:** the rules, limits, and authorities under which a covered body acts are always public, even when an operation is not; and
   - **Who may not mark:** a covered body may not withhold a detail to hide its own unlawful act, its error, or its embarrassment.
@@ -333,7 +333,7 @@ Reporting from inside is protected on these terms:
 
 - **Always open:** any member, contractor, or partner of a covered body may report suspected wrongdoing, including in secret work, to the oversight panel, the review office, or an Integrity Forum, without going through its chain of command;
 - **Secrets travel safely:** a report to the panel, the review office, or an Integrity Forum that contains withheld details never violates secrecy rules;
-- **No retaliation:** no reporter may be dismissed, demoted, reassigned, investigated, or vetted again because of a good-faith report, and an act against a reporter within a published period after the report is presumed to be retaliation unless the covered body shows otherwise; and
+- **No retaliation:** No reporter may be dismissed, demoted, reassigned, investigated, or vetted again because of a good-faith report. An act against a reporter within a published period after the report is presumed to be retaliation unless the covered body shows otherwise; and
 - **Duty to report cruelty:** the mandatory reporting duty of **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-F (*Covert-Power Accountability and Remedy*) applies to every covered body.
 
 <a id="10-notice-and-remedy"></a>
@@ -352,8 +352,8 @@ Reporting from inside is protected on these terms:
 
 Those affected are told and can seek a remedy on these terms:
 
-- **Notice:** a sentient subject to a covert measure is told what was done, by whom, and how to challenge it once the measure's release date under §8 (*Act Records and Expiring Secrecy*) arrives, unless the oversight panel extends it on the same terms;
-- **Cleared sentients:** where an investigation closes without a finding against the sentient, it is told so, and its access, standing, and Act Records are restored as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-B (*Counter-Espionage Scope and Pre-Crisis Protocols*) requires;
+- **Notice:** A sentient subject to a covert measure is told what was done, by whom, and how to challenge it once the measure's release date under §8 (*Act Records and Expiring Secrecy*) arrives. That applies unless the oversight panel extends it on the same terms;
+- **Cleared sentients:** where an investigation closes without a finding against the sentient, it is told so. Its access, standing, and Act Records are restored as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-B (*Counter-Espionage Scope and Pre-Crisis Protocols*) requires;
 - **Challenge:** any sentient affected may challenge a covered body's act before the forum the matter belongs to, and the covered body may not answer only that the matter is secret; and
 - **Remedy:** a remedy ordered is tracked to delivery by the Public Remedy and Restoration Office.
 

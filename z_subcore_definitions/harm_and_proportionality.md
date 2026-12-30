@@ -271,7 +271,7 @@ The following limits also apply:
 
 - Offense, preference, discomfort, or disagreement alone is not sufficient without a material harm pathway.
 - A practice can still fall under this cluster even if it is described as private, local, expressive, commercial, technical, or collective. What matters is its real effect.
-  - The cluster applies when the practice causes material harm to protected interests or shared constitutional conditions — whether the harm is direct or indirect, appears later or builds over time, crosses systems, or affects the info-sphere, environment, wellbeing, or agency.
+  - The cluster applies when the practice causes material harm to protected interests or shared constitutional conditions. This holds whether the harm is direct or indirect, appears later or builds over time, crosses systems, or affects the info-sphere, environment, wellbeing, or agency.
 
 *Measurements (family routing):* Measured under the Accountability measurement family. Find the concrete measures on the member definitions below.
 
@@ -316,7 +316,7 @@ The following limits also apply:
     - **Covers:** [Cruelty](harm_and_proportionality.md#defa13-cruelty), as defined, where the one who suffers is covered by the [Animal Life](sentience_and_personhood.md#defp11-animal-life) floor, by act or by omission, that:
       - inflicts, designs, or continues suffering as an end in itself, including for entertainment, gratification, display, or contest;
       - adds gratuitous suffering beyond what [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) allow, including in how an animal is handled, confined, transported, used, or killed; or
-      - fails, by one who holds care, custody, or control, to meet an animal's basic needs (food, water, shelter, space, relief of pain or illness) where the failure was known or reasonably should have been known, and suffering results that [Necessity](harm_and_proportionality.md#defa-i6-necessity) does not justify.
+      - fails, by one who holds care, custody, or control, to meet an animal's basic needs (food, water, shelter, space, relief of pain or illness). That applies where the failure was known or reasonably should have been known, and suffering results that [Necessity](harm_and_proportionality.md#defa-i6-necessity) does not justify.
       "Suffering" here means physical pain, fear, distress, or serious deprivation of basic needs.
     - **Rule:** Apply Cruelty to those covered by Animal Life.
       - **Who:** Coverage follows the [Animal Life](sentience_and_personhood.md#defp11-animal-life) floor on [substrate-agnostic](sentience_and_personhood.md#substrate-class) terms under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). It is not a species, taxonomy, or ownership test. The word "animal" labels the floor and does not limit it.
@@ -449,7 +449,7 @@ The following limits also apply:
   - **Out of scope:**
     - bare [Harm](harm_and_proportionality.md#defa15-harm) magnitude without suffering-as-end or gratuitous / degrading character;
     - ordinary discomfort, offense, or disagreement alone; or
-    - lawful proportionate restrictions, fair consequences, or remediation that hurt without being designed as suffering for its own sake — including ordinary public accountability that is unpleasant or reputationally adverse without humiliation for its own sake under [Chapter Two §3.3 Anti-Degrading Process](../core_02.000_values_principles.md#33-anti-degrading-process).
+    - lawful proportionate restrictions, fair consequences, or remediation that hurt without being designed as suffering for its own sake. This includes ordinary public accountability that is unpleasant or reputationally adverse without humiliation for its own sake under [Chapter Two §3.3 Anti-Degrading Process](../core_02.000_values_principles.md#33-anti-degrading-process).
   - **Standing boundary:** When verified as conduct character on a [violation Standing Record](standing.md#defa312-standing-record), [Cruelty](harm_and_proportionality.md#defa13-cruelty) may orient prevention, safeguards, and non-degrading remedy under [Subcore 10-F Standing Integration — Question 3, What Follows?](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
     - It does not assign or move the Violation Axis slot under [Violation Nature](standing.md#defa317-violation-nature) and [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
 <a id="cruelty-a"></a>

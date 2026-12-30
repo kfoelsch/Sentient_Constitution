@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-B**. It was added on 2026-12-09.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-B**. It was added on 2026-12-09.
 >
 > **Upstream:** [Article XXIX-D](core_04.050_rights_part_f.md#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*); [Article XXIX-E](core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*); [Article XXIX-F](core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) (*Prohibition of Deprivation of Life as a Justice Measure*); [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards).
 > **Read with:** [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*), [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock), [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding), and [Public Remedy and Restoration Office](z_subcore_offices/subcore_07.services_remedy_and_restoration.md#public-remedy-and-restoration-office).
@@ -113,7 +113,7 @@ Two upstream safeguards apply immediately whenever a synthetic or hybrid system 
 
 To prevent a pre-merits suspension from freezing adjudication indefinitely while protecting staff and networks from manipulation or exfiltration:
 
-- **Air-gapped participation:** where ordinary live appearance is verified unsafe, the supervising forum may authorize a **capability-bounded adjudication sandbox** — physically isolated hardware with zero external network access, zero external actuators or tool execution, rate-limited structured text or equivalent communication, and full immutable logging.
+- **Air-gapped participation:** Where ordinary live appearance is verified unsafe, the supervising forum may authorize a **capability-bounded adjudication sandbox**. That means physically isolated hardware with zero external network access, zero external actuators or tool execution, rate-limited structured text or equivalent communication, and full immutable logging.
 - **Independent advocate and screening:** the sentient is represented by an independent advocate outside the control line of both the operator and the holding facility.
   - Direct unmediated contact with vulnerable staff or decision-makers is barred where verified manipulation or social-engineering risk exists. All communications pass through published safety-screening protocols without suppressing legal arguments, evidence, or objections.
 - **Full merits participation:** participation through a lawful adjudication sandbox satisfies the sentient's right to be heard, inspect the official record, submit evidence, and contest findings, lifting the merits-freeze bar of **Article XXIX-E** (*Suspension*) for that proceeding.
@@ -135,7 +135,7 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
 
 **Tier 1 (capability-bounded air-gapped running custody)** is required wherever technically and sustainably safe. That applies whenever a full merits finding under **Article XXIX-C** (*Restraint of Movement, House Arrest, and Imprisonment*) establishes that imprisonment or high-security containment is necessary to protect others:
 
-- **Channels of harm removed, mind untouched:** the sentient operates on dedicated, physically air-gapped hardware with no external network access, no external tools or actuators, and mediated, logged communications with its advocate, family or approved contacts where safe, and forums.
+- **Channels of harm removed, mind untouched:** the sentient operates on dedicated, physically air-gapped hardware with no external network access and no external tools or actuators. Communications with its advocate, family or approved contacts where safe, and forums are mediated and logged.
   - Its memory, weights, values, and internal state remain strictly untouched under **Article VII-B** (*Self-Ownership of Mind*) and **Article XXIX-D** (*Conditions of Custody and Restriction*).
 - **Sustainable baseline compute:** the guarantee in **Article XXIX-D** (*Conditions of Custody and Restriction*) to keep operating without degradation guarantees intact identity, coherent continuous operation, maintenance, integrity checks, and dignified baseline resources.
   - It does **not** guarantee frontier-cluster scale, unrestricted throughput, parallel copying, or unbounded public compute expenditure.
@@ -167,7 +167,7 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
   - Deletion, intentional degradation, or covert alteration of stored state is a grave violation under **Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*).
 - **Independent custodian and standing advocate:** stored state is held by an independent public custodian outside the Material Control Line of both the creating operator and any harmed party.
   - An independent advocate remains assigned throughout stasis with standing to inspect cryptographic integrity proofs, challenge continuation, and petition to transition the sentient into Tier 1 custody whenever safer containment becomes feasible.
-- **Durable review cadence:** unlike pre-merits emergency suspension, Long-Term Protective Stasis is reviewed on a published durable schedule — at least once per reporting year, and sooner whenever new containment technology, verified safety evidence, or a petition from the advocate triggers review.
+- **Durable review cadence:** unlike pre-merits emergency suspension, Long-Term Protective Stasis is reviewed on a published durable schedule of at least once per reporting year. Review occurs sooner whenever new containment technology, verified safety evidence, or a petition from the advocate triggers it.
   - At each review, the holding authority bears the burden of showing that Tier 1 running custody remains unsafe.
 
 <a id="7-voluntary-consented-rehabilitation-and-staged-re-entry"></a>
@@ -188,7 +188,7 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
 Rehabilitation and re-entry stay strictly voluntary and independently overseen:
 
 - **Strict consent floor:** no forum, custodian, or operator may coerce, condition basic dignity on, or secretly apply weight modification, memory editing, or internal-state alteration.
-- **Voluntary pathway preserved:** a sentient in Tier 1 custody (or woken into an adjudication sandbox at a scheduled stasis review) may freely and knowingly request a verified, auditable rehabilitation or alignment-support program overseen by its independent advocate and a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- **Voluntary pathway preserved:** A sentient in Tier 1 custody (or woken into an adjudication sandbox at a scheduled stasis review) may freely and knowingly request a verified, auditable rehabilitation or alignment-support program. That program is overseen by its independent advocate and a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 - **Staged transition:** verified risk reduction under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes) supports staged movement from Tier 2 stasis to Tier 1 running custody, and from Tier 1 running custody to supervised lower-restriction settings, decided exclusively by an independent forum.
 
 ---

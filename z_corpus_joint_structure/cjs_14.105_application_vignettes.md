@@ -497,7 +497,7 @@ These patterns are worked examples of common Question 3 situations. They apply t
 
 This situation is identified by the example below and governed by the sections listed:
 
-- **Example:** Verified dishonest disclosure in a forum setting, including a knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation, or verified failure to recuse where recusal was required and impartiality was materially compromised.
+- **Example:** Verified dishonest disclosure in a forum setting, including a knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation. It also includes verified failure to recuse where recusal was required and impartiality was materially compromised.
 - **Routes through:**
   - [Chapter Twelve §4.4 Special Violation Rules](../core_12.000_violation_consequences.md#44-special-violation-rules) (*deception / concealment attachments*);
   - [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) (*Forum-Service Standing Lock and Perjury Standing Lock*).
@@ -537,7 +537,7 @@ This situation is identified by the example below and governed by the sections l
 - **Example:** An institution carries repeated harm, capture, or evasion, including through shells and relabeling. A sentient used the institution to carry out a violation, and the institution, after dissolving as a Chartered Party, returns as a successor entity that continues its funding and obligations.
 - **Routes through:**
   - [Chapter Twelve §4 Lock Design and Enforcement](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (*gated pathway locks and institutional restrictions*);
-  - [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) (*Institutional Authority Standing Lock for the sentient who used the institution to carry out a violation; Dissolution Reformation Lock for a dissolved Chartered Party that comes back as a successor entity*);
+  - [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) covers the Institutional Authority Standing Lock for the sentient who used the institution to carry out a violation. It also covers the Dissolution Reformation Lock for a dissolved Chartered Party that comes back as a successor entity;
   - [Chapter Thirteen §5.1 Remediation Capacity and Funding](../core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding) (*successor and funding continuity*); and
   - [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](../core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (*look through shells, relabeling, and successor entities to who actually controls and benefits, on actor-specific evidence*).
 - **Related vignette:** [CJS-14.105 §3 Misaligned Business / Exit Lock-in and Externalized Harm (Tier B)](#cjs-14105-3-misaligned-business--exit-lock-in-and-externalized-harm-tier-b) shows look-through accountability on functional control in step 6.
@@ -618,7 +618,7 @@ This situation is identified by the example below and governed by the sections l
 
 This situation is identified by the example below and governed by the sections listed:
 
-- **Example:** A fixed Violation Axis record shows verified corruption, capture, false or inflated stake claims, coercive participation-weight extraction, influence-buying in binding stakeholder choice, or comparable material abuse of a **stakeholder-participation** pathway inside an already-authorized system, institution, or bounded decision domain.
+- **Example:** A fixed Violation Axis record shows verified corruption, capture, false or inflated stake claims, coercive participation-weight extraction, or influence-buying in binding stakeholder choice. It also covers comparable material abuse of a **stakeholder-participation** pathway inside an already-authorized system, institution, or bounded decision domain.
   - The same sentient also holds governance-voting rights and Stakeholder status in the system.
 - **Routes through:**
   - [Chapter Twelve §3 Violation, Correction, and Prevention](../core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (*remedy, correction, and prevention*);
@@ -667,7 +667,7 @@ This situation is identified by the example below and governed by the sections l
 
 This situation is identified by the example below and governed by the sections listed:
 
-- **Example:** A verified violation finding records that a sentient ran several hundred automated accounts and running copies to flood a cooperative's member vote with false objections, and used a scheduling tool to time them past the close of the challenge window.
+- **Example:** A verified violation finding records that a sentient ran several hundred automated accounts and running copies to flood a cooperative's member vote with false objections. It also records using a scheduling tool to time them past the close of the challenge window.
   - The violation record is fixed. The open questions are whether a lock should close the means the sentient used, and how far it may reach.
 - **Routes through:**
   - [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](../core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) (*a remedy record is opened first*);

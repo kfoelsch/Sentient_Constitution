@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **External Intelligence Office**. It was added on 2026-12-21.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **External Intelligence Office**. It was added on 2026-12-21.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*External Intelligence Office*); [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 > **Read with:** [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) and [Article XXVII-C](../core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*).
@@ -202,8 +202,8 @@ The office does none of the following:
 
 What the office meets by chance, and its distance from the other security offices, follow these rules:
 
-- **Incidental information:** information about one of the adopter's own sentients that the office meets by chance is not kept, searched, or shared, unless it shows an imminent threat to life, in which case it goes at once to the institution that can act and is recorded;
-- **Suspicion passed on:** where it learns of facts that may show spying, sabotage, or hostile infiltration inside the adopter, it passes them to the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) in a specific, logged referral, tells its oversight panel, and takes no further step itself.
+- **Incidental information:** Information about one of the adopter's own sentients that the office meets by chance is not kept, searched, or shared unless it shows an imminent threat to life. Where it does, it goes at once to the institution that can act and is recorded;
+- **Suspicion passed on:** where it learns of facts that may show spying, sabotage, or hostile infiltration inside the adopter, it passes them to the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) in a specific, logged referral. It tells its oversight panel and takes no further step itself.
 
   Any information crossing between the intelligence offices travels only in a specific, logged referral visible to both offices' oversight panels; and
 - **Kept apart:** it has separate members, staff, budgets, systems, and files from the Internal Intelligence Office and the [Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office), and none of them may ask another to do what it may not do itself.

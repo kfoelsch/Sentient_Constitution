@@ -47,7 +47,7 @@ This file is the constitutional owner of definitions on **truth and publication*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding, including the answers an official is required to give when accounting for their public acts.
+    - **Covers:** Any statement, testimony, or answer that a sentient is required to give, rather than chooses to give, in a forum case, investigation, audit, certification, or other proceeding. This includes answers an official is required to give when accounting for public acts.
 
       It may be required only under [**Article XVIII-D**](../core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) and with the protections of [**Article XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
     - **Rule:** Required testimony carries the immunity specified by [Article XI-D](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
@@ -252,7 +252,7 @@ See **Anti-Segmentation Principle**.
     - ordinary stylistic polish, where no constitutionally relevant evaluation is at stake.
 <a id="epistemic-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the methods, evidence, and challengeable reasoning stay honest and checkable, so that paperwork, black-box opacity, or prestige cannot stand in for truth.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Can sentients see, verify, and rely on what systems represent?*). Use it here to ask whether the methods, evidence, and challengeable reasoning stay honest and checkable, so that paperwork, black-box opacity, or prestige cannot stand in for truth.
 
     **Primary assessment:** require openness about methods that matches the stakes, within safety and security limits, and watch for any of these standing in for real integrity:
     - authority;
@@ -367,7 +367,7 @@ See **Anti-Segmentation Principle**.
     - ordinary disputes about truthfulness, which the [Publication Truthfulness and Recklessness Floor](truth_and_publication.md#defo25-publication-truthfulness-and-recklessness-floor) covers.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the primary or foreseeable effects of a publication on coordination, safety, and the integrity of the information environment stay within proportional limits on distribution.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Can sentients see, verify, and rely on what systems represent?*). Use it here to ask whether the primary or foreseeable effects of a publication on coordination, safety, and the integrity of the information environment stay within proportional limits on distribution.
 
     **Primary assessment:** consider the primary and [Reasonably Foreseeable](truth_and_publication.md#defo26-reasonably-foreseeable) effects on:
     - coordination;
@@ -432,7 +432,7 @@ See **Anti-Segmentation Principle**.
     - good-faith error that is neither knowing falsehood nor reckless disregard for accuracy, uncertainty, context, or material limits of interpretation.
 <a id="publication-truthfulness-and-recklessness-floor-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation, and to tell knowing falsehood or reckless disregard apart from good-faith observation.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Can sentients see, verify, and rely on what systems represent?*). Use it here to ask whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation, and to tell knowing falsehood or reckless disregard apart from good-faith observation.
 
     **Primary assessment:** under [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint) and [Good Faith](truth_and_publication.md#defa-i4-good-faith), separate good-faith observation and bounded interpretation from knowing falsehood, or reckless disregard for:
     - accuracy;
@@ -489,7 +489,7 @@ See **Anti-Segmentation Principle**.
     - **Covers:** disclosure that can enable someone to exploit safeguards, including how good-faith security researchers publish their findings.
     - **Rule:**
       - **a real route for researchers:** good-faith security researchers must have a usable route, free of retaliation, to publish low-risk information, including notice that a flaw exists and detail that does not enable an exploit. Publication by researchers is not itself prohibited disclosure; and
-      - **dangerous detail waits:** detail that enables an exploit, or is otherwise high-risk, must wait until the fix is complete, or until the justification for a **Type S** (or equivalent) restriction ends under the Subcore 4-A (*Data Types*) **Type O** summary rules.
+      - **dangerous detail waits:** detail that enables an exploit, or is otherwise high-risk, must wait until the fix is complete. Alternatively, it waits until the justification for a **Type S** (or equivalent) restriction ends under the Subcore 4-A (*Data Types*) **Type O** summary rules.
   - **Out of scope:** this entry does not govern:
     - blanket secrecy with no trade-off against exploitation;
     - ordinary transparency disclosure that does not help anyone get around safeguards; or
@@ -580,7 +580,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** the point at which a duty to communicate an issue, such as a weakness, a risk, a failure, or a finding, falls due: when the one who holds the duty has obtained confidence in the information needed to communicate the issue accurately.
+    - **Covers:** The point at which a duty to communicate an issue — such as a weakness, a risk, a failure, or a finding — falls due. It falls due when the one who holds the duty has obtained confidence in the information needed to communicate the issue accurately.
     - **Rule:**
       - **accurate, not complete:** confidence means enough checked information to state what the issue is, what it could affect, what is being done about it, and what is still uncertain, without misleading. It does not need certainty or a finished investigation: what is uncertain is said to be uncertain, under [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
       - **sought with diligence:** the one who holds the duty seeks that confidence with the care and speed the stakes call for, under [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Risk](safety_resilience_emergency.md#defc-s65-risk), and records when it was reached;
@@ -593,7 +593,7 @@ See **Anti-Segmentation Principle**.
 <a id="communication-confidence-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether those who rely on a system learned of an issue as soon as it could be told accurately, and whether what they were told was accurate about what was known and what was uncertain.
+    - **use it here to ask:** whether those who rely on a system learned of an issue as soon as it could be told accurately. Check also whether what they were told was accurate about what was known and what was uncertain.
 
     **Primary assessment:** compare, from the record of the issue:
     - when the issue was found;

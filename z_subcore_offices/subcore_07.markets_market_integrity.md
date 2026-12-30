@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Market Integrity Office**, which follows Public Financial Supervision Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Market Integrity Office**, which follows Public Financial Supervision Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Market Integrity Office*); [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
 > **Read with:** [Article II](../core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Article XXII-A](../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*), and [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*).
@@ -157,7 +157,7 @@ The office maintains a public Market Concentration Register across essential goo
 
 Proposed mergers, acquisitions, and exclusive-control agreements above published thresholds are notified to the office before closing:
 
-- **Independent assessment:** within a published review window set in adopted implementation text, the office assesses whether the transaction would cross a consolidation ceiling, raise switching costs, acquire a nascent competitor to shelve it, or impair info-sphere plurality under [Article XXII-A](../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*).
+- **Independent assessment:** Within a published review window set in adopted implementation text, the office assesses whether the transaction would cross a consolidation ceiling, raise switching costs, or acquire a nascent competitor to shelve it. It also assesses whether it would impair info-sphere plurality under [Article XXII-A](../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*).
 - **Forum referral and interim hold:** where the office finds a material violation of the consolidation ceiling or anti-domination floor, it publishes its assessment and petitions an Institutional Forum for an interim hold and binding block or divestiture order.
 
 <a id="5-durable-use-repair-and-anti-lock-in-investigations"></a>
@@ -184,14 +184,14 @@ The office investigates and tests market offerings against [Article II](../core_
   - [Article II-A](../core_04.000_rights_part_a.md#article-ii-a-material-stewardship-and-lifecycle-honesty) (*Material Stewardship and Lifecycle Honesty*);
   - [Article II-B](../core_04.000_rights_part_a.md#article-ii-b-repair-maintenance-and-independent-servicing) (*Repair, Maintenance, and Independent Servicing*); and
   - [Article II-C](../core_04.000_rights_part_a.md#article-ii-c-designed-obsolescence-and-incentive-discipline) (*Designed Obsolescence and Incentive Discipline*).
-- **Post-sale access and operator shutdown:** it investigates unlawful retroactive feature removal, hidden recurring charges, and failure to provide transition or local-use continuity when an operator shuts down a networked product under [Article II-D](../core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) (*Post-Sale Access and Subscription Integrity*) and [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*).
+- **Post-sale access and operator shutdown:** It investigates unlawful retroactive feature removal, hidden recurring charges, and failure to provide transition or local-use continuity when an operator shuts down a networked product. Those duties come from [Article II-D](../core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) (*Post-Sale Access and Subscription Integrity*) and [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*).
 
 <a id="52-portability-and-interoperability"></a>
 #### 5.2 Portability and Interoperability
 
 The office investigates lock-in across digital platforms, hosted services, and essential ecosystems:
 
-- **Exit without penalty:** it tests whether sentients and small institutions can export their data in open formats and move to a competing provider without punitive friction under [Article XXIV-A](../core_04.030_rights_part_d.md#article-xxiv-a-portability-rights) (*Portability Rights*) and [Article XXIV-C](../core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*).
+- **Exit without penalty:** it tests whether sentients and small institutions can export their data in open formats and move to a competing provider without punitive friction. This enforces [Article XXIV-A](../core_04.030_rights_part_d.md#article-xxiv-a-portability-rights) (*Portability Rights*) and [Article XXIV-C](../core_04.030_rights_part_d.md#article-xxiv-c-anti-lock-in-rule) (*Anti-Lock-In Rule*).
 - **Technical verification:** where an operator claims technical impossibility, the office may commission independent testing against the open standards of the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office) and refer unresolved violations to a Technical Forum Domain.
 
 <a id="6-honest-markets-and-vulnerable-service-protection"></a>

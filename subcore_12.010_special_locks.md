@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in the former Chapter Eighteen (*Violation Consequences*), now Chapter Twelve (*Violation Consequences*), as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Twelve (*Violation Consequences*) keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in the former Chapter Eighteen (*Violation Consequences*), now Chapter Twelve (*Violation Consequences*), as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Twelve (*Violation Consequences*) keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
 >
 > **Upstream:** [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) and [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 > **Downstream:** [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
@@ -224,7 +224,7 @@ The following cases count as qualifying institutional use:
 
 - **Directing, hiding, and false statements:**
   - directing the institution or enterprise, or knowingly operating it, to carry out the violation or to get around a duty, check, remedy, certification, or forum order;
-  - hiding who controls, has an interest in, or owns the institution or enterprise, through a nominee, shell, front, or relabeling, either to hold authority the subject was barred from or to defeat the [formation check](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (*Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity*);
+  - hiding who controls, has an interest in, or owns the institution or enterprise, through a nominee, shell, front, or relabeling. That applies whether done to hold authority the subject was barred from or to defeat the [formation check](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (*Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity*);
   - knowingly making, signing, or causing a materially false statement or piece of evidence, whether or not the falsehood hides who has control:
     - **What is false:**
       - a formation check statement; or
@@ -289,7 +289,7 @@ Lifting or narrowing the lock requires structural change, verified authenticity,
   - **Who reviews:** an independent review, run outside the institution or enterprise concerned and outside any institution whose authority the lock limits.
   - **When the lock can change:** when the independent restoration finding above is made.
   - **Closer scrutiny:** use of an institution to carry out a violation gets a closer look when it was intentional, concealed, repeated, retaliatory, or changed the outcome of a matter.
-  - **Risk qualifiers** ([Chapter Twelve §4.1.3 Risk Qualifiers](core_12.000_violation_consequences.md#413-risk-qualifiers)): if it is unclear whether the same use will happen again, that doubt counts as risk, and the lock may need to keep the sentient away from nominee, shell, and proxy networks that would recreate the risk.
+  - **Risk qualifiers** ([Chapter Twelve §4.1.3 Risk Qualifiers](core_12.000_violation_consequences.md#413-risk-qualifiers)): If it is unclear whether the same use will happen again, that doubt counts as risk. The lock may need to keep the sentient away from nominee, shell, and proxy networks that would recreate the risk.
 
 <a id="334-effect-and-limits"></a>
 
@@ -299,7 +299,7 @@ The lock operates strictly within its gated pathway and never triggers on honest
 
 - **Gate effect:** While the lock is outstanding, the outstanding-lock gate in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the gated pathway and no further.
   - The institution or enterprise is not stopped. It must fill the authority again with another lawful holder.
-  - An institution that knowingly seats the subject in the gated pathway, directly or through a nominee, or anyone who knowingly forms a successor for the subject (before the lock, knowing of the case that leads to it, included), commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
+  - An institution commits evasion of the lock if it knowingly seats the subject in the gated pathway, directly or through a nominee. Anyone who knowingly forms a successor for the subject (including before the lock, knowing of the case that leads to it) also commits evasion under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
   - An institution filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
   - Where only the grounds for an Interim Hold are met, no lock attaches and the Interim Hold that **Article XIII-A** (*Locks and Holds on Institutional Authority*) provides applies instead ([Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks)).
 - **Honest error:** A statement that is wrong without the subject's knowledge is a defect to log and correct under [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check). It is not a trigger. Knowledge is shown by verified facts, such as what the subject knew, controlled, or received, and is not presumed from the falsity alone.
@@ -499,7 +499,7 @@ The lock prevents the dissolved operation from returning under a new label witho
   - The lock follows the activity and the control, not the label. A change of name, form, seat, or holder does not take an entity outside it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Does not by itself restrict:**
   - **Other parties and buyers:**
-    - any sentient forming or leading a different Operating Party, including one that does similar work and including a sentient who ran the dissolved Chartered Party alone or with others, so long as it is not one of the entities above and no lock on that sentient bars it;
+    - any sentient forming or leading a different Operating Party, including one that does similar work and including a sentient who ran the dissolved Chartered Party alone or with others. That holds so long as it is not one of the entities above and no lock on that sentient bars it;
     - a good-faith purchaser, an independent successor created by a structural-separation order under [Subcore 12-C §8 Supervised Operation and Receivership](subcore_12.030_consequence_orders_dissolution.md#8-supervised-operation-and-receivership), a workers' cooperative formed by the workers, or an arm's-length buyer under the order;
   - **Members and named successors:**
     - members, workers, and dependents of the dissolved Chartered Party joining, working in, or being served by another Operating Party;
@@ -522,7 +522,7 @@ Both the permanent and restorable forms stay open to independent review and neve
     - Where the order records pervasive anti-constitutional conduct or unremedied Irreversible Harm under [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment), nothing runs with time. Passage of time, apology, a resolved cause, prior contribution, capital, a change of holders, or a change of name or form cannot lift the lock by itself.
     - It ends only on a published finding of independent review that the dissolution order was set aside under [Subcore 12-C §12 Review, Fairness, and Enforcement](subcore_12.030_consequence_orders_dissolution.md#12-review-fairness-and-enforcement) or that material new verified facts show the violation finding it rested on was wrong.
   - **Restorable form:**
-    - Where the order records neither permanent-lock ground, the lock ends on a published finding of independent review that the cause the order found is resolved, the remedy owed is delivered, the safeguards that would stop a repeat are in place, and a return is safer than continued exclusion for the protected interests.
+    - Where the order records neither permanent-lock ground, the lock ends on a published finding of independent review that the cause the order found is resolved and the remedy owed is delivered. That independent review must also confirm that safeguards to stop a repeat are in place and that a return is safer than continued exclusion for the protected interests.
     - Apology, prior contribution, capital, or a change of name or form cannot satisfy that finding of independent review by itself.
 - **Review route and reassessment:**
   - **Who reviews:** an independent review, run outside the dissolved Chartered Party, outside the issuing panel, and outside any institution whose authority the lock limits.
@@ -542,7 +542,7 @@ Both the permanent and restorable forms stay open to independent review and neve
 The lock applies strictly through look-through evidence, protects archived System states, and does not constitute a violation finding against former members:
 
 - **Gate effect:**
-  - While the lock stands, the Operating Party lock gate in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the dissolved Chartered Party and the entities named above, and to any sentient who would take or exercise governing, controlling, or owning authority in one of them. It does not apply to a different Operating Party.
+  - While the lock stands, the Operating Party lock gate in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the dissolved Chartered Party and the entities named above. It also applies to any sentient who would take or exercise governing, controlling, or owning authority in one of them, but not to a different Operating Party.
   - The party that says an entity is caught bears the burden of showing it, by look-through on verified facts, and an entity may keep operating while the forum decides unless the forum finds a specific risk.
 - **Systems:**
   - For a System, the lock bars re-launching or operating the retired System, or a successor that carries on the same operation under the same steward control. It does not reach state-bearing components held in archive or sealed custody under **CS-4.350 §8** (*Preservation during Adoption Transition*), and it restricts no sentient.
@@ -719,11 +719,11 @@ The lock attaches to each sentient whose own verified conduct was such a failure
 A risk is *at scale* when it is material to others under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) and either what carries it is Class C or higher, or it could cause [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) to anyone. The lock closes risk-management influence at scale and reduces ongoing operations to a safe scale without touching ordinary work or passive holdings:
 
 - **Gated pathway:**
-  - **Positions:** every office, seat, role, contract, or arrangement, in any field, through which the subject can decide, approve, direct, set the conditions for, advise on, audit, or otherwise influence how a material risk at scale to others is taken or managed;
+  - **Positions:** every office, seat, role, contract, or arrangement in any field through which the subject can decide, approve, direct, or set the conditions for material risk at scale to others. This also includes positions that advise on, audit, or otherwise influence how such risk is taken or managed;
   - **Expansion:** beginning or expanding material risk-taking at scale, in any field, by taking on new authority, by forming, leading, controlling, or owning an Operating Party that does, or by more reach, users, automation, speed, or leverage;
   - **Money for control:** funding such risk-taking in exchange for control over it; and
   - **Through others:** doing any of these through a nominee, proxy, system, or successor.
-- **Reduction by default:** what the subject runs is brought down to a scale at which its risks are no longer material risks at scale, or under another lawful holder who is shown ready for them by the test in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) (blocker 6, *Not ready for the risks*).
+- **Reduction by default:** What the subject runs is brought down to a scale at which its risks are no longer material risks at scale. Alternatively, it moves under another lawful holder shown ready for them by the test in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) (blocker 6, *Not ready for the risks*).
   - **Safe handover first:** the reduction is staged so that those who depend on the activity are not cut off before substitutes are in place.
   - **On an Operating Party:** it is carried out as a contraction order under [Subcore 12-C §7 Contraction Order](subcore_12.030_consequence_orders_dissolution.md#7-contraction-order). It reduces the activity and does not dissolve the Operating Party.
   - **A forum may reverse it:** on verified evidence of diligent behavior, shown in conduct and not in assurances, the forum may reverse or soften the reduction, in whole or in part, with reasons. It may not return the subject to a closed position that way. Only *Early easing, in steps* below or the end of the lock can.
@@ -735,7 +735,7 @@ A risk is *at scale* when it is material to others under [Domain-Specific Materi
   - **Holdings and protections:**
     - passive holdings, such as shares, savings, and funds:
       - **What is open:** the subject may keep and acquire them, and receive what they pay.
-      - **What is closed:** the subject may not use them for any influence over risk. The subject may not vote them on how material risks at scale are taken or managed or on who holds the positions that manage them, take a board seat on their strength, give directions, or attach conditions to the money. Money given in exchange for control stays closed.
+      - **What is closed:** the subject may not use them for any influence over risk. The subject may not vote them on how material risks at scale are taken or managed, or on who holds the positions that manage them. Nor may the subject take a board seat on their strength, give directions, or attach conditions to the money. Money given in exchange for control stays closed.
       - **Sway in practice:** a holding that gives sway in practice, such as by its size, a side agreement, a debt, or a threat to withdraw it, is not passive; or
     - the protections in [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict), including speech, petition, testimony, defense, protected reporting, and the subject's own vote.
 
@@ -747,7 +747,7 @@ The lock's base term scales with the criticality of the risk mishandled and doub
 
 - **How long it lasts:**
   - **Setting the term:**
-    - **The base term follows the class:** it is five times a certification interval of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class, so that the more critical the system or Institution that carried the risk, the longer the term.
+    - **The base term follows the class:** It is five times a certification interval of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*Review cadence*), taken in reverse order of class. Thus, the more critical the system or Institution that carried the risk, the longer the term.
 
       A shorter certification interval that an adopter sets does not shorten it:
       - **Classes A, B, and C:**
@@ -804,7 +804,7 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
 
 The lock denies outside means for unlawful or negligently unsafe instantiation without intruding into any sentient's body or mind:
 
-- **Gated pathway** ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)): creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct — directly or through an intermediary, affiliate, shell, successor, or controlled system.
+- **Gated pathway** ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)): creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct. This applies directly or through an intermediary, affiliate, shell, successor, or controlled system.
 - **Finding:** a verified violation finding — still open or not repaired in a way that matters — of:
   - [*Instantiation Consent*](z_subcore_definitions/development_family_care.md#defp-s43-instantiation-consent) or one of the Articles below, including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote:
     - **Article VIII-C** (*Creating New Sentients*) (for a gap in required teaching, only where the creator refuses or keeps failing to fix it);
@@ -839,7 +839,7 @@ Lifting the lock requires independent technical verification of structural safet
 The lock never reaches bodily reproduction and never harms or deletes any existing sentient:
 
 - **Never bodily reproduction:** this lock never reaches bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*) for every sentient.
-- **Never harms existing sentients** (**Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*)): it never reduces the rights of, or authorizes deleting, terminating, or altering, any sentient already created.
+- **Never harms existing sentients** (**Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*)): it never reduces the rights of any sentient already created. Nor does it authorize deleting, terminating, or altering any such sentient.
 - **Protections preserved:** [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) applies in full.
 
 ---

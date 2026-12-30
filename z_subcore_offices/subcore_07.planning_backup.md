@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Backup Office**. It was added on 2026-12-12.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Backup Office**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Backup Office*); [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
 > **Read with:** [Subcore 19-G Public Function Handover](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover), [Chapter Two §15.8 Emergency Reserve Roster](../core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
@@ -139,12 +139,12 @@ The office keeps a **reserve corps**: sentients who have passed its training in 
 
 The corps supports public institutions in four ways:
 
-- **Lending staff:** the office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed, and to an institution that is over capacity or in handover, to work inside that institution under its rules.
+- **Lending staff:** The office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed. It also lends members to an institution that is over capacity or in handover, to work inside that institution under its rules.
 - **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its candidate pool, like any other candidate, under [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition). Membership in the corps gives no seat by itself.
-- **Moving to permanent staff:** where a surge persists under [Subcore 7-A §6.5 Persistent Surge](../subcore_07.010_independent_body_requirements.md#65-persistent-surge), a member lent to that Independent Office or Forum may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
-- **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](../subcore_19.070_public_function_handover.md#8-the-receiving-body).
+- **Moving to permanent staff:** Where a surge persists under [Subcore 7-A §6.5 Persistent Surge](../subcore_07.010_independent_body_requirements.md#65-persistent-surge), a member lent to that Independent Office or Forum may move to its permanent staff by consent. The office's own funding floor rises at the same time so that it can restore its corps to its published size.
+- **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself. This applies only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](../subcore_19.070_public_function_handover.md#8-the-receiving-body).
 
-The corps also has a standing place in public draws. At each drawing facility, at least one trained member is always among the technical staff, and another is among the auditors, under [Subcore 19-D §9.5 The On-Site Team](../subcore_19.040_sortition_integrity.md#95-the-on-site-team).
+The corps also has a standing place in public draws. At each drawing facility, at least one trained member is always among the technical staff, and another is among the auditors, under [Subcore 19-D §9.6 The On-Site Team](../subcore_19.040_sortition_integrity.md#96-the-on-site-team). Other trained members are the picking group in each membership draw and pool draw, under [Subcore 19-D §10.3 The Membership Draw and the Pool Draws](../subcore_19.040_sortition_integrity.md#103-the-membership-draw-and-the-pool-draws).
 
 <a id="42-what-it-never-takes-on"></a>
 #### 4.2 What It Never Takes On
@@ -204,8 +204,8 @@ A trainee, or a sentient leaving another public institution, may join the reserv
 
 When an Independent Office or Forum runs short of candidates, the office trains more:
 
-- **Seen without waiting:** the office learns that an Independent Office's or Forum's candidate pool has fallen below its published minimum under [Subcore 19-D §8.3 When Candidates Are Scarce](../subcore_19.040_sortition_integrity.md#83-when-candidates-are-scarce) from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing), with no notice needed from the Independent Office or Forum, and publishes that the pool is thin.
-- **Training directed to the gap:** the office at once directs training resources to the competency domains of that Independent Office's or Forum's competency gate, under a published plan with a target date, so that more sentients can prepare to meet it.
+- **Seen without waiting:** The office learns from its staffing view under [§6.2 Watching Staffing](#62-watching-staffing) that an Independent Office's or Forum's candidate pool has fallen below its published minimum under [Subcore 19-D §8.3 When Candidates Are Scarce](../subcore_19.040_sortition_integrity.md#83-when-candidates-are-scarce). No notice is needed from the Independent Office or Forum, and the office publishes that the pool is thin.
+- **Training directed to the gap:** the office at once directs training resources to the competency domains of that Independent Office's or Forum's competency gate. It does so under a published plan with a target date, so that more sentients can prepare to meet it.
 - **No shortcut to a seat:** the training prepares sentients to meet the competency gate and never lowers it. Finishing a course gives no place in the pool and no seat by itself: a trainee enters the pool by applying and passing the competency gate, and is seated only if drawn by lot.
 - **Results reported:** each yearly report lists every thin pool it found, the training given, and how many trainees then passed the competency gate.
 
@@ -239,7 +239,7 @@ Before any handover, the office helps institutions prepare:
 
 The office watches the staffing of every public institution so that it can act before staff runs short:
 
-- **Staffing view:** every public institution, each Independent Office or Forum included, gives the office standing access to its staffing figures, kept current on a published cycle: filled and open decision seats and staff posts, candidate pool sizes against their published minimums, upcoming term ends, and workload against published capacity.
+- **Staffing view:** Every public institution, each Independent Office or Forum included, gives the office standing access to its staffing figures, kept current on a published cycle. Those figures cover filled and open decision seats and staff posts, candidate pool sizes against their published minimums, upcoming term ends, and workload against published capacity.
 
   The figures are counts, never personal data about any sentient;
 - **Acting early:** the office publishes alert thresholds for these figures and acts when a figure crosses one, without waiting to be asked.
@@ -257,7 +257,7 @@ Once handovers happen, the office tracks them in public:
   - publishes measures of each institution's handovers against their tolerances;
   - proposes the tolerances from its register, for each governing authority to set; and
   - publishes the statistical method it uses, which the Public Audit Office verifies.
-- **Chronic handovers:** when its measures show an institution's handovers to be chronic, the office files a capacity-failure claim with an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](../core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 19-G §10.3 When Handovers Are Chronic](../subcore_19.070_public_function_handover.md#103-when-handovers-are-chronic) provides.
+- **Chronic handovers:** When its measures show an institution's handovers to be chronic, the office files a capacity-failure claim with an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums). That filing runs under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](../core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), as [Subcore 19-G §10.3 When Handovers Are Chronic](../subcore_19.070_public_function_handover.md#103-when-handovers-are-chronic) provides.
 
 <a id="7-working-with-other-institutions"></a>
 ### 7. Working with Other Institutions

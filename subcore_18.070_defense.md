@@ -104,7 +104,7 @@ The defense forces may be used only to:
 
 The defense forces may never:
 
-- **Police at home:** enforce the law against the adopter's own sentients, control crowds, or break up assemblies, except as a typed emergency under Chapter Seventeen §8 (*Emergencies*) expressly allows, and then under civilian command and the rules of the Special Enforcement Office;
+- **Police at home:** enforce the law against the adopter's own sentients, control crowds, or break up assemblies. The sole exception is where a typed emergency under Chapter Seventeen §8 (*Emergencies*) expressly allows it, under civilian command and the rules of the Special Enforcement Office;
 - **Take part in politics:** act for or against any party, candidate, or lawful political cause, or take any role in an election beyond the logistics the Electoral Office asks for;
 - **Watch the adopter's own sentients:** collect information about the adopter's own sentients, except about a member of the forces under §7 (*Oversight*); or
 - **Hold weapons of mass harm** except as [Weapons of Mass Harm](z_subcore_definitions/force_and_coercion.md#defa46-weapons-of-mass-harm) and **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*) allow.
@@ -162,8 +162,8 @@ Senior officers and the rules they fight under are approved on these terms:
 The forces are sent into action on these terms:
 
 - **Assembly vote:** any use of force beyond the adopter's territory, and any deployment into armed conflict, needs a recorded vote of the assembly before it begins;
-- **Attack under way:** to meet an armed attack already under way, the Defense Commissioner may act first and tells the assembly and the executive at once, but the assembly must confirm within the deployment confirmation window of 72 hours, or the forces withdraw as soon as they safely can;
-- **Fixed term:** each authorization states its aim, its area, and its end date, and lapses on that date unless the assembly renews it with a fresh review under **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-C (*Conscription, Emergency-Force Normalization, and Force Accountability*); and
+- **Attack under way:** To meet an armed attack already under way, the Defense Commissioner may act first and tells the assembly and the executive at once. The assembly must confirm within the deployment confirmation window of 72 hours, or the forces withdraw as soon as they safely can;
+- **Fixed term:** Each authorization states its aim, its area, and its end date. It lapses on that date unless the assembly renews it with a fresh review under **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-C (*Conscription, Emergency-Force Normalization, and Force Accountability*); and
 - **Emergencies and treaties:**
   - **Emergencies:** an emergency the executive declares under Chapter Seventeen §8 (*Emergencies*) may ask for the forces, but only the Defense Commissioner may send them, within the limits of the declaration and of §3 (*Mission and Limits*); and
   - **Treaties:** a treaty commitment never substitutes for the assembly's vote on a particular deployment.
@@ -235,8 +235,8 @@ What the forces need, and how ready they are, is judged by others as well as by 
 
 Arms are bought and transferred openly:
 
-- **Open procurement:** the forces buy through the Public Contracting Office, including by [Public Contracting Office §4.1 Standing Contracts](z_subcore_offices/subcore_07.finance_contracting.md#41-standing-contracts), and a purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
-- **Arms transfers:** the adopter sells or gives arms abroad only by a published decision of the assembly, and never where the arms are likely to be used against **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*).
+- **Open procurement:** The forces buy through the Public Contracting Office, including by [Public Contracting Office §4.1 Standing Contracts](z_subcore_offices/subcore_07.finance_contracting.md#41-standing-contracts). A purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
+- **Arms transfers:** The adopter sells or gives arms abroad only by a published decision of the assembly. It never transfers arms where they are likely to be used against **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*).
 
 <a id="7-oversight"></a>
 ### 7. Oversight
@@ -254,8 +254,8 @@ Arms are bought and transferred openly:
 
 Subcore 18-F (*Exceptional Powers Oversight*) applies in full. In addition:
 
-- **Every use of force reviewed:** the Exceptional Powers Review Office reviews every use of force by the forces that causes a death or serious injury, and every complaint of a violation of **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*);
-- **Security within the forces:** the forces may look into a member's own conduct for security reasons only under the protocol of [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*), and pass any suspicion of spying, sabotage, or hostile infiltration to the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office);
+- **Every use of force reviewed:** The Exceptional Powers Review Office reviews every use of force by the forces that causes a death or serious injury. It also reviews every complaint of a violation of **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*);
+- **Security within the forces:** The forces may look into a member's own conduct for security reasons only under the protocol of [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*). They pass any suspicion of spying, sabotage, or hostile infiltration to the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office);
 - **Straight to the assembly:** the oversight panel and the Defense Readiness Office report to the assembly on their own, never through the Defense Commissioner; and
 - **Lessons:** a failure in an operation is analyzed under the Public Root-Cause Evaluation Office's rules, and its lessons are published once the details are released.
 

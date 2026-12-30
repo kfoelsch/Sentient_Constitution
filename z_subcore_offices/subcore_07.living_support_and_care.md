@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Support and Care Office**, which follows Public Data Protection Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Support and Care Office**, which follows Public Data Protection Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Support and Care Office*); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*).
 > **Read with:** [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), [Article VI-D](../core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*), and [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*).
@@ -149,7 +149,7 @@ The Public Support and Care Office is an Independent Office and meets [Chapter S
 The office delivers the statutory survival and economic floor on these terms:
 
 - **Low-friction access:** intake is available face to face, by voice, on paper, and digitally in plain language and accessible formats. Where a sentient faces immediate hunger or destitution, same-day emergency subsistence relief issues on self-attestation, verified afterward without humiliating intrusion.
-- **No punitive cliffs:** where a benefit phases out as earned income rises, the office administers smooth, gradual tapers enacted in statute and flags any statutory cliff that creates a net loss from working to the governing authority and the [Public Policy Office](subcore_07.planning_policy.md#public-policy-office).
+- **No punitive cliffs:** where a benefit phases out as earned income rises, the office administers smooth, gradual tapers enacted in statute. It flags any statutory cliff that creates a net loss from working to the governing authority and the [Public Policy Office](subcore_07.planning_policy.md#public-policy-office).
 - **Continuation during review:** an existing survival-floor payment is never halted without advance plain-language written notice and an opportunity to contest. If challenged, payment continues until a Sentient Forum decides the matter.
 
 <a id="42-adequacy-monitoring"></a>
@@ -176,7 +176,7 @@ Where sentients have the money but find nothing to buy, the office tells the one
 
 The office supports care relationships on three principles:
 
-- **Caregiver recognition and respite:** family and community caregivers providing intensive care for developing, elderly, or disabled sentients qualify for direct care stipends, scheduled respite care, and emergency backup care so caregivers can rest under [Article III-E](../core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
+- **Caregiver recognition and respite:** family and community caregivers providing intensive care for developing, elderly, or disabled sentients qualify for direct care stipends, scheduled respite care, and emergency backup care. This ensures caregivers can rest under [Article III-E](../core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
 - **Non-separation first:** when a household with developing or dependent sentients faces material strain, the office supplies material, housing-linked, and respite support first. Lack of income or disability is never treated as a basis to separate a family.
 - **Graduated voice:** support plans for developing sentients involve them directly in proportion to their growing capability under [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
 

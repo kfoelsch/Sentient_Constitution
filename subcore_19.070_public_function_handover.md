@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-G**. It was added on 2026-12-12.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-G**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover); [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
 > **Read with:** [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (*Scaling*).
@@ -180,7 +180,7 @@ Automatic transfer follows these rules:
 - **No order needed:** when a trigger is met, the work moves to the next receiver in the handover line at once. No forum, backup, or governing authority has to order it, and no one may hold it back.
 - **Asking early:** an institution that sees it will not finish in time or fairly hands the work over before the window ends, and publishes that it has done so. Handing over early is never held against it.
 - **Anyone may point it out:** any affected sentient, and any institution that oversees the institution, may tell the institution and the next receiver that a trigger is met. Where the institution disputes it, the work moves meanwhile and the dispute goes to a forum.
-- **Forums only for disputes and chronic problems:** a forum takes part only to settle a dispute about a handover under §6 (*Sentients and Clocks*) or §7 (*Resources Follow the Work*), or, as an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), to examine an institution whose handovers have become chronic under §10 (*Watching Handover Patterns*).
+- **Forums only for disputes and chronic problems:** A forum takes part only to settle a dispute about a handover under §6 (*Sentients and Clocks*) or §7 (*Resources Follow the Work*). As an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), it may also examine an institution whose handovers have become chronic under §10 (*Watching Handover Patterns*).
 
 <a id="44-overflow"></a>
 #### 4.4 Overflow
@@ -237,7 +237,7 @@ Data transferred in a handover keeps its full protections and audit trail:
 
 - **Same protections:** each data type keeps the handling that [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) sets for it, and personal data moves only as far as the matter needs.
 - **Logged:** each transfer is logged, and the sentient named is told unless a forum orders otherwise for a stated time.
-- **Across adopters:** data that crosses to another adopter goes no further than the gatekeeper checks of [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) allow for that kind of data, and stays under the protections of the adopter it came from.
+- **Across adopters:** data that crosses to another adopter goes no further than the gatekeeper checks of [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) allow for that kind of data. It stays under the protections of the adopter it came from.
 
 <a id="6-sentients-and-clocks"></a>
 ### 6. Sentients and Clocks
@@ -389,7 +389,7 @@ The Public Backup Office publishes key performance indicators for the handovers 
 - **What is measured and accepted:**
   - **What is measured:** at least how often handovers start, and how long they last.
   - **Tolerance:** each governing authority publishes, for each kind of public function, the range of these measures it accepts, proposed by the Public Backup Office from its register:
-    - Tolerances are reviewed by class at each certification or recertification of the institution, on the certification interval its class sets under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*), so that the institutions that matter most are reviewed most often.
+    - Tolerances are reviewed by class at each certification or recertification of the institution, on the certification interval its class sets under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*). That ensures the institutions that matter most are reviewed most often.
 - **How it is read:**
   - **Method:** the Public Backup Office publishes the statistical method, including the control limits it uses, the signals it treats as special causes, and the confidence a finding needs. Every finding under this section states that confidence.
   - **Thin data:** until an institution has enough data of its own for a finding at that confidence, its figures are read against comparable institutions at the same adopter or under standing agreements. Where neither gives enough data, the count rule in §10.3 (*When Handovers Are Chronic*) applies.
@@ -429,7 +429,7 @@ Handovers of a function are **chronic** when any of these holds:
 
 - **Brought automatically:** the Public Backup Office files a capacity-failure claim with an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), with its findings. Any affected sentient may file one too.
 - **What the Integrity Forum does:** it finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders it fixed by a date it sets. Root-cause review under [Subcore 18-A §6 Root-Cause Evaluation](subcore_18.010_special_enforcement.md#6-root-cause-evaluation) applies.
-- **System problems go to those who set the system:** where the process is in control but out of tolerance, the order goes to the institution's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
+- **System problems go to those who set the system:** This applies where the process is in control but out of tolerance. The order goes to the institution's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
 - **Handovers go on meanwhile:** the work keeps moving down the line while the problem is fixed.
 
 <a id="11-records-and-publication"></a>

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Creation and Invention Office**. It was added on 2026-12-08.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Creation and Invention Office**. It was added on 2026-12-08.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Creation and Invention Office*); [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*); [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*); [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*); [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*).
 > **Read with:** [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office), [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office), and [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
@@ -35,7 +35,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 **Role:** Where it sits:
 
 - **What it does:**
-  - **One office, two registries:** holding both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*) inside one Independent Office stops claimants from gaming the boundary between creative works and functional works.
+  - **One office, two registries:** One Independent Office holds both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*). Holding both together stops claimants from gaming the boundary between creative works and functional works.
   - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintains public expiry schedules, and publishes open-licensing fee schedules. Infringement disputes, injunctions, remedies, and misconduct proceedings belong to independent Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) forums.
 - **What it requires:**
   - **Voluntary for expressive works, disclosure-first for functional works:**
@@ -60,7 +60,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 
 - **Stand in the way of creation:**
   - **Gatekeep:** block, delay, or require prior approval for creating, publishing, sharing, repairing, researching, or experimenting with any expressive or functional work; or
-  - **Narrow always-open uses:** let a registration, an examination decision, or a fee schedule narrow or price out repair, safety work, interoperability, archiving, research, education, or migration under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*), or interfere with an independent prior user's continued use;
+  - **Narrow always-open uses:** let a registration, an examination decision, or a fee schedule narrow or price out repair, safety work, interoperability, archiving, research, education, or migration under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*). Also never interfere with an independent prior user's continued use;
 - **Judge or punish:** decide infringement disputes, order injunctions, seize goods, impose fines, or sanction claimants or users. It refers the documented record of these to the relevant [Technical Forum Domain](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) or [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums):
   - suspected intentional withholding of known prior art;
   - fraudulent filings; and

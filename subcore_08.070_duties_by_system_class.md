@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-G**. Until 2026-12-24 its text was in Subcore 8-A as §7
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification). It has the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-G**. Until 2026-12-24 its text was in Subcore 8-A as §7
 >
 > **Upstream:** [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), which decides the system class.
 > **Downstream:** [Subcore 8-B §4.5 Duties for the System's Class](subcore_08.020_system_alignment_certification_evaluation.md#45-duties-for-the-systems-class), which tests these duties; [CS-8.305 §8 Duties at a Glance for Each System Class](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-8-duties-at-a-glance-for-each-system-class).

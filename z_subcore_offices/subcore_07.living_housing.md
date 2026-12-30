@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Housing Office**. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Housing Office**. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Housing Office*); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 > **Read with:** [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*); [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
@@ -146,7 +146,7 @@ These rules are special to this office:
 
 - **Pressure recorded:** a request to change a figure, a finding, a funding choice, or an allocation is recorded and published.
 - **No gifts or sponsorship:** the office takes no gift, sponsorship, or paid service from a named party.
-- **Program money kept apart:** apart from the reserve in [§6.5 Money Kept Ready](#65-money-kept-ready), money for homes, help, and treatment comes from a budget line the assembly adopts and the Public Tax Office pays as a protected commitment, kept apart from the office's own running costs.
+- **Program money kept apart:** Apart from the reserve in [§6.5 Money Kept Ready](#65-money-kept-ready), money for homes, help, and treatment comes from a budget line the assembly adopts. The Public Tax Office pays it as a protected commitment, kept apart from the office's own running costs.
 - **Not paid by results:** no one is paid or ranked by how many homes they fund, how many sentients they move, or how little they spend on a case.
 
 <a id="4-watching-housing"></a>
@@ -343,7 +343,7 @@ These protections hold however the cost is divided:
 
 The office must be able to pay on the day it is needed. Its reserve under [Subcore 7-A §5.2 The Reserve](../subcore_07.010_independent_body_requirements.md#52-the-reserve) covers its programs as well as its running costs, on these terms:
 
-- **What counts:** its full yearly spending includes homes, help, treatment that it advances money for or owes a part of under [§6.4 Who Pays](#64-who-pays), housing it provides for displaced residents, and moves and purchases under [§7 Homes That Cannot Stay in Use](#7-homes-that-cannot-stay-in-use).
+- **What counts:** Its full yearly spending includes homes, help, and treatment that it advances money for or owes a part of under [§6.4 Who Pays](#64-who-pays). It also includes housing provided for displaced residents, plus moves and purchases under [§7 Homes That Cannot Stay in Use](#7-homes-that-cannot-stay-in-use).
 - **Paid back:** what owners and others repay goes back into the reserve until it is at its target.
 - **If it runs low:** the office warns the assembly before the reserve falls below its minimum. Urgent work continues, and the governing authority covers the shortfall.
 
@@ -495,7 +495,7 @@ These four offices help keep homes safe and healthy:
 These institutions help it build, buy, plan, measure, and respond:
 
 - **Contracting:** [Public Contracting Office](subcore_07.finance_contracting.md#public-contracting-office) runs its bidding, sets up its standing contracts under [Public Contracting Office §4.1 Standing Contracts](subcore_07.finance_contracting.md#41-standing-contracts), and keeps the record of how well each contractor performed;
-- **Infrastructure and other essentials:** [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office) plans public works so that new homes have water, power, and transport, and does not plan new ones for homes where a place is not viable, and [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) joins a shared plan where a place lacks homes along with food, treatment, or school places;
+- **Infrastructure and other essentials:** [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office) plans public works so that new homes have water, power, and transport, and does not plan new ones for homes where a place is not viable. [Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office) joins a shared plan where a place lacks homes along with food, treatment, or school places;
 - **Figures:** [Public Information Office](subcore_07.records_information.md#public-information-office) publishes housing statistics from the office's data; and
 - **Emergencies:** when many sentients are displaced, the office offers its funded homes and its list of empty ones to those who lead the response under [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies).
 

@@ -74,7 +74,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
           - where feasible, the rebuttal includes time bounds, periodic revalidation, and analysis of less-consolidating alternatives.
       - *Remedies, anti-nullification, and working terms:*
         - **Remedies:** Remedies for crossing a ceiling must be proportionate and may include merger limits, acquisition standstill, and structural separation, drawn from **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog**.
-        - **Anti-nullification:** Ceilings may vary by domain and jurisdiction, but may not be set so high, measured so narrowly, or enforced so weakly that they nullify the Chapter Two §11 (*Market Structure*) requirements, the [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), or the Chapter Two §11.2 (*Pro-Competition and Anti-Domination*) discipline.
+        - **Anti-nullification:** Ceilings may vary by domain and jurisdiction, but may not be set so high, measured so narrowly, or enforced so weakly that they nullify constitutional limits. Those limits include Chapter Two §11 (*Market Structure*), the [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), and Chapter Two §11.2 (*Pro-Competition and Anti-Domination*).
         - **Working terms:** the horizontal and vertical trigger lists are in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
     - **Rule:** Use the adopter-set early-warning trigger before consolidation produces the listed impairments.
     - **Not a defense:** Lawful scale below the adopted ceiling does not establish the trigger.
@@ -663,7 +663,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - credit for who made a newly created expressive work, or where it came from, under **Article XXIII-E** (*Creative and Expressive Works*), which turns on originality rather than on functional novelty.
 <a id="prior-art-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Are claims checked against real public and community knowledge before and after grant?* Use it here to test whether a claimed functional work is genuinely novel over everything already publicly accessible, not merely over formal patent databases.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Are claims checked against real public and community knowledge before and after grant?*). Use it here to test whether a claimed functional work is genuinely novel over everything already publicly accessible, not merely over formal patent databases.
   - **Primary assessment:** Assess novelty against prior art by checking:
     1. **Global and community reach:** Search technical literature, public repositories, open standards, and community-held or traditional-knowledge records — never limiting search to commercial registries.
     2. **Claimant disclosure:** Require the claimant to disclose all relevant prior art they know of at filing and during examination.
@@ -836,7 +836,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 <a id="incentive-alignment-baseline-constitutional-alignment-a"></a>
 
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether incentives stay aligned with safety, truth, trust, and meaningful agency over time — not only when short-term scores look good.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) (*Do reward structures, market power, and answerability keep duties real?*). Use it here to ask whether incentives stay aligned with safety, truth, trust, and meaningful agency over time, not only when short-term scores look good.
 
     **Primary assessment:** Apply the cluster-head primary assessment across delayed and aggregated effects under the **Depends on** bounds stated above.
 <a id="incentive-alignment-baseline-constitutional-alignment-c"></a>
@@ -881,7 +881,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Out of scope:** ordinary contracts or exchanges with fixed obligations that are not contingent claims, games of chance, or event contracts.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether bets, prediction markets, and chance-based payouts avoid rewarding unlawful harm, insider power, or twisting of public or fiduciary decisions.
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) (*Do reward structures, market power, and answerability keep duties real?*). Use it here to ask whether bets, prediction markets, and chance-based payouts avoid rewarding unlawful harm, insider power, or twisting of public or fiduciary decisions.
 
     **Primary assessment:** Such systems must satisfy [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets), including:
     - **what may be bet on:** apply [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) to the underlying events sentients may bet on or settle against;

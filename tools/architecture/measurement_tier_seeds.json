@@ -103,6 +103,21 @@
       "status": "approved",
       "ch00_category": "3.6 Accountability"
     },
+    "Competency Gate": {
+      "tier_depth": "primary_only",
+      "status": "approved",
+      "ch00_category": "3.6 Accountability"
+    },
+    "Public Draw": {
+      "tier_depth": "primary_only",
+      "status": "approved",
+      "ch00_category": "3.6 Accountability"
+    },
+    "Sortition": {
+      "tier_depth": "primary_only",
+      "status": "approved",
+      "ch00_category": "3.6 Accountability"
+    },
     "Primary Role": {
       "tier_depth": "primary_only",
       "status": "approved",
