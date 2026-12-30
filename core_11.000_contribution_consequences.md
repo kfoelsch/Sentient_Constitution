@@ -110,15 +110,17 @@ Decide contribution consequences in this order:
 
 Recency is a **Question 3 clearance and readiness input** and has no other use. It changes no slot, measurement, or descriptor ([Subcore 10-F §3.3 Facts and Measurements Stay Fixed](subcore_10.060_standing_integration.md#33-facts-and-measurements-stay-fixed)), and it does not change a Chapter Ten (*Standing Assessment*) contribution Standing Record or historical recognition. Contribution credit has the same half-life, but fades by its own simpler rule under section 4.6.4.
 
-For a current trust-, role-, authority-, oversight-, or recognition-sensitive decision, the standing system must **automatically** calculate currentness weight for each applicable verified contribution. No additional manual approval is required for an uncontested contribution when verified inputs and the published formula (or a stricter published role-specific rule) produce a determinate result. The process must run seamlessly unless the contribution—or the inputs used to weight it—is contested, uncertain, or otherwise requires review under [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity).
+For a current trust-, role-, authority-, oversight-, or recognition-sensitive decision, the standing system must **automatically** calculate currentness weight for each applicable verified contribution. No additional manual approval is required for an uncontested contribution when verified inputs and the published weight table (or a stricter published role-specific rule) produce a determinate result. If the Standing Network fails, the weight is read by hand from the same table. The process must run seamlessly unless the contribution—or the inputs used to weight it—is contested, uncertain, or otherwise requires review under [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity).
 
-The formula, an illustrative table, and the integration record's contents are in [Subcore 11-A — §3 Currentness Calculation](subcore_11.010_recency_competency_clearance.md#3-currentness-calculation). Its guarantees are:
+The weight table and the integration record's contents are in [Subcore 11-A — §3 Currentness Calculation](subcore_11.010_recency_competency_clearance.md#3-currentness-calculation). Its guarantees are:
 
-- **Default rate:** unless a stricter published role-specific rule applies, current weight halves every ten years, calculated by whole days.
-- **Each contribution separately:** the weight applies to each contribution on its own. After 50 years a contribution stays in the historical record but supplies no current clearance weight, and continuing contribution may be shown by current Standing Records.
-- **No recency for unresolved violation:** the passage of time alone never corrects, remedies, supersedes, or resolves a violation.
-- **Contest keeps the calculation:** a contested contribution keeps its automatic calculation, preserved and inspectable, while the contest is reviewed, and the historical contribution record is not erased.
-- **Shown on the integration record:** the integration record shows, for each contribution, the basis and result of its weight and any stricter rule used.
+- **How weight is set:**
+  - **Default rate:** unless a stricter published role-specific rule applies, a contribution keeps its full weight until it is one half-life old, which is ten years, and its weight halves at each full half-life.
+  - **Each contribution separately:** the weight applies to each contribution on its own. After 50 years a contribution stays in the historical record but supplies no current clearance weight, and continuing contribution may be shown by current Standing Records.
+- **Limits and records:**
+  - **No recency for unresolved violation:** the passage of time alone never corrects, remedies, supersedes, or resolves a violation.
+  - **Contest keeps the calculation:** a contested contribution keeps its automatic calculation, preserved and inspectable, while the contest is reviewed, and the historical contribution record is not erased.
+  - **Shown on the integration record:** the integration record shows, for each contribution, the basis and result of its weight and any stricter rule used.
 
 <a id="32-competency-bars-and-clearances"></a>
 #### 3.2 Competency Bars and Clearances

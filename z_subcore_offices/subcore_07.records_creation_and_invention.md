@@ -30,7 +30,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 
 *In plain terms: rewarding creators and inventors only works without lasting lock-up if one independent public office keeps an open register of what is claimed and checks whether an invention is genuinely new and properly explained. That office rejects claims over prior art or algorithms, tracks when every term ends, and publishes fair open-licensing fees. It does so without ever charging fees that reward rubber-stamping, without blocking anyone from creating or publishing, and without deciding infringement disputes.*
 
-**Purpose:** The Public Creation and Invention Office administers the public registries for creative and expressive works and for functional works, enforces the expressive-or-functional boundary, examines functional claims for disclosure sufficiency and real novelty against [Prior Art](../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art), publishes expiry calendars, and publishes LEQU-based open-licensing fee schedules.
+**Purpose:** The Public Creation and Invention Office administers the public registries for creative and expressive works and for functional works, and enforces the expressive-or-functional boundary. It examines functional claims for disclosure sufficiency and real novelty against [Prior Art](../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art), publishes expiry calendars, and publishes LEQU-based open-licensing fee schedules.
 
 **Role:** Where it sits:
 

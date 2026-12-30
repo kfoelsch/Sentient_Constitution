@@ -30,7 +30,7 @@ Subcore 11-A is the constitutional owner of the **detail of contribution consequ
 
 *In plain terms: Chapter Eleven (Contribution Consequences) says what good work can and cannot do for a sentient. This file has the arithmetic and the step-by-step rules, so every adopter weighs contribution and sets bars the same way.*
 
-**Purpose:** Subcore 11-A states the shared recency formula and competency-bar rules so verified contributions are weighed consistently everywhere.
+**Purpose:** Subcore 11-A states the shared weight table and competency-bar rules so verified contributions are weighed consistently everywhere.
 
 **Role:** [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
@@ -81,33 +81,26 @@ How fast contribution fades and how a bar is set decide who can reach a role. An
 
 <br>
 
-*In plain terms: older contribution counts for less, halving every ten years, and stops counting toward clearance after fifty. The integration record shows how each weight was reached.*
+*In plain terms: older contribution counts for less, halving at each full half-life of ten years, and stops counting toward clearance after five half-lives. The integration record shows how each weight was reached.*
 
-<a id="31-half-life-formula-and-weight-rules"></a>
+<a id="31-weight-by-age"></a>
 
-#### 3.1 Half-Life Formula and Weight Rules
+#### 3.1 Weight by Age
 
-Unless a more role-specific published rule is stricter and constitutionally valid, current standing weight uses a 10-year half-life, calculated by whole days:
+The weight of a contribution depends only on its age in full years, so it can be read from this table by hand. A published role-specific rule may replace the table only where it is stricter and constitutionally valid:
 
-`currentness weight = 2^(-days / 3652.5)`
-
-Illustrative weights at whole-year ages (exact day counts may differ slightly):
-
-| Age (years) | Currentness weight |
+| Age in full years | Currentness weight |
 |---:|---:|
-| 0 | 1.000 |
-| 5 | 0.707 |
-| 10 | 0.500 |
-| 15 | 0.354 |
-| 20 | 0.250 |
-| 25 | 0.177 |
-| 30 | 0.125 |
-| 35 | 0.088 |
-| 40 | 0.063 |
-| 45 | 0.044 |
-| 50+ | none (historical only) |
+| Under 10 | 1 |
+| 10 to 19 | 1/2 |
+| 20 to 29 | 1/4 |
+| 30 to 39 | 1/8 |
+| 40 to 49 | 1/16 |
+| 50 or more | none (historical only) |
 
-This formula is used only where a competency clearance is being decided. Contribution credit has the same half-life, but it is kept as one balance that fades once each year, under [Chapter Eleven §4.6.4 How the Balance Is Kept](core_11.000_contribution_consequences.md#464-how-the-balance-is-kept).
+Age is counted from the date the contribution was made to the date of the decision. The weight halves at each full ten years, which is the contribution half-life.
+
+This table is used only where a competency clearance is being decided. Contribution credit has the same half-life, but it is kept as one balance that fades once each year, under [Chapter Eleven §4.6.4 How the Balance Is Kept](core_11.000_contribution_consequences.md#464-how-the-balance-is-kept).
 
 The system applies the weight to each contribution separately. After 50 years, a contribution remains in the historical record but supplies no current clearance weight. Continuing or maintained contribution may be evidenced by current Standing Records rather than treated as a single old event. No recency rule applies to unresolved violation: passage of time alone does not correct, remedy, supersede, or resolve it.
 

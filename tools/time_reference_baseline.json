@@ -23,10 +23,6 @@
       "snippet": "After 50 years a contribution stays in the historical record but supplies no current clearance weight, and continuing contribution may be sh"
     },
     {
-      "key": "core_11.000_contribution_consequences.md::duration::b6d5c032364f",
-      "snippet": "Default rate: unless a stricter published role-specific rule applies, current weight halves every ten years, calculated by whole days."
-    },
-    {
       "key": "core_16.000_forum_families_escalation_timeliness_support.md::duration::3aa98e88dc91",
       "snippet": "Tier L: at most 60 days (two months);"
     },
@@ -169,10 +165,6 @@
     {
       "key": "subcore_10.040_standing_measurement.md::duration::de807a3ddaed",
       "snippet": "| 2 | About 9–47 days | Small Baseline Contribution — reliable, bounded performance above the minimum floor within this impact level. | Smal"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::duration::7be096add4d0",
-      "snippet": "*In plain terms: older contribution counts for less, halving every ten years, and stops counting toward clearance after fifty."
     },
     {
       "key": "subcore_11.010_recency_competency_clearance.md::duration::cf2c20419d9b",

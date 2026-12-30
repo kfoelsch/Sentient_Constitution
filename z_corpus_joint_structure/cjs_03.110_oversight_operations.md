@@ -497,7 +497,7 @@ Audit process output disclosure preference
   - **In scope:** Material audit, verification, and independent-review processes must produce usable outputs — including findings, reports, eligibility rules for deeper access, and related artifacts needed for oversight and contestability. Disclose those outputs at the **most open feasible** level under **Subcore 4-A** (*Data Types*):
     1. publish as **Type O** — including the strongest feasible **Type O** public substitute — where [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) or another public-baseline duty applies, or where the output can lawfully be public;
     2. otherwise provide **structured or qualified audit access** to **Type G** or other non-public source under this cluster and **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*);
-    3. escalate to **forensic** or more-restricted levels (**Type H**, **Type I**, **Type S**, **Type N**, or justified hold-backs) only when required by the applicable type, necessity, and constraint rules — and only while preserving maximum feasible visibility into the existence and character of the audit and its material results.
+    3. escalate to **forensic** or more-restricted levels (**Type H**, **Type I**, **Type S**, **Type N**, or justified hold-backs) only when required by the applicable type, necessity, and constraint rules. Even then, preserve maximum feasible visibility into the existence and character of the audit and its material results.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in audit process output disclosure.
 <a id="audit-process-output-disclosure-preference-a"></a>
 - **How to measure and assess**
@@ -1046,7 +1046,7 @@ Independent verification path integrity
 <a id="influence-contact-and-lobbying-boundaries"></a>
 Influence-contact and lobbying boundaries
 
-*In plain terms: where an interested party could materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a decision participant, staff member, facilitator, briefing source, or appointing authority, the owner text must set contact and disclosure rules while preserving lawful advocacy.*
+*In plain terms: an interested party may be able to materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a decision participant, staff member, facilitator, briefing source, or appointing authority. Where so, the owner text must set contact and disclosure rules while preserving lawful advocacy.*
 
 - **What it is**
   - **In scope:** Where an [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) could materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a member, panelist, staff member, facilitator, briefing source, or appointing authority, the owner text must maintain:

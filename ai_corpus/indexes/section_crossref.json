@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-30T13:29:42+00:00",
+  "generated_at": "2026-12-30T13:48:26+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -1974,7 +1974,7 @@
 [72,"#54-what-descriptors-and-attachments-may-do","5.4 What Descriptors and Attachments May Do"],
 [72,null,"SUBCORE 10-F: STANDING INTEGRATION — QUESTION 3, WHAT FOLLOWS?"],
 [73,"#3-currentness-calculation","3. Currentness Calculation"],
-[73,"#31-half-life-formula-and-weight-rules","3.1 Half-Life Formula and Weight Rules"],
+[73,"#31-weight-by-age","3.1 Weight by Age"],
 [73,"#4-competency-bars-and-clearances-in-detail","4. Competency Bars and Clearances in Detail"],
 [73,"#41-what-a-bar-requires","4.1 What a Bar Requires"],
 [73,"#422-access-review-and-challenging-trust-sensitivity","4.2.2 Access, Review, and Challenging Trust-Sensitivity"],
