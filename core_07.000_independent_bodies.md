@@ -172,7 +172,7 @@ An Independent Office's or Forum's decision-makers are chosen by lot from the se
 [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds the one set of rules for this. Neither this chapter nor any subcore of it adds to them or changes them, except in the two subsections below and where a subcore names the fields its competency gate covers:
 
 - **Who may be drawn:** open entry, the competency gate, the oath, and the conflict screen, under [Subcore 19-D §8.1 Entering the Pool](subcore_19.040_sortition_integrity.md#81-entering-the-pool);
-- **How they are drawn:** the blind draw that fills every public seat filled by lot, under [Subcore 19-D §12 Public Draws](subcore_19.040_sortition_integrity.md#12-public-draws);
+- **How they are drawn:** the blind draw that fills every public seat filled by lot, under [Subcore 19-D §13 Public Draws](subcore_19.040_sortition_integrity.md#13-public-draws);
 - **When too few come forward:** the wider search and the narrow case for another method, under [Subcore 19-D §8.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#83-when-candidates-are-scarce); and
 - **How they serve:**
   - **Seated by the draw:** the result of the draw seats them, and no one's approval is needed, under [Subcore 19-D §8.4 Once Drawn](subcore_19.040_sortition_integrity.md#84-once-drawn);
