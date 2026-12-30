@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-30T02:15:42+00:00",
+  "generated_at": "2026-12-30T02:30:58+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3075,9 +3075,9 @@
       ]
     },
     "subcore_19.040_sortition_integrity.md": {
-      "total_lines": 956,
+      "total_lines": 993,
       "sections": [
-        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":956,"anchor":"#subcore-19-d-sortition-integrity"},
+        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":993,"anchor":"#subcore-19-d-sortition-integrity"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":29,"line_end":47,"anchor":null},
         {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":48,"line_end":77,"anchor":null},
         {"header":"3. Anti-Capture Uses","level":3,"line_start":78,"line_end":137,"anchor":"#3-anti-capture-uses"},
@@ -3129,23 +3129,26 @@
         {"header":"8.3.3 Other Methods","level":5,"line_start":656,"line_end":660,"anchor":"#833-other-methods"},
         {"header":"8.4 Once Drawn","level":4,"line_start":661,"line_end":669,"anchor":"#84-once-drawn"},
         {"header":"8.5 Terms and Limits","level":4,"line_start":670,"line_end":688,"anchor":"#85-terms-and-limits"},
-        {"header":"9. Public Draws","level":3,"line_start":689,"line_end":956,"anchor":"#9-public-draws"},
+        {"header":"9. Public Draws","level":3,"line_start":689,"line_end":749,"anchor":"#9-public-draws"},
         {"header":"9.1 Which Draws","level":4,"line_start":705,"line_end":717,"anchor":"#91-which-draws"},
         {"header":"9.2 How Each Draw Works","level":4,"line_start":718,"line_end":727,"anchor":"#92-how-each-draw-works"},
-        {"header":"9.3 The Three Draws","level":4,"line_start":728,"line_end":812,"anchor":"#93-the-three-draws"},
-        {"header":"9.3.1 The Location Draw","level":5,"line_start":751,"line_end":761,"anchor":"#931-the-location-draw"},
-        {"header":"9.3.2 The Randomizer Draw","level":5,"line_start":762,"line_end":766,"anchor":"#932-the-randomizer-draw"},
-        {"header":"9.3.3 The Selection Draw","level":5,"line_start":767,"line_end":812,"anchor":"#933-the-selection-draw"},
-        {"header":"9.4 Keeping the Two Groups Apart","level":4,"line_start":813,"line_end":830,"anchor":"#94-keeping-the-two-groups-apart"},
-        {"header":"9.5 The Drawing Rooms","level":4,"line_start":831,"line_end":842,"anchor":"#95-the-drawing-rooms"},
-        {"header":"9.6 Certifying the Facility","level":4,"line_start":843,"line_end":879,"anchor":"#96-certifying-the-facility"},
-        {"header":"9.6.1 The On-Site Team","level":5,"line_start":850,"line_end":857,"anchor":"#961-the-on-site-team"},
-        {"header":"9.6.2 Recording Equipment","level":5,"line_start":858,"line_end":867,"anchor":"#962-recording-equipment"},
-        {"header":"9.6.3 Certificates Before and After","level":5,"line_start":868,"line_end":879,"anchor":"#963-certificates-before-and-after"},
-        {"header":"9.7 Who Takes Part, and When a Draw Fails","level":4,"line_start":880,"line_end":904,"anchor":"#97-who-takes-part-and-when-a-draw-fails"},
-        {"header":"9.8 Tampering with a Draw","level":4,"line_start":905,"line_end":918,"anchor":"#98-tampering-with-a-draw"},
-        {"header":"9.9 What Is Published","level":4,"line_start":919,"line_end":931,"anchor":"#99-what-is-published"},
-        {"header":"9.10 Monthly Vacancy Draws","level":4,"line_start":932,"line_end":956,"anchor":"#910-monthly-vacancy-draws"}
+        {"header":"9.3 Monthly Vacancy Draws","level":4,"line_start":728,"line_end":749,"anchor":"#93-monthly-vacancy-draws"},
+        {"header":"10. The Three Draws","level":3,"line_start":750,"line_end":853,"anchor":"#10-the-three-draws"},
+        {"header":"10.1 Facilities, Pools, and Crews","level":4,"line_start":767,"line_end":785,"anchor":"#101-facilities-pools-and-crews"},
+        {"header":"10.2 The Location Draw","level":4,"line_start":786,"line_end":796,"anchor":"#102-the-location-draw"},
+        {"header":"10.3 The Randomizer Draw","level":4,"line_start":797,"line_end":801,"anchor":"#103-the-randomizer-draw"},
+        {"header":"10.4 The Selection Draw","level":4,"line_start":802,"line_end":847,"anchor":"#104-the-selection-draw"},
+        {"header":"10.5 The First Sitting after Adoption","level":4,"line_start":848,"line_end":853,"anchor":"#105-the-first-sitting-after-adoption"},
+        {"header":"11. Draw Safeguards","level":3,"line_start":854,"line_end":993,"anchor":"#11-draw-safeguards"},
+        {"header":"11.1 Keeping the Two Groups Apart","level":4,"line_start":871,"line_end":888,"anchor":"#111-keeping-the-two-groups-apart"},
+        {"header":"11.2 The Drawing Rooms","level":4,"line_start":889,"line_end":900,"anchor":"#112-the-drawing-rooms"},
+        {"header":"11.3 Certifying the Facility","level":4,"line_start":901,"line_end":937,"anchor":"#113-certifying-the-facility"},
+        {"header":"11.3.1 The On-Site Team","level":5,"line_start":908,"line_end":915,"anchor":"#1131-the-on-site-team"},
+        {"header":"11.3.2 Recording Equipment","level":5,"line_start":916,"line_end":925,"anchor":"#1132-recording-equipment"},
+        {"header":"11.3.3 Certificates Before and After","level":5,"line_start":926,"line_end":937,"anchor":"#1133-certificates-before-and-after"},
+        {"header":"11.4 Who Takes Part, and When a Draw Fails","level":4,"line_start":938,"line_end":962,"anchor":"#114-who-takes-part-and-when-a-draw-fails"},
+        {"header":"11.5 Tampering with a Draw","level":4,"line_start":963,"line_end":976,"anchor":"#115-tampering-with-a-draw"},
+        {"header":"11.6 What Is Published","level":4,"line_start":977,"line_end":993,"anchor":"#116-what-is-published"}
       ]
     },
     "subcore_19.050_role_holders_interpretive_bodies.md": {
