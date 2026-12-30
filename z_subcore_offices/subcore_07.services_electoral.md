@@ -376,7 +376,7 @@ The office's duties under the register are:
 
 *In plain terms: this office runs the lotteries that fill public seats. The rules for them are all in one place, Subcore 19-D, and this office cannot change them.*
 
-The office runs every public draw that fills a seat, and the yearly pool draw that comes before them, under [Subcore 19-D §11 Public Draws](../subcore_19.040_sortition_integrity.md#11-public-draws). That section and the sections it names are the only set of rules for a public draw, and the office may not add to them or depart from them. The office takes no part in a draw for its own seats, where the Public Audit Office takes its place.
+The office runs every public draw that fills a seat, and the monthly pool draws that supply its drawers and observers, under [Subcore 19-D §11 Public Draws](../subcore_19.040_sortition_integrity.md#11-public-draws). That section and the sections it names are the only set of rules for a public draw, and the office may not add to them or depart from them. The office takes no part in a draw for its own seats, where the Public Audit Office takes its place.
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
