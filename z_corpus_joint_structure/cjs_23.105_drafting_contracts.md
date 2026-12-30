@@ -89,7 +89,7 @@ For this contract:
 - **No parallel canon:** CJS abstractions must not become a second full taxonomy for domains owned by **CJS**, **CS**, **CI**, or **CF**.
 - **Specialize, do not redefine:** owner files may specialize a CJS abstraction for their domain scope but must not redefine it incompatibly.
 
-When CJS text seems to conflict with a **primary owner** section, apply **CJS-23.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*) and **CJS-23.105 §8.1** (*Implementation boundary (primary owner to CJS seam)*): if the CJS text only helps readers connect files, trigger a joint rule, or use shorthand inside one subsection, it does not replace the owner's meaning.
+When CJS text seems to conflict with a **primary owner** section, apply **CJS-23.105 §7** (*Intentional Overlap (Non-Duplication Discipline)*) and **CJS-23.105 §8.1** (*Implementation boundary (primary owner to CJS seam)*). If the CJS text only helps readers connect files, trigger a joint rule, or use shorthand inside one subsection, it does not replace the owner's meaning.
 
 When that boundary does not resolve the conflict, use this order:
 

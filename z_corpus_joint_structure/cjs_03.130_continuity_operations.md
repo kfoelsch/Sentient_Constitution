@@ -26,7 +26,7 @@ Core home: 03
 
 This file is the joint-structure implementation home for **Continuity aim operations (CJS-3.130 §16 (*Continuity: Dependency Integrity and Disclosure Terms*)–CJS-3.130 §21 (*Continuity: Adversarial Robustness and Abuse-Resistance Terms*) / oDef.16–oDef.21)**.
 
-*In plain terms: These clusters keep a system working — and keep it possible to leave — under dependency, change, stress, and attack: knowing what you depend on, being able to export and exit, retaining data for the right span, failing gracefully rather than catastrophically, being able to undo, and resisting deliberate abuse.*
+*In plain terms: These clusters keep a system working — and keep it possible to leave — under dependency, change, stress, and attack. They cover knowing what you depend on, being able to export and exit, retaining data for the right span, failing gracefully rather than catastrophically, being able to undo, and resisting deliberate abuse.*
 
 ## Purpose, Role, and Scope
 
@@ -178,7 +178,7 @@ Domain and sector classification mapping
     - domain maps cover material sectors such as food, extractive, built-environment, energy, transport, manufacturing, health, communications, finance, insurance, education, and knowledge infrastructure where present; and
     - the map supports proportional burden, audit, oversight, purchasing, participation, and exit planning rather than serving as a static label.
 
-    **Primary assessment:** Reviewers must verify that domain maps cover material sectors such as food, extractive, built-environment, energy, transport, manufacturing, health, communications, finance, insurance, education, and knowledge infrastructure where present, and that the map supports proportional burden, audit, oversight, purchasing, participation, and exit planning rather than serving as a static label.
+    **Primary assessment:** Reviewers must verify that domain maps cover material sectors such as food, extractive, built-environment, energy, transport, manufacturing, health, communications, finance, insurance, education, and knowledge infrastructure where present. They must also verify that the map supports proportional burden, audit, oversight, purchasing, participation, and exit planning rather than serving as a static label.
 <a id="domain-and-sector-classification-mapping-c"></a>
 - **What must hold**
   - **Primary failure:** Domain mapping if unlabeled, ad hoc, obsolete, or selectively applied sector categories hide dependency criticality, evade classification-scaled burdens, obscure review, or impose inconsistent treatment on comparable activities without a documented proportional basis.
@@ -412,7 +412,7 @@ Commitment, renewal, and charge-exit integrity
   - **Primary measure:** commitment, renewal, billing, downgrade, cancellation, partial-exit, and evidence-of-release records together, including:
     - notice timing and content, default settings, preselected options, component bundling, notice-period disclosures, cutoff rules, post-cancel charges, accessibility parity, and whether stricter governing-law requirements have been met where they apply.
 
-    **Primary assessment:** Evaluation must compare commitment, renewal, billing, downgrade, cancellation, partial-exit, and evidence-of-release records together, including notice timing and content, default settings, preselected options, component bundling, notice-period disclosures, cutoff rules, post-cancel charges, accessibility parity, and whether stricter governing-law requirements have been met where they apply.
+    **Primary assessment:** Evaluation must compare commitment, renewal, billing, downgrade, cancellation, partial-exit, and evidence-of-release records together. It must check notice timing and content, default settings, preselected options, component bundling, notice-period disclosures, cutoff rules, post-cancel charges, accessibility parity, and whether stricter governing-law requirements have been met where they apply.
 <a id="commitment-renewal-and-charge-exit-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** A charge pathway fails if it relies on:
@@ -549,7 +549,7 @@ Innovation reward boundary and anti-enclosure controls
 <a id="innovation-reward-duration-and-reclassification-controls"></a>
 Innovation-reward duration and reclassification controls
 
-*In plain terms: copyright-like claims over fixed expressive works carry an outer exclusivity term capped at the lesser of 100 years from publication or 70 years after the creator's death, and claims over inventions and other functional works use a disclosure-based two-phase term with LEQU-based open-licensing fees.*
+*In plain terms: copyright-like claims over fixed expressive works carry an outer exclusivity term capped at the lesser of 100 years from publication or 70 years after the creator's death. Claims over inventions and other functional works use a disclosure-based two-phase term with LEQU-based open-licensing fees.*
 
 - **What it is**
   - **In scope:** Exclusivity terms for innovation-reward claims, and their review as a claim's dependency profile changes. The terms are set in the core, and this entry does not restate them:
