@@ -899,7 +899,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 
 <br>
 
-*In plain terms: a **Sentience-Status Adjudication Record** is the honest, inspectable file for a sentience-status decision — who or what was reviewed, what status was found or left contested, on what evidence, under which forum route, who represents the entity, how declined filings are logged, with what end-dates or review triggers, and how the case can be reopened. It is not a Standing Record, not the whole Forum Case Record, and not a label someone can invent by self-description.*
+*In plain terms: a **Sentience-Status Adjudication Record** is the honest, inspectable file for a sentience-status decision. It records who or what was reviewed, what status was found or left contested, on what evidence, and under which forum route. It also records who represents the entity, how declined filings are logged, what end-dates or review triggers apply, and how the case can be reopened. It is not a Standing Record, not the whole Forum Case Record, and not a label someone can invent by self-description.*
 
 - **What it is**
   - **In scope:**

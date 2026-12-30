@@ -51,7 +51,7 @@ Public Risk Office is the constitutional owner of the **Public Risk Register**, 
 - **Its work:**
   - watches and assesses material risks to others across every field ([§4 Watching and Assessing Risk](#4-watching-and-assessing-risk)), including the risk finding on which a practice license or practice clearance may be required;
   - [§4.5 Environmental Stress](#45-environmental-stress): monitors environmental stress at all times, as a primary responsibility;
-  - [§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings): keeps the Public Risk Register and issues warnings; and
+  - [§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings): keeps the Public Risk Register, issues warnings, and may brief assemblies on risk; and
   - [§6 Referral](#6-referral): refers risks to the forums and other institutions that can act on them.
 - **Its bounds:**
   - [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives): works within firm limits on its power and accuracy-based incentives;
@@ -379,6 +379,15 @@ Information held or published by the office follows [Subcore 4-A §7 Data Classi
 - **Personal and reporter data (Type I):** identities of sentients who submit protected reports and any personal details not within the sole-operator exception in [§5.2 Warnings and Naming](#52-warnings-and-naming) remain protected as **Type I**.
 - **Temporary security details (Type S):** exploit or vulnerability details whose immediate release would enable harm are held temporarily as **Type S** and published once the restriction window ends under [§9 Statistical Process Control](#9-statistical-process-control).
 - **Non-accessible data (Type N)** ([Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)): the office never collects, holds, or releases **Type N** neurocognitive or internal data.
+
+<a id="56-assembly-briefings"></a>
+#### 5.6 Assembly Briefings
+
+The office publishes its briefing sheet and may also brief the regional and national assemblies directly, under [Subcore 19-D §7.3.4 Briefings](../subcore_19.040_sortition_integrity.md#734-briefings):
+
+- **Its choice:** it may add a part on risk to any official briefing, or publish a separate one whenever it judges that members should know about a risk. No one may require it to brief or stop it from briefing.
+- **Released to everyone:** a briefing goes to members and to the public at the same time.
+- **Not a way around the warning rules:** a briefing that names an institution as carrying a risk follows [§5.2 Warnings and Naming](#52-warnings-and-naming), including its chance to answer.
 
 <a id="6-referral"></a>
 ### 6. Referral

@@ -439,7 +439,7 @@ Specific to an Institution:
 
 ##### 4.3.4 Tier Windows
 
-[Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) applies, reading institution class for system class: a finding of misalignment places the matter presumptively in the materiality tier matching that class (for example, Tier A for a Class A Institution), governed by the tier windows, outer bounds, and overrun review of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+[Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) applies, reading institution class for system class. A finding of misalignment places the matter presumptively in the materiality tier matching that class (for example, Tier A for a Class A Institution). The matter is governed by the tier windows, outer bounds, and overrun review of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
 <a id="435-class-a-reliance"></a>
 

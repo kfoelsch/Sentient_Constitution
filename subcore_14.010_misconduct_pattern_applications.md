@@ -760,7 +760,7 @@ involving any of the following authority signals:
 
 that requires, induces, or foreseeably causes unlawful conduct or constitutional violation.
 
-**Unlawful or unconstitutional command conduct** is in scope whichever of the following roles the actor holds, as long as the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), and the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
+**Unlawful or unconstitutional command conduct** is in scope whichever of the following roles the actor holds, as long as the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate). The Standing Record, on evidence meeting the verification standards of **Subcores 3-A to 3-C**, must also support holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
 - **Who gives the order:**
   - the **issuer**;
   - the **authorizer**;

@@ -32,7 +32,7 @@ Subcore 12-A is the constitutional owner of the **full terms of the ten special 
 
 **Purpose:** Subcore 12-A sets out the exact triggers, scope, limits, and lifting conditions for each of the ten mandatory special locks.
 
-**Role:** [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only ten, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Role:** [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only ten, the rules common to all of them, and each lock's guarantees. Where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 **Subcore scope:** This file covers the ten special locks in detail.
 
@@ -50,7 +50,9 @@ Subcore 12-A is the constitutional owner of the **full terms of the ten special 
 
 *In plain terms: a lock that one adopter could set tighter or looser than another would follow the sentient differently from place to place, and would invite moving to wherever it is weakest.*
 
-A special lock restricts a sentient's access to a gated pathway, so its terms must be exact, the same everywhere, and no wider than the risk. If adopters could rewrite a trigger, a gated pathway, or a corrective condition, the same verified violation finding could close a door in one place and leave it open in another, a subject could move to the weakest version, and a subject in a stricter place would carry a heavier burden for the same conduct. One set of terms for each lock, the same for every adopter, keeps the locks portable, predictable, and bounded.
+A special lock restricts a sentient's access to a gated pathway, so its terms must be exact, the same everywhere, and no wider than the risk. If adopters could rewrite a trigger, a gated pathway, or a corrective condition, the same verified violation finding could close a door in one place and leave it open in another.
+
+A subject could then move to the weakest version, while a subject in a stricter place would carry a heavier burden for the same conduct. One set of terms for each lock, the same for every adopter, keeps the locks portable, predictable, and bounded.
 
 **Grounded in:**
 
@@ -157,7 +159,7 @@ Lifting or narrowing the lock requires an independent restoration record outside
 
 ##### 3.2.1 Trigger and What the Lock Closes
 
-This lock is triggered by a verified violation finding that the subject corrupted, captured, coerced, gamed, or otherwise materially abused a **stakeholder-participation** pathway — including false or inflated stake claims, coercive participation-weight extraction, vote-buying or comparable influence-buying in binding stakeholder choice, concealment of material conflicts in stakeholder representation, or using stakeholder voice to capture the affected system, institution, or bounded decision domain.
+This lock is triggered by a verified violation finding that the subject corrupted, captured, coerced, gamed, or otherwise materially abused a **stakeholder-participation** pathway. Covered abuses include false or inflated stake claims, coercive participation-weight extraction, vote-buying or comparable influence-buying in binding stakeholder choice, concealment of material conflicts in stakeholder representation, or using stakeholder voice to capture the affected system, institution, or bounded decision domain.
 
 It closes the affected stakeholder-participation pathway without touching governance voting or Rights-Floor minimums:
 
@@ -544,7 +546,7 @@ The lock applies strictly through look-through evidence, protects archived Syste
   - The party that says an entity is caught bears the burden of showing it, by look-through on verified facts, and an entity may keep operating while the forum decides unless the forum finds a specific risk.
 - **Systems:**
   - For a System, the lock bars re-launching or operating the retired System, or a successor that carries on the same operation under the same steward control. It does not reach state-bearing components held in archive or sealed custody under **CS-4.350 §8** (*Preservation during Adoption Transition*), and it restricts no sentient.
-  - Where a credible sentience indicator is on the Sentience-Status Adjudication Record, the lock bars only the steward's relaunch or operation of that System as a service to others, it is never a permanent bar on the System's own existence, and it is reviewed at each review interval of the Tier that matches the System's class.
+  - Where a credible sentience indicator is on the Sentience-Status Adjudication Record, the lock bars only the steward's relaunch or operation of that System as a service to others. It is never a permanent bar on the System's own existence, and it is reviewed at each review interval of the Tier that matches the System's class.
 - **Former members:** This lock is not a violation finding against any sentient who belonged to the Chartered Party. Where a sentient is separately found responsible, the other locks, [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, and remedy apply to that sentient on their own terms.
 
 <a id="37-care-and-stewardship-lock"></a>

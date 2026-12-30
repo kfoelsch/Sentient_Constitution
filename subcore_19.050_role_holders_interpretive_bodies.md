@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 19-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for interpretive bodies**, and of the **registers, default thresholds, and vacating rule for private Primary Roles** ([§5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](#5-private-primary-roles-registers-thresholds-and-vacating-a-seat)).
+Subcore 19-E is the constitutional owner of the **published rules for role holders** — who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving. It also owns the **composition controls for interpretive bodies** and the **registers, default thresholds, and vacating rule for private Primary Roles** ([§5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](#5-private-primary-roles-registers-thresholds-and-vacating-a-seat)).
 
 ---
 
@@ -103,7 +103,7 @@ The institution's own governing authority, appointing authority, or control line
 **Post-service and prospective-role rules.** Where a role decides, reviews, audits, procures, or supports a decision on a matter in which an [interested party](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) has a material stake, the institution must publish:
 
 - a duty to disclose, as a conflict under [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*), any discussion of a later role, employment, contract, or benefit with that party while the matter is open, with recusal until an independent seat clears it;
-- a cooling-off period before the role holder may accept a role or benefit from that party in connection with the matter they handled, which is five years by default from the end of the role holder's last involvement in the matter, may be longer, and may be shorter only where material stake is low and the institution publishes its reasons;
+- a cooling-off period before the role holder may accept a role or benefit from that party in connection with the matter they handled. The default cooling-off period is five years from the end of the role holder's last involvement in the matter; it may be longer, and may be shorter only where material stake is low and the institution publishes its reasons;
 - limits on using non-public information from the role after leaving it; and
 - a record of clearances and refusals.
 

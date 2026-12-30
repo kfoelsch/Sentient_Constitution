@@ -60,6 +60,7 @@ Public Stewardship Office is the constitutional owner of the **Long-Term Outlook
 - **Money:**
   - runs the Stewardship Fund: incentives for technological, ecological, and social improvement, public education and advocacy on the long term, and grants for basic research (§9 *Stewardship Fund: Improvement Incentives, Public Education, and Basic Research* and §10 *Basic Research*);
 - **Voice:**
+  - writes the long-term part of official assembly briefings (§6.5 *Assembly Briefings*);
   - prepares the long-horizon section of Public Policy Office evaluations (§11 *Long-Horizon Review of Proposals*); and
   - makes submissions for future generations (§12 *Speaking for Future Generations*).
 
@@ -364,6 +365,17 @@ The governing authority answers the guidance, and the office follows up on it:
   - **When:** the response is published with the public bodies' plans on the second date of the planning cycle under §7.3 (*The Yearly Planning Cycle*).
 - **Progress assessment:** each Yearly Stewardship Report assesses how far the governing authority's strategy, and the plans and reports of the previous cycle, are meeting the long-term risks in the register.
 - **Contestability:** a failure to publish a response is a procedural failure that may be challenged under [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](../core_19.000_governance.md#314-contestation-correction-and-pluralism). The merits of a response are for the public and the authorizing community to judge, not the office.
+
+<a id="65-assembly-briefings"></a>
+
+#### 6.5 Assembly Briefings
+
+The office briefs the regional and national assemblies on long-term effects, under [Subcore 19-D §7.3.4 Briefings](../subcore_19.040_sortition_integrity.md#734-briefings):
+
+- **Its own sheet:** it publishes its briefing sheet, drawn from the Long-Term Outlook and the Long-Term Risk Register.
+- **Weekly and monthly:** it writes the part of the official briefing on long-term effects.
+- **Before each decision:** with the [Public Information Office](subcore_07.records_information.md#public-information-office), it prepares a briefing on each matter an assembly will decide. It shows what the choice would leave to future generations.
+- **Advice marked as advice:** where a briefing repeats the office's guidance, it is marked as advice, and it does not tell members how to vote.
 
 <a id="7-stewardship-plans-and-progress-reports"></a>
 

@@ -52,7 +52,7 @@ Subcore 17-A is the constitutional owner of the **standard detail of taxation**.
 
 *In plain terms: taxes reach almost everyone, are backed by force, and are easy to bend toward whoever writes them. A shared floor keeps every tax fair, readable, and contestable, whatever rates an adopter picks.*
 
-A tax is the most common way a polity takes something from the sentients it serves without their individual consent. Experience across many tax systems shows the same failures again and again: codes too complex to follow without paid help, special breaks won by those with access, polities and tiers bidding against each other with tax breaks until none collects enough, retroactive changes, collectors paid by what they collect, and enforcement that falls hardest on those least able to resist it.
+A tax is the most common way a polity takes something from the sentients it serves without their individual consent. Experience across many tax systems shows the same failures again and again. Those failures include codes too complex to follow without paid help, special breaks won by those with access, and polities and tiers bidding against each other with tax breaks until none collects enough. They also include retroactive changes, collectors paid by what they collect, and enforcement that falls hardest on those least able to resist it.
 
 Each of these is a choice an assembly could make under pressure. Fixed tests, preferred designs, and barred designs keep the guarantee the same for every adopter, while leaving every assembly free to choose what to tax and how much.
 
@@ -900,7 +900,7 @@ Yearly reporting accounts for tax breaks, the profits-tax floor, and strategic i
 
 #### 10.5 Periodic Revalidation
 
-At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. A rising tax gap, a rising cost of complying, a fall in the share of taxpayers filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal is evidence that the rules need changing, and the assembly must say in its Act Record what it will change.
+At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. Several signals show that the rules need changing: a rising tax gap, a rising cost of complying, a fall in the share of taxpayers filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal. Where any of those appear, the assembly must say in its Act Record what it will change.
 
 ---
 

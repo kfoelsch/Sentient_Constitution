@@ -226,7 +226,7 @@ Where to put a definition:
 
 <br>
 
-*In plain terms: every implementation file (**CJS**, **CS**, **CI**, **CF**) cites this section as the shared starting rulebook — honor constitutional meaning, stay in assigned scope, route cross-layer topics through **[CJS-0.105 §1 Cross-File Routing](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing)**, meet combined-satisfaction and [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) duties under Chapter Two (*Values and Principles*), satisfy the domain-specific joint rules on support, hosting, and classification, and never weaken core requirements or Rights Floors.*
+*In plain terms: every implementation file (**CJS**, **CS**, **CI**, **CF**) cites this section as the shared starting rulebook. It requires honoring constitutional meaning, staying in assigned scope, and routing cross-layer topics through **[CJS-0.105 §1 Cross-File Routing](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing)**. It also requires meeting combined-satisfaction and [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) duties under Chapter Two (*Values and Principles*), satisfying the domain-specific joint rules on support, hosting, and classification, and never weakening core requirements or Rights Floors.*
 
 This subsection is the shared starting contract those layers point to instead of copying long boilerplate.
 

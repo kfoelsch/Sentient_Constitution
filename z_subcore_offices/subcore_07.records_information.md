@@ -52,7 +52,8 @@ Public Information Office is the constitutional owner of **public constitutional
 - **Publishing and protecting:**
   - publishes methods, limitations, uncertainty, releases, and corrections (§4 *Public Statistics and Methods*);
   - protects information collected for its work (§6 *Information Handling and Privacy*);
-- **Census and reporting:**
+- **Census, briefing, and reporting:**
+  - prepares the official fact briefings for assemblies (§4.2 *Assembly Briefings*);
   - plans and conducts a recurring census through its Office of the Census (§7 *Office of the Census*); and
   - reports on its work and provides routes to audit and challenge (§8 *Records, Audit, and Challenge*).
 
@@ -181,6 +182,18 @@ The office maintains and publishes a constitutional measurement program. It meas
   - **Uses shared standards:** applies the standards Technical Forum Domains develop and maintain where the Constitution requires concrete measurement rules, under [Preamble §3.1 Using Measurements in Governance](../core_00.000_preamble.md#31-using-measurements-in-governance). Other institutions retain the measurement and decision duties their own governing text assigns them.
 
 The office includes the program's results, material gaps, and changes in its yearly report under §8 (*Records, Audit, and Challenge*), with links to the evidence and methods. It updates the mapping when evidence, methods, or constitutional text change, and preserves the history under §4 (*Public Statistics and Methods*).
+
+<a id="42-assembly-briefings"></a>
+#### 4.2 Assembly Briefings
+
+*In plain terms: the office gathers what every office reports into one official briefing on the facts, so that members and the public start from the same evidence.*
+
+The office prepares the official briefings on the facts for the regional and national assemblies, under [Subcore 19-D §7.3.4 Briefings](../subcore_19.040_sortition_integrity.md#734-briefings):
+
+- **Weekly and monthly:** it combines the briefing sheets of the Independent Offices, its own included, into one briefing. It rates the evidence on the confidence ladder (§5 *The Confidence Ladder*).
+- **Before each decision:** with the [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), it prepares a briefing on each matter an assembly will decide.
+- **Other offices' words kept:** it does not change another office's finding. Where it disagrees with one, it says so beside that finding.
+- **No early look:** a briefing uses a statistic only once it has been released to everyone under *Equal release* in §4 (*Public Statistics and Methods*).
 
 <a id="5-the-confidence-ladder"></a>
 ### 5. The Confidence Ladder

@@ -1,6 +1,6 @@
 # Chapter 2 -> CJS operational cluster Principle Alignment Audit Report
 
-**Date:** 2026-12-28
+**Date:** 2026-12-30
 **Workflow:** CH1_CJS3_PRINCIPLE_ALIGNMENT_CHECK
 **Auditor:** Automated static extraction with manual-review flags
 
@@ -9,7 +9,7 @@
 | Metric | Result | Status |
 |---|---:|---|
 | CJS operational cluster clusters discovered | 22/22 | PASS |
-| Clusters with complete guidepost oDef entries | 20/22 | REVIEW |
+| Clusters with complete guidepost oDef entries | 19/22 | REVIEW |
 | Clusters with direct Chapter 2 citations | 22/22 | PASS |
 | Clusters with inferred Chapter 2 basis | 22/22 | PASS |
 | Owner-routing issues | 0 | PASS |
@@ -44,16 +44,20 @@ CJS operational cluster has review items requiring editorial judgment before it 
 | CJS-3.130 §20 | Continuity: Reversibility and Containment Terms | `z_corpus_joint_structure/cjs_03.130_continuity_operations.md` | 14.1, 17.1, 19.1, 15 | 14.1, 15, 17.1, 19.1, linked | Article XIX, Article XVII-F, CS | complete |
 | CJS-3.130 §21 | Continuity: Adversarial Robustness and Abuse-Resistance Terms | `z_corpus_joint_structure/cjs_03.130_continuity_operations.md` | 14.1, 14.2, 19.1, 19.2, 15 | 14.1, 14.2, 15, 19.1, 19.2, linked | Article XVII, CS | complete |
 | CJS-3.135 §22 | Integrative: Constrained-Secrecy and Protected-Investigation Terms | `z_corpus_joint_structure/cjs_03.135_integrative_operations.md` | 14.2, 17.2, 17, 19.1, 14, 15 | 14, 14.2, 15, 17, 17.2, 19.1, linked | Article VII-B, Article XVIII, Article XXVII-A | complete |
-| CJS-3.135 §23 | Integrative: Intervention and Override Integrity Terms | `z_corpus_joint_structure/cjs_03.135_integrative_operations.md` | 14.1, 17.1, 17, 19.1, 15 | 12.1.5, 14.1, 15, 17, 17.1, 19.1, linked | CF, Chapter Three | complete |
+| CJS-3.135 §23 | Integrative: Intervention and Override Integrity Terms | `z_corpus_joint_structure/cjs_03.135_integrative_operations.md` | 14.1, 17.1, 17, 19.1, 15 | 12.1.5, 14.1, 15, 17, 17.1, 19.1, linked | CF, Chapter Three | op_component_gap |
 
 ## Findings
 
 ### Op Component Gap
 
-- **CJS-3.125 §15** `z_corpus_joint_structure/cjs_03.125_accountability_operations.md`:1227: Harm reports and corrective notices missing How to measure and assess, What must hold
-- **CJS-3.125 §15** `z_corpus_joint_structure/cjs_03.125_accountability_operations.md`:1236: The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance). missing What it is
-- **CJS-3.130 §17** `z_corpus_joint_structure/cjs_03.130_continuity_operations.md`:525: Innovation-reward duration and reclassification controls missing How to measure and assess, What must hold
-- **CJS-3.130 §17** `z_corpus_joint_structure/cjs_03.130_continuity_operations.md`:535: Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit. missing What it is
+- **CJS-3.125 §15** `z_corpus_joint_structure/cjs_03.125_accountability_operations.md`:1249: Harm reports and corrective notices missing How to measure and assess, What must hold
+- **CJS-3.125 §15** `z_corpus_joint_structure/cjs_03.125_accountability_operations.md`:1258: The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance). missing What it is
+- **CJS-3.130 §17** `z_corpus_joint_structure/cjs_03.130_continuity_operations.md`:550: Innovation-reward duration and reclassification controls missing How to measure and assess, What must hold
+- **CJS-3.130 §17** `z_corpus_joint_structure/cjs_03.130_continuity_operations.md`:560: Shorter terms, earlier conversion, or public-access treatment apply where those Articles say. This entry states how review tests whether a claim's scope, terms, and conversion still fit. missing What it is
+- **CJS-3.135 §23** `z_corpus_joint_structure/cjs_03.135_integrative_operations.md`:271: Attribution, records, and transparency defaults missing How to measure and assess, What must hold
+- **CJS-3.135 §23** `z_corpus_joint_structure/cjs_03.135_integrative_operations.md`:278: Any temporary restriction on notice, disclosure, participation, audit access, restoration, exit, interoperability, governance authority, or review materials must be narrow, justified, time-bound, and subject to mandatory forum review while it persists where it materially affects rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues. missing What it is
+- **CJS-3.135 §23** `z_corpus_joint_structure/cjs_03.135_integrative_operations.md`:307: Emergency technical-coupling discipline missing How to measure and assess, What must hold
+- **CJS-3.135 §23** `z_corpus_joint_structure/cjs_03.135_integrative_operations.md`:314: Where they materially affect rights or governance authority, they are subject to mandatory forum review begun inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)). missing What it is
 
 ## Remediation Roadmap
 

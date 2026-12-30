@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 15-A is the constitutional owner of **forum intake and default venue**: what each forum family's intake triage body (first-touch desk) does at filing, the sequence it follows, the default venue table that names the lead forum family for each primary stake, the limits on those default leads, the special routing rules, and the limits on how institutions that share a matter coordinate it.
+Subcore 15-A is the constitutional owner of **forum intake and default venue**. It sets what each forum family's intake triage body (first-touch desk) does at filing and the sequence it follows. It also holds the default venue table that names the lead forum family for each primary stake, the limits on those default leads, the special routing rules, and the limits on how institutions that share a matter coordinate it.
 
 ---
 
