@@ -188,7 +188,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](apex_constitutional_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
-    **Primary assessment:** Check that access covers purposes, constraints, uncertainties, and materially relevant effects at the scale that applies, and that the documentation, education, [Transparency](transparency_and_audit.md#defo17-transparency), role pathways, and comprehensibility stewardship supplied make it workable whether or not every sentient uses every path. Distinguish workable understanding from:
+    **Primary assessment:** Check that access covers purposes, constraints, uncertainties, and materially relevant effects at the scale that applies. Also verify that the documentation, education, [Transparency](transparency_and_audit.md#defo17-transparency), role pathways, and comprehensibility stewardship supplied make it workable whether or not every sentient uses every path. Distinguish workable understanding from:
     - nominal disclosure;
     - jargon barriers; and
     - summaries that misstate operative effect.

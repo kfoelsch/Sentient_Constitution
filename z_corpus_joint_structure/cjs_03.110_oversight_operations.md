@@ -528,7 +528,7 @@ Audit-output anti-concealment
 <a id="class-a-b-c-public-interest-visibility"></a>
 Class A/B/C public-interest visibility
 
-*In plain terms: for Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must give a usable public view of the system's purpose, class, dependencies, status, material risks, performance, failures, governance, audit outcomes, effects, and constitutional compliance.*
+*In plain terms: for Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must give a usable public view of the system. That view covers purpose, class, dependencies, status, material risks, performance, failures, governance, audit outcomes, effects, and constitutional compliance.*
 
 - **What it is**
   - **In scope:** For Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must cover the system purpose, classification, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance:
@@ -726,7 +726,7 @@ Material-claim verification scope
 - **How to measure and assess**
   - **Primary measure:** evaluation must match each claim family with the verification path and published Technical Forum evidence standard that governs its reproducibility. The lead forum records any case-specific stricter application or variance with reasons.
 
-    **Primary assessment:** Evaluation must verify that each claim family has a practical independent verification path, that the applicable published Technical Forum standard sets the required reproducibility and replication degree, and that the lead forum applies it or gives reasons for a stricter application or permitted variance.
+    **Primary assessment:** Evaluation must verify that each claim family has a practical independent verification path, and that the applicable published Technical Forum standard sets the required reproducibility and replication degree. It must also verify that the lead forum applies that standard or gives reasons for a stricter application or permitted variance.
 <a id="material-claim-verification-scope-c"></a>
 - **What must hold**
   - **Primary failure:** Consequential claims if they are exempted from verification without lawful technical-feasibility grounds.
@@ -760,7 +760,7 @@ Structured claim-testing, reliance, and correction integrity
 - **How to measure and assess**
   - **Primary measure:** provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, data or lawful access limits, reviewer independence and conflicts, replication or adversarial-review status where material, and a searchable record of corrections, retractions, expressions of concern, or superseding claims
 
-    **Primary assessment:** Evaluation must verify provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, data or lawful access limits, reviewer independence and conflicts, replication or adversarial-review status where material, and a searchable record of corrections, retractions, expressions of concern, or superseding claims.
+    **Primary assessment:** Evaluation must verify provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, and data or lawful access limits. It must also verify reviewer independence and conflicts, replication or adversarial-review status where material, and a searchable record of corrections, retractions, expressions of concern, or superseding claims.
 <a id="structured-claim-testing-reliance-and-correction-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** Give durable implementation reliance to material claims that are opaque, unverifiable where verification is feasible, stripped of correction history, protected by prestige or ranking proxies instead of evidence quality, or shielded from good-faith replication, reanalysis, methodological critique, or adversarial review.
@@ -892,7 +892,7 @@ Audit reconstruction and access-level continuity
 <a id="class-scaled-contest-monitor-independence-and-mandate"></a>
 Class-scaled contest-monitor independence and mandate
 
-*In plain terms: where Class A or Class B systems, high-impact institutional decisions, or forum-adjacent pathways require contest-integrity monitoring, the monitor needs a published mandate, independence from the contested operation, limits on merits decisions, and a reporting route to assurance or equivalent review.*
+*In plain terms: this rule applies where Class A or Class B systems, high-impact institutional decisions, or forum-adjacent pathways require contest-integrity monitoring. The monitor needs a published mandate, independence from the contested operation, limits on merits decisions, and a reporting route to assurance or equivalent review.*
 
 - **What it is**
   - **In scope:** Where Class A or Class B systems, high-impact institutional decisions, or forum-adjacent pathways require contest-integrity monitoring, the monitoring function must have:
@@ -904,7 +904,7 @@ Class-scaled contest-monitor independence and mandate
 - **How to measure and assess**
   - **Primary measure:** monitor appointment authority, conflicts and recusal controls, reporting line, cadence scaled to class or stewardship level, exclusions from binding merits decisions, access to contest-pathway and evidence records, and escalation routes for structural contest failure
 
-    **Primary assessment:** Evaluation must verify monitor appointment authority, conflicts and recusal controls, reporting line, cadence scaled to class or stewardship level, exclusions from binding merits decisions, access to contest-pathway and evidence records, and escalation routes for structural contest failure.
+    **Primary assessment:** Evaluation must verify monitor appointment authority, conflicts and recusal controls, reporting line, and cadence scaled to class or stewardship level. It must also verify exclusions from binding merits decisions, access to contest-pathway and evidence records, and escalation routes for structural contest failure.
 <a id="class-scaled-contest-monitor-independence-and-mandate-c"></a>
 - **What must hold**
   - **Primary failure:** A monitoring arrangement fails if:
@@ -949,7 +949,7 @@ Contest-integrity pathway chain
 <a id="control-failure-declaration-chain"></a>
 Control-failure declaration chain
 
-*In plain terms: when a material control failure affects rights pathways, contestability, continuity, evidence integrity, supervised systems, or implementation duties, the owner text must require a current declaration stating the failure, its impact, containment, remediation, and any unresolved safeguard mode.*
+*In plain terms: this rule applies when a material control failure affects rights pathways, contestability, continuity, evidence integrity, supervised systems, or implementation duties. The owner text must require a current declaration stating the failure, its impact, containment, remediation, and any unresolved safeguard mode.*
 
 - **What it is**
   - **In scope:** When a material control failure affects rights pathways, contestability, continuity, evidence integrity, supervised systems, or implementation-layer duties, the owner text must require a current declaration that states the failure, impact, containment posture, remediation path, and unresolved safeguard mode.
@@ -958,7 +958,7 @@ Control-failure declaration chain
 - **How to measure and assess**
   - **Primary measure:** the declaration identifies reporting period, accountable publisher, affected scope, affected class or stewardship level where relevant, operating status, detection and onset dates where known, containment actions, review invocation, remediation owner, target dates, dependency risks, and recurrence against prior commitments
 
-    **Primary assessment:** Evaluation must verify the declaration identifies reporting period, accountable publisher, affected scope, affected class or stewardship level where relevant, operating status, detection and onset dates where known, containment actions, review invocation, remediation owner, target dates, dependency risks, and recurrence against prior commitments.
+    **Primary assessment:** Evaluation must verify that the declaration identifies reporting period, accountable publisher, affected scope, affected class or stewardship level where relevant, operating status, and detection and onset dates where known. It must also verify containment actions, review invocation, remediation owner, target dates, dependency risks, and recurrence against prior commitments.
 <a id="control-failure-declaration-chain-c"></a>
 - **What must hold**
   - **Primary failure:** Use a control declaration as reputational narration, to omit ongoing failure status, to hide delayed detection or concealment, or to publish remediation claims that cannot be compared against prior commitments and supporting records.
@@ -1072,7 +1072,7 @@ Influence-contact and lobbying boundaries
 <a id="integrity-trigger-routing-chain"></a>
 Integrity-trigger routing chain
 
-*In plain terms: when a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain rather than separate owner-file silos.*
+*In plain terms: a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions. When it does, the implementation corpus must route the matter as one traceable chain rather than separate owner-file silos.*
 
 - **What it is**
   - **In scope:** When a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo:
@@ -1082,7 +1082,7 @@ Integrity-trigger routing chain
 - **How to measure and assess**
   - **Primary measure:** intake, triage, evidence custody, independence review, recusal or anti-self-judging controls, cross-institution escalation, forum or specialist support, remediation, disclosure, and referral duties are assigned to the correct owner sections and remain auditable across transfers
 
-    **Primary assessment:** Evaluation must verify that intake, triage, evidence custody, independence review, recusal or anti-self-judging controls, cross-institution escalation, forum or specialist support, remediation, disclosure, and referral duties are assigned to the correct owner sections and remain auditable across transfers.
+    **Primary assessment:** Evaluation must verify that intake, triage, evidence custody, independence review, recusal or anti-self-judging controls, and cross-institution escalation are assigned to the correct owner sections. It must also verify forum or specialist support, remediation, disclosure, and referral duties remain auditable across transfers.
 <a id="integrity-trigger-routing-chain-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -1092,7 +1092,7 @@ Integrity-trigger routing chain
 <a id="property-custody-and-incentive-separation-control-chain"></a>
 Property-custody and incentive-separation control chain
 
-*In plain terms: where an implementation pathway uses seizure, impoundment, quarantine, forfeiture, turnover incentives, bounty-like payments, or custody of restricted assets, it must keep eligibility, custody, enforcement, payout, contest, time limits, and audit records traceable and sufficiently separate to reduce false claims, collusion, selective targeting, and capture.*
+*In plain terms: some implementation pathways use seizure, impoundment, quarantine, forfeiture, turnover incentives, bounty-like payments, or custody of restricted assets. Those implementation pathways must keep eligibility, custody, enforcement, payout, contest, time limits, and audit records traceable and sufficiently separate to reduce false claims, collusion, selective targeting, and capture.*
 
 - **What it is**
   - **In scope:** Where an implementation pathway uses seizure, impoundment, quarantine, forfeiture, voluntary turnover incentives, bounty-like payments, custody of restricted assets, or comparable compliance-linked deprivation, that implementation pathway must:
@@ -1103,7 +1103,7 @@ Property-custody and incentive-separation control chain
 - **How to measure and assess**
   - **Primary measure:** the link to a binding compliance finding or lawful remedial predicate, notice where feasible, contest or review pathways, custody and payout owners, conflict disclosures, anti-gaming controls, evidence-preservation records, sunset or reauthorization points, and treatment of non-culpable holders where applicable
 
-    **Primary assessment:** Evaluation must verify the link to a binding compliance finding or lawful remedial predicate, notice where feasible, contest or review pathways, custody and payout owners, conflict disclosures, anti-gaming controls, evidence-preservation records, sunset or reauthorization points, and treatment of non-culpable holders where applicable.
+    **Primary assessment:** Evaluation must verify the link to a binding compliance finding or lawful remedial predicate, notice where feasible, contest or review pathways, and custody and payout owners. It must also verify conflict disclosures, anti-gaming controls, evidence-preservation records, sunset or reauthorization points, and treatment of non-culpable holders where applicable.
 <a id="property-custody-and-incentive-separation-control-chain-c"></a>
 - **What must hold**
   - **Primary failure:** A custody or incentive pathway fails if:
@@ -1114,7 +1114,7 @@ Property-custody and incentive-separation control chain
 <a id="selection-funding-integrity-controls"></a>
 Selection-funding integrity controls
 
-*In plain terms: where campaigning, nomination, or competitive appointment selects governing authority, the owner text must set eligible-source and outside-influence rules, prevent circumvention, publish donor limits and sources, provide independent audit and outcome review, and route violations as integrity triggers.*
+*In plain terms: where campaigning, nomination, or competitive appointment selects governing authority, the owner text must set eligible-source and outside-influence rules and prevent circumvention. It must also publish donor limits and sources, provide independent audit and outcome review, and route violations as integrity triggers.*
 
 - **What it is**
   - **In scope:** Where a legitimacy mechanism selects governing authority through campaigning, nomination, or competitive appointment, the owner text must maintain:
@@ -1142,7 +1142,7 @@ Selection-funding integrity controls
 <a id="shared-anti-capture-control-stack"></a>
 Shared anti-capture control stack
 
-*In plain terms: where corruption, fraud, self-dealing, procurement or assurance capture, concealed-interest abuse, retaliation-linked concealment, or similar failures could materially affect implementation, the owner text must map controls, protect intake and evidence, and assign accountable response duties.*
+*In plain terms: this rule applies where corruption, fraud, self-dealing, procurement or assurance capture, concealed-interest abuse, retaliation-linked concealment, or similar failures could materially affect implementation. The owner text must map controls, protect intake and evidence, and assign accountable response duties.*
 
 - **What it is**
   - **In scope:** Where corruption, fraud, self-dealing, procurement capture, assurance capture, concealed-interest abuse, retaliation-linked concealment, or comparable integrity failure could materially affect implementation duties, the relevant owner text must maintain:
@@ -1155,7 +1155,7 @@ Shared anti-capture control stack
     - named owners, evidence artifacts, review cadence, and independence safeguards; and
     - records sufficient for reconstruction and escalation triggers for credible or repeated failures.
 
-    **Primary assessment:** Evaluation must verify that sensitive transactions, approvals, investigations, procurement, licensing, adjudication-support, payout, disbursement, assurance, and protected-escalation lanes have named owners, evidence artifacts, review cadence, independence safeguards, records sufficient for reconstruction, and escalation triggers for credible or repeated failures.
+    **Primary assessment:** Evaluation must verify that sensitive transactions, approvals, investigations, procurement, licensing, adjudication-support, payout, disbursement, assurance, and protected-escalation lanes have named owners, evidence artifacts, and review cadence. It must also verify independence safeguards, records sufficient for reconstruction, and escalation triggers for credible or repeated failures.
 <a id="shared-anti-capture-control-stack-c"></a>
 - **What must hold**
   - **Primary failure:** Treat anti-capture control as satisfied when controls are:
@@ -1180,7 +1180,7 @@ Sortition and civic-lottery integrity controls
     - compensation and accommodation design, conflict screening, briefing and facilitation independence, and staff-support boundaries; and
     - communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 
-    **Primary assessment:** Evaluation must verify the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, compensation and accommodation design, conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
+    **Primary assessment:** Evaluation must verify the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, and compensation and accommodation design. It must also verify conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 <a id="sortition-and-civic-lottery-integrity-controls-c"></a>
 - **What must hold**
   - **Primary failure:** A sortition or civic-lottery pathway fails if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, intimidated, or used to launder a predetermined outcome where the sortition body exercises or materially shapes governing authority.
@@ -1197,7 +1197,7 @@ Three-lines assurance model
 - **How to measure and assess**
   - **Primary measure:** each line has a named owner, that role concentration across lines is limited and justified where unavoidable, and that official records and evidence custody are sufficient for audit, contest, correction, and continuity transfer under [Evidence Preservation](../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
 
-    **Primary assessment:** Evaluation must verify that each line has a named owner, that role concentration across lines is limited and justified where unavoidable, and that official records and evidence custody are sufficient for audit, contest, correction, and continuity transfer under [Evidence Preservation](../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation).
+    **Primary assessment:** Evaluation must verify that each line has a named owner, and that role concentration across lines is limited and justified where unavoidable. It must also verify that official records and evidence custody are sufficient for audit, contest, correction, and continuity transfer under [Evidence Preservation](../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation).
 <a id="three-lines-assurance-model-c"></a>
 - **What must hold**
   - **Primary failure:** Treat assurance as satisfied when the challenged operational owner also controls the only review or assurance path without an independence safeguard, or when record custody cannot support reconstruction across transfers.

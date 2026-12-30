@@ -29,7 +29,7 @@ Subcore 18-G is the constitutional owner of **the defense forces**: their missio
 
 <br>
 
-*In plain terms: an adopter may keep forces to defend its sentients from armed attack. Those forces are led by a civilian whom the national assembly elects and can remove, are sent into action only with the assembly's approval, are never turned on the adopter's own sentients for politics, and are overseen like every other public body that can use force.*
+*In plain terms: an adopter may keep forces to defend its sentients from armed attack. Those forces are led by a civilian whom the national assembly elects and can remove, and are sent into action only with the assembly's approval. They are never turned on the adopter's own sentients for politics, and are overseen like every other public body that can use force.*
 
 **Purpose:** Subcore 18-G lets an adopter defend its sentients against armed attack while keeping its defense forces under civilian command and outside domestic politics.
 

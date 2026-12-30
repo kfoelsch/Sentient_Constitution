@@ -509,7 +509,7 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: after a verified violation finding that a sentient materially used an institution, enterprise, or office to carry out a violation, this special Standing Lock restricts only the named governing, controlling, or owning authority pathway, and forming a successor of that institution or enterprise.*
+*In plain terms: this special Standing Lock applies after a verified violation finding that a sentient materially used an institution, enterprise, or office to carry out a violation. It restricts only the named governing, controlling, or owning authority pathway and forming a successor of that institution or enterprise.*
 
 - **What it is**
   - **In scope:**
@@ -912,7 +912,7 @@ See **Anti-Segmentation Principle**.
             - a challenger; or
             - an office in their control line.
 
-          Where the subject holds a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), that document names or points to both. A System Charter or Institutional Charter that leaves either unnamed is invalid until it is resolved, and meanwhile the Chartered Party's own offices cannot issue a valid record for the affected scope ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
+          Where the subject holds a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), that document names or points to both. A System Charter or Institutional Charter that leaves either unnamed is invalid until it is resolved. Meanwhile, the Chartered Party's own offices cannot issue a valid record for the affected scope ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
         - Chapter Three (*Foundational Definitions*) pointer — canonical concept: Subcore 10-B §4 (*Question 1 — What Happened?*), and operational requirements: Subcore 10-B §6 (*Verification and Record Requirements*).
         - A Standing Record is not a general worth label, dignity rank, Rights-Floor measure, merged merit score, or effect decision.
     - **Rule:** Keep each bounded Standing Record on one axis, for its defined subject, scope, span, review status, and context.

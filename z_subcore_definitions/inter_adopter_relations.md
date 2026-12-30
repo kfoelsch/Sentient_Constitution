@@ -28,7 +28,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 ### Def.C-S11 Inter-Adopter Relations
 
-*In plain terms: when more than one institution adopts this Constitution, each one keeps its own forums, its own Standing Records, and its own keys. These terms say how two adopters deal with each other: how far one trusts the other, the one narrow question a gatekeeper may ask across the boundary, which of the adopter's own forums decides about trust, and what standards adopters may agree among themselves. Nothing in this group creates a forum above or between adopters.*
+*In plain terms: when more than one institution adopts this Constitution, each one keeps its own forums, its own Standing Records, and its own keys. These terms say how two adopters deal with each other. They cover how far one trusts the other, the one narrow question a gatekeeper may ask across the boundary, which of the adopter's own forums decides about trust, and what standards adopters may agree among themselves. Nothing in this group creates a forum above or between adopters.*
 
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 

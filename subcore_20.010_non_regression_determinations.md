@@ -54,7 +54,7 @@ Subcore 20-A is the constitutional owner of **how a non-regression determination
 
 *In plain terms: a protection is only as safe as the rule for deciding whether it was weakened, so that question goes to an independent forum and never to the side that gains.*
 
-Protections are lost as easily through who decides as through what is written. If the institution whose power is at issue, or the proposer of a change, could settle by its own say-so whether the change weakens a protection, the floor in Chapter Twenty (*Non-Regression*) would hold only as long as they wished. This file puts that question before an independent forum, on published rules, with the minority favored where classes are traded against each other, so that a label can never stand in for the effect.
+Protections are lost as easily through who decides as through what is written. An institution whose power is at issue, or the proposer of a change, cannot settle by its own say-so whether the change weakens a protection. Otherwise, the floor in Chapter Twenty (*Non-Regression*) would hold only as long as they wished. This file puts that question before an independent forum on published rules, with the minority favored where classes are traded against each other. A label can never stand in for the effect.
 
 **Grounded in:**
 
@@ -230,7 +230,7 @@ Classification, sanctions, standing measurement, adjudicative workflow, and proc
 
 #### 8.2 Non-Canonical Heuristics and Layer Boundaries
 
-Slot-flavored or classification-flavored language in Chapter Twenty (*Non-Regression*), in this file, or in **Chapter Twenty-One** (*Amendment and Ratification*) operates only as a **trigger or referral heuristic** for routing to canonical owners and is **non-canonical** for final offense classification.
+Slot-flavored or classification-flavored language in Chapter Twenty (*Non-Regression*), in this file, or in **Chapter Twenty-One** (*Amendment and Ratification*) operates only as a **trigger or referral heuristic** for routing to canonical owners. It is **non-canonical** for final offense classification.
 
 Cross-layer drift is **non-compliant** under this section:
 
@@ -240,7 +240,7 @@ Cross-layer drift is **non-compliant** under this section:
   - reader-guidance prose elevated to operative effect; or
   - inference from review-trigger language.
 
-Future additions that touch offense-flavored, sanction-flavored, or classification-flavored language must include an explicit non-relocation pointer to the canonical owner home in the [Chapter One (*Constitutional Map*) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), read with [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#owner-non-relocation).
+Future additions that touch offense-flavored, sanction-flavored, or classification-flavored language must include an explicit non-relocation pointer. That pointer must name the canonical owner home in the [Chapter One (*Constitutional Map*) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), read with [Authority Stack and Internal Hierarchy](z_subcore_definitions/corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Chapter Twenty (*Non-Regression*) layer routing index</span></strong></summary>

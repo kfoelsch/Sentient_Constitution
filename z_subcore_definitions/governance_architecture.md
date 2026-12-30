@@ -113,7 +113,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 <br>
 
-*In plain terms: the Contest Seat is the role that receives and reviews a challenge to a particular act or its Act Record, orders correction or limits where authorized, and sends any issue it cannot decide to the proper independent path. Receiving a complaint is not enough if the recipient cannot review or route it.*
+*In plain terms: the Contest Seat is the role that receives and reviews a challenge to a particular act or its Act Record. It orders correction or limits where authorized, and sends any issue it cannot decide to the proper independent path. Receiving a complaint is not enough if the recipient cannot review or route it.*
 
 - **What it is**
   - **In scope:**
@@ -221,7 +221,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 <br>
 
-*In plain terms: a materially binding act is an official step that settles something that matters — a decision, approval, finding, record change, release, payment, or ruling on a challenge — so that others must follow it or may rely on it. Because it binds, starting it, checking it, recording it, and hearing a challenge to it must stay in separate hands. Advice, drafts, and raw logs are not binding acts; the step that adopts them or gives them effect is.*
+*In plain terms: a materially binding act is an official step that settles something that matters, so that others must follow it or may rely on it. Examples include a decision, approval, finding, record change, release, payment, or ruling on a challenge. Because it binds, starting it, checking it, recording it, and hearing a challenge to it must stay in separate hands. Advice, drafts, and raw logs are not binding acts; the step that adopts them or gives them effect is.*
 
 - **What it is**
   - **In scope:**
@@ -246,7 +246,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
     - raw telemetry, logs, attestations, and other evidence inputs;
     - clerical steps that carry out an already recorded act without changing its effect; and
     - acts whose effect is not material in any domain under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality).
-    Conduct that materially affects sentients or shared systems without being an official act — such as the ongoing operation of a system, product, or service — is governed by [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action) and the substantive rule that applies to it, not narrowed by this definition. The act that authorizes, deploys, continues, or withdraws that operation is a materially binding act.
+    Conduct that materially affects sentients or shared systems without being an official act — such as the ongoing operation of a system, product, or service — is governed by [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action) and the substantive rule that applies to it. This definition does not narrow that rule. The act that authorizes, deploys, continues, or withdraws that operation is a materially binding act.
 <a id="materially-binding-act-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used to test whether every act that meets this definition is identified as one, placed under the four seats, and carried by an Act Record.
@@ -315,7 +315,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether the act and its authority, seats, determination, custody, routing, and challenge posture remain reconstructable and independently reviewable.
 
-    **Primary assessment:** Apply the minimum-content requirements in [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). Check stable identity, attribution, version integrity, preservation, material timestamps and clocks, the governing standard and determination, each required seat and authority, every material handoff or departure, current challenge status, and links to evidence and any process-specific record that carries part of the official trail.
+    **Primary assessment:** Apply the minimum-content requirements in [Chapter Six §9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). Check stable identity, attribution, version integrity, preservation, material timestamps and clocks, the governing standard and determination, and each required seat and authority. Also check every material handoff or departure, current challenge status, and links to evidence and any process-specific record that carries part of the official trail.
   - **Secondary measure:** co-measures for reliable identity, custody, reconstruction, challenge, and clocks:
     - [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity), [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation), and [Auditability](transparency_and_audit.md#defo11-auditability);
     - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution).
@@ -552,7 +552,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) and [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used together to test whether each change to a Standing Record was authorized by a named office or institution that is independent of the official record's subject, claimant, and challenger.
 
-    **Primary assessment:** Identify who authorized each opening, correction, expiry, or supersession. Check that the authority was named before it acted, that it sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, the claimant, and the challenger, that the facts were verified to the standard the governing process sets, and that it gave reasons.
+    **Primary assessment:** Identify who authorized each opening, correction, expiry, or supersession. Check that the authority was named before it acted and sits outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the subject, the claimant, and the challenger. Also check that the facts were verified to the standard the governing process sets, and that it gave reasons.
   - **Secondary measure:** co-measures for traceability and correction:
     - [Auditability](transparency_and_audit.md#defo11-auditability) and [Attribution Integrity](accountability_and_redress.md#defa-s13-attribution-integrity);
     - [Contestability](accountability_and_redress.md#defa-s17-contestability) and [Evidence Preservation](transparency_and_audit.md#defo13-evidence-preservation).
@@ -673,7 +673,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 <br>
 
-*In plain terms: a covered body is any organized body that decides, judges, or interprets for others: every forum, every group through which stakeholders take part in governing a system, and the institutions that choose, seat, and remove their members. All of them are held to the same rules. **Article XV** (*Non-Capture and Integrity of Office*) protects these covered bodies from being captured from within, and **Article XVI** (*Influence and Anti-Corruption Safeguards*) from being steered from outside.*
+*In plain terms: a covered body is any organized body that decides, judges, or interprets for others. That includes every forum, every group through which stakeholders take part in governing a system, and the institutions that choose, seat, and remove their members. All of them are held to the same rules. **Article XV** (*Non-Capture and Integrity of Office*) protects these covered bodies from being captured from within, and **Article XVI** (*Influence and Anti-Corruption Safeguards*) from being steered from outside.*
 
 - **What it is**
   - **In scope:**

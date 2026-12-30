@@ -109,7 +109,7 @@ Commons, cooperative, and mutual-aid pathway integrity
   - **Primary measure:** non-market reciprocity, fiscal treatment, access rules, exclusion decisions, informal power, and independent-review routes are assessed together:
     - this includes whether tax, zoning, funding, eligibility, or continuity rules accidentally criminalize or disable solidarity mechanisms that satisfy necessity, proportionality, and dependency-integrity requirements.
 
-    **Primary assessment:** Evaluation must verify that non-market reciprocity, fiscal treatment, access rules, exclusion decisions, informal power, and independent-review routes are assessed together, including whether tax, zoning, funding, eligibility, or continuity rules accidentally criminalize or disable solidarity mechanisms that satisfy necessity, proportionality, and dependency-integrity requirements.
+    **Primary assessment:** Evaluation must verify that non-market reciprocity, fiscal treatment, access rules, exclusion decisions, informal power, and independent-review routes are assessed together. It must also check whether tax, zoning, funding, eligibility, or continuity rules accidentally criminalize or disable solidarity mechanisms that satisfy necessity, proportionality, and dependency-integrity requirements.
 <a id="commons-cooperative-and-mutual-aid-pathway-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** A commons, cooperative, or mutual-aid pathway fails if:
@@ -166,7 +166,7 @@ Foundational constitutional choice equality floor
     - equal-weight treatment, substrate-agnostic and age-neutral eligibility, standing-lock or restitution predicates where invoked, contestability, opposition protection, and peaceful-succession or reauthorization pathways; and
     - compliance with [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) and **Article X-B** (*Governance Participation and Voting Entitlement*).
 
-    **Primary assessment:** Evaluation must verify equal-weight treatment, substrate-agnostic and age-neutral eligibility, standing-lock or restitution predicates where invoked, contestability, opposition protection, peaceful-succession or reauthorization pathways, and compliance with [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) and **Article X-B** (*Governance Participation and Voting Entitlement*).
+    **Primary assessment:** Evaluation must verify equal-weight treatment, substrate-agnostic and age-neutral eligibility, standing-lock or restitution predicates where invoked, contestability, opposition protection, and peaceful-succession or reauthorization pathways. It must also verify compliance with [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility) and **Article X-B** (*Governance Participation and Voting Entitlement*).
 <a id="foundational-constitutional-choice-equality-floor-c"></a>
 - **What must hold**
   - **Primary failure:** Impact, dependency, stakeholder status, lineage, substrate class, calendar age, or ordinary stakeholder-participation weighting may not dilute foundational constitutional choice.
@@ -253,7 +253,7 @@ Quorum source and binding-effect gate
     - the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, and emergency sequencing; and
     - whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
 
-    **Primary assessment:** Evaluation must verify the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, emergency sequencing, and whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
+    **Primary assessment:** Evaluation must verify the source of quorum authority, the eligible participation pool, denominator treatment, abstention and non-response treatment, threshold calculation, tie or failure handling, and emergency sequencing. It must also verify whether **Article XIV-A** (*Stakeholder System Participation and Representation*) or other binding-effect gates were satisfied before implementation.
 <a id="quorum-source-and-binding-effect-gate-c"></a>
 - **What must hold**
   - **Primary failure:** Post-hoc quorum formulas, undisclosed denominator changes, emergency shortcuts without mandatory forum review, or implementation of a high-impact decision before required legitimacy gates are satisfied.
@@ -271,7 +271,7 @@ Stakeholder oversight and binding-governance pathway integrity
 - **How to measure and assess**
   - **Primary measure:** notice timing and content, affected-class coverage, participation-pathway status, weighting or entitlement rules where used, records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision
 
-    **Primary assessment:** Evaluation must verify notice timing and content, affected-class coverage, participation-pathway status, weighting or entitlement rules where used, records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision.
+    **Primary assessment:** Evaluation must verify notice timing and content, affected-class coverage, participation-pathway status, and weighting or entitlement rules where used. It must also verify records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision.
 <a id="stakeholder-oversight-and-binding-governance-pathway-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** Present symbolic consultation as binding governance, to present binding governance as optional consultation, to hide material exit or adaptation consequences, or to rely on participation records that cannot later support accountable reconstruction.
@@ -852,7 +852,7 @@ Private internal-state boundary and external observability attribution
 <a id="product-and-service-health-and-safety-information"></a>
 Product and service health and safety information
 
-*In plain terms: when a system sells, ships, lists, recommends, or answers questions about products and services that can affect health or safety, what it says about safety, health, nutrition, ingredients, and allergens must be true, backed up, kept current, and usable by the sentients who need it.*
+*In plain terms: this rule applies when a system sells, ships, lists, recommends, or answers questions about products and services that can affect health or safety. What it says about safety, health, nutrition, ingredients, and allergens must be true, backed up, kept current, and usable by the sentients who need it.*
 
 - **What it is**
   - **In scope:** Where a system sells, ships, lists, recommends, or answers about products or services affecting health or safety, its safety warnings, health claims, nutrition facts, ingredients, and allergen information (on labels, listings, apps, voice answers, or recommendations) must be accurate and actionable:
@@ -869,7 +869,7 @@ Product and service health and safety information
 - **How to measure and assess**
   - **Primary measure:** what the system says in every channel it uses, compared with actual contents, supplier records, test results, and change records, including channels run by resellers and other third parties
 
-    **Primary assessment:** Reviewers must compare what the system says in every channel it uses with actual contents, supplier records, test results, and change records, including channels run by resellers and other third parties, and must check that sentients who depend on the information can find and use it.
+    **Primary assessment:** Reviewers must compare what the system says in every channel it uses — including channels run by resellers and other third parties — with actual contents, supplier records, test results, and change records. They must also check that sentients who depend on the information can find and use it.
 <a id="product-and-service-health-and-safety-information-c"></a>
 - **What must hold**
   - **Primary failure:** A system fails if it:
@@ -895,7 +895,7 @@ Ratings, rankings, and paid promotion
 - **How to measure and assess**
   - **Primary measure:** how reviews are collected and filtered, how rankings and recommendations are produced, and what commercial terms apply, compared with what is disclosed
 
-    **Primary assessment:** Reviewers must compare how reviews are collected and filtered, how rankings and recommendations are produced, and what commercial terms apply with what the system discloses, and must check whether health or safety information is outranked by commercial interest.
+    **Primary assessment:** Reviewers must compare how reviews are collected and filtered, how rankings and recommendations are produced, and what commercial terms apply against what the system discloses. They must also check whether health or safety information is outranked by commercial interest.
 <a id="ratings-rankings-and-paid-promotion-c"></a>
 - **What must hold**
   - **Primary failure:**

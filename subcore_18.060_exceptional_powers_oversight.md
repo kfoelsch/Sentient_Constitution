@@ -15,7 +15,7 @@
 
 ---
 
-Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_subcore_definitions/force_and_coercion.md#defa47-exceptional-powers-oversight)**: the one standard of civilian command, assembly oversight, prior authorization, independent review, expiring secrecy, protected reporting, and remedy that applies to every organized body that holds force or covert power.
+Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_subcore_definitions/force_and_coercion.md#defa47-exceptional-powers-oversight)**. It sets the one standard of civilian command, assembly oversight, prior authorization, independent review, expiring secrecy, protected reporting, and remedy that applies to every organized body that holds force or covert power.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -70,7 +70,7 @@ Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_s
 
 *In plain terms: force and secrecy are where abuse is easiest and hardest to see. When each security body is overseen by its own rules, the weakest set becomes the route around the others.*
 
-Public bodies that can use force, detain, or work in secret can do grave harm before anyone outside knows. History shows the same failures again and again: security bodies that set their own tasks, oversight committees that see only what they are shown, secrecy kept long after any need, investigations that a security body runs on itself, and staff punished for reporting what they saw. Where each security body has its own oversight rules, work moves to whichever one is watched least. One standard, applied by the powers an organized body holds rather than by its name, closes that route.
+Public bodies that can use force, detain, or work in secret can do grave harm before anyone outside knows. History shows the same failures again and again. Security bodies set their own tasks, oversight committees see only what they are shown, and secrecy lasts long after any need. Security bodies also investigate themselves, and staff are punished for reporting what they saw. Where each security body has its own oversight rules, work moves to whichever one is watched least. One standard, applied by the powers an organized body holds rather than by its name, closes that route.
 
 **Grounded in:**
 
@@ -470,7 +470,7 @@ For each act on the list:
 
 <br>
 
-*In plain terms: the panel and the review office track how often each covered body uses its powers, how often it acts before approval, and how long its secrets stay secret, and look for real changes rather than chance ups and downs.*
+*In plain terms: the panel and the review office track how often each covered body uses its powers, how often it acts before approval, and how long its secrets stay secret. They look for real changes rather than chance ups and downs.*
 
 Each covered body applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its exceptional powers at Class B or higher. The oversight panel and the review office see every chart. Each covered body watches at least these processes:
 

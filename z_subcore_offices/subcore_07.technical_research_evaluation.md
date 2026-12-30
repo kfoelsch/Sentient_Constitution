@@ -166,7 +166,7 @@ These rules are special to this office:
 
 <br>
 
-*In plain terms: when a public body or high-impact system wants to rely on scientific research, this office rates how strongly the evidence supports the claim on the nine-rung confidence ladder, shows its reasoning, and lets the authors respond before publication.*
+*In plain terms: when a public body or high-impact system wants to rely on scientific research, this office rates how strongly the evidence supports the claim on the nine-rung confidence ladder. It shows its reasoning and lets the authors respond before publication.*
 
 The office evaluates external scientific and empirical claims under the two subsections below.
 
@@ -288,7 +288,7 @@ The office maintains a public, machine-readable, prestige-free registry linking 
 
 <br>
 
-*In plain terms: this office shares the confidence ladder with the Public Information Office, stays strictly apart from the Stewardship Office that funds basic research, and supplies evaluated evidence to policy and risk offices without taking orders from any of them.*
+*In plain terms: this office shares the confidence ladder with the Public Information Office and stays strictly apart from the Stewardship Office that funds basic research. It supplies evaluated evidence to policy and risk offices without taking orders from any of them.*
 
 The office works with these offices, on the terms of [Subcore 7-A §3.4 Equal and Separate Offices and Forums](../subcore_07.010_independent_body_requirements.md#34-equal-and-separate-offices-and-forums):
 
@@ -311,7 +311,7 @@ The office works with these offices, on the terms of [Subcore 7-A §3.4 Equal an
 
 <br>
 
-*In plain terms: the office keeps its methods and past ratings in the open, scores itself against what later replications show, is audited from outside, and can be challenged by anyone whose work it rated or who spots an error.*
+*In plain terms: the office keeps its methods and past ratings in the open and scores itself against what later replications show. It is audited from outside, and can be challenged by anyone whose work it rated or who spots an error.*
 
 These apply in full:
 

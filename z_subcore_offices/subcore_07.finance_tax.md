@@ -28,9 +28,9 @@ Public Tax Office is the constitutional owner of **revenue administration**, **f
 
 <br>
 
-*In plain terms: an independent office collects the taxes the assembly enacts, forecasts revenue and debt honestly, and pays the protected commitments first. If public debt climbs past a ceiling, the office at once switches on taxes the assembly chose in advance, on those most able to pay, until the books are back in surplus or the assembly puts its own measures in their place. It never sets a tax itself.*
+*In plain terms: an independent office collects the taxes the assembly enacts, forecasts revenue and debt honestly, and pays the protected commitments first. If public debt climbs past a ceiling, the office at once switches on taxes the assembly chose in advance, on those most able to pay. Those taxes stay on until the books are back in surplus or the assembly puts its own measures in their place. It never sets a tax itself.*
 
-**Purpose:** The Public Tax Office makes sure that public revenue is collected fairly and forecast honestly, that the commitments this Constitution protects are paid first, and that public debt stays low enough to leave room to borrow in a crisis.
+**Purpose:** The Public Tax Office makes sure that public revenue is collected fairly and forecast honestly. It ensures that the commitments this Constitution protects are paid first, and that public debt stays low enough to leave room to borrow in a crisis.
 
 **Role:** Where it sits:
 
@@ -241,7 +241,7 @@ The office pays revenue into the governing authority's accounts under the enacte
 4. **Debt service:** interest and repayment due on public debt.
 5. **Everything else,** reduced in equal proportion unless the assembly enacts another order.
 
-**Shortfall reported:** the office publishes each shortfall, the lines reduced, and by how much. The governing authority must cover a shortfall in the first three lines within the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and a failure is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*).
+**Shortfall reported:** the office publishes each shortfall, the lines reduced, and by how much. The governing authority must cover a shortfall in the first three lines within the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Any failure to do so is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*).
 
 <a id="61-raising-the-money"></a>
 #### 6.1 Raising the Money
@@ -312,7 +312,7 @@ The warning names the year in which debt is forecast to pass the ceiling, the st
 <a id="74-the-standby-tax-schedule"></a>
 #### 7.4 The Standby Tax Schedule
 
-Every assembly that sets taxes keeps a **standby tax schedule** enacted at all times. It is a general rule, adopted, published, and challengeable like any tax rule under Subcore 17-A §8 (*Making and Changing Tax Rules*), that sets out tax increases in numbered steps, to take effect only as this section and §6.1 (*Raising the Money*) provide.
+Every assembly that sets taxes keeps a **standby tax schedule** enacted at all times. It is a general rule, adopted, published, and challengeable like any tax rule under Subcore 17-A §8 (*Making and Changing Tax Rules*). It sets out tax increases in numbered steps, to take effect only as this section and §6.1 (*Raising the Money*) provide.
 
 <a id="741-who-pays"></a>
 ##### 7.4.1 Who Pays

@@ -30,7 +30,7 @@ Public Housing Office is the constitutional owner of **the public watch over hou
 
 <br>
 
-*In plain terms: one independent office makes sure there are enough homes that sentients can afford, helps anyone without a home or about to lose one, and treats problems such as bedbugs, radon, and stale air for a whole building or area at once. It arranges this work and makes sure it is paid for, by the owner, by the office, or by both. It can close a home that is too dangerous and, with a technical forum, rule out rebuilding where homes keep being destroyed. It is not a landlord, and it does not evict anyone or force its way in.*
+*In plain terms: one independent office makes sure there are enough homes that sentients can afford, and helps anyone without a home or about to lose one. It also treats problems such as bedbugs, radon, and stale air for a whole building or area at once. It arranges this work and makes sure it is paid for, by the owner, by the office, or by both. It can close a home that is too dangerous and, with a technical forum, rule out rebuilding where homes keep being destroyed. It is not a landlord, and it does not evict anyone or force its way in.*
 
 **Purpose:** The Public Housing Office makes sure that every sentient can get and keep a safe, healthy home at a cost they can bear, and that hazards no single household can fix alone are fixed together.
 

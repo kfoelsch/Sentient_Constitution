@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 8-G is the constitutional owner of **the duties each system class carries**: what an [Operating Party](z_subcore_definitions/materiality_and_scrutiny.md#defo-i7-operating-party) must do for a system of **Class A**, **Class B**, **Class C**, **Class L**, or **Class P**, and how strict each duty is.
+Subcore 8-G is the constitutional owner of **the duties each system class carries**. It states what an [Operating Party](z_subcore_definitions/materiality_and_scrutiny.md#defo-i7-operating-party) must do for a system of **Class A**, **Class B**, **Class C**, **Class L**, or **Class P**, and how strict each duty is.
 
 ---
 

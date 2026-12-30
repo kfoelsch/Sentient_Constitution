@@ -3676,7 +3676,7 @@
           ]
         },
         {
-          "label": "Any temporary restriction on notice, disclosure, participation, audit access, restoration, exit, interoperability, governance authority, or review materials must be narrow, justified, time-bound, and subject to mandatory forum review while it persists where it materially affects rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues.",
+          "label": "Any temporary restriction on notice, disclosure, participation, audit access, restoration, exit, interoperability, governance authority, or review materials must be narrow, justified, and time-bound. While it persists, it is subject to mandatory forum review wherever it materially affects rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues.",
           "line": 280,
           "has_what_it_is": false,
           "has_how_to_measure": true,
@@ -3851,7 +3851,7 @@
         "title": "Integrative: Intervention and Override Integrity Terms",
         "file": "z_corpus_joint_structure/cjs_03.135_integrative_operations.md",
         "line": 280,
-        "rule": "Any temporary restriction on notice, disclosure, participation, audit access, restoration, exit, interoperability, governance authority, or review materials must be narrow, justified, time-bound, and subject to mandatory forum review while it persists where it materially affects rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues.",
+        "rule": "Any temporary restriction on notice, disclosure, participation, audit access, restoration, exit, interoperability, governance authority, or review materials must be narrow, justified, and time-bound. While it persists, it is subject to mandatory forum review wherever it materially affects rights, standing, remedies, survival-critical access, governance authority, or rights-collision issues.",
         "missing": [
           "What it is"
         ]

@@ -14,7 +14,7 @@
 
 <br>
 
-Subcore 12-C is the constitutional owner of **consequence orders against a Chartered Party and the Systems it runs**: when a matter opens, the findings and notice each order needs, the ladder from directed correction to dissolution, emergency containment, and how each order is reviewed.
+Subcore 12-C is the constitutional owner of **consequence orders against a Chartered Party and the Systems it runs**. It sets when a matter opens, the findings and notice each order needs, the ladder from directed correction to dissolution, emergency containment, and how each order is reviewed.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -34,7 +34,7 @@ Subcore 12-C is the constitutional owner of **consequence orders against a Chart
 
 *In plain terms: without a fixed ladder, a failing Chartered Party is either left alone or ended at once. A ladder with findings first, lighter steps first, and review of every order makes consequences real and fair.*
 
-A Chartered Party that keeps breaking its constitutional obligations harms the sentients who depend on it. A forum needs measures it can order, in a fixed order from lightest to heaviest, with findings first and review of every order, so that correction is real and no adopter can soften or harden the ladder for one Chartered Party.
+A Chartered Party that keeps breaking its constitutional obligations harms the sentients who depend on it. A forum needs measures it can order in a fixed order from lightest to heaviest, with findings first and review of every order. That keeps correction real so no adopter can soften or harden the ladder for one Chartered Party.
 
 **Grounded in:**
 
@@ -120,7 +120,7 @@ Before ordering any rung of the ladder, the lead forum records these **pre-order
 <a id="5-notice-response-and-resolution"></a>
 ### 5. Notice, Response, and Resolution
 
-*In plain terms: the Chartered Party is told what is wrong and what a resolution looks like, gets a short window to answer and a longer one to fix it, both set by how critical it is, and a verified resolution ends the matter.*
+*In plain terms: the Chartered Party is told what is wrong and what a resolution looks like. It gets a short window to answer and a longer one to fix the problem, both set by how critical it is, and a verified resolution ends the matter.*
 
 The Chartered Party is told what is wrong, answers, and gets a bounded window to resolve it, on these terms:
 
@@ -151,9 +151,9 @@ The Chartered Party is told what is wrong, answers, and gets a bounded window to
 
 Each rung carries a duration limit, a review cadence, restoration conditions, stated reasons, and a route to independent review ([Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*) and [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)).
 
-The forum moves up a rung when the resolution window lapses without a verified resolution, when it finds on the Forum Case Record that the lighter rung cannot work, or when resistance of the kind in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1 recurs. It moves down or out when a resolution is verified.
+The forum moves up a rung when the resolution window lapses without a verified resolution, or when it finds on the Forum Case Record that the lighter rung cannot work. It also moves up when resistance of the kind in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1 recurs. It moves down or out when a resolution is verified.
 
-It may skip a lower rung on the emergency showing in [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution) item 6, or on a documented finding that the lower rung would plainly fail or cannot be carried out safely, with the reasons recorded under [§4 Findings Before Any Order](#4-findings-before-any-order). A Class P Operating Party is already below every line, so rung 3 has nothing to remove from it.
+It may skip a lower rung on the emergency showing in [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution) item 6, or on a documented finding that the lower rung would plainly fail or cannot be carried out safely. In either case, the reasons must be recorded under [§4 Findings Before Any Order](#4-findings-before-any-order). A Class P Operating Party is already below every line, so rung 3 has nothing to remove from it.
 
 The other rungs reach an uncharted Class P Operating Party only as [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) limits. Rung 6 and the Dissolution Reformation Lock do not reach an Operating Party that is a single sentient or a group of sentients acting together; the individual locks and **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) apply to them.
 
@@ -171,7 +171,7 @@ The other rungs reach an uncharted Class P Operating Party only as [§3 Opening 
 <a id="7-contraction-order"></a>
 ### 7. Contraction Order
 
-*In plain terms: if a Chartered Party is Class L or higher and keeps putting others at risk, the forum can order it to stop, hand off, or shrink the activities that cross the line, until an independent check shows it is below every line. The Chartered Party may keep existing and may keep doing everything that is below the line.*
+*In plain terms: if a Chartered Party is Class L or higher and keeps putting others at risk, the forum can order it to stop, hand off, or shrink the activities that cross the line. That order holds until an independent check shows it is below every line. The Chartered Party may keep existing and may keep doing everything that is below the line.*
 
 <a id="71-order-contents-and-safe-handoff-rule"></a>
 
@@ -220,7 +220,7 @@ A contraction order runs on a fixed review term and allows re-expansion once ind
 <a id="8-supervised-operation-and-receivership"></a>
 ### 8. Supervised Operation and Receivership
 
-*In plain terms: when others still depend on the Chartered Party, the forum puts an independent steward in charge of the risky activity, or carves it out to an independent successor, so the service keeps running without the failing control.*
+*In plain terms: when others still depend on the Chartered Party, the forum puts an independent steward in charge of the risky activity or carves it out to an independent successor. The service keeps running without the failing control.*
 
 The two rungs differ in how much of the Chartered Party the forum places under independent control:
 
@@ -238,7 +238,7 @@ The two rungs differ in how much of the Chartered Party the forum places under i
 <a id="9-dissolution"></a>
 ### 9. Dissolution
 
-*In plain terms: dissolution is for a Chartered Party that has had its chances, where nothing short of winding it down protects others, and where the wind-down can be done without leaving those who relied on it with nothing. The dissolved Chartered Party may not come back under any name or form while the lock on it stands, and permanently only where a permanent-lock ground is established, though the sentients in it stay free to start something different.*
+*In plain terms: dissolution is for a Chartered Party that has had its chances and where nothing short of winding it down protects others. It applies only where the wind-down can be done without leaving those who relied on it with nothing. The dissolved Chartered Party may not come back under any name or form while the lock on it stands, and permanently only where a permanent-lock ground is established. The sentients in it stay free to start something different.*
 
 Dissolution follows the four subsections below.
 
@@ -322,7 +322,7 @@ These rules apply on the trigger in [§3 Opening a Consequence Matter](#3-openin
 
 *In plain terms: if serious harm that cannot be undone is about to happen, the forum can act at once, but only with something lighter than dissolution and only for a short, reviewed time.*
 
-Where imminent irreversible harm to others is shown on the Forum Case Record, the forum may order a time-boxed measure lighter than dissolution: a freeze on named functions, escrow, a pause on the harmful activity, or an interim steward. The measure carries a default expiry and independent review that begins inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), and it continues only on the burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden). Emergency containment is not dissolution, never reaches survival-critical access, and is not a finding.
+Where imminent irreversible harm to others is shown on the Forum Case Record, the forum may order a time-boxed measure lighter than dissolution. Options include a freeze on named functions, escrow, a pause on the harmful activity, or an interim steward. The measure carries a default expiry and independent review that begins inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)). It continues only on the burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden). Emergency containment is not dissolution, never reaches survival-critical access, and is not a finding.
 
 <a id="11-systems-under-consequence-orders"></a>
 ### 11. Systems under Consequence Orders
@@ -362,7 +362,7 @@ The respondent for a System is its steward, meaning the operator or Institution 
 <a id="12-review-fairness-and-enforcement"></a>
 ### 12. Review, Fairness, and Enforcement
 
-*In plain terms: every order can be challenged before someone independent, nobody gets punished for what they believe or for speaking up, a wrong order is put right, and the forum has real levers when a Chartered Party defies it.*
+*In plain terms: every order can be challenged before someone independent, and nobody gets punished for what they believe or for speaking up. A wrong order is put right, and the forum has real levers when a Chartered Party defies it.*
 
 <a id="121-holding-each-order-to-account"></a>
 

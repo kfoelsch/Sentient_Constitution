@@ -56,7 +56,7 @@ This file is the constitutional owner of definitions on **force and coercion** u
 
 Outside that admission scope, individual definitions may operate as supporting Independent Definitions without importing the whole cluster.
 
-Where admission scope is met, this cluster is the joint-invocation home for overt force, weapons of mass harm, autonomous lethal and coercion systems, and combatant / non-combatant discipline. It anchors those rules under **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*), along with adjacent existential-risk, reversibility, and redress interfaces where those are materially interdependent.
+Where admission scope is met, this cluster is the joint-invocation home for overt force, weapons of mass harm, autonomous lethal and coercion systems, and combatant / non-combatant discipline. It anchors those rules under **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*). It also covers adjacent existential-risk, reversibility, and redress interfaces where those are materially interdependent.
 
 **Cluster members.** This cluster comprises:
 
@@ -351,7 +351,7 @@ See **Anti-Segmentation Principle**.
     - [Voluntary Discontinuation](system_certification.md#defc-i43-voluntary-discontinuation) (the sentient's own freely-formed decision under [Article VII-D](../core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) (*Voluntary Discontinuation of One's Own Existence*)); and
     - overt [Use of Force](force_and_coercion.md#defa45-use-of-force) and [Weapons of Mass Harm](force_and_coercion.md#defa46-weapons-of-mass-harm), along with [Autonomous Lethal System](force_and_coercion.md#defa42-autonomous-lethal-system) or [Autonomous Coercion Tool](force_and_coercion.md#defa41-autonomous-coercion-tool) operation.
 
-      These are governed by **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) under their own owner-floor discipline even where effects are irreversible, without read-across authorizing a deprivation measure.
+      These are governed by **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) and **Article XXVI-B** (*Autonomous Lethal Systems and Autonomous Coercion Tools*) under their own owner-floor discipline. That holds even where effects are irreversible, without read-across authorizing a deprivation measure.
 <a id="irreversible-deprivation-measure-measurements"></a>
 <a id="irreversible-deprivation-measure-constitutional-a"></a>
 - **How to measure and assess**
@@ -570,7 +570,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Evaluate whether every organized body that holds or uses exceptional powers is covered, has a named civilian commanding authority, is fully visible to its oversight panel and the review office, and keeps Act Records whose withheld details carry release dates.
+    **Primary assessment:** Evaluate whether every organized body that holds or uses exceptional powers is covered and has a named civilian commanding authority. Also verify that it is fully visible to its oversight panel and the review office, and keeps Act Records whose withheld details carry release dates.
 <a id="exceptional-powers-oversight-c"></a>
 - **What must hold**
   - **Primary failure:** an organized body that uses force, detention, or covert measures outside the oversight standard, whether by being left off the covered list, by hiding a power or program from its oversight panel, or by working through an organized body that is not covered.

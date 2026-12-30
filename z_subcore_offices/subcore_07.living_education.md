@@ -32,7 +32,7 @@ Public Education Office is the constitutional owner of **public learning guidanc
 
 *In plain terms: one independent office publishes free guidance on what to learn and how, for teachers and groups and for sentients learning on their own, and gives free tests that show what a sentient can do. The same test counts the same, however the sentient learned. It runs no schools and makes no one learn or sit a test.*
 
-**Purpose:** The Public Education Office makes sure that every sentient can find sound, open guidance for learning. It also ensures every sentient can show what it has learned on a fair test that counts the same whether it learned in a class or on its own, as [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*) and [Article IV-C](../core_04.000_rights_part_a.md#article-iv-c-lifelong-and-adaptive-learning-and-contestability) (*Lifelong and Adaptive Learning and Contestability*) require.
+**Purpose:** The Public Education Office makes sure that every sentient can find sound, open guidance for learning. It also ensures every sentient can show what it has learned on a fair test that counts the same whether it learned in a class or on its own. That implements [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*) and [Article IV-C](../core_04.000_rights_part_a.md#article-iv-c-lifelong-and-adaptive-learning-and-contestability) (*Lifelong and Adaptive Learning and Contestability*).
 
 **Role:** Where it sits:
 

@@ -28,11 +28,11 @@ Subcore 10-A is the constitutional owner of four pieces of Standing Record detai
 
 <br>
 
-*In plain terms: Subcore 10-B says what happened must be verified and written down by sentients who did not do it. This file holds the tables, the field lists, and the step-by-step rules that make that work the same everywhere, from a large operator with a gap in its System Charter to a neighbor who fixes pipes for free.*
+*In plain terms: Subcore 10-B says what happened must be verified and written down by sentients who did not do it. This file holds the tables, the field lists, and the step-by-step rules that make that work the same everywhere. It covers everything from a large operator with a gap in its System Charter to a neighbor who fixes pipes for free.*
 
 **Purpose:** Subcore 10-A provides the standardized event-type tables, required fields, and custody fallbacks that keep Standing Records uniform across adopters.
 
-**Role:** [Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) states what a Standing Record is, the qualification rules, the separation of duties, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Role:** [Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) states what a Standing Record is, the qualification rules, the separation of duties, and the guarantees. Where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 **Subcore scope:** This file covers event-type tables, Standing Record fields, unnamed seats in a System Charter or Institutional Charter, and informal and small-scope records.
 

@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 19-B is the constitutional owner of the **standard detail of the selection-funding boundaries**: the disclosure register and the protected-identity route, the anti-circumvention rules, the default contribution cap, the default third-party spending limit, the default public-support design, and the outcome-review measures.
+Subcore 19-B is the constitutional owner of the **standard detail of the selection-funding boundaries**. It covers the disclosure register and the protected-identity route, the anti-circumvention rules, the default contribution cap, the default third-party spending limit, the default public-support design, and the outcome-review measures.
 
 ---
 

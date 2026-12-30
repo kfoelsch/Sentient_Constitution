@@ -32,7 +32,7 @@ Subcore 10-C is the constitutional owner of the **tables** Question 2 works from
 
 **Purpose:** Subcore 10-C supplies the reference catalogs and constitutional input tables used to classify and measure standing.
 
-**Role:** [Subcore 10-D Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) states the rules for using these tables: descriptors stack and rank below the slot, the catalogs are a base and not the full set, every applicable source must be identified, and none of this reopens Question 1 or merges the axes. Where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Role:** [Subcore 10-D Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) states the rules for using these tables. Descriptors stack and rank below the slot, the catalogs are a base and not the full set, and every applicable source must be identified; none of this reopens Question 1 or merges the axes. Where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 **Subcore scope:** This file covers contribution route descriptors, violation route descriptors, and constitutional input tables.
 

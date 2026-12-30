@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**: for each, its trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point.
+Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**. For each lock, it states the trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point.
 
 ---
 
@@ -87,7 +87,7 @@ A subject could then move to the weakest version, while a subject in a stricter 
 
 *In plain terms: each lock in full, in the order Chapter Twelve (Violation Consequences) lists them.*
 
-The rules common to every special lock are in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks): each is mandatory once its verified trigger is met, is recorded with the attachment fields, attaches only to a verified violation finding, and substitutes for no other lock, designation, or remedy.
+The rules common to every special lock are in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). Each lock is mandatory once its verified trigger is met, is recorded with the attachment fields, attaches only to a verified violation finding, and substitutes for no other lock, designation, or remedy.
 
 <a id="31-forum-service-standing-lock"></a>
 
@@ -159,7 +159,7 @@ Lifting or narrowing the lock requires an independent restoration record outside
 
 ##### 3.2.1 Trigger and What the Lock Closes
 
-This lock is triggered by a verified violation finding that the subject corrupted, captured, coerced, gamed, or otherwise materially abused a **stakeholder-participation** pathway. Covered abuses include false or inflated stake claims, coercive participation-weight extraction, vote-buying or comparable influence-buying in binding stakeholder choice, concealment of material conflicts in stakeholder representation, or using stakeholder voice to capture the affected system, institution, or bounded decision domain.
+This lock is triggered by a verified violation finding that the subject corrupted, captured, coerced, gamed, or otherwise materially abused a **stakeholder-participation** pathway. Covered abuses include false or inflated stake claims, coercive participation-weight extraction, and vote-buying or comparable influence-buying in binding stakeholder choice. They also include concealment of material conflicts in stakeholder representation, or using stakeholder voice to capture the affected system, institution, or bounded decision domain.
 
 It closes the affected stakeholder-participation pathway without touching governance voting or Rights-Floor minimums:
 
@@ -308,7 +308,7 @@ The lock operates strictly within its gated pathway and never triggers on honest
 
 #### 3.4 Perjury Standing Lock
 
-*In plain terms: a sentient who knowingly lied on a material point under oath or attestation can still speak and be heard, but the sentient's own word counts only with independent corroboration, and the sentient cannot hold the seats that decide what is verified.*
+*In plain terms: a sentient who knowingly lied on a material point under oath or attestation can still speak and be heard. However, the sentient's own word counts only with independent corroboration, and the sentient cannot hold the seats that decide what is verified.*
 
 <a id="341-trigger"></a>
 
@@ -391,7 +391,7 @@ Lifting the lock requires correction, corroboration, and an independent restorat
 
 #### 3.5 Anti-Constitutional Trust Lock
 
-*In plain terms: after a final anti-constitutional misconduct designation, or a verified violation finding that a sentient knowingly tampered with a public draw, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
+*In plain terms: this lock applies after a final anti-constitutional misconduct designation, or a verified violation finding that a sentient knowingly tampered with a public draw. The sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
 
 <a id="351-trigger-and-what-the-lock-closes"></a>
 
@@ -553,7 +553,7 @@ The lock applies strictly through look-through evidence, protects archived Syste
 
 #### 3.7 Care and Stewardship Lock
 
-*In plain terms: a sentient who abused someone in their care, was cruel to them, or left them in serious neglect loses the authority and the unsupervised access that made it possible, until an independent reviewer finds it safe to give them back. The rule is the same for a parent, a carer, an operator, and a parent system.*
+*In plain terms: a sentient who abused someone in their care, was cruel to them, or left them in serious neglect loses the authority and the unsupervised access that made it possible. That restriction holds until an independent reviewer finds it safe to give them back. The rule is the same for a parent, a carer, an operator, and a parent system.*
 
 <a id="371-trigger-and-what-the-lock-closes"></a>
 
@@ -615,7 +615,7 @@ Restoration proceeds in stages under independent review with representation for 
 
 #### 3.8 Financial Authority Standing Lock
 
-*In plain terms: a sentient who took, hid, or misused money that was not theirs, or lied to get it, loses the positions that put other sentients' or the public's money in their hands, until an independent reviewer finds it safe to give them back. The lock does not touch their own pay, their own accounts, or what they need to live. Being unable to pay back does not keep it in place, and paying back does not lift it by itself.*
+*In plain terms: a sentient who took, hid, or misused money that was not theirs, or lied to get it, loses the positions that put other sentients' or the public's money in their hands. That restriction holds until an independent reviewer finds it safe to give those positions back. The lock does not touch their own pay, their own accounts, or what they need to live. Being unable to pay back does not keep it in place, and paying back does not lift it by itself.*
 
 <a id="381-trigger-and-qualifying-conduct"></a>
 
@@ -690,7 +690,7 @@ Lifting the lock requires verified accounting and closed control gaps, and hones
 
 #### 3.9 Risk Authority Standing Lock
 
-*In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field, and what they run is brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, savings and investments without a say, speech, and the needs of life are not touched.*
+*In plain terms: a sentient, or sentients acting together, or an operator that mishandled a material risk to others leaves every position that influences how such risks are managed, in any field. What they run is also brought down to a safe scale. A forum may soften that on evidence of diligent behavior. The worse the risk was mishandled, the longer it lasts, and longer still if it went on after notice. Ordinary work, savings and investments without a say, speech, and the needs of life are not touched.*
 
 <a id="391-trigger-and-qualifying-failures"></a>
 
@@ -794,7 +794,7 @@ Restoration requires verified correction and staged return, and the lock lands o
 
 #### 3.10 Creation Lock
 
-*In plain terms: when an operator or sentient unlawfully instantiates new sentients — or keeps instantiating dangerously misaligned systems through repeated negligence after safety warnings — it loses the authority and outside resources to create new sentients until an independent technical audit and forum verify real structural safety. It never touches bodily reproduction and never harms or deletes existing sentients.*
+*In plain terms: when an operator or sentient unlawfully instantiates new sentients — or keeps instantiating dangerously misaligned systems through repeated negligence after safety warnings — it loses the authority and outside resources to create new sentients. That restriction holds until an independent technical audit and forum verify real structural safety. It never touches bodily reproduction and never harms or deletes existing sentients.*
 
 This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock).
 

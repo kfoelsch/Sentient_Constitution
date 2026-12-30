@@ -28,9 +28,9 @@ Public Disclosure Office is the constitutional owner of **the influence register
 
 <br>
 
-*In plain terms: each covered body that decides for others already records who approaches it. Those influence records sit in many places, so no one can see that the same party is working several covered bodies at once, or how much it is spending to do it. This office gathers every influence record into one public register, organized by who is trying to influence whom, checks what the parties say against what the covered bodies recorded, and sends anything that does not match to the integrity process. It decides nothing and punishes no one.*
+*In plain terms: each covered body that decides for others already records who approaches it. Those influence records sit in many places, so no one can see that the same party is working several covered bodies at once, or how much it is spending to do it. This office gathers every influence record into one public register, organized by who is trying to influence whom. It checks what the parties say against what the covered bodies recorded, and sends anything that does not match to the integrity process. It decides nothing and punishes no one.*
 
-**Purpose:** The Public Disclosure Office makes sure that every sentient can see who is trying to influence the covered bodies that decide for others, which covered bodies and matters they approach, and how much effort they spend, so that influence cannot hide by being spread thin.
+**Purpose:** The Public Disclosure Office makes sure that every sentient can see who is trying to influence the covered bodies that decide for others. It shows which covered bodies and matters they approach and how much effort they spend, so that influence cannot hide by being spread thin.
 
 **Role:** Where it sits:
 
@@ -164,7 +164,7 @@ The Public Disclosure Office is an Independent Office and meets [Chapter Seven �
 
 Each filing is made within the 30-day **gift-register entry window** of [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](../subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), counted from the event it records, unless the rule it comes from sets a shorter time.
 
-The **final decision period** of a matter is the 14 days before it is decided. A contact made in that period is filed by the covered body, and declared by the party where this section requires a declaration, within the 24-hour **final-period window**, counted from the contact. Under the *Closing window* item of [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), no interested party may make influence contact in the seven-day **closing window** before the matter is decided, so that every contact is published before the decision.
+The **final decision period** of a matter is the 14 days before it is decided. A contact made in that period is filed by the covered body, and declared by the party where this section requires a declaration, within the 24-hour **final-period window**, counted from the contact. Under the *Closing window* item of [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), no interested party may make influence contact in the seven-day **closing window** before the matter is decided. That ensures every contact is published before the decision.
 
 <a id="42-filed-by-covered-bodies-funders-and-the-electoral-office"></a>
 #### 4.2 Filed by Covered Bodies, Funders, and the Electoral Office
@@ -198,7 +198,7 @@ An institution crosses a declaration threshold when, counting together the insti
 - **net wealth** (assets less debts) exceeds 50 times the median local yearly wage; or
 - **yearly income** exceeds 50 times the median local yearly wage.
 
-An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, and is not a major influencer, does not declare; the covered body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
+An adopter may set lower thresholds, and never higher ones. An institution below every threshold that speaks only for its own stake, through its own members and staff, and is not a major influencer, does not declare. The covered body still records its contact under **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*).
 
 <a id="44-power-to-require-exemptions-and-scaling"></a>
 #### 4.4 Power to Require, Exemptions, and Scaling
@@ -331,7 +331,7 @@ For each major influencer the office keeps a **major-influencer record**, which 
 - **What was found:**
   - every mismatch and flag about it, with its answer and the outcome.
 
-**An Essential Record:** each major-influencer record is an [Essential Record](../z_subcore_definitions/forums_and_routing.md#defa24-essential-record). Its physical backup is held as [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides: in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
+**An Essential Record:** each major-influencer record is an [Essential Record](../z_subcore_definitions/forums_and_routing.md#defa24-essential-record). Hold its physical backup as [Subcore 16-D §4 Retention Classes and Physical Backup](../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) provides. Keep it in at least three separate places in different regions, with different custodians, and never only in the office's own systems or with the party it concerns.
 
 **Kept, not erased:** a party that stays below every threshold for a full gift-aggregation period is marked as no longer current. Its major-influencer record is kept, and is corrected only under §10 (*Records, Audit, and Challenge*).
 

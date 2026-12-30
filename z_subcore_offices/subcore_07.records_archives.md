@@ -222,7 +222,7 @@ These institutions rely on or feed the permanent historical record:
 
 - **Public Stewardship Office:** [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office) uses the multi-decade archive to evaluate long-term outcomes and keep institutional memory alive for future generations.
 - **All public bodies and forums:** every Independent Office, assembly, executive body, and forum family deposits its official public acts automatically, and [Subcore 16-D Forum Record Retention and Custody](../subcore_16.040_forum_record_retention_custody.md#subcore-16-d-forum-record-retention-and-custody) governs the handoff of permanent Forum Case Records.
-- **Electoral Office:** the archive holds the sealed results of every public draw that fills a seat and opens them together in public, under [Subcore 19-D §11.1 Keeping the Two Groups Apart](../subcore_19.040_sortition_integrity.md#111-keeping-the-two-groups-apart).
+- **Electoral Office:** the archive holds the sealed results of every pool draw and every public draw that fills a seat, and opens them together in public, under [Subcore 19-D §11.3 Keeping the Two Groups Apart](../subcore_19.040_sortition_integrity.md#113-keeping-the-two-groups-apart).
 
 <a id="73-steward-of-the-standing-network"></a>
 #### 7.3 Steward of the Standing Network

@@ -177,7 +177,7 @@ In everyday reading: publish how long rotating members serve, how home-member te
 
 <br>
 
-*In plain terms: a trust claim is only as strong as the whole chain behind it. If one implementation file looks reassuring while another in the same chain still leaves gaps that block observation, verification, or challenge, the claim fails — and institutions must publish a map of what supports it, how to contest it, and who fixes it.*
+*In plain terms: a trust claim is only as strong as the whole chain behind it. If one implementation file looks reassuring while another in the same chain still leaves gaps that block observation, verification, or challenge, the claim fails. Institutions must also publish a map of what supports the claim, how to contest it, and who fixes it.*
 
 Use this rule when a trust claim depends on more than one system, institution, dependency, or implementation layer working together. Router topic: **CJS-R17** (*Cross-implementation trust integrity*) in **CJS-0.105 §1** (*Cross-File Routing*).
 
@@ -282,7 +282,7 @@ The constitutional requirements for authorized roles, competency, and succession
 
 <br>
 
-*In plain terms: institutions and forums use different local rulebooks, but they need the same baseline words for delegated bodies, lawful independent forums, backup routing when a lead forum cannot act in time, and representative procedures that still preserve individual contest rights. **CJS-23.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*) states those shared terms; **CI** and **CF** state the full operative detail.*
+*In plain terms: institutions and forums use different local rulebooks, but they need the same baseline words for delegated bodies and lawful independent forums. They also need shared terms for backup routing when a lead forum cannot act in time, and for representative procedures that still preserve individual contest rights. **CJS-23.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*) states those shared terms; **CI** and **CF** state the full operative detail.*
 
 These shared **CJS** terms apply wherever the following owner files apply, as routed in **CJS-0.105 §1** (*Cross-File Routing*):
 
@@ -300,7 +300,7 @@ Before applying these procedural role terms, apply the role-definition preface i
 - **Backup activation:** documented transfer or co-routing to a designated backup forum when the lead forum cannot provide lawful independent merits determination in time.
 - **Representative treatment:** procedure resolving common questions for a broader affected group only when commonality, notice, adequate representation, and contestability are preserved.
 
-For **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*), a **delegated subunit** is the institutional application of **Delegated binding body**. It is a standing or recurring internal body — a division, chamber, committee, designated panel, or regional or functional office with decision rights — that exercises materially binding delegated authority for the parent institution and is not the institution's sole governing plenary.
+For **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*), a **delegated subunit** is the institutional application of **Delegated binding body**. It is a standing or recurring internal body that exercises materially binding delegated authority for the parent institution and is not the institution's sole governing plenary. Examples include a division, chamber, committee, designated panel, or regional or functional office with decision rights.
 
 Forum-specific detail, including forum families, routing, appeals, and specialist chamber doctrine, remains in [**CF-15.405**](../z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*) and related **CF** sections. Where **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*) states forum-specific delegated-authority duties or illustrations, **CF** text governs for **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) forums. Where **CI** and **CF** obligations overlap, the clearly adopted rule with the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs under [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
 

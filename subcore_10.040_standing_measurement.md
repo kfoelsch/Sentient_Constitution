@@ -263,7 +263,7 @@ Reminder: none of this cancels out an open violation record. The no-offset rule 
 <a id="contribution-table-q1-magnitude-input-dimensions"></a>
 <a id="contribution-table-q2-magnitude-input-dimensions"></a>
 
-**Question 2 — how good or how bad was it?** To decide where a contribution lands on the Contribution Axis, or where a violation lands on the Violation Axis (its **slot**, from 1 to 9), and which benefit or harm descriptors apply, work through three parts. Several descriptors can apply at once, and they stack. Write the results in the Standing Record for the axis, as **section 4.1** lists.
+**Question 2 — how good or how bad was it?** Work through three parts to assign a contribution or violation its **slot** (1 to 9) on the Contribution Axis or Violation Axis. The same three parts identify which benefit or harm descriptors apply. Several descriptors can apply at once, and they stack. Write the results in the Standing Record for the axis, as **section 4.1** lists.
 
 **Section 8** has the unified scale for part 2, and it is the same scale for benefit and for harm. It explains how to estimate the total benefit or loss in LEQU (a Lifespan Equivalent Unit, roughly the wellbeing of one whole life) and which slot each amount belongs in. On the Contribution Axis, the slots are grouped into four bands.
 
@@ -388,7 +388,7 @@ These are the benefit-route descriptors and what each one measures in Question 2
 
 **Catalog completeness.** If an implementation shows several descriptors in one row or under one label, that row or label must map back to every descriptor that applies. This catalog sets only the descriptor names and what each one measures in Question 2. The Question 3 rules (attachment, remedies, locks, clearances, and other standing effects) are found only in [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
-The descriptors, one table for each of the five domains (*Bodily Safety, Relationships, Care, and Agency*, *Repair, Property, and Resources*, *Knowledge, Education, Records, and Discovery*, *Systems and Constitutional Operation*, and *Ecology and Diligence*), are in [Subcore 10-C §3 Contribution Route Descriptors](subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors).
+The descriptors appear in [Subcore 10-C §3 Contribution Route Descriptors](subcore_10.030_route_descriptor_constitutional_input_tables.md#3-contribution-route-descriptors), with one table for each of the five domains. Those domains are *Bodily Safety, Relationships, Care, and Agency*, *Repair, Property, and Resources*, *Knowledge, Education, Records, and Discovery*, *Systems and Constitutional Operation*, and *Ecology and Diligence*.
 
 #### 5.2 Violation Route Descriptor Catalog and Measurement Roles
 

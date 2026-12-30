@@ -361,7 +361,7 @@ See **Anti-Segmentation Principle**.
 
 #### Treatment of Life by Status
 
-This nested sub-block is the joint home for **Animal Life**, **Elevated Communicative Life**, **Contested-Sentient Life**, **Sentience Status Adjudication**, **Sentience-Status Adjudication Record**, and **Sentient** life-by-status treatment definitions within [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) — not a separate Def.P cluster.
+This nested sub-block is the joint home for **Animal Life**, **Elevated Communicative Life**, **Contested-Sentient Life**, **Sentience Status Adjudication**, **Sentience-Status Adjudication Record**, and **Sentient** life-by-status treatment definitions. It sits within [Def.P1 *Animal Life, Sentient Life, and Sentience Status*](sentience_and_personhood.md#defp1-animal-life-sentient-life-and-sentience-status) and is not a separate Def.P cluster.
 
 **Protection levels.** Life-by-status protections stack as follows. [Animal Life](sentience_and_personhood.md#defp11-animal-life) is the Level 1 base. [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life) (Level 2) includes Animal Life where Elevated's who-test is met. [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) (Level 3) always includes Animal Life and adds threshold-rights / **Article VI-B** (*Sentience-Status Adjudication Floor*) default Chapter Four (*Foundational Rights*) inclusion under material uncertainty, dispute, or adjudication. It includes Elevated only where Elevated's who-test is met or where more-protective overlap already applies under [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
 
@@ -631,7 +631,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 
 <br>
 
-*In plain terms: a stable protection level above the Animal Life cruelty / welfare floor for entities with strong communicative or cognitive indicators — including complex shared language systems such as those observed in whales and orcas — that raises the priority of keeping their habitat or operating environment healthy. It does not by itself attach the full Chapter Four Rights Floor. Colloquial labels such as "semi-sentient" do not replace this entry.*
+*In plain terms: this is a stable protection level above the Animal Life cruelty / welfare floor for entities with strong communicative or cognitive indicators, including complex shared language systems such as those observed in whales and orcas. It raises the priority of keeping their habitat or operating environment healthy, without by itself attaching the full Chapter Four Rights Floor. Colloquial labels such as "semi-sentient" do not replace this entry.*
 
 - **What it is**
   - **In scope:**

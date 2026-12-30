@@ -26,7 +26,7 @@ Core home: 03
 
 This file is the joint-structure implementation home for **Accountability leg (CJS-3.125 §11 (*Accountability: Distributed and Proportional Authority Terms*)–CJS-3.125 §15 (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*) / oDef.11–oDef.15)**.
 
-*In plain terms: These clusters carry the **Accountability** leg into working terms: how far authority may be concentrated, who must justify a decision and how heavily, what makes a procedure sound, who may authorize an override, and when a structure must be reviewed and corrected. The bigger the stake, the stronger each requirement becomes.*
+*In plain terms: These clusters carry the **Accountability** leg into working terms. They cover how far authority may be concentrated, who must justify a decision and how heavily, what makes a procedure sound, who may authorize an override, and when a structure must be reviewed and corrected. The bigger the stake, the stronger each requirement becomes.*
 
 ## Purpose, Role, and Scope
 
@@ -96,7 +96,7 @@ Use this rule when legitimate governance, participation, concentration control, 
 
 One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because distributed-authority failures often surface only when authority, oversight, and verification are judged together. A sub-rule can look satisfied in isolation while capture, monopoly, or illegitimacy remains in the combined claim.
 
-It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) as a whole: authority, oversight, and verification must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) as a whole. Authority, oversight, and verification must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="distributed-and-proportional-authority-terms"></a>
 distributed and proportional authority terms
@@ -223,7 +223,7 @@ anti-domination conduct and remediation catalog
     - efficiency, competitiveness, emergency, security, or productive-capacity framing without traceable constitutional outcomes; or
     - failure to apply proportionate remedies where domination is substantiated.
 
-Remedies must be proportionate to the concentration, dependency, conduct, and constitutional harm. They may include disclosure, access duties, interoperability, portability, open standards, conflict separation, labor-mobility protection, anti-retaliation measures, merger limits, acquisition standstill, procurement or capital-access correction, public-interest stewardship duties, receivership, divestiture, dissolution, or successor-control restrictions where lesser remedies cannot restore contestability. Remedies must preserve the Chapter Four Rights Floor and may not punish scale alone.
+Remedies must be proportionate to the concentration, dependency, conduct, and constitutional harm. They may include disclosure, access duties, interoperability, portability, open standards, conflict separation, labor-mobility protection, anti-retaliation measures, and merger limits. Where lesser remedies cannot restore contestability, they may also include acquisition standstill, procurement or capital-access correction, public-interest stewardship duties, receivership, divestiture, dissolution, or successor-control restrictions. Remedies must preserve the Chapter Four Rights Floor and may not punish scale alone.
 
 
 
@@ -464,7 +464,7 @@ Stewardship-role depth and non-symbolic governance boundary
 
 Use this rule when restrictions, least-restrictive choices, or revalidation depend on standalone system behavior or combined institutional, system, dependency, or implementation-layer behavior.
 
-One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because restriction claims can look necessary, proportional, or well-documented in separate pieces while the material restriction as a whole remains unjustified, non-least-restrictive, or unlawfully persistent. It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §12** (*Accountability: Burden-of-Justification and Constraint Terms*) as a whole: burden of justification and constraint must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order. Restriction claims can look necessary, proportional, or well-documented in separate pieces while the material restriction as a whole remains unjustified, non-least-restrictive, or unlawfully persistent. This term states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §12** (*Accountability: Burden-of-Justification and Constraint Terms*) as a whole. Burden of justification and constraint must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="burden-of-justification-and-constraint-terms"></a>
 burden-of-justification and constraint terms
@@ -500,7 +500,7 @@ Class-aligned revenue and access-burden minimum
     - Commercial API, compute, bandwidth, queue-priority, model-access, or high-volume interface charges should be assessed against whether they place costs on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access.
     - Where a **Class C** system becomes de facto necessary for **Class A** or **Class B** dependents, fiscal treatment must be reviewed with classification.
 
-    **Primary assessment:** Reviewers must evaluate classification, essentiality, dependency, fee basis, disclosure, contestability, priority rules, externalized costs, commercial-scale use, concentration or gatekeeper rents, and reclassification evidence together. Commercial API, compute, bandwidth, queue-priority, model-access, or high-volume interface charges should be assessed against whether they place costs on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access. Where a **Class C** system becomes de facto necessary for **Class A** or **Class B** dependents, fiscal treatment must be reviewed with classification.
+    **Primary assessment:** Reviewers must evaluate classification, essentiality, dependency, fee basis, disclosure, contestability, priority rules, externalized costs, commercial-scale use, concentration or gatekeeper rents, and reclassification evidence together. Assess commercial API, compute, bandwidth, queue-priority, model-access, and high-volume interface charges against who bears them. Those costs must fall on discretionary, commercial, bulk, premium, externality-generating, or revenue-generating use rather than on baseline participation or protected access. Where a **Class C** system becomes de facto necessary for **Class A** or **Class B** dependents, fiscal treatment must be reviewed with classification.
 <a id="class-aligned-revenue-and-access-burden-minimum-c"></a>
 - **What must hold**
   - **Primary failure:** A revenue or charge structure fails if it:
@@ -666,7 +666,7 @@ Survival-critical access and voluntary-market interface
   - **Primary measure:** reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified.
     - Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-19.305 — Critical system stewardship**.
 
-    **Primary assessment:** Reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified. Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-19.305 — Critical system stewardship**.
+    **Primary assessment:** Reviewers must examine the whole access design in one review. That includes who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified. Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-19.305 — Critical system stewardship**.
 <a id="survival-critical-access-and-voluntary-market-interface-c"></a>
 - **What must hold**
   - **Primary failure:** An arrangement fails if:
@@ -688,7 +688,7 @@ Temporal discipline and revalidation
 - **How to measure and assess**
   - **Primary measure:** the restriction category, affected parties, rights-collision analysis where applicable, sunset date or event, review cadence, reauthorization rule, forum-review route, and evidence that the restriction remains necessary and least-restrictive during each review period
 
-    **Primary assessment:** Evaluation must verify the restriction category, affected parties, rights-collision analysis where applicable, sunset date or event, review cadence, reauthorization rule, forum-review route, and evidence that the restriction remains necessary and least-restrictive during each review period.
+    **Primary assessment:** Evaluation must verify the restriction category, affected parties, rights-collision analysis where applicable, sunset date or event, and review cadence. It must also verify the reauthorization rule, forum-review route, and evidence that the restriction remains necessary and least-restrictive during each review period.
 <a id="temporal-discipline-and-revalidation-c"></a>
 - **What must hold**
   - **Primary failure:** Temporary, emergency, access, disclosure, participation, interoperability, exit, restoration, standing, or governance restrictions that persist by inertia, convenience, unresolved ownership, cost avoidance, or unfinished migration.
@@ -749,7 +749,7 @@ Use this rule when due process, reviewability, restoration, or enforcement propo
 
 One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because procedural failures often surface only when due process, review independence, enforcement proportionality, and restoration are judged together. A sub-rule can look satisfied in isolation while the procedural pathway as a whole remains unfair, unchallengeable, or practically unreachable.
 
-It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*) as a whole: procedural integrity and adjudication must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*) as a whole. Procedural integrity and adjudication must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="procedural-integrity-and-adjudication-terms"></a>
 procedural integrity and adjudication terms
@@ -838,7 +838,7 @@ Deposition or preserved-testimony session
     - objection logging, recording or transcript integrity, exhibit handling, correction rights, retention, access class, and the later use permitted for the Forum Case Record; and
     - if a deposition is used in a forum, emergency review, sanction, governance decision, or cross-implementation audit, reviewers must verify whether the opposing or affected side had a fair chance to test material testimony or whether any limit on testing was justified and reviewable.
 
-    **Primary assessment:** Evaluation must verify authorization or voluntary consent, notice to affected parties where material, scope of questioning, accessibility and interpretation support, protective conditions, and conflict or sponsorship disclosures. It must also verify objection logging, recording or transcript integrity, exhibit handling, correction rights, retention, access class, and the later use permitted for the Forum Case Record. If a deposition is used in a forum, emergency review, sanction, governance decision, or cross-implementation audit, reviewers must verify whether the opposing or affected side had a fair chance to test material testimony or whether any limit on testing was justified and reviewable.
+    **Primary assessment:** Evaluation must verify authorization or voluntary consent, notice to affected parties where material, scope of questioning, accessibility and interpretation support, protective conditions, and conflict or sponsorship disclosures. It must also verify objection logging, recording or transcript integrity, exhibit handling, correction rights, retention, access class, and the later use permitted for the Forum Case Record. If a deposition is used in a forum, emergency review, sanction, governance decision, or cross-implementation audit, reviewers must verify whether the opposing or affected side had a fair chance to test material testimony. Any limit on testing must be verified as justified and reviewable.
 <a id="deposition-or-preserved-testimony-session-c"></a>
 - **What must hold**
   - **Primary failure:** A deposition record fails when it is used to:
@@ -1027,7 +1027,7 @@ Uncertainty safeguards and anti-abuse minimum
 
 Use this rule when governance-level intervention or override authorization depends on a standalone system, institution, forum, or bounded decision domain, or on how institutions, systems, or implementation layers work together.
 
-One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because intervention paths can look authorized, sequenced, or well-recorded in separate pieces while the governance intervention as a whole remains unbounded, unchallengeable, or disproportionate. It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*) as a whole: governance intervention and override authorization must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order. Intervention paths can look authorized, sequenced, or well-recorded in separate pieces while the governance intervention as a whole remains unbounded, unchallengeable, or disproportionate. This term states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §14** (*Accountability: Intervention Governance and Override-Authorization Terms*) as a whole. Governance intervention and override authorization must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="intervention-governance-and-override-authorization-terms"></a>
 intervention governance and override-authorization terms
@@ -1193,9 +1193,9 @@ Records, transparency, and challenge pathway duties
 
 <br>
 
-*In plain terms: spot the pattern behind repeated failures, rank how urgently it must be fixed, actually fix it, and tell the affected sentients and stakeholders who need to know — without quietly downgrading a System Classification Record along the way.*
+*In plain terms: spot the pattern behind repeated failures, rank how urgently it must be fixed, and actually fix it. Tell the affected sentients and stakeholders who need to know, without quietly downgrading a System Classification Record along the way.*
 
-Use this rule when recurring failures, Correction Urgency (**CU**) assignment, structural transparency, or **material classification-record honesty** (correction, precautionary default, and no quiet lowering across owner-layer class/type/status files) depends on standalone system behavior or combined institutional, system, dependency, or implementation-layer behavior.
+Use this rule when recurring failures, Correction Urgency (**CU**) assignment, structural transparency, or **material classification-record honesty** is at issue. That covers correction, precautionary default, and no quiet lowering across owner-layer class/type/status files, whether driven by standalone system behavior or combined institutional, system, dependency, or implementation-layer behavior.
 
 <a id="structural-review-correction-urgency-and-disclosure-terms"></a>
 structural review, correction urgency, and disclosure terms
@@ -1257,7 +1257,7 @@ Harm reports and corrective notices
 - **What it is**
   - **In scope:** Reports of harm from a product or service must be taken in without suppression ([Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*)), looked at together with other reports, and acted on. Serious or repeated reports must trigger review under the thresholds in Systemic-pattern detection and escalation.
 
-    When information is found wrong or a product is found unsafe, the notice must reach everyone who relied on it inside the notice window of the matching band (NU-1 to NU-3 of [Notification Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i29-notification-urgency)). It must reach those who do not respond, through more than one channel and with follow-up while it goes unacknowledged ([Chapter Two §3.1.5 Present Capability and Proactive Help](../core_02.000_values_principles.md#315-present-capability-and-proactive-help)). The notice must say what is wrong, what to do, and how to get a remedy ([Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*)), and the information must be corrected everywhere it appears, including labels, listings, apps, and reseller channels.
+    When information is found wrong or a product is found unsafe, the notice must reach everyone who relied on it inside the notice window of the matching band (NU-1 to NU-3 of [Notification Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i29-notification-urgency)). It must reach those who do not respond, through more than one channel and with follow-up while it goes unacknowledged ([Chapter Two §3.1.5 Present Capability and Proactive Help](../core_02.000_values_principles.md#315-present-capability-and-proactive-help)). The notice must say what is wrong, what to do, and how to get a remedy ([Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*)). The information must be corrected everywhere it appears, including labels, listings, apps, and reseller channels.
 
     The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in harm reports and corrective notices.
@@ -1275,7 +1275,7 @@ Material classification-record honesty (correction, precautionary default, and n
 
 *In plain terms: when a material class, type, or status file is wrong or incomplete, fix it honestly — default protectively under uncertainty, and do not quietly dial protections down without evidence and review. This shared discipline applies across owner-layer classification files; the data-types and system-classification homes keep domain-specific anti-evasion lists and field contents.*
 
-Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive — including the [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), the [System Data Types Record](../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner files:
+Use this sub-rule when a material **classification, typing, or status record** other systems, institutions, forums, or certification cycles rely on is incomplete, contested, understated, or evasive. That includes the [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), the [System Data Types Record](../z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record), and comparable owner-layer classification files. Domain anti-evasion lists and required fields stay with the owner files:
 
 - **Subcore 4-A** (*Data Types*);
 - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*), and peers.
@@ -1317,7 +1317,7 @@ Realignment resistance and dissolution-review trigger minimum
     - whether obstruction, concealment, retaliation, strategic delay, evidence destruction, metric gaming, dependency lock-in, or structural workaround persists after a reasonable opportunity for good-faith resolution; and
     - whether continuity-transfer safeguards preserve rights, services, records, and active challenge pathways during any escalation.
 
-    **Primary assessment:** Evaluation must verify whether obstruction, concealment, retaliation, strategic delay, evidence destruction, metric gaming, dependency lock-in, or structural workaround persists after a reasonable opportunity for good-faith resolution, and whether continuity-transfer safeguards preserve rights, services, records, and active challenge pathways during any escalation.
+    **Primary assessment:** Evaluation must verify whether obstruction, concealment, retaliation, strategic delay, evidence destruction, metric gaming, dependency lock-in, or structural workaround persists after a reasonable opportunity for good-faith resolution. It must also verify whether continuity-transfer safeguards preserve rights, services, records, and active challenge pathways during any escalation.
 <a id="realignment-resistance-and-dissolution-review-trigger-minimum-c"></a>
 - **What must hold**
   - **Primary failure:**

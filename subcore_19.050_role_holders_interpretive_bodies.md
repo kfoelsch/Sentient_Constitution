@@ -82,7 +82,7 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
 
 <br>
 
-*In plain terms: every institution must publish clear, public rules for who can hold each role — what qualifies someone, what disqualifies them, who steps in if they leave, when they must rotate off for independence, and how they can be removed with fair process. Gatekeeping cannot be arbitrary or hidden.*
+*In plain terms: every institution must publish clear, public rules for who can hold each role. Those rules must cover what qualifies someone, what disqualifies them, who steps in if they leave, when they must rotate off for independence, and how they can be removed with fair process. Gatekeeping cannot be arbitrary or hidden.*
 
 This section states institutional owner duties: each institution must publish role criteria, qualification and disqualification standards, succession coverage, rotation or cooling-off rules where needed for independence, and a removal pathway with due process. Role assignment must not rely on arbitrary gatekeeping.
 
@@ -92,11 +92,11 @@ Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bar
 
 **Independent Offices and Forums.** For a decision seat in an Independent Office or Forum, the role criteria and qualification standards published under this section are the competency gate for the draw under [Chapter Seven §4 Appointment by Sortition](core_07.000_independent_bodies.md#4-appointment-by-sortition). Everyone who passes the competency gate and clears the conflict screen enters the pool, and the seat is filled by lot, not by choice among them.
 
-**Oath of office.** For each public office, the role criteria include the oath of office under [**Article XV-D**](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): the holder swears or affirms, before using any power of the office, to uphold this Constitution and faithfully carry out its duties. No one holds the office before the oath, so nothing done before it is done in the office, as that Article states.
+**Oath of office.** For each public office, the role criteria include the oath of office under [**Article XV-D**](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*). Under that oath, the holder swears or affirms, before using any power of the office, to uphold this Constitution and faithfully carry out its duties. No one holds the office before the oath, so nothing done before it is done in the office, as that Article states.
 
 A sentient who declines the oath is not appointed, with no other penalty. Enforcement roles, including roles held under delegated authority, take it before first using enforcement power, with the added promises that Article requires of enforcers. For each steward role that sub-Article names, the role criteria include the stewardship oath in the same way.
 
-**Interim hold in the removal pathway.** The removal pathway must say that, while a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+**Interim hold in the removal pathway.** While a removal for cause is pending, only a forum with jurisdiction may place a holder under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The removal pathway must state this rule.
 
 The institution's own governing authority, appointing authority, or control line may not hold its own role holder out on its own view; it refers the facts to the forum. The first rung is step-aside from one matter. The hold ends on its own bound, creates no standing effect, and may not be used to retaliate against a reporter or a refuser of an unlawful or unconstitutional instruction.
 

@@ -74,7 +74,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 
 *In plain terms: an institution that falls behind, is captured, or shuts down must not take the public's work down with it. If no one has planned where the work goes, it goes nowhere, or it goes to whoever is friendliest to the party that wants it.*
 
-This Constitution gives many institutions windows to act and says that a missed window is never a decision. That rule only works if the work can actually go somewhere. Without a plan made in advance, a handover is improvised under pressure: the receiver is chosen by whoever is in a hurry, the case files arrive late or not at all, no one knows who pays, and the sentients waiting fall between two institutions. Adopters already share institutions across borders, so the same plan has to work between adopters, not only inside one.
+This Constitution gives many institutions windows to act and says that a missed window is never a decision. That rule only works if the work can actually go somewhere. Without a plan made in advance, a handover is improvised under pressure. The receiver is chosen by whoever is in a hurry, the case files arrive late or not at all, no one knows who pays, and the sentients waiting fall between two institutions. Adopters already share institutions across borders, so the same plan has to work between adopters, not only inside one.
 
 **Grounded in:**
 
@@ -228,7 +228,7 @@ The sending institution gives the receiving body a **handover package** for each
 - **The sentients:** who is affected, how to reach them, and any accommodation, language, or safety measure in place; and
 - **A contact:** a named role holder who answers the receiving body's questions.
 
-The package is handed over within the Tier A intake target of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the sending institution cannot or will not hand it over, the receiving body asks whoever holds the case files for them, a forum orders them released if they are refused, and the failure is a missed window of its own.
+The package is handed over within the Tier A intake target of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). Where the sending institution cannot or will not hand it over, the receiving body asks whoever holds the case files for them. A forum orders them released if they are refused, and the failure is a missed window of its own.
 
 <a id="52-how-data-moves"></a>
 #### 5.2 How Data Moves
@@ -374,7 +374,7 @@ The receiving body hands back a return package with the same contents as §5 (*T
 
 *In plain terms: one handover is routine. To tell when handovers have become a habit, each public institution's handovers are tracked with measures that show, with statistical confidence, whether the way it works is steady and within tolerance. Ordinary ups and downs are left alone. A clear signal is looked into by the institution itself. An Integrity Forum steps in only when handovers stay out of tolerance, keep coming back, or are left unexplained. Over time the tolerances tighten, toward six sigma.*
 
-This section applies **statistical process control** to handovers, under [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control), which [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) points to. It is required here for every public institution, whatever the monitoring class of its other processes, because every public institution counts handovers the same way, and the count shows whether a function is carried as it is meant to be. This section sets the frame. The methods, limits, and figures are published by those named below and may change as the practice matures. The frame separates two kinds of variation:
+This section applies **statistical process control** to handovers, under [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control), which [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) points to. It is required here for every public institution, whatever the monitoring class of its other processes, because every public institution counts handovers the same way. The count shows whether a function is carried as it is meant to be. This section sets the frame. The methods, limits, and figures are published by those named below and may change as the practice matures. The frame separates two kinds of variation:
 
 - **Common-cause variation:** the ordinary ups and downs that any steady way of working produces. Only those who set the way of working can change it.
 - **Special-cause variation:** a change that stands out from that pattern and has a specific cause that can be found and fixed.
@@ -410,7 +410,7 @@ Each reading answers two questions, whether the process is **in control** and wh
 
   Nothing went wrong in any one period: the way the function is staffed, funded, or run produces too many handovers, or handovers that last too long. Only the institution's leadership, or the governing authority that funds it, can fix that.
 
-**Toward six sigma:** the aim is continuing improvement. As processes improve, tolerances tighten and the share of results that must fall within them rises, with the long-term aim of six sigma capability, about 3.4 results out of tolerance per million, wherever a function can be measured that way. The aim is a direction, not a floor: falling short of it is never by itself a chronic problem.
+**Toward six sigma:** the aim is continuing improvement. As processes improve, tolerances tighten and the share of results that must fall within them rises. The long-term aim is six sigma capability, about 3.4 results out of tolerance per million, wherever a function can be measured that way. The aim is a direction, not a floor: falling short of it is never by itself a chronic problem.
 
 <a id="103-when-handovers-are-chronic"></a>
 #### 10.3 When Handovers Are Chronic
@@ -423,7 +423,7 @@ Handovers of a function are **chronic** when any of these holds:
 - **Uncorrected:** the institution has not published the cause and fix of a special-cause signal within one funding cycle.
 - **Recurring:** a special-cause signal for the same function returns within one funding cycle after its fix was published.
 
-**Count rule:** where there is not yet enough data for a finding under §10.1 (*Handover Measures and Tolerances*), handovers are chronic when an institution hands over the same function twice in a funding cycle, or stays in handover beyond one funding cycle.
+**Count rule:** this rule applies where there is not yet enough data for a finding under §10.1 (*Handover Measures and Tolerances*). Handovers are chronic when an institution hands over the same function twice in a funding cycle, or stays in handover beyond one funding cycle.
 
 **What follows:** a forum looks at handovers only when they are chronic:
 

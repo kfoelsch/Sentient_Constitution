@@ -211,7 +211,7 @@ Public payment infrastructure protects everyday privacy and stays usable in an o
 
 <br>
 
-*In plain terms: in a financial panic, the office may lend short-term cash to a solvent institution against solid collateral so payments do not freeze, but it never bails out bankrupt owners and never prints money to pay the government's bills.*
+*In plain terms: in a financial panic, the office may lend short-term cash to a solvent institution against solid collateral so payments do not freeze. It never bails out bankrupt owners and never prints money to pay the government's bills.*
 
 <a id="61-bounded-emergency-liquidity"></a>
 #### 6.1 Bounded Emergency Liquidity

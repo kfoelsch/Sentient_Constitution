@@ -36,7 +36,7 @@
 
 <br>
 
-Subcore 10-F, read with Chapters Eleven (*Contribution Consequences*) to Thirteen (*Final Effect, Restoration, and Enforcement*), is the constitutional owner of **standing integration and standing effects**, including attachments, the consequence-facing use of Subcore 10-D descriptors, standing locks, remedy assignment, voluntary public accountability expression, and enforcement anchors.
+Subcore 10-F, read with Chapters Eleven (*Contribution Consequences*) to Thirteen (*Final Effect, Restoration, and Enforcement*), is the constitutional owner of **standing integration and standing effects**. It covers attachments, the consequence-facing use of Subcore 10-D descriptors, standing locks, remedy assignment, voluntary public accountability expression, and enforcement anchors.
 
 <a id="1-purpose-role-and-scope"></a>
 
@@ -292,7 +292,7 @@ The [Rights Floor](core_04.000_rights_part_a.md#chapter-four-foundational-rights
 
 <br>
 
-*In plain terms: when a verified Standing Record opens or changes, an integration record automatically gathers what applies — violations, contributions, competency clearances, and locks — in one place, keeps the two tracks separate, and stays inspectable, including when the computers are down.*
+*In plain terms: when a verified Standing Record opens or changes, an integration record automatically gathers what applies — violations, contributions, competency clearances, and locks — in one place. It keeps the two tracks separate and stays inspectable, including when the computers are down.*
 
 This section covers how the integration record is created, what it holds, how automation and review share the work, the order of the decision steps, and how results stay inspectable, including during a technology outage.
 

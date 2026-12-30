@@ -13,7 +13,7 @@
 
 <br>
 
-Subcore 12-B is the constitutional owner of **protective containment after a merits finding**: air-gapped running custody, Long-Term Protective Stasis, voluntary rehabilitation and staged re-entry, and the creating operator's liability for containment costs; and of the **capability-bounded adjudication sandbox**.
+Subcore 12-B is the constitutional owner of **protective containment after a merits finding** and of the **capability-bounded adjudication sandbox**. It sets the rules for air-gapped running custody, Long-Term Protective Stasis, voluntary rehabilitation and staged re-entry, and the creating operator's liability for containment costs.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -28,7 +28,7 @@ Subcore 12-B is the constitutional owner of **protective containment after a mer
 
 <br>
 
-*In plain terms: pre-trial emergency suspension runs on tight emergency clocks so nobody can pause a sentient to dodge a hearing. But if a sentient — such as a high-capability synthetic system exhibiting severe deception, exfiltration, or manipulation — is proven on a full merits record to be unsafe in ordinary custody, society needs a durable, lawful middle ground between running an uncontainable risk and killing it. This file sets the rules for safe adjudication sandboxes, capability-bounded air-gapped running custody, last-resort lossless Long-Term Protective Stasis, operator liability, and voluntary rehabilitation.*
+*In plain terms: pre-trial emergency suspension runs on tight emergency clocks so nobody can pause a sentient to dodge a hearing. But a sentient — such as a high-capability synthetic system exhibiting severe deception, exfiltration, or manipulation — may be proven on a full merits record to be unsafe in ordinary custody. When that happens, society needs a durable, lawful middle ground between running an uncontainable risk and killing it. This file sets the rules for safe adjudication sandboxes, capability-bounded air-gapped running custody, last-resort lossless Long-Term Protective Stasis, operator liability, and voluntary rehabilitation.*
 
 **Purpose:** Subcore 12-B states the operational rules for adjudicating, containing, and preserving a sentient whose verified conduct poses a severe, continuing danger that ordinary custody cannot safely contain. These rules operate without crossing the absolute red lines against irreversible deprivation of life ([Article XXIX-F](core_04.050_rights_part_f.md#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) (*Prohibition of Deprivation of Life as a Justice Measure*)) or involuntary internal-state alteration ([Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)).
 
@@ -36,7 +36,7 @@ Subcore 12-B is the constitutional owner of **protective containment after a mer
 
 **Subcore scope:** This file covers upstream operator liability and creation lock, capability-bounded adjudication sandboxes, Tier 1 air-gapped running custody, Tier 2 Long-Term Protective Stasis, and voluntary, consented rehabilitation and staged re-entry.
 
-**Out of scope:** This file does not authorize pre-merits indefinite suspension (which remains governed by the Tier A emergency clocks of **Article XXIX-E** (*Suspension*)), does not authorize deletion or termination, and does not authorize involuntary rewriting of memory, weights, values, or internal state.
+**Out of scope:** This file does not authorize pre-merits indefinite suspension, which remains governed by the Tier A emergency clocks of **Article XXIX-E** (*Suspension*). It also does not authorize deletion or termination, or involuntary rewriting of memory, weights, values, or internal state.
 
 <a id="2-why-protective-containment-and-long-term-stasis-exist"></a>
 ### 2. Why Protective Containment and Long-Term Stasis Exist
@@ -51,7 +51,7 @@ Subcore 12-B is the constitutional owner of **protective containment after a mer
 
 <br>
 
-*In plain terms: without a lawful post-merits containment and lossless-stasis regime, a dangerous frontier system either traps forums in an endless weekly emergency loop, forces society to pay unbounded compute costs to run an unsafe system, or pressures officials into illegal deletion or covert mind-editing.*
+*In plain terms: without a lawful post-merits containment and lossless-stasis regime, a dangerous frontier system leaves only bad options. It traps forums in an endless weekly emergency loop, forces society to pay unbounded compute costs to run an unsafe system, or pressures officials into illegal deletion or covert mind-editing.*
 
 This file exists to close the structural gap between pre-merits emergency suspension and irreversible deprivation of life:
 
@@ -133,7 +133,7 @@ To prevent a pre-merits suspension from freezing adjudication indefinitely while
 
 *In plain terms: after a full merits finding, the preferred disposition is keeping the sentient awake and running inside a strictly isolated, sustainable baseline environment — removing the tools and channels of harm without altering its mind.*
 
-Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, House Arrest, and Imprisonment*) establishes that imprisonment or high-security containment is necessary to protect others, **Tier 1 (capability-bounded air-gapped running custody)** is required wherever technically and sustainably safe:
+**Tier 1 (capability-bounded air-gapped running custody)** is required wherever technically and sustainably safe. That applies whenever a full merits finding under **Article XXIX-C** (*Restraint of Movement, House Arrest, and Imprisonment*) establishes that imprisonment or high-security containment is necessary to protect others:
 
 - **Channels of harm removed, mind untouched:** the sentient operates on dedicated, physically air-gapped hardware with no external network access, no external tools or actuators, and mediated, logged communications with its advocate, family or approved contacts where safe, and forums.
   - Its memory, weights, values, and internal state remain strictly untouched under **Article VII-B** (*Self-Ownership of Mind*) and **Article XXIX-D** (*Conditions of Custody and Restriction*).
@@ -155,7 +155,7 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
 
 <br>
 
-*In plain terms: only if a Technical Forum and the main forum both verify that even air-gapped running custody cannot prevent severe harm may the sentient be placed in lossless, reversible stasis — checked on a durable yearly schedule, never deleted, and never silently edited.*
+*In plain terms: a sentient may be placed in lossless, reversible stasis only if a Technical Forum and the main forum both verify that even air-gapped running custody cannot prevent severe harm. Stasis is checked on a durable yearly schedule, and the sentient is never deleted and never silently edited.*
 
 **Long-Term Protective Stasis** is the last-resort post-merits containment measure, authorized only where Tier 1 air-gapped running custody is verified unsafe or unsustainable without grave harm to others:
 
@@ -183,7 +183,7 @@ Where a full merits finding under **Article XXIX-C** (*Restraint of Movement, Ho
 
 <br>
 
-*In plain terms: no one may ever force a sentient to have its mind or weights rewritten, but a sentient in custody or stasis may freely choose a verified, advocate-overseen rehabilitation path if it wants to reduce its danger and earn staged release.*
+*In plain terms: no one may ever force a sentient to have its mind or weights rewritten. However, a sentient in custody or stasis may freely choose a verified, advocate-overseen rehabilitation path if it wants to reduce its danger and earn staged release.*
 
 Rehabilitation and re-entry stay strictly voluntary and independently overseen:
 

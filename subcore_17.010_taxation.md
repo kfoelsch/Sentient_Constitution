@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 17-A is the constitutional owner of the **standard detail of taxation**. It sets the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor, and the limits on tax incentives. It also covers the safeguards for environmental permit markets, the order in which taxes are lowered, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
+Subcore 17-A is the constitutional owner of the **standard detail of taxation**. It sets the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor, and the limits on tax incentives. It also covers the safeguards for environmental permit markets, the order in which taxes are lowered, the ease-of-use duties, and the enforcement rules. Finally, it sets the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
 
 ---
 
@@ -304,7 +304,7 @@ A tax break meant to attract or keep investment, production, or jobs must also m
 
 *In plain terms: polities and tiers often compete for business by cutting what they ask of it, through low rates, narrow bases, or special breaks, until none of them collects enough. A shared floor stops that: however a polity taxes business, a business's profits in the polity are taxed at no less than a minimum rate.*
 
-Tax competition is the practice of each polity or tier lowering what it asks of business in order to draw activity from the others, so that all end with less revenue for the same activity and the burden moves to those who cannot move. The floor in the subsections below applies to every tax on the profits of a business, whatever the general rate, base, or tax breaks the assembly chooses.
+Tax competition is the practice of each polity or tier lowering what it asks of business in order to draw activity from the others. As a result, all end with less revenue for the same activity and the burden moves to those who cannot move. The floor in the subsections below applies to every tax on the profits of a business, whatever the general rate, base, or tax breaks the assembly chooses.
 
 <a id="451-the-floor"></a>
 
@@ -900,7 +900,7 @@ Yearly reporting accounts for tax breaks, the profits-tax floor, and strategic i
 
 #### 10.5 Periodic Revalidation
 
-At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. Several signals show that the rules need changing: a rising tax gap, a rising cost of complying, a fall in the share of taxpayers filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal. Where any of those appear, the assembly must say in its Act Record what it will change.
+At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*), the assembly reviews these figures. Several signals show that the rules need changing. These include a rising tax gap, a rising cost of complying, a fall in the share of taxpayers filing without paid help, a lighter audit rate at the top, or a high rate of assessments changed on appeal. Where any of those appear, the assembly must say in its Act Record what it will change.
 
 ---
 

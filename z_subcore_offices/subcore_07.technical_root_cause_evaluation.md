@@ -88,7 +88,7 @@ Public Root-Cause Evaluation Office is the constitutional owner of the **indepen
 
 *In plain terms: a rule that says "get an independent evaluator" means little if no one supplies one and the institution under review gets to pick. Inquiries that look for causes rather than blame also find more, because those involved can speak freely.*
 
-An institution that failed has every reason to find that the cause was bad luck or one careless worker. Requiring an independent lead helps only if one is available, qualified, and not chosen by the institution under review. Experience with independent accident investigation shows that an inquiry with no power to punish, led from outside, and published in full, finds causes in design, staffing, and incentives that an internal review misses, and that its recommendations, answered in public, prevent the same harm in other places.
+An institution that failed has every reason to find that the cause was bad luck or one careless worker. Requiring an independent lead helps only if one is available, qualified, and not chosen by the institution under review. Experience with independent accident investigation shows that an inquiry with no power to punish, led from outside, and published in full, finds causes in design, staffing, and incentives that an internal review misses. Its recommendations, answered in public, also prevent the same harm in other places.
 
 **Grounded in:**
 

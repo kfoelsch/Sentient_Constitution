@@ -173,7 +173,7 @@ Constitutional enforcement role
 - **How to measure and assess**
   - **Primary measure:** the constitutional source, forum or institutional authorization, technical-standard basis where material, auditability, chain of custody, dependency and system-impact analysis, disclosure limits, contest route, and coordination with the lead forum family under primary-stakes routing
 
-    **Primary assessment:** Reviewers must verify the constitutional source, forum or institutional authorization, technical-standard basis where material, auditability, chain of custody, dependency and system-impact analysis, disclosure limits, contest route, and coordination with the lead forum family under primary-stakes routing.
+    **Primary assessment:** Reviewers must verify the constitutional source, forum or institutional authorization, technical-standard basis where material, auditability, and chain of custody. They must also verify dependency and system-impact analysis, disclosure limits, contest route, and coordination with the lead forum family under primary-stakes routing.
 <a id="constitutional-enforcement-role-c"></a>
 - **What must hold**
   - **Primary failure:** Constitutional enforcement when technical complexity is used to avoid contestability, displace the lead forum, hide evidence, bypass independent investigation, weaken local rights safeguards, or convert standards maintenance into coercive command without lawful authorization.
@@ -181,7 +181,7 @@ Constitutional enforcement role
 <a id="constitutional-lane"></a>
 Constitutional lane
 
-*In plain terms: a constitutional lane is a functional separation under **CI-6.205** (*Institutional design, separation of powers, and authority custody*) for binding duties such as policy, execution, challenge and review, assurance and audit, publication and evidence work, or forum-adjacent support.*
+*In plain terms: a constitutional lane is a functional separation under **CI-6.205** (*Institutional design, separation of powers, and authority custody*). It separates binding duties such as policy, execution, challenge and review, assurance and audit, publication and evidence work, or forum-adjacent support.*
 
 - **What it is**
   - **In scope:** A constitutional lane is a **CI-6.205** (*Institutional design, separation of powers, and authority custody*) functional separation with constitutionally binding duties, such as direction and policy, execution, challenge and review, assurance and audit, publication and evidence work, or forum-adjacent support.
@@ -223,7 +223,7 @@ Critical system steward
 <a id="delegated-body-and-forum-role-pointer"></a>
 Delegated body and forum-role pointer
 
-*In plain terms: delegated binding bodies, lawful independent forums, backup activation, and representative treatment use the procedural definitions and compliance tests in **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*), after the role's authority, competency clearance, and standing status are checked.*
+*In plain terms: delegated binding bodies, lawful independent forums, backup activation, and representative treatment use the procedural definitions and compliance tests in **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*). Those apply after the role's authority, competency clearance, and standing status are checked.*
 
 - **What it is**
   - **In scope:** Delegated binding bodies, lawful independent forums, backup activation, and representative treatment use the procedural definitions and compliance tests in **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*) after this role preface is satisfied.

@@ -84,7 +84,7 @@ Governing power is legitimate only while those it affects can see how it is used
 
 <br>
 
-*In plain terms: every institution must publish a standard governance report on a fixed schedule — not a marketing brochure, but a checklist covering what it oversees, what went wrong, what it is fixing, who had conflicts, and what outside reviewers or supervisors found.*
+*In plain terms: every institution must publish a standard governance report on a fixed schedule, not a marketing brochure. It serves as a checklist covering what the institution oversees, what went wrong, what it is fixing, who had conflicts, and what outside reviewers or supervisors found.*
 
 Each institution publishes a standard governance report on a fixed schedule. At minimum, the report contains:
 
@@ -109,7 +109,7 @@ Each institution publishes a standard governance report on a fixed schedule. At 
 <a id="31-public-institutions-yearly-report-and-reporting-section"></a>
 #### 3.1 Public Institutions: Yearly Report and Reporting Section
 
-*In plain terms: every public institution — whether an Independent Office or Forum, an executive agency, or a public service — must have a reporting section in its governing rules and publish a plain-language report every year showing what it did, what it spent, and what results it achieved.*
+*In plain terms: every public institution — whether an Independent Office or Forum, an executive agency, or a public service — must have a reporting section in its governing rules. It must also publish a plain-language report every year showing what it did, what it spent, and what results it achieved.*
 
 In addition to the Governance Disclosure Report above, every public institution (as [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution) meets two standing reporting floors:
 

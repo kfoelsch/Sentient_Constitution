@@ -378,7 +378,7 @@ How the risks of new material authority are handled is stated in full in [Subcor
 
 #### 4.3 Provisional and Full Certification
 
-*In plain terms: institutional status follows the same two-tier ladder as Subcore 8-F — new institutions and those returning from a failed review begin on shorter provisional intervals, and move to full certification only after clean reviews with no open defects or warning signs.*
+*In plain terms: institutional status follows the same two-tier ladder as Subcore 8-F. New institutions and those returning from a failed review begin on shorter provisional intervals, and move to full certification only after clean reviews with no open defects or warning signs.*
 
 The status rules of [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) apply to an Institutional Certification Record, with the substitutions in [§4.1 Monitoring, Recertification, and Status](#41-monitoring-recertification-and-status). This subsection summarizes them and sets out what is specific to an Institution.
 
@@ -506,7 +506,7 @@ When a System Certification Record the Institution cites **fails** (a recertific
 
 #### 4.6 Reopening the Institution's Systems
 
-*In plain terms: when an institution is found to have governed badly in a way that matters, each of its systems is reopened for a fresh look as soon as notice is given, unless that system's own review is already under way. That is a fresh look and not an outcome. Each system keeps its status until its own review decides.*
+*In plain terms: when an institution is found to have governed badly in a way that matters, each of its systems is reopened for a fresh look as soon as notice is given. That does not apply where a system's own review is already under way. That is a fresh look and not an outcome. Each system keeps its status until its own review decides.*
 
 When an Institution has a **governance violation**, review of each System in its portfolio reopens. What counts as one, and how each reopening runs, are set out in full in [Subcore 9-E §4 Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#4-reopening-the-institutions-systems). Its guarantees are:
 
@@ -539,7 +539,7 @@ When an Institution has a **governance violation**, review of each System in its
 
 <br>
 
-*In plain terms: affected sentients need working ways to contest an Institutional Certification Record — routes that can trigger fresh review, suspend reliance on disputed findings, and reach the forum family with jurisdiction rather than ending in a dead-letter inbox.*
+*In plain terms: affected sentients need working ways to contest an Institutional Certification Record. Those routes must be able to trigger fresh review, suspend reliance on disputed findings, and reach the forum family with jurisdiction rather than ending in a dead-letter inbox.*
 
 This section covers **Phase VI, Operate** challenges to an Institutional Certification Record. Reading Institution for system and the Institution's governing authority for operator, the rules of [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) apply.
 

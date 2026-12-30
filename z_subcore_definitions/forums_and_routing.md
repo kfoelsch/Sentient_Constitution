@@ -129,7 +129,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Check that each sealed item is intact against its hash, that lawful access works, that each item has its marker in the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library), and that the custodian is independent of the forum family that made the entries.
+    **Primary assessment:** Check that each sealed item is intact against its hash and that lawful access works. Also verify that each item has its marker in the [Constitutional Library](forums_and_routing.md#defa22-constitutional-library), and that the custodian is independent of the forum family that made the entries.
 <a id="constitutional-archive-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to use the Archive to hide that a decision exists, to seal more than the lawful restriction reaches, or to let sealing end the later review or reconstruction path.
@@ -619,7 +619,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** For any matter, check that the forum can point to the Chapter Fifteen (*Standards, Routing, and Forum Cases*) assignment that gave it the matter: a default venue or primary-stakes route, a transfer or consolidation, a certification, or backup routing. Compare the scope of that assignment with what the forum actually decided or ordered, including interim relief and any question reserved to another owner.
+    **Primary assessment:** For any matter, check that the forum can point to the Chapter Fifteen (*Standards, Routing, and Forum Cases*) assignment that gave it the matter. Valid assignments include a default venue or primary-stakes route, a transfer or consolidation, a certification, or backup routing. Compare the scope of that assignment with what the forum actually decided or ordered, including interim relief and any question reserved to another owner.
 <a id="jurisdiction-c"></a>
 - **What must hold**
   - A forum may hear and decide only the matters Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns it, and only to the extent of that assignment. The independent backup review of Chapter Fifteen (*Standards, Routing, and Forum Cases*) applies when a forum would otherwise judge its own authority.

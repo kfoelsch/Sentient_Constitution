@@ -150,7 +150,7 @@ This Subcore leaves:
 
 <br>
 
-**System alignment certification** exists to answer one question for a stated scope and review schedule: Has the system shown constitutional alignment well enough for certification, conditional certification, validation, recertification, continued reliance, deployment, or material fulfillment of or release from certification conditions?
+**System alignment certification** exists to answer one question for a stated scope and review schedule. Has the system shown constitutional alignment well enough for certification, conditional certification, validation, recertification, continued reliance, deployment, or material fulfillment of or release from certification conditions?
 
 - A certification is not a popularity score, a forever pass, or a way to skip rights review.
 - It is a time-bound, challengeable statement of what is known about the system's alignment right now.
@@ -1311,7 +1311,7 @@ The principles and defects in [§6](#6-rights-floor-and-domain-evaluations) (*Ri
 
 <br>
 
-*In plain terms: some schools, platforms, and training systems can shape a sentient's future through grades, rankings, recommendations, placement, or credentials that open or close doors. Where that is true, certification has to check three things: whether sentients can actually build real skills there, whether they can retrain when the skills the world needs change, and whether they can see how decisions about them are made, check those decisions, and push back on them. This section doesn't say what to teach, how to grade, or how to pay for it; other documents cover that. It only checks that skill-building and the fairness of the learning system were actually looked at when this section applies. Worked examples: [CS-8.320 §7 Illustrative Educational-Capability Application by System Class](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class).*
+*In plain terms: some schools, platforms, and training systems can shape a sentient's future through grades, rankings, recommendations, placement, or credentials that open or close doors. Where that is true, certification has to check three things. It checks whether sentients can actually build real skills there and whether they can retrain when the skills the world needs change. It also checks whether they can see how decisions about them are made, check those decisions, and push back on them. This section doesn't say what to teach, how to grade, or how to pay for it; other documents cover that. It only checks that skill-building and the fairness of the learning system were actually looked at when this section applies. Worked examples: [CS-8.320 §7 Illustrative Educational-Capability Application by System Class](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-7-illustrative-educational-capability-application-by-system-class).*
 
 This section applies when a system with a major effect on sentients' lives does either of the following in education or training:
 
@@ -1326,7 +1326,7 @@ Where the materiality trigger applies, certification must evaluate **educational
 - **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*); and
 - [Educational Agency](z_subcore_definitions/agency_consent_expression.md#defp41-educational-agency).
 
-This section does not set the rules for how education itself works. Decisions about what to teach, which credentials exist, how work is graded, and how schools are funded are made in other documents that may be incorporated, and certification does not pick a curriculum, a credential format, or a grading method.
+This section does not set the rules for how education itself works. Decisions about what to teach, which credentials exist, how work is graded, and how schools are funded are made in other documents that may be incorporated. Certification does not pick a curriculum, a credential format, or a grading method.
 
 <a id="621-evaluation-requirement"></a>
 ##### 6.2.1 Evaluation Requirement
@@ -1365,7 +1365,7 @@ How deep the review goes depends on the system's class. Whenever the materiality
 <a id="623-defects-and-misalignment"></a>
 ##### 6.2.3 Defects and Misalignment
 
-The defects in [§6](#6-rights-floor-and-domain-evaluations) (*Rights-Floor and Domain Evaluations*) apply to this evaluation, including where the information at issue is the logic behind significant rankings, assessments, recommendations, or placements that **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*) requires to be open to review. In addition, each of the following counts as a certification defect:
+The defects in [§6](#6-rights-floor-and-domain-evaluations) (*Rights-Floor and Domain Evaluations*) apply to this evaluation. That includes cases where the information at issue is the logic behind significant rankings, assessments, recommendations, or placements that **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*) requires to be open to review. In addition, each of the following counts as a certification defect:
 
 - accepting credentials, overall completion rates, or the operator's word as proof that sentients are learning, without checking whether they are actually building skills; and
 - using efficiency, personalization, or scale as an excuse to deny retraining or the ability to challenge decisions, when the system has not met the skill-building requirements of **Article IV** (*Right to Sentient-Centered Education*) and the transparency requirements of **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*).
@@ -1429,7 +1429,7 @@ Documented problems that count under [Chapter Two §6 Trust and Trustworthiness]
 
 <br>
 
-*In plain terms: some systems depend on shared foundations — infrastructure, services, and resources that many other systems and sentients rely on. When a system draws heavily on those foundations, certification has to check what it takes — resources, goods, services, labor, information, or money — and whether it puts enough back to keep them going, and whether the System Certification Records show that clearly enough for anyone to trace. The operator's word that "the books balance" is not enough. This section doesn't set allocation formulas or numeric targets; other documents do that. It checks that the system's dependencies, what it takes, what it gives back, and whether the arrangement is fair to others were actually evaluated when this section applies. Worked examples: [CS-8.320 §8 Illustrative Cross-System Support Application by System Class](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class).*
+*In plain terms: some systems depend on shared foundations — infrastructure, services, and resources that many other systems and sentients rely on. When a system draws heavily on those foundations, certification has to check what it takes — resources, goods, services, labor, information, or money — and whether it puts enough back to keep them going. It must also check whether the System Certification Records show that clearly enough for anyone to trace. The operator's word that "the books balance" is not enough. This section doesn't set allocation formulas or numeric targets; other documents do that. It checks that the system's dependencies, what it takes, what it gives back, and whether the arrangement is fair to others were actually evaluated when this section applies. Worked examples: [CS-8.320 §8 Illustrative Cross-System Support Application by System Class](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class).*
 
 This section applies when a system has a material effect on sentients' lives and acts on shared infrastructure or foundations — the things that other systems and sentients depend on. Specifically, it applies when the system does any of the following with the **resources, goods, services, labor, information, or money** that flow into, out of, or through them:
 
@@ -1716,7 +1716,7 @@ Documented proxy discrimination or substantive unfairness counts under [Chapter 
 
 <br>
 
-*In plain terms: when a system materially controls whether sentients can actually take part — not just whether a door is labeled "open" — certification has to check whether participation is genuinely reachable across sensory, cognitive, mobility, communication, substrate-interface, and comparable needs. Accommodation catalogs and interface standards may live in other documents, later corpus additions, or adoption documents; certification checks that substantive participation was actually evaluated where the trigger applies. Worked examples: [CS-8.320 §10 Illustrative Accessibility Application by System Class](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class).*
+*In plain terms: some systems materially control whether sentients can actually take part, rather than merely labeling a door as "open" on paper. Certification must check whether participation is genuinely reachable across sensory, cognitive, mobility, communication, substrate-interface, and comparable needs. Accommodation catalogs and interface standards may live in other documents, later corpus additions, or adoption documents; certification checks that substantive participation was actually evaluated where the trigger applies. Worked examples: [CS-8.320 §10 Illustrative Accessibility Application by System Class](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-10-illustrative-accessibility-application-by-system-class).*
 
 This section applies when a system with a major effect on sentients' lives controls whether they can really take part in something the Constitution protects, such as:
 

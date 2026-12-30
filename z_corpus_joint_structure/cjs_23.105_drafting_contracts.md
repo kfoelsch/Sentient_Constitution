@@ -100,7 +100,7 @@ When that boundary does not resolve the conflict, use this order:
 
 Do not use a broad reading of CJS to change, shrink, expand, or move a rule that belongs to a canonical owner. If the conflict is still unclear after applying this order, do not treat the broader CJS reading as controlling.
 
-Send the question to the canonical owner named in **CJS-0.105 §1** (*Cross-File Routing*), including the forum owner in **CF** where forum routing, forum authority, or Chapter Fifteen (*Standards, Routing, and Forum Cases*) procedure is affected, and update the CJS pointer once the owner clarifies it. For the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule between two adopted implementation standards on the same risk, read [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
+Send the question to the canonical owner named in **CJS-0.105 §1** (*Cross-File Routing*), including the forum owner in **CF** where forum routing, forum authority, or Chapter Fifteen (*Standards, Routing, and Forum Cases*) procedure is affected. Update the CJS pointer once the owner clarifies it. For the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule between two adopted implementation standards on the same risk, read [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
 
 Domain-layer read-with contracts: apply [Institutions Read-with Pointers](../z_corpus_institutions/ci_00.205_registry_and_reading_rules.md#institutions-read-with-pointers), [Forums Read-with Pointers](../z_corpus_forum/cf_00.405_registry_and_reading_rules.md#forums-read-with-pointers), and [Systems Read-with Pointers](../z_corpus_systems/cs_00.305_registry_and_reading_rules.md#systems-read-with-pointers) in the respective registry annexes.
 
@@ -125,7 +125,7 @@ Domain-layer read-with contracts: apply [Institutions Read-with Pointers](../z_c
 
 <br>
 
-*In plain terms: **CJS** connects files without taking over another owner’s rules. When editors revise joint-structure text, keep the full rule in the **primary owner** file (**CS**, **CI**, or **CF** where one of those owns the topic), keep **CJS** pointers short, and keep operational-cluster citations traceable under **CJS-0.105 §3** (*Stable Identifiers, Edition Alignment, and Drafting Notes*).*
+*In plain terms: **CJS** connects files without taking over another owner’s rules. When editors revise joint-structure text, keep the full rule in the **primary owner** file (**CS**, **CI**, or **CF** where one of those owns the topic). Keep **CJS** pointers short, and keep operational-cluster citations traceable under **CJS-0.105 §3** (*Stable Identifiers, Edition Alignment, and Drafting Notes*).*
 
 Under the identifier and definition-home rules in **CJS-0.110 §1** (*Section Identifiers and Article References*), the operational-cluster files remain the operative home for **oDef** clusters:
 

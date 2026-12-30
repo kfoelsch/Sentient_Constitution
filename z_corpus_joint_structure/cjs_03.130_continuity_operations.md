@@ -349,7 +349,7 @@ Access-preserving reward and anti-warehousing controls
   - **Primary measure:** whether a corrective path (compulsory license, access order, buyout, sunset acceleration, interface condition, interoperability condition, reward conversion, or equivalent) is available where a claim is materially necessary for:
     - survival-relevant systems, standards-setting interfaces, public-interest implementation, or high-dependency handoff and continuity.
 
-    **Primary assessment:** Evaluation must verify whether compulsory license, access order, buyout, sunset acceleration, interface condition, interoperability condition, reward conversion, or equivalent corrective path is available where a claim is materially necessary for survival-relevant systems, standards-setting interfaces, public-interest implementation, or high-dependency handoff and continuity.
+    **Primary assessment:** Evaluation must verify whether compulsory license, access order, buyout, sunset acceleration, interface condition, interoperability condition, reward conversion, or an equivalent corrective path is available. This applies wherever a claim is materially necessary for survival-relevant systems, standards-setting interfaces, public-interest implementation, or high-dependency handoff and continuity.
 <a id="access-preserving-reward-and-anti-warehousing-controls-c"></a>
 - **What must hold**
   - **Primary failure:** Warehouse, withhold, shelf, overbundle, or strategically maintain an innovation claim in a way that produces artificial scarcity, coercive lock-in, suppressed implementation, repair obstruction, migration obstruction, or public-interest access failure without proportionate justification.
@@ -374,7 +374,7 @@ Closed-format justification and open-format Adoption Transition controls
 - **How to measure and assess**
   - **Primary measure:** the recorded justification for each material closed format, interface, or protocol, the open alternatives considered, the open export offered and its disclosed losses, format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period
 
-    **Primary assessment:** Evaluation must verify the recorded justification for each material closed format, interface, or protocol, the open alternatives considered, the open export offered and its disclosed losses, format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period.
+    **Primary assessment:** Evaluation must verify the recorded justification for each material closed format, interface, or protocol, along with the open alternatives considered and the open export offered with its disclosed losses. It must also verify format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period.
 <a id="closed-format-justification-and-open-format-adoption-transition-controls-c"></a>
 - **What must hold**
   - **Primary failure:** A closed format, interface, or protocol kept without a current justification, justified only by convenience, operator cost savings, or incumbency, left without an open export where one can carry the data, or maintained past the applicable Adoption Transition period without a documented, reviewed extension.
@@ -474,7 +474,7 @@ Digital self-service pathway integrity
   - **Primary measure:** entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including:
     - step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
 
-    **Primary assessment:** Evaluation must compare entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
+    **Primary assessment:** Evaluation must compare entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together. That comparison must cover step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
 <a id="digital-self-service-pathway-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** A self-service pathway fails if it:
@@ -607,7 +607,7 @@ Lock-in and anti-coercion safeguards
 <a id="open-data-format-and-protocol-presumption"></a>
 Open data-format and protocol presumption
 
-*In plain terms: **Class A**, **Class B**, and **Class C** systems must use open data formats, schemas, APIs, and interchange protocols — as [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*) defines open — for material portability, audit, repair, continuity, and migration functions, unless no open alternative meets a material requirement.*
+*In plain terms: **Class A**, **Class B**, and **Class C** systems must use open data formats, schemas, APIs, and interchange protocols for material portability, audit, repair, continuity, and migration functions, unless no open alternative meets a material requirement. [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*) defines what counts as open.*
 
 - **What it is**
   - **In scope:** **Class A**, **Class B**, and **Class C** systems must use open, documented, stable, and standards-compatible data formats, schemas, APIs, and interchange protocols for material portability, audit, repair, continuity, and migration functions unless a closed format or interface is justified under [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*):

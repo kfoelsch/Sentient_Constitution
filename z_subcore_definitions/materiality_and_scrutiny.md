@@ -728,7 +728,7 @@ Implication can exist without misalignment. Misalignment always implies material
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality, through [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). This entry supplies the signal that a protected condition has dropped.
 
-    **Primary assessment:** when judging whether a protected condition has really dropped — as opposed to ordinary statistical noise or a brief blip — use ongoing trend-detection methods such as **statistical process control (SPC)** (control charts, trend and variance monitoring, and change-point detection) against published baselines. Include effects of scale and system-wide effects under [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality) and [Risk](safety_resilience_emergency.md#defc-s65-risk).
+    **Primary assessment:** judge whether a protected condition has really dropped — as opposed to ordinary statistical noise or a brief blip — against published baselines. Use ongoing trend-detection methods such as **statistical process control (SPC)**, including control charts, trend and variance monitoring, and change-point detection. Include effects of scale and system-wide effects under [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality) and [Risk](safety_resilience_emergency.md#defc-s65-risk).
   - **Secondary measure:** (use these to ask whether proxies are hiding a decline):
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality)
@@ -1091,7 +1091,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 <br>
 
-*In plain terms: when the score no longer matches reality — a dashboard, class label, or compliance indicator that says one thing while the real condition says another — including cooking the score so it looks fine while conditions stay bad, get worse, or go unmeasured.*
+*In plain terms: this happens when the score no longer matches reality — a dashboard, class label, or compliance indicator that says one thing while the real condition says another. It includes cooking the score so it looks fine while conditions stay bad, get worse, or go unmeasured.*
 
 - **What it is**
   - **In scope:**

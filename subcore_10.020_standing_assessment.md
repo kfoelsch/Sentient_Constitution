@@ -74,7 +74,7 @@ Subcore 10-B is the constitutional owner of **the verified factual record (Quest
 
 *In plain terms: standing is worked out by answering three questions in order. This file sets out the three questions and answers the first: what happened? It writes down what happened and holds the Standing Record. Allegations, popularity, and dispute narratives are not answers to that question, and filing a case is not standing by itself. How good or how harmful it was is measured in Subcore 10-D, on two separate tracks, never one net score. Do not infer facts from a desired rating, and do not choose a rating to justify a desired consequence.*
 
-**Purpose:** This file opens the standing pipeline. It states the three questions (**section 3**) and answers Question 1: it establishes a bounded, contestable account of what happened, identifying the subject, the event or pattern, the time period, the verified facts, and the Standing Record's status before any rating or consequence is considered (**section 4**). Verified help and verified violations use separate Standing Records, so one cannot erase the other.
+**Purpose:** This file opens the standing pipeline. It states the three questions (**section 3**) and answers Question 1 by establishing a bounded, contestable account of what happened (**section 4**). That account identifies the subject, the event or pattern, the time period, the verified facts, and the Standing Record's status before any rating or consequence is considered. Verified help and verified violations use separate Standing Records, so one cannot erase the other.
 
 **Role:** This file produces the verified Standing Record that the rest of the pipeline takes as fixed:
 
@@ -798,7 +798,7 @@ Those tools must keep the fields required by **section 6.1** separately visible 
 
 <br>
 
-*In plain terms: this section applies the four-seat rule in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) to Standing Records. Asking for a change, verifying the facts, writing and holding the Standing Record, and hearing a challenge are separate jobs, and the office that verifies a Standing Record never enters it or hears a contest of it. The System Charter or Institutional Charter names who fills each seat, through the Charter Role Map in [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). The subsections below add what is specific to Standing Records. They cover who is excluded from self-custody, how exclusion differs for operator and stakeholder Standing Records or a conflicted custodian, and where a Standing Record goes when a seat is unnamed or no System Charter or Institutional Charter applies. They also cover how the rules scale down for informal and small-scope work, who may hold a seat, and the network the Standing Records are kept on. The next section then says what the holders do with a Standing Record once custody is settled.*
+*In plain terms: this section applies the four-seat rule in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) to Standing Records. Asking for a change, verifying the facts, writing and holding the Standing Record, and hearing a challenge are separate jobs. The office that verifies a Standing Record never enters it or hears a contest of it. The System Charter or Institutional Charter names who fills each seat, through the Charter Role Map in [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody). The subsections below add what is specific to Standing Records. They cover who is excluded from self-custody, and how exclusion differs for operator and stakeholder Standing Records or a conflicted custodian. They also explain where a Standing Record goes when a seat is unnamed or no System Charter or Institutional Charter applies. They also cover how the rules scale down for informal and small-scope work, who may hold a seat, and the network the Standing Records are kept on. The next section then says what the holders do with a Standing Record once custody is settled.*
 
 <a id="71-separation-of-duties"></a>
 
@@ -827,7 +827,7 @@ Merged hosting is limited as follows (see [Chapter Six §7 Proportional Scaling 
 
 #### 7.2 Named Record-Opening Authority
 
-Every opening, correction, expiry, or supersession of a Standing Record is authorized by a [**record-opening authority**](z_subcore_definitions/governance_architecture.md#defa-s38-record-opening-authority): a role, office, forum, or institution whose authority to verify the factual basis under Subcores 3-A to 3-C and authorize the change is published before it acts.
+Every opening, correction, expiry, or supersession of a Standing Record is authorized by a [**record-opening authority**](z_subcore_definitions/governance_architecture.md#defa-s38-record-opening-authority). That is a role, office, forum, or institution whose authority to verify the factual basis under Subcores 3-A to 3-C and authorize the change is published before it acts.
 
 - **Named in the System Charter or Institutional Charter:** Where the Standing Record concerns a system, institution, or business that holds a [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter):
   - [Chapter Five §6.6 Standing-Record Custody](core_05.000_charters.md#66-standing-record-custody) and **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*): that System Charter or Institutional Charter names the record-opening authority and record custodian for Standing Records concerning its chartered scope, or points to the published document that names them.
@@ -982,7 +982,7 @@ The rules for Standing Records under such a System Charter or Institutional Char
 
 #### 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record
 
-Where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns, as with an institution below the Class L line that has published none, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
+This rule applies where no System Charter or Institutional Charter covers the system, institution, or business the Standing Record concerns — as with an institution below the Class L line that has published none. In that case, the institution's published seat placement under **CI-6.205 §2** (*Functional Separation and Seat Placement*) governs:
 
 - **Published seat placement:**
   - **Record-opening authority:** The office named to hold the Verify-or-Authorize seat for the system, institution, or business the Standing Record concerns. That office verifies the factual basis and authorizes the entry ([§7.2 Named Record-Opening Authority](#72-named-record-opening-authority)). It does not enter or hold the Standing Record.
@@ -1047,7 +1047,7 @@ These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody]
     - a host, cooperative, or association that holds seats in common for the scope under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), where it has no power over the subject, a claimant, or a challenger beyond membership; or
     - a records service paid under published terms by a fund the Chartered Party does not control, and over which neither the subject, a claimant, nor a challenger has practical power through its contributions, the choice of trustees, or otherwise.
 
-  The list is not closed. A seat holder of another kind may be named if it passes every test. The first time a System Charter or Institutional Charter names a kind of seat holder not on this list, that change requires an amendment under its amendment authority (**CI-6.205 §6.3** (*Minimum Fields (Formation Template)*) field 7), with notice and a contest path. Naming a further seat holder of a kind the System Charter or Institutional Charter already uses is a holder change. The tests decide.
+  The list is not closed. A seat holder of another kind may be named if it passes every test. The first time a System Charter or Institutional Charter names a kind of seat holder not on this list, that change requires an amendment under its amendment authority (**CI-6.205 §6.3** (*Minimum Fields (Formation Template)*) field 7). The amendment requires notice and a contest path. Naming a further seat holder of a kind the System Charter or Institutional Charter already uses is a holder change. The tests decide.
 - **The tests for each seat holder:** These apply to the record custodian and its substitute holder, and to the record-opening authority and the contest seat, except the tests that speak only of custody.
   - *Independence and anti-circularity:*
     - **Outside the line:** It sits outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of the subject, each claimant, and each challenger:
@@ -1092,7 +1092,7 @@ The network keeps everything the standing system runs on:
 Each office does its own part and sees no more than that part needs:
 
 - **Four seats, four permissions:** each seat in [§7.1 Separation of Duties](#71-separation-of-duties) is a separate permission. The network refuses an act that would put seats together that must stay apart, or that [§7.4 No Self-Custody](#74-no-self-custody) excludes.
-- **What a gatekeeper sees:** the answer to a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) for one gated pathway, and never the Standing Record. Those who run a waiting line learn only whether credit covers that use, and those who fill a pool under [Subcore 19-D §10.1.3 Filling the Pools](subcore_19.040_sortition_integrity.md#1013-filling-the-pools) learn only the order of priority.
+- **What a gatekeeper sees:** the answer to a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) for one gated pathway, and never the Standing Record. Those who run a waiting line learn only whether credit covers that use, and those who fill a pool under [Subcore 19-D §10.2 Filling the Pools](subcore_19.040_sortition_integrity.md#102-filling-the-pools) learn only the order of priority.
 
 <a id="7113-custody-means-permission"></a>
 ##### 7.11.3 Custody Means Permission
@@ -1444,7 +1444,7 @@ This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custod
 
 ##### 9.3.1 Where It Sits and When It Acts
 
-The **Institutional** forum family, or the local forum where the Chartered Party acts and the sentients it affects live, keeps one Backup Record Authority, or a functionally equivalent arrangement, with the same independence and contest expectations as an intake triage body. It is a separate authority. It is not part of the intake triage body, it is not a registrar, it is not the Backup Record Custodian, and it is not a merits panel. Staff of one do not staff another.
+The **Institutional** forum family, or the local forum where the Chartered Party acts and the sentients it affects live, keeps one Backup Record Authority or a functionally equivalent arrangement. That authority carries the same independence and contest expectations as an intake triage body. It is a separate authority. It is not part of the intake triage body, it is not a registrar, it is not the Backup Record Custodian, and it is not a merits panel. Staff of one do not staff another.
 
 It acts in these two situations:
 
@@ -1548,7 +1548,7 @@ It is modeled on [§9.3 Backup Record Authority](#93-backup-record-authority) an
 
 ##### 9.4.1 Where It Sits and When It Acts
 
-The **Institutional** forum family, or the local forum where the Chartered Party acts and the sentients it affects live, keeps one Backup Record Custodian, or a functionally equivalent arrangement, with the same independence and contest expectations as an intake triage body.
+The **Institutional** forum family, or the local forum where the Chartered Party acts and the sentients it affects live, keeps one Backup Record Custodian or a functionally equivalent arrangement. That custodian carries the same independence and contest expectations as an intake triage body.
 
 It is a separate office from the Backup Record Authority. Staff of one do not staff the other, and nobody supervises both on the same Standing Record, because no office may both verify and enter a Standing Record. It is bound by the recusal and anti-self-judging rules of **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) and publishes its reasons.
 
