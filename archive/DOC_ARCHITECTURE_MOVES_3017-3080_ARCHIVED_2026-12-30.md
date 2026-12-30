@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3079
+# Archived doc_architecture move history: moves 3017–3080
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -151,3 +151,7 @@ Chapter Seventeen was signed off, so its sign-off is removed until the custodian
 **Three thousand and seventy-eighth move (Split Subcore 19-D §8.3 into numbered subsections, custodian, asked in session, 2026-12-29; no change of meaning).** At the custodian's request, §8.3 When Candidates Are Scarce now has three numbered subsections: Finding More Candidates, While the Pool Is Thin, and Other Methods. The rules are unchanged.
 
 **Three thousand and seventy-ninth move (Split 10 unsigned pure-prose very-long-sentence readability candidates in z_subcore_* files — readability top-candidates batch 10, antigravity, asked in session, 2026-12-29; readability only, zero meaning change).** Split 10 unsigned pure-prose `very-long-sentence` candidates (all 4 remaining score 17–18 items plus 6 score-13 items) into shorter sentences across `z_subcore_definitions/governance_architecture.md` (2), `z_subcore_definitions/force_and_coercion.md`, `z_subcore_definitions/inter_adopter_relations.md` (2), `z_subcore_offices/subcore_07.records_creation_and_invention.md` (2), `z_subcore_offices/subcore_07.services_remedy_and_restoration.md` (2), and `z_subcore_offices/subcore_07.technical_standards.md` (clearing 100% of unsigned pure-prose `very-long-sentence` items with score ≥ 14 across the binding corpus and leaving 9 score-13 items in `z_subcore_*`); refreshed AI indexes (`validate_ai_manifests.py --refresh`). Zero constitutional meaning changed and zero custodian-signed-off files touched.
+
+**Three thousand and eightieth move (Take the veto wording out of the rules for drawn members, custodian, asked in session, 2026-12-29; changes meaning).** The custodian questioned the "No veto" rule in Subcore 19-D §8.4, because this Constitution defines no veto power and naming one could suggest that it exists. The rule is replaced by a short positive one: the result of the draw seats the member, and no one's approval is needed. The line in Chapter Seven §4 that summarized the old rule now matches.
+
+Other rules already cover the rest. Chapter Seventeen §3 bars an assembly from appointing or confirming these members, and Electoral Office §8 bars that office from departing from the draw rules. Chapter Seven was signed off, so its sign-off is removed until the custodian renews it.

@@ -783,10 +783,15 @@ These rules hold from the first token drawn to the last one counted:
 
 Recordings let anyone check a draw afterward, so the equipment is secured as closely as the drawing tools:
 
-- **Three in each room:** each room has three recorders for each draw, and no two depend on each other. One failure, or one altered recording, then does not lose the evidence;
-- **Simple devices:** a recorder has no wireless parts and does nothing but record;
-- **Locked away:** between draws, recorders are kept sealed at the facility, in a safe, with a log of everyone who handles them; and
-- **Recordings sealed at once:** the recordings are sealed with the results. One from each room goes to the Public Archives Office, one goes to the Public Audit Office, and one stays sealed at the facility. All three are kept until they are released and compared.
+- **The recorders:**
+  - **Three in each room:** each room has three recorders for each draw, and no two depend on each other. One failure, or one altered recording, then does not lose the evidence;
+  - **At least one backup:** each room also has at least one backup recorder, certified with the others. If a recorder stops, the draw pauses until the observers have started a backup;
+  - **Simple devices:** a recorder has no wireless parts. It can record and play back, and do nothing else; and
+  - **No batteries or power cables:** each recorder runs on the light in the room or on a spring wound by hand, and what it has recorded lasts without power. If the light falls too low for a recorder that runs on it, the draw pauses until the light is back; and
+- **Testing and keeping them:**
+  - **Tested by playback:** just before the draw, every recorder in the room, backups included, makes a short test recording and plays it back to the observers. Once the draw starts, nothing is played back until the recordings are released;
+  - **Locked away:** between draws, recorders are kept sealed at the facility, in a safe, with a log of everyone who handles them; and
+  - **Recordings sealed at once:** the recordings are sealed with the results. One from each room goes to the Public Archives Office, one goes to the Public Audit Office, and one stays sealed at the facility. A backup's recording is kept with the one it continues. All of them are kept until they are released and compared.
 
 <a id="95-the-on-site-team"></a>
 
@@ -1196,7 +1201,7 @@ Each Independent Office or Forum keeps its own competency gate and conflict scre
 
 A void draw is held again with new crews, and the reason is published. A pool draw is held again at the same facility, and last year's pool serves until the new one is filled. Any other draw is held again from the location draw. A draw is void where:
 
-- **A safeguard fails:** a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, or all three recorders in a room fail;
+- **A safeguard fails:** a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, or every recorder in a room fails, backups included;
 - **A certificate is missing:** a facility certificate is missing or refused; or
 - **The draw cannot be trusted:** the two sets of codes do not match, someone who took part had not sworn the oath, or tampering is verified.
 
