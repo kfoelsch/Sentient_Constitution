@@ -1365,22 +1365,38 @@ The **candidate draw** fills every open seat assigned to the sitting. These may 
 
 #### 14.5 Regional and National Assembly Seats
 
-*In plain terms: one draw fills all the open seats of a regional or national assembly at once, and the areas divide them by population.*
+*In plain terms: one draw fills all the open seats of a regional or national assembly at once. The areas share the seats by population, and the lot decides which members fill them. Those who draw never learn where a candidate comes from.*
 
-These rules add to [§14.4 The Candidate Draw](#144-the-candidate-draw) where it fills regional or national assembly seats.
+**Where this fits**
 
-**Before the draw**
+At a sitting, the location draw, the randomizer crew draw, and the selection crew draw are the same for every kind of seat. Only the last one, under [§14.4 The Candidate Draw](#144-the-candidate-draw), has extra steps for an assembly, because each area must get its fair share of the seats. The selection crew holds one such draw for each assembly, in three stages:
+
+1. **Before the draw:** each candidate's area is written on a list that is sealed away from the crew.
+2. **During the draw:** the crew puts all the candidates in a random order, without knowing where any of them comes from.
+3. **After the opening:** the Electoral Office works out in public how many seats each area gets. It then fills them by going down the random order.
+
+**Before the draw: two lists**
 
 The Electoral Office publishes the population counts by place, the number of seats, the rounding rules, the seats held by continuing members in each area, and the exact procedure for reading the random numbers. It fixes these inputs before either group starts.
 
-- **Sealed assignments:** The institution certifying the pool assigns anonymous labels to areas. It records the label order, the area behind each label, and each private entry number's area, priority group, and any further stratum. The Public Archives Office independently seals this list and records receipt before the draw. No assignment may then change.
-- **One pool:** Give the coding group a single shuffled list of entry numbers. Neither numbers nor ordering may encode geography or priority. Neither group receives names, area labels, counts by label, seat targets, or candidate breakdowns. Public census figures remain available without the sealed links.
+The institution that certifies the pool then makes two lists:
 
-**What the groups seal**
+- **The sealed list:** this says where each candidate comes from.
+  - **What it holds:** beside each entry number are the candidate's area, their priority group, and any further stratum. A priority group is, for example, those who have already served regionally. Each area appears under a label, such as A or B, that says nothing about the place. The list also says which area each label stands for, and puts the labels in order; and
+  - **Who keeps it:** the Public Archives Office seals it on its own and publishes that it has received it, all before the draw. Nothing on it may then change; and
+- **The crew's list:** this holds only the entry numbers, shuffled into one list for the whole assembly.
+  - **No hints:** neither the numbers nor their order may show a candidate's area or priority; and
+  - **What the crew is not told:** neither group learns any names, the area labels, how many candidates each area has, or how many seats each area is due. The population counts stay public, because they do not show which candidate comes from where.
 
-- **Coding group:** Assign one distinct code at random to each entry number. Seal the complete pairing of numbers and codes.
-- **Picking group:** Draw the entire matching set of codes in random order without replacement. Separately, record a sequence of numbers drawn from 100 equally likely tokens numbered 00 through 99. Restore all 100 number tokens and mix them after each pick. Seal the code order and number sequence together.
-- **Joint opening:** The Public Archives Office opens both results and the sealed assignments together in public under [§13.3 Keeping the Two Groups Apart](#133-keeping-the-two-groups-apart). No one may set seat targets, match codes to areas, or determine winners before this opening.
+For example, the sealed list may say that entry number 417 has label C and has served regionally, and that C is the East. The crew's list says only 417.
+
+**During the draw: what each group seals**
+
+- **Coding group:** gives each entry number a different code by lot, and seals the full list of numbers and codes.
+- **Picking group:** makes two results and seals them together:
+  - **The code order:** it draws every code, one after another, until none is left. This puts all the candidates in a random order; and
+  - **The random numbers:** it draws from 100 tokens numbered 00 through 99, writes the number down, puts the token back, and mixes all 100 again before the next. These numbers later settle fractions of a seat and ties between areas.
+- **Joint opening:** the Public Archives Office opens both results and the sealed list together in public, under [§13.3 Keeping the Two Groups Apart](#133-keeping-the-two-groups-apart). Before then, no one may work out how many seats an area gets, match a code to an area, or name a winner.
 
 **Dividing the seats after opening**
 
