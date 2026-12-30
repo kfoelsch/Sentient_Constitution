@@ -404,7 +404,7 @@ Only after the Public Archives Office holds both sealed results and opens them t
 **Setting the seat targets**
 
 - **Areas:** Divide a regional assembly's seats among the localities in the region, and the national assembly's seats among the regions. Use the resident counts under [§7.3 Tiered Assemblies](#73-tiered-assemblies).
-- **Seat targets:** An area's exact share is its percentage of the population multiplied by the number of seats. Its **seat target** is the same number, rounded up or down by lot under [§14.5 Regional and National Assembly Seats](#145-regional-and-national-assembly-seats). The targets always add up to the full assembly.
+- **Seat targets:** An area's exact share is its percentage of the population multiplied by the number of seats. Its **seat target** is the same number, rounded up or down by lot under [§15 Regional and National Assembly Seats](#15-regional-and-national-assembly-seats). The targets always add up to the full assembly.
 - **How long targets last:** Set the targets at an assembly's first draw. Keep them for one full round of renewals, until every renewal group under [§7.3.1 Choosing Members](#731-choosing-members) has been replaced once. At the next annual draw, set new targets from the latest published population count and begin another round.
   - **Regional assembly:** it has three renewal groups, so each set of targets covers three annual renewals.
   - **National assembly:** it has five renewal groups, so each set of targets covers five annual renewals.
@@ -466,7 +466,7 @@ Evidence of any of these may show that a party or anyone else controls a member'
 The Electoral Office runs every draw from an elected pool as a blind draw under [§13 Public Draws](#13-public-draws).
 
 - **Before the draw:** Publish the method, the numbered list of entrants, the population counts, how they determine each area's seat share, and any further strata and the reasons for them.
-- **After the draw:** Publish the codes and recordings so anyone can confirm the result. For regional and national assemblies, disclose the assignments and calculations only after opening under [§14.5 Regional and National Assembly Seats](#145-regional-and-national-assembly-seats).
+- **After the draw:** Publish the codes and recordings so anyone can confirm the result. For regional and national assemblies, disclose the assignments and calculations only after opening under [§15 Regional and National Assembly Seats](#15-regional-and-national-assembly-seats).
 
 <a id="72-accountability-and-representation"></a>
 
@@ -960,7 +960,7 @@ These rules cover the members of a pool once they have a place:
 
 - **How long a place lasts:** a member keeps a place for one **pool term** (by default, twelve months), so about one twelfth of the places open each month;
 - **Leaving early:** a member leaves sooner if they serve in a crew or move out of the region, and their place opens for the next membership draw. They may ask for a place again, but one who has served may not take it before the next calendar year;
-- **Kept private:** a member's name stays sealed until they have left the pool and any crew they were picked for has served, except as [§15.1 What Is Published](#151-what-is-published) names those drawn. Anyone in it can check their own place; and
+- **Kept private:** a member's name stays sealed until they have left the pool and any crew they were picked for has served, except as [§16.1 What Is Published](#161-what-is-published) names those drawn. Anyone in it can check their own place; and
 - **Thanked:** when a member leaves, the office thanks them, publicly if they wish. A member picked for a standby group before their pool term ends still reports with it.
 
 <a id="103-the-membership-draw"></a>
@@ -1163,7 +1163,7 @@ In a regular draw, seats in every regional assembly may be filled at the same si
 
 **The first sitting**
 
-The first sitting has no earlier one to follow, so [§14.6 The First Sitting after Adoption](#146-the-first-sitting-after-adoption) sets how it starts.
+The first sitting has no earlier one to follow, so [§14.5 The First Sitting after Adoption](#145-the-first-sitting-after-adoption) sets how it starts.
 
 <a id="122-crews"></a>
 
@@ -1241,7 +1241,7 @@ The Electoral Office runs every [public draw](z_subcore_definitions/governance_a
 - [§9 Drawing Facilities](#9-drawing-facilities);
 - [§10 Pools of Drawers and Observers](#10-pools-of-drawers-and-observers) and [§11 Pool Draws](#11-pool-draws);
 - [§12 Crews and Their Draws](#12-crews-and-their-draws) and [§14 The Draws at Each Sitting](#14-the-draws-at-each-sitting); and
-- [§15 After the Draw](#15-after-the-draw).
+- [§15 Regional and National Assembly Seats](#15-regional-and-national-assembly-seats) and [§16 After the Draw](#16-after-the-draw).
 
 <a id="131-which-draws"></a>
 
@@ -1358,16 +1358,43 @@ The **selection crew draw** picks the selection crew from the standby selection 
 The **candidate draw** fills every open seat assigned to the sitting. These may be regional and national assembly seats from anywhere in the nation, and seats in Independent Offices and Forums. The selection crew holds a separate draw for each pool of candidates:
 
 - **Straight after:** it begins as soon as the selection crew is named;
-- **The two sides:** the coding group gives each candidate's entry number a code. The picking group draws one code for each open seat except in the regional and national assembly draws described in [§14.5 Regional and National Assembly Seats](#145-regional-and-national-assembly-seats); and
+- **The two sides:** the coding group gives each candidate's entry number a code. The picking group draws one code for each open seat except in the regional and national assembly draws described in [§15 Regional and National Assembly Seats](#15-regional-and-national-assembly-seats); and
 - **Strata:** each stratum has its own set of codes except in those assembly draws, which use one set across all areas and priority groups.
 
-<a id="145-regional-and-national-assembly-seats"></a>
+<a id="145-the-first-sitting-after-adoption"></a>
 
-#### 14.5 Regional and National Assembly Seats
+#### 14.5 The First Sitting after Adoption
+
+The first membership draws, pool draws, and sitting have nothing earlier to rely on, so they start this way:
+
+- **Filling the first pools:** the first membership draw at each facility fills the whole pool under [§10.2 Filling the Pools](#102-filling-the-pools). The first pool draws then pick from these new members;
+- **Spreading the first places:** that draw also sorts the first members by lot into twelve groups of equal size, or as near as the numbers allow. One group leaves after the first month, another after the second, and so on, so that places open every month from the start;
+- **Watching the first draws:** no earlier standby group exists, so staff of the Public Audit Office are the observers; and
+- **Where the first location draw is held:** the offices that hold the first pool draws first pick this facility by lot, by the same method, in a one-time draw.
+
+Where an office named here is not yet seated, the Public Audit Office takes its part. Where that office is not yet seated either, or already has a part, an independent auditor does. A facility that opens later fills, spreads, and watches its first pool in the same way.
+
+<a id="15-regional-and-national-assembly-seats"></a>
+
+### 15. Regional and National Assembly Seats
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) (19.000 §3.1.2).
+- Read with: [Electoral Office §8 Public Draws](z_subcore_offices/subcore_07.services_electoral.md#8-public-draws).
+
+</details>
+
+<br>
 
 *In plain terms: one draw fills all the open seats of a regional or national assembly at once. The areas share the seats by population, and the lot decides which members fill them. Those who draw never learn where a candidate comes from.*
 
-**Where this fits**
+This section sets how the seats of a regional or national assembly are filled. The first three subsections run up to the opening of the results, and the rest cover the count that follows.
+
+<a id="151-where-this-fits"></a>
+
+#### 15.1 Where This Fits
 
 At a sitting, the location draw, the randomizer crew draw, and the selection crew draw are the same for every kind of seat. Only the last one, under [§14.4 The Candidate Draw](#144-the-candidate-draw), has extra steps for an assembly, because each area must get its fair share of the seats. The selection crew holds one such draw for each assembly, in three stages:
 
@@ -1375,7 +1402,9 @@ At a sitting, the location draw, the randomizer crew draw, and the selection cre
 2. **During the draw:** the crew puts all the candidates in a random order, without knowing where any of them comes from.
 3. **After the opening:** the Electoral Office works out in public how many seats each area gets. It then fills them by going down the random order.
 
-**Before the draw: two lists**
+<a id="152-two-lists-before-the-draw"></a>
+
+#### 15.2 Two Lists before the Draw
 
 The Electoral Office publishes the population counts by place, the number of seats, the rounding rules, the seats held by continuing members in each area, and the exact procedure for reading the random numbers. It fixes these inputs before either group starts.
 
@@ -1390,7 +1419,11 @@ The institution that certifies the pool then makes two lists:
 
 For example, the sealed list may say that entry number 417 has label C and has served regionally, and that C is the East. The crew's list says only 417.
 
-**During the draw: what each group seals**
+<a id="153-what-each-group-seals"></a>
+
+#### 15.3 What Each Group Seals
+
+The two groups work in separate rooms, and neither sees the other's result:
 
 - **Coding group:** gives each entry number a different code by lot, and seals the full list of numbers and codes.
 - **Picking group:** makes two results and seals them together:
@@ -1398,13 +1431,13 @@ For example, the sealed list may say that entry number 417 has label C and has s
   - **The random numbers:** it draws from 100 tokens numbered 00 through 99, writes the number down, puts the token back, and mixes all 100 again before the next. These numbers later settle fractions of a seat and ties between areas.
 - **Joint opening:** the Public Archives Office opens both results and the sealed list together in public, under [§13.3 Keeping the Two Groups Apart](#133-keeping-the-two-groups-apart). Before then, no one may work out how many seats an area gets, match a code to an area, or name a winner.
 
-**After the opening: dividing the seats**
+<a id="154-how-many-seats-each-area-is-due"></a>
 
-The Electoral Office does all of the following in public, under [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws). It uses the picking group's random numbers strictly in the order they were drawn.
+#### 15.4 How Many Seats Each Area Is Due
+
+The Electoral Office does the whole count in public, under [§7.1.2 Population Weighting for Assembly Draws](#712-population-weighting-for-assembly-draws). It uses the picking group's random numbers strictly in the order they were drawn.
 
 An area's fair share of the seats is rarely a whole number. A share of 4.8 seats must become either 4 or 5, and chance decides which.
-
-**How many seats each area is due**
 
 These steps set each area's seat target. They are used only when new targets are due. At any other draw, the current targets stay.
 
@@ -1431,7 +1464,9 @@ Two rules keep the count exact:
   - **Too large:** if the digits make a number as large as the step or larger, skip them, publish that they were skipped, and read the next ones; and
 - **When the step is not a whole number:** give each resident as many places in the line as there are seats. The step is then the total population, which is always a whole number.
 
-**Which area gets each open seat**
+<a id="155-which-area-gets-each-open-seat"></a>
+
+#### 15.5 Which Area Gets Each Open Seat
 
 The open seats are filled one at a time:
 
@@ -1441,35 +1476,30 @@ The open seats are filled one at a time:
 
 To continue the example, 7 of the 10 seats are held by members whose terms go on: 3 in A, 3 in B, and 1 in C. Three seats are open. A is 1.8 seats behind and C is 0.5 behind, while B has reached its target. The first seat goes to A, which is then 0.8 behind. The second also goes to A, which reaches its target. The third goes to C.
 
-**Which member gets the seat**
+<a id="156-which-member-gets-the-seat"></a>
+
+#### 15.6 Which Member Gets the Seat
+
+Once an area is due the next seat, the random order decides who fills it:
 
 - **First in the random order:** the office goes down the code order from the top. The seat goes to the first candidate from the chosen area who is eligible and not yet selected. Where the area has priority groups or strata, only those in the highest group that applies are considered.
 - **The others stay in place:** candidates who are passed over keep their place in the order for the later seats. Only the one selected is removed.
 
-**If the random numbers run out**
+<a id="157-if-the-random-numbers-run-out"></a>
+
+#### 15.7 If the Random Numbers Run Out
 
 The Electoral Office publishes before the draw how many random numbers make up a batch. The picking group stays apart from the opening and the count until enough numbers have been drawn. If they run out, the group seals another batch of the same size, and the Public Archives Office opens it in public. The count goes on from where it stopped, and no selection is repeated.
 
-**Checking the result**
+<a id="158-checking-the-result"></a>
 
-The office publishes the sealed list by entry number, the full code order, all the random numbers, and each step of the count, under [§15.1 What Is Published](#151-what-is-published). That includes any digits skipped, each seat target, and each selection. Anyone must be able to repeat the count and get the same result without learning the names of candidates who were not selected.
+#### 15.8 Checking the Result
 
-<a id="146-the-first-sitting-after-adoption"></a>
+The office publishes the sealed list by entry number, the full code order, all the random numbers, and each step of the count, under [§16.1 What Is Published](#161-what-is-published). That includes any digits skipped, each seat target, and each selection. Anyone must be able to repeat the count and get the same result without learning the names of candidates who were not selected.
 
-#### 14.6 The First Sitting after Adoption
+<a id="16-after-the-draw"></a>
 
-The first membership draws, pool draws, and sitting have nothing earlier to rely on, so they start this way:
-
-- **Filling the first pools:** the first membership draw at each facility fills the whole pool under [§10.2 Filling the Pools](#102-filling-the-pools). The first pool draws then pick from these new members;
-- **Spreading the first places:** that draw also sorts the first members by lot into twelve groups of equal size, or as near as the numbers allow. One group leaves after the first month, another after the second, and so on, so that places open every month from the start;
-- **Watching the first draws:** no earlier standby group exists, so staff of the Public Audit Office are the observers; and
-- **Where the first location draw is held:** the offices that hold the first pool draws first pick this facility by lot, by the same method, in a one-time draw.
-
-Where an office named here is not yet seated, the Public Audit Office takes its part. Where that office is not yet seated either, or already has a part, an independent auditor does. A facility that opens later fills, spreads, and watches its first pool in the same way.
-
-<a id="15-after-the-draw"></a>
-
-### 15. After the Draw
+### 16. After the Draw
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -1485,9 +1515,9 @@ Where an office named here is not yet seated, the Public Audit Office takes its 
 
 This section sets what is published after a draw, when a draw is void, and what follows from tampering with one.
 
-<a id="151-what-is-published"></a>
+<a id="161-what-is-published"></a>
 
-#### 15.1 What Is Published
+#### 16.1 What Is Published
 
 *In plain terms: anyone can follow each step afterward, and every candidate can confirm that their own number was in the draw.*
 
@@ -1499,9 +1529,9 @@ The Electoral Office publishes enough for anyone to confirm the result:
 
 Each Independent Office or Forum keeps its own competency gate and conflict screen. The Electoral Office does not change the pool that the office or forum certifies. A draw may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
 
-<a id="152-void-draws"></a>
+<a id="162-void-draws"></a>
 
-#### 15.2 Void Draws
+#### 16.2 Void Draws
 
 A void draw is held again, and the reason is published. A membership draw or a pool draw is held again at the same facility by other staff and observers, and until then the pool serves with the members it has, including those whose pool term has just ended. After any other void draw, the pool draws pick a new location crew and new standby groups, and the sitting starts again from the location draw. A draw is void where:
 
@@ -1509,9 +1539,9 @@ A void draw is held again, and the reason is published. A membership draw or a p
 - **A certificate is missing:** a facility certificate is missing or refused; or
 - **The draw cannot be trusted:** the two sets of codes do not match, someone who took part had not sworn the oath, or tampering is verified.
 
-<a id="153-tampering-with-a-draw"></a>
+<a id="163-tampering-with-a-draw"></a>
 
-#### 15.3 Tampering with a Draw
+#### 16.3 Tampering with a Draw
 
 *In plain terms: rigging a public draw is an attack on this Constitution itself. Those who do it are treated that way, and they lose their place in the positions that keep public power honest.*
 
