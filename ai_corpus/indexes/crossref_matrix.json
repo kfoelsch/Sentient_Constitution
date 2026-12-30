@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/crossref_matrix.schema.json",
-  "generated_at": "2026-12-30T19:54:27+00:00",
+  "generated_at": "2026-12-30T20:37:43+00:00",
   "description": "Source-derived file-to-file Markdown reference graph.",
   "format": "interned-v1",
   "layout": {"nodes": "[id, type]", "anchors": "distinct anchor strings", "edges": "[source_index, [[target_index, count, [anchor_index, ...]], ...]]"},
@@ -2582,7 +2582,7 @@
 "#81-the-automatic-handoff",
 "#3-independence-and-placement",
 "#65-persistent-surge",
-"#103-the-pool-draw",
+"#103-the-membership-draw-and-the-pool-draws",
 "#10-watching-handover-patterns",
 "#101-handover-measures-and-tolerances",
 "#103-when-handovers-are-chronic",
