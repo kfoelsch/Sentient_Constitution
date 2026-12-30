@@ -445,7 +445,7 @@ Where owner text says a "reasonable" period or timeframe, it means **14 days**, 
 - **CS-19.305** (*Critical system stewardship*): the recovery property of a Class C steward;
 - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*): the Class L intervention timeframe.
 
-The outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P, and 14 days where the system holds no class) applies to two processes (while the Review and Correction Duty runs on the tier-appropriate windows):
+The outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P, and 14 days where the system holds no class) applies to the two processes below. The Review and Correction Duty continues to run on its tier-appropriate windows:
 
 - **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and **CS-4.345** (*System lifecycle*): the sandbox step-up;
 - **CS-4.335** (*Resource allocation and funding stewardship*): the reauthorization-transition start.

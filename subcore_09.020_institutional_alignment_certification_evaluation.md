@@ -393,7 +393,7 @@ The full tests for each item, and for the two further parts of [Subcore 8-B §4 
 
     Its own processes are monitored as Subcore 2-A (*Process Monitoring and Statistical Process Control*) requires, and where it is a Critical System Steward, it meets those duties in practice.
 
-**Two more parts.** Systemic scope and risk factors, and data types and handling, are evaluated on the Institution's own conduct where each one's trigger is met, under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), and an evaluation already made on a cited System Certification Record is not made again.
+**Two more parts.** Systemic scope and risk factors, and data types and handling, are evaluated on the Institution's own conduct where each one's trigger is met, under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation). An evaluation already made on a cited System Certification Record is not made again.
 
 **Ready for its risks.** Each certification pass, from the first, evaluates whether the Institution is ready for the risks of the authority it exercises. Reviewers apply the test in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) (blocker 6, *Not ready for the risks*) against the plan its Institutional Charter states. A shortfall is a certification defect.
 
