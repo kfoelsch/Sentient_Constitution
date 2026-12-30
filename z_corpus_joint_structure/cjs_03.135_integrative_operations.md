@@ -86,7 +86,7 @@ Use this rule when secrecy, protected investigations, oversight, or delayed rele
 
 One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because lawful-secrecy failures often surface only when authorization, minimization, oversight, reconstruction, and release review are judged together. A sub-rule can look satisfied in isolation while secrecy still blocks audit, challenge, or timely disclosure.
 
-It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.135 §22** (*Integrative: Constrained-Secrecy and Protected-Investigation Terms*) as a whole: constrained secrecy and protected investigation must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.135 §22** (*Integrative: Constrained-Secrecy and Protected-Investigation Terms*) as a whole. Constrained secrecy and protected investigation must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="constrained-secrecy-and-protected-investigation-terms"></a>
 constrained-secrecy and protected-investigation terms

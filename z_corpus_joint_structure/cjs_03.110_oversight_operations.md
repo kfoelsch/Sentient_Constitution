@@ -1180,7 +1180,7 @@ Sortition and civic-lottery integrity controls
     - compensation and accommodation design, conflict screening, briefing and facilitation independence, and staff-support boundaries; and
     - communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 
-    **Primary assessment:** Evaluation must verify the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, compensation and accommodation design, conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
+    **Primary assessment:** Evaluation must verify the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, and compensation and accommodation design. It must also verify conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 <a id="sortition-and-civic-lottery-integrity-controls-c"></a>
 - **What must hold**
   - **Primary failure:** A sortition or civic-lottery pathway fails if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, intimidated, or used to launder a predetermined outcome where the sortition body exercises or materially shapes governing authority.
@@ -1197,7 +1197,7 @@ Three-lines assurance model
 - **How to measure and assess**
   - **Primary measure:** each line has a named owner, that role concentration across lines is limited and justified where unavoidable, and that official records and evidence custody are sufficient for audit, contest, correction, and continuity transfer under [Evidence Preservation](../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
 
-    **Primary assessment:** Evaluation must verify that each line has a named owner, that role concentration across lines is limited and justified where unavoidable, and that official records and evidence custody are sufficient for audit, contest, correction, and continuity transfer under [Evidence Preservation](../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation).
+    **Primary assessment:** Evaluation must verify that each line has a named owner, and that role concentration across lines is limited and justified where unavoidable. It must also verify that official records and evidence custody are sufficient for audit, contest, correction, and continuity transfer under [Evidence Preservation](../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation).
 <a id="three-lines-assurance-model-c"></a>
 - **What must hold**
   - **Primary failure:** Treat assurance as satisfied when the challenged operational owner also controls the only review or assurance path without an independence safeguard, or when record custody cannot support reconstruction across transfers.

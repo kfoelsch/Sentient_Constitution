@@ -96,7 +96,7 @@ Use this rule when legitimate governance, participation, concentration control, 
 
 One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because distributed-authority failures often surface only when authority, oversight, and verification are judged together. A sub-rule can look satisfied in isolation while capture, monopoly, or illegitimacy remains in the combined claim.
 
-It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) as a whole: authority, oversight, and verification must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) as a whole. Authority, oversight, and verification must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="distributed-and-proportional-authority-terms"></a>
 distributed and proportional authority terms
@@ -749,7 +749,7 @@ Use this rule when due process, reviewability, restoration, or enforcement propo
 
 One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because procedural failures often surface only when due process, review independence, enforcement proportionality, and restoration are judged together. A sub-rule can look satisfied in isolation while the procedural pathway as a whole remains unfair, unchallengeable, or practically unreachable.
 
-It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*) as a whole: procedural integrity and adjudication must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*) as a whole. Procedural integrity and adjudication must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="procedural-integrity-and-adjudication-terms"></a>
 procedural integrity and adjudication terms

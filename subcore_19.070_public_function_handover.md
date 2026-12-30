@@ -423,7 +423,7 @@ Handovers of a function are **chronic** when any of these holds:
 - **Uncorrected:** the institution has not published the cause and fix of a special-cause signal within one funding cycle.
 - **Recurring:** a special-cause signal for the same function returns within one funding cycle after its fix was published.
 
-**Count rule:** where there is not yet enough data for a finding under §10.1 (*Handover Measures and Tolerances*), handovers are chronic when an institution hands over the same function twice in a funding cycle, or stays in handover beyond one funding cycle.
+**Count rule:** this rule applies where there is not yet enough data for a finding under §10.1 (*Handover Measures and Tolerances*). Handovers are chronic when an institution hands over the same function twice in a funding cycle, or stays in handover beyond one funding cycle.
 
 **What follows:** a forum looks at handovers only when they are chronic:
 

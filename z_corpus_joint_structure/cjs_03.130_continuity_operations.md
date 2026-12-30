@@ -474,7 +474,7 @@ Digital self-service pathway integrity
   - **Primary measure:** entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including:
     - step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
 
-    **Primary assessment:** Evaluation must compare entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together, including step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
+    **Primary assessment:** Evaluation must compare entry, obligation-increasing, ongoing-management, renewal, downgrade, and exit paths together. That comparison must cover step count, elapsed time, cognitive burden, mediation mode, discoverability, label accuracy, accessibility parity, retention flows, operator-held artifacts, and evidence of obligation release or billing cessation where applicable.
 <a id="digital-self-service-pathway-integrity-c"></a>
 - **What must hold**
   - **Primary failure:** A self-service pathway fails if it:

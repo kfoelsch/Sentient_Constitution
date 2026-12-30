@@ -570,7 +570,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Evaluate whether every organized body that holds or uses exceptional powers is covered, has a named civilian commanding authority, is fully visible to its oversight panel and the review office, and keeps Act Records whose withheld details carry release dates.
+    **Primary assessment:** Evaluate whether every organized body that holds or uses exceptional powers is covered and has a named civilian commanding authority. Also verify that it is fully visible to its oversight panel and the review office, and keeps Act Records whose withheld details carry release dates.
 <a id="exceptional-powers-oversight-c"></a>
 - **What must hold**
   - **Primary failure:** an organized body that uses force, detention, or covert measures outside the oversight standard, whether by being left off the covered list, by hiding a power or program from its oversight panel, or by working through an organized body that is not covered.

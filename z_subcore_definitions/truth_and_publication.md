@@ -318,7 +318,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
 
-    Use it here to ask whether the depth of analysis matches the impact, risk, and dependency, whether the required boundaries were covered, whether the evaluation was actually carried out, and whether claims that something was unforeseeable have justification that can be audited.
+    Use it here to ask whether the depth of analysis matches the impact, risk, and dependency, and whether the required boundaries were covered. Also ask whether the evaluation was actually carried out, and whether claims that something was unforeseeable have justification that can be audited.
 
     **Primary assessment:**
     - **methods:** include the known methods and patterns for what is [Reasonably Foreseeable](truth_and_publication.md#defo26-reasonably-foreseeable), scaled to [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), [Risk](safety_resilience_emergency.md#defc-s65-risk), and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);

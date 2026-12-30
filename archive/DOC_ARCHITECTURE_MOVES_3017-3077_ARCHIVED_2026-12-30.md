@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3076
+# Archived doc_architecture move history: moves 3017–3077
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -145,3 +145,5 @@ The three files were signed off, so their sign-off is removed until the custodia
 Chapter Seventeen was signed off, so its sign-off is removed until the custodian renews it. The three office files keep theirs, because only their pointers changed.
 
 **Three thousand and seventy-sixth move (Split all 13 remaining z_corpus_* unsigned pure-prose very-long-sentence readability candidates — readability top-candidates batch 9, antigravity, asked in session, 2026-12-29; readability only, zero meaning change).** Split all 13 remaining `z_corpus_*` unsigned pure-prose `very-long-sentence` candidates into shorter sentences across `z_corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md`, `z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md` (2), `z_corpus_joint_structure/cjs_03.110_oversight_operations.md`, `z_corpus_joint_structure/cjs_03.125_accountability_operations.md`, `z_corpus_joint_structure/cjs_03.135_integrative_operations.md`, `z_corpus_joint_structure/cjs_14.105_application_vignettes.md`, `z_corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md`, `z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md`, `z_corpus_systems/cs_04.340_system_requirements.md`, and `z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md` (3) (reducing the unsigned pure-prose `very-long-sentence` backlog from 23 to 10 and clearing 100% of `z_corpus_*` files); refreshed AI indexes (`validate_ai_manifests.py --refresh`). Zero constitutional meaning changed and zero custodian-signed-off files touched.
+
+**Three thousand and seventy-seventh move (Record the custodian's renewed sign-off on Chapter Seventeen, custodian, asked in session, 2026-12-29; record only, no text changes).** The custodian renewed sign-off for Chapter Seventeen, covering the whole file with §5.1 Briefings and §5.2 Accountability of Drawn Members, which move 3075 added. All 35 core files are signed off again.
