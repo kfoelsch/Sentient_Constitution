@@ -1104,8 +1104,8 @@ A system's own disagreement with its operator, raised through available channels
 
 - Upstream:
   - *This file:* [§1](#1-purpose-role-and-scope) (*purpose and role*) and [§3.2](#32-how-system-class-scales-every-evaluation) (*system class scaling*);
-  - *Chapter Four Rights Floors (ecological, material, survival, and education):* **Article I-B** (*Ecological Footprint and Transparency*), **Article II** (*Material Stewardship and Durable-Use Integrity*), **Article III-A** (*Survival*), **Article IV** (*Right to Sentient-Centered Education*), and **Article IV-A** (*Equal Educational Access*);
-  - *Chapter Four Rights Floors (resources, fairness, and trustworthiness):* **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*), **Article VI-C** (*Nondiscrimination*), **Article VI-D** (*Accessibility*), **Article XVII** (*Right to Reliable and Trustworthy Systems*), and **Article XVII-A** (*Reliability and Trustworthiness Baseline*).
+  - *Chapter Four Rights Floors (ecological, material, survival, and education):* **Article I-B** (*Ecological Footprint and Transparency*), **Article II** (*Material Stewardship and Durable-Use Integrity*), and **Article III-A** (*Survival*). Education floors cover **Article IV** (*Right to Sentient-Centered Education*) and **Article IV-A** (*Equal Educational Access*);
+  - *Chapter Four Rights Floors (resources, fairness, and trustworthiness):* **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*), **Article VI-C** (*Nondiscrimination*), and **Article VI-D** (*Accessibility*). Trustworthiness floors cover **Article XVII** (*Right to Reliable and Trustworthy Systems*) and **Article XVII-A** (*Reliability and Trustworthiness Baseline*).
 - Downstream:
   - [Subcore 8-F §3.1](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents) (S8-F §3.1) (*record contents*);
   - [Subcore 8-D §3.1](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) (S8-D §3.1) (*forum component roles*);
@@ -1341,7 +1341,7 @@ Reviewers must watch for:
   - scores or rankings built on hidden stand-ins (proxies) that nobody can review;
   - credential gatekeeping that blocks sentients from building real skills;
 - **Lock-in, pressure, and tracking:**
-  - forced obsolescence or lock-in that takes away sentients' real choice over their own learning path — for example, by making their skills obsolete with no workable way to retrain, or by trapping them in a track or provider they cannot leave;
+  - forced obsolescence or lock-in that takes away sentients' real choice over their own learning path. Examples include making their skills obsolete with no workable way to retrain, or trapping them in a track or provider they cannot leave;
   - coercive or manipulative learning design; and
   - sorting sentients into tracks in ways that take away their ability to challenge decisions or keep adapting, where **Article IV** (*Right to Sentient-Centered Education*) also applies.
 
@@ -1537,7 +1537,7 @@ A map or record that fails any of these tests cannot support a finding that the 
 
 A system's class decides how deep the review goes and how closely adequacy is judged. It never makes a shared extraction too small to count, and extraction split across entities, records, or periods is judged as one under [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle). Whenever the materiality trigger is met:
 
-- A system drawing on a shared foundation that sentients need to survive — such as a shared watershed or the backbone of a regional power grid — must put the strongest dependency-map and return-flow proof on the System Certification Record.
+- A system drawing on a shared foundation that sentients need to survive must put the strongest dependency-map and return-flow proof on the System Certification Record. Examples include a shared watershed or the backbone of a regional power grid.
   - These are the shared systems whose lasting capacity [Chapter Two §9 Shared-System Capacity](core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) protects, and **Article III-A** (*Survival*) is why the proof is strongest here.
 - A system relying on shared authentication, health-IT, or similar infrastructure must document what it takes and whether its support is adequate, at a depth that matches how critical its operations are.
   - Vague slogans about "interoperability" do not count: the reliance must be visible in the maps and records, as [Chapter Two §17.5 Modular Architecture and Dependency Discipline](core_02.050_governance_incentive_application.md#175-modular-architecture-and-dependency-discipline) requires.
@@ -1906,7 +1906,7 @@ Evaluation must also test whether:
     - this must work for sentients as they are now, including those who cannot easily answer or get through a long process;
   - **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*): sentients could be misled into trusting or relying on the system more than it deserves, whether through trust it has not earned or through limits it does not disclose. This is judged against the sentients who really use the system, not an average sentient;
 - **Safety information:**
-  - **Accurate and complete health and safety information:** the information the system gives about products and services that can affect health or safety is accurate, complete enough to act on, and easy for the sentient who needs it to find and understand:
+  - **Accurate and complete health and safety information:** the information the system gives about products and services that can affect health or safety is accurate and complete enough to act on. It is also easy for the sentient who needs it to find and understand:
     - That covers safety warnings, health claims, nutrition facts, ingredients, and allergen information, and saying plainly when something is unknown or untested instead of leaving a gap that reads as "safe".
     - **Governing basis:** **Article III-F** (*Safe Products and Health Information*).
     - **Systems-layer hooks:** **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*);

@@ -579,7 +579,7 @@ A Standing Record carries the fields below, and the last two subsections add fie
 The fields are listed in full in [Subcore 10-A §4.1 Fields Every Standing Record Must Carry](subcore_10.010_standing_record_event_types_fields_custody.md#41-fields-every-standing-record-must-carry). Their guarantees are:
 
 - **Content:**
-  - **What, who, and on what basis:** each Standing Record states whether it is a contribution Standing Record or a violation Standing Record, who or what is assessed and the scope of the assessment, and the conduct or finding it relies on.
+  - **What, who, and on what basis:** each Standing Record states whether it is a contribution Standing Record or a violation Standing Record. It also states who or what is assessed, the scope of the assessment, and the conduct or finding it relies on.
   - **Its span and status:** it states the span it covers and its current review status.
   - **Demonstrable:** it lists the verification materials that make it demonstrable, reviewable, and contestable under Subcores 3-A to 3-C, and cross-references related Standing Records under [§6.2 Related Standing Record Cross-References](#62-related-standing-record-cross-references).
 - **Offices and challenge:**
@@ -701,9 +701,9 @@ Mistakes made without fault are handled through root-cause analysis and remedy r
   - The harm is still recorded as an event. The sentient harmed is still owed remedy and correction under [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*). Neither depends on a violation Standing Record against any individual.
   - Reporting an honest error is protected reporting. It is never an adverse fact, and a sentient who reports one is not on that account treated as at fault.
 - **Where an honest error points:** The error goes to root-cause analysis under [Article XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*).
-  - **Inside an institution or system:** The analysis must say whether the conditions the institution or system gave made the error likely: the duty assigned, information, time, training, tools, staffing, targets and incentives, authority to stop work, and routes to escalate.
+  - **Inside an institution or system:** The analysis must say whether the conditions the institution or system gave made the error likely. That covers the duty assigned, information, time, training, tools, staffing, targets and incentives, authority to stop work, and routes to escalate.
     - Where they did, the violation Standing Record opens on the institution or system as structural enablement under [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded), in a collective Standing Record under this section. A public notice under [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) then names the institution or system.
-  - **Those who set the conditions:** Where a sentient set or controlled those conditions with authority and control, the harm was foreseeable, and the care that sentient took fell short, that sentient's own actor-specific Standing Record follows the fault rule above.
+  - **Those who set the conditions:** A sentient may have set or controlled those conditions with authority and control while the harm was foreseeable. Where the care that sentient took fell short, that sentient's own actor-specific Standing Record follows the fault rule above.
   - **Outside an institution or system:** The analysis still names the cause. If another party owed a duty and fell short, such as a maker, owner, publisher, or provider, the same rule applies to that party. If no one did, no violation Standing Record opens.
 - **Concealment and obstruction stay individual:** A sentient who finds an honest error and then hides it, or blocks its correction or remedy, is recorded for that conduct. That concealment or obstruction is recorded under [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded).
   - Any extra loss it causes is counted once. The concealment does not turn the original error into a violation by that sentient.
@@ -924,7 +924,7 @@ Where a Standing Record goes when the ordinary named route is unavailable depend
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how to read the chart</span></strong></summary>
 
-> In plain terms: a Standing Record is handled by the offices the System Charter or Institutional Charter names. If the System Charter or Institutional Charter leaves a seat unnamed, it is invalid until the gap is fixed, and the Standing Record goes to the Backup Record Authority and Backup Record Custodian, or to a forum. If no System Charter or Institutional Charter reaches the Standing Record at all, the institution's published seat placement decides, and where there is none the Standing Record goes to independent verification or, for informal and small-scope work, to the relying body.
+> In plain terms: a Standing Record is handled by the offices the System Charter or Institutional Charter names. If the System Charter or Institutional Charter leaves a seat unnamed, it is invalid until the gap is fixed, and the Standing Record goes to the Backup Record Authority and Backup Record Custodian, or to a forum. If no System Charter or Institutional Charter reaches the Standing Record at all, the institution's published seat placement decides. Where there is none, the Standing Record goes to independent verification or, for informal and small-scope work, to the relying body.
 >
 > Every path ends at the same box: one office verifies the facts and a separate one enters and holds the Standing Record, and [§8 Handling a Standing Record](#8-handling-a-standing-record) then governs what the holders do with it. Solid arrows are the main path. Dotted arrows are hand-offs, labeled with the section that makes them. The boxes with double side bars belong to another chapter, and the last one is where effects on standing are drawn, from the Standing Record, without rewriting it. The chart adds no duty, seat, or field.
 
@@ -1156,7 +1156,7 @@ What a prior recorder says after the fact is weighed on these terms:
 
 **Who speaks and who decides:**
 
-- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record — supporting or refuting a claimed contribution, an alleged omission, or a contest — is verification material, not a ruling:
+- **Prior recorder is a witness:** A later statement by the sentient or office that opened, verified, or previously held a Standing Record is verification material, not a ruling. This applies whether the statement supports or refutes a claimed contribution, an alleged omission, or a contest:
   - It enters the Standing Record under **section 6.1** and passes the same verified-input gate as any other input.
   - The prior recorder is a witness to the Standing Record, not its judge.
 - *Support, refutation, agreement:*

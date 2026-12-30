@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-H**, which follows Subcore 4-G. It was added on 2026-12-27.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-H**, which follows Subcore 4-G. It was added on 2026-12-27.
 >
 > **Upstream:** [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*); [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*); [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
 > **Read with:** [Chapter Eleven §4 What Contribution Brings](core_11.000_contribution_consequences.md#4-what-contribution-brings), for what the work listed here brings to those who do it; [Public Tax Office §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.finance_tax.md#6-protected-commitments-paid-first), for the order in which money is paid.

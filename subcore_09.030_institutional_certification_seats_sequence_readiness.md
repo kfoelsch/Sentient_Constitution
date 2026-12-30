@@ -135,7 +135,7 @@ An Integrity Forum leads each certification pass, and Institutional Forums hold 
   - **Record seat:** the lead forum directs the record seat holder and does not hold the record seat on the same act.
 - **Institutional Forums hold the core components:**
   - **Necessary party:** an Institution is always a necessary party to its own certification.
-  - **What a component is:** a component is one part of the certification, and a forum that holds **component authority** over it checks the evidence and authority on that part against the governing standard and issues its own finding, within that authority.
+  - **What a component is:** a component is one part of the certification. A forum that holds **component authority** over it checks the evidence and authority on that part against the governing standard and issues its own finding, within that authority.
 
     That forum's part of the certification pass is a **component evaluation** ([Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
   - **Held by Institutional Forums:** Institutional Forums hold component authority for institutional mandate, supervised scope, institution class, institutional-duty compliance ([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 8), and the Rights Floor component for the Institution's own conduct:
@@ -249,7 +249,7 @@ Subcore 8-D applies in full to an Institution's certification pass, with the Sys
       - **What it acts on:** denial and revocation act on the certification status. They do not by themselves shut the Institution down.
       - **Before either takes effect:** the forum states the interim protection and the reliance limits.
     - **Process** ([Subcore 8-D §4.4.4 Process](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#444-process)):
-      - **Given beforehand:** before a denial or revocation, the Institution is given notice of the finding and the evidence, a short window to answer or to show the proof step, and the chance to contest the finding through the contestability chain.
+      - **Given beforehand:** before a denial or revocation, the Institution is given notice of the finding and the evidence, plus a short window to answer or show the proof step. It also has the chance to contest the finding through the contestability chain.
       - **Reasons:** the decision states its reasons on the Institutional Certification Record.
       - **Urgent protection** ([Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection)): a stay, interim protection, or reliance limit may be ordered at once, without waiting for the notice, the answer, or the decision. The process still runs afterwards, and the measure is entered on the Institutional Certification Record.
     - **Not a permanent bar:** a denied or revoked operator may apply again.
@@ -267,7 +267,7 @@ Subcore 8-D applies in full to an Institution's certification pass, with the Sys
       - The test is the one in [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications), rule 2, which calls such a cause an *institutional cause*.
       - Rules 1 and 2 of Subcore 9-F §4.5 Cascade from System Certifications apply to a one-System evaluation as this section states. The rest of that section does not.
     - **Both:** a joint ground, one that rests on both, produces both outcomes, and the Institutional Certification Record states which denial or revocation ground supports which outcome:
-      - A denial or revocation ground is joint where it is the conduct of the Institution's governing authority (unwillingness, evidence shown to be false, fabricated, or concealed, a certification condition missed twice or materially violated, or a required proof step not done).
+      - A denial or revocation ground is joint where it is the conduct of the Institution's governing authority. This includes unwillingness, evidence shown to be false, fabricated, or concealed, a certification condition missed twice or materially violated, or a required proof step not done.
       - It is also joint where it rests on a fact that [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) attributes to the System itself, and not a fact the System takes by link from the Institution's record.
     - **Two status lines:** The one Institutional Certification Record carries a status line for the System and a status line for the Institution.
       - Where the Institution holds no certification yet and the only denial ground is a System ground, the Institution's pass ends on its own institutional findings. As [Subcore 9-F §4.3.1 The Two Statuses](subcore_09.060_institutional_alignment_certification_records_recertification.md#431-the-two-statuses) provides, that means provisional certification, with reliance limits stated on the Institutional Certification Record:

@@ -227,7 +227,7 @@ Who holds each of the four seats in a system certification is set out in full in
   - **The operator does not pick its checker:** the Charter Role Map does not place the verify-or-authorize seat. The lead forum and the component authorities are assigned under [§3.2 Supervisory Sequence](#32-supervisory-sequence) and Chapter Fifteen (*Standards, Routing, and Forum Cases*).
 - **Independence and separation:**
   - **Outside the operator:** Everyone who holds a verify-or-authorize seat sits outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of the operator and proponent and has no interest the outcome decides. The record seat and contest seat it names sit outside that line too; any seat placement failing this is invalid, whatever any Charter Role Map says.
-  - **No merging by family label:** a forum family may hold different seats on different acts, but may not use its family label to merge seats that Chapter Six (*Functional Independence and Separation of Duties*) keeps apart on the same act.
+  - **No merging by family label:** a forum family may hold different seats on different acts. It may not use its family label to merge seats that Chapter Six (*Functional Independence and Separation of Duties*) keeps apart on the same act.
   - **The lead does not keep the System Certification Record:** the lead forum directs the sequence but does not hold the record seat. The record holder enters what the deciding forums determined and decides nothing itself.
 
 <a id="312-technical-forums"></a>
@@ -358,7 +358,7 @@ There are four paths, which [Subcore 8-F §5.2 Contestability Paths](subcore_08.
      - other lead-forum integrity problems.
 
    When the challenge is about the lead forum's own bias, capture, conflict, or process abuse, the backup routing rules of Chapter Fifteen (*Standards, Routing, and Forum Cases*) apply. Those rules can send the challenge to an independent backup forum family or an external review path, so review is not left to that same lead forum alone.
-4. **Escalation path:** Challenge routing continues through Chapter Fifteen (*Standards, Routing, and Forum Cases*) transfer, certification, backup routing, and family-to-family escalation where any of these requires it: primary stakes, constitutional validity, structural remedy, family deadlock, or anti-self-judging protection.
+4. **Escalation path:** Challenge routing continues through Chapter Fifteen (*Standards, Routing, and Forum Cases*) transfer, certification, backup routing, and family-to-family escalation. That path applies where primary stakes, constitutional validity, structural remedy, family deadlock, or anti-self-judging protection requires it.
 
 **How the paths fit together:**
 
@@ -559,7 +559,7 @@ A system that is Not Certified, including one whose certification is deferred or
 These rules apply to the notice interval.
 
 - The interval must scale to system class, material impact, and dependency. It must also scale to the time affected sentients reasonably need to understand the outcome, file a challenge, and seek interim protection before reliance becomes irreversible.
-- The forum must state its reasons for the interval and identify the receiving authority and the authority able to stay or limit reliance inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)).
+- The forum must state its reasons for the interval and identify the receiving authority. It must also identify the authority able to stay or limit reliance inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)).
   - It must also state the applicable tier windows under [§3.3 Contestability Chain](#33-contestability-chain).
 - Filing a challenge does not itself impose an automatic stay. Interim protection is decided under the applicable forum process.
 - The notice interval does not extend challenge-response or review deadlines under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).

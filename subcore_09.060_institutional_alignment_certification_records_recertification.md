@@ -158,7 +158,7 @@ The Institutional Certification Record must identify the Institution, its prior 
 The Institutional Certification Record must record non-System data handling, institutional findings, seat placements, and forum supervision:
 
 - **Data types and handling:**
-  - for data the Institution handles outside any System, the data types materially in scope and how each is handled under the most restrictive applicable classification, which stands in the Institutional Certification Record in place of a System Data Types Record;
+  - for data the Institution handles outside any System, the data types materially in scope and how each is handled under the most restrictive applicable classification. This stands in the Institutional Certification Record in place of a System Data Types Record;
   - it is re-evaluated on the schedule of [Subcore 8-B §4.4.4 Scheduled data-type re-evaluation](subcore_08.020_system_alignment_certification_evaluation.md#444-scheduled-data-type-re-evaluation), while data handled inside a System is found once, in that System's record, and cited;
 - **Institutional findings,** each with its evidence, on:
   - the eight items in [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation);
@@ -334,7 +334,7 @@ An Institution that decides to take on new material authority must be recertifie
   - **Presumed cleared:** the lead forum declines to clear only on a blocker in [§4.2.3 Blockers to Clearing New Material Authority](#423-blockers-to-clearing-new-material-authority) shown on evidence, and where certification conditions could contain the blocker, it clears with them.
   - **A screen clears, it never refuses:** an automated screen may clear, but only a sentient reviewer in the lead forum may state a blocker. In Classes A, B, and C a sentient reviewer confirms every clearance.
 - **Delays, challenge, and first use:**
-  - **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the overrun is a forum defect and the request goes to another forum:
+  - **The forum's delay is not the Institution's:** if no official response comes by the intake target, or a stated blocker is not decided inside the tier window, the overrun is a forum defect. The request then goes to another forum:
     - If that forum misses too, the authority is cleared for the time being with interim protection, under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).
     - [§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority) states when silence does not clear.
   - **Published and open to challenge:** each clearance is published with the challenge path of [§5 Challenging a Certification](#5-challenging-a-certification) open, and an affected sentient may ask for a freeze or interim protection.
@@ -559,7 +559,7 @@ In short, as Subcore 8-F §5 Challenging a Certification states it:
 
 [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) applies, reading Institution for system. Timing for an Institution:
 
-- **An Institution that already has stakeholders:** the challenge path is already open, or opens with the Institutional Certification Record, including during an Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*) or a [later certification pass](z_subcore_definitions/system_certification.md#defc-i8-certification-pass).
+- **An Institution that already has stakeholders:** the challenge path is already open, or opens with the Institutional Certification Record. This applies during an Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*) or a [later certification pass](z_subcore_definitions/system_certification.md#defc-i8-certification-pass).
 - **An Institution with no stakeholders yet:** the published record challenge path opens when its first certification outcome is published, whatever the outcome, letting a challenge be filed and reliance stayed from the start.
   - Until then the Institutional Certification Record still names the path ([Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)), and the other paths in [§5.2 Contestability Paths](#52-contestability-paths) are available throughout review.
 

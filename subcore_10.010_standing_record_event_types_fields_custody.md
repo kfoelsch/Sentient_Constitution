@@ -303,7 +303,7 @@ For Standing Records, this section adds:
 - **Who may not act:** While a required seat is vacant and the System Charter or Institutional Charter names no valid replacement, no one may perform that seat's function, except by the route in the next provision.
 - **Where the Standing Record goes:** The Standing Record goes to the Backup Record Authority and the Backup Record Custodian, or to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), as [Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody) provides. Each Standing Record stays whole with one custodian.
 - **Standing Records already held:**
-  - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, custody of any operator Standing Record held by an office inside the Chartered Party's Material Control Line passes to the Backup Record Custodian. That office enters no further version.
+  - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, custody passes to the Backup Record Custodian. This applies to any operator Standing Record held by an office inside the Chartered Party's Material Control Line, and that office enters no further version.
   - A custodian outside the line keeps custody and, during the gap, enters each version that the Backup Record Authority or a forum authorizes. If a forum finds that the custodian is inside the line, custody passes to the Backup Record Custodian, as for an office inside the line.
 - **Stewards:** A steward who is asked to fill a seat that the System Charter or Institutional Charter does not give them:
   - **Declines the seat:** Having the access or technical ability to enter the Standing Record gives them no authority to enter it.
@@ -355,7 +355,7 @@ An individual sentient or a collective participant may initiate a Standing Recor
     - **If someone contests it:** The contest goes to the Contest Seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
     - **No relying body available:** Where no such relying body is available, the Standing Record goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
   - **Example:**
-    - **Example, a retired plumber:** A retired plumber who has repaired neighbors' pipes unpaid for years, with no group behind them, can ask a **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*) records-recognition authority to open a Standing Record:
+    - **Example, a retired plumber:** A retired plumber has repaired neighbors' pipes unpaid for years, with no group behind them. They can ask a **CI-4.255** (*Commons, cooperatives, mutual aid, and non-market community governance*) records-recognition authority to open a Standing Record:
       - **Requests and claims:** The plumber.
       - **Verifies:** The authority, working from the work logs and the neighbors' attestations.
       - **Enters and holds:** A separate record custodian.
