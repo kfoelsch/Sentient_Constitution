@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Refuge and Civil Registry Office**, which follows Public Labor Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Refuge and Civil Registry Office**, which follows Public Labor Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Refuge and Civil Registry Office*); [Article XXV](../core_04.040_rights_part_e.md#article-xxv-movement-migration-refuge-and-non-statelessness) (*Movement, Migration, Refuge, and Non-Statelessness*).
 > **Read with:** [Public Consular and Treaty Office](subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office), [Article VI-B](../core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*), and [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*).
@@ -174,7 +174,7 @@ Every determination is issued in writing in a language the claimant understands,
 
 The office prevents statelessness through two duties:
 
-- **Immediate interim credentials:** upon intake of a refuge claim, statelessness report, or disputed recognition status, the office issues verifiable interim continuity documentation within the published intake period so the sentient can access housing, healthcare, education, survival support, and forums without interruption.
+- **Immediate interim credentials:** upon intake of a refuge claim, statelessness report, or disputed recognition status, the office issues verifiable interim continuity documentation within the published intake period. That lets the sentient access housing, healthcare, education, survival support, and forums without interruption.
 - **Permanent resolution:** for any sentient born in the adopter's jurisdiction or left stateless without another recognizing jurisdiction, the office completes a direct pathway to full legal recognition under [Article XXV-C](../core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*).
 
 <a id="6-neutral-civil-and-sentient-registry"></a>

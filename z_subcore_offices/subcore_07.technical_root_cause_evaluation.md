@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Root-Cause Evaluation Office**. It was added on 2026-12-18.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Root-Cause Evaluation Office**. It was added on 2026-12-18.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Root-Cause Evaluation Office*); [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 > **Read with:** [Article XXI](../core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) (*Root Cause Analysis and Adaptive Response*) and [Subcore 6-A §9 No Self-Investigation](../subcore_06.010_constitutional_lanes.md#9-no-self-investigation).
@@ -227,7 +227,7 @@ Where it leads, the office follows [Subcore 2-B Root-Cause Analysis and Correcti
 
 The office shares what analyses find on these terms:
 
-- **Lessons register:** it keeps a public register of the causes found in independent analyses and in the published summaries under Subcore 2-B §11 (*Publication, Institutional Learning, and Recurrence*), grouped by kind of cause and kind of work, without identifying any sentient.
+- **Lessons register:** it keeps a public register of the causes found in independent analyses and in the published summaries under Subcore 2-B §11 (*Publication, Institutional Learning, and Recurrence*). Entries are grouped by kind of cause and kind of work, without identifying any sentient.
 - **Recommendations:** where a cause is likely to exist elsewhere, it sends a recommendation to each institution that can act on it, including a governing authority or an assembly where the cause lies in rules or funding.
 - **Public answer:** each institution that receives a recommendation publishes, within the time the office states, whether it accepts it, what it will do, and if it declines, why. The office publishes each answer and tracks whether accepted recommendations were carried out.
 - **Feedback to the text:** where a cause lies in this Constitution's own text, the office sends it to the amendment process under [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) as a proposal for change.

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Emergency Management Office**, which follows Public Refuge and Civil Registry Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Emergency Management Office**, which follows Public Refuge and Civil Registry Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Emergency Management Office*); [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
 > **Read with:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), [Public Backup Office](subcore_07.planning_backup.md#public-backup-office), and [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
@@ -141,7 +141,7 @@ The Public Emergency Management Office is an Independent Office and meets [Chapt
 
 The office maintains readiness before a disaster occurs:
 
-- **Public readiness plans and drills:** the office publishes local and regional disaster plans matched to hazards on the Public Risk Register, and conducts open readiness drills on a published drill interval set in adopted implementation text, publishing every gap uncovered.
+- **Public readiness plans and drills:** the office publishes local and regional disaster plans matched to hazards on the Public Risk Register. It conducts open readiness drills on a published drill interval set in adopted implementation text, publishing every gap uncovered.
 - **Accessible, resilient alerting:** the office operates a multi-channel public hazard-alert system covering radio, siren, text, visual, tactile, and neighborhood-relay channels so alerts reach every sentient including during grid or network outages.
 
 <a id="5-civil-relief-logistics-and-accessible-shelters"></a>

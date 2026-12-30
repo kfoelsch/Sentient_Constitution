@@ -159,7 +159,7 @@ The office audits inter-agency data transfers and cross-system linkage:
 
 - **Transfer logs:** it reviews the logged inter-institutional personal-data transfers required by [Subcore 4-B §5.5 Sharing between Public Institutions](../subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) and [Subcore 7-A §7.1.1 Collecting and Passing On](../subcore_07.010_independent_body_requirements.md#711-collecting-and-passing-on) to verify that every transfer rested on a published lawful basis.
 - **Anti-aggregation checks:** it audits standing, civic, and commercial data pipelines against [Article XXVIII-H](../core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Integration Records, Disclosure Boundaries, and Anti-Aggregation*) to detect unlawful cross-domain profiling.
-- **Built-up access:** it watches who holds which permissions on every shared record network, and how they are used, so that no sentient, team, or system gains surveillance access by adding permissions together, under [Subcore 4-B §8.5 No One Builds Up Access](../subcore_04.020_data_governance_and_control.md#85-no-one-builds-up-access). It sees permissions and logs of use, never what the networks keep.
+- **Built-up access:** it watches who holds which permissions on every shared record network and how they are used, under [Subcore 4-B §8.5 No One Builds Up Access](../subcore_04.020_data_governance_and_control.md#85-no-one-builds-up-access). That prevents any sentient, team, or system from gaining surveillance access by adding permissions together. It sees permissions and logs of use, never what the networks keep.
 
 <a id="5-unauthorized-disclosure-intake-and-public-notices"></a>
 ### 5. Unauthorized-Disclosure Intake and Public Notices
@@ -202,7 +202,7 @@ The office enforces three high-priority protective boundaries:
 - **Type N architecture verification:** for neural interfaces, cognitive-monitoring tools, or artificial-sentient architectures that touch internal states, the office verifies technical non-collection and non-extraction controls without ever accessing **Type N** data.
 
   It petitions a Technical Forum Domain for immediate halt orders where non-access boundaries are violated.
-- **Data-broker transparency:** any entity that buys, sells, or aggregates personal or behavioral data of sentients with whom it has no direct relationship registers in a public Data-Broker Registry kept by the office, with one-step universal opt-out and deletion verification.
+- **Data-broker transparency:** any entity that buys, sells, or aggregates personal or behavioral data of sentients with whom it has no direct relationship must register in a public Data-Broker Registry kept by the office. That registry provides one-step universal opt-out and deletion verification.
 - **Likeness and training-data compliance:** The office investigates non-consensual capture or commercial use of a sentient's likeness, experiential data, or creative works and refers verified violations to forums. Those rights sit in [Article IX-A](../core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) and [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*).
 
 <a id="7-working-with-the-other-offices"></a>
