@@ -745,7 +745,9 @@ Temporal discipline and revalidation
 
 Use this rule when due process, reviewability, restoration, or enforcement proportionality depends on a standalone system, institution, forum, or bounded decision domain, or on combined forum, institutional, system, or implementation-layer behavior.
 
-One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because procedural failures often surface only when due process, review independence, enforcement proportionality, and restoration are judged together; a sub-rule can look satisfied in isolation while the procedural pathway as a whole remains unfair, unchallengeable, or practically unreachable. It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*) as a whole: procedural integrity and adjudication must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because procedural failures often surface only when due process, review independence, enforcement proportionality, and restoration are judged together. A sub-rule can look satisfied in isolation while the procedural pathway as a whole remains unfair, unchallengeable, or practically unreachable.
+
+It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §13** (*Accountability: Procedural Integrity and Adjudication Terms*) as a whole: procedural integrity and adjudication must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="procedural-integrity-and-adjudication-terms"></a>
 procedural integrity and adjudication terms

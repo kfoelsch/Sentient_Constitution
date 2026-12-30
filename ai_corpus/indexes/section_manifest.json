@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-30T00:39:43+00:00",
+  "generated_at": "2026-12-30T00:44:04+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -5315,18 +5315,18 @@
       ]
     },
     "z_corpus_joint_structure/cjs_03.125_accountability_operations.md": {
-      "total_lines": 1379,
+      "total_lines": 1381,
       "sections": [
-        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1379,"anchor":null},
+        {"header":"CJS-3.125: Accountability Leg Operations (oDef.11–oDef.15)","level":1,"line_start":1,"line_end":1381,"anchor":null},
         {"header":"Purpose, Role, and Scope","level":2,"line_start":31,"line_end":48,"anchor":null},
         {"header":"CJS-3.125 §11 Accountability: Distributed and Proportional Authority Terms","level":2,"line_start":49,"line_end":420,"anchor":null},
         {"header":"CJS-3.125 §11.1 Market Concentration Threshold-Setting Discipline (Adopter-Tunable)","level":3,"line_start":118,"line_end":161,"anchor":"#distributed-and-proportional-authority-terms-c"},
         {"header":"CJS-3.125 §11.2 Anti-Domination Conduct and Remediation Catalog","level":3,"line_start":162,"line_end":227,"anchor":"#market-concentration-threshold-activation-c"},
         {"header":"CJS-3.125 §11.3 Consolidation Ceiling-Setting Discipline (Adopter-Tunable)","level":3,"line_start":228,"line_end":420,"anchor":"#anti-domination-conduct-and-remediation-catalog-c"},
         {"header":"CJS-3.125 §12 Accountability: Burden-of-Justification and Constraint Terms","level":2,"line_start":421,"line_end":695,"anchor":"#stewardship-role-depth-and-non-symbolic-governance-boundary-c"},
-        {"header":"CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms","level":2,"line_start":696,"line_end":987,"anchor":"#temporal-discipline-and-revalidation-c"},
-        {"header":"CJS-3.125 §14 Accountability: Intervention Governance and Override-Authorization Terms","level":2,"line_start":988,"line_end":1150,"anchor":"#uncertainty-safeguards-and-anti-abuse-minimum-c"},
-        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1151,"line_end":1379,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
+        {"header":"CJS-3.125 §13 Accountability: Procedural Integrity and Adjudication Terms","level":2,"line_start":696,"line_end":989,"anchor":"#temporal-discipline-and-revalidation-c"},
+        {"header":"CJS-3.125 §14 Accountability: Intervention Governance and Override-Authorization Terms","level":2,"line_start":990,"line_end":1152,"anchor":"#uncertainty-safeguards-and-anti-abuse-minimum-c"},
+        {"header":"CJS-3.125 §15 Accountability: Structural Review, Correction Urgency, and Disclosure Terms","level":2,"line_start":1153,"line_end":1381,"anchor":"#records-transparency-and-challenge-pathway-duties-c"}
       ]
     },
     "z_corpus_joint_structure/cjs_03.130_continuity_operations.md": {
@@ -5343,12 +5343,12 @@
       ]
     },
     "z_corpus_joint_structure/cjs_03.135_integrative_operations.md": {
-      "total_lines": 418,
+      "total_lines": 420,
       "sections": [
-        {"header":"CJS-3.135: Integrative Cross-Leg Operations (oDef.22–oDef.23)","level":1,"line_start":1,"line_end":418,"anchor":null},
+        {"header":"CJS-3.135: Integrative Cross-Leg Operations (oDef.22–oDef.23)","level":1,"line_start":1,"line_end":420,"anchor":null},
         {"header":"Purpose and Role","level":2,"line_start":31,"line_end":44,"anchor":null},
-        {"header":"CJS-3.135 §22 Integrative: Constrained-Secrecy and Protected-Investigation Terms","level":2,"line_start":45,"line_end":194,"anchor":null},
-        {"header":"CJS-3.135 §23 Integrative: Intervention and Override Integrity Terms","level":2,"line_start":195,"line_end":418,"anchor":"#no-permanent-secrecy-and-anti-normalization-discipline-c"}
+        {"header":"CJS-3.135 §22 Integrative: Constrained-Secrecy and Protected-Investigation Terms","level":2,"line_start":45,"line_end":196,"anchor":null},
+        {"header":"CJS-3.135 §23 Integrative: Intervention and Override Integrity Terms","level":2,"line_start":197,"line_end":420,"anchor":"#no-permanent-secrecy-and-anti-normalization-discipline-c"}
       ]
     },
     "z_corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md": {

@@ -212,7 +212,7 @@ Critical system steward
 - **How to measure and assess**
   - **Primary measure:** the affected system's [System Classification Record](../z_subcore_definitions/system_certification.md#defc-s83-system-classification-record), the owner-file relationship tests in [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward), and [Dependency](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) substitutability, recovery time, and exit cost under **CJS-3.130 §16** (*dependency integrity and disclosure terms*)
 
-    **Primary assessment:** Reviewers must verify that the System Classification Record and [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) relationship tests admit the organization, that it actually operates, governs, recovers, or holds material authority over the affected system or dependency, and that failure, withdrawal, capture, or degradation would materially impair operation, recovery, or governance within the published required timeframes.
+    **Primary assessment:** Reviewers must verify that the System Classification Record and [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) relationship tests admit the organization. They must also verify that it actually operates, governs, recovers, or holds material authority over the affected system or dependency, and that failure, withdrawal, capture, or degradation would materially impair operation, recovery, or governance within the published required timeframes.
 <a id="critical-system-steward-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -252,7 +252,7 @@ Deposition facilitator or record-preserving testimony role
     - the role's actual authority, neutrality or disclosed alignment, competence for recording and accessibility duties, consent or compulsion basis, and limits on legal or merits advice; and
     - chain of custody, correction process, and escalation path to a lawful forum or accountable governance role when the official record will be used for material decisions.
 
-    **Primary assessment:** Reviewers must verify the role's actual authority, neutrality or disclosed alignment, competence for recording and accessibility duties, consent or compulsion basis, limits on legal or merits advice, chain of custody, correction process, and escalation path to a lawful forum or accountable governance role when the official record will be used for material decisions.
+    **Primary assessment:** Reviewers must verify the role's actual authority, neutrality or disclosed alignment, competence for recording and accessibility duties, consent or compulsion basis, and limits on legal or merits advice. When the official record will be used for material decisions, reviewers must also verify chain of custody, the correction process, and the escalation path to a lawful forum or accountable governance role.
 <a id="deposition-facilitator-or-record-preserving-testimony-role-c"></a>
 - **What must hold**
   - **Primary failure:** A testimony-support role fails if it is used to disguise adjudicative authority, coerce participation, hide sponsorship or conflicts, exclude required participants, alter testimony, suppress objections, or present voluntary community testimony as compelled or forum-tested evidence.

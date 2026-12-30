@@ -615,7 +615,7 @@ Restriction scope and justification discipline
     - whether restricted-information disputes use the authority-first and related-forum appeal route or another applicable independent or secondary review route; and
     - whether less restrictive access levels were considered.
 
-    **Primary assessment:** Evaluation must verify the reason for each restriction, what it covers, affected parties, rights-collision analysis where applicable, how long it lasts, who may review it, whether restricted-information disputes use the authority-first and related-forum appeal route or another applicable independent or secondary review route, and whether less restrictive access levels were considered.
+    **Primary assessment:** Evaluation must verify the reason for each restriction, what it covers, affected parties, rights-collision analysis where applicable, how long it lasts, and who may review it. It must also verify whether restricted-information disputes use the authority-first and related-forum appeal route or another applicable independent or secondary review route, and whether less restrictive access levels were considered.
 <a id="restriction-scope-and-justification-discipline-c"></a>
 - **What must hold**
   - **Primary failure:** Access restrictions when they are broad, indefinite, shielded from qualified or applicable independent or secondary review, routed around the restricted-information authority, or maintained by convenience, institutional discomfort, ownership claims, or unresolved migration work.

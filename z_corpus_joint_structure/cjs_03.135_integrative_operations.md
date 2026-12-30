@@ -84,7 +84,9 @@ This family holds clusters that require simultaneous satisfaction across Tetrad 
 
 Use this rule when secrecy, protected investigations, oversight, or delayed release depends on standalone system behavior or combined institutional, governance, system, or implementation-layer behavior.
 
-One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because lawful-secrecy failures often surface only when authorization, minimization, oversight, reconstruction, and release review are judged together; a sub-rule can look satisfied in isolation while secrecy still blocks audit, challenge, or timely disclosure. It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.135 §22** (*Integrative: Constrained-Secrecy and Protected-Investigation Terms*) as a whole: constrained secrecy and protected investigation must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because lawful-secrecy failures often surface only when authorization, minimization, oversight, reconstruction, and release review are judged together. A sub-rule can look satisfied in isolation while secrecy still blocks audit, challenge, or timely disclosure.
+
+It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.135 §22** (*Integrative: Constrained-Secrecy and Protected-Investigation Terms*) as a whole: constrained secrecy and protected investigation must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="constrained-secrecy-and-protected-investigation-terms"></a>
 constrained-secrecy and protected-investigation terms
