@@ -115,7 +115,7 @@ Label homes: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-
 
 <br>
 
-*In plain terms: this package covers hybrid decision bodies for institutions and forums in two steps — **CJS-23.110 §1.1** (*Composition minimum*) says who must be on the decision body; **CJS-23.110 §1.2** (*Attachment publication*) says what the published rules must spell out about how long members serve. Both steps must be satisfied.*
+*In plain terms: this package covers hybrid decision bodies for institutions and forums in two steps. **CJS-23.110 §1.1** (*Composition minimum*) says who must be on the decision body, and **CJS-23.110 §1.2** (*Attachment publication*) says what the published rules must spell out about how long members serve. Both steps must be satisfied.*
 
 A hybrid design that names home and rotating roles but omits **CJS-23.110 §1.2** (*Attachment publication*) publication mechanics does not satisfy **CJS-23.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*). Naming the mix is not enough; the published term rules have to be there too.
 

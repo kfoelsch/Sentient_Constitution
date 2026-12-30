@@ -147,7 +147,7 @@ Subcore 10-B and Subcore 10-D settle what happened and how much it mattered. Som
 
 The chart shows the same path as [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope), with the two tracks side by side. They stay separate and are never merged into a net score. Neither track waits for the other. They meet only at the final standing effect, where a lock controls: a gated pathway a lock blocks stays closed, whatever the contribution track found.
 
-The two dashed lines at the bottom lead out of this file: a qualifying Violation Axis slot 7–9 Standing Record goes to Chapter Fourteen (*Anti-Constitutional Misconduct Designation*), and Chapter Fifteen (*Standards, Routing, and Forum Cases*) forums supervise these decisions and can send a Standing Record back to Subcore 10-B.
+The two dashed lines at the bottom lead out of this file. A qualifying Violation Axis slot 7–9 Standing Record goes to Chapter Fourteen (*Anti-Constitutional Misconduct Designation*). Chapter Fifteen (*Standards, Routing, and Forum Cases*) forums supervise these decisions and can send a Standing Record back to Subcore 10-B.
 
 ```mermaid
 flowchart TB

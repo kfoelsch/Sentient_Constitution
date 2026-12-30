@@ -108,7 +108,7 @@ Decide contribution consequences in this order:
 
 *In plain terms: how much does an older verified contribution still say about present competence and reliability? The system answers that automatically for Question 3 readiness. No one has to re-weigh ordinary contributions by hand. Manual review starts only when a contribution is contested. Recency does not rewrite Chapter Ten (Standing Assessment) measurement, and time alone does not settle an unresolved violation.*
 
-Recency is a **Question 3 clearance and readiness input**, and the same formula sets how unused contribution credit fades under section 4.6. It has no other use. It changes no slot, measurement, or descriptor ([Subcore 10-F §3.3 Facts and Measurements Stay Fixed](subcore_10.060_standing_integration.md#33-facts-and-measurements-stay-fixed)), and it does not change a Chapter Ten (*Standing Assessment*) contribution Standing Record or historical recognition.
+Recency is a **Question 3 clearance and readiness input** and has no other use. It changes no slot, measurement, or descriptor ([Subcore 10-F §3.3 Facts and Measurements Stay Fixed](subcore_10.060_standing_integration.md#33-facts-and-measurements-stay-fixed)), and it does not change a Chapter Ten (*Standing Assessment*) contribution Standing Record or historical recognition. Contribution credit has the same half-life, but fades by its own simpler rule under section 4.6.4.
 
 For a current trust-, role-, authority-, oversight-, or recognition-sensitive decision, the standing system must **automatically** calculate currentness weight for each applicable verified contribution. No additional manual approval is required for an uncontested contribution when verified inputs and the published formula (or a stricter published role-specific rule) produce a determinate result. The process must run seamlessly unless the contribution—or the inputs used to weight it—is contested, uncertain, or otherwise requires review under [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity).
 
@@ -190,8 +190,8 @@ Contribution benefits attach to work on these terms:
   - **Listed work:** verified work on a needed-work list under [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list) brings the benefits in this section. An adopter may extend them to other published programs of public benefit. Contribution credit follows any verified contribution, listed or not.
   - **Any kind of contributor:** they are offered on equal terms to sentients of every substrate and to firms, cooperatives, and informal groups, for paid work, care, repair, teaching, and mutual aid alike.
 - **How a program treats a contributor:**
-  - **The work, not the sentient:** a program looks only at the work it is for. A portfolio, references, or a trial is accepted as proof of skill. No program may ask for a Standing Record, or add up a sentient's contributions into a score, under [Chapter Thirteen §3.1.2 What No One May Do](core_13.000_final_effect_restoration_enforcement.md#312-what-no-one-may-do).
-  - **Credit is not a score:** a private credit balance under section 4.6 may be used for nothing but that section.
+  - **The work, not the sentient:** a program looks only at the work it is for. A portfolio, references, or a trial is accepted as proof of skill. No program may ask for a Standing Record, or build a score of its own from a sentient's contributions, under [Chapter Thirteen §3.1.2 What No One May Do](core_13.000_final_effect_restoration_enforcement.md#312-what-no-one-may-do).
+  - **One balance, two uses:** the credit balance under section 4.6 is the only running total of a sentient's contributions that anyone may keep. It may be used only as section 4.6.5 allows.
   - **Free choice:** taking up, declining, or stopping work is voluntary, and declining is never held against anyone.
 
 <a id="42-the-benefits"></a>
@@ -250,7 +250,7 @@ Each program that pays contribution benefits stays open to view:
 
 *In plain terms: good work earns credit. A sentient can spend it to move ahead in a line for something beyond what everyone is owed. Each use costs what it takes from others, so no one stays at the front for good.*
 
-**Contribution credit** is a private balance, measured in LEQU, that a sentient earns by verified contribution and spends for priority where there is a wait. It works on the terms below.
+**Contribution credit** is a private balance, measured in LEQU, that a sentient earns by verified contribution and spends for priority where there is a wait. It is kept as one number, simple enough to work out on paper. It works on the terms below.
 
 <a id="461-how-credit-is-earned"></a>
 ##### 4.6.1 How Credit Is Earned
@@ -295,17 +295,31 @@ Credit buys an earlier turn, on terms that keep every line fair:
   - **A set cost, not a bid:** a sentient whose credit covers the cost may use priority. Among those who do, the longest wait goes first, and no one gains by offering more.
   - **Charged once:** credit is taken when the place is received, and returned if it is not delivered. For a home, one charge covers the expected stay. Running out of credit never ends a home or raises its rent.
 
-<a id="464-limits-on-credit"></a>
-##### 4.6.4 Limits on Credit
+<a id="464-how-the-balance-is-kept"></a>
+##### 4.6.4 How the Balance Is Kept
+
+*In plain terms: each account is one number. Add what is earned, take off what is spent, and shrink the total a little once each year.*
+
+The whole balance is kept and fades together, so no one has to track the age of each contribution:
+
+- **One number:** credit earned is added to the balance when the contribution is verified, and credit spent is taken off. No record of how old each part is needs to be kept.
+- **One yearly step:** on one published day each year, every balance is multiplied by 0.933. Unused credit then loses half its value about every ten years, the half-life of section 3.1, and there is no separate cutoff for old contributions.
+- **Works on paper:** a [record custodian](z_subcore_definitions/governance_architecture.md#defa-s36-record-custodian) keeps an up-to-date offline copy of each balance. If the Standing Network fails, the custodian keeps the account by hand with the same three steps, and enters the changes when the network returns.
+
+<a id="465-limits-on-credit"></a>
+##### 4.6.5 Limits on Credit
 
 Credit stays personal, private, and apart from standing:
 
 - **What it is:**
   - **Personal:** it belongs to the sentient who earned it. It cannot be sold, given away, inherited, bought, or turned into money.
-  - **Fades with time:** unused credit loses value under the default formula in [Subcore 11-A §3.1 Half-Life Formula and Weight Rules](subcore_11.010_recency_competency_clearance.md#31-half-life-formula-and-weight-rules), by half every ten years, and ends 50 years after the contribution. The oldest credit is spent first.
   - **Kept on the Standing Network:** no office owns the balance. It is an account of its own on the shared network that keeps Standing Records ([Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network)).
+- **What it may be used for:**
+  - **Two uses only:** the balance may be spent under section 4.6.3, and it may set the order of priority among those who ask to join a pool under [Subcore 19-D §10.1.3 Filling the Pools](subcore_19.040_sortition_integrity.md#1013-filling-the-pools). Joining a pool spends no credit.
+  - **Every other use is banned:** no one may ask for, disclose, rank by, or rely on a balance for any other purpose, such as a job, a loan, insurance, or a judgment of someone's worth. The sentient's consent does not change this.
+  - **Misuse is a violation:** any other use is violation conduct, on the same terms as the prohibited aggregation in [Chapter Thirteen §3.1.2 What No One May Do](core_13.000_final_effect_restoration_enforcement.md#312-what-no-one-may-do).
 - **What it never touches:**
-  - **Private:** those who run a line learn only whether the credit covers that use. The balance is never shown, ranked, or used for anything else.
+  - **Private:** those who run a line learn only whether the credit covers that use, and those who fill a pool learn only the order. Neither learns the balance.
   - **Separate from standing:** spending credit changes no Standing Record. Credit never offsets a violation, lightens a remedy, opens a gated pathway that a lock blocks, or brings a vote or a quicker hearing.
   - **Separate hands:** those who measure contributions, set costs, and run a line are separate institutions.
 

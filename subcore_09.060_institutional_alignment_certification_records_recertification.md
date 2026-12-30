@@ -653,7 +653,7 @@ An Institutional Certification Record may feed Chapter Ten (*Standing Assessment
 
 #### 6.4 Contribution Standing Record
 
-On the terms of [Subcore 8-F §6.4 Contribution Standing Record](subcore_08.060_system_alignment_certification_records_recertification.md#64-contribution-standing-record), positive certification, validation, recertification, remediation completion, or fulfillment of or release from a certification condition may supply verified input for a **contribution Standing Record** where it demonstrates constitutional benefit, competent stewardship, safe delegation readiness, system optimization, diligence, or constitutional alignment.
+On the terms of [Subcore 8-F §6.4 Contribution Standing Record](subcore_08.060_system_alignment_certification_records_recertification.md#64-contribution-standing-record), positive certification, validation, recertification, remediation completion, or fulfillment of or release from a certification condition may supply verified input for a **contribution Standing Record**. It does so where it demonstrates constitutional benefit, competent stewardship, safe delegation readiness, system optimization, diligence, or constitutional alignment.
 
 <a id="65-violation-standing-record"></a>
 

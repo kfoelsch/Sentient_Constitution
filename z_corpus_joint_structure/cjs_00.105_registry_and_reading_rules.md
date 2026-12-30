@@ -431,7 +431,7 @@ The two extensions are different rules in different owners. Neither stands in fo
 - the notice urgency categories (NU) in [CJS-3.110 §6](cjs_03.110_oversight_operations.md#incident-and-assurance-notification-urgency-nu) (*Oversight: Integrity Assurance and Resilience Operations*); and
 - the correction urgency categories (CU) in [CJS-3.125 §15](cjs_03.125_accountability_operations.md#correction-urgency-cu-discipline) (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
 
-The correction and notice scales now borrow the tier columns: **CU-1** to **CU-4** take the columns of Tiers A, B, C, and L, and **CU-1** runs at the Emergency setting where its conditions are met ([CJS-3.125 §15](cjs_03.125_accountability_operations.md#correction-urgency-cu-discipline) (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*)). **NU-1** to **NU-3** take Tiers A, B, and C, and **NU-4** is a routine attestation interval with no tier ([CJS-3.110 §6](cjs_03.110_oversight_operations.md#incident-and-assurance-notification-urgency-nu) (*Oversight: Integrity Assurance and Resilience Operations*)).
+The correction and notice scales now borrow the tier columns. **CU-1** to **CU-4** take the columns of Tiers A, B, C, and L, and **CU-1** runs at the Emergency setting where its conditions are met ([CJS-3.125 §15](cjs_03.125_accountability_operations.md#correction-urgency-cu-discipline) (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*)). **NU-1** to **NU-3** take Tiers A, B, and C, and **NU-4** is a routine attestation interval with no tier ([CJS-3.110 §6](cjs_03.110_oversight_operations.md#incident-and-assurance-notification-urgency-nu) (*Oversight: Integrity Assurance and Resilience Operations*)).
 
 Each borrows a column's figures and none is a tier classification. The urgency categories of [CF-15.445 §4.3](../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-43-minimum-urgency-categories) (*Minimum urgency categories*) keep their own mapping to tiers.
 
@@ -445,7 +445,7 @@ Where owner text says a "reasonable" period or timeframe, it means **14 days**, 
 - **CS-19.305** (*Critical system stewardship*): the recovery property of a Class C steward;
 - **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*): the Class L intervention timeframe.
 
-The outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P, and 14 days where the system holds no class) applies to two processes (while the Review and Correction Duty runs on the tier-appropriate windows):
+The outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P, and 14 days where the system holds no class) applies to the two processes below. The Review and Correction Duty continues to run on its tier-appropriate windows:
 
 - **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and **CS-4.345** (*System lifecycle*): the sandbox step-up;
 - **CS-4.335** (*Resource allocation and funding stewardship*): the reauthorization-transition start.

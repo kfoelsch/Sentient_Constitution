@@ -20,7 +20,7 @@ Subcore 16-A is the constitutional owner of the **rules for shared technical sta
 
 *In plain terms: technical forums keep shared standards that many other forums apply. This file says how those standards must be made, how far they bind, when a forum may depart from one, when a standard from elsewhere is recognized, and when a technical forum may pay for research.*
 
-**Purpose:** Subcore 16-A states the rules for the shared standards that [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) places in the care of technical forums: how they are made, their binding force and the Forum Case Record a departure needs, recognition across adopters, and the limits on research funding.
+**Purpose:** Subcore 16-A states the rules for the shared standards that [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) places in the care of technical forums. It covers how they are made, their binding force and the Forum Case Record a departure needs, recognition across adopters, and the limits on research funding.
 
 **Role:** These rules are the same for every adopter. Which chambers an adopter creates, how cases are routed to them, and how panels are staffed stay in **CF-15.440** (*Technical specialist forums and specialist chambers*).
 
@@ -72,7 +72,7 @@ Local variation must not be used as a pretext for regression, forum shopping, hi
 
 *In plain terms: A standard already worked out elsewhere is presumptively recognized rather than relitigated from scratch, unless there is a stated reason it does not fit.*
 
-Where a technical specialist forum acting within lawful adopted scope has published a shared standard, and another adopting jurisdiction or institution faces the same materially relevant standards question, the later forum should presumptively recognize that standard for local enforcement unless one or more of the following is shown in a reasoned record:
+Suppose a technical specialist forum acting within lawful adopted scope has published a shared standard, and another adopting jurisdiction or institution faces the same materially relevant standards question. The later forum should presumptively recognize that standard for local enforcement unless one or more of the following is shown in a reasoned record:
 
 - the constitution, valid adopting law, or a stricter lawful protection in the later forum requires a different rule;
 - the factual setting, dependency profile, risk profile, or evidentiary **situation** is materially different;

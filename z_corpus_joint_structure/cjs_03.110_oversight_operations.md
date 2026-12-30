@@ -1021,7 +1021,7 @@ Incident and assurance notification urgency (NU)
     - evidence-preservation steps and delay justification where Type S or protected-investigation constraints narrow immediate public detail; and
     - escalation when notice is suppressed or deferred beyond the published window.
 
-    **Primary assessment:** Evaluation must verify published default notice windows for each **NU** band, affected-party notice routes, independent-challenge and independent-assurance notice routes, evidence-preservation steps, delay justification where Type S or protected-investigation constraints narrow immediate public detail, and escalation when notice is suppressed or deferred beyond the published window.
+    **Primary assessment:** Evaluation must verify published default notice windows for each **NU** band, affected-party notice routes, and independent-challenge and independent-assurance notice routes. It must also verify evidence-preservation steps, delay justification where Type S or protected-investigation constraints narrow immediate public detail, and escalation when notice is suppressed or deferred beyond the published window.
 <a id="incident-and-assurance-notification-urgency-nu-c"></a>
 - **What must hold**
   - **Primary failure:** Wait for the next routine attestation when an incident requires immediate or expedited notice, to hide violation or corruption discovery, or to publish urgency labels that do not change actual notice timing.

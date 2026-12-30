@@ -339,7 +339,7 @@ The institution class scales the depth of evidence, the independence of the revi
   The core of a Class L pass is the Institutional Charter against practice, the Role Map, the formation check statement, and the currency of the cited System certifications. No item may be omitted, and an item with nothing to find is stated in a line.
 - **Class P:** voluntary, as [§2.1 Who Is Certified](#21-who-is-certified) states.
 
-**A host in a joint professional practice.** Where an Institution is a host ([Subcore 6-A §6 advisory seat](subcore_06.010_constitutional_lanes.md#ci-46-seat-advisory) (*Practice License, Practice Clearance, and Joint Professional Practice*)), its certification also samples members' acts against the seats the host carries and reads the members' adoption notices against what the host does. A finding about one member's act is a finding about that member, and it reaches the host only where a seat the host carries failed.
+**A host in a joint professional practice.** Where an Institution is a host ([Subcore 6-A §6 advisory seat](subcore_06.010_constitutional_lanes.md#ci-46-seat-advisory) (*Practice License, Practice Clearance, and Joint Professional Practice*)), its certification also samples members' acts against the seats the host carries. It reads the members' adoption notices against what the host does. A finding about one member's act is a finding about that member, and it reaches the host only where a seat the host carries failed.
 
 <a id="4-whole-institution-certification-evaluation"></a>
 
@@ -393,11 +393,11 @@ The full tests for each item, and for the two further parts of [Subcore 8-B §4 
 
     Its own processes are monitored as Subcore 2-A (*Process Monitoring and Statistical Process Control*) requires, and where it is a Critical System Steward, it meets those duties in practice.
 
-**Two more parts.** Systemic scope and risk factors, and data types and handling, are evaluated on the Institution's own conduct where each one's trigger is met, under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), and an evaluation already made on a cited System Certification Record is not made again.
+**Two more parts.** Systemic scope and risk factors, and data types and handling, are evaluated on the Institution's own conduct where each one's trigger is met, under [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation). An evaluation already made on a cited System Certification Record is not made again.
 
 **Ready for its risks.** Each certification pass, from the first, evaluates whether the Institution is ready for the risks of the authority it exercises. Reviewers apply the test in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) (blocker 6, *Not ready for the risks*) against the plan its Institutional Charter states. A shortfall is a certification defect.
 
-It does not stop the Institution from forming or operating ([§2.2 No Permission and No Gate on Forming or Running](#22-no-permission-and-no-gate-on-forming-or-running)), except that an Institution of Class A, B, or C that has not yet begun waits under [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). A shortfall that the Institution does not fix by the deadline that section sets is grounds for dissolution there.
+It does not stop the Institution from forming or operating ([§2.2 No Permission and No Gate on Forming or Running](#22-no-permission-and-no-gate-on-forming-or-running)). The one exception is an Institution of Class A, B, or C that has not yet begun, which waits under [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). A shortfall that the Institution does not fix by the deadline that section sets is grounds for dissolution there.
 
 <a id="5-evaluations-where-implicated"></a>
 

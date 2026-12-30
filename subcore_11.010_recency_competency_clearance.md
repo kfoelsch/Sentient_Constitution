@@ -107,7 +107,7 @@ Illustrative weights at whole-year ages (exact day counts may differ slightly):
 | 45 | 0.044 |
 | 50+ | none (historical only) |
 
-The same default formula, with no stricter rule, sets how unused contribution credit fades under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit).
+This formula is used only where a competency clearance is being decided. Contribution credit has the same half-life, but it is kept as one balance that fades once each year, under [Chapter Eleven §4.6.4 How the Balance Is Kept](core_11.000_contribution_consequences.md#464-how-the-balance-is-kept).
 
 The system applies the weight to each contribution separately. After 50 years, a contribution remains in the historical record but supplies no current clearance weight. Continuing or maintained contribution may be evidenced by current Standing Records rather than treated as a single old event. No recency rule applies to unresolved violation: passage of time alone does not correct, remedy, supersede, or resolve it.
 
@@ -259,7 +259,7 @@ The integration record must say, in plain view, for each clearance result:
 #### 4.5 Practice Licenses and Practice Clearances
 
 
-*In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where the Public Risk Office has found a real risk to those who cannot protect themselves that nothing lighter would answer, and the institution that adopts it may require less than that finding supports, never more. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, a sub-license covers emergencies and shortages, and the requirement ends at each review, within a practice review interval of at most three years for a license and five for a clearance, unless the Public Risk Office renews its finding.*
+*In plain terms: a practice license or practice clearance is a competency clearance for a named risky act. It may be required only where the Public Risk Office has found a real risk to those who cannot protect themselves that nothing lighter would answer. The institution that adopts it may require less than that finding supports, never more. There is more than one way to earn one, and no single issuer controls it. A public issuer of last resort decides when no one else will, and a sub-license covers emergencies and shortages. The requirement ends at each review, within a practice review interval of at most three years for a license and five for a clearance, unless the Public Risk Office renews its finding.*
 
 [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) states what a practice license and a practice clearance are, what they attach to, and the floor for when one may be required. This section sets out the full rules.
 

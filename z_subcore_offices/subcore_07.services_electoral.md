@@ -135,7 +135,7 @@ The Electoral Office is an Independent Office and meets [Chapter Seven §3 What 
 These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** this competency gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
-- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [Subcore 19-D §9.7 Who Takes Part, and When a Draw Fails](../subcore_19.040_sortition_integrity.md#97-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
+- **Seats and terms:** the office takes no part in its own draw. The Public Audit Office takes its place under *No one runs its own draw* in [Subcore 19-D §11.4 Who Takes Part, and When a Draw Fails](../subcore_19.040_sortition_integrity.md#114-who-takes-part-and-when-a-draw-fails), and the draw follows the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](../subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](../core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.
 
@@ -376,7 +376,7 @@ The office's duties under the register are:
 
 *In plain terms: this office runs the lotteries that fill public seats. The rules for them are all in one place, Subcore 19-D, and this office cannot change them.*
 
-The office runs every public draw that fills a seat, under [Subcore 19-D §9 Public Draws](../subcore_19.040_sortition_integrity.md#9-public-draws). That section is the only set of rules for a public draw, and the office may not add to it or depart from it. The office takes no part in a draw for its own seats, where the Public Audit Office takes its place.
+The office runs every public draw that fills a seat, under [Subcore 19-D §9 Public Draws](../subcore_19.040_sortition_integrity.md#9-public-draws). That section and the two that follow it are the only set of rules for a public draw, and the office may not add to them or depart from them. The office takes no part in a draw for its own seats, where the Public Audit Office takes its place.
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

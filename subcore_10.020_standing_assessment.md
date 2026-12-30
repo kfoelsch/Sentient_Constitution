@@ -407,7 +407,7 @@ Contribution Standing Records support clearances and eligibility without offsett
 
 ##### 4.4.3 Narrow Exception for Disproved Contributions
 
-If a violation finding itself disproves a claimed contribution — for example, if evidence shows you didn't actually do what your contribution Standing Record claims — then the linked contribution Standing Record can be corrected or removed through the proper evidence and review process, with the required cross-reference under **section 6.2**. But the violation does not automatically erase unrelated help recorded in separate contribution Standing Records.
+If a violation finding itself disproves a claimed contribution — for example, if evidence shows you didn't actually do what your contribution Standing Record claims — the linked contribution Standing Record can be corrected or removed. Any correction or removal must follow the proper evidence and review process, with the required cross-reference under **section 6.2**. But the violation does not automatically erase unrelated help recorded in separate contribution Standing Records.
 
 <a id="45-verified-input-gate"></a>
 
@@ -1047,7 +1047,7 @@ These rules apply to the seats that [Chapter Five §6.6 Standing-Record Custody]
     - a host, cooperative, or association that holds seats in common for the scope under [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), where it has no power over the subject, a claimant, or a challenger beyond membership; or
     - a records service paid under published terms by a fund the Chartered Party does not control, and over which neither the subject, a claimant, nor a challenger has practical power through its contributions, the choice of trustees, or otherwise.
 
-  The list is not closed. A seat holder of another kind may be named if it passes every test. The first time a System Charter or Institutional Charter names a kind of seat holder that this list does not, that is an amendment under the System Charter's or Institutional Charter's amendment authority (**CI-6.205 §6.3** (*Minimum Fields (Formation Template)*) field 7), with notice and a contest path. Naming a further seat holder of a kind the System Charter or Institutional Charter already uses is a holder change. The tests decide.
+  The list is not closed. A seat holder of another kind may be named if it passes every test. The first time a System Charter or Institutional Charter names a kind of seat holder not on this list, that change requires an amendment under its amendment authority (**CI-6.205 §6.3** (*Minimum Fields (Formation Template)*) field 7), with notice and a contest path. Naming a further seat holder of a kind the System Charter or Institutional Charter already uses is a holder change. The tests decide.
 - **The tests for each seat holder:** These apply to the record custodian and its substitute holder, and to the record-opening authority and the contest seat, except the tests that speak only of custody.
   - *Independence and anti-circularity:*
     - **Outside the line:** It sits outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of the subject, each claimant, and each challenger:
@@ -1082,7 +1082,7 @@ The **Standing Network** is the [shared record network](subcore_04.020_data_gove
 The network keeps everything the standing system runs on:
 
 - **What it holds:** Standing Records, integration records, standing locks and clearances, and contribution credit.
-- **Credit stays apart:** contribution credit under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit) is an account of its own. The network adds credit from verified contributions and takes it off when it is used, by published rule. Neither changes a Standing Record.
+- **Credit stays apart:** contribution credit under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit) is an account of its own. The network adds credit from verified contributions, takes it off when it is used, and fades the whole balance once each year, by published rule. None of these changes a Standing Record.
 - **System class:** it is a Class A system.
 - **Steward:** the [Public Archives Office](z_subcore_offices/subcore_07.records_archives.md#public-archives-office). It keeps the network secure and running, and publishes how it performs. It cannot read, enter, or change what the network keeps.
 
@@ -1092,7 +1092,7 @@ The network keeps everything the standing system runs on:
 Each office does its own part and sees no more than that part needs:
 
 - **Four seats, four permissions:** each seat in [§7.1 Separation of Duties](#71-separation-of-duties) is a separate permission. The network refuses an act that would put seats together that must stay apart, or that [§7.4 No Self-Custody](#74-no-self-custody) excludes.
-- **What a gatekeeper sees:** the answer to a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) for one gated pathway, and never the Standing Record. Those who run a waiting line learn only whether credit covers that use.
+- **What a gatekeeper sees:** the answer to a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) for one gated pathway, and never the Standing Record. Those who run a waiting line learn only whether credit covers that use, and those who fill a pool under [Subcore 19-D §10.1.3 Filling the Pools](subcore_19.040_sortition_integrity.md#1013-filling-the-pools) learn only the order of priority.
 
 <a id="7113-custody-means-permission"></a>
 ##### 7.11.3 Custody Means Permission

@@ -214,7 +214,7 @@ The three subsections below apply the existing Chapter Fourteen (*Anti-Constitut
 
 *In plain terms: “click here to give up your core rights” clauses — buried in employment, platform, or service terms — are not a lawful way to silence audits, challenges, or appeals, and convenience alone is never a good enough excuse.*
 
-The following patterns are **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. They are stated here so that **purported waiver** and **pseudo-contract** devices are not mistaken for ordinary compliance disputes alone.
+The following patterns are **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. They are then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. They are stated here so that **purported waiver** and **pseudo-contract** devices are not mistaken for ordinary compliance disputes alone.
 
 Structure of this subsection:
 
@@ -308,7 +308,7 @@ Evaluators assess these patterns as follows:
 
 *In plain terms: burying forums and contest desks under junk volume, copy-paste filings, or automated noise can be a constitutional attack pattern. The key is purpose or reckless disregard: real challenges cannot get through in time. Mass meritorious claims seeking real relief are different.*
 
-**Flooding-the-zone conduct** (including **contest-pathway flooding**) is **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible designation.
+**Flooding-the-zone conduct** (including **contest-pathway flooding**) is **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible designation.
 
 The subsections below state:
 
@@ -451,7 +451,7 @@ Evaluators assess these patterns as follows:
 
 ##### 4.3.1 Covered Conduct and Burdened Pathways
 
-**Info-sphere zone flooding** (including **epistemic flooding** and **attention-pathway denial**) is **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. It means deliberate, reckless, or foreseeably indifferent use of:
+**Info-sphere zone flooding** (including **epistemic flooding** and **attention-pathway denial**) is **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. It means deliberate, reckless, or foreseeably indifferent use of:
 
 - **Volume and coordination:**
   - high volume, redundancy, distributed load, or automation;
@@ -598,7 +598,7 @@ The three subsections below apply the same sequence to conduct that pushes a dut
 
 ##### 5.1.1 Covered Acts and Value Exchanged
 
-**Bribery and improper benefit exchange** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Bribery and improper benefit exchange** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 It covers offering, promising, giving, soliciting, requesting, accepting, receiving, concealing, or routing any of the following things of value:
 
@@ -630,7 +630,7 @@ The exchange or expected exchange is in scope when materially linked to one or m
 
 ##### 5.1.3 Covered Actors
 
-Scope covers both sides of the exchange and anyone who routes it, provided the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), and the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports accountable attribution under the **Chapter Fourteen section 7** safeguards. Covered actors include:
+Scope covers both sides of the exchange and anyone who routes it, provided the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate). The Standing Record must also, on evidence meeting the verification standards of **Subcores 3-A to 3-C**, support accountable attribution under the **Chapter Fourteen section 7** safeguards. Covered actors include:
 
 - **The two sides:**
   - the **giver**, **offeror**, or **promisor**;
@@ -734,7 +734,7 @@ Evaluators assess these patterns as follows:
 
 *In plain terms: an unlawful or unconstitutional order is not just a bad downstream act. Giving, approving, passing along, or enforcing the order can itself be anti-constitutional conduct. Following it is also accountable when the actor had real capacity to refuse, document, or escalate, but dependency, threat, and practical capacity matter.*
 
-**Unlawful or unconstitutional command conduct** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. It means any of the following acts:
+**Unlawful or unconstitutional command conduct** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. It means any of the following acts:
 - **Issuing and authorizing:**
   - issuing;
   - authorizing;
@@ -960,7 +960,7 @@ Evaluators assess these patterns as follows:
 
 *In plain terms: public draws decide who sits in forums, oversight bodies, and assemblies. Whoever rigs one can pick the judges, the auditors, or the lawmakers, so tampering with a draw is treated as an attack on this Constitution, even when it is caught in time.*
 
-**Tampering with a public draw** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Tampering with a public draw** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 <a id="531-covered-conduct"></a>
 
@@ -1086,7 +1086,7 @@ The three subsections below apply the same sequence to conduct in which the acco
 
 *In plain terms: a system cannot turn constitutional betrayal into a career path, bonus, honor, contract, immunity, reputation boost, or protected status. Rewarding the misconduct, hiding it, or protecting those who did it can itself become anti-constitutional conduct.*
 
-**Reward, protection, or normalization of anti-constitutional conduct** is **anti-constitutional misconduct within this file’s scope** when it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Reward, protection, or normalization of anti-constitutional conduct** is **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 In plain words, it means giving someone a benefit, a shield, or a status because they did any of the following, or because they blocked accountability for it:
 
@@ -1145,7 +1145,7 @@ because an actor did any of the following regarding anti-constitutional conduct:
 
 ##### 6.1.2 Actors in Scope
 
-The conduct is in scope whichever of the following roles the actor holds, as long as the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), and the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
+The conduct is in scope whichever of the following roles the actor holds, provided it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate). The Standing Record must also, on evidence meeting the verification standards of **Subcores 3-A to 3-C**, support holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
 - *Grantors, beneficiaries, and financial gatekeepers:*
   - **Givers and receivers:**
     - the **reward grantor**;
@@ -1301,7 +1301,7 @@ Evaluators assess these patterns as follows:
 
 *In plain terms: prosecutors and enforcement authorities still need judgment. But they cannot use discretion as a shield for captured, selective, corrupt, or pretextual refusal to investigate or pursue anti-constitutional misconduct.*
 
-**Enforcement refusal, suppression, or non-prosecution conduct** is **anti-constitutional misconduct within this file's scope** when it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Enforcement refusal, suppression, or non-prosecution conduct** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 The subsections below state:
 
@@ -1370,7 +1370,7 @@ any of the following for materially substantiated anti-constitutional misconduct
 
 ##### 6.2.2 Actors in Scope
 
-The conduct is in scope whichever of the following roles the actor holds, as long as the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), and the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
+The conduct is in scope whichever of the following roles the actor holds, provided it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate). The Standing Record must also, on evidence meeting the verification standards of **Subcores 3-A to 3-C**, support holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
 - **Prosecution and investigation:**
   - the **prosecutor**;
   - the **civil-enforcement counsel**;
@@ -1531,7 +1531,7 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 *In plain terms: if a judge on a constitutional panel stays on the case while materially compromised — or keeps issuing rulings after a conflict is obvious — that is not ordinary paperwork sloppiness. It can corrupt the forum itself. Those cases belong in **Integrity** forums by default, and they can count as anti-constitutional misconduct when the harm is serious enough.*
 
-**Forum recusal failure and biased panel participation** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Forum recusal failure and biased panel participation** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 The subsections below state:
 
@@ -1577,7 +1577,7 @@ The pattern is especially heightened where the panelist sits on a **Constitution
 
 ##### 6.3.3 Forum Routing
 
-Allegations whose **primary stake** is any of the following on a **Constitutional Forum** panel default to **Integrity** forums under **Chapter Fifteen §4** (*Default Venue and Primary Stakes*) and the **cross-forum anti-self-judging rule** in **Chapter Fifteen §6** (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*):
+The default venue is an **Integrity** forum under **Chapter Fifteen §4** (*Default Venue and Primary Stakes*) and the **cross-forum anti-self-judging rule** in **Chapter Fifteen §6** (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*). That default applies whenever the **primary stake** of an allegation on a **Constitutional Forum** panel is either of the following:
 - **recusal failure**; or
 - **biased panel participation**.
 
@@ -1725,7 +1725,7 @@ Three limits apply to this finding:
 
 ##### 7.2.1 Modes and Covered Actions
 
-**Infrastructure denial, destruction, or dependency cutoff conduct** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Infrastructure denial, destruction, or dependency cutoff conduct** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 It means acting knowingly, recklessly, corruptly, coercively, or with foreseeable indifference to take any of the following actions:
 
@@ -1755,7 +1755,7 @@ Those actions are in scope when directed against any of the following:
 
 Accountability does not require a formal role or title, an ownership interest, a contract or license, platform status, or an otherwise visible relationship to the infrastructure.
 
-The conduct is in scope wherever it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports accountable attribution under the **Chapter Fourteen section 7** safeguards, and the Standing Record shows a material link to the anti-constitutional condition or result:
+The conduct is in scope wherever it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) and the Standing Record shows a material link to the anti-constitutional condition or result. The Standing Record must also, on evidence meeting the verification standards of **Subcores 3-A to 3-C**, support accountable attribution under the **Chapter Fourteen section 7** safeguards:
 
 - **Material roles regarding the condition or result:**
   - creating, causing, or maintaining it;
