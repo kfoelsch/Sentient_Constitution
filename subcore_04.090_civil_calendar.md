@@ -178,11 +178,7 @@ Before individual floating observance days or personal leave, each standard `364
 | **Saturday** | **20 / 52** | 0 / 52 | 32 / 52 | **38.5%** |
 | **Sunday** | **20 / 52** | 0 / 52 | 32 / 52 | **38.5%** |
 
-These totals come from each `91`-day civil quarter (`13` seven-day liturgical cycles):
-
-- **Per civil quarter:** `4` regular even-week `Fri–Sat–Sun` civil weekends plus `1` `Fri–Sat–Sun` inside the eight-day seasonal holiday break yield **5 / 13** full Fridays, Saturdays, and Sundays off together, plus **4 / 13** odd-week Friday midweek half-days;
-- **Complete trios:** all `20` full Fridays, Saturdays, and Sundays off in a standard civil year fall together as complete `Fri–Sat–Sun` blocks—`12` as four-day `Fri–Sat–Sun–Mon` weekends with Monday pad days, and `8` across the four eleven-day seasonal holiday breaks; and
-- **Leap Year totals:** in a `371`-day Leap Year (`53` seven-day liturgical cycles), the seven-day Leap Week adds one full `Fri–Sat–Sun` trio—bringing totals to **21 / 53** full Saturdays and Sundays off (`39.6%`) and **21 / 53** full Fridays off plus **16** Friday midweek half-days (`37 / 53`, or `69.8%`).
+Every one of those `20` full Fridays, Saturdays, and Sundays falls together as a complete `Fri–Sat–Sun` civil weekend. [§5.2 Permanent Alignment with Seven-Day Liturgical Cycles](#52-permanent-alignment-with-seven-day-liturgical-cycles) shows how each civil quarter produces them, and [§5.3 Solar Alignment and the Seven-Day Leap Week](#53-solar-alignment-and-the-seven-day-leap-week) shows how Leap Years add one more.
 
 <a id="43-overall-annual-civil-days-off"></a>
 #### 4.3 Overall Annual Civil Days Off
@@ -239,7 +235,11 @@ Starting every block on **Tuesday** produces the following permanent repeating p
 <a id="52-permanent-alignment-with-seven-day-liturgical-cycles"></a>
 #### 5.2 Permanent Alignment with Seven-Day Liturgical Cycles
 
-Because every pad-day block lasts `21` days (`3 × 7`) and every seasonal-break block lasts `28` days (`4 × 7`), the civil calendar never moves out of phase with the unbroken **seven-day liturgical cycle**. Every even civil week places the three-day civil weekend on Friday, Saturday, and Sunday, and every odd civil week places the midweek half-day on Friday, producing the annual totals set out in [§4.2 Friday, Saturday, and Sunday Totals](#42-friday-saturday-and-sunday-totals).
+Because every pad-day block lasts `21` days (`3 × 7`) and every seasonal-break block lasts `28` days (`4 × 7`), the civil calendar never moves out of phase with the unbroken **seven-day liturgical cycle**. Reading across the four blocks of each `91`-day civil quarter (`13` seven-day liturgical cycles):
+
+- **Three four-day weekends (Blocks 1–3):** each pad-day block ends in a `Fri–Sat–Sun` civil weekend extended by its Monday pad day (`3` complete `Fri–Sat–Sun` weekends per civil quarter, or `12` per civil year);
+- **Two seasonal-break weekends (Block 4):** the seasonal-break block ends in an eleven-day seasonal holiday break (`Fri–Sun` civil weekend plus the eight-day `Mon–Mon` seasonal holiday break), which spans `2` complete `Fri–Sat–Sun` weekends (`8` per civil year across the four quarters); and
+- **Quarterly and annual totals:** together, those blocks yield **5 / 13** complete `Fri–Sat–Sun` weekends off per civil quarter (**20 / 52** per civil year), plus **4 / 13** odd-week Friday midweek half-days per civil quarter (**16 / 52** per civil year), matching [§4.2 Friday, Saturday, and Sunday Totals](#42-friday-saturday-and-sunday-totals).
 
 <a id="53-solar-alignment-and-the-seven-day-leap-week"></a>
 #### 5.3 Solar Alignment and the Seven-Day Leap Week
@@ -247,7 +247,8 @@ Because every pad-day block lasts `21` days (`3 × 7`) and every seasonal-break 
 To keep the 364-day civil year aligned with the solar year and seasons without breaking the seven-day liturgical cycle:
 
 - **Seven-day Leap Week:** every five or six civil years (following a published solar-alignment rule comparable to ISO-8601 week-year rules), the adopter inserts **one seven-day Leap Week** (`371` days = `53` seven-day liturgical cycles);
-- **No phase shift:** because a seven-day Leap Week is an exact multiple of the seven-day liturgical cycle, the following civil year still begins on Tuesday and every date retains its permanent weekday; and
+- **No phase shift:** because a seven-day Leap Week is an exact multiple of the seven-day liturgical cycle, the following civil year still begins on Tuesday and every date retains its permanent weekday;
+- **Effect on weekly totals:** in a `371`-day Leap Year (`53` seven-day liturgical cycles), the seven-day Leap Week adds one complete `Fri–Sat–Sun` weekend off—bringing totals to **21 / 53** full Saturdays and Sundays off (`39.6%`) and **21 / 53** full Fridays off plus **16** Friday midweek half-days (`37 / 53`, or `69.8%`); and
 - **Civil rest status:** the Leap Week is civil holiday time, either extending the Winter/New Year's seasonal holiday break or standing as a dedicated civic festival week, with full section 8 holiday-work protections.
 
 <a id="6-seasonal-holiday-breaks-minor-holidays-and-worldview-accommodations"></a>
