@@ -451,7 +451,7 @@ Evaluators assess these patterns as follows:
 
 ##### 4.3.1 Covered Conduct and Burdened Pathways
 
-**Info-sphere zone flooding** (including **epistemic flooding** and **attention-pathway denial**) is **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. It means deliberate, reckless, or foreseeably indifferent use of:
+**Info-sphere zone flooding** (including **epistemic flooding** and **attention-pathway denial**) is **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. It means deliberate, reckless, or foreseeably indifferent use of:
 
 - **Volume and coordination:**
   - high volume, redundancy, distributed load, or automation;
@@ -1086,7 +1086,7 @@ The three subsections below apply the same sequence to conduct in which the acco
 
 *In plain terms: a system cannot turn constitutional betrayal into a career path, bonus, honor, contract, immunity, reputation boost, or protected status. Rewarding the misconduct, hiding it, or protecting those who did it can itself become anti-constitutional conduct.*
 
-**Reward, protection, or normalization of anti-constitutional conduct** is **anti-constitutional misconduct within this file’s scope** when it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Reward, protection, or normalization of anti-constitutional conduct** is **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 In plain words, it means giving someone a benefit, a shield, or a status because they did any of the following, or because they blocked accountability for it:
 
@@ -1145,7 +1145,7 @@ because an actor did any of the following regarding anti-constitutional conduct:
 
 ##### 6.1.2 Actors in Scope
 
-The conduct is in scope whichever of the following roles the actor holds, as long as the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), and the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
+The conduct is in scope whichever of the following roles the actor holds, provided it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate). The Standing Record must also, on evidence meeting the verification standards of **Subcores 3-A to 3-C**, support holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
 - *Grantors, beneficiaries, and financial gatekeepers:*
   - **Givers and receivers:**
     - the **reward grantor**;
@@ -1301,7 +1301,7 @@ Evaluators assess these patterns as follows:
 
 *In plain terms: prosecutors and enforcement authorities still need judgment. But they cannot use discretion as a shield for captured, selective, corrupt, or pretextual refusal to investigate or pursue anti-constitutional misconduct.*
 
-**Enforcement refusal, suppression, or non-prosecution conduct** is **anti-constitutional misconduct within this file's scope** when it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+**Enforcement refusal, suppression, or non-prosecution conduct** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) on evidence meeting the verification standards of **Subcores 3-A to 3-C**. It is then assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
 The subsections below state:
 
@@ -1370,7 +1370,7 @@ any of the following for materially substantiated anti-constitutional misconduct
 
 ##### 6.2.2 Actors in Scope
 
-The conduct is in scope whichever of the following roles the actor holds, as long as the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), and the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
+The conduct is in scope whichever of the following roles the actor holds, provided it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate). The Standing Record must also, on evidence meeting the verification standards of **Subcores 3-A to 3-C**, support holding that actor accountable under the **Chapter Fourteen section 7** safeguards:
 - **Prosecution and investigation:**
   - the **prosecutor**;
   - the **civil-enforcement counsel**;
@@ -1755,7 +1755,7 @@ Those actions are in scope when directed against any of the following:
 
 Accountability does not require a formal role or title, an ownership interest, a contract or license, platform status, or an otherwise visible relationship to the infrastructure.
 
-The conduct is in scope wherever it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports accountable attribution under the **Chapter Fourteen section 7** safeguards, and the Standing Record shows a material link to the anti-constitutional condition or result:
+The conduct is in scope wherever it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) and the Standing Record shows a material link to the anti-constitutional condition or result. The Standing Record must also, on evidence meeting the verification standards of **Subcores 3-A to 3-C**, support accountable attribution under the **Chapter Fourteen section 7** safeguards:
 
 - **Material roles regarding the condition or result:**
   - creating, causing, or maintaining it;

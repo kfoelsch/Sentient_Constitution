@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 10-C is the constitutional owner of the **tables** Question 2 works from: the catalog of benefit-route descriptors and the catalog of harm-route descriptors, each in five domains, with what each descriptor measures; and the tables that route a measurement to the definitions, principles, and Chapter Four Articles that bear on it.
+Subcore 10-C is the constitutional owner of the **tables** Question 2 works from. It holds the catalog of benefit-route descriptors and the catalog of harm-route descriptors, each in five domains, with what each descriptor measures. It also holds the tables that route a measurement to the definitions, principles, and Chapter Four Articles that bear on it.
 
 ---
 

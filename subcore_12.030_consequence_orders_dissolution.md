@@ -21,7 +21,7 @@ Subcore 12-C is the constitutional owner of **consequence orders against a Chart
 
 *In plain terms: when a Chartered Party keeps failing its constitutional duties, a forum may order it to correct course, narrow what it does, put it under supervision, or, as a last step, dissolve it. This file says when a matter opens, what the forum must find first, each step of the ladder from lightest to heaviest, and how every order is reviewed and enforced.*
 
-**Purpose:** Subcore 12-C states the procedure for consequence orders against a Chartered Party and the Systems it runs: opening a consequence matter, the findings required before any order, notice and the chance to resolve, the ladder of measures short of dissolution, dissolution, emergency containment, Systems under consequence orders, and review, fairness, and enforcement.
+**Purpose:** Subcore 12-C states the procedure for consequence orders against a Chartered Party and the Systems it runs. It covers opening a consequence matter, required pre-order findings, notice and the chance to resolve, the ladder of measures short of dissolution, dissolution, emergency containment, Systems under consequence orders, and review, fairness, and enforcement.
 
 **Role:** These rules are the same for every adopter. The local duties of an institution during a consequence matter, and the Integrity Forum lead record that holds the matter, stay in **CI-12.210** (*Institutional failure and dissolution*).
 
@@ -71,7 +71,7 @@ Nothing in them is a license or a formation gate. They are consequences of verif
 
 The lead Integrity Forum opens a consequence matter against a Chartered Party, or against a Class P Operating Party that has published no System Charter or Institutional Charter, when any of these is verified on the Forum Case Record. In this file, and in **CI-12.210** (*Institutional failure and dissolution*) and **CI-18.205** (*Institutional accountability and sanctions*), "Chartered Party" reads to include that Class P Operating Party, which is a respondent on the same terms, with these limits.
 
-It is reached only on a trigger in items 1 to 5 or item 9 that carries a verified risk finding that its activity actually crossed a line in [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (for example a misclassification or a boundary game under [§7 Contraction Order](#7-contraction-order)), or on **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) conduct under item 3. For that Operating Party, [§4 Findings Before Any Order](#4-findings-before-any-order) item 2 cannot be waived.
+It is reached only on a trigger in items 1 to 5 or item 9 carrying a verified risk finding that its activity actually crossed a line in [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (for example a misclassification or a boundary game under [§7 Contraction Order](#7-contraction-order)). It is also reached on **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) conduct under item 3. For that Operating Party, [§4 Findings Before Any Order](#4-findings-before-any-order) item 2 cannot be waived.
 
 Rung 6 and the Dissolution Reformation Lock do not reach an Operating Party that is a single sentient or a group of sentients acting together. For those, the individual locks and **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) apply.
 
