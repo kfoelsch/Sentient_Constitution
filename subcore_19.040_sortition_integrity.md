@@ -731,6 +731,7 @@ Each draw has two sides that work at the same time and apart. One side gives eac
 
 Every seat is filled by three draws, one after the other. Each uses the method of [§9.2 How Each Draw Works](#92-how-each-draw-works), and each has its own crew, picked by the draw before it:
 
+- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§9.6 Certifying the Facility](#96-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
 - **One pool:**
   - **Who is in it:** drawers and observers come from one pool of sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
   - **Size:** the pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
@@ -740,21 +741,21 @@ Every seat is filled by three draws, one after the other. Each uses the method o
   - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row; and
   - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
 - **Each draw picks the next crew:** after its own result, each crew draws the next crew in the same way, with a separate set of codes:
-  - **Order:** the location draw picks the crew for the randomizer draw, which picks the crew for the selection draw, which picks the crew for the next sitting's location draw;
-  - **The very first sitting:** a one-time draw by the same method, run by the Public Audit Office, picks the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where that office is not yet seated, a second independent auditor takes its part; and
+  - **Order:** the location draw picks the crew for the randomizer draw, which picks the crew for the selection draw, which picks the crew for the next sitting's location draw; and
   - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must set out or start.
+
+**The first sitting after adoption.** A one-time draw by the same method, run by the Public Audit Office, picks the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where that office is not yet seated, a second independent auditor takes its part.
 
 <a id="931-the-location-draw"></a>
 ##### 9.3.1 The Location Draw
 
 The **location draw** picks the drawing facility where the other two draws are held, so that no one can prepare a place in advance:
 
-- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§9.6 Certifying the Facility](#96-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
 - **Holding the draw:**
   - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
   - **Where:** this draw is held at the facility used for the sitting before;
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
-- **Announced late:** both sealed results stay with the Public Archives Office, unopened, until the next crew must set out. Only then are they opened and the facility announced.
+- **Kept secret until the crew travels:** the facility is not announced when it is drawn, so that no one has time to tamper with it or wait there to pressure the crew. The Public Archives Office keeps both results sealed. It opens them and announces the facility only when the next crew must set out.
 
 <a id="932-the-randomizer-draw"></a>
 ##### 9.3.2 The Randomizer Draw
