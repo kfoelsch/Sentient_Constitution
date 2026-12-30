@@ -437,7 +437,7 @@ Each borrows a column's figures and none is a tier classification. The urgency c
 
 **Windows with no length.** Some owner text still says "promptly" or "reasonable" and sets no length. [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) says "as soon as feasible" is not a clock.
 
-Where the duty is review of a measure already in force, it runs inside the **prompt-review window**. Where it is intake or evidence preservation, it runs inside the **intake target**. Where it is notice, notice comes with the measure or inside the **restore-challenge window**. Where it is a duty to update a classification or data-types record, the update is due inside the **intake target** of the system's class, counted from when changed conditions are recognized, and the System Certification Record is also checked on the system's **certification interval**.
+Where the duty is review of a measure already in force, it runs inside the **prompt-review window**. Where it is intake or evidence preservation, it runs inside the **intake target**. Where it is notice, notice comes with the measure or inside the **restore-challenge window**. Where it is a duty to update a classification or data-types record, the update is due inside the **intake target** of the system's class, counted from when changed conditions are recognized. The System Certification Record is also checked on the system's **certification interval**.
 
 Where owner text says a "reasonable" period or timeframe, it means **14 days**, the Tier B outer bound (the forum response time for a Tier B matter), whatever class or stewardship level the operator or system holds, in three uses:
 

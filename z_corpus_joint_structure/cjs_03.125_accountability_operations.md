@@ -464,7 +464,7 @@ Stewardship-role depth and non-symbolic governance boundary
 
 Use this rule when restrictions, least-restrictive choices, or revalidation depend on standalone system behavior or combined institutional, system, dependency, or implementation-layer behavior.
 
-One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order, because restriction claims can look necessary, proportional, or well-documented in separate pieces while the material restriction as a whole remains unjustified, non-least-restrictive, or unlawfully persistent. It states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §12** (*Accountability: Burden-of-Justification and Constraint Terms*) as a whole: burden of justification and constraint must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
+One cluster-level term is pinned at the top of this section in functional reading order rather than alphabetical order. Restriction claims can look necessary, proportional, or well-documented in separate pieces while the material restriction as a whole remains unjustified, non-least-restrictive, or unlawfully persistent. This term states the integrated obligation, evaluation, and compliance minimum for **CJS-3.125 §12** (*Accountability: Burden-of-Justification and Constraint Terms*) as a whole. Burden of justification and constraint must be assessed as one claim before any named sub-rule is treated as satisfied on its own.
 
 <a id="burden-of-justification-and-constraint-terms"></a>
 burden-of-justification and constraint terms

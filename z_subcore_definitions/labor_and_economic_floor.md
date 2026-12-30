@@ -134,7 +134,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
 
 <br>
 
-*In plain terms: when automation or generative systems take work away from sentients at population scale, those sentients must get real mitigation — pay, transition support, credit for their work, and a share in the value created — not slogans about productivity or innovation. Looking only at one company or one platform does not settle the question.*
+*In plain terms: when automation or generative systems take work away from sentients at population scale, those sentients must get real mitigation, not slogans about productivity or innovation. Mitigation means pay, transition support, credit for their work, and a share in the value created. Looking only at one company or one platform does not settle the question.*
 
 - **What it is**
   - **In scope:**
