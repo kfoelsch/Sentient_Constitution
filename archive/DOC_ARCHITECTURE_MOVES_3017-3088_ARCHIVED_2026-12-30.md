@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3087
+# Archived doc_architecture move history: moves 3017–3088
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -176,3 +176,5 @@ This move also corrects the number in the heading of the entry for move 3080. Ch
 **Three thousand and eighty-seventh move (Extend the ten-seat default to forums and division panels, custodian, asked in session, 2026-12-29; changes meaning).** The custodian asked for ten seats in forums and in the division panels of the Public Standards Office too, unless there was a reason against it. Chapter Seven §4.1 now covers both, with the same elected head and tie-break.
 
 There are two limits. A caseload that ten members cannot carry is named as a reason to publish a different number. The head's tie-break does not apply in a case, because a case panel follows its family's own rules and the head may not sit on it. Chapter Seven's sign-off is removed until the custodian renews it.
+
+**Three thousand and eighty-eighth move (Split 12 score-13 unsigned pure-prose very-long-sentence readability candidates in subcore_08 and subcore_09 files — readability top-candidates batch 13, antigravity, asked in session, 2026-12-29; readability only, zero meaning change).** Split 12 score-13 unsigned pure-prose `very-long-sentence` candidates into shorter sentences across `subcore_08.020_system_alignment_certification_evaluation.md` (3), `subcore_08.030_certification_seats_forum_roles_sequence.md`, `subcore_08.040_system_alignment_certification_forum_process_outcomes.md`, `subcore_08.050_system_certification_record_contents.md`, `subcore_09.020_institutional_alignment_certification_evaluation.md`, `subcore_09.050_new_material_authority_system_reopening.md` (2), and `subcore_09.060_institutional_alignment_certification_records_recertification.md` (3) (reducing the widened score-13 backlog from 68 to 56); refreshed AI indexes (`validate_ai_manifests.py --refresh`). Zero constitutional meaning changed and zero custodian-signed-off files touched.

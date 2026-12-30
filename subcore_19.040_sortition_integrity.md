@@ -842,7 +842,7 @@ The team certifies the facility both before and after each draw:
 
 <br>
 
-*In plain terms: every region has its own pool of sentients who hold and watch the draws, so no crew has to travel to another region. Who serves in each draw is itself picked by lot.*
+*In plain terms: every region has its own pool of sentients who hold and watch the draws, so no crew has to travel to another region. Who serves in each draw is itself picked by lot, and every group in a crew has a youth seat.*
 
 The sentients who hold a draw are its drawers, and those who watch it are its observers. This section sets how they are chosen, what bars them, and how they are paid and protected.
 
@@ -854,7 +854,8 @@ Each facility has its own pool of drawers and observers:
 
 - **Who is in it:**
   - **Residents of the region:** the drawers and observers for a facility come from its own pool of sentients who live in its region. Those who asked to serve come first, and other residents fill any places left, under [§10.2 Filling the Pools](#102-filling-the-pools);
-  - **From many institutions:** they come from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
+  - **From many institutions:** they come from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool); and
+  - **Youth places:** each pool keeps a published number of places for sentients who qualify for a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat) (by default, one tenth of the pool), filled under [§10.2.2 Youth Places](#1022-youth-places);
 - **No trans-regional travel:** drawers and observers serve only at the facility of their own region, so none of them has to travel to another region to serve;
 - **Size:** each pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
 - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, is left out.
@@ -875,21 +876,31 @@ Serving starts with a request, on these terms:
 
 - **Who may ask:** any sentient on the electorate roll who lives in the region may ask to serve in the next year's pool. One request is allowed each year, and no one has to ask;
 - **Screened first:** the office gives a place only to a sentient who swears the oath of [§10.3 Oath and Conflicts](#103-oath-and-conflicts), and who is under no [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock) or [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to taking part in a public draw. It also keeps to the published limit on sentients from any one institution;
-- **Half by contribution:** where more ask than there are places, half of the places go to those with the most contribution credit, as set out below; and
+- **Half by contribution:** where more ask than there are places left after the youth places are filled, half of the places go to those with the most contribution credit, as set out below; and
 - **Half by lot:** the other half are drawn by lot, in the pool draw, from everyone else who asked, so that no one can work out in advance who will be in the pool.
 
-<a id="1022-how-contribution-counts"></a>
+<a id="1022-youth-places"></a>
 
-##### 10.2.2 How Contribution Counts
+##### 10.2.2 Youth Places
+
+The youth places of a pool are filled first, on these terms:
+
+- **Who qualifies:** a sentient who could hold a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). A [developing sentient](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) who lives in the region may ask for one even if they are not on the electorate roll, and gets support under [Graduated Capability](z_subcore_definitions/development_family_care.md#defp33-graduated-capability);
+- **By lot alone:** contribution credit gives no priority for these places, because the young have had less time to earn it. Anyone not drawn for one stays among those who asked for the other places, if they are on the roll; and
+- **When too few ask:** the places left open are filled by lot from other residents who qualify and may be called under [§10.2.4 When Too Few Ask](#1024-when-too-few-ask). A youth seat that still cannot be filled goes to another member of the pool for that draw.
+
+<a id="1023-how-contribution-counts"></a>
+
+##### 10.2.3 How Contribution Counts
 
 Priority for half of the places follows contribution credit:
 
 - **By balance:** those who ask for priority are placed in order of their contribution credit balance under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit), highest first. Equal balances are settled by lot. Joining a pool spends no credit; and
 - **Private:** the office receives only the order, from the network of [Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network) or, if it has failed, from the record custodians who keep the balances by hand. It never learns a balance, and may use the order only to fill the pool.
 
-<a id="1023-when-too-few-ask"></a>
+<a id="1024-when-too-few-ask"></a>
 
-##### 10.2.3 When Too Few Ask
+##### 10.2.4 When Too Few Ask
 
 If too few sentients ask to serve, others are called, on these terms:
 
@@ -897,9 +908,9 @@ If too few sentients ask to serve, others are called, on these terms:
 - **Who is excused:** a [developing sentient](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) is not called, and neither is anyone who served in the year before. The office excuses anyone who objects on grounds of conscience, which includes declining the oath, or for whom serving would harm their health, their care for others, or their livelihood; and
 - **Refusing without a reason:** a sentient who is called, is not excused, and does not serve may be fined, but never more than the daily rate paid to a drawer who reports. Refusing has no other effect on their standing, vote, or rights. A refused excuse or a fine may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
 
-<a id="1024-during-the-year-and-after"></a>
+<a id="1025-during-the-year-and-after"></a>
 
-##### 10.2.4 During the Year and After
+##### 10.2.5 During the Year and After
 
 These rules cover the members of a pool once it is filled:
 
@@ -929,7 +940,8 @@ Each draw has its own crew:
 
 - **Making up a crew:**
   - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three;
-  - **Observing instead of drawing:** a sentient who cannot follow the dress code of [§9.3.3 During and after the Draw](#933-during-and-after-the-draw) for reasons of faith or conscience says so when they join the pool. If they are drawn as a drawer, they trade places with the first observer drawn who can follow it. No one chooses who trades, and their pay and standing are the same; and
+  - **A youth seat in each group:** at least one member of each of the four groups, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). These seats are drawn first, with their own set of codes, from the members who hold the pool's youth places. They have their own spares;
+  - **Observing instead of drawing:** a sentient who cannot follow the dress code of [§9.3.3 During and after the Draw](#933-during-and-after-the-draw) for reasons of faith or conscience says so when they join the pool. If drawn as a drawer, they trade places with the first observer drawn in the same kind of seat who can. No one chooses who trades, and their pay and standing are the same; and
   - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
 - **Which draws a crew serves:**
   - **Once each calendar year:** no one serves in more than one crew in a calendar year, whichever of the four draws it is for. No one serves in two crews in a row, even when a new calendar year starts between them. The entry number of anyone who has served is taken out before a later crew is drawn. Standing by without serving does not count;
@@ -1081,8 +1093,8 @@ The **pool draw** fills by lot the places in a facility's pool that [§10.2 Fill
   - **The two sides:** the coding group gives each entrant's number a code, and the picking group draws the codes for the open places; and
   - **The crew:** a monthly location draw picks it from the facility's current pool, shortly beforehand, under [§10.5 Picking the Next Crew](#105-picking-the-next-crew). No one who asked for a place in the new pool serves in it;
 - **What it decides:**
-  - **Equal balances first:** where sentients with equal contribution credit balances compete for the last places given by priority, a first round settles who gets them;
-  - **Requests first, then residents:** the next round fills the places left to lot from everyone else who asked. Only where too few asked, it fills the places still open from the region's other residents, under [§10.2.3 When Too Few Ask](#1023-when-too-few-ask);
+  - **Youth places, then equal balances:** the first round fills the youth places under [§10.2.2 Youth Places](#1022-youth-places). Where sentients with equal contribution credit balances compete for the last places given by priority, another round settles who gets them;
+  - **Requests first, then residents:** the next round fills the places left to lot from everyone else who asked. Only where too few asked, it fills the places still open from the region's other residents, under [§10.2.4 When Too Few Ask](#1024-when-too-few-ask);
   - **Replacements:** it also draws more entrants, in order, to replace anyone who is excused or cannot serve; and
   - **The institution limit:** an entrant who would take an institution past its published limit is passed over, and the office publishes the entry number and the reason; and
 - **Long lists:** where a list is too long for one token per entrant, the two sides draw numbers digit by digit instead. The coding group draws one secret number and adds it to every entry number to make the codes, starting again from the first number once it passes the last. The picking group draws numbers in the same range and skips any repeat.
@@ -1199,7 +1211,7 @@ This section sets what is published after a draw, when a draw is void, and what 
 The Electoral Office publishes enough for anyone to confirm the result:
 
 - **Before the draw:** the method, the set of codes, the size of the groups, the list of entry numbers, and the date of the draw;
-- **After the draw:** the facility certificates, the recordings, the code given to each entry number, the codes drawn, the facility used, the pool size, and the names of those drawn. For a pool draw, only the entry numbers of those drawn are published, because the names stay sealed under [§10.2.4 During the Year and After](#1024-during-the-year-and-after); and
+- **After the draw:** the facility certificates, the recordings, the code given to each entry number, the codes drawn, the facility used, the pool size, and the names of those drawn. For a pool draw, only the entry numbers of those drawn are published, because the names stay sealed under [§10.2.5 During the Year and After](#1025-during-the-year-and-after); and
 - **For each candidate:** a candidate can confirm that their own entry number was given a code. The names of candidates who were not drawn are not published.
 
 Each Independent Office or Forum keeps its own competency gate and conflict screen. The Electoral Office does not change the pool that the office or forum certifies. A draw may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
