@@ -1056,15 +1056,41 @@ These rules limit which draws a crew, and each of its members, may serve:
 
 #### 10.6 Picking the Next Crew
 
-After its own result, the crew of each draw held at a sitting draws a later crew in the same way, with a separate set of codes for each crew:
+*In plain terms: crews are picked by lot, one draw ahead. Whoever holds one draw also draws the names of those who will hold a later one.*
 
-- **Ready at each facility:** for every facility that could be chosen, the location draw picks a **standby group** of a published size from that facility's own pool. The first codes drawn form the crew for the randomizer draw. Only the group at the chosen facility serves;
-- **Then from the same place:** the randomizer draw picks the crew for the selection draw from the rest of that group. The selection draw picks the crew for the next sitting's location draw from the pool of the same facility;
-- **For the pool draws:**
-  - **Picked at the location draw:** each month's location draw also picks a crew for that month's pool draw at each facility, from the facility's current pool;
-  - **Requests close first:** requests for that month's open places close before the location draw, and anyone who asked for one is left out; and
-  - **Held even with no vacancy:** if no seat is vacant that month, the location draw is still held. It then picks no facility for a sitting, but it also picks the crew for the next location draw; and
-- **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must report to its facility or start.
+Each draw held at a sitting does two jobs. It first settles its own result, such as the facility or the seat. The same crew then draws a crew for a later draw, by the same method, with a separate set of codes for each crew.
+
+The results that name a crew stay sealed with the Public Archives Office until that crew must report to its facility or start.
+
+<a id="1061-standby-groups"></a>
+
+##### 10.6.1 Standby Groups
+
+No one yet knows which facility the location draw has chosen, because that result stays sealed. The location draw therefore also picks a **standby group** for every facility that could be chosen:
+
+- **From its own region:** each group is drawn from the pool of its own facility;
+- **Size:** each group has a published size, large enough to supply every crew that the rest of the sitting needs, with spares;
+- **All report, one serves:** every group reports to its own facility. When the chosen facility is announced under [§12.1 The Location Draw](#121-the-location-draw), its group stays and the others are released; and
+- **Who holds the randomizer draw:** the first codes drawn for each group name the members who will hold the randomizer draw if their facility is the one chosen.
+
+<a id="1062-the-next-two-crews"></a>
+
+##### 10.6.2 The Next Two Crews
+
+The other two draws of the sitting each pick one crew:
+
+- **For the selection draw:** the randomizer draw picks its crew from the rest of the standby group at the chosen facility; and
+- **For the next location draw:** the selection draw picks its crew, for the next sitting, from the pool of the same facility.
+
+<a id="1063-crews-for-the-pool-draws"></a>
+
+##### 10.6.3 Crews for the Pool Draws
+
+The location draw also supplies the crews for the monthly pool draws of [§10.3 The Pool Draw](#103-the-pool-draw):
+
+- **One for each facility:** each month's location draw picks a crew for that month's pool draw at each facility, from the facility's current pool;
+- **Requests close first:** requests for that month's open places close before the location draw, and anyone who asked for one is left out; and
+- **Held even with no vacancy:** if no seat is vacant that month, the location draw is still held. It then picks no facility for a sitting, but it also picks the crew for the next location draw.
 
 <a id="107-pay-and-protection"></a>
 
