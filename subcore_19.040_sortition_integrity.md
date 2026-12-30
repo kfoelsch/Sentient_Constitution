@@ -766,21 +766,39 @@ Every seat is filled by three draws, one after the other. Each uses the method o
 <a id="101-facilities-pools-and-crews"></a>
 #### 10.1 Facilities, Pools, and Crews
 
-These rules set where the draws are held and who takes part in them:
+The four subsections below set where the draws are held and who takes part in them.
 
-- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§11.3 Certifying the Facility](#113-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
-- **One pool for each facility:**
-  - **Who is in it:** the drawers and observers for a facility come from its own pool of sentients who live in its region and agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
-  - **Size:** each pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
-  - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
-- **One crew for each draw:**
-  - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three;
-  - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row. Standing by without serving does not count; and
-  - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
-- **Each draw picks the next crew:** after its own result, each crew draws the next crew in the same way, with a separate set of codes for each crew:
-  - **Ready at each facility:** for every facility that could be chosen, the location draw picks a **standby group** of a published size from that facility's own pool. The first codes drawn form the crew for the randomizer draw. Only the group at the chosen facility serves;
-  - **Then from the same place:** the randomizer draw picks the crew for the selection draw from the rest of that group. The selection draw picks the crew for the next sitting's location draw from the pool of the same facility; and
-  - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must report to its facility or start.
+<a id="1011-facilities"></a>
+##### 10.1.1 Facilities
+
+Each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§11.3 Certifying the Facility](#113-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums).
+
+<a id="1012-pools"></a>
+##### 10.1.2 Pools
+
+Each facility has its own pool of drawers and observers:
+
+- **Who is in it:** the drawers and observers for a facility come from its own pool of sentients who live in its region and agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
+- **Size:** each pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
+- **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, is left out.
+
+<a id="1013-crews"></a>
+##### 10.1.3 Crews
+
+Each draw has its own crew:
+
+- **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three;
+- **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row. Standing by without serving does not count; and
+- **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again.
+
+<a id="1014-picking-the-next-crew"></a>
+##### 10.1.4 Picking the Next Crew
+
+After its own result, each crew draws the next crew in the same way, with a separate set of codes for each crew:
+
+- **Ready at each facility:** for every facility that could be chosen, the location draw picks a **standby group** of a published size from that facility's own pool. The first codes drawn form the crew for the randomizer draw. Only the group at the chosen facility serves;
+- **Then from the same place:** the randomizer draw picks the crew for the selection draw from the rest of that group. The selection draw picks the crew for the next sitting's location draw from the pool of the same facility; and
+- **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must report to its facility or start.
 
 <a id="102-the-location-draw"></a>
 #### 10.2 The Location Draw
@@ -882,8 +900,8 @@ These rules hold in all three draws:
 - **Secrecy until both results are sealed:**
   - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
   - **Fixed times:** both sides start at the same published time and hand over their sealed results at the same published time. Neither is told when the other has finished;
-  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for a facility or a new crew, at the time set in [§10.1 Facilities, Pools, and Crews](#101-facilities-pools-and-crews)); and
-  - **Watched, with a delay:** the crew's observers under [§10.1 Facilities, Pools, and Crews](#101-facilities-pools-and-crews) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
+  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for a facility or a new crew, at the time set in [§10.1.4 Picking the Next Crew](#1014-picking-the-next-crew)); and
+  - **Watched, with a delay:** the crew's observers under [§10.1.3 Crews](#1013-crews) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
 
 <a id="112-the-drawing-rooms"></a>
 #### 11.2 The Drawing Rooms
