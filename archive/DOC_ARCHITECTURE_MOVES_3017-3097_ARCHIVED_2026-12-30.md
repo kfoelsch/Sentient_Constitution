@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3096
+# Archived doc_architecture move history: moves 3017–3097
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -198,3 +198,5 @@ The subsections that followed it hold for all three draws, so they became §11 D
 **Three thousand and ninety-sixth move (Set how the pools of drawers and observers are filled, custodian, asked in session, 2026-12-30; changes meaning).** The custodian asked for a way to form the pools that the draw crews come from: an honor that sentients may ask for once a year, with priority for the greatest contributions, and a call like jury duty when too few ask. Subcore 19-D has a new §10.1.3 Filling the Pools. Crews and Picking the Next Crew are now §10.1.4 and §10.1.5.
 
 Two choices fit the request to signed text. Chapter Eleven §4.1 and Chapter Thirteen §3.1.2 bar adding contributions into a score, and §4.6.4 bars using contribution credit for this, so priority follows the slot of one verified contribution. Half of the places are filled by lot, so that the pool cannot be predicted. The call by lot comes last, excuses conscience and hardship, and limits any fine to one daily rate.
+
+**Three thousand and ninety-seventh move (Split the final 7 score-13 unsigned pure-prose very-long-sentence readability candidates in z_corpus_systems — readability top-candidates batch 18, antigravity, asked in session, 2026-12-30; readability only, zero meaning change).** Split the final 7 score-13 unsigned pure-prose `very-long-sentence` candidates into shorter sentences across `z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md`, `z_corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md`, `z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md` (4), and `z_corpus_systems/cs_19.305_critical_system_stewardship.md` (reducing the widened top-1000 score-13+ unsigned pure-prose `very-long-sentence` backlog to 0 across the entire binding corpus outside `subcore_19.040_sortition_integrity.md`); refreshed AI indexes (`validate_ai_manifests.py --refresh`). Zero constitutional meaning changed and zero custodian-signed-off files touched.

@@ -169,7 +169,7 @@ Domain and sector classification mapping
 *In plain terms: Authorities must map major domains they govern or materially rely on against applicable system classes and stewardship levels, including reclassification triggers.*
 
 - **What it is**
-  - **In scope:** Where an implementation authority regulates, supervises, charters, funds, or materially relies on major domains or sectors, it must map those domains against applicable [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) classes and **CS-19.305 — Critical system stewardship** stewardship levels using the canonical domain taxonomy where one applies:
+  - **In scope:** This applies where an implementation authority regulates, supervises, charters, funds, or materially relies on major domains or sectors. It must map those domains against applicable [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) classes and **CS-19.305 — Critical system stewardship** stewardship levels using the canonical domain taxonomy where one applies:
     - The map must identify domains present in governed scope, split classifications or stewardship levels, survival-relevant, operationally critical, or coordination-critical domains, and reclassification triggers when dependency criticality, cascade risk, or historical treatment changes.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in domain and sector classification mapping.
 <a id="domain-and-sector-classification-mapping-a"></a>

@@ -163,7 +163,7 @@ The forces are sent into action on these terms:
 
 - **Assembly vote:** any use of force beyond the adopter's territory, and any deployment into armed conflict, needs a recorded vote of the assembly before it begins;
 - **Attack under way:** To meet an armed attack already under way, the Defense Commissioner may act first and tells the assembly and the executive at once. The assembly must confirm within the deployment confirmation window of 72 hours, or the forces withdraw as soon as they safely can;
-- **Fixed term:** each authorization states its aim, its area, and its end date, and lapses on that date unless the assembly renews it with a fresh review under **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-C (*Conscription, Emergency-Force Normalization, and Force Accountability*); and
+- **Fixed term:** Each authorization states its aim, its area, and its end date. It lapses on that date unless the assembly renews it with a fresh review under **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-C (*Conscription, Emergency-Force Normalization, and Force Accountability*); and
 - **Emergencies and treaties:**
   - **Emergencies:** an emergency the executive declares under Chapter Seventeen §8 (*Emergencies*) may ask for the forces, but only the Defense Commissioner may send them, within the limits of the declaration and of §3 (*Mission and Limits*); and
   - **Treaties:** a treaty commitment never substitutes for the assembly's vote on a particular deployment.

@@ -542,7 +542,7 @@ Both the permanent and restorable forms stay open to independent review and neve
 The lock applies strictly through look-through evidence, protects archived System states, and does not constitute a violation finding against former members:
 
 - **Gate effect:**
-  - While the lock stands, the Operating Party lock gate in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the dissolved Chartered Party and the entities named above, and to any sentient who would take or exercise governing, controlling, or owning authority in one of them. It does not apply to a different Operating Party.
+  - While the lock stands, the Operating Party lock gate in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the dissolved Chartered Party and the entities named above. It also applies to any sentient who would take or exercise governing, controlling, or owning authority in one of them, but not to a different Operating Party.
   - The party that says an entity is caught bears the burden of showing it, by look-through on verified facts, and an entity may keep operating while the forum decides unless the forum finds a specific risk.
 - **Systems:**
   - For a System, the lock bars re-launching or operating the retired System, or a successor that carries on the same operation under the same steward control. It does not reach state-bearing components held in archive or sealed custody under **CS-4.350 §8** (*Preservation during Adoption Transition*), and it restricts no sentient.

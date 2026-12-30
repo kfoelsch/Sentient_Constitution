@@ -180,7 +180,7 @@ A **System Certification Record** is bounded, reviewable, scope-bound, time-boun
     - **A new pass is a new decision** ([§4 Recertification and Reopening](#4-recertification-and-reopening)): a [later certification pass](z_subcore_definitions/system_certification.md#defc-i8-certification-pass) is a new decision context and opens a new System Certification Record.
   - **material-impact profile:** how much the system can affect sentients.
   - **System Version:** which version of the system is being certified.
-    - **Dependencies go with the System Version:** the System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance that sentients place on it (its dependency types, recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)).
+    - **Dependencies go with the System Version:** The System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance sentients place on it. Those dependency types are recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings).
 
       A material change in either can reopen review ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
     - **Two kinds of versions:** the System Version is the one listed above, while the System Certification Record has its own **Record Versions**:
@@ -214,7 +214,7 @@ The System Certification Record must also meet [Record Integrity](z_subcore_defi
   - **Who keeps it** ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)): the [Record Seat](z_subcore_definitions/governance_architecture.md#defa-s37-record-seat) opens, enters, amends, preserves, and publishes it.
     - **Others may ask, not change:** the operator, steward, or proponent may submit evidence and ask for a change, but may not enter or change the System Certification Record.
     - **Requests are logged:** each request is logged, whether or not it is acted on.
-  - **Open and completed:** the System Certification Record is open from step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) until the Record Seat enters and publishes the outcome and operating plan (while it is open, each amendment is a new Record Version that shows what changed):
+  - **Open and completed:** The System Certification Record is open from step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) until the Record Seat enters and publishes the outcome and operating plan. While it is open, each amendment is a new Record Version that shows what changed:
     - [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) and [Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan).
 - **Changes and challenge:**
   - **Changes to a completed System Certification Record:** once the System Certification Record is completed, its existing entries are not changed in place. What follows depends on what happened:

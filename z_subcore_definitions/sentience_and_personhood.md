@@ -1127,7 +1127,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
     - marketed or claimed capability labels that are not Substrate Class traits; or
     - ordinary role or safety qualifications that do not use Substrate Class as an exclusion basis.
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether a label or rule is tracking real Substrate Class traits — and whether those traits are being used to decide recognition or Rights-Floor protection.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether a label or rule tracks real Substrate Class traits, and whether those traits are used to decide recognition or Rights-Floor protection.
 
     **Primary assessment:** Identify whether the operative distinction turns on origin, substrate, architecture, embodiment, or a comparable category. Where recognition or Rights-Floor application turns on Substrate Class, apply [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). Where Protected Characteristics analysis is also implicated, read with [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics).
 - **What must hold**

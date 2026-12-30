@@ -1556,7 +1556,7 @@ It acts and takes custody in these four situations:
 
 - **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, it enters and holds each version that a record-opening authority authorizes for a Standing Record it holds. Each Standing Record stays whole with one custodian.
   - **Custody during the gap:**
-    - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) passes to its custody, because those offices are already excluded from every operator Standing Record. That office enters no further version.
+    - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any operator Standing Record held by an office inside the Chartered Party's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) passes to its custody. Those offices are already excluded from every operator Standing Record, and that office enters no further version.
     - A custodian outside the line keeps custody and, during the gap, enters each version that the Backup Record Authority or a forum authorizes.
     - If a forum finds that the custodian is inside the line, custody passes to the Backup Record Custodian, as for an office inside the line.
   - **Logging and ending the gap:**

@@ -310,7 +310,7 @@ Act Records and secrecy are kept on these terms:
 - *Act Records and expiring secrecy:*
   - **Act Records:** each covered body keeps an Act Record of each use of an exceptional power as **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-D (*Act Records for Exceptional Powers*) requires;
   - **A release date for every secret:** each withheld detail carries a release date when it is marked, no later than a published maximum for its kind; and
-  - **Release or justify again:** on that date the detail is released, unless the covered body shows the oversight panel that release would still put a sentient or a live operation at risk, in which case a new date is set and the extension is counted and published;
+  - **Release or justify again:** On that date the detail is released unless the covered body shows the oversight panel that release would still put a sentient or a live operation at risk. If it shows that risk, a new date is set and the extension is counted and published;
 - *Public rules and non-concealment:*
   - **No secret law:** the rules, limits, and authorities under which a covered body acts are always public, even when an operation is not; and
   - **Who may not mark:** a covered body may not withhold a detail to hide its own unlawful act, its error, or its embarrassment.

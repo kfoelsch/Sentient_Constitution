@@ -320,7 +320,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guide (non-operative): illustrations, run sheet, and Institutions</span></strong></summary>
 
-> Illustrative **Class A**, **Class B**, and **Class C** profiles — and how system class scales certification depth across this subcore — are in [CS-8.320 §2 Illustrative System Class Profiles](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles). Worked walkthroughs of the same three systems for each evaluation area in [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation) through [§6.6 Trustworthiness and System-Reliance Integrity Evaluation](#66-trustworthiness-and-system-reliance-integrity-evaluation) follow there, in [CS-8.320 System alignment certification illustrations](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations), which links each profile and walkthrough back to the Subcore 8-B section it illustrates.
+> Illustrative **Class A**, **Class B**, and **Class C** profiles — and how system class scales certification depth across this subcore — are in [CS-8.320 §2 Illustrative System Class Profiles](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles). Worked walkthroughs of those three systems for [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation) through [§6.6 Trustworthiness and System-Reliance Integrity Evaluation](#66-trustworthiness-and-system-reliance-integrity-evaluation) follow in [CS-8.320 System alignment certification illustrations](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations). Each profile and walkthrough links back to the Subcore 8-B section it illustrates.
 >
 > A step-by-step run sheet for the six phases, with a link from each step to the section that holds the rule, is in [CS-8.315 §2 Run Sheet](z_corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-2-run-sheet) (*System alignment certification run sheet*). Where the run sheet and a section differ, the section controls.
 >
@@ -828,7 +828,7 @@ Each justified hold-back must be accompanied by the strongest public substitute 
 Certification must hold data handling to the following privacy discipline:
 
 - **Personal data types:**
-  - *Types H, I, K, N, S, and Y.* For **Type H**, **Type I**, **Type K** where it concerns a sentient, **Type N**, **Type S**, and **Type Y** data, certification must verify that handling satisfies the [Subcore 4-A — privacy homes](subcore_04.010_data_types.md#74-privacy-link) each type names in **Subcore 4-A** (*Data Types*).
+  - *Types H, I, K, N, S, and Y.* This covers **Type H**, **Type I**, **Type K** where it concerns a sentient, **Type N**, **Type S**, and **Type Y** data. Certification must verify that handling satisfies the [Subcore 4-A — privacy homes](subcore_04.010_data_types.md#74-privacy-link) each type names in **Subcore 4-A** (*Data Types*).
     - That verification includes [Necessity](z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity), [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), minimization, and consent or other adequate authority.
   - *Joint invocation.* Where more than one privacy locus is implicated, [§5.1 Privacy (Informational) Joint Invocation](#51-privacy-informational-joint-invocation) also applies.
   - *Labels are not enough.* A correct type label does not by itself show privacy compliance.
@@ -1352,7 +1352,7 @@ Reviewers judge by what the system actually does, not by its labels, stated inte
 
 How deep the review goes depends on the system's class. Whenever the materiality trigger is met:
 
-- If the system tests or licenses the operators of infrastructure that sentients need to survive, and its decisions could keep that infrastructure from running safely, the System Certification Record must show the strongest proof that the system builds real skills, offers retraining, and can be challenged:
+- This applies if the system tests or licenses operators of infrastructure that sentients need to survive, and its decisions could keep that infrastructure from running safely. The System Certification Record must then show the strongest proof that the system builds real skills, offers retraining, and can be challenged:
   - A general training policy is not enough.
   - Retraining is part of the access and opportunity that [Chapter Two §3.1.1 Access and Opportunity](core_02.000_values_principles.md#311-access-and-opportunity) protects, and the challenge route is what [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) keeps open.
 - If the system's privileges, placement, or continuing-education rules decide who can work in roles where mistakes could cause significant harm to others (clinical roles, for example), the System Certification Record must show how its assessments can be inspected and how sentients can retrain. The more critical the work, the more detail is needed.
@@ -1368,7 +1368,7 @@ How deep the review goes depends on the system's class. Whenever the materiality
 The defects in [§6](#6-rights-floor-and-domain-evaluations) (*Rights-Floor and Domain Evaluations*) apply to this evaluation. That includes cases where the information at issue is the logic behind significant rankings, assessments, recommendations, or placements that **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*) requires to be open to review. In addition, each of the following counts as a certification defect:
 
 - accepting credentials, overall completion rates, or the operator's word as proof that sentients are learning, without checking whether they are actually building skills; and
-- using efficiency, personalization, or scale as an excuse to deny retraining or the ability to challenge decisions, when the system has not met the skill-building requirements of **Article IV** (*Right to Sentient-Centered Education*) and the transparency requirements of **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*).
+- using efficiency, personalization, or scale as an excuse to deny retraining or the ability to challenge decisions. That fails when the system has not met the skill-building requirements of **Article IV** (*Right to Sentient-Centered Education*) and the transparency requirements of **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*).
 
 Documented problems that count under [Chapter Two §6 Trust and Trustworthiness](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) include opaque assessments, credential gatekeeping, forced obsolescence, and manipulative learning design.
 
@@ -1496,7 +1496,7 @@ It does not require equal splits, fixed percentages, or any one funding model.
 
 Certification must answer two questions:
 
-- **What does the system take?** Do the documented maps of dependent systems and the auditable resource-flow records required by **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) show which resources, goods, services, labor, information, or money the system takes from shared infrastructure or foundations it depends on?
+- **What does the system take?** Look at the documented maps of dependent systems and the auditable resource-flow records required by **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*). Do they show which resources, goods, services, labor, information, or money the system takes from shared infrastructure or foundations it depends on?
 - **What does the system put back?** Do its return flows — of resources, goods, services, labor, information, or money — actually add up to adequate support under [Proportionate Cross-System Support](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support)?
 
 Certification must judge both for fairness and proportion, under [Substantive Fairness](z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) and [Proportionality](z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), taking into account:
@@ -1943,7 +1943,7 @@ How deep the review goes depends on the system's class. Wherever the materiality
     - sentients won't be falsely reassured;
     - survival-critical alerts and advisories reach sentients who do not acknowledge them, with follow-up when they go unanswered, as [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help) requires; and
     - the system recovers from failures honestly, as [Chapter Two §10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) requires.
-- If a system's claims about uptime, matching, or emergency overrides ("break-glass" access) control whether sentients can get clinical care or emergency services (a risk that [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) covers), the System Certification Record must show the following, in detail that matches how critical the system is:
+- This applies if a system's claims about uptime, matching, or emergency overrides ("break-glass" access) control whether sentients can get clinical care or emergency services (a risk [Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) covers). The System Certification Record must then show the following, in detail matching how critical the system is:
   - how sentients can challenge those claims; and
   - whether sentients could be misled into relying on them.
 - When coordination becomes essential to survival, certification must escalate its review and reconsider the system's class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation).
