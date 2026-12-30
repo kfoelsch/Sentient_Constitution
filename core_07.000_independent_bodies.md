@@ -169,7 +169,7 @@ Every Independent Office or Forum meets the standard requirements in full. This 
 
 An Independent Office's or Forum's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the office or forum can pick who sits on it.
 
-[Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds the one set of rules for this. Neither this chapter nor any subcore of it adds to them or changes them, except to name the fields its competency gate covers:
+[Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds the one set of rules for this. Neither this chapter nor any subcore of it adds to them or changes them, except in the two subsections below and where a subcore names the fields its competency gate covers:
 
 - **Who may be drawn:** open entry, the competency gate, the oath, and the conflict screen, under [Subcore 19-D §8.1 Entering the Pool](subcore_19.040_sortition_integrity.md#81-entering-the-pool);
 - **How they are drawn:** the three-round blind draw that fills every public seat filled by lot, under [Subcore 19-D §9 Public Draws](subcore_19.040_sortition_integrity.md#9-public-draws);
@@ -177,7 +177,41 @@ An Independent Office's or Forum's decision-makers are chosen by lot from the se
 - **How they serve:**
   - **Seated by the draw:** the result of the draw seats them, and no one's approval is needed, under [Subcore 19-D §8.4 Once Drawn](subcore_19.040_sortition_integrity.md#84-once-drawn);
   - **One term:** each serves one office or forum term of ten years, staggered and never renewed, under [Subcore 19-D §8.5 Terms and Limits](subcore_19.040_sortition_integrity.md#85-terms-and-limits); and
-  - **What comes next:** they may move straight to the Public Backup Office, under [Subcore 19-D §8.6 Moving to the Backup Office](subcore_19.040_sortition_integrity.md#86-moving-to-the-backup-office).
+  - **What comes next:** they may move straight to the Public Backup Office, under [§4.2 Moving to the Backup Office](#42-moving-to-the-backup-office).
+
+<a id="41-seats-and-leadership"></a>
+#### 4.1 Seats and Leadership
+
+*In plain terms: ten sentients decide for each office. They elect one of themselves to lead it, and the leader's side wins a tie.*
+
+These rules set the size and leadership of each Independent Office:
+
+- **Seats:**
+  - **Ten by default:** each Independent Office has ten decision seats. Two of them, a fifth of the seats, change at a time, under [Subcore 19-D §8.5 Terms and Limits](subcore_19.040_sortition_integrity.md#85-terms-and-limits); and
+  - **A different number:** an adopter may publish a different number, with its reasons, before the draw that first uses it. A change never ends a sitting member's term early.
+- **Leadership:**
+  - **An elected head:** the members elect one of themselves as head for one leadership term, under the same section. If that election is tied, the tie is settled by lot;
+  - **Tied votes:** every member has one vote, the head included. Where the members are evenly split, the side the head voted for prevails;
+  - **A deputy:** the members elect a deputy in the same way, who takes the head's place when the head is absent or recused; and
+  - **Limits:** the head leads the office's daily work, but may not direct another member's vote or decide in the members' place.
+
+**Forums and division panels.** The default of ten does not apply to an Independent Forum or to the division panels of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#public-standards-office). Where a forum has a head or chair, its members choose one of themselves by a published rule, or by lot.
+
+<a id="42-moving-to-the-backup-office"></a>
+#### 4.2 Moving to the Backup Office
+
+*In plain terms: when their term ends, members may go straight to the Public Backup Office, so that what they know is passed on and their careers continue.*
+
+A member or staff member who leaves an Independent Office or Forum may move to the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office) at once, with no break:
+
+- **What it opens:**
+  - **The reserve corps:** they may join it under [Public Backup Office §5.3 Joining the Reserve](z_subcore_offices/subcore_07.planning_backup.md#53-joining-the-reserve), to train others and to be lent as staff to any public institution, the one they left included; and
+  - **Its own decision seats:** a former member may enter the Public Backup Office's pool without the between-seats break of [Subcore 19-D §8.5 Terms and Limits](subcore_19.040_sortition_integrity.md#85-terms-and-limits), by the same competency gate, oath, conflict screen, and draw as anyone else.
+- **What it does not open:**
+  - **Other decision seats:** time in the reserve corps neither shortens nor restarts the between-seats break for any other Independent Office or Forum;
+  - **A way back to power:** while lent to the office or forum they left, they train and support. They decide nothing there, and do not check or review their own past decisions;
+  - **A favor returned:** a former member who took part in a decision about the Public Backup Office itself first waits out the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), or is cleared by an independent seat in a published decision; and
+  - **A way around removal:** a sentient removed for cause, or under a standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway, may not use this route.
 
 <a id="5-protected-funding"></a>
 ### 5. Protected Funding

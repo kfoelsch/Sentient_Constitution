@@ -102,7 +102,7 @@ The share of seats filled by lot depends on the institution.
 
 - Public office decision-makers are drawn from candidates who pass the office's competency gate. Temporary staff promotions cannot bypass the draw. Each technical division of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions) has its own panel drawn by lot.
 - All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§8 Seats in Independent Offices and Forums](#8-seats-in-independent-offices-and-forums). Case panels come from those members.
-- The monthly draw of [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws) fills a vacant decision seat in an independent office or forum for the rest of its term. Members may also draw their head or chair from among themselves under [§8.4 Once Drawn](#84-once-drawn).
+- The monthly draw of [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws) fills a vacant decision seat in an independent office or forum for the rest of its term. Members choose their head or chair from among themselves under [Chapter Seven §4.1 Seats and Leadership](core_07.000_independent_bodies.md#41-seats-and-leadership).
 - At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
 
 <a id="32-from-local-elections-to-regional-and-national-assemblies"></a>
@@ -575,7 +575,7 @@ Members drawn for regional or national service have the following duties and pro
 
 *In plain terms: anyone who passes the published test, has no conflict, and swears the oath can put their own name in for a seat on an independent office or forum. A public draw picks from those names, and those drawn serve one office or forum term of ten years.*
 
-The decision seats of every [Independent Office or Forum](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) are filled, and held, under the six subsections below.
+The decision seats of every [Independent Office or Forum](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) are filled, and held, under the five subsections below. [Chapter Seven §4.2 Moving to the Backup Office](core_07.000_independent_bodies.md#42-moving-to-the-backup-office) says what members may do when they leave.
 
 <a id="81-entering-the-pool"></a>
 #### 8.1 Entering the Pool
@@ -664,7 +664,7 @@ These rules apply once members are drawn:
 
 - **Vacancy:** a seat that falls vacant is filled from the current pool by the next monthly draw under [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws), never by appointment, for the rest of its term, so that the staggering holds;
 - **Seated by the draw:** the result of the draw seats the member, and no one's approval is needed; and
-- **Leadership:** where the office or forum has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
+- **Leadership:** the members choose their head or chair from among themselves, under [Chapter Seven §4.1 Seats and Leadership](core_07.000_independent_bodies.md#41-seats-and-leadership).
 
 <a id="85-terms-and-limits"></a>
 #### 8.5 Terms and Limits
@@ -683,22 +683,6 @@ One standard covers the decision seats of every Independent Office or Forum, how
   - **Short service:** a first term or a vacancy that lasted less than half of a full term does not count as the one term in a lifetime. The between-seats break still applies before they enter any pool, the same one included.
 - **Head or chair:** a head or chair serves in that role for one **leadership term**, which is five years, and the members may choose them once more. The role ends with their own seat, whichever comes first.
 - **Staff:** these limits cover decision seats only. They set no limit on how long staff may serve.
-
-<a id="86-moving-to-the-backup-office"></a>
-#### 8.6 Moving to the Backup Office
-
-*In plain terms: when their term ends, members may go straight to the Public Backup Office, so that what they know is passed on and their careers continue.*
-
-A member or staff member who leaves an Independent Office or Forum may move to the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office) at once, with no break:
-
-- **What it opens:**
-  - **The reserve corps:** they may join it under [Public Backup Office §5.3 Joining the Reserve](z_subcore_offices/subcore_07.planning_backup.md#53-joining-the-reserve), to train others and to be lent as staff to any public institution, the one they left included; and
-  - **Its own decision seats:** a former member may enter the Public Backup Office's pool without the between-seats break, by the same competency gate, oath, conflict screen, and draw as anyone else.
-- **What it does not open:**
-  - **Other decision seats:** time in the reserve corps neither shortens nor restarts the between-seats break for any other Independent Office or Forum;
-  - **A way back to power:** while lent to the office or forum they left, they train and support. They decide nothing there, and do not check or review their own past decisions;
-  - **A favor returned:** a former member who took part in a decision about the Public Backup Office itself first waits out the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), or is cleared by an independent seat in a published decision; and
-  - **A way around removal:** a sentient removed for cause, or under a standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway, may not use this route.
 
 <a id="9-public-draws"></a>
 
