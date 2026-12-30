@@ -407,7 +407,7 @@ This file is the constitutional owner of definitions on **development, family, a
     - synthetic, hybrid, or operator-controlled creation rules under [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — ordinary pregnancy and childbirth are not Instantiation Consent offenses.
 <a id="reproductive-autonomy-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the reproductive or lineage choice is substantively free — not coerced, blocked, forced, or denied by substrate class or dependency pressure.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether the reproductive or lineage choice is substantively free, not coerced, blocked, forced, or denied by substrate class or dependency pressure.
 
     **Primary assessment:** Evaluate substantive autonomy over reproductive and lineage decisions, not formal permission. Detect:
     - *Coercion, denial, and forced outcomes:*

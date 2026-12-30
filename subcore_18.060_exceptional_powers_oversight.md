@@ -247,7 +247,7 @@ Intrusive steps are approved on these terms:
 - **Emergencies:** where delay would defeat the purpose, the covered body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows, and the measure ends unless a forum confirms it within the prompt-review window.
 
   The Internal Intelligence Office obtains advance forum approval for every covert measure, including in an emergency; and
-- **Repeated emergencies:** where a covered body's emergency uses are found unjustified, or rise out of control on its charts under §13 (*Statistical Process Control*), the oversight panel publishes the finding and the covered body may not act first until a forum restores the shortcut.
+- **Repeated emergencies:** This applies where a covered body's emergency uses are found unjustified, or rise out of control on its charts under §13 (*Statistical Process Control*). The oversight panel publishes the finding, and the covered body may not act first until a forum restores the shortcut.
 
 <a id="7-independent-review"></a>
 ### 7. Independent Review

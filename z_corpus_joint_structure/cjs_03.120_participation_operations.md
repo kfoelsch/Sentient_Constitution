@@ -888,7 +888,7 @@ Ratings, rankings, and paid promotion
 
 - **What it is**
   - **In scope:** Reviews, ratings, and endorsements the system shows must be real and must not be written, bought, or filtered to look better than the experience behind them. Paid placement and commercial relationships must be disclosed to the sentients relying on the result:
-    - Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option is available (**Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVII-D** (*Incentive-Alignment Constraint*)).
+    - Where health or safety is at stake, recommendations and rankings must not favor a product because of what the system earns when a safer or more suitable option is available. This enforces **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) and **Article XVII-D** (*Incentive-Alignment Constraint*).
     - This is part of the information floor in **Article III-F** (*Safe Products and Health Information*).
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in ratings, rankings, and paid promotion.
 <a id="ratings-rankings-and-paid-promotion-a"></a>

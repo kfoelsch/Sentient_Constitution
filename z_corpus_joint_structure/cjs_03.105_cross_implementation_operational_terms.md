@@ -201,7 +201,7 @@ Critical system steward
 *In plain terms: a critical system steward is a load-bearing stewardship role: an organization a classified critical system — or a material dependency of one — cannot run, recover, or be governed without, and that has no substitute in time.*
 
 - **What it is**
-  - **In scope:** A critical system steward is a [Stewardship role](#stewardship-role) held by an organization whose operation, governance, or continuity is a **non-substitutable or operationally required** dependency for the **operation, recovery, or governance** of a classified critical system, or of a material dependency of one:
+  - **In scope:** A critical system steward is a [Stewardship role](#stewardship-role) held by an organization whose operation, governance, or continuity is a **non-substitutable or operationally required** dependency. That dependency applies to the **operation, recovery, or governance** of a classified critical system, or of a material dependency of one:
     - The organization is an organizational dependency for functioning, maintenance, recovery, or oversight whose **failure, withdrawal, capture, or degradation** would **materially impair** those systems within required operational or recovery timeframes.
     - Systems-layer admission tests remain in [Subcore 9-A §6 Classification as Steward](../subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward).
   - **Out of scope:**

@@ -154,7 +154,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     **Primary assessment:** Evaluate whether each public institution's capacity figures and thresholds are published, set by a published method, verified, and applied as written when a surge or handover starts or ends.
 <a id="capacity-threshold-c"></a>
 - **What must hold**
-  - **Primary failure:** an institution declared over capacity, or kept from being declared so, by a threshold that is unpublished, unverified, or changed for the occasion, so that surge funding or a handover starts, lasts, or is withheld on a claim rather than by rule.
+  - **Primary failure:** An institution is declared over capacity, or kept from being declared so, by a threshold that is unpublished, unverified, or changed for the occasion. Surge funding or a handover then starts, lasts, or is withheld on a claim rather than by rule.
 
 ---
 

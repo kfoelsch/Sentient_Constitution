@@ -1075,7 +1075,7 @@ Integrity-trigger routing chain
 *In plain terms: a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions. When it does, the implementation corpus must route the matter as one traceable chain rather than separate owner-file silos.*
 
 - **What it is**
-  - **In scope:** When a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo:
+  - **In scope:** This applies when a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions. The implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo:
     - The chain carries out the floors of [Subcore 4-F §4 What a Trigger Sets Off](../subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) and [Subcore 4-F §5 When a Trigger Becomes Misconduct](../subcore_04.060_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) and does not narrow them.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in integrity-trigger routing chain.
 <a id="integrity-trigger-routing-chain-a"></a>
@@ -1183,7 +1183,7 @@ Sortition and civic-lottery integrity controls
     **Primary assessment:** Evaluation must verify the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, and compensation and accommodation design. It must also verify conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 <a id="sortition-and-civic-lottery-integrity-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** A sortition or civic-lottery pathway fails if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, intimidated, or used to launder a predetermined outcome where the sortition body exercises or materially shapes governing authority.
+  - **Primary failure:** A sortition or civic-lottery pathway fails if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, or intimidated. It also fails if used to launder a predetermined outcome where the sortition body exercises or materially shapes governing authority.
 
 <a id="three-lines-assurance-model"></a>
 Three-lines assurance model

@@ -566,7 +566,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     - technical portability issues handled under systemic lock-in rules.
 <a id="movement-and-relocation-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether movement is real in effect — not denied by paperwork, delay-to-exhaust, or credentialing that functions as exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether movement is real in effect, not denied by paperwork, delay-to-exhaust, or credentialing that functions as exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
     **Primary assessment:** Reach substantive effect — detecting denial through bureaucratic, administrative, or allocation-gating mechanisms functioning as denial-by-proxy, delay regimes designed to exhaust claimants, and credentialing regimes functioning as exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
     - *Limitations, nondiscrimination, and individualized review:*

@@ -463,7 +463,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
         - depiction of a sentient in documentary, reporting, or comparable factual framing;
         - synthetic or generated depiction held out as authentic; and
         - voice and comparable identity-bearing modalities where a sentient remains reasonably identifiable.
-      - **Data types:** Recognizably identifiable likeness and voice are **Type I** ([Subcore 4-D §5 Type I: Personal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)), and depiction or analysis that infers a sentient's internal states from likeness or voice is also **Type N** ([Subcore 4-D §7 Type N: Neurocognitive and Internal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)).
+      - **Data types:** Recognizably identifiable likeness and voice are **Type I** ([Subcore 4-D §5 Type I: Personal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)). Depiction or analysis that infers a sentient's internal states from likeness or voice is also **Type N** ([Subcore 4-D §7 Type N: Neurocognitive and Internal Data](../subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)).
     - **Not a defense:** A synthetic depiction held out as authentic, deceptive editing, or unrelated identity-linked reuse does not qualify as factual reporting.
   - **Out of scope:**
     - non-identifiable generic imagery or anonymized depiction that cannot reasonably identify a sentient;

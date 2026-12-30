@@ -251,7 +251,7 @@ The office pays revenue into the governing authority's accounts under the enacte
 Where a shortfall in the protected floors or reserve contributions of line 2 is not covered by measures the assembly enacts within the Tier A outer bound, the office acts without discretion:
 
 - *Activation, notice, and emergency pause:*
-  - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the Independent Offices' and Forums' reserves paid in the meantime.
+  - **Steps switch on:** It switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall. It also covers refilling, on the published schedule, what the Independent Offices' and Forums' reserves paid in the meantime.
 
     This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
   - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The Independent Offices' and Forums' reserves keep their floors paid until then, under [Subcore 7-A §5.3 Shortfalls](../subcore_07.010_independent_body_requirements.md#53-shortfalls).

@@ -257,7 +257,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
       - **public level**, the default: reading the other adopter's public notices of violation findings, and answering lock checks, and nothing more;
       - **notice level:** the public level, plus recognition of the other adopter's decision packages, so that a lock or remedy can be recognized and acted on;
       - **query level:** the notice level, plus answering the other adopter's gatekeeper checks on the same terms as local ones; and
-      - **joint level:** the query level, plus a transfer of Standing Records between the adopters, or custody under one record custodian, only after the sentient is told, under a key plan agreed before the transfer, and with a reversible way for the sentient to exit.
+      - **joint level:** The query level, plus a transfer of Standing Records between the adopters or custody under one record custodian. That requires telling the sentient first, following a key plan agreed before transfer, and keeping a reversible way for the sentient to exit.
     - **Direction:** a level of trust is one-way unless the two adopters agree otherwise.
     - **Who sets it:** the Institutional Forum named in the deciding adopter's [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-assignment), on published technical advice. A departure from that advice is reviewed by the adopter's own Integrity Forum.
   - **Out of scope:**
