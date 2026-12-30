@@ -660,10 +660,10 @@ A designating text may use another method for a seat only where it publishes why
 <a id="84-once-drawn"></a>
 #### 8.4 Once Drawn
 
-Once drawn, members serve without external veto:
+These rules apply once members are drawn:
 
 - **Vacancy:** a seat that falls vacant is filled from the current pool by the next monthly draw under [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws), never by appointment, for the rest of its term, so that the staggering holds;
-- **No veto:** neither the governing authority nor any institution or party the office or forum serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
+- **Seated by the draw:** the result of the draw seats the member, and no one's approval is needed; and
 - **Leadership:** where the office or forum has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
 
 <a id="85-terms-and-limits"></a>

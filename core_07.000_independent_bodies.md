@@ -175,7 +175,7 @@ An Independent Office's or Forum's decision-makers are chosen by lot from the se
 - **How they are drawn:** the three-round blind draw that fills every public seat filled by lot, under [Subcore 19-D §9 Public Draws](subcore_19.040_sortition_integrity.md#9-public-draws);
 - **When too few come forward:** the wider search and the narrow case for another method, under [Subcore 19-D §8.3 When Candidates Are Scarce](subcore_19.040_sortition_integrity.md#83-when-candidates-are-scarce); and
 - **How they serve:**
-  - **No veto:** no one may veto who was drawn, under [Subcore 19-D §8.4 Once Drawn](subcore_19.040_sortition_integrity.md#84-once-drawn);
+  - **Seated by the draw:** the result of the draw seats them, and no one's approval is needed, under [Subcore 19-D §8.4 Once Drawn](subcore_19.040_sortition_integrity.md#84-once-drawn);
   - **One term:** each serves one office or forum term of ten years, staggered and never renewed, under [Subcore 19-D §8.5 Terms and Limits](subcore_19.040_sortition_integrity.md#85-terms-and-limits); and
   - **What comes next:** they may move straight to the Public Backup Office, under [Subcore 19-D §8.6 Moving to the Backup Office](subcore_19.040_sortition_integrity.md#86-moving-to-the-backup-office).
 
