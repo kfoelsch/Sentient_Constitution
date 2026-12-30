@@ -894,7 +894,7 @@ Yearly reporting accounts for tax breaks, the profits-tax floor, and strategic i
 
 - **The tax-break report:** under [§4.4 Tax Breaks Under Review](#44-tax-breaks-under-review).
 - **The profits-tax floor:** the number of businesses below the floor before top-up, and the top-up tax collected, under [§4.5 The Profits Tax Floor](#45-the-profits-tax-floor).
-- **Tax incentives:** for each tax incentive under [§4.6 Tax Incentives](#46-tax-incentives), its cost, the number of beneficiaries, the top-up tax collected from its beneficiaries under the profits-tax floor, the sums repaid for broken commitments, and progress on the measure of success of its entry on the strategic-development list.
+- **Tax incentives:** For each tax incentive under [§4.6 Tax Incentives](#46-tax-incentives), the report covers its cost, the number of beneficiaries, and the top-up tax collected from them under the profits-tax floor. It also covers sums repaid for broken commitments and progress on the measure of success of its entry on the strategic-development list.
 
 <a id="105-periodic-revalidation"></a>
 

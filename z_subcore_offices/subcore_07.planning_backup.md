@@ -239,7 +239,7 @@ Before any handover, the office helps institutions prepare:
 
 The office watches the staffing of every public institution so that it can act before staff runs short:
 
-- **Staffing view:** every public institution, each Independent Office or Forum included, gives the office standing access to its staffing figures, kept current on a published cycle: filled and open decision seats and staff posts, candidate pool sizes against their published minimums, upcoming term ends, and workload against published capacity.
+- **Staffing view:** Every public institution, each Independent Office or Forum included, gives the office standing access to its staffing figures, kept current on a published cycle. Those figures cover filled and open decision seats and staff posts, candidate pool sizes against their published minimums, upcoming term ends, and workload against published capacity.
 
   The figures are counts, never personal data about any sentient;
 - **Acting early:** the office publishes alert thresholds for these figures and acts when a figure crosses one, without waiting to be asked.

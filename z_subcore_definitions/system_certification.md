@@ -108,7 +108,7 @@ This file is the constitutional owner of definitions on **system certification**
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The outcome non-certification, reached by refusing certification to a system that holds no certification status, at a first certification, a fresh review, or another certification pass, because the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect.
+    - **Covers:** The outcome non-certification, reached by refusing certification to a system that holds no certification status at a first certification, a fresh review, or another certification pass. It applies when the remediation readiness check does not show the operator both willing and able to correct a misalignment or certification defect.
     - **Rule:** Refuse certification to a system without certification status when the readiness check does not establish willingness and capacity to correct.
     - **Not a defense:** Withdrawal of an existing certification is a revocation.
   - **Out of scope:**

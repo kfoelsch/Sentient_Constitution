@@ -142,7 +142,7 @@ This file is the constitutional owner of definitions on **inter-adopter relation
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A request by the gatekeeper of a [Gated Pathway](standing.md#defa35-gated-pathway), made when it decides whether the subject takes or keeps a role or access on that gated pathway, asking the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) whether a standing lock or other standing effect applies to the subject on that gated pathway. It includes:
+    - **Covers:** A request by the gatekeeper of a [Gated Pathway](standing.md#defa35-gated-pathway) when deciding whether the subject takes or keeps a role or access on that gated pathway. The gatekeeper asks the [Record Custodian](governance_architecture.md#defa-s36-record-custodian) whether a standing lock or other standing effect applies to the subject there. It includes:
       - a gatekeeper check at home, sent to the adopter's own record custodian;
       - a gatekeeper check across adopters, sent to the office-level contact named in the answering adopter's [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter) or [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record), as far as the [Level of Trust](inter_adopter_relations.md#defc-s114-level-of-trust) extended allows; and
       - a **lock check**, the narrowest gatekeeper check, which asks only whether a standing lock applies to the asker's own gated pathway and which every adopter answers at every level of trust.

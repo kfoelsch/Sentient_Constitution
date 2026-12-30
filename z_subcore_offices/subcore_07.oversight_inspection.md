@@ -329,7 +329,7 @@ The kind of danger decides which forum reviews a stop, and the size of the dange
 - **The risk class of the danger:**
   - **How it is set:** the office estimates the yearly [Subcore 10-D LEQU at risk](../subcore_10.040_standing_measurement.md#lequ-at-risk) if the danger were left as it is, and applies the bands of [Subcore 8-A §4.1 Risk Line](../subcore_08.010_system_classification.md#41-risk-line). It measures this one danger, not the class of the system or Institution where it was found.
   - **When unsure:** the higher class applies. The estimate never delays a stop, and the forum may correct it.
-  - **Time for each full review:** at most 7 days for Class A, 14 for Class B, 30 for Class C, 60 for Class L, and 90 for Class P, the outer bounds of the tiers with the same letters in [Chapter Sixteen §5.2 Stages and Outer Bounds](../core_16.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds).
+  - **Time for each full review:** Outer bounds are at most 7 days for Class A, 14 for Class B, 30 for Class C, 60 for Class L, and 90 for Class P. Those match the tiers with the same letters in [Chapter Sixteen §5.2 Stages and Outer Bounds](../core_16.000_forum_families_escalation_timeliness_support.md#52-stages-and-outer-bounds).
   - **Depth:** the higher the class, the larger the panel and the fuller the evidence, under the forum's published rules. Every panel is independent, whatever the class.
 
 <a id="8-working-with-the-other-offices"></a>

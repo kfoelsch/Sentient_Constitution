@@ -499,7 +499,7 @@ The lock prevents the dissolved operation from returning under a new label witho
   - The lock follows the activity and the control, not the label. A change of name, form, seat, or holder does not take an entity outside it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Does not by itself restrict:**
   - **Other parties and buyers:**
-    - any sentient forming or leading a different Operating Party, including one that does similar work and including a sentient who ran the dissolved Chartered Party alone or with others, so long as it is not one of the entities above and no lock on that sentient bars it;
+    - any sentient forming or leading a different Operating Party, including one that does similar work and including a sentient who ran the dissolved Chartered Party alone or with others. That holds so long as it is not one of the entities above and no lock on that sentient bars it;
     - a good-faith purchaser, an independent successor created by a structural-separation order under [Subcore 12-C §8 Supervised Operation and Receivership](subcore_12.030_consequence_orders_dissolution.md#8-supervised-operation-and-receivership), a workers' cooperative formed by the workers, or an arm's-length buyer under the order;
   - **Members and named successors:**
     - members, workers, and dependents of the dissolved Chartered Party joining, working in, or being served by another Operating Party;

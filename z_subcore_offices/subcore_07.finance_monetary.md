@@ -228,7 +228,7 @@ The office may provide emergency liquidity only under strict published condition
 The office is strictly barred from financing public budgets:
 
 - **No direct lending to government:** the office may not grant overdrafts, direct loans, or primary-market debt purchases to any assembly, executive, or public agency.
-- **No override in a fiscal fight:** a budget deadlock or debt-ceiling violation is answered by the fiscal brake of [Public Tax Office §7 The Debt Ceiling and the Fiscal Brake](subcore_07.finance_tax.md#7-the-debt-ceiling-and-the-fiscal-brake) and the reserves held by [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office), never by ordering this office to create money for the treasury.
+- **No override in a fiscal fight:** A budget deadlock or debt-ceiling violation is answered by the fiscal brake of [Public Tax Office §7 The Debt Ceiling and the Fiscal Brake](subcore_07.finance_tax.md#7-the-debt-ceiling-and-the-fiscal-brake) and the reserves held by [Public Reserve Office](subcore_07.finance_reserve.md#public-reserve-office). It is never answered by ordering this office to create money for the treasury.
 
 <a id="7-working-with-the-other-offices"></a>
 ### 7. Working with the Other Offices

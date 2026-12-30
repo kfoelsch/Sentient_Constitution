@@ -207,7 +207,7 @@ This file is the constitutional owner of definitions on **development, family, a
   - **Boundary:** Whether to carry, continue, or decline a pregnancy sits under [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy). Care decisions after a child is born sit under [**Def.P3**](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability). Compelling someone to become or stay pregnant is Reproductive Autonomy non-compliance — that is not the same as ordinary pregnancy or childbirth being Instantiation Consent non-compliance.
 <a id="instantiation-consent-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether an **in-scope** new sentient is being created into conditions where their rights can actually be met — not only whether someone signed off on paper.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether an **in-scope** new sentient is being created into conditions where their rights can actually be met, not only whether someone signed off on paper.
 
     **Primary assessment:** Check in-scope creation against the Rights Floor.
     - For in-scope creation, creation is non-compliant when any of the following would leave the new sentient unable to enjoy the Chapter Four Rights Floor:

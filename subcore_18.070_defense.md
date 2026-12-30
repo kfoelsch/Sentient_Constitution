@@ -236,7 +236,7 @@ What the forces need, and how ready they are, is judged by others as well as by 
 Arms are bought and transferred openly:
 
 - **Open procurement:** the forces buy through the Public Contracting Office, including by [Public Contracting Office §4.1 Standing Contracts](z_subcore_offices/subcore_07.finance_contracting.md#41-standing-contracts), and a purchase may be kept from open bidding only where the oversight panel agrees that bidding would reveal a protected detail; and
-- **Arms transfers:** the adopter sells or gives arms abroad only by a published decision of the assembly, and never where the arms are likely to be used against **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*).
+- **Arms transfers:** The adopter sells or gives arms abroad only by a published decision of the assembly. It never transfers arms where they are likely to be used against **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*).
 
 <a id="7-oversight"></a>
 ### 7. Oversight

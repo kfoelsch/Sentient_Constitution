@@ -503,7 +503,7 @@ Putting others at risk (**LEQU at risk**) is measured on the same scale as harmi
 
 - **What it measures:** danger to others that verified conduct created, or failed to control where there was a duty to. An attempt at violence that caused no harm is measured the same way.
 - **How big it is:** how likely the harm was, times how many it would have reached, times the LEQU each would have lost. It is judged from what was known or should have been known at the time, with its uncertainty stated.
-- **Irreversible or catastrophic outcomes:** where the conduct was knowing or reckless, and a realistic outcome of it, and not one that is merely conceivable, was [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, LEQU at risk is not less than the LEQU that would be lost in the worst such outcome. Ordinary negligence is measured by the expected loss alone.
+- **Irreversible or catastrophic outcomes:** This applies where conduct was knowing or reckless and a realistic outcome (not one merely conceivable) was [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm. LEQU at risk is not less than the LEQU lost in the worst such outcome; ordinary negligence uses expected loss alone.
 - **For a process:** a process's **yearly LEQU at risk** is the same product for each way the process can fail or cause harm, taken per year and added across those ways.
   - **Worst outcome:** where a realistic outcome of the process is [Irreversible Harm](z_subcore_definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, it is not less than the LEQU that would be lost in the worst such outcome.
   - **Where it is applied:** [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) applies it and states its two exceptions, for shared existential causal pathways and for environmental stress.
@@ -765,7 +765,7 @@ Adopted implementation may publish **standard contribution measures**: a default
 - **How a standard applies**
   - It applies only to work verified under Question 1 through **Subcore 10-B section 7**. A standard never substitutes for verification that the task was done, to the stated scope, by the named subject.
   - It is a **floor for standard performance, not a cap**:
-    - Work whose verified impact exceeds the standard's assumed impact — a better method, a more durable result, less externalized burden, a wider or deeper benefit — is measured on its actual verified impact under **section 6.2**, so the incentive to do the task better than the standard stays alive.
+    - Work whose verified impact exceeds the standard's assumed impact — a better method, a more durable result, less externalized burden, or a wider or deeper benefit — is measured on its actual verified impact under **section 6.2**. That keeps the incentive to do the task better than the standard alive.
     - Work that verifiably falls short of the standard's assumed scope or durability is measured on what was verified, not on the label.
 - **How a standard is revised**
   - It is **revisited on a published cadence and re-baselined as efficiency improves**, so the standard tracks what the task now costs and produces rather than freezing yesterday's effort as today's credit.

@@ -1790,7 +1790,7 @@ System class changes how deep the evaluation goes. It never permits treating pap
     - more than one way to reach the sentient, with follow-up that does not depend on a channel that has already gone unanswered;
     - a way for sentients to choose, in advance, a trusted sentient or advocate to be contacted before any cutoff, with only the information needed to get a response shared;
     - active outreach before any cutoff, in which the system tries to connect the sentient with help (for example, a support or care service or their chosen contact) rather than waiting for them to come forward;
-    - a review by a sentient reviewer, not only an automated process, before survival essentials are cut off for non-response, based on what the system can observe (the unanswered contacts and what is at stake) and not on a guess about the sentient's health or state of mind; and
+    - a review by a sentient reviewer, not only an automated process, before survival essentials are cut off for non-response. That review rests on what the system can observe (the unanswered contacts and what is at stake), not on a guess about the sentient's health or state of mind; and
   - **After a cutoff:**
     - a quick, low-barrier way back (restoring service and arranging payment), so that one stretch of silence does not become a permanent loss.
 - If a system's portals control access to healthcare, it must document its findings on accommodations and on denial by proxy. The more critical the operations, the more detail is needed.

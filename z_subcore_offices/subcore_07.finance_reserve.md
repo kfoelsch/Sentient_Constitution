@@ -241,7 +241,7 @@ The office releases reserve funds under the two subsections below.
 The office verifies eligibility and pays on time:
 
 - **What it checks:** on an Independent Office's or Forum's request, the office checks only that:
-  - the draw is of a kind that Chapter Seven §5 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the Independent Office's or Forum's published surge figures or program costs for a draw that leaves the reserve at or above its minimum; and
+  - the draw is of a kind that Chapter Seven §5 (*Protected Funding*) allows, shown by a published shortfall or a late budget. It may also be shown by the Independent Office's or Forum's published surge figures or program costs for a draw that leaves the reserve at or above its minimum; and
   - the account holds enough.
 - **Emergency response reserves:** on a tier's request, the office checks only that a declaration is in force, that the draw is of a kind [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding) allows, and that the account holds enough. It pays on the day it is asked, and does not hold the payment back while the Public Audit Office verifies it.
 - **Stabilization reserves:** on a tier's request, the office checks only that the certified setting of the gauge the reserve follows allows a draw, that the draw is within the limits of [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve), and that the account holds enough.
