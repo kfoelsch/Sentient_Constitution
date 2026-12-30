@@ -136,7 +136,7 @@ To prevent cumulative fatigue across the working portion of the civil week, stan
 - **Days 5–7 (second workday sprint):** three standard workdays; and
 - **Days 8–10 (civil weekend):** three consecutive civil days off.
 
-Adopters set exact daily-hour ceilings in adopted implementation text so total weekly hours stay consistent with [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*) and declining heavy-labor demands as physical work is automated. High-stakes safety-critical roles (such as emergency care, surgery, transit control, and crisis response) remain bound by stricter shift-length and fatigue caps under [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
+Regular full-time work follows the default regular working hours ceiling set in [§4.4 Regular Working Hours](#44-regular-working-hours) (`9` hours per full workday, `4` hours on the midweek half-day, and `58` hours per civil week). Adopters may set lower ceilings in adopted implementation text as heavy physical work is automated. High-stakes safety-critical roles (such as emergency care, surgery, transit control, and crisis response) remain bound by stricter shift-length and fatigue caps under [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*).
 
 <a id="33-substrate-parity"></a>
 #### 3.3 Substrate Parity
@@ -199,6 +199,26 @@ Head-to-head comparison of a standard `364`-day civil year against a typical leg
 | **Elections** | Often on ordinary workdays | Always on civil days off (Monday pad days + weekend voting window) |
 
 Across each standard `364`-day civil year, the calendar supplies **140 full civil days off** (`38.5%` of the civil year)—`96` civil weekend days (`32` civil weeks × `3`), `12` Monday pad days, and `32` seasonal holiday break days (`4` × `8`)—plus `32` midweek half-days (`156` rest-day equivalents, or `42.9%` of the civil year), before floating observance days under [§6.2 Floating Observance Days and Worship Accommodations](#62-floating-observance-days-and-worship-accommodations) or individual leave.
+
+<a id="44-regular-working-hours"></a>
+#### 4.4 Regular Working Hours
+
+Default **regular working hours ceiling** for standard full-time work in a `364`-day civil year compared against a typical legacy `2,000`-hour seven-day liturgical cycle baseline (`250` workdays × `8` hours, before individual leave):
+
+| Measure (Regular Full-Time Hours, Before Individual Leave) | Legacy Seven-Day Calendar (`365`-Day Baseline) | Subcore 4-I Default Ceiling (`364`-Day Civil Year) |
+|---|---|---|
+| **Full workday** | `8` hours (`5` per week) | **`9` hours** (`6` per civil week) |
+| **Midweek half-day** | — | **`4` hours** (`1` per civil week) |
+| **Regular week total** | `40` hours (per `7`-day week) | **`58` hours** (per `10`-day civil week) |
+| **Average hours per calendar day (working weeks)** | `5.71` hours | **`5.80` hours** |
+| **Annual regular working hours** | `2,000` hours (`250` × `8`) | **`1,856` hours** (`32` civil weeks × `58`) |
+| **Difference in annual work** | Baseline | **`−144` hours (`−7.2%`)** |
+
+This default **regular working hours ceiling** operates on three rules:
+
+- **Default ceiling:** regular full-time schedules may not exceed `9` hours on a full workday, `4` hours on the midweek half-day, or `58` hours across a ten-day civil week (`1,856` hours across the `32` regular civil weeks of a `364`-day civil year);
+- **Lower ceilings permitted:** adopters may enact lower regular working hours ceilings—generally or by sector as heavy physical labor is automated—and must maintain stricter fatigue caps for safety-critical roles under [Article III-D](core_04.000_rights_part_a.md#article-iii-d-safe-working-conditions) (*Safe Working Conditions*); and
+- **Overtime and rest floor:** hours worked beyond the applicable regular working hours ceiling require overtime compensation under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and may not be structured to defeat [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
 
 <a id="5-the-perennial-year-quarterly-rhythm-and-leap-weeks"></a>
 ### 5. The Perennial Year, Quarterly Rhythm, and Leap Weeks
