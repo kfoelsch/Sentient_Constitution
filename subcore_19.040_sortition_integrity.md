@@ -1480,10 +1480,24 @@ To continue the example, 7 of the 10 seats are held by members whose terms go on
 
 #### 15.6 Which Member Gets the Seat
 
-Once an area is due the next seat, the random order decides who fills it:
+Once an area is due the next seat, priority decides which of its candidates are considered, and the random order decides among them:
 
-- **First in the random order:** the office goes down the code order from the top. The seat goes to the first candidate from the chosen area who is eligible and not yet selected. Where the area has priority groups or strata, only those in the highest group that applies are considered.
+- **Who comes first:** under [§7.3.1 Choosing Members](#731-choosing-members), some candidates have priority. The office considers only the first group below that still has a candidate from the area. It turns to the next group only when that one is used up:
+  - **For a regional assembly:** first, members re-elected after a full local term; then other eligible local members; and
+  - **For the national assembly:** first, those who have served regionally; then those who have not. Within each of these two groups, members re-elected after a full local term come first;
+- **Random order within the group:** the office goes down the code order from the top. The first candidate it meets who is from the area, in that group, and not yet selected gets the seat;
+- **Seats set aside:** the published rules may set some seats aside for one kind of candidate, which is called a further stratum. For such a seat, only candidates of that kind are considered, in the same way; and
 - **The others stay in place:** candidates who are passed over keep their place in the order for the later seats. Only the one selected is removed.
+
+For example, area C is due a national seat, and the code order begins like this:
+
+| Place in the order | Entry number | Area | Has served regionally |
+|---|---|---|---|
+| 1st | 212 | C | No |
+| 2nd | 640 | A | Yes |
+| 3rd | 417 | C | Yes |
+
+The seat goes to 417. Entry 212 is higher in the order, but C still has a candidate who has served regionally, and that group comes first. Entry 640 is from another area. If no one from C had served regionally, the seat would go to 212.
 
 <a id="157-if-the-random-numbers-run-out"></a>
 
