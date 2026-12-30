@@ -383,7 +383,7 @@ Information held or published by the office follows [Subcore 4-A §7 Data Classi
 <a id="56-assembly-briefings"></a>
 #### 5.6 Assembly Briefings
 
-The office publishes its briefing sheet and may also brief the regional and national assemblies directly, under [Subcore 19-D §7.3.4 Briefings](../subcore_19.040_sortition_integrity.md#734-briefings):
+The office publishes its briefing sheet and may also brief the regional and national assemblies directly, under [Chapter Seventeen §5.1 Briefings](../core_17.000_assemblies.md#51-briefings):
 
 - **Its choice:** it may add a part on risk to any official briefing, or publish a separate one whenever it judges that members should know about a risk. No one may require it to brief or stop it from briefing.
 - **Released to everyone:** a briefing goes to members and to the public at the same time.

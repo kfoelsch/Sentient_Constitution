@@ -556,43 +556,7 @@ Members drawn for regional or national service have the following duties and pro
 - **Paid for the term:** The [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office) pays members in full for the whole term, by the formula in [Chapter Seventeen §10 Members' Pay](core_17.000_assemblies.md#10-members-pay).
 - **Job held:** An employer holds a drawn member's job for the whole term and may not fire, demote, or otherwise penalize the member for serving. The [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office) investigates violations and refers them to a forum.
 
-<a id="734-briefings"></a>
-
-##### 7.3.4 Briefings
-
-*In plain terms: every office reports on its own field on a regular schedule, in public. Anyone may write a briefing from those reports, and named offices write the official ones that members work from.*
-
-**What every office publishes**
-
-Each Independent Office publishes a **briefing sheet** on its own field. It goes to members and to the public at the same time, with its sources:
-
-- **Daily, when needed:** an urgent change that members should know about at once. On a day without one, no sheet is due.
-- **Weekly:** what changed, and what decisions are coming.
-- **Monthly:** the key figures and trends, the main risks, and what is still uncertain or disputed.
-
-Information that the law restricts is left out, and the sheet says that something was left out and why.
-
-**The official briefings**
-
-- **Weekly and monthly:** The [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office) combines the sheets into one official briefing on the facts, and shows how strong the evidence is. The [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office) writes the part on long-term effects.
-- **Risk briefings:** The [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) may add its own part to any official briefing, or publish a separate one whenever it judges that members should know about a risk.
-- **Before each decision:** The Public Information Office and the Public Stewardship Office also prepare a briefing on each matter the assembly will decide, and publish it before debate opens. It includes any evaluation by the [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office) and the strongest case for each main position.
-- **Facts kept apart from advice:** Each briefing marks what is advice, names who gave it, and does not tell members how to vote.
-
-**Everyone else's briefings**
-
-- **Open to anyone:** Anyone may prepare a briefing from the sheets and submit it to the open briefing record, where members and the public can read it. It names its author and discloses any conflict of interest.
-- **Corrections:** Anyone may challenge an error in a sheet or an official briefing. A correction is published where the error appeared.
-
-**Assembly staff.** Staff who help members use these briefings are rotated and are not chosen by members.
-
-<a id="735-accountability"></a>
-
-##### 7.3.5 Accountability
-
-Drawn members answer publicly for their decisions.
-
-- **Answering for the term:** Recorded votes, the published end-of-term review, and removal for cause apply as [§7.2 Accountability and Representation](#72-accountability-and-representation) requires. After the term, the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to any paid role with an interested party.
+**Briefings and accountability.** [Chapter Seventeen §5.1 Briefings](core_17.000_assemblies.md#51-briefings) sets how members are briefed, and [Chapter Seventeen §5.2 Accountability of Drawn Members](core_17.000_assemblies.md#52-accountability-of-drawn-members) sets how they answer for their term.
 
 <a id="8-seats-in-independent-offices-and-forums"></a>
 
@@ -616,23 +580,41 @@ The decision seats of every [Independent Office or Forum](core_07.000_independen
 <a id="81-entering-the-pool"></a>
 #### 8.1 Entering the Pool
 
-Every candidate enters the sortition pool through an open, published competency gate, an oath, and a conflict screen:
+Every candidate enters the sortition pool through an open, published competency gate, an oath, and a conflict screen, as the four subsections below set out.
 
-- **Competency gate:** for each decision seat, the office or forum publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
-  - **Passing the competency gate:** a candidate passes by meeting the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) bar for that seat, applied after the standing-lock check that the same subsection requires;
-  - **Readiness only:** the competency gate tests readiness only, and may not screen out by sponsorship, prestige, or anything else that [Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) bars; and
-  - **Office-specific domains:** each independent office subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
-- **Open entry:** any sentient who passes the competency gate enters the pool by applying and taking the oath below. No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge;
-- **Oath before entry:** before entering the pool, each candidate swears or affirms the oath of office under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): to uphold this Constitution and, if drawn, to carry out the duties of the seat faithfully. It takes effect as the oath of that seat when they are seated. A sentient who declines does not enter the pool, with no other penalty; and
-- **Conflict screen:** before the draw, a candidate is set aside for a published reason if they:
-  - **Conflicts:** have a conflict with the work or the seat, because they:
-    - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the institution's work;
-    - **Barred seat:** hold a seat that *No dual roles* in [Subcore 7-A §3.5 Removal, Seats, and Dual Roles](subcore_07.010_independent_body_requirements.md#35-removal-seats-and-dual-roles) bars; or
-    - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); or
-  - **Locks and holds:** are kept out of the seat for now, because they:
-    - **Standing lock:** are under a [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock), general or special, that closes the gated pathway to that seat, under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks); or
-    - **Interim Hold:** are under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to that seat, for as long as the hold lasts, under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
-  The conflict screen is open to challenge.
+<a id="811-competency-gate"></a>
+##### 8.1.1 Competency Gate
+
+For each decision seat, the office or forum publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
+
+- **Passing the competency gate:** a candidate passes by meeting the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) bar for that seat, applied after the standing-lock check that the same subsection requires;
+- **Readiness only:** the competency gate tests readiness only, and may not screen out by sponsorship, prestige, or anything else that [Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) bars; and
+- **Office-specific domains:** each independent office subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
+
+<a id="812-open-entry"></a>
+##### 8.1.2 Open Entry
+
+Any sentient who passes the competency gate enters the pool by applying and taking the oath in [§8.1.3 Oath before Entry](#813-oath-before-entry). No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge.
+
+<a id="813-oath-before-entry"></a>
+##### 8.1.3 Oath before Entry
+
+Before entering the pool, each candidate swears or affirms the oath of office under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): to uphold this Constitution and, if drawn, to carry out the duties of the seat faithfully. It takes effect as the oath of that seat when they are seated. A sentient who declines does not enter the pool, with no other penalty.
+
+<a id="814-conflict-screen"></a>
+##### 8.1.4 Conflict Screen
+
+Before the draw, a candidate is set aside for a published reason if they:
+
+- **Conflicts:** have a conflict with the work or the seat, because they:
+  - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the institution's work;
+  - **Barred seat:** hold a seat that *No dual roles* in [Subcore 7-A §3.5 Removal, Seats, and Dual Roles](subcore_07.010_independent_body_requirements.md#35-removal-seats-and-dual-roles) bars; or
+  - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); or
+- **Locks and holds:** are kept out of the seat for now, because they:
+  - **Standing lock:** are under a [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock), general or special, that closes the gated pathway to that seat, under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks); or
+  - **Interim Hold:** are under an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to that seat, for as long as the hold lasts, under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+
+The conflict screen is open to challenge.
 
 <a id="82-drawing-the-members"></a>
 #### 8.2 Drawing the Members
