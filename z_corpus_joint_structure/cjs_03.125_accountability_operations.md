@@ -1195,7 +1195,7 @@ Records, transparency, and challenge pathway duties
 
 *In plain terms: spot the pattern behind repeated failures, rank how urgently it must be fixed, and actually fix it. Tell the affected sentients and stakeholders who need to know, without quietly downgrading a System Classification Record along the way.*
 
-Use this rule when recurring failures, Correction Urgency (**CU**) assignment, structural transparency, or **material classification-record honesty** (correction, precautionary default, and no quiet lowering across owner-layer class/type/status files) depends on standalone system behavior or combined institutional, system, dependency, or implementation-layer behavior.
+Use this rule when recurring failures, Correction Urgency (**CU**) assignment, structural transparency, or **material classification-record honesty** is at issue. That covers correction, precautionary default, and no quiet lowering across owner-layer class/type/status files, whether driven by standalone system behavior or combined institutional, system, dependency, or implementation-layer behavior.
 
 <a id="structural-review-correction-urgency-and-disclosure-terms"></a>
 structural review, correction urgency, and disclosure terms

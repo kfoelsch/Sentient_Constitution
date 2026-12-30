@@ -895,7 +895,7 @@ Ratings, rankings, and paid promotion
 - **How to measure and assess**
   - **Primary measure:** how reviews are collected and filtered, how rankings and recommendations are produced, and what commercial terms apply, compared with what is disclosed
 
-    **Primary assessment:** Reviewers must compare how reviews are collected and filtered, how rankings and recommendations are produced, and what commercial terms apply with what the system discloses, and must check whether health or safety information is outranked by commercial interest.
+    **Primary assessment:** Reviewers must compare how reviews are collected and filtered, how rankings and recommendations are produced, and what commercial terms apply against what the system discloses. They must also check whether health or safety information is outranked by commercial interest.
 <a id="ratings-rankings-and-paid-promotion-c"></a>
 - **What must hold**
   - **Primary failure:**

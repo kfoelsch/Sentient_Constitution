@@ -15,7 +15,7 @@
 
 ---
 
-Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_subcore_definitions/force_and_coercion.md#defa47-exceptional-powers-oversight)**: the one standard of civilian command, assembly oversight, prior authorization, independent review, expiring secrecy, protected reporting, and remedy that applies to every organized body that holds force or covert power.
+Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_subcore_definitions/force_and_coercion.md#defa47-exceptional-powers-oversight)**. It sets the one standard of civilian command, assembly oversight, prior authorization, independent review, expiring secrecy, protected reporting, and remedy that applies to every organized body that holds force or covert power.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope

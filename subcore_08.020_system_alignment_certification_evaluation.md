@@ -1326,7 +1326,7 @@ Where the materiality trigger applies, certification must evaluate **educational
 - **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*); and
 - [Educational Agency](z_subcore_definitions/agency_consent_expression.md#defp41-educational-agency).
 
-This section does not set the rules for how education itself works. Decisions about what to teach, which credentials exist, how work is graded, and how schools are funded are made in other documents that may be incorporated, and certification does not pick a curriculum, a credential format, or a grading method.
+This section does not set the rules for how education itself works. Decisions about what to teach, which credentials exist, how work is graded, and how schools are funded are made in other documents that may be incorporated. Certification does not pick a curriculum, a credential format, or a grading method.
 
 <a id="621-evaluation-requirement"></a>
 ##### 6.2.1 Evaluation Requirement

@@ -145,7 +145,7 @@ If the emergency condition includes credible capture, concealment, or compromise
 
 *In plain terms: The severe case: a whole family loses control of intake, panels, or publication. The Forum Case Record must state which family, on what basis, and what replaced it.*
 
-Family-capture continuity applies when **CF-15.425 §5.8** (*Family-Level Capture Activation*) activation displaces a forum family as a whole or materially limits its ordinary control over intake, panel formation, merits adjudication, questions for ruling, appeal, publication, record custody, emergency relief, or restoration. The continuity record must state:
+Family-capture continuity applies when **CF-15.425 §5.8** (*Family-Level Capture Activation*) activation displaces a forum family as a whole. It also applies when activation materially limits ordinary control over intake, panel formation, merits adjudication, questions for ruling, appeal, publication, record custody, emergency relief, or restoration. The continuity record must state:
 
 - *Scope, oversight, and urgent intake:*
   - the affected forum family and functions;

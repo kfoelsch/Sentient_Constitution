@@ -20,7 +20,7 @@ Subcore 16-D is the constitutional owner of **access to, retention of, and custo
 
 *In plain terms: a forum's records must outlast outages, capture, and time. This file says who may see each Forum Case Record entry, which entries get a physical backup kept offline, which Essential Records must be kept in three regions, and who keeps the public and sealed shelves.*
 
-**Purpose:** Subcore 16-D states the access classes every Forum Case Record entry carries, the retention classes and physical backup of non-routine entries, the Essential Records held in several regions, and the Constitutional Library and Constitutional Archive with their independent custodians.
+**Purpose:** Subcore 16-D states the access classes every Forum Case Record entry carries, along with the retention classes and physical backup of non-routine entries. It also covers the Essential Records held in several regions, and the Constitutional Library and Constitutional Archive with their independent custodians.
 
 **Role:** These rules are the same for every adopter. The Forum Case Record templates, required fields, evidence-artifact handling, and publication and reconciliation stay in **CF-15.465** (*Standard records, forms, and evidence artifacts*).
 

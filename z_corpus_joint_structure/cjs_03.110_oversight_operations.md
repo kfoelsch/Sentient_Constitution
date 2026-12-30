@@ -528,7 +528,7 @@ Audit-output anti-concealment
 <a id="class-a-b-c-public-interest-visibility"></a>
 Class A/B/C public-interest visibility
 
-*In plain terms: for Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must give a usable public view of the system's purpose, class, dependencies, status, material risks, performance, failures, governance, audit outcomes, effects, and constitutional compliance.*
+*In plain terms: for Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must give a usable public view of the system. That view covers purpose, class, dependencies, status, material risks, performance, failures, governance, audit outcomes, effects, and constitutional compliance.*
 
 - **What it is**
   - **In scope:** For Class A, Class B, and Class C systems, [Public Oversight Baseline Disclosure](../z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must cover the system purpose, classification, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, and constitutional compliance:
@@ -949,7 +949,7 @@ Contest-integrity pathway chain
 <a id="control-failure-declaration-chain"></a>
 Control-failure declaration chain
 
-*In plain terms: when a material control failure affects rights pathways, contestability, continuity, evidence integrity, supervised systems, or implementation duties, the owner text must require a current declaration stating the failure, its impact, containment, remediation, and any unresolved safeguard mode.*
+*In plain terms: this rule applies when a material control failure affects rights pathways, contestability, continuity, evidence integrity, supervised systems, or implementation duties. The owner text must require a current declaration stating the failure, its impact, containment, remediation, and any unresolved safeguard mode.*
 
 - **What it is**
   - **In scope:** When a material control failure affects rights pathways, contestability, continuity, evidence integrity, supervised systems, or implementation-layer duties, the owner text must require a current declaration that states the failure, impact, containment posture, remediation path, and unresolved safeguard mode.
@@ -1072,7 +1072,7 @@ Influence-contact and lobbying boundaries
 <a id="integrity-trigger-routing-chain"></a>
 Integrity-trigger routing chain
 
-*In plain terms: when a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain rather than separate owner-file silos.*
+*In plain terms: a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions. When it does, the implementation corpus must route the matter as one traceable chain rather than separate owner-file silos.*
 
 - **What it is**
   - **In scope:** When a material integrity trigger may involve institutional controls, system classification or stewardship, forum-side investigation, independent assurance, protected escalation, or sanctions, the implementation corpus must route the matter as one traceable chain instead of treating each owner file as a separate silo:
@@ -1114,7 +1114,7 @@ Property-custody and incentive-separation control chain
 <a id="selection-funding-integrity-controls"></a>
 Selection-funding integrity controls
 
-*In plain terms: where campaigning, nomination, or competitive appointment selects governing authority, the owner text must set eligible-source and outside-influence rules, prevent circumvention, publish donor limits and sources, provide independent audit and outcome review, and route violations as integrity triggers.*
+*In plain terms: where campaigning, nomination, or competitive appointment selects governing authority, the owner text must set eligible-source and outside-influence rules and prevent circumvention. It must also publish donor limits and sources, provide independent audit and outcome review, and route violations as integrity triggers.*
 
 - **What it is**
   - **In scope:** Where a legitimacy mechanism selects governing authority through campaigning, nomination, or competitive appointment, the owner text must maintain:
@@ -1155,7 +1155,7 @@ Shared anti-capture control stack
     - named owners, evidence artifacts, review cadence, and independence safeguards; and
     - records sufficient for reconstruction and escalation triggers for credible or repeated failures.
 
-    **Primary assessment:** Evaluation must verify that sensitive transactions, approvals, investigations, procurement, licensing, adjudication-support, payout, disbursement, assurance, and protected-escalation lanes have named owners, evidence artifacts, review cadence, independence safeguards, records sufficient for reconstruction, and escalation triggers for credible or repeated failures.
+    **Primary assessment:** Evaluation must verify that sensitive transactions, approvals, investigations, procurement, licensing, adjudication-support, payout, disbursement, assurance, and protected-escalation lanes have named owners, evidence artifacts, and review cadence. It must also verify independence safeguards, records sufficient for reconstruction, and escalation triggers for credible or repeated failures.
 <a id="shared-anti-capture-control-stack-c"></a>
 - **What must hold**
   - **Primary failure:** Treat anti-capture control as satisfied when controls are:

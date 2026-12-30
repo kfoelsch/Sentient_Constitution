@@ -539,7 +539,7 @@ When an Institution has a **governance violation**, review of each System in its
 
 <br>
 
-*In plain terms: affected sentients need working ways to contest an Institutional Certification Record — routes that can trigger fresh review, suspend reliance on disputed findings, and reach the forum family with jurisdiction rather than ending in a dead-letter inbox.*
+*In plain terms: affected sentients need working ways to contest an Institutional Certification Record. Those routes must be able to trigger fresh review, suspend reliance on disputed findings, and reach the forum family with jurisdiction rather than ending in a dead-letter inbox.*
 
 This section covers **Phase VI, Operate** challenges to an Institutional Certification Record. Reading Institution for system and the Institution's governing authority for operator, the rules of [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) apply.
 

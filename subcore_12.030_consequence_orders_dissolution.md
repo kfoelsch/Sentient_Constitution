@@ -220,7 +220,7 @@ A contraction order runs on a fixed review term and allows re-expansion once ind
 <a id="8-supervised-operation-and-receivership"></a>
 ### 8. Supervised Operation and Receivership
 
-*In plain terms: when others still depend on the Chartered Party, the forum puts an independent steward in charge of the risky activity, or carves it out to an independent successor, so the service keeps running without the failing control.*
+*In plain terms: when others still depend on the Chartered Party, the forum puts an independent steward in charge of the risky activity or carves it out to an independent successor. The service keeps running without the failing control.*
 
 The two rungs differ in how much of the Chartered Party the forum places under independent control:
 
@@ -362,7 +362,7 @@ The respondent for a System is its steward, meaning the operator or Institution 
 <a id="12-review-fairness-and-enforcement"></a>
 ### 12. Review, Fairness, and Enforcement
 
-*In plain terms: every order can be challenged before someone independent, nobody gets punished for what they believe or for speaking up, a wrong order is put right, and the forum has real levers when a Chartered Party defies it.*
+*In plain terms: every order can be challenged before someone independent, and nobody gets punished for what they believe or for speaking up. A wrong order is put right, and the forum has real levers when a Chartered Party defies it.*
 
 <a id="121-holding-each-order-to-account"></a>
 

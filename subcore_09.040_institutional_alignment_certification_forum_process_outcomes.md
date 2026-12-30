@@ -253,7 +253,7 @@ Without provisional or full certification, an Institution's status is **Not Cert
 
 *In plain terms: a System cannot go live until it is certified. An Institution can form and run without a certificate, but it waits for its recertification before it exercises new material authority. An outcome for an Institution does three narrower things: it sets the Institution's public status, it attaches certification conditions to the specific problem found, and it counts as evidence when the Institution's Systems are reviewed.*
 
-[Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) says a System does not go live until it is certified, the outcome has been published with the challenge path open, the notice interval has run, and every required certification condition has been independently verified.
+[Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) says a System does not go live until it is certified and the outcome has been published with the challenge path open. In addition, the notice interval must have run and every required certification condition must be independently verified.
 
 An Institution has no such gate on forming or running ([Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running)). It forms, publishes its Institutional Charter, begins to exercise authority, and keeps operating without holding a certification, and no outcome grants or withholds that right. There are two exceptions.
 

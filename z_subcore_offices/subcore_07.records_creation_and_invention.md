@@ -197,7 +197,7 @@ To support [Article XXIII-E](../core_04.030_rights_part_d.md#article-xxiii-e-cre
 
 <br>
 
-*In plain terms: before anyone gets temporary exclusivity over an invention, process, or software code, this office checks that it is genuinely new, not obvious, not already in public or traditional knowledge, and explained well enough for others to rebuild. It also lets anyone submit prior art before or after grant.*
+*In plain terms: before anyone gets temporary exclusivity over an invention, process, or software code, this office checks that it is genuinely new and not obvious. It also verifies that the work is not already in public or traditional knowledge, and is explained well enough for others to rebuild. It also lets anyone submit prior art before or after grant.*
 
 To administer [Article XXIII-F](../core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) and [Article XXIII-D](../core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), the office examines functional claims and maintains the open Functional Works Registry under the two subsections below.
 

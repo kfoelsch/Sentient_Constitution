@@ -181,7 +181,7 @@ Constitutional enforcement role
 <a id="constitutional-lane"></a>
 Constitutional lane
 
-*In plain terms: a constitutional lane is a functional separation under **CI-6.205** (*Institutional design, separation of powers, and authority custody*) for binding duties such as policy, execution, challenge and review, assurance and audit, publication and evidence work, or forum-adjacent support.*
+*In plain terms: a constitutional lane is a functional separation under **CI-6.205** (*Institutional design, separation of powers, and authority custody*). It separates binding duties such as policy, execution, challenge and review, assurance and audit, publication and evidence work, or forum-adjacent support.*
 
 - **What it is**
   - **In scope:** A constitutional lane is a **CI-6.205** (*Institutional design, separation of powers, and authority custody*) functional separation with constitutionally binding duties, such as direction and policy, execution, challenge and review, assurance and audit, publication and evidence work, or forum-adjacent support.
