@@ -153,7 +153,7 @@ Each rung carries a duration limit, a review cadence, restoration conditions, st
 
 The forum moves up a rung when the resolution window lapses without a verified resolution, when it finds on the Forum Case Record that the lighter rung cannot work, or when resistance of the kind in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1 recurs. It moves down or out when a resolution is verified.
 
-It may skip a lower rung on the emergency showing in [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution) item 6, or on a documented finding that the lower rung would plainly fail or cannot be carried out safely, with the reasons recorded under [§4 Findings Before Any Order](#4-findings-before-any-order). A Class P Operating Party is already below every line, so rung 3 has nothing to remove from it.
+It may skip a lower rung on the emergency showing in [§5 Notice, Response, and Resolution](#5-notice-response-and-resolution) item 6, or on a documented finding that the lower rung would plainly fail or cannot be carried out safely. In either case, the reasons must be recorded under [§4 Findings Before Any Order](#4-findings-before-any-order). A Class P Operating Party is already below every line, so rung 3 has nothing to remove from it.
 
 The other rungs reach an uncharted Class P Operating Party only as [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) limits. Rung 6 and the Dissolution Reformation Lock do not reach an Operating Party that is a single sentient or a group of sentients acting together; the individual locks and **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) apply to them.
 

@@ -371,7 +371,7 @@ Each of the following would be a failure in this scenario:
 
 ## CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)
 
-*In plain terms: a worked Question 2 measurement of a verified contribution. It starts from Question 1's verified facts, applies the dimension pass and route-descriptor catalogs in [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](../subcore_10.040_standing_measurement.md), assigns the slot using the shared grammar and constitutional inputs, and records Question 2 outputs (not standing effects). The Question 3 continuation closes this vignette.*
+*In plain terms: a worked Question 2 measurement of a verified contribution. It starts from Question 1's verified facts and applies the dimension pass and route-descriptor catalogs in [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](../subcore_10.040_standing_measurement.md). It then assigns the slot using the shared grammar and constitutional inputs and records Question 2 outputs (not standing effects). The Question 3 continuation closes this vignette.*
 
 **Situation.** After spring flooding, four sentients in an informal riparian cooperative stabilize a degraded half-kilometer creek buffer between two downstream neighborhoods. The work is unpaid mutual aid — no municipal contract, no licensed-program enrollment, and no platform payout trail. A watershed council later asks whether the cooperative's verified repair should enter a **contribution Standing Record**.
 

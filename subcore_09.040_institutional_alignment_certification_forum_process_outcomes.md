@@ -186,7 +186,7 @@ Urgent safeguards, contestability, and anti-bypass rules apply throughout:
 
 *In plain terms: the certifying bodies are institutions too, so they cannot certify each other in a circle. An institution that is itself Not Certified gives up its seats in other certifications.*
 
-A forum host, a certifying body, an Institutional Certification Record office, a verifying authority, or any other organized body that takes part in certifications is an [Institution](z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution) where it meets that definition, and this file applies to it as to any other Institution of its class.
+A forum host, a certifying body, an Institutional Certification Record office, a verifying authority, or any other organized body that takes part in certifications is an [Institution](z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution) where it meets that definition. This file applies to it as to any other Institution of its class.
 
 - **No self-judging:** Its own pass is led and reviewed by a forum outside it and outside its [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
 

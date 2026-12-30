@@ -243,7 +243,7 @@ Where admission scope is met, this cluster is the joint-invocation home for:
   - [Animal Cruelty](harm_and_proportionality.md#defa11-animal-cruelty), as the application of that construct to beings covered by the [Animal Life](sentience_and_personhood.md#defp11-animal-life) floor, including neglect by those responsible for their care; and
   - [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying), as the patterned-conduct construct for unwanted conduct that materially degrades protected conditions in associational, institutional, dependency, and comparable cooperative settings.
 
-These definitions do different jobs, but they must be considered together when needed. When conduct harms others — whether directly, indirectly, over time, through accumulated effects, across systems, or at a collective level — the harm analysis must also ask whether the conduct crosses the [Collective Harm Boundary](harm_and_proportionality.md#defa12-collective-harm-boundary) and, where relevant, whether it amounts to [Cruelty](harm_and_proportionality.md#defa13-cruelty), harassment, or bullying.
+These definitions do different jobs, but they must be considered together when needed. When conduct harms others — directly, indirectly, over time, through accumulated effects, across systems, or at a collective level — the harm analysis must also ask whether it crosses the [Collective Harm Boundary](harm_and_proportionality.md#defa12-collective-harm-boundary). Where relevant, it must also ask whether the conduct amounts to [Cruelty](harm_and_proportionality.md#defa13-cruelty), harassment, or bullying.
 
 **Cluster members.** This cluster comprises:
 

@@ -726,7 +726,7 @@ Material-claim verification scope
 - **How to measure and assess**
   - **Primary measure:** evaluation must match each claim family with the verification path and published Technical Forum evidence standard that governs its reproducibility. The lead forum records any case-specific stricter application or variance with reasons.
 
-    **Primary assessment:** Evaluation must verify that each claim family has a practical independent verification path, that the applicable published Technical Forum standard sets the required reproducibility and replication degree, and that the lead forum applies it or gives reasons for a stricter application or permitted variance.
+    **Primary assessment:** Evaluation must verify that each claim family has a practical independent verification path, and that the applicable published Technical Forum standard sets the required reproducibility and replication degree. It must also verify that the lead forum applies that standard or gives reasons for a stricter application or permitted variance.
 <a id="material-claim-verification-scope-c"></a>
 - **What must hold**
   - **Primary failure:** Consequential claims if they are exempted from verification without lawful technical-feasibility grounds.
