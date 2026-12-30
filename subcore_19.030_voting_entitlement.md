@@ -58,7 +58,7 @@ Subcore 19-C is the constitutional owner of the **full rules of governance-votin
 
 *In plain terms: if each adopter could count residence differently, or set its own terms for restoring a vote, the electorate could be shaped by whoever writes the rules.*
 
-Who may vote decides who governs. If adopters could each choose when residence starts, which questions count as foundational, or what it takes to restore a withheld vote, an incumbent could shape the electorate to keep power, and a sentient could be enfranchised in one community and shut out in the next on the same facts. One set of rules for every adopter keeps the electorate from being drawn by those it elects.
+Who may vote decides who governs. If adopters could each choose when residence starts, which questions count as foundational, or what it takes to restore a withheld vote, an incumbent could shape the electorate to keep power. A sentient could also be enfranchised in one community and shut out in the next on the same facts. One set of rules for every adopter keeps the electorate from being drawn by those it elects.
 
 The one part an adopter may tune is the [§7.2 Second Vote after Fast Growth (Adopter-Tunable)](#72-second-vote-after-fast-growth-adopter-tunable), which changes no one's entitlement or the weight of any vote.
 

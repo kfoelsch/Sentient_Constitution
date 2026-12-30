@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-30T03:16:39+00:00",
+  "generated_at": "2026-12-30T03:20:37+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -6116,23 +6116,23 @@
       ]
     },
     "z_corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md": {
-      "total_lines": 326,
+      "total_lines": 328,
       "sections": [
-        {"header":"CF-15.420: Appeal, Secondary Review, and Exhaustion Pathways","level":1,"line_start":1,"line_end":326,"anchor":null},
-        {"header":"CF-15.420 §1 Purpose, Role, and Scope","level":2,"line_start":67,"line_end":104,"anchor":null},
-        {"header":"CF-15.420 §2 Why Appeal and Secondary Review Exist","level":2,"line_start":105,"line_end":117,"anchor":null},
-        {"header":"CF-15.420 §3 Disposition-Effect Categories and Record Labels","level":2,"line_start":118,"line_end":191,"anchor":null},
-        {"header":"CF-15.420 §3.1 Party-Bound Disposition Effect","level":3,"line_start":149,"line_end":159,"anchor":null},
-        {"header":"CF-15.420 §3.2 Scope-Anchored Disposition Effect","level":3,"line_start":160,"line_end":163,"anchor":null},
-        {"header":"CF-15.420 §3.3 Published Panel-Rule Disposition Effect","level":3,"line_start":164,"line_end":176,"anchor":null},
-        {"header":"CF-15.420 §3.4 Technical Shared-Standard Disposition Effect","level":3,"line_start":177,"line_end":191,"anchor":null},
-        {"header":"CF-15.420 §4 Core Rules","level":2,"line_start":192,"line_end":326,"anchor":null},
-        {"header":"CF-15.420 §4.1 Review-Lane Architecture","level":3,"line_start":212,"line_end":239,"anchor":null},
-        {"header":"CF-15.420 §4.2 Emergency, Exhaustion, and Timing Rules","level":3,"line_start":240,"line_end":247,"anchor":null},
-        {"header":"CF-15.420 §4.3 Rights-Collision Records","level":3,"line_start":248,"line_end":275,"anchor":null},
-        {"header":"CF-15.420 §4.4 Sanctions, Restrictions, and Corrective Measures","level":3,"line_start":276,"line_end":301,"anchor":null},
-        {"header":"CF-15.420 §4.5 Appeal Outcomes, Remedies, and Reviewable Forum Case Records","level":3,"line_start":302,"line_end":309,"anchor":null},
-        {"header":"CF-15.420 §4.6 Non-Compliant Patterns","level":3,"line_start":310,"line_end":326,"anchor":null}
+        {"header":"CF-15.420: Appeal, Secondary Review, and Exhaustion Pathways","level":1,"line_start":1,"line_end":328,"anchor":null},
+        {"header":"CF-15.420 §1 Purpose, Role, and Scope","level":2,"line_start":67,"line_end":106,"anchor":null},
+        {"header":"CF-15.420 §2 Why Appeal and Secondary Review Exist","level":2,"line_start":107,"line_end":119,"anchor":null},
+        {"header":"CF-15.420 §3 Disposition-Effect Categories and Record Labels","level":2,"line_start":120,"line_end":193,"anchor":null},
+        {"header":"CF-15.420 §3.1 Party-Bound Disposition Effect","level":3,"line_start":151,"line_end":161,"anchor":null},
+        {"header":"CF-15.420 §3.2 Scope-Anchored Disposition Effect","level":3,"line_start":162,"line_end":165,"anchor":null},
+        {"header":"CF-15.420 §3.3 Published Panel-Rule Disposition Effect","level":3,"line_start":166,"line_end":178,"anchor":null},
+        {"header":"CF-15.420 §3.4 Technical Shared-Standard Disposition Effect","level":3,"line_start":179,"line_end":193,"anchor":null},
+        {"header":"CF-15.420 §4 Core Rules","level":2,"line_start":194,"line_end":328,"anchor":null},
+        {"header":"CF-15.420 §4.1 Review-Lane Architecture","level":3,"line_start":214,"line_end":241,"anchor":null},
+        {"header":"CF-15.420 §4.2 Emergency, Exhaustion, and Timing Rules","level":3,"line_start":242,"line_end":249,"anchor":null},
+        {"header":"CF-15.420 §4.3 Rights-Collision Records","level":3,"line_start":250,"line_end":277,"anchor":null},
+        {"header":"CF-15.420 §4.4 Sanctions, Restrictions, and Corrective Measures","level":3,"line_start":278,"line_end":303,"anchor":null},
+        {"header":"CF-15.420 §4.5 Appeal Outcomes, Remedies, and Reviewable Forum Case Records","level":3,"line_start":304,"line_end":311,"anchor":null},
+        {"header":"CF-15.420 §4.6 Non-Compliant Patterns","level":3,"line_start":312,"line_end":328,"anchor":null}
       ]
     },
     "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md": {

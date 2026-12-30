@@ -72,7 +72,7 @@ Local variation must not be used as a pretext for regression, forum shopping, hi
 
 *In plain terms: A standard already worked out elsewhere is presumptively recognized rather than relitigated from scratch, unless there is a stated reason it does not fit.*
 
-Where a technical specialist forum acting within lawful adopted scope has published a shared standard, and another adopting jurisdiction or institution faces the same materially relevant standards question, the later forum should presumptively recognize that standard for local enforcement unless one or more of the following is shown in a reasoned record:
+Suppose a technical specialist forum acting within lawful adopted scope has published a shared standard, and another adopting jurisdiction or institution faces the same materially relevant standards question. The later forum should presumptively recognize that standard for local enforcement unless one or more of the following is shown in a reasoned record:
 
 - the constitution, valid adopting law, or a stricter lawful protection in the later forum requires a different rule;
 - the factual setting, dependency profile, risk profile, or evidentiary **situation** is materially different;
