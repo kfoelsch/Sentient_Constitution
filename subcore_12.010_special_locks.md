@@ -794,7 +794,7 @@ Restoration requires verified correction and staged return, and the lock lands o
 
 #### 3.10 Creation Lock
 
-*In plain terms: when an operator or sentient unlawfully instantiates new sentients — or keeps instantiating dangerously misaligned systems through repeated negligence after safety warnings — it loses the authority and outside resources to create new sentients until an independent technical audit and forum verify real structural safety. It never touches bodily reproduction and never harms or deletes existing sentients.*
+*In plain terms: when an operator or sentient unlawfully instantiates new sentients — or keeps instantiating dangerously misaligned systems through repeated negligence after safety warnings — it loses the authority and outside resources to create new sentients. That restriction holds until an independent technical audit and forum verify real structural safety. It never touches bodily reproduction and never harms or deletes existing sentients.*
 
 This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock](core_12.000_violation_consequences.md#4510-creation-lock).
 

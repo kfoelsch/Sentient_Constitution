@@ -852,7 +852,7 @@ Private internal-state boundary and external observability attribution
 <a id="product-and-service-health-and-safety-information"></a>
 Product and service health and safety information
 
-*In plain terms: when a system sells, ships, lists, recommends, or answers questions about products and services that can affect health or safety, what it says about safety, health, nutrition, ingredients, and allergens must be true, backed up, kept current, and usable by the sentients who need it.*
+*In plain terms: this rule applies when a system sells, ships, lists, recommends, or answers questions about products and services that can affect health or safety. What it says about safety, health, nutrition, ingredients, and allergens must be true, backed up, kept current, and usable by the sentients who need it.*
 
 - **What it is**
   - **In scope:** Where a system sells, ships, lists, recommends, or answers about products or services affecting health or safety, its safety warnings, health claims, nutrition facts, ingredients, and allergen information (on labels, listings, apps, voice answers, or recommendations) must be accurate and actionable:
@@ -869,7 +869,7 @@ Product and service health and safety information
 - **How to measure and assess**
   - **Primary measure:** what the system says in every channel it uses, compared with actual contents, supplier records, test results, and change records, including channels run by resellers and other third parties
 
-    **Primary assessment:** Reviewers must compare what the system says in every channel it uses with actual contents, supplier records, test results, and change records, including channels run by resellers and other third parties, and must check that sentients who depend on the information can find and use it.
+    **Primary assessment:** Reviewers must compare what the system says in every channel it uses — including channels run by resellers and other third parties — with actual contents, supplier records, test results, and change records. They must also check that sentients who depend on the information can find and use it.
 <a id="product-and-service-health-and-safety-information-c"></a>
 - **What must hold**
   - **Primary failure:** A system fails if it:

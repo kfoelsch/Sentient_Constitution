@@ -631,7 +631,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
 
 <br>
 
-*In plain terms: a stable protection level above the Animal Life cruelty / welfare floor for entities with strong communicative or cognitive indicators — including complex shared language systems such as those observed in whales and orcas — that raises the priority of keeping their habitat or operating environment healthy. It does not by itself attach the full Chapter Four Rights Floor. Colloquial labels such as "semi-sentient" do not replace this entry.*
+*In plain terms: this is a stable protection level above the Animal Life cruelty / welfare floor for entities with strong communicative or cognitive indicators, including complex shared language systems such as those observed in whales and orcas. It raises the priority of keeping their habitat or operating environment healthy, without by itself attaching the full Chapter Four Rights Floor. Colloquial labels such as "semi-sentient" do not replace this entry.*
 
 - **What it is**
   - **In scope:**

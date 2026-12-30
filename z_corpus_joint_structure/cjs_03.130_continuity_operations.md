@@ -607,7 +607,7 @@ Lock-in and anti-coercion safeguards
 <a id="open-data-format-and-protocol-presumption"></a>
 Open data-format and protocol presumption
 
-*In plain terms: **Class A**, **Class B**, and **Class C** systems must use open data formats, schemas, APIs, and interchange protocols — as [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*) defines open — for material portability, audit, repair, continuity, and migration functions, unless no open alternative meets a material requirement.*
+*In plain terms: **Class A**, **Class B**, and **Class C** systems must use open data formats, schemas, APIs, and interchange protocols for material portability, audit, repair, continuity, and migration functions, unless no open alternative meets a material requirement. [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*) defines what counts as open.*
 
 - **What it is**
   - **In scope:** **Class A**, **Class B**, and **Class C** systems must use open, documented, stable, and standards-compatible data formats, schemas, APIs, and interchange protocols for material portability, audit, repair, continuity, and migration functions unless a closed format or interface is justified under [Article XXIV-D](../core_04.030_rights_part_d.md#article-xxiv-d-open-formats-and-standards) (*Open Formats and Standards*):

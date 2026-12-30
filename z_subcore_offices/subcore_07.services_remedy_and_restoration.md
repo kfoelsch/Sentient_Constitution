@@ -207,7 +207,7 @@ Delivery protects survivors and escalates defaults:
 
 <br>
 
-*In plain terms: when a sentient under a non-permanent lock has completed the required repairs and safeguards, this office provides an accessible door to submit proof, verifies what was done, coordinates safe supervised steps where required, and hands a clean file to an independent forum to decide.*
+*In plain terms: when a sentient under a non-permanent lock has completed the required repairs and safeguards, this office provides an accessible door to submit proof and verifies what was done. It then coordinates safe supervised steps where required and hands a clean file to an independent forum to decide.*
 
 To support [Chapter Thirteen §4 Restoration and Reassessment](../core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*), the office administers the practical route to reassessment under the two subsections below.
 
