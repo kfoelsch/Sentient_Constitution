@@ -1065,9 +1065,9 @@ Before a sitting, the Electoral Office and the Public Backup Office hold these d
 | Draw | What it picks | Where |
 |---|---|---|
 | Membership draw | New members for the facility's pool | Every facility, every month |
-| Location pool draw | The location crew | The facility used for the sitting before |
-| Randomizer pool draw | The standby randomizer group | Every facility |
-| Selection pool draw | The standby selection group | Every facility |
+| Location pool draw | The location crew, with alternates | The facility used for the sitting before |
+| Randomizer pool draw | The standby randomizer group, with alternates | Every facility |
+| Selection pool draw | The standby selection group, with alternates | Every facility |
 
 <a id="112-the-three-pool-draws"></a>
 
@@ -1075,11 +1075,11 @@ Before a sitting, the Electoral Office and the Public Backup Office hold these d
 
 The three **pool draws** decide which members of a pool must report for a sitting. They are held one after the other before each sitting, on the same day as that month's membership draw and by the same groups, under [§10.3.2 Who Runs It](#1032-who-runs-it). Each picks members for one crew and no other:
 
-- **Location pool draw:** picks the location crew and its spares. Only the facility used for the sitting before holds it, because the location draw takes place there;
+- **Location pool draw:** picks the location crew. Only the facility used for the sitting before holds it, because the location draw takes place there;
 - **Randomizer pool draw:** picks a **standby randomizer group** at every facility. The randomizer crew is later drawn from the group at the chosen facility; and
 - **Selection pool draw:** picks a **standby selection group** at every facility. The selection crew is later drawn from the group at the chosen facility.
 
-A member picked in one pool draw is taken out before the next, so no one is in two groups. Those who gain a place in the same day's membership draw can be picked from the next month.
+A member picked in one pool draw is taken out before the next, so no one is in two groups. Those who gain a place in the same day's membership draw can be picked from the next month. Each pool draw also picks alternates, under [§11.4 Alternates](#114-alternates).
 
 <a id="113-standby-groups"></a>
 
@@ -1088,8 +1088,25 @@ A member picked in one pool draw is taken out before the next, so no one is in t
 A **standby group** is made up of the pool members who must report to their own facility for a sitting. Every facility has two, a standby randomizer group and a standby selection group:
 
 - **Why every facility has them:** no one knows beforehand which facility will be used, so members must be ready at each one. A facility left out of the location draw has them too, so that no one can guess from this which region the seat serves;
-- **Size:** each group has a published size, larger than the crews drawn from it and their spares, so that no one knows in advance who will serve. It includes enough holders of youth places to fill the youth seats; and
+- **Size:** each group has a published size, larger than the crews drawn from it and the alternates of those crews, so that no one knows in advance who will serve. It includes enough holders of youth places to fill the youth seats; and
 - **All report, one facility serves:** both groups report to their own facility on the day of the sitting, once their names are opened under [§12.4 When the Names Are Opened](#124-when-the-names-are-opened). When the chosen facility is announced under [§14.1 The Location Draw](#141-the-location-draw), its two groups stay, and the others are released.
+
+<a id="114-alternates"></a>
+
+#### 11.4 Alternates
+
+*In plain terms: extra members are drawn and report with the others, so that a draw can go ahead even if someone does not show up.*
+
+An **alternate** is a pool member drawn to take the place of one who does not report or cannot serve:
+
+- **How many:** once a pool draw has picked its crew or group, it keeps drawing until it has a published number of alternates (by default, half as many as the members it picked, rounded up). Alternates for the youth seats are drawn separately, from the members who hold youth places;
+- **They report too:** alternates report at the same time and to the same facility as the members they may replace. They stay until the last crew from their group has been picked, or, for the location crew, until its first draw starts. They are paid for reporting under [§10.5 Pay and Protection](#105-pay-and-protection); and
+- **Who steps in:** at a published time, the Electoral Office calls the roll. The next alternate in the order drawn takes the place of each member who is missing. A member who arrives later does not get the place back, so that no one can change who serves by coming late.
+
+If the alternates run out, the sitting still goes ahead:
+
+- **For the location crew:** members of the standby randomizer group at the same facility fill the empty places, in the order drawn; and
+- **For a standby group:** if it is too small to fill its crews, its facility is left out. If that facility has already been drawn, the location draw is held again without it, and the office publishes the reason.
 
 <a id="12-crews-and-their-draws"></a>
 
@@ -1152,12 +1169,12 @@ A crew has four groups, two that draw and two that watch:
   - **Observers of the coding group:** watch only the coding group; and
   - **Observers of the picking group:** watch only the picking group;
 - **How the groups are filled:**
-  - **Size:** each group has a published size of at least three, so a crew has at least twelve members, not counting spares;
-  - **Youth seats first:** at least one member of each of the four groups, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). These seats are drawn first, with their own set of codes, from the members who hold the pool's youth places. They have their own spares;
+  - **Size:** each group has a published size of at least three, so a crew has at least twelve members, not counting alternates;
+  - **Youth seats first:** at least one member of each of the four groups, and always fewer than half, holds a [Youth Seat](z_subcore_definitions/development_family_care.md#defp34-youth-seat). These seats are drawn first, with their own set of codes, from the members who hold the pool's youth places. They have their own alternates;
   - **Then the other seats:** the codes drawn next fill the other seats one group at a time, in the order listed above; and
   - **Example:** in groups of three with one youth seat each, the first two codes drawn complete the coding group, and the next two complete the picking group;
 - **Observing instead of drawing:** a sentient who cannot follow the dress code of [§9.4.3 During and after the Draw](#943-during-and-after-the-draw) for reasons of faith or conscience says so when they join the pool. If drawn as a drawer, they trade places with the first observer drawn in the same kind of seat who can. No one chooses who trades, and their pay and standing are the same; and
-- **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again.
+- **Alternates:** each draw that picks a crew also picks alternates for it, in order. They step in where someone must be left out or cannot serve.
 
 <a id="1222-which-draws-a-crew-serves"></a>
 
@@ -1177,7 +1194,7 @@ These rules limit which draws a crew, and each of its members, may serve:
 Every crew is picked by the same blind method as any other result:
 
 1. **Codes:** the coding group gives a new code to the entry number of each member who may be picked. No code from an earlier draw is used again.
-2. **Drawing the members:** the picking group, in its own room, draws from a matching new set of codes. It draws enough to fill every seat in the crew and its spares, in the order set by [§12.2.1 Making Up a Crew](#1221-making-up-a-crew).
+2. **Drawing the members:** the picking group, in its own room, draws from a matching new set of codes. It draws enough to fill every seat in the crew and pick its alternates, in the order set by [§12.2.1 Making Up a Crew](#1221-making-up-a-crew).
 3. **Sealing the result:** each side seals its own half and hands it to the Public Archives Office. Neither half names anyone without the other.
 
 <a id="124-when-the-names-are-opened"></a>
@@ -1304,7 +1321,7 @@ The **location draw** picks the drawing facility where the seat will be filled, 
   - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
   - **Where:** this draw is held at the facility used for the sitting before;
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
-- **Kept secret until everyone is ready:** the facility is not announced when it is drawn, so that no one has time to tamper with it or wait there to pressure the crew. The Public Archives Office keeps both results sealed until all the standby groups have reported to their own facilities. It then opens them and announces the facility, and the other groups are released.
+- **Kept secret until everyone is ready:** the facility is not announced when it is drawn, so that no one has time to tamper with it or wait there to pressure the crew. The Public Archives Office keeps both results sealed until the roll has been called at every facility under [§11.4 Alternates](#114-alternates). It then opens them and announces the facility, and the other groups are released.
 
 <a id="142-the-randomizer-crew-draw"></a>
 
