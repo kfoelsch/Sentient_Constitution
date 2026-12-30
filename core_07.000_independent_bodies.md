@@ -182,20 +182,22 @@ An Independent Office's or Forum's decision-makers are chosen by lot from the se
 <a id="41-seats-and-leadership"></a>
 #### 4.1 Seats and Leadership
 
-*In plain terms: ten sentients decide for each office. They elect one of themselves to lead it, and the leader's side wins a tie.*
+*In plain terms: ten sentients decide for each office or forum. They elect one of themselves to lead it, and the leader's side wins a tie.*
 
-These rules set the size and leadership of each Independent Office:
+These rules set the size and leadership of each Independent Office or Forum:
 
 - **Seats:**
-  - **Ten by default:** each Independent Office has ten decision seats. Two of them, a fifth of the seats, change at a time, under [Subcore 19-D §8.5 Terms and Limits](subcore_19.040_sortition_integrity.md#85-terms-and-limits); and
-  - **A different number:** an adopter may publish a different number, with its reasons, before the draw that first uses it. A change never ends a sitting member's term early.
+  - **Ten by default:** each Independent Office or Forum has ten decision seats. In a forum family, each forum has its own ten. Two of them, a fifth of the seats, change at a time, under [Subcore 19-D §8.5 Terms and Limits](subcore_19.040_sortition_integrity.md#85-terms-and-limits); and
+  - **A different number:** an adopter may publish a different number, with its reasons, before the draw that first uses it. One such reason is a caseload that a forum's ten members cannot carry. A change never ends a sitting member's term early.
 - **Leadership:**
   - **An elected head:** the members elect one of themselves as head for one leadership term, under the same section. If that election is tied, the tie is settled by lot;
   - **Tied votes:** every member has one vote, the head included. Where the members are evenly split, the side the head voted for prevails;
   - **A deputy:** the members elect a deputy in the same way, who takes the head's place when the head is absent or recused; and
-  - **Limits:** the head leads the office's daily work, but may not direct another member's vote or decide in the members' place.
+  - **Limits:** the head leads the daily work, but may not direct another member's vote or decide in the members' place.
 
-**Forums and division panels.** The default of ten does not apply to an Independent Forum or to the division panels of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#public-standards-office). Where a forum has a head or chair, its members choose one of themselves by a published rule, or by lot.
+**Division panels.** The same rules apply to each division panel of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#public-standards-office), which has ten seats of its own.
+
+**Case panels.** The panel that decides a case is formed from a forum's members and follows its family's published panel rules instead. In a case, the head's vote counts no more than any other member's.
 
 <a id="42-moving-to-the-backup-office"></a>
 #### 4.2 Moving to the Backup Office
