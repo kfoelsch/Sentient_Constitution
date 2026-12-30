@@ -88,7 +88,7 @@ This file is the constitutional owner of definitions on **sentience and personho
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Shorthand for a **Lifespan Equivalent Unit** — the numeric or narrative unit adopted implementation uses to express **full-life-equivalent constitutional benefit** or comparable loss when calibrating the separate Contribution Axis and Violation Axis records against the shared five-times LEQU bands of the [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+    - **Covers:** Shorthand for a **Lifespan Equivalent Unit** — the numeric or narrative unit adopted implementation uses to express **full-life-equivalent constitutional benefit** or comparable loss. It calibrates the separate Contribution Axis and Violation Axis records against the shared five-times LEQU bands of the [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
       - This is a Chapter Three (*Foundational Definitions*) pointer. Canonical mechanics live in Subcore 10-D **§8 Unified Proportional LEQU Scale — Contribution and Violation Axes**.
     - **Rule:** Use the shared Subcore 10-D scale for separate Contribution and Violation Axis records under its stated limits.
     - **Not a defense:** Calendar time or species-bound lifespan averages do not substitute for the unified scale.
@@ -188,7 +188,7 @@ This file is the constitutional owner of definitions on **sentience and personho
   - **Boundary — capability:** [Graduated Capability](development_family_care.md#defp33-graduated-capability) and **Developing Sentient** rules may scale how rights are exercised. They do not scale, suspend, or divide personhood.
   - **Out of scope:**
     - *Entities, natural systems, and everyday uses:*
-      - legal personality or entity status that an external legal order gives institutions, corporations, systems, or other organizational forms so they can operate — that status is governed by applicable law and this Constitution's institutional rules, and does not make the entity a Chapter Four (*Foundational Rights*) rights-holder;
+      - legal personality or entity status that an external legal order gives institutions, corporations, systems, or other organizational forms so they can operate. That status is governed by applicable law and this Constitution's institutional rules, and does not make the entity a Chapter Four (*Foundational Rights*) rights-holder;
       - natural systems and ecosystems, whose interests are protected under [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) rather than through personhood — extending personhood to them is a question for additive expansion under [Chapter Twenty-Two §3 Additive Expansion Permitted](../core_22.000_expansion_supremacy.md#3-additive-expansion-permitted), not for interpretation;
       - everyday, philosophical, or religious uses of the word "personhood" that are not about constitutional standing;
     - *Non-affirmed protection levels:*
@@ -196,7 +196,7 @@ This file is the constitutional owner of definitions on **sentience and personho
       - [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life) cases while status remains open — those protections apply until [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) closes status.
 <a id="personhood-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether each sentient is treated as the holder of its own rights — or handled as property, a resource, or a tool of others.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether each sentient is treated as the holder of its own rights, or handled as property, a resource, or a tool of others.
 
     **Primary assessment:** Look for:
     - treatment of a sentient as owned, transferable, or disposable;

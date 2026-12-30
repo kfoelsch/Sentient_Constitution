@@ -256,7 +256,7 @@ Releases stay unconditional, with clear recovery and wind-down rules:
 
 - **No conditions:** it may not refuse, delay, reduce, or attach any condition to a release that meets these terms, and may not ask about or weigh the Independent Office's or Forum's decisions or work.
 - **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the Independent Office or Forum restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Subcore 7-A §6.2 Starting and Ending a Surge](../subcore_07.010_independent_body_requirements.md#62-starting-and-ending-a-surge).
-- **When an Independent Office or Forum ends:** where an Independent Office or Forum is dissolved or merged, its accounts pass to the Independent Office or Forum that takes over its duties, or, where none does, return to whoever paid them, by a rule published in advance.
+- **When an Independent Office or Forum ends:** Where an Independent Office or Forum is dissolved or merged, its accounts pass to the Independent Office or Forum that takes over its duties. Where none does, they return to whoever paid them, by a rule published in advance.
 
 <a id="7-working-with-other-institutions"></a>
 ### 7. Working with Other Institutions

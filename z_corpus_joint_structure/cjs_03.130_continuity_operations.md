@@ -377,7 +377,7 @@ Closed-format justification and open-format Adoption Transition controls
     **Primary assessment:** Evaluation must verify the recorded justification for each material closed format, interface, or protocol, along with the open alternatives considered and the open export offered with its disclosed losses. It must also verify format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period.
 <a id="closed-format-justification-and-open-format-adoption-transition-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** A closed format, interface, or protocol kept without a current justification, justified only by convenience, operator cost savings, or incumbency, left without an open export where one can carry the data, or maintained past the applicable Adoption Transition period without a documented, reviewed extension.
+  - **Primary failure:** A closed format, interface, or protocol kept without a current justification, or justified only by convenience, operator cost savings, or incumbency. It also fails if left without an open export where one can carry the data, or maintained past the applicable Adoption Transition period without a documented, reviewed extension.
 
 <a id="collection-time-exportability-and-continuity-critical-data-integrity"></a>
 Collection-time exportability and continuity-critical data integrity

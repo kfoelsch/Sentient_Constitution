@@ -289,7 +289,7 @@ Lifting or narrowing the lock requires structural change, verified authenticity,
   - **Who reviews:** an independent review, run outside the institution or enterprise concerned and outside any institution whose authority the lock limits.
   - **When the lock can change:** when the independent restoration finding above is made.
   - **Closer scrutiny:** use of an institution to carry out a violation gets a closer look when it was intentional, concealed, repeated, retaliatory, or changed the outcome of a matter.
-  - **Risk qualifiers** ([Chapter Twelve §4.1.3 Risk Qualifiers](core_12.000_violation_consequences.md#413-risk-qualifiers)): if it is unclear whether the same use will happen again, that doubt counts as risk, and the lock may need to keep the sentient away from nominee, shell, and proxy networks that would recreate the risk.
+  - **Risk qualifiers** ([Chapter Twelve §4.1.3 Risk Qualifiers](core_12.000_violation_consequences.md#413-risk-qualifiers)): If it is unclear whether the same use will happen again, that doubt counts as risk. The lock may need to keep the sentient away from nominee, shell, and proxy networks that would recreate the risk.
 
 <a id="334-effect-and-limits"></a>
 

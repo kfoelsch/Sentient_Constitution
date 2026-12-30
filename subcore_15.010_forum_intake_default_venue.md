@@ -162,7 +162,7 @@ At filing, **default** venue follows these rules unless [Chapter Fifteen §6 Tra
 
 These rules limit how the table's default leads interact. They do not replace [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and **Chapter Sixteen section 4**, or the mixed-stakes and asymmetry rules in [Chapter Fifteen §4.4 Mixed Stakes and Routing Asymmetry](core_15.000_forum.md#44-mixed-stakes-and-routing-asymmetry).
 
-- **Primary-stakes collision:** If the main fight is about what an institution is allowed to do, what it is charged to do, or whether it followed the rules that govern it, the Chapter Fourteen **Integrity** lead default (set in **section 7**) does not override the **Institutional** row.
+- **Primary-stakes collision:** Look at whether the main fight is about what an institution is allowed to do, what it is charged to do, or whether it followed its governing rules. Where it is, the Chapter Fourteen **Integrity** lead default (set in **section 7**) does not override the **Institutional** row.
 
   **Chapter Fifteen (*Standards, Routing, and Forum Cases*) sections 4.4 and 6** govern mixed stakes, necessary institutional parties, and lead forum selection.
 - **Constitutional questions for ruling:** **Integrity** lead for a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation does not displace Chapter Ten (*Standing Assessment*) numeric slot measurement, sending a question for ruling, or escalation to **Constitutional** forums under **Chapter Sixteen section 4**.

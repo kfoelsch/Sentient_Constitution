@@ -234,7 +234,7 @@ The office provides free intake, verifies completion, and coordinates supervised
 
 Once a forum decides, archival and boundary rules apply:
 
-- **Archival and notice takedown:** once a forum enters a final restoration order and the applicable rest-state window in [Chapter Thirteen §4.3 Rest State and Archival](../core_13.000_final_effect_restoration_enforcement.md#43-rest-state-and-archival) closes, the office starts the administrative archival of the resolved Standing Record and the removal of any expired public notice. [Evidence Preservation](../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) continues.
+- **Archival and notice takedown:** This starts once a forum enters a final restoration order and the applicable rest-state window in [Chapter Thirteen §4.3 Rest State and Archival](../core_13.000_final_effect_restoration_enforcement.md#43-rest-state-and-archival) closes. The office then starts administrative archival of the resolved Standing Record and removal of any expired public notice; [Evidence Preservation](../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) continues.
 - **No forgiveness or offset:** the office verifies factual completion only. It never treats apology, reputation, prior contribution, or passage of time alone as lifting a lock.
   - **The forum decides:** it never substitutes its verification for the independent forum finding required by **Chapter Twelve §4.5** (*Special Locks*) and **Chapter Thirteen §4.1** (*Reassessment and Restoration Outcomes*).
 

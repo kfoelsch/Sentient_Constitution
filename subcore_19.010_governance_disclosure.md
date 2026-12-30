@@ -113,7 +113,7 @@ Each institution publishes a standard governance report on a fixed schedule. At 
 
 In addition to the Governance Disclosure Report above, every public institution (as [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover) defines public institution) meets two standing reporting floors:
 
-- **Dedicated reporting section:** the constitutional subcore, Institutional Charter, or adopted implementation text that governs the public institution includes a dedicated reporting section stating what it must publish, its data-type boundaries under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), and how affected sentients can audit or challenge its reports.
+- **Dedicated reporting section:** The constitutional subcore, Institutional Charter, or adopted implementation text governing the public institution includes a dedicated reporting section. It states what the institution must publish, its data-type boundaries under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications), and how affected sentients can audit or challenge its reports.
 - **Yearly public report:** at least once each reporting year, the public institution publishes a plain-language yearly report covering:
   - its work, service levels, and how it met its duties;
   - its accounts, reserve balances, and material spending;
@@ -131,7 +131,7 @@ Every public institution that publishes findings, ratings, assessments, or warni
 
 - **Published with its basis:** each public finding, rating, assessment, or warning is published with the evidence, data, methods, assumptions, and uncertainty behind it, subject to [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 - **Public reply when named:** When a public institution names an institution or sentient in an adverse finding, rating, or warning, it gives that named party the draft and a published window to respond. Where an urgent safety or continuity warning cannot wait, it invites a simultaneous reply, and publishes the reply alongside the finding.
-- **Open corrections and track record:** errors are corrected openly with the earlier version left visible, and any public institution that issues forecasts, warnings, ratings, or estimates scores its past work against what actually happened — including where it proved wrong in either direction — in its yearly report.
+- **Open corrections and track record:** Errors are corrected openly with the earlier version left visible. Any public institution that issues forecasts, warnings, ratings, or estimates scores its past work against what actually happened — including where it proved wrong in either direction — in its yearly report.
 
 For Independent Offices and Forums, [Subcore 7-A §7.3 Open Work and Corrections](subcore_07.010_independent_body_requirements.md#73-open-work-and-corrections) applies these floors alongside its audit and challenge rules for independent offices and forums.
 

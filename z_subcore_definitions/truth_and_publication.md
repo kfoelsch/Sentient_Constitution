@@ -432,7 +432,7 @@ See **Anti-Segmentation Principle**.
     - good-faith error that is neither knowing falsehood nor reckless disregard for accuracy, uncertainty, context, or material limits of interpretation.
 <a id="publication-truthfulness-and-recklessness-floor-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation, and to tell knowing falsehood or reckless disregard apart from good-faith observation.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Can sentients see, verify, and rely on what systems represent?*). Use it here to ask whether published facts stay honest about accuracy, uncertainty, context, and the limits of interpretation, and to tell knowing falsehood or reckless disregard apart from good-faith observation.
 
     **Primary assessment:** under [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint) and [Good Faith](truth_and_publication.md#defa-i4-good-faith), separate good-faith observation and bounded interpretation from knowing falsehood, or reckless disregard for:
     - accuracy;

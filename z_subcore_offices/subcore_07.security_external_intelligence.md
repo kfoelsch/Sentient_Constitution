@@ -202,7 +202,7 @@ The office does none of the following:
 
 What the office meets by chance, and its distance from the other security offices, follow these rules:
 
-- **Incidental information:** information about one of the adopter's own sentients that the office meets by chance is not kept, searched, or shared, unless it shows an imminent threat to life, in which case it goes at once to the institution that can act and is recorded;
+- **Incidental information:** Information about one of the adopter's own sentients that the office meets by chance is not kept, searched, or shared unless it shows an imminent threat to life. Where it does, it goes at once to the institution that can act and is recorded;
 - **Suspicion passed on:** where it learns of facts that may show spying, sabotage, or hostile infiltration inside the adopter, it passes them to the [Internal Intelligence Office](subcore_07.security_internal_intelligence.md#internal-intelligence-office) in a specific, logged referral, tells its oversight panel, and takes no further step itself.
 
   Any information crossing between the intelligence offices travels only in a specific, logged referral visible to both offices' oversight panels; and

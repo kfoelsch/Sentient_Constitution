@@ -318,7 +318,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <a id="materially-binding-act-c"></a>
 - **What must hold**
   - **Primary failure:** An act that meets this definition is not treated as materially binding, so it proceeds without distinct seats or an Act Record, because it is labeled advisory, provisional, automated, clerical, or emergency, or because an AI system, delegate, or automated process performed it.
-  - **Secondary failure:** Process steps are split or bundled so that the step that fixes an effect cannot be identified, or the definition is stretched to treat drafts, evidence inputs, or non-material steps as materially binding acts in a way that buries the real acts in procedure.
+  - **Secondary failure:** Process steps are split or bundled so that the step that fixes an effect cannot be identified. Alternatively, the definition is stretched to treat drafts, evidence inputs, or non-material steps as materially binding acts, burying the real acts in procedure.
 
 ---
 

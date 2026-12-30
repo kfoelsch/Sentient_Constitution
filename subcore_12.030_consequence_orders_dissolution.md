@@ -251,7 +251,7 @@ Dissolution is the last rung, and it is available on these terms:
   - rungs 1 to 5 of the ladder in [§6 Correction and Constrained Authority](#6-correction-and-constrained-authority) were tried and failed, or would plainly fail or cannot be carried out safely; and
   - the Chartered Party's continued existence is what keeps the risk alive, for example defiance of a contraction order or a structure that exists to evade.
 - **Who proposes it:** The proposal for rung 5 or 6 comes from an institution other than the deciding forum, such as the independent investigative service under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) or another referring body. The order records the lighter rung that was considered and rejected, with reasons.
-- **No reasonable plan for its risks:** on the ground in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 8, the lighter rungs count as having failed where the Institution still has no reasonable plan for its risks when the resolution window of a directed-correction order (rung 1) ends.
+- **No reasonable plan for its risks:** This applies on the ground in [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 8. The lighter rungs count as having failed where the Institution still has no reasonable plan for its risks when the resolution window of a directed-correction order (rung 1) ends.
 
 <a id="92-a-lower-bar-where-abuse-is-proven"></a>
 #### 9.2 A Lower Bar Where Abuse Is Proven

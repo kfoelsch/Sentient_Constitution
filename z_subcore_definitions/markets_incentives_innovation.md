@@ -74,7 +74,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
           - where feasible, the rebuttal includes time bounds, periodic revalidation, and analysis of less-consolidating alternatives.
       - *Remedies, anti-nullification, and working terms:*
         - **Remedies:** Remedies for crossing a ceiling must be proportionate and may include merger limits, acquisition standstill, and structural separation, drawn from **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog**.
-        - **Anti-nullification:** Ceilings may vary by domain and jurisdiction, but may not be set so high, measured so narrowly, or enforced so weakly that they nullify the Chapter Two §11 (*Market Structure*) requirements, the [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), or the Chapter Two §11.2 (*Pro-Competition and Anti-Domination*) discipline.
+        - **Anti-nullification:** Ceilings may vary by domain and jurisdiction, but may not be set so high, measured so narrowly, or enforced so weakly that they nullify constitutional limits. Those limits include Chapter Two §11 (*Market Structure*), the [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), and Chapter Two §11.2 (*Pro-Competition and Anti-Domination*).
         - **Working terms:** the horizontal and vertical trigger lists are in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
     - **Rule:** Use the adopter-set early-warning trigger before consolidation produces the listed impairments.
     - **Not a defense:** Lawful scale below the adopted ceiling does not establish the trigger.

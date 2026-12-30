@@ -396,7 +396,7 @@ The rules in **Article XIII-D** (*Practice Licenses and Practice Clearances*) an
 - **Supervision, hiring checks, and refusals:**
   - **Learners:** A learner may perform the act under a supervisor who holds the license or clearance and answers for it.
   - **Hirers and hosts:**
-    - An Operating Party that hires or hosts practitioners for a listed act checks, the moment a practitioner claims the license or clearance or first performs an act under it, that it is in force and covers the act, and tells the sentients served so on request.
+    - An Operating Party that hires or hosts practitioners for a listed act checks that the license or clearance is in force and covers the act. It does so the moment a practitioner claims it or first performs an act under it, and tells the sentients served so on request.
     - That verification is automated wherever feasible. It does not delay an emergency act, and it does not bar anyone from forming or running an Operating Party.
   - **Reasons:** A refusal states its reasons and the route to contest it.
 
@@ -497,7 +497,7 @@ A host's terms and conduct are checked against open-route guarantees, anti-fixin
 - **Limits, failure, and sampling:**
   - **No fixing:** A host may not set prices, fees for services, territories, or the number of practitioners. Its dues are published, tied to the cost of the seats it carries, and may not be used to keep sentients out ([Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
   - **Not one operation:** Members who adopt the same host's published documents are not one operation under [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) for that reason alone.
-  - **If a host fails:** When a host is dissolved, loses its certification, or is placed under a contraction order, its members have a **host replacement window** of ninety days by default to adopt another host or take the direct route without a gap in their standing. The adopting document may publish another period with reasons.
+  - **If a host fails:** When a host is dissolved, loses its certification, or is placed under a contraction order, its members have a **host replacement window** of ninety days by default. During that window, they may adopt another host or take the direct route without a gap in standing; the adopting document may publish another period with reasons.
   - **Sampling:** The host's certification under [Subcore 9-B §3.2 Scaling by Class](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) samples members' acts against the seats the host carries.
 
 **Reference instance.** The Standing-Record lifecycle under [Subcore 10-B §7.1 Separation of Duties](subcore_10.020_standing_assessment.md#71-separation-of-duties) — request (seat 1) → verify (seat 2) → enter and hold (seat 3) → contest (seat 4) — is the worked instance of the four core seats. The [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) containment plan — containment (seat 6) with participation terms (seat 7) and a continuation showing (seat 2) — is the worked instance of the time-boxed seats. Where this catalog and either home differ, the home governs.

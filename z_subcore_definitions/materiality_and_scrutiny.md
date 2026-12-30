@@ -228,7 +228,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - how systems are typed and assigned a class, which belongs to Subcore 8-A and its implementation rules.
 <a id="classification-scaled-governance-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the depth of oversight and the burden of verification match the system's real stake, impact, dependency, and risk, not a low class it gave itself.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) (*Can sentients see, verify, and rely on what systems represent?*). Use it here to ask whether the depth of oversight and the burden of verification match the system's real stake, impact, dependency, and risk, not a low class it gave itself.
 
     **Primary assessment:**
     - **which class counts:** the system's real class under the implementation rules, read with [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity);

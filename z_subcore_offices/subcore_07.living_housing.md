@@ -146,7 +146,7 @@ These rules are special to this office:
 
 - **Pressure recorded:** a request to change a figure, a finding, a funding choice, or an allocation is recorded and published.
 - **No gifts or sponsorship:** the office takes no gift, sponsorship, or paid service from a named party.
-- **Program money kept apart:** apart from the reserve in [§6.5 Money Kept Ready](#65-money-kept-ready), money for homes, help, and treatment comes from a budget line the assembly adopts and the Public Tax Office pays as a protected commitment, kept apart from the office's own running costs.
+- **Program money kept apart:** Apart from the reserve in [§6.5 Money Kept Ready](#65-money-kept-ready), money for homes, help, and treatment comes from a budget line the assembly adopts. The Public Tax Office pays it as a protected commitment, kept apart from the office's own running costs.
 - **Not paid by results:** no one is paid or ranked by how many homes they fund, how many sentients they move, or how little they spend on a case.
 
 <a id="4-watching-housing"></a>

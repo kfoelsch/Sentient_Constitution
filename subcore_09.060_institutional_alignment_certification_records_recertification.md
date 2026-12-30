@@ -371,7 +371,7 @@ How the risks of new material authority are handled is stated in full in [Subcor
 
 - **Readiness:** the Institution has a credible assessment of the foreseeable harms, a plan for them, a way to stop, and the capacity to carry it, in proportion to class and to the harm at stake.
 - **Silence does not clear grave risk:** authority credibly shown to risk Irreversible Harm or catastrophic harm is not cleared by silence: another forum decides it inside the Tier A windows.
-- **Unorthodox risk plans:** a plan that relies on a method not independently verified for that kind of risk gets high scrutiny, is approved only by a technical specialist forum, only on probation, and only with ongoing audit until the probationary period the forum sets is over. Being unorthodox is never by itself a blocker.
+- **Unorthodox risk plans:** A plan relying on a method not independently verified for that kind of risk gets high scrutiny and is approved only by a technical specialist forum. Approval is only on probation and with ongoing audit until the probationary period ends; being unorthodox is never a blocker.
 - **Checked in practice:** from the moment the authority is claimed or put into use, the lead forum checks whether the plan for the risks works in practice, and may add or tighten certification conditions or reopen review.
 
 <a id="43-provisional-and-full-certification"></a>
@@ -511,7 +511,7 @@ When a System Certification Record the Institution cites **fails** (a recertific
 When an Institution has a **governance violation**, review of each System in its portfolio reopens. What counts as one, and how each reopening runs, are set out in full in [Subcore 9-E §4 Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md#4-reopening-the-institutions-systems). Its guarantees are:
 
 - **What reopens and when:**
-  - **What reopens the Systems:** a material determination that the Institution's own governance failed, a denial or revocation that rests on such a failure or on the conduct of its governing authority, or an institutional cause found under rule 2 of [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications).
+  - **What reopens the Systems:** Reopening is triggered by a material determination that the Institution's own governance failed, or a denial or revocation resting on that failure or on the conduct of its governing authority. It is also triggered by an institutional cause found under rule 2 of [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications).
   - **Material only, and once:** only a material determination reopens, and each determination reopens each System once.
 - **Notice, effect, and record:**
   - **Notice at once:** the Institution's governing authority gives notice at once to the lead forum of each System's certification pass. If it does not, the forum that made the determination gives it inside the matching intake target, and the failure is a defect of accountable authority.
