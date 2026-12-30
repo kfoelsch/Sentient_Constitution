@@ -1092,7 +1092,7 @@ Integrity-trigger routing chain
 <a id="property-custody-and-incentive-separation-control-chain"></a>
 Property-custody and incentive-separation control chain
 
-*In plain terms: where an implementation pathway uses seizure, impoundment, quarantine, forfeiture, turnover incentives, bounty-like payments, or custody of restricted assets, it must keep eligibility, custody, enforcement, payout, contest, time limits, and audit records traceable and sufficiently separate to reduce false claims, collusion, selective targeting, and capture.*
+*In plain terms: some implementation pathways use seizure, impoundment, quarantine, forfeiture, turnover incentives, bounty-like payments, or custody of restricted assets. Those implementation pathways must keep eligibility, custody, enforcement, payout, contest, time limits, and audit records traceable and sufficiently separate to reduce false claims, collusion, selective targeting, and capture.*
 
 - **What it is**
   - **In scope:** Where an implementation pathway uses seizure, impoundment, quarantine, forfeiture, voluntary turnover incentives, bounty-like payments, custody of restricted assets, or comparable compliance-linked deprivation, that implementation pathway must:

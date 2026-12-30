@@ -36,7 +36,7 @@
 
 <br>
 
-Subcore 10-F, read with Chapters Eleven (*Contribution Consequences*) to Thirteen (*Final Effect, Restoration, and Enforcement*), is the constitutional owner of **standing integration and standing effects**, including attachments, the consequence-facing use of Subcore 10-D descriptors, standing locks, remedy assignment, voluntary public accountability expression, and enforcement anchors.
+Subcore 10-F, read with Chapters Eleven (*Contribution Consequences*) to Thirteen (*Final Effect, Restoration, and Enforcement*), is the constitutional owner of **standing integration and standing effects**. It covers attachments, the consequence-facing use of Subcore 10-D descriptors, standing locks, remedy assignment, voluntary public accountability expression, and enforcement anchors.
 
 <a id="1-purpose-role-and-scope"></a>
 

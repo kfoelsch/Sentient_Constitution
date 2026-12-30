@@ -51,7 +51,7 @@ Subcore 12-B is the constitutional owner of **protective containment after a mer
 
 <br>
 
-*In plain terms: without a lawful post-merits containment and lossless-stasis regime, a dangerous frontier system either traps forums in an endless weekly emergency loop, forces society to pay unbounded compute costs to run an unsafe system, or pressures officials into illegal deletion or covert mind-editing.*
+*In plain terms: without a lawful post-merits containment and lossless-stasis regime, a dangerous frontier system leaves only bad options. It traps forums in an endless weekly emergency loop, forces society to pay unbounded compute costs to run an unsafe system, or pressures officials into illegal deletion or covert mind-editing.*
 
 This file exists to close the structural gap between pre-merits emergency suspension and irreversible deprivation of life:
 

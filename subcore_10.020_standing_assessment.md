@@ -74,7 +74,7 @@ Subcore 10-B is the constitutional owner of **the verified factual record (Quest
 
 *In plain terms: standing is worked out by answering three questions in order. This file sets out the three questions and answers the first: what happened? It writes down what happened and holds the Standing Record. Allegations, popularity, and dispute narratives are not answers to that question, and filing a case is not standing by itself. How good or how harmful it was is measured in Subcore 10-D, on two separate tracks, never one net score. Do not infer facts from a desired rating, and do not choose a rating to justify a desired consequence.*
 
-**Purpose:** This file opens the standing pipeline. It states the three questions (**section 3**) and answers Question 1: it establishes a bounded, contestable account of what happened, identifying the subject, the event or pattern, the time period, the verified facts, and the Standing Record's status before any rating or consequence is considered (**section 4**). Verified help and verified violations use separate Standing Records, so one cannot erase the other.
+**Purpose:** This file opens the standing pipeline. It states the three questions (**section 3**) and answers Question 1 by establishing a bounded, contestable account of what happened (**section 4**). That account identifies the subject, the event or pattern, the time period, the verified facts, and the Standing Record's status before any rating or consequence is considered. Verified help and verified violations use separate Standing Records, so one cannot erase the other.
 
 **Role:** This file produces the verified Standing Record that the rest of the pipeline takes as fixed:
 
