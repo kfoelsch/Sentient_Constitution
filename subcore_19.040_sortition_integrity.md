@@ -741,6 +741,7 @@ Each side draws in its own room, which shares no wall, window, or air duct with 
 These rules protect the tools used in all four draws:
 
 - **Tamper-resistant tools:** the tokens, containers, and every other tool used to draw are built so that tampering is hard to do and leaves a visible mark. The on-site team of [§9.5 The On-Site Team](#95-the-on-site-team) certifies them before and after the draw. It confirms that the tokens match in size, weight, and feel, and that no container or tool favors any of them;
+- **Weighed first:** each room has a mechanical scale with no electronic parts, which is checked against known weights. Just before use, the tokens are weighed on it in front of the observers, and any token that does not match the others stops the draw until the set is replaced;
 - **Drawn unseen:** tokens are mixed in, and drawn from, a cloth bag or something similar that no one can see into. The empty bag is turned inside out and shown to the observers before the tokens go in and again after the draw; and
 - **Set picked by lot:** several sets of tools are sealed after they are certified, and the set each side uses is picked by lot just before the draw.
 
