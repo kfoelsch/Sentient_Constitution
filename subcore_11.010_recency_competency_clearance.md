@@ -284,7 +284,7 @@ A license or clearance requirement must pass the Avoidable Burden test and be ad
 
 - **Avoidable Burden test (nothing lighter protects them):**
   - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
-  - The institution that adopts the requirement shows, on the Public Risk Office's finding, that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
+  - The institution that adopts the requirement shows, on the Public Risk Office's finding, that it is necessary and proportionate to the harm in the finding. It must show that disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
   - The test is applied to each listed act and each practice level.
   - The lesser the harm in the finding, the more likely a lighter measure is enough.
 - **Decided in the open:**
@@ -480,7 +480,7 @@ A host's terms and conduct are checked against open-route guarantees, anti-fixin
 - **Open routes:**
   - **No closed shop:** No practitioner is required to join any host, and no host is the only route.
   - **A direct route:**
-    - A practitioner who does not want to join, or whom no host will admit, publishes their own System Charter or Institutional Charter and Charter Role Map, places verify-or-authorize with an independent verifying authority and the record seat with a custodian, both outside their control line, and has a forum for contest.
+    - A practitioner who does not want to join, or whom no host will admit, publishes their own System Charter or Institutional Charter and Charter Role Map. They place verify-or-authorize with an independent verifying authority and the record seat with a custodian, both outside their control line, and have a forum for contest.
     - A public registry may serve as the custodian. The verifying authority and custodian may not check one another's acts as a closed pair. The direct route stays open even where a host of last resort exists. A host that refuses admission states its reasons, and the refusal can be contested in a forum.
   - **A host of last resort:** The adopting document designates, funds, and publishes a public host of last resort for each listed act.
     - **Admission, refusal, and dues:**

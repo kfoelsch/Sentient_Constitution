@@ -1048,7 +1048,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 <a id="independence-c"></a>
 <a id="independent-c"></a>
 - **What must hold**
-  - **Primary failure:** Treat a seat, body, system, or tool as independent because of a different title, office, employer, legal entity, signature, committee, internal label, nominal recusal, or tool-generated attestation, when it sits inside the Material Control Line of the party whose act is at issue or is itself an interested party.
+  - **Primary failure:** Treat a seat, body, system, or tool as independent because of a different title, office, employer, legal entity, signature, committee, internal label, nominal recusal, or tool-generated attestation. That fails when it sits inside the Material Control Line of the party whose act is at issue or is itself an interested party.
     - A second signature does not resolve the failure.
   - **Secondary failure:** Assert that a holder is not independent from expertise, advice, professional association, shared infrastructure, or appointment history alone, without showing practical control or a material stake in the particular act.
 

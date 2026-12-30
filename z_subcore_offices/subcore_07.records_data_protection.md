@@ -203,7 +203,7 @@ The office enforces three high-priority protective boundaries:
 
   It petitions a Technical Forum Domain for immediate halt orders where non-access boundaries are violated.
 - **Data-broker transparency:** any entity that buys, sells, or aggregates personal or behavioral data of sentients with whom it has no direct relationship registers in a public Data-Broker Registry kept by the office, with one-step universal opt-out and deletion verification.
-- **Likeness and training-data compliance:** the office investigates non-consensual capture or commercial use of a sentient's likeness, experiential data, or creative works under [Article IX-A](../core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) and [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), and refers verified violations to forums.
+- **Likeness and training-data compliance:** The office investigates non-consensual capture or commercial use of a sentient's likeness, experiential data, or creative works and refers verified violations to forums. Those rights sit in [Article IX-A](../core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*) and [Article IX-D](../core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*).
 
 <a id="7-working-with-the-other-offices"></a>
 ### 7. Working with the Other Offices

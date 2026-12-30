@@ -388,7 +388,7 @@ Informal group status never blocks an individual claim, and violation Standing R
   - **Informal groups:** A group with no [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter), or one that is not an Institution at all, does not block its members.
   - **Each participant:** May seek recognition as an individual claimant for work done in the group or outside it.
   - **What the Standing Record covers:** It concerns the participant's contribution and not the group's standing.
-  - **Example, a quilting circle:** A quilting circle that gives quilts to newly arrived refugees is the pattern: each quilter may seek a Standing Record, verified by an independent relying body such as the agency that receives the quilts, and the circle needs no System Charter or Institutional Charter for that.
+  - **Example, a quilting circle:** A quilting circle that gives quilts to newly arrived refugees illustrates the pattern. Each quilter may seek a Standing Record, verified by an independent relying body such as the agency that receives the quilts, and the circle needs no System Charter or Institutional Charter for that.
 - a violation Standing Record can arise in the same informal settings, and the seats stay separate there too:
   - **Example, a bar incident:** Someone films another sentient in a bar who becomes drunk, disorderly, and violent, though no one is physically harmed.
     - **The facts:**

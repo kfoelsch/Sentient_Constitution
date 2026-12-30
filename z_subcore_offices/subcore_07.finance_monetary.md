@@ -220,7 +220,7 @@ The office may provide emergency liquidity only under strict published condition
 
 - **Solvent and collateralized:** lending goes only to an institution independently assessed as solvent by the [Public Financial Supervision Office](subcore_07.finance_financial_supervision.md#public-financial-supervision-office), against verifiable collateral valued with published haircuts and at a penalty rate above normal market terms.
 - **No equity bailouts:** liquidity facilities never shield insolvent owners, creditors, or executives from loss. Resolution of an insolvent institution belongs to the prudential supervision and resolution process, not to monetary printing.
-- **Delayed full disclosure:** to avoid triggering a bank panic during an acute crisis, borrower identities may wait for a published emergency-disclosure lag set in adopted implementation text after facility closure, while aggregate facility volume is published weekly and the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) sees every loan in full at once.
+- **Delayed full disclosure:** To avoid triggering a bank panic during an acute crisis, borrower identities may wait for a published emergency-disclosure lag set in adopted implementation text after facility closure. Meanwhile, aggregate facility volume is published weekly and the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) sees every loan in full at once.
 
 <a id="62-prohibition-of-monetary-financing"></a>
 #### 6.2 Prohibition of Monetary Financing

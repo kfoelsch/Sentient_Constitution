@@ -230,7 +230,7 @@ Where an institution is involved, Institutional Forums:
 
 **Constitutional and residual stakes:**
 
-- Keep the questions Chapter Fifteen (*Standards, Routing, and Forum Cases*) gives them: whether constitutional text is valid, what it means, and whether a class-wide fix must restructure governance, along with any other question whose main stake Chapter Fifteen (*Standards, Routing, and Forum Cases*) gives to a family not named above;
+- Keep the questions Chapter Fifteen (*Standards, Routing, and Forum Cases*) gives them: whether constitutional text is valid, what it means, and whether a class-wide fix must restructure governance. Also keep any other question whose main stake Chapter Fifteen (*Standards, Routing, and Forum Cases*) gives to a family not named above;
 - Answer the constitutional questions the lead forum sends them for ruling under [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling): a question of validity, a structural question about restructuring governance, or a conflict among lower panels on a constitutional point.
   - Until they answer, the lead forum cannot treat that point as finally resolved ([§5 Default Sequence](#5-default-sequence), step 5); and
 - Technical expertise and Integrity coordination must not take those questions over.

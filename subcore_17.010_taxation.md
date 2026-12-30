@@ -325,7 +325,7 @@ The effective tax rate is measured across the full corporate group and treats pa
 - **Effective tax rate:** the tax on profits paid to every tier of the polity for the tax period, divided by the business's profit for the same period as shown in its financial accounts.
 - **The whole group:** every entity of the same group in the polity is counted together.
 - **No profit, nothing owed:** a business with no profit for the period owes nothing under the floor.
-- **Payable credits count as grants:** a credit that is paid out in cash within the **payable-credit period**, which is four years from when it is earned, whether or not tax is owed, is treated as a grant and not as a cut in tax when the floor is measured. It is reported as spending in the budget.
+- **Payable credits count as grants:** A credit paid out in cash within the **payable-credit period** (four years from when it is earned), whether or not tax is owed, counts as a grant. It is not a cut in tax when the floor is measured, and it is reported as spending in the budget.
 
 <a id="453-holding-the-floor"></a>
 

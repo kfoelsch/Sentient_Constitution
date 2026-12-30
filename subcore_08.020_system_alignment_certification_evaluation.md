@@ -2042,7 +2042,7 @@ Reviewers must go by what the products and services actually do and by documente
 
 A system's class decides how deep the review goes. It never makes a durable-use duty too small to count, and duties split across products, entities, or support periods are judged as one under [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle). Wherever the materiality trigger is met:
 
-- Where the products supply, monitor, or control survival essentials or Safe Conditions (such as heating, water treatment, medical devices, or the equipment of a livelihood), the System Certification Record must carry the strongest evidence that they can be repaired and will keep working or hand off cleanly if the operator stops.
+- This applies where the products supply, monitor, or control survival essentials or Safe Conditions (such as heating, water treatment, medical devices, or the equipment of a livelihood). In those cases, the System Certification Record must carry the strongest evidence that they can be repaired and will keep working or hand off cleanly if the operator stops.
   - **Article III-A** (*Survival*) is at stake.
 - Where many sentients or systems rely on one operator's services to keep their products working, certification must examine continuity plans and shutdown paths at a depth that matches that dependency, and reconsider the system's class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation) where the dependency is hard to replace.
 

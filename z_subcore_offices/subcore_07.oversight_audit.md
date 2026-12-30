@@ -195,7 +195,7 @@ The office verifies protected funding floors, missed-window logs, and fiscal fig
 The office verifies assembly pay benchmarks and places the Public Compensation Office's own roles:
 
 - **Assembly pay figures:** the area wage and real median income figures that the Public Information Office publishes to set assembly members' pay under [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay);
-- **The pay office's own pay:** the office places the roles of the Public Compensation Office in the pay categories of [Public Compensation Office §4 Public Pay Schedule](subcore_07.finance_compensation.md#4-public-pay-schedule), by the same published rule that places every other role, and verifies their pay, so that the Public Compensation Office never sets its own pay. It places no other role;
+- **The pay office's own pay:** The office places the roles of the Public Compensation Office in the pay categories of [Public Compensation Office §4 Public Pay Schedule](subcore_07.finance_compensation.md#4-public-pay-schedule), by the same published rule that places every other role. It verifies their pay so that the Public Compensation Office never sets its own pay, and places no other role;
 
 <a id="414-certification-and-disclosures"></a>
 ##### 4.1.4 Certification and Disclosures
@@ -357,7 +357,7 @@ For this office:
 
 - **Public trail:** its methods, verification calendar, findings, flags, corrections, and referrals.
 - **Yearly report:** the figures it verified, the flags it raised, the corrections made, the referrals and their outcomes, and the audits of last resort it carried out.
-- **Audit of the auditor:** within each method-review interval, the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its own decision-makers and staff are audited by a panel drawn by lot from every sentient who holds a [competency clearance](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing.
+- **Audit of the auditor:** Within each method-review interval, an independent panel audits the office's methods and findings, its own integrity control map and integrity trigger log, and the disclosures of its decision-makers and staff. That panel is drawn by lot from every sentient who holds a [competency clearance](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) for auditing.
 
   The office does not choose its auditors. These sentients are left out of the draw:
   - anyone with a conflict of interest in the office or its findings;

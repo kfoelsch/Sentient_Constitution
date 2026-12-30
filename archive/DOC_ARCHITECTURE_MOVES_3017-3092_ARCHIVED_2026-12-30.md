@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3091
+# Archived doc_architecture move history: moves 3017–3092
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -186,3 +186,5 @@ There are two limits. A caseload that ten members cannot carry is named as a rea
 The subsections that followed it hold for all three draws, so they became §11 Draw Safeguards (old §9.4 to §9.9 are now §11.1 to §11.6). Monthly Vacancy Draws moved from §9.10 to §9.3, so §9 keeps which draws are held, how each works, and when vacancies are filled. Section 9 states that §10 and §11 are part of its rules, so files that cite §9 for the whole set need no change. Links to the renumbered subsections were repointed.
 
 **Three thousand and ninety-first move (Split 12 score-13 unsigned pure-prose very-long-sentence readability candidates in subcore_10 through subcore_14 files — readability top-candidates batch 14, antigravity, asked in session, 2026-12-29; readability only, zero meaning change).** Split 12 score-13 unsigned pure-prose `very-long-sentence` candidates into shorter sentences across `subcore_10.010_standing_record_event_types_fields_custody.md`, `subcore_10.030_route_descriptor_constitutional_input_tables.md`, `subcore_10.040_standing_measurement.md`, `subcore_11.010_recency_competency_clearance.md`, `subcore_12.030_consequence_orders_dissolution.md` (2), and `subcore_14.010_misconduct_pattern_applications.md` (6) (reducing the widened score-13 backlog from 56 to 44); refreshed AI indexes (`validate_ai_manifests.py --refresh`). Zero constitutional meaning changed and zero custodian-signed-off files touched.
+
+**Three thousand and ninety-second move (Break Subcore 19-D §10.1 into numbered subsections, custodian, asked in session, 2026-12-29; does not change meaning).** Subcore 19-D §10.1 Facilities, Pools, and Crews now has four numbered subsections: Facilities, Pools, Crews, and Picking the Next Crew. The rules are the same. Two links in §11.1 now point to the exact subsection.

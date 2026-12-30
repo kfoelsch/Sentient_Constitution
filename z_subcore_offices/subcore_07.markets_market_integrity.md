@@ -184,7 +184,7 @@ The office investigates and tests market offerings against [Article II](../core_
   - [Article II-A](../core_04.000_rights_part_a.md#article-ii-a-material-stewardship-and-lifecycle-honesty) (*Material Stewardship and Lifecycle Honesty*);
   - [Article II-B](../core_04.000_rights_part_a.md#article-ii-b-repair-maintenance-and-independent-servicing) (*Repair, Maintenance, and Independent Servicing*); and
   - [Article II-C](../core_04.000_rights_part_a.md#article-ii-c-designed-obsolescence-and-incentive-discipline) (*Designed Obsolescence and Incentive Discipline*).
-- **Post-sale access and operator shutdown:** it investigates unlawful retroactive feature removal, hidden recurring charges, and failure to provide transition or local-use continuity when an operator shuts down a networked product under [Article II-D](../core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) (*Post-Sale Access and Subscription Integrity*) and [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*).
+- **Post-sale access and operator shutdown:** It investigates unlawful retroactive feature removal, hidden recurring charges, and failure to provide transition or local-use continuity when an operator shuts down a networked product. Those duties come from [Article II-D](../core_04.000_rights_part_a.md#article-ii-d-post-sale-access-and-subscription-integrity) (*Post-Sale Access and Subscription Integrity*) and [Article II-F](../core_04.000_rights_part_a.md#article-ii-f-continuity-and-operator-shutdown) (*Continuity and Operator Shutdown*).
 
 <a id="52-portability-and-interoperability"></a>
 #### 5.2 Portability and Interoperability

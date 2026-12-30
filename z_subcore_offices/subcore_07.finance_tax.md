@@ -65,7 +65,7 @@ Public Tax Office is the constitutional owner of **revenue administration**, **f
   - payments that keep sentients at the survival floor, essential treatment, [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education), the protected funding floors, and the emergency capacity reserves are paid before other spending;
 - *Debt ceiling, standby brake, and audit:*
   - public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
-  - the office warns well before debt reaches the ceiling, and the moment debt passes it, taxes the assembly enacted in advance switch on, step by step, only on those most able to pay and never below the survival floor, until the assembly replaces them with measures of its own; and
+  - the office warns well before debt reaches the ceiling. The moment debt passes it, taxes the assembly enacted in advance switch on step by step — only on those most able to pay and never below the survival floor — until the assembly replaces them with measures of its own; and
   - the office sets no tax, adopts no budget, and borrows nothing, and its figures are verified by the Public Audit Office.
 
 <a id="2-why-the-public-tax-office-exists"></a>

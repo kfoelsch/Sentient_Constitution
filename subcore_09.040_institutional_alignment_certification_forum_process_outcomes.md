@@ -334,7 +334,7 @@ Two points are specific to an Institution:
 [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) applies to an Institution, with the roles and added factors set out in full in [Subcore 9-C §5 Remediation Readiness Factors](subcore_09.030_institutional_certification_seats_sequence_readiness.md#5-remediation-readiness-factors). Its guarantees are:
 
 - **No judging its own readiness:** the Institution's governing authority carries the case and supplies the evidence. The lead Integrity Forum decides the finding.
-- **Institution-specific factors:** willingness and capacity are judged on Subcore 8-D's factors and on what only an Institution can do, such as changing its own reward structure, replacing an office-holder found not authentic, restoring independent seat placements, and having the authority, funds, staff, and succession plan for the work.
+- **Institution-specific factors:** Willingness and capacity are judged on Subcore 8-D's factors and on what only an Institution can do. That includes changing its own reward structure, replacing an office-holder found not authentic, restoring independent seat placements, and having the authority, funds, staff, and succession plan for the work.
 - **Verifiable correction only:** a correction that no independent verifying authority can test, with the access and time it is actually given, is not capacity.
 - **One System, one readiness check:** an Institution that runs exactly one System gets one readiness check, which states its denial grounds separately for the System and the Institution.
 

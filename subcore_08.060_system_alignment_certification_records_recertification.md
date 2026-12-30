@@ -440,7 +440,7 @@ Classification misalignment, overdue reviews, System Charter mismatches, or inst
   - classification misalignment.
 - **System Charter and operator governance:**
   - a [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) amendment, a mismatch between the System Charter and behavior, operation materially outside chartered scope, or an overdue scheduled System Charter review;
-  - a governance violation of an Institution whose [portfolio](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i33-portfolio) includes the System, as [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) defines it (a determination that its governance failed, a denial or revocation of the Institution on a governance-related ground, or a cause finding that places another System's misalignment in the Institution).
+  - a governance violation of an Institution whose [portfolio](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i33-portfolio) includes the System, as [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) defines it. That includes a determination that its governance failed, a denial or revocation of the Institution on a governance-related ground, or a cause finding that places another System's misalignment in the Institution.
 
     Only a material one reopens.
 

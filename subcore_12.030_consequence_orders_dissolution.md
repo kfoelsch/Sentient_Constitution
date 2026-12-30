@@ -127,7 +127,7 @@ The Chartered Party is told what is wrong, answers, and gets a bounded window to
 - *Notice, response, resolution window, and anti-stalling:*
   1. **Notice** states the trigger, the risk finding, the proposed rung, the evidence relied on, the route to respond, and what a resolution would look like.
   2. **Response:** the Chartered Party has the response window to answer, contest the facts, or propose a resolution plan:
-     - The response window is the intake target of the Tier that matches the Chartered Party's class (Class A, B, C, L, or P takes Tier A, B, C, L, or P), counted from notice, and is the same window as in [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check).
+     - The response window is the intake target of the Tier that matches the Chartered Party's class (Class A, B, C, L, or P takes Tier A, B, C, L, or P), counted from notice. It is the same window as in [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check).
   3. **Resolution window:** the outer bound of the matching tier, counted from notice, with one good-faith extension of up to the length of the resolution window only on a showing of good-faith progress and no continuing harm. A sentient outside the Chartered Party's control line verifies the resolution.
   4. **No credit for stalling:** time spent in obstruction extends no window. A pattern of late, partial, or cosmetic responses is itself a fact under [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1.
 - *Watch period, emergency skip, and outer bounds:*
@@ -287,7 +287,7 @@ These rules apply on the trigger in [§3 Opening a Consequence Matter](#3-openin
      - *Non-culpable claims, blameless owners, and at-fault forfeiture:*
        - non-culpable creditors, dependents, and good-faith third parties, with the protections in [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*);
        - owners and members who were not at fault, in proportion to their stake; and
-       - a share of the assets that would go to an owner or insider found at fault, or to an entity caught by the lock in item 10, goes instead to any unpaid remedy and then to the remedy system or receiver the forum names (**CI-18.210** (*Remedy systems and institutional redress capacity*)):
+       - a share of the assets that would go to an owner or insider found at fault, or to an entity caught by the lock in item 10, goes instead to any unpaid remedy. Any remainder goes to the remedy system or receiver the forum names (**CI-18.210** (*Remedy systems and institutional redress capacity*)):
          - fault is found separately for each owner or insider named, on the standard of **Article XXIX-B** (*Restriction Floors*), with notice and a hearing;
          - an *insider* is an officer, a controlling holder, or a related party of the Chartered Party; and
          - an ordinary worker's wage claim is never excluded;
