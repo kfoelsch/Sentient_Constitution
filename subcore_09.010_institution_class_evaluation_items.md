@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 9-A is the constitutional owner of the **detailed tests of an Institution's evaluation**: the factors that set its class, the full test for each of the eight whole-institution items and for the two further parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), and the trigger and governing evaluation for each Rights-Floor and domain protection.
+Subcore 9-A is the constitutional owner of the **detailed tests of an Institution's evaluation**. It covers the factors that set an Institution's class, plus the full test for each of the eight whole-institution items and for the two further parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation). It also states the trigger and governing evaluation for each Rights-Floor and domain protection.
 
 ---
 

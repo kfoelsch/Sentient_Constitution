@@ -1619,7 +1619,7 @@ Published family funding and aggregate reporting keep the custodian independent 
 Class-matched clocks and fallback routing keep custody moving when capacity is exceeded or a seat is compromised:
 
 - **Clocks and capacity:**
-  - **Answer:** It accepts custody, or refers the Standing Record, within the **intake target** of the Tier that matches the Chartered Party's class (Class A, B, C, L, or P takes Tier A, B, C, L, or P), counted from the day the authorization reaches it or, for a transfer, the day the transfer is requested.
+  - **Answer:** It accepts custody, or refers the Standing Record, within the **intake target** of the Tier that matches the Chartered Party's class (Class A, B, C, L, or P takes Tier A, B, C, L, or P). The clock is counted from the day the authorization reaches it or, for a transfer, the day the transfer is requested.
     - The Backup Record Authority's window runs first and this one runs after it, and both stay inside the matter's tier window, never on top of it.
   - **Silence:**
     - If it has not answered by then, the Standing Record goes to a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), which holds it or names a holder that passes the tests in [Subcore 10-B §7.10 Who May Hold a Standing-Record Seat](subcore_10.020_standing_assessment.md#710-who-may-hold-a-standing-record-seat), and the subject, a claimant, or a challenger may take it there at once.
