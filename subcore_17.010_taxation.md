@@ -117,7 +117,7 @@ Every tax must be practical for taxpayers to understand and pay and efficient to
   - **Convenient:** the tax is collected at a time and in a way that suits those who pay it, such as at the time of payment or receipt.
 - **Efficient:**
   - **Cheap to run:** the cost of collecting the tax and the cost to taxpayers of complying are small compared with what it raises. Both are estimated and published.
-  - **Neutral:** the tax does not steer choices about work, saving, investment, or how to organize a business, except where steering is the stated purpose of a tax under [§4.3 Taxes on Harm](#43-taxes-on-harm) or of a strategic-development incentive under [§4.6 Tax Incentives](#46-tax-incentives).
+  - **Neutral:** The tax does not steer choices about work, saving, investment, or how to organize a business. The sole exception is where steering is the stated purpose of a tax under [§4.3 Taxes on Harm](#43-taxes-on-harm) or of a strategic-development incentive under [§4.6 Tax Incentives](#46-tax-incentives).
 
 <a id="33-dependable"></a>
 

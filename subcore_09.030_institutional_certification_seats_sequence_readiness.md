@@ -101,7 +101,7 @@ This section is how institutional certification applies the [Chapter Six §3 Fou
 
 **Self-placement.** The Institution publishes the map that places the record seat and the contest seat for its own certification.
 
-- **Invalid placement** ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)): a placement of either seat inside the Institution's own Material Control Line is not a valid placement for an Institutional Certification Record in which the Institution is the subject, whatever the map says.
+- **Invalid placement** ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)): Placing either seat inside the Institution's own Material Control Line is not a valid placement for an Institutional Certification Record where the Institution is the subject. That holds whatever the map says.
 - **Routing:** the certification pass then routes as [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) provides. The seat's work goes to the independent route the Charter Role Map names, and the seat does not pass to the Institution or to anyone in its control line.
 - **Finding:** the defective placement of the seat is itself a finding under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation).
 

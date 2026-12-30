@@ -148,7 +148,7 @@ The first four items test the Institutional Charter, System portfolio, authority
      - cumulative extraction from shared foundations; and
      - any arrangement that splits one function into parts so that each part escapes a class or a duty.
 3. **Accountable authority:**
-   - Each authority the Institution exercises over others is attributable to an accountable office that can be named, and that office is answerable under the rules of [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) and **CI-6.205 §3** (*authority chain and delegation controls*).
+   - Each authority the Institution exercises over others is attributable to an accountable office that can be named. That office is answerable under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) and **CI-6.205 §3** (*authority chain and delegation controls*).
    - A change of ownership, control, or structure does not release responsibility ([Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes)).
 4. **Rewards and incentives:**
    - The Institution's own pay, promotion, targets, and rewards are put to the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): what the structure actually rewards, and whether that points toward the Constitution's two aims or away from them.

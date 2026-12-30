@@ -157,7 +157,7 @@ The office maintains a public Market Concentration Register across essential goo
 
 Proposed mergers, acquisitions, and exclusive-control agreements above published thresholds are notified to the office before closing:
 
-- **Independent assessment:** within a published review window set in adopted implementation text, the office assesses whether the transaction would cross a consolidation ceiling, raise switching costs, acquire a nascent competitor to shelve it, or impair info-sphere plurality under [Article XXII-A](../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*).
+- **Independent assessment:** Within a published review window set in adopted implementation text, the office assesses whether the transaction would cross a consolidation ceiling, raise switching costs, or acquire a nascent competitor to shelve it. It also assesses whether it would impair info-sphere plurality under [Article XXII-A](../core_04.030_rights_part_d.md#article-xxii-a-info-sphere-plurality-and-anti-monopoly) (*Info-Sphere Plurality and Anti-Monopoly*).
 - **Forum referral and interim hold:** where the office finds a material violation of the consolidation ceiling or anti-domination floor, it publishes its assessment and petitions an Institutional Forum for an interim hold and binding block or divestiture order.
 
 <a id="5-durable-use-repair-and-anti-lock-in-investigations"></a>

@@ -35,7 +35,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 **Role:** Where it sits:
 
 - **What it does:**
-  - **One office, two registries:** holding both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*) inside one Independent Office stops claimants from gaming the boundary between creative works and functional works.
+  - **One office, two registries:** One Independent Office holds both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*). Holding both together stops claimants from gaming the boundary between creative works and functional works.
   - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintains public expiry schedules, and publishes open-licensing fee schedules. Infringement disputes, injunctions, remedies, and misconduct proceedings belong to independent Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) forums.
 - **What it requires:**
   - **Voluntary for expressive works, disclosure-first for functional works:**

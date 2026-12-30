@@ -352,7 +352,7 @@ An Institution that decides to take on new material authority must be recertifie
 The blockers are stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority). Their guarantees are:
 
 - **What can block:**
-  - **Six blockers only** ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)): misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks.
+  - **Six blockers only** ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)): misaligned authority that no certification condition could contain, no accountability for the authority, and unresolved misalignment with no readiness to correct it. The other three are concealment, concentration of power, and not being ready for the risks.
   - **Never a blocker:**
     - the Institution's size, age, or wealth, or that it has no earlier Institutional Certification Record;
     - competition or protection of an incumbent;
@@ -480,7 +480,7 @@ Without limiting those, these are evasions of this file:
   - moving a System, an office, or a System Certification Record or Institutional Certification Record between Operating Parties under common control to avoid a finding or a trigger;
   - placing the record seat or the contest seat, or the independent route, inside the Institution's own control line;
 - **Proxies, paid reviewers, and misuse:**
-  - placing a nominee or proxy in a covered office, or hiding who controls one, so that the formation check or the office-holder item passes, including seating through a nominee a sentient who is under an Institutional Authority Standing Lock or an Interim Hold;
+  - placing a nominee or proxy in a covered office, or hiding who controls one, so that the formation check or the office-holder item passes. That includes seating through a nominee a sentient who is under an Institutional Authority Standing Lock or an Interim Hold;
   - choosing or paying a reviewer through a channel the Institution controls; and
   - using this file, in either direction, as a license or a shield: as a threshold that excludes a founder or protects an incumbent, or as a certificate offered in place of a System's own certification.
 

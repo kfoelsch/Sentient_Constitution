@@ -179,7 +179,7 @@ The office audits inter-agency data transfers and cross-system linkage:
 The office runs the single public intake for data-security incidents involving protected personal data:
 
 - **Mandatory reporting:** every public institution and every covered private operator reports unauthorized access, acquisition, alteration, or disclosure of protected personal data within a published notification window set in adopted implementation text.
-- **Notice to affected sentients:** the office verifies that affected sentients receive plain-language notice describing what data was exposed, the foreseeable risks, and concrete protective steps, and publishes a public Incident Register naming the affected operator and data-type band without publishing any sentient's personal data.
+- **Notice to affected sentients:** The office verifies that affected sentients receive plain-language notice describing what data was exposed, the foreseeable risks, and concrete protective steps. It also publishes a public Incident Register naming the affected operator and data-type band without publishing any sentient's personal data.
 - **Root-cause referral:** recurring or systemic data-security incidents are referred to the [Public Root-Cause Evaluation Office](subcore_07.technical_root_cause_evaluation.md#public-root-cause-evaluation-office) and the [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
 
 <a id="6-protecting-type-n-data-and-halting-unlawful-brokerage"></a>

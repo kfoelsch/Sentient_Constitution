@@ -60,7 +60,7 @@ Public Root-Cause Evaluation Office is the constitutional owner of the **indepen
   - **Who orders corrections:** those with authority under Subcore 2-B §8 (*Corrective and Preventive Action*), and forums, which may act on the evidence the office publishes; and
   - **An auditor's verdict:** it has only the effect that Subcore 2-B §8 (*Corrective and Preventive Action*) gives it, and may be challenged there;
 - **Compel beyond access:** use any power to compel other than the access to information that [Subcore 7-A §7.2 Access to Information](../subcore_07.010_independent_body_requirements.md#72-access-to-information) gives an Independent Office or Forum; or
-- **Turn accounts against those who give them:** let an account given to it in good faith be used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, under [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
+- **Turn accounts against those who give them:** let an account given to it in good faith be used to discipline or penalize the sentient who gave it. The sole exception is evidence of deliberate harm or concealment under [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
@@ -167,7 +167,7 @@ Independent leads are assigned on these terms:
   - **No repeat dependence:** no evaluator leads more than a published share of the analyses of any one Operating Party, so that no evaluator comes to depend on one institution's work;
 - **Sampling and capacity:**
   - **Spot checks of analyses:** It draws by lot, and publishes, a sample of at least one in ten of the other Class P and L analyses opened per year. It draws from the notices that Operating Parties give it under Subcore 2-B §7 (*Independence and Conflicts of Interest*), and assigns an independent lead to each one drawn; and
-  - **Sized to demand:** because every analysis at a Class C or higher System or Institution needs an independent lead, the office keeps the roster large enough in each field to assign one without delay, and publishes any shortage with its plan to close it.
+  - **Sized to demand:** Every analysis at a Class C or higher System or Institution needs an independent lead. The office keeps the roster large enough in each field to assign one without delay, and publishes any shortage with its plan to close it.
 
 <a id="43-how-a-correction-auditor-is-assigned"></a>
 #### 4.3 How a Correction Auditor Is Assigned

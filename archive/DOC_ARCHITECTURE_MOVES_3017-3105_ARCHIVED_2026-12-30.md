@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3017–3104
+# Archived doc_architecture move history: moves 3017–3105
 
 Archived on 2026-12-30 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -224,3 +224,5 @@ Subcore 19-D §10.1.3 now sets priority by that balance instead of the slot of o
 **Three thousand one hundred and fourth move (Weigh contributions for clearances by a table of age, custodian, asked in session, 2026-12-30; changes meaning).** The custodian asked that competency clearances also be simple enough to work out on paper. Subcore 11-A §3.1, now Weight by Age, replaces the daily formula with a short table: full weight under ten years, then half at each full ten years, and none from fifty. Chapter Eleven §3.1 says the same, and says the weight is read by hand if the Standing Network fails.
 
 The half-life and the fifty-year limit are unchanged. Between steps a contribution now weighs more than under the daily formula, never less. Chapter Eleven's sign-off is removed until the custodian renews it.
+
+**Three thousand one hundred and fifth move (Split 12 longest remaining score-12 unsigned pure-prose very-long-sentence readability candidates — readability top-candidates batch 23, antigravity, asked in session, 2026-12-30; readability only, zero meaning change).** Split the 12 longest remaining score-12 unsigned pure-prose `very-long-sentence` candidates (48–49 words) across 10 files (`subcore_08.020_system_alignment_certification_evaluation.md`, `z_corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md`, `z_corpus_institutions/ci_12.210_institutional_failure_dissolution.md`, `z_corpus_joint_structure/cjs_03.110_oversight_operations.md` (2), `z_corpus_joint_structure/cjs_03.120_participation_operations.md`, `z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md` (2), `z_subcore_definitions/systems_institutions_charters.md`, `z_subcore_definitions/truth_and_publication.md`, `z_subcore_offices/subcore_07.records_creation_and_invention.md`, and `z_subcore_offices/subcore_07.technical_research_evaluation.md`, reducing the score-12 unsigned pure-prose `very-long-sentence` backlog from 350 to 338); refreshed AI indexes (`validate_ai_manifests.py --refresh`). Zero constitutional meaning changed and zero custodian-signed-off files touched.

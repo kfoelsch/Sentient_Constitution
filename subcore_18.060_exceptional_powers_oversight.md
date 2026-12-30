@@ -333,7 +333,7 @@ Reporting from inside is protected on these terms:
 
 - **Always open:** any member, contractor, or partner of a covered body may report suspected wrongdoing, including in secret work, to the oversight panel, the review office, or an Integrity Forum, without going through its chain of command;
 - **Secrets travel safely:** a report to the panel, the review office, or an Integrity Forum that contains withheld details never violates secrecy rules;
-- **No retaliation:** no reporter may be dismissed, demoted, reassigned, investigated, or vetted again because of a good-faith report, and an act against a reporter within a published period after the report is presumed to be retaliation unless the covered body shows otherwise; and
+- **No retaliation:** No reporter may be dismissed, demoted, reassigned, investigated, or vetted again because of a good-faith report. An act against a reporter within a published period after the report is presumed to be retaliation unless the covered body shows otherwise; and
 - **Duty to report cruelty:** the mandatory reporting duty of **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-F (*Covert-Power Accountability and Remedy*) applies to every covered body.
 
 <a id="10-notice-and-remedy"></a>
@@ -352,7 +352,7 @@ Reporting from inside is protected on these terms:
 
 Those affected are told and can seek a remedy on these terms:
 
-- **Notice:** a sentient subject to a covert measure is told what was done, by whom, and how to challenge it once the measure's release date under §8 (*Act Records and Expiring Secrecy*) arrives, unless the oversight panel extends it on the same terms;
+- **Notice:** A sentient subject to a covert measure is told what was done, by whom, and how to challenge it once the measure's release date under §8 (*Act Records and Expiring Secrecy*) arrives. That applies unless the oversight panel extends it on the same terms;
 - **Cleared sentients:** where an investigation closes without a finding against the sentient, it is told so, and its access, standing, and Act Records are restored as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-B (*Counter-Espionage Scope and Pre-Crisis Protocols*) requires;
 - **Challenge:** any sentient affected may challenge a covered body's act before the forum the matter belongs to, and the covered body may not answer only that the matter is secret; and
 - **Remedy:** a remedy ordered is tracked to delivery by the Public Remedy and Restoration Office.

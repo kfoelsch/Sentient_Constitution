@@ -429,7 +429,7 @@ Handovers of a function are **chronic** when any of these holds:
 
 - **Brought automatically:** the Public Backup Office files a capacity-failure claim with an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), with its findings. Any affected sentient may file one too.
 - **What the Integrity Forum does:** it finds where the problem lies, whether in staffing, funding, methods, conflicts, or capture, and orders it fixed by a date it sets. Root-cause review under [Subcore 18-A §6 Root-Cause Evaluation](subcore_18.010_special_enforcement.md#6-root-cause-evaluation) applies.
-- **System problems go to those who set the system:** where the process is in control but out of tolerance, the order goes to the institution's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
+- **System problems go to those who set the system:** This applies where the process is in control but out of tolerance. The order goes to the institution's leadership, or to the governing authority that funds it, not to the staff who carry out the work.
 - **Handovers go on meanwhile:** the work keeps moving down the line while the problem is fixed.
 
 <a id="11-records-and-publication"></a>
