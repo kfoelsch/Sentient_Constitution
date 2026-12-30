@@ -302,4 +302,4 @@ For each essential, the responsible office publishes the following and answers f
 
 **Previous file:** [subcore_04.070_adoption_transition_architecture.md](subcore_04.070_adoption_transition_architecture.md)
 
-**Next file:** [core_05.000_charters.md](core_05.000_charters.md)
+**Next file:** [subcore_04.090_civil_calendar.md](subcore_04.090_civil_calendar.md)
