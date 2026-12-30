@@ -758,7 +758,7 @@ Structured claim-testing, reliance, and correction integrity
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in structured claim-testing, reliance, and correction integrity.
 <a id="structured-claim-testing-reliance-and-correction-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, data or lawful access limits, reviewer independence and conflicts, replication or adversarial-review status where material, and a searchable record of corrections, retractions, expressions of concern, or superseding claims
+  - **Primary measure:** provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, data or lawful access limits, and reviewer independence and conflicts. It also covers replication or adversarial-review status where material, plus a searchable record of corrections, retractions, expressions of concern, or superseding claims
 
     **Primary assessment:** Evaluation must verify provenance, methods or workflow description, uncertainty statements, funding and conflict disclosures, and data or lawful access limits. It must also verify reviewer independence and conflicts, replication or adversarial-review status where material, and a searchable record of corrections, retractions, expressions of concern, or superseding claims.
 <a id="structured-claim-testing-reliance-and-correction-integrity-c"></a>
@@ -952,11 +952,11 @@ Control-failure declaration chain
 *In plain terms: this rule applies when a material control failure affects rights pathways, contestability, continuity, evidence integrity, supervised systems, or implementation duties. The owner text must require a current declaration stating the failure, its impact, containment, remediation, and any unresolved safeguard mode.*
 
 - **What it is**
-  - **In scope:** When a material control failure affects rights pathways, contestability, continuity, evidence integrity, supervised systems, or implementation-layer duties, the owner text must require a current declaration that states the failure, impact, containment posture, remediation path, and unresolved safeguard mode.
+  - **In scope:** A material control failure may affect rights pathways, contestability, continuity, evidence integrity, supervised systems, or implementation-layer duties. When it does, the owner text must require a current declaration stating the failure, impact, containment posture, remediation path, and unresolved safeguard mode.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in control-failure declaration chain.
 <a id="control-failure-declaration-chain-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the declaration identifies reporting period, accountable publisher, affected scope, affected class or stewardship level where relevant, operating status, detection and onset dates where known, containment actions, review invocation, remediation owner, target dates, dependency risks, and recurrence against prior commitments
+  - **Primary measure:** the declaration identifies reporting period, accountable publisher, affected scope, affected class or stewardship level where relevant, operating status, and detection and onset dates where known. It also covers containment actions, review invocation, remediation owner, target dates, dependency risks, and recurrence against prior commitments
 
     **Primary assessment:** Evaluation must verify that the declaration identifies reporting period, accountable publisher, affected scope, affected class or stewardship level where relevant, operating status, and detection and onset dates where known. It must also verify containment actions, review invocation, remediation owner, target dates, dependency risks, and recurrence against prior commitments.
 <a id="control-failure-declaration-chain-c"></a>
@@ -1049,7 +1049,7 @@ Influence-contact and lobbying boundaries
 *In plain terms: an interested party may be able to materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a decision participant, staff member, facilitator, briefing source, or appointing authority. Where so, the owner text must set contact and disclosure rules while preserving lawful advocacy.*
 
 - **What it is**
-  - **In scope:** Where an [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) could materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a member, panelist, staff member, facilitator, briefing source, or appointing authority, the owner text must maintain:
+  - **In scope:** An [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) may be able to materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision. Where that could happen through contact with a member, panelist, staff member, facilitator, briefing source, or appointing authority, the owner text must maintain:
     - published contact rules, an independent contact record, disclosure of material contacts in the matter record, and routing of offers and pressure as integrity triggers;
     - post-service and prospective-role conflict rules, rules for contact made by, through, or at the scale of a system (including approach aimed at systems the covered body uses), and a lawful-advocacy carve-out.
   - **Out of scope:** open advocacy, petition, and public comment made on the matter record, as well as ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in influence-contact and lobbying boundaries.
@@ -1101,7 +1101,7 @@ Property-custody and incentive-separation control chain
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in property-custody and incentive-separation control chain.
 <a id="property-custody-and-incentive-separation-control-chain-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the link to a binding compliance finding or lawful remedial predicate, notice where feasible, contest or review pathways, custody and payout owners, conflict disclosures, anti-gaming controls, evidence-preservation records, sunset or reauthorization points, and treatment of non-culpable holders where applicable
+  - **Primary measure:** the link to a binding compliance finding or lawful remedial predicate, notice where feasible, contest or review pathways, and custody and payout owners. It also covers conflict disclosures, anti-gaming controls, evidence-preservation records, sunset or reauthorization points, and treatment of non-culpable holders where applicable
 
     **Primary assessment:** Evaluation must verify the link to a binding compliance finding or lawful remedial predicate, notice where feasible, contest or review pathways, and custody and payout owners. It must also verify conflict disclosures, anti-gaming controls, evidence-preservation records, sunset or reauthorization points, and treatment of non-culpable holders where applicable.
 <a id="property-custody-and-incentive-separation-control-chain-c"></a>

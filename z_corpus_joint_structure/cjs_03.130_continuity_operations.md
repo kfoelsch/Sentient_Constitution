@@ -372,7 +372,7 @@ Closed-format justification and open-format Adoption Transition controls
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in closed-format justification and open-format Adoption Transition.
 <a id="closed-format-justification-and-open-format-adoption-transition-controls-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** the recorded justification for each material closed format, interface, or protocol, the open alternatives considered, the open export offered and its disclosed losses, format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period
+  - **Primary measure:** the recorded justification for each material closed format, interface, or protocol, the open alternatives considered, and the open export offered and its disclosed losses. It also covers format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period
 
     **Primary assessment:** Evaluation must verify the recorded justification for each material closed format, interface, or protocol, along with the open alternatives considered and the open export offered with its disclosed losses. It must also verify format documentation or escrow, review dates, and migration-plan milestones against the applicable Adoption Transition period.
 <a id="closed-format-justification-and-open-format-adoption-transition-controls-c"></a>
@@ -385,7 +385,7 @@ Collection-time exportability and continuity-critical data integrity
 *In plain terms: Continuity-critical data must be exportable under disclosed paths unless protected boundaries or lawful non-disclosure require a limit; disclose limits and lawful substitutes before commitment.*
 
 - **What it is**
-  - **In scope:** Systems must not collect or retain continuity-critical sentient data in forms that cannot be exported, migrated, or transferred under disclosed continuity and export paths, except where **Necessity** requires confidentiality, security, **Type N** or comparable protected-boundary constraints, or lawful non-disclosure.
+  - **In scope:** Systems must not collect or retain continuity-critical sentient data in forms that cannot be exported, migrated, or transferred under disclosed continuity and export paths. Exceptions apply only where **Necessity** requires confidentiality, security, **Type N** or comparable protected-boundary constraints, or lawful non-disclosure.
     - Where export is limited, the limitation, scope, and any lawful substitute export path must be disclosed before commitment.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in collection-time exportability and continuity-critical data integrity.
 <a id="collection-time-exportability-and-continuity-critical-data-integrity-a"></a>

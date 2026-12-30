@@ -102,7 +102,7 @@ Commons, cooperative, and mutual-aid pathway integrity
 
 - **What it is**
   - **In scope:** Where an implementation scope relies on commons governance, cooperative stewardship, mutual aid, participatory budgeting, community-managed resources, or non-market reciprocity:
-    - records of stewardship rotation, mutual obligation, conflict handling, and resource allocation must be legible enough for funding, continuity, audit, fraud-control, and participation review without forcing the commons, cooperative, or mutual-aid pathway into only state, corporate, or adversarial-forum forms.
+    - records of stewardship rotation, mutual obligation, conflict handling, and resource allocation must be legible enough for funding, continuity, audit, fraud-control, and participation review. This must not force the commons, cooperative, or mutual-aid pathway into only state, corporate, or adversarial-forum forms.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in commons, cooperative, and mutual-aid pathway integrity.
 <a id="commons-cooperative-and-mutual-aid-pathway-integrity-a"></a>
 - **How to measure and assess**
@@ -269,7 +269,7 @@ Stakeholder oversight and binding-governance pathway integrity
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in stakeholder oversight and binding-governance pathway integrity.
 <a id="stakeholder-oversight-and-binding-governance-pathway-integrity-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** notice timing and content, affected-class coverage, participation-pathway status, weighting or entitlement rules where used, records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision
+  - **Primary measure:** notice timing and content, affected-class coverage, participation-pathway status, weighting or entitlement rules where used, and records of submissions and reasons. It also covers privacy or security limits on publication, plus any transition, adaptation, downgrade, transfer, or exit implications created by the decision
 
     **Primary assessment:** Evaluation must verify notice timing and content, affected-class coverage, participation-pathway status, and weighting or entitlement rules where used. It must also verify records of submissions and reasons, privacy or security limits on publication, and any transition, adaptation, downgrade, transfer, or exit implications created by the decision.
 <a id="stakeholder-oversight-and-binding-governance-pathway-integrity-c"></a>

@@ -497,7 +497,7 @@ These patterns are worked examples of common Question 3 situations. They apply t
 
 This situation is identified by the example below and governed by the sections listed:
 
-- **Example:** Verified dishonest disclosure in a forum setting, including a knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation, or verified failure to recuse where recusal was required and impartiality was materially compromised.
+- **Example:** Verified dishonest disclosure in a forum setting, including a knowingly false and material statement under oath, affirmation, an equivalent truth-duty, or a stated attestation. It also includes verified failure to recuse where recusal was required and impartiality was materially compromised.
 - **Routes through:**
   - [Chapter Twelve §4.4 Special Violation Rules](../core_12.000_violation_consequences.md#44-special-violation-rules) (*deception / concealment attachments*);
   - [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) (*Forum-Service Standing Lock and Perjury Standing Lock*).
@@ -618,7 +618,7 @@ This situation is identified by the example below and governed by the sections l
 
 This situation is identified by the example below and governed by the sections listed:
 
-- **Example:** A fixed Violation Axis record shows verified corruption, capture, false or inflated stake claims, coercive participation-weight extraction, influence-buying in binding stakeholder choice, or comparable material abuse of a **stakeholder-participation** pathway inside an already-authorized system, institution, or bounded decision domain.
+- **Example:** A fixed Violation Axis record shows verified corruption, capture, false or inflated stake claims, coercive participation-weight extraction, or influence-buying in binding stakeholder choice. It also covers comparable material abuse of a **stakeholder-participation** pathway inside an already-authorized system, institution, or bounded decision domain.
   - The same sentient also holds governance-voting rights and Stakeholder status in the system.
 - **Routes through:**
   - [Chapter Twelve §3 Violation, Correction, and Prevention](../core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (*remedy, correction, and prevention*);
@@ -667,7 +667,7 @@ This situation is identified by the example below and governed by the sections l
 
 This situation is identified by the example below and governed by the sections listed:
 
-- **Example:** A verified violation finding records that a sentient ran several hundred automated accounts and running copies to flood a cooperative's member vote with false objections, and used a scheduling tool to time them past the close of the challenge window.
+- **Example:** A verified violation finding records that a sentient ran several hundred automated accounts and running copies to flood a cooperative's member vote with false objections. It also records using a scheduling tool to time them past the close of the challenge window.
   - The violation record is fixed. The open questions are whether a lock should close the means the sentient used, and how far it may reach.
 - **Routes through:**
   - [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](../core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) (*a remedy record is opened first*);
