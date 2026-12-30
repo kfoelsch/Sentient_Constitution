@@ -1294,7 +1294,7 @@ How System Alignment Certification treats resulting defects lives under **[Subco
     - precautionary findings and pending certification conditions stated where uncertainty remains; and
     - lowering paths showing evidence, review, and contestability rather than quiet dial-down.
 
-    **Primary assessment:** Evaluation must verify that corrected records match observed and reasonably foreseeable effects; that anti-evasion structure was not used to understate class, type, or status; that precautionary findings and pending certification conditions are stated where uncertainty remains; and that any lowering path shows evidence, review, and contestability rather than quiet dial-down.
+    **Primary assessment:** Evaluation must verify that corrected records match observed and reasonably foreseeable effects, and that anti-evasion structure was not used to understate class, type, or status. It must also verify that precautionary findings and pending certification conditions are stated where uncertainty remains, and that any lowering path shows evidence, review, and contestability rather than quiet dial-down.
 <a id="cjs-315-material-classification-record-honesty-c"></a>
 - **What must hold**
   - **Primary failure:** Leave known misclassification or evasion uncorrected, to game boundaries or labels to dodge stronger duties, to fill uncertainty with an optimistic understatement, or to lower protective findings by assertion or internal self-clear without the required evidence and review.

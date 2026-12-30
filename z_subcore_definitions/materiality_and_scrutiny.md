@@ -728,7 +728,7 @@ Implication can exist without misalignment. Misalignment always implies material
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality, through [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). This entry supplies the signal that a protected condition has dropped.
 
-    **Primary assessment:** when judging whether a protected condition has really dropped — as opposed to ordinary statistical noise or a brief blip — use ongoing trend-detection methods such as **statistical process control (SPC)** (control charts, trend and variance monitoring, and change-point detection) against published baselines, and include effects of scale and system-wide effects under [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality) and [Risk](safety_resilience_emergency.md#defc-s65-risk).
+    **Primary assessment:** when judging whether a protected condition has really dropped — as opposed to ordinary statistical noise or a brief blip — use ongoing trend-detection methods such as **statistical process control (SPC)** (control charts, trend and variance monitoring, and change-point detection) against published baselines. Include effects of scale and system-wide effects under [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality) and [Risk](safety_resilience_emergency.md#defc-s65-risk).
   - **Secondary measure:** (use these to ask whether proxies are hiding a decline):
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality)
@@ -929,7 +929,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - **use it here to ask:** whether calling something "not material" only works because the pieces were judged separately, while the connected whole would count as material;
     - **for an event affecting a sentient:** include downstream effects that travel through dependency, not only the immediate hit on that sentient.
 
-    **Secondary assessment:** alongside the primary assessment, ask whether the classification would change if the pieces were looked at together instead of one by one, including isolation, aggregation, dependency, and, for an event, downstream effects on other sentients or systems that depend on the affected sentient or on what the event disrupted.
+    **Secondary assessment:** alongside the primary assessment, ask whether the classification would change if the pieces were looked at together instead of one by one, accounting for isolation, aggregation, and dependency. For an event, also include downstream effects on other sentients or systems that depend on the affected sentient or on what the event disrupted.
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) and [Materiality Integrity Constraint](materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint), for cases where boundary games, avoided aggregation, or proxy metrics defeat an honest materiality analysis.
 
     **Tertiary assessment:** where operators lean on:

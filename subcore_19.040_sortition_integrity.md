@@ -102,7 +102,7 @@ The share of seats filled by lot depends on the institution.
 
 - Public office decision-makers are drawn from candidates who pass the office's competency gate. Temporary staff promotions cannot bypass the draw. Each technical division of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions) has its own panel drawn by lot.
 - All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§8 Seats in Independent Offices and Forums](#8-seats-in-independent-offices-and-forums). Case panels come from those members.
-- The monthly draw of [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws) fills a vacant decision seat in an independent office or forum for the rest of its term. Members may also draw their head or chair from among themselves under [§8.4 Once Drawn](#84-once-drawn).
+- The monthly draw of [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws) fills a vacant decision seat in an independent office or forum for the rest of its term. Members choose their head or chair from among themselves under [Chapter Seven §4.1 Seats and Leadership](core_07.000_independent_bodies.md#41-seats-and-leadership).
 - At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
 
 <a id="32-from-local-elections-to-regional-and-national-assemblies"></a>
@@ -575,7 +575,7 @@ Members drawn for regional or national service have the following duties and pro
 
 *In plain terms: anyone who passes the published test, has no conflict, and swears the oath can put their own name in for a seat on an independent office or forum. A public draw picks from those names, and those drawn serve one office or forum term of ten years.*
 
-The decision seats of every [Independent Office or Forum](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) are filled, and held, under the six subsections below.
+The decision seats of every [Independent Office or Forum](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) are filled, and held, under the five subsections below. [Chapter Seven §4.2 Moving to the Backup Office](core_07.000_independent_bodies.md#42-moving-to-the-backup-office) says what members may do when they leave.
 
 <a id="81-entering-the-pool"></a>
 #### 8.1 Entering the Pool
@@ -629,29 +629,42 @@ The members are drawn from the certified pool by the public draw:
 
 *In plain terms: when too few qualified sentients come forward, the search widens, first at home and then to other places. Someone from elsewhere joins only if they are willing to do the job and to move if it requires that, and the independent office or forum pays for the move there and back.*
 
-A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). These rules then apply:
+A pool is thin where fewer candidates pass than a published minimum (by default, three for each open seat). The three subsections below then apply.
 
-- **Finding more candidates:**
-  - **Wider call:** the office or forum widens and reopens the call, including to the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
-  - **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
-    - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
-    - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool;
-    - **Moving costs paid:** the office or forum pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, and of moving them back when their service ends, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
-    - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
-  - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Public Backup Office §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.planning_backup.md#54-thin-candidate-pools);
-- **While the pool is thin:**
-  - **No shortcut:** the office or forum may not lower the competency gate or appoint someone directly; and
-  - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution); and
-- **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool still too small after candidates from farther away have joined it, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
+<a id="831-finding-more-candidates"></a>
+##### 8.3.1 Finding More Candidates
+
+The office or forum looks for more candidates in these ways:
+
+- **Wider call:** the office or forum widens and reopens the call, including to the reserve corps of the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
+- **Draw from farther away:** where the pool is still thin and the seat is not an assembly seat, candidates from elsewhere join it. Assembly seats are left out because their members represent the place they come from:
+  - **Nearest first:** the pool opens to other localities in the same region, and then to other regions;
+  - **Only the willing:** a candidate from elsewhere joins only after agreeing to take on the duties of that seat and to relocate if its work requires it. Declining does not affect their place in any other pool;
+  - **Moving costs paid:** the office or forum pays the reasonable cost of moving a drawn member and their household where the work requires them to relocate, and of moving them back when their service ends, by a published schedule that is the same for every seat. The cost never counts against a candidate; and
+  - **Same rules for all:** they meet the same competency gate, oath, and conflict screen as local candidates, and have the same chance in the draw; and
+- **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Public Backup Office §5.4 Thin Candidate Pools](z_subcore_offices/subcore_07.planning_backup.md#54-thin-candidate-pools).
+
+<a id="832-while-the-pool-is-thin"></a>
+##### 8.3.2 While the Pool Is Thin
+
+Until enough candidates are found:
+
+- **No shortcut:** the office or forum may not lower the competency gate or appoint someone directly; and
+- **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution).
+
+<a id="833-other-methods"></a>
+##### 8.3.3 Other Methods
+
+A designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool still too small after candidates from farther away have joined it, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
 
 <a id="84-once-drawn"></a>
 #### 8.4 Once Drawn
 
-Once drawn, members serve without external veto:
+These rules apply once members are drawn:
 
 - **Vacancy:** a seat that falls vacant is filled from the current pool by the next monthly draw under [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws), never by appointment, for the rest of its term, so that the staggering holds;
-- **No veto:** neither the governing authority nor any institution or party the office or forum serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
-- **Leadership:** where the office or forum has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
+- **Seated by the draw:** the result of the draw seats the member, and no one's approval is needed; and
+- **Leadership:** the members choose their head or chair from among themselves, under [Chapter Seven §4.1 Seats and Leadership](core_07.000_independent_bodies.md#41-seats-and-leadership).
 
 <a id="85-terms-and-limits"></a>
 #### 8.5 Terms and Limits
@@ -670,22 +683,6 @@ One standard covers the decision seats of every Independent Office or Forum, how
   - **Short service:** a first term or a vacancy that lasted less than half of a full term does not count as the one term in a lifetime. The between-seats break still applies before they enter any pool, the same one included.
 - **Head or chair:** a head or chair serves in that role for one **leadership term**, which is five years, and the members may choose them once more. The role ends with their own seat, whichever comes first.
 - **Staff:** these limits cover decision seats only. They set no limit on how long staff may serve.
-
-<a id="86-moving-to-the-backup-office"></a>
-#### 8.6 Moving to the Backup Office
-
-*In plain terms: when their term ends, members may go straight to the Public Backup Office, so that what they know is passed on and their careers continue.*
-
-A member or staff member who leaves an Independent Office or Forum may move to the [Public Backup Office](z_subcore_offices/subcore_07.planning_backup.md#public-backup-office) at once, with no break:
-
-- **What it opens:**
-  - **The reserve corps:** they may join it under [Public Backup Office §5.3 Joining the Reserve](z_subcore_offices/subcore_07.planning_backup.md#53-joining-the-reserve), to train others and to be lent as staff to any public institution, the one they left included; and
-  - **Its own decision seats:** a former member may enter the Public Backup Office's pool without the between-seats break, by the same competency gate, oath, conflict screen, and draw as anyone else.
-- **What it does not open:**
-  - **Other decision seats:** time in the reserve corps neither shortens nor restarts the between-seats break for any other Independent Office or Forum;
-  - **A way back to power:** while lent to the office or forum they left, they train and support. They decide nothing there, and do not check or review their own past decisions;
-  - **A favor returned:** a former member who took part in a decision about the Public Backup Office itself first waits out the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), or is cleared by an independent seat in a published decision; and
-  - **A way around removal:** a sentient removed for cause, or under a standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway, may not use this route.
 
 <a id="9-public-draws"></a>
 
@@ -730,39 +727,41 @@ Each draw has two sides that work at the same time and apart. One side gives eac
 <a id="93-the-three-draws"></a>
 #### 9.3 The Three Draws
 
-*In plain terms: the first draw picks the place, the second picks the sentients who will fill the seat's draw, and the third fills the seat. Each draw also picks, from one shared pool, everyone who will draw and watch in the next one.*
+*In plain terms: the first draw picks the place, the second picks the sentients who will fill the seat's draw, and the third fills the seat. Each draw also picks everyone who will draw and watch in the next one. Every region has its own pool of sentients for this, so no crew has to travel to another region.*
 
 Every seat is filled by three draws, one after the other. Each uses the method of [§9.2 How Each Draw Works](#92-how-each-draw-works), and each has its own crew, picked by the draw before it:
 
-- **One pool:**
-  - **Who is in it:** drawers and observers come from one pool of sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
-  - **Size:** the pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
+- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§9.6 Certifying the Facility](#96-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
+- **One pool for each facility:**
+  - **Who is in it:** the drawers and observers for a facility come from its own pool of sentients who live in its region and agreed to serve, from many institutions and from the public, with no more than a published share from any one institution (by default, one twentieth of the pool);
+  - **Size:** each pool has a published minimum size (by default, one thousand sentients), large enough that no one could realistically reach its members in advance; and
   - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
 - **One crew for each draw:**
   - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three;
-  - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row; and
+  - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row. Standing by without serving does not count; and
   - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
-- **Each draw picks the next crew:** after its own result, each crew draws the next crew in the same way, with a separate set of codes:
-  - **Order:** the location draw picks the crew for the randomizer draw, which picks the crew for the selection draw, which picks the crew for the next sitting's location draw;
-  - **The very first sitting:** a one-time draw by the same method, run by the Public Audit Office, picks the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where that office is not yet seated, a second independent auditor takes its part; and
-  - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must set out or start.
+- **Each draw picks the next crew:** after its own result, each crew draws the next crew in the same way, with a separate set of codes for each crew:
+  - **Ready at each facility:** for every facility that could be chosen, the location draw picks a **standby group** of a published size from that facility's own pool. The first codes drawn form the crew for the randomizer draw. Only the group at the chosen facility serves;
+  - **Then from the same place:** the randomizer draw picks the crew for the selection draw from the rest of that group. The selection draw picks the crew for the next sitting's location draw from the pool of the same facility; and
+  - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must report to its facility or start.
+
+**The first sitting after adoption.** A one-time draw by the same method, run by the Public Audit Office, picks one facility and then, from its pool, the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where that office is not yet seated, a second independent auditor takes its part.
 
 <a id="931-the-location-draw"></a>
 ##### 9.3.1 The Location Draw
 
 The **location draw** picks the drawing facility where the other two draws are held, so that no one can prepare a place in advance:
 
-- **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§9.6 Certifying the Facility](#96-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
 - **Holding the draw:**
   - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
   - **Where:** this draw is held at the facility used for the sitting before;
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
-- **Announced late:** both sealed results stay with the Public Archives Office, unopened, until the next crew must set out. Only then are they opened and the facility announced.
+- **Kept secret until everyone is ready:** the facility is not announced when it is drawn, so that no one has time to tamper with it or wait there to pressure the crew. The Public Archives Office keeps both results sealed until every standby group has reported to its own facility. It then opens them and announces the facility, and the other groups are released.
 
 <a id="932-the-randomizer-draw"></a>
 ##### 9.3.2 The Randomizer Draw
 
-The **randomizer draw** picks the crew for the selection draw, just before that draw starts, so that no one knows in advance who will help to fill the seat. The coding group gives each member of the pool a code, and the picking group draws the codes of the new crew.
+The **randomizer draw** picks the crew for the selection draw, just before that draw starts, so that no one knows in advance who will help to fill the seat. The coding group gives each remaining member of the standby group a code, and the picking group draws the codes of the new crew.
 
 <a id="933-the-selection-draw"></a>
 ##### 9.3.3 The Selection Draw
@@ -891,9 +890,10 @@ These rules cover the institutions and groups that take part, and a draw that go
     - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
     - **Candidates:** they swear before they enter the pool, under [§8.1 Entering the Pool](#81-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
   - **No one runs its own draw:** where a seat to be filled is in the Electoral Office or the Public Archives Office, the Public Audit Office takes that office's part in the draw;
-  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
+  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share facilities and their pools of drawers and observers under [Subcore 7-A §3.8 Scaling and Shared Offices and Forums](subcore_07.010_independent_body_requirements.md#38-scaling-and-shared-offices-and-forums);
   - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw; and
-- **Afterward:**
+- **Pay and afterward:**
+  - **Paid for showing up:** every drawer and observer who reports is paid a daily rate, even if they are released without serving. Those who serve are paid twice that rate, whatever the result of the draw. The [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office) pays them, at the rate set in the published pay schedule of the [Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office);
   - **No reward:** for the **no-reward period** after the draw (by default, five years), no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new institution;
   - **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
   - **Void draw:** a void draw is held again from the location draw, with new crews, and the reason is published. A draw is void where:

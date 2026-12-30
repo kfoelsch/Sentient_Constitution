@@ -39,7 +39,7 @@
 
 Core home: 06
 
-*In plain terms: monitors and forensic helpers must not quietly decide who wins; hosting a forum's building or software does not let the host control its decisions; and published system classifications must match actual operation.*
+*In plain terms: monitors and forensic helpers must not quietly decide who wins. Hosting a forum's building or software does not let the host control its decisions. And published system classifications must match actual operation.*
 
 This file is the joint-structure implementation home for **CJS-6.105** (*Support Roles, Hosting Independence, and Classification Alignment*), covering:
 

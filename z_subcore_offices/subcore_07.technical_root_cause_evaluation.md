@@ -32,7 +32,7 @@ Public Root-Cause Evaluation Office is the constitutional owner of the **indepen
 
 *In plain terms: when something goes badly wrong, the institution that failed is the last one that should decide why. An independent office keeps trained evaluators ready, assigns them by lot so that no institution picks its own judge, leads the hardest inquiries itself, and shares what it learns with everyone doing similar work. It blames no one and punishes no one.*
 
-**Purpose:** The Public Root-Cause Evaluation Office makes sure that every root-cause analysis that [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest) requires to have an independent lead gets one, chosen so that the institution under review cannot shape the result, and that lessons from each analysis reach those who can prevent the same harm elsewhere.
+**Purpose:** The Public Root-Cause Evaluation Office makes sure that every root-cause analysis requiring an independent lead under [Subcore 2-B §7 Independence and Conflicts of Interest](../subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest) gets one, chosen so that the institution under review cannot shape the result. It also ensures that lessons from each analysis reach those who can prevent the same harm elsewhere.
 
 **Role:** Where it sits:
 

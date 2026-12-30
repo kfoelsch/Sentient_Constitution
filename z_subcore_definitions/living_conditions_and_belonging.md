@@ -750,7 +750,7 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
 
 <br>
 
-*In plain terms: if the regime you are in is materially non-compliant with this Constitution, you have a Rights-Floor right to seek refuge in a compliant regime — subject to the admission qualifier and the receiving regime's duty to consider and, where consistent with its own Rights Floor, grant refuge.*
+*In plain terms: if the regime you are in is materially non-compliant with this Constitution, you have a Rights-Floor right to seek refuge in a compliant regime. That right is subject to the admission qualifier and the receiving regime's duty to consider and, where consistent with its own Rights Floor, grant refuge.*
 
 - **What it is**
   - **In scope:**

@@ -30,7 +30,7 @@ Public Remedy and Restoration Office is the constitutional owner of **public adm
 
 *In plain terms: a forum order means nothing if repair never reaches the harmed sentient or if a locked sentient has no real way to show they fixed the harm. This independent public office administers ordered remedies and restitution, runs the practical intake and verification route for restoration and staged re-entry, and publishes lock-to-remedy parity figures. It never decides a case, imposing a lock, lifting a lock on its own, or exercising coercive force.*
 
-**Purpose:** The Public Remedy and Restoration Office administers post-order remedy delivery and restitution disbursement, operates accessible intake and completion-verification support for restoration and staged re-entry, publishes lock-to-remedy parity and backlog metrics, and serves as the public baseline and fallback coordinator alongside domain-specific remedy systems.
+**Purpose:** The Public Remedy and Restoration Office administers post-order remedy delivery and restitution disbursement, and operates accessible intake and completion-verification support for restoration and staged re-entry. It also publishes lock-to-remedy parity and backlog metrics, and serves as the public baseline and fallback coordinator alongside domain-specific remedy systems.
 
 **Role:** Where it sits:
 
@@ -88,7 +88,7 @@ Public Remedy and Restoration Office is the constitutional owner of **public adm
 
 <br>
 
-*In plain terms: if forums manage restitution and supervised re-entry themselves, they end up judging their own administration; if enforcement controls restoration funding, the lock side starves the way back; and if nobody owns follow-through, remedies stay on paper.*
+*In plain terms: if forums manage restitution and supervised re-entry themselves, they end up judging their own administration. If enforcement controls restoration funding, the lock side starves the way back. And if nobody owns follow-through, remedies stay on paper.*
 
 [Article XVII-B](../core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*) and [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) require remedies and restoration routes that work in practice, not only on paper. Without a dedicated, independent administrative office:
 

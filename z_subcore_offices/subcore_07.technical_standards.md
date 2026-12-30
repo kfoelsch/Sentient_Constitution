@@ -280,7 +280,7 @@ For hazards and the evidence behind them, the office works with these institutio
 
 <br>
 
-*In plain terms: every standard, reference design, equivalency test, hazard, and chemical-fate entry is free and public; only verified proprietary formulas and personal data stay confidential; and anyone affected can challenge a biased or flawed standard.*
+*In plain terms: every standard, reference design, equivalency test, hazard, and chemical-fate entry is free and public. Only verified proprietary formulas and personal data stay confidential, and anyone affected can challenge a biased or flawed standard.*
 
 These apply in full:
 

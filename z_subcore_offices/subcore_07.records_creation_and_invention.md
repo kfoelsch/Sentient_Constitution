@@ -28,7 +28,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 
 <br>
 
-*In plain terms: rewarding creators and inventors only works without lasting lock-up if one independent public office keeps an open register of what is claimed, checks whether an invention is genuinely new and properly explained, rejects claims over prior art or algorithms, tracks when every term ends, and publishes fair open-licensing fees. This office does that without ever charging fees that reward rubber-stamping, without blocking anyone from creating or publishing, and without deciding infringement disputes.*
+*In plain terms: rewarding creators and inventors only works without lasting lock-up if one independent public office keeps an open register of what is claimed and checks whether an invention is genuinely new and properly explained. That office rejects claims over prior art or algorithms, tracks when every term ends, and publishes fair open-licensing fees. It does so without ever charging fees that reward rubber-stamping, without blocking anyone from creating or publishing, and without deciding infringement disputes.*
 
 **Purpose:** The Public Creation and Invention Office administers the public registries for creative and expressive works and for functional works, enforces the expressive-or-functional boundary, examines functional claims for disclosure sufficiency and real novelty against [Prior Art](../z_subcore_definitions/markets_incentives_innovation.md#defi-i12-prior-art), publishes expiry calendars, and publishes LEQU-based open-licensing fee schedules.
 
@@ -295,7 +295,7 @@ The office works with these institutions, and with the Independent Offices and F
 
 <br>
 
-*In plain terms: every filing, disclosure, rejection, expiry date, prior-art submission, and fee schedule stays open to the public; the office publishes how often its decisions are overturned; and anyone can challenge a decision in an independent forum.*
+*In plain terms: every filing, disclosure, rejection, expiry date, prior-art submission, and fee schedule stays open to the public. The office publishes how often its decisions are overturned, and anyone can challenge a decision in an independent forum.*
 
 These apply in full:
 

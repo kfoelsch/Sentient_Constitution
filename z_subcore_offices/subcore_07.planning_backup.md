@@ -193,7 +193,7 @@ Training runs as follows:
 
 A trainee, or a sentient leaving another public institution, may join the reserve corps on these terms:
 
-- **Straight from another office:** a member or staff member leaving an Independent Office or Forum may join at once, on the terms of [Subcore 19-D §8.6 Moving to the Backup Office](../subcore_19.040_sortition_integrity.md#86-moving-to-the-backup-office). What they have already shown counts, and they train only in what they lack.
+- **Straight from another office:** a member or staff member leaving an Independent Office or Forum may join at once, on the terms of [Chapter Seven §4.2 Moving to the Backup Office](../core_07.000_independent_bodies.md#42-moving-to-the-backup-office). What they have already shown counts, and they train only in what they lack.
 - **By consent:** a trainee joins the reserve corps only by consent and may leave at any time. Declining a call, or leaving, carries no penalty and is never held against anyone, under [Article XII-B](../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*).
 - **Paid fairly:** a member who answers a call is paid for the work on the public pay schedule of [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
 

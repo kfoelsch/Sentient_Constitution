@@ -1537,7 +1537,7 @@ Independence, non-gating, and oversight safeguards protect every verification:
 
 *In plain terms: when a Chartered Party has no custodian that can act on a Standing Record without a conflict, someone outside it has to. The **Backup Record Custodian** is that custodian. It enters and holds a Standing Record that an authority has authorized, and nothing else. It does not check the facts (that is the Backup Record Authority or another record-opening authority) and it does not hear a challenge. If it is slow, the Standing Record goes to a forum, which holds it or names a holder.*
 
-This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Record custodian*; *Conflicted custodian on a single Standing Record*; *No self-custody*) and [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody).
+This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (*Record custodian*, *Conflicted custodian on a single Standing Record*, and *No self-custody*). It also implements [Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody).
 
 It is modeled on [§9.3 Backup Record Authority](#93-backup-record-authority) and stays outside the merits panels, the Backup Record Authority, and:
 
