@@ -102,7 +102,7 @@ The share of seats filled by lot depends on the institution.
 
 - Public office decision-makers are drawn from candidates who pass the office's competency gate. Temporary staff promotions cannot bypass the draw. Each technical division of the [Public Standards Office](z_subcore_offices/subcore_07.technical_standards.md#5-nine-core-technical-divisions) has its own panel drawn by lot.
 - All six [forum families](core_07.000_independent_bodies.md#82-the-forum-families) draw qualified members under [§8 Seats in Independent Offices and Forums](#8-seats-in-independent-offices-and-forums). Case panels come from those members.
-- A fresh draw fills a vacant decision seat in an independent office or forum for the rest of its term. Members may also draw their head or chair from among themselves under [§8.4 Once Drawn](#84-once-drawn).
+- The monthly draw of [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws) fills a vacant decision seat in an independent office or forum for the rest of its term. Members may also draw their head or chair from among themselves under [§8.4 Once Drawn](#84-once-drawn).
 - At least one third of the seats on each exceptional powers oversight panel under [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), including the separate panel for each intelligence office, are drawn by lot from those who pass the panel's competency test.
 
 <a id="32-from-local-elections-to-regional-and-national-assemblies"></a>
@@ -545,17 +545,53 @@ A sentient may serve one regional term and one national term in a lifetime.
 
 Members drawn for regional or national service have the following duties and protections.
 
-- **Serving when drawn:** A drawn member serves unless one of the published grounds for declining applies, such as care duties, health, or a conflict that recusal cannot resolve. The adopter pays members in full and protects their job and income for the term.
-- **Vacancies:** A draw from the current eligible pool for that tier fills a vacant seat for the rest of its term.
+**Taking the seat**
+
+- **Serving when drawn:** A drawn member serves unless one of the published grounds for declining applies, such as care duties, health, or a conflict that recusal cannot resolve.
 - **Orientation:** Newly drawn members receive paid orientation before they vote.
+- **Vacancies:** The next monthly draw under [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws) fills a vacant seat for the rest of its term, from the current eligible pool for that tier.
 
-<a id="734-briefing-and-accountability"></a>
+**Pay and job protection**
 
-##### 7.3.4 Briefing and Accountability
+- **Paid for the term:** The [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office) pays members in full for the whole term, by the formula in [Chapter Seventeen §10 Members' Pay](core_17.000_assemblies.md#10-members-pay).
+- **Job held:** An employer holds a drawn member's job for the whole term and may not fire, demote, or otherwise penalize the member for serving. The [Public Labor Office](z_subcore_offices/subcore_07.markets_labor.md#public-labor-office) investigates violations and refers them to a forum.
 
-Drawn members receive independent advice and answer publicly for their decisions.
+<a id="734-briefings"></a>
 
-- **Briefing and staff:** An independent briefing service serves the assembly. Each matter is briefed by at least two sources that hold different positions. Staff are rotated and are not chosen by members.
+##### 7.3.4 Briefings
+
+*In plain terms: every office reports on its own field on a regular schedule, in public. Anyone may write a briefing from those reports, and named offices write the official ones that members work from.*
+
+**What every office publishes**
+
+Each Independent Office publishes a **briefing sheet** on its own field. It goes to members and to the public at the same time, with its sources:
+
+- **Daily, when needed:** an urgent change that members should know about at once. On a day without one, no sheet is due.
+- **Weekly:** what changed, and what decisions are coming.
+- **Monthly:** the key figures and trends, the main risks, and what is still uncertain or disputed.
+
+Information that the law restricts is left out, and the sheet says that something was left out and why.
+
+**The official briefings**
+
+- **Weekly and monthly:** The [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office) combines the sheets into one official briefing on the facts, and shows how strong the evidence is. The [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office) writes the part on long-term effects.
+- **Risk briefings:** The [Public Risk Office](z_subcore_offices/subcore_07.technical_risk.md#public-risk-office) may add its own part to any official briefing, or publish a separate one whenever it judges that members should know about a risk.
+- **Before each decision:** The Public Information Office and the Public Stewardship Office also prepare a briefing on each matter the assembly will decide, and publish it before debate opens. It includes any evaluation by the [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office) and the strongest case for each main position.
+- **Facts kept apart from advice:** Each briefing marks what is advice, names who gave it, and does not tell members how to vote.
+
+**Everyone else's briefings**
+
+- **Open to anyone:** Anyone may prepare a briefing from the sheets and submit it to the open briefing record, where members and the public can read it. It names its author and discloses any conflict of interest.
+- **Corrections:** Anyone may challenge an error in a sheet or an official briefing. A correction is published where the error appeared.
+
+**Assembly staff.** Staff who help members use these briefings are rotated and are not chosen by members.
+
+<a id="735-accountability"></a>
+
+##### 7.3.5 Accountability
+
+Drawn members answer publicly for their decisions.
+
 - **Answering for the term:** Recorded votes, the published end-of-term review, and removal for cause apply as [§7.2 Accountability and Representation](#72-accountability-and-representation) requires. After the term, the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) applies to any paid role with an interested party.
 
 <a id="8-seats-in-independent-offices-and-forums"></a>
@@ -631,7 +667,7 @@ A pool is thin where fewer candidates pass than a published minimum (by default,
 
 Once drawn, members serve without external veto:
 
-- **Vacancy:** a seat that falls vacant is filled by a fresh draw from the current pool, never by appointment, for the rest of its term, so that the staggering holds;
+- **Vacancy:** a seat that falls vacant is filled from the current pool by the next monthly draw under [§9.10 Monthly Vacancy Draws](#910-monthly-vacancy-draws), never by appointment, for the rest of its term, so that the staggering holds;
 - **No veto:** neither the governing authority nor any institution or party the office or forum serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
 - **Leadership:** where the office or forum has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
 
@@ -684,7 +720,7 @@ A member or staff member who leaves an Independent Office or Forum may move to t
 
 *In plain terms: when a public seat is filled by lottery, one group gives every candidate a secret code and another group, which cannot talk to the first, draws the winning code. The place, the groups, and those who watch them are themselves picked by the same kind of lottery beforehand, so no one knows where to go or whom to bribe.*
 
-The Electoral Office runs every public draw that fills a seat, as the nine subsections below set out.
+The Electoral Office runs every public draw that fills a seat, as the ten subsections below set out.
 
 <a id="91-which-draws"></a>
 #### 9.1 Which Draws
@@ -909,6 +945,27 @@ The Electoral Office publishes enough for anyone to confirm the result:
 - **For each candidate:** a candidate can confirm that their own entry number was given a code. The names of candidates who were not drawn are not published.
 
 Each Independent Office or Forum keeps its own competency gate and conflict screen. The Electoral Office does not change the pool that the office or forum certifies. A draw may be challenged under [Electoral Office §9 Records, Audit, and Challenge](z_subcore_offices/subcore_07.services_electoral.md#9-records-audit-and-challenge).
+
+<a id="910-monthly-vacancy-draws"></a>
+#### 9.10 Monthly Vacancy Draws
+
+*In plain terms: seats that fall empty early are filled at monthly public sittings, on days fixed well in advance, so that no seat waits long and no one can time a draw to help a candidate.*
+
+The Electoral Office holds a vacancy draw every month. It fills the vacant seats that are filled by lot in the regional and national assemblies and in every Independent Office and Forum. Local assembly seats are elected, so this draw does not fill them.
+
+**When each draw is held**
+
+- **Fixed days:** Before each calendar year, the office publishes the day of each monthly draw and the day its pools close. If no seat is vacant, that draw is not held.
+- **Which draw fills a seat:** A vacancy logged before the pools close goes into that month's draw. A later one goes into the next month's.
+- **No choosing the time:** No one may delay logging a vacancy, move a published day, or call an extra draw to change who is in a pool.
+
+**Seats still waiting**
+
+- **Term nearly over:** A vacant seat whose term ends before the next monthly draw is filled at its regular draw instead.
+- **No one eligible:** A seat that cannot be filled goes into the next month's draw, and the office publishes the reason. The shortfall rules of [§7.3.1 Choosing Members](#731-choosing-members) and [§8.3 When Candidates Are Scarce](#83-when-candidates-are-scarce) apply.
+- **Until then:** The published substitute covers an office or forum seat under [Chapter Six §6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](core_06.000_functional_independence_separation_of_duties.md#63-a-seat-the-map-leaves-unplaced-or-a-holder-who-cannot-serve). An assembly seat stays empty.
+
+The monthly schedule sets the time for filling these seats, in place of the resolution part of the [Class Repair Window](z_subcore_definitions/accountability_and_redress.md#defa-s15-class-repair-window). The response part still applies: the vacancy is logged and the stand-in is named on time.
 
 ---
 

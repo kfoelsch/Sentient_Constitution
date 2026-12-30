@@ -171,11 +171,12 @@ Where an audit uncovers unpaid wages or systemic scheduling violations, the offi
 
 *In plain terms: no one may be trapped in coercive work, locked out of a job by discrimination or refused accommodations, or punished for reporting a violation.*
 
-The office investigates three high-severity workplace rights boundaries:
+The office investigates four high-severity workplace rights boundaries:
 
 - **Forced labor and debt bondage:** any credible report of withheld identity documents, coercive debt traps, or forced labor is triaged immediately and referred to forums and protection services alongside emergency support from the [Public Support and Care Office](subcore_07.living_support_and_care.md#public-support-and-care-office).
 - **Discrimination and accessibility:** the office investigates systemic hiring, pay, promotion, and termination discrimination and unlawful refusals of reasonable workplace accommodations under [Article VI-C](../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and [Article VI-D](../core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*).
 - **Retaliation protection:** firing, demoting, cutting hours, or blacklisting a worker after a labor complaint or association activity is treated as pattern evidence of interference and prioritized for expedited interim relief before a forum.
+- **Jobs held during assembly service:** the office investigates an employer that does not hold a drawn assembly member's job for the term, or that penalizes the member for serving, contrary to [Subcore 19-D §7.3.3 Serving](../subcore_19.040_sortition_integrity.md#733-serving), and refers the violation to a forum.
 
 <a id="6-neutral-collective-association-verification"></a>
 ### 6. Neutral Collective-Association Verification
