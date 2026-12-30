@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-30T14:14:53+00:00",
+  "generated_at": "2026-12-30T15:09:30+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -2378,7 +2378,7 @@
 [97,"#106-pay-and-protection","10.6 Pay and Protection"],
 [97,"#11-public-draws","11. Public Draws"],
 [97,"#114-monthly-vacancy-draws","11.4 Monthly Vacancy Draws"],
-[97,"#12-the-three-draws","12. The Three Draws"],
+[97,"#12-the-four-draws","12. The Four Draws"],
 [97,"#13-after-the-draw","13. After the Draw"],
 [97,"#131-what-is-published","13.1 What Is Published"],
 [97,"#133-tampering-with-a-draw","13.3 Tampering with a Draw"],
