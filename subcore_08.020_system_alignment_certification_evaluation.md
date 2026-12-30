@@ -1331,7 +1331,7 @@ This section does not set the rules for how education itself works. Decisions ab
 <a id="621-evaluation-requirement"></a>
 ##### 6.2.1 Evaluation Requirement
 
-Certification must check whether the learning and credential paths sentients actually rely on give them a real way to build skills — not just a certificate that looks good on paper — and whether sentients still have workable ways to retrain, keep learning, and get through transitions when the skills they need change significantly.
+Certification must check whether the learning and credential paths sentients actually rely on give them a real way to build skills — not just a certificate that looks good on paper. It must also check whether sentients still have workable ways to retrain, keep learning, and get through transitions when the skills they need change significantly.
 
 Reviewers must also test whether the system's ranking, grading, recommendation, and placement decisions can be seen, audited, and challenged, as **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*) requires. How demanding that test is depends on how much is at stake ([Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality)) and how much sentients depend on the system ([Dependency](z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency)).
 
@@ -1431,7 +1431,7 @@ Documented problems that count under [Chapter Two §6 Trust and Trustworthiness]
 
 *In plain terms: some systems depend on shared foundations — infrastructure, services, and resources that many other systems and sentients rely on. When a system draws heavily on those foundations, certification has to check what it takes — resources, goods, services, labor, information, or money — and whether it puts enough back to keep them going, and whether the System Certification Records show that clearly enough for anyone to trace. The operator's word that "the books balance" is not enough. This section doesn't set allocation formulas or numeric targets; other documents do that. It checks that the system's dependencies, what it takes, what it gives back, and whether the arrangement is fair to others were actually evaluated when this section applies. Worked examples: [CS-8.320 §8 Illustrative Cross-System Support Application by System Class](z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-8-illustrative-cross-system-support-application-by-system-class).*
 
-This section applies when a system that has a material effect on sentients' lives does any of the following with shared infrastructure or foundations — the things that other systems and sentients depend on — and with the **resources, goods, services, labor, information, or money** that flow into, out of, or through them:
+This section applies when a system has a material effect on sentients' lives and acts on shared infrastructure or foundations — the things that other systems and sentients depend on. Specifically, it applies when the system does any of the following with the **resources, goods, services, labor, information, or money** that flow into, out of, or through them:
 
 - decides who gets them (allocates them);
 - directs where they flow (routes them);
@@ -1994,7 +1994,7 @@ Documented false trust, perverse incentives, inaccessible challenge paths, and r
 
 <br>
 
-*In plain terms: some systems make, sell, update, service, or run the products sentients own and depend on. When a system does, certification has to check that those products are described honestly, can be repaired, are not built to fail early, do not lose features they were sold with, say up front what depends on the operator's servers, and keep working or hand off cleanly if the operator stops. The operator's word that its products "last" is not enough.*
+*In plain terms: some systems make, sell, update, service, or run the products sentients own and depend on. When a system does, certification has to check that those products are described honestly, can be repaired, are not built to fail early, and do not lose features they were sold with. It must also check that they say up front what depends on the operator's servers, and keep working or hand off cleanly if the operator stops. The operator's word that its products "last" is not enough.*
 
 This section applies when a materially impactful system does any of the following for durable or network-dependent products that sentients own or rely on:
 

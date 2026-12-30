@@ -132,7 +132,7 @@ This section is **Phase V, Record** for an Institution.
 
 An **Institutional Certification Record** is bounded and reviewable, and is about one Institution, one Institutional Charter version, one certified scope, one record span, and one decision context. It satisfies and extends the [Materially Binding Act Record](z_subcore_definitions/governance_architecture.md#defa-s34-materially-binding-act-record) and [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs). It is opened by the record seat holder at step 1 of the sequence and completed with the outcome.
 
-No second record is opened for the decision. The record-keeping rules of [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) apply to it (Record Versions, no change in place to a completed Institutional Certification Record, change requests logged, and a challenge that does not freeze the Institutional Certification Record), with the Institutional Charter version in place of the System Version.
+No second record is opened for the decision. The record-keeping rules of [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) apply to it, with the Institutional Charter version in place of the System Version. Those rules cover Record Versions, no change in place to a completed Institutional Certification Record, logged change requests, and challenges that do not freeze the Institutional Certification Record.
 
 <a id="31-minimum-record-contents"></a>
 
@@ -563,7 +563,7 @@ In short, as Subcore 8-F §5 Challenging a Certification states it:
 - **An Institution with no stakeholders yet:** the published record challenge path opens when its first certification outcome is published, whatever the outcome, letting a challenge be filed and reliance stayed from the start.
   - Until then the Institutional Certification Record still names the path ([Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)), and the other paths in [§5.2 Contestability Paths](#52-contestability-paths) are available throughout review.
 
-These two provisions replace the go-live timing in Subcore 8-F §5.1 When the Path Opens; its remaining rules apply unchanged (evaluation—not the Institution—identifies stakeholders, the path stays open while stakeholders exist, gaining stakeholders later reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening), and alignment claims are unsupported without an open challenge path).
+These two provisions replace the go-live timing in Subcore 8-F §5.1 When the Path Opens. Its remaining rules apply unchanged: evaluation—not the Institution—identifies stakeholders, the path stays open while stakeholders exist, gaining stakeholders later reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening), and alignment claims are unsupported without an open challenge path.
 
 <a id="52-contestability-paths"></a>
 
@@ -624,7 +624,7 @@ For an Institution, verified standing input can come only from its [Institutiona
 
 This bridge covers only what the Institutional Certification Record can pass on. Any other verified input about an Institution, such as a standing finding made in a forum case, reaches standing by its own route under Chapter Ten (*Standing Assessment*). Chapter Ten (*Standing Assessment*) decides which other inputs it accepts, and this bridge neither adds to them nor limits them.
 
-**Scope of the bridge:** this bridge carries only facts recorded in the Institutional Certification Record. Any separate operation that feeds other information to standing—whether run directly by the Institution or through a System—lies outside this bridge and is classified and certified as its own [System](z_subcore_definitions/systems_institutions_charters.md#defc-s98-system) under [Subcore 8-F §6.1 What a System Certification Record Can Pass on to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#61-what-a-system-certification-record-can-pass-on-to-standing), with all outputs still subject to [§6.3 Verified-Input Gate](#63-verified-input-gate).
+**Scope of the bridge:** this bridge carries only facts recorded in the Institutional Certification Record. Any separate operation that feeds other information to standing—whether run directly by the Institution or through a System—lies outside this bridge. It is classified and certified as its own [System](z_subcore_definitions/systems_institutions_charters.md#defc-s98-system) under [Subcore 8-F §6.1 What a System Certification Record Can Pass on to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#61-what-a-system-certification-record-can-pass-on-to-standing), with all outputs still subject to [§6.3 Verified-Input Gate](#63-verified-input-gate).
 
 <a id="62-every-certification-outcome"></a>
 

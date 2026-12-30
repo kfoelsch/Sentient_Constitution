@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-30T01:14:49+00:00",
+  "generated_at": "2026-12-30T02:15:42+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -648,32 +648,32 @@
       ]
     },
     "core_07.000_independent_bodies.md": {
-      "total_lines": 459,
+      "total_lines": 461,
       "sections": [
-        {"header":"CHAPTER SEVEN: INDEPENDENT OFFICES AND FORUMS","level":1,"line_start":2,"line_end":459,"anchor":"#chapter-seven-independent-offices-and-forums"},
+        {"header":"CHAPTER SEVEN: INDEPENDENT OFFICES AND FORUMS","level":1,"line_start":2,"line_end":461,"anchor":"#chapter-seven-independent-offices-and-forums"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":78,"line_end":93,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Independent Offices and Forums Exist","level":3,"line_start":94,"line_end":121,"anchor":"#2-why-independent-offices-and-forums-exist"},
         {"header":"3. What Makes an Office or Forum Independent","level":3,"line_start":122,"line_end":151,"anchor":"#3-what-makes-an-office-or-forum-independent"},
-        {"header":"4. Appointment by Sortition","level":3,"line_start":152,"line_end":216,"anchor":"#4-appointment-by-sortition"},
-        {"header":"4.1 Seats and Leadership","level":4,"line_start":183,"line_end":200,"anchor":"#41-seats-and-leadership"},
-        {"header":"4.2 Moving to the Backup Office","level":4,"line_start":201,"line_end":216,"anchor":"#42-moving-to-the-backup-office"},
-        {"header":"5. Protected Funding","level":3,"line_start":217,"line_end":227,"anchor":"#5-protected-funding"},
-        {"header":"6. Emergency Capacity and Surge","level":3,"line_start":228,"line_end":234,"anchor":"#6-emergency-capacity-and-surge"},
-        {"header":"7. Information, Openness, and Accountability","level":3,"line_start":235,"line_end":246,"anchor":"#7-information-openness-and-accountability"},
-        {"header":"8. The Offices and Forums This Constitution Creates","level":3,"line_start":247,"line_end":459,"anchor":"#8-the-offices-and-forums-this-constitution-creates"},
-        {"header":"8.1 How the Offices and Forums Connect","level":4,"line_start":261,"line_end":315,"anchor":"#81-how-the-offices-and-forums-connect"},
-        {"header":"8.2 The Forum Families","level":4,"line_start":316,"line_end":333,"anchor":"#82-the-forum-families"},
-        {"header":"8.3 The Offices","level":4,"line_start":334,"line_end":459,"anchor":"#83-the-offices"},
-        {"header":"8.3.1 Finance","level":5,"line_start":339,"line_end":353,"anchor":"#831-finance"},
-        {"header":"8.3.2 Living Needs","level":5,"line_start":354,"line_end":367,"anchor":"#832-living-needs"},
-        {"header":"8.3.3 Markets and Work","level":5,"line_start":368,"line_end":376,"anchor":"#833-markets-and-work"},
-        {"header":"8.3.4 Oversight","level":5,"line_start":377,"line_end":386,"anchor":"#834-oversight"},
-        {"header":"8.3.5 Planning","level":5,"line_start":387,"line_end":395,"anchor":"#835-planning"},
-        {"header":"8.3.6 Records and Information","level":5,"line_start":396,"line_end":409,"anchor":"#836-records-and-information"},
-        {"header":"8.3.7 Resilience","level":5,"line_start":410,"line_end":418,"anchor":"#837-resilience"},
-        {"header":"8.3.8 Security","level":5,"line_start":419,"line_end":431,"anchor":"#838-security"},
-        {"header":"8.3.9 Services to Sentients","level":5,"line_start":432,"line_end":445,"anchor":"#839-services-to-sentients"},
-        {"header":"8.3.10 Technical","level":5,"line_start":446,"line_end":459,"anchor":"#8310-technical"}
+        {"header":"4. Appointment by Sortition","level":3,"line_start":152,"line_end":218,"anchor":"#4-appointment-by-sortition"},
+        {"header":"4.1 Seats and Leadership","level":4,"line_start":183,"line_end":202,"anchor":"#41-seats-and-leadership"},
+        {"header":"4.2 Moving to the Backup Office","level":4,"line_start":203,"line_end":218,"anchor":"#42-moving-to-the-backup-office"},
+        {"header":"5. Protected Funding","level":3,"line_start":219,"line_end":229,"anchor":"#5-protected-funding"},
+        {"header":"6. Emergency Capacity and Surge","level":3,"line_start":230,"line_end":236,"anchor":"#6-emergency-capacity-and-surge"},
+        {"header":"7. Information, Openness, and Accountability","level":3,"line_start":237,"line_end":248,"anchor":"#7-information-openness-and-accountability"},
+        {"header":"8. The Offices and Forums This Constitution Creates","level":3,"line_start":249,"line_end":461,"anchor":"#8-the-offices-and-forums-this-constitution-creates"},
+        {"header":"8.1 How the Offices and Forums Connect","level":4,"line_start":263,"line_end":317,"anchor":"#81-how-the-offices-and-forums-connect"},
+        {"header":"8.2 The Forum Families","level":4,"line_start":318,"line_end":335,"anchor":"#82-the-forum-families"},
+        {"header":"8.3 The Offices","level":4,"line_start":336,"line_end":461,"anchor":"#83-the-offices"},
+        {"header":"8.3.1 Finance","level":5,"line_start":341,"line_end":355,"anchor":"#831-finance"},
+        {"header":"8.3.2 Living Needs","level":5,"line_start":356,"line_end":369,"anchor":"#832-living-needs"},
+        {"header":"8.3.3 Markets and Work","level":5,"line_start":370,"line_end":378,"anchor":"#833-markets-and-work"},
+        {"header":"8.3.4 Oversight","level":5,"line_start":379,"line_end":388,"anchor":"#834-oversight"},
+        {"header":"8.3.5 Planning","level":5,"line_start":389,"line_end":397,"anchor":"#835-planning"},
+        {"header":"8.3.6 Records and Information","level":5,"line_start":398,"line_end":411,"anchor":"#836-records-and-information"},
+        {"header":"8.3.7 Resilience","level":5,"line_start":412,"line_end":420,"anchor":"#837-resilience"},
+        {"header":"8.3.8 Security","level":5,"line_start":421,"line_end":433,"anchor":"#838-security"},
+        {"header":"8.3.9 Services to Sentients","level":5,"line_start":434,"line_end":447,"anchor":"#839-services-to-sentients"},
+        {"header":"8.3.10 Technical","level":5,"line_start":448,"line_end":461,"anchor":"#8310-technical"}
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {

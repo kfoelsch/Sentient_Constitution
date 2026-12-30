@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 8-C is the constitutional owner of the **detail of who does what in a system certification**: how the four seats are placed, the bounded role of the Technical, Sentient, Institutional, and Constitutional and other regular forum families, and the default order in which forums supervise a System Certification Record.
+Subcore 8-C is the constitutional owner of the **detail of who does what in a system certification**. It covers how the four seats are placed, the bounded role of the Technical, Sentient, Institutional, and Constitutional and other regular forum families, and the default order in which forums supervise a System Certification Record.
 
 ---
 
