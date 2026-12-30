@@ -187,7 +187,22 @@ These totals come from each `91`-day civil quarter (`13` seven-day liturgical cy
 <a id="43-overall-annual-civil-days-off"></a>
 #### 4.3 Overall Annual Civil Days Off
 
-Across a standard `364`-day civil year, the calendar supplies **140 full civil days off** (`38.5%` of the civil year)—`96` civil weekend days (`32` civil weeks × `3`), `12` Monday pad days, and `32` seasonal holiday break days (`4` × `8`)—plus `32` midweek half-days, before floating observance days under [§6.2 Floating Observance Days and Worship Accommodations](#62-floating-observance-days-and-worship-accommodations) or individual leave.
+Head-to-head comparison of a standard `364`-day civil year against a typical legacy seven-day liturgical cycle calendar (`365`-day baseline of `5` workdays, `2` weekend days, and `11` single-day public holidays, before individual leave):
+
+| Measure (Per Civil Year, Before Individual Leave) | Legacy Seven-Day Calendar (`365`-Day Baseline) | Subcore 4-I Civil Calendar (`364`-Day Civil Year) |
+|---|---|---|
+| **Week cadence** | `5` workdays + `2` weekend days | `3 + 0.5 + 3` (`10`-day civil week + `3`-day civil weekend) |
+| **Regular weekend days off** | `104` (`52` two-day weekends) | `96` (`32` three-day civil weekends) |
+| **Holiday and pad days off** | `~11` scattered single days | `44` (`12` Monday pad days + `32` seasonal holiday break days) |
+| **Total full civil days off** | `~115` (`~31.5%`) | **`140` (`38.5%`)** |
+| **Midweek half-days** | `0` | **`32`** (`16` Friday afternoons + `16` Monday afternoons) |
+| **Working-day equivalents** | `~250` (`~68.5%`) | **`208`** (`192` full workdays + `32` midweek half-days; `57.1%`) |
+| **Rest-day equivalents** | `~115` (`~31.5%`) | **`156`** (`140` full days + `32` midweek half-days; `42.9%`) |
+| **Guaranteed multi-day breaks (`4+` days off)** | `0` guaranteed | **`16`** (`12` four-day weekends + `4` eleven-day seasonal breaks) |
+| **Weekly worship alignment** | Fixed to one tradition's weekend | `20 / 52` complete `Fri–Sat–Sun` trios + `16 / 52` Friday half-days |
+| **Elections** | Often on ordinary workdays | Always on civil days off (Monday pad days + weekend voting window) |
+
+Across each standard `364`-day civil year, the calendar supplies **140 full civil days off** (`38.5%` of the civil year)—`96` civil weekend days (`32` civil weeks × `3`), `12` Monday pad days, and `32` seasonal holiday break days (`4` × `8`)—plus `32` midweek half-days (`156` rest-day equivalents, or `42.9%` of the civil year), before floating observance days under [§6.2 Floating Observance Days and Worship Accommodations](#62-floating-observance-days-and-worship-accommodations) or individual leave.
 
 <a id="5-the-perennial-year-quarterly-rhythm-and-leap-weeks"></a>
 ### 5. The Perennial Year, Quarterly Rhythm, and Leap Weeks
