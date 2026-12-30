@@ -50,21 +50,22 @@ Subcore 4-I is the constitutional owner of **the civil calendar**: the ten-day c
 
 **Subcore scope:** This Subcore covers:
 
-- **The workweek and year:**
-  - the ten-day civil week and balanced workday cadence (**section 3**); and
-  - the 364-day perennial civil year, ninety-one-day civil quarters, and seven-day Leap Weeks (**section 4**);
+- **The workweek, alignment, and year:**
+  - the ten-day civil week and balanced workday cadence (**section 3**);
+  - alignment with the seven-day liturgical cycle and annual day-off totals (**section 4**); and
+  - the 364-day perennial civil year, ninety-one-day civil quarters, and seven-day Leap Weeks (**section 5**);
 - **Holidays, observances, and elections:**
-  - the four seasonal holiday breaks, floating observance days, and minor civic holidays (**section 5**); and
-  - scheduling elections and public votes on civil days off (**section 6**); and
+  - the four seasonal holiday breaks, floating observance days, and minor civic holidays (**section 6**); and
+  - scheduling elections and public votes on civil days off (**section 7**); and
 - **Holiday work and administration:**
-  - double pay, compensatory rest, and substrate parity for holiday work (**section 7**); and
-  - office responsibilities, transition, and challenge (**section 8**).
+  - double pay, compensatory rest, and substrate parity for holiday work (**section 8**); and
+  - office responsibilities, transition, and challenge (**section 9**).
 
 **Out of scope:** This Subcore does not:
 
 - **Establish any religion or worldview:** civil holidays remain secular and seasonal under [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality);
 - **Set general wage rates:** assemblies and markets set base compensation under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), while this Subcore sets the holiday-work floor; or
-- **Prohibit continuous essential operations:** hospitals, emergency services, utilities, care, hosting, and transit may run continuously using fair shift rotations under section 7.
+- **Prohibit continuous essential operations:** hospitals, emergency services, utilities, care, hosting, and transit may run continuously using fair shift rotations under section 8.
 
 <a id="2-why-this-subcore-exists"></a>
 ### 2. Why This Subcore Exists
@@ -79,7 +80,7 @@ Subcore 4-I is the constitutional owner of **the civil calendar**: the ten-day c
 
 <br>
 
-*In plain terms: short weekends vanish into chores, midweek holidays break the rhythm of work, workday elections shut out hourly workers, and calendars built around one religion sideline everyone else. A calendar built on ninety-one-day civil quarters fixes all four at once.*
+*In plain terms: short weekends vanish into chores, midweek holidays break the rhythm of work, workday elections shut out hourly workers, and calendars built around one religion sideline everyone else. A perennial civil calendar built for rest and pluralism fixes all four at once.*
 
 Legacy civil calendars carry four recurring failures:
 
@@ -87,8 +88,6 @@ Legacy civil calendars carry four recurring failures:
 - **Sectarian tilt:** public holidays built around a single religious tradition privilege one community while forcing others to spend personal leave on major observances;
 - **Workday voting:** holding elections on ordinary workdays turns voting into a burden for hourly, shift, and care workers; and
 - **Holiday exploitation:** when holiday work pays ordinary wages—or pays extra without makeup rest—employers stay open unnecessarily and vulnerable sentients feel pressured to sell their rest.
-
-A ten-day civil week with a three-day civil weekend and a midweek half-day solves the recovery problem while preventing cumulative fatigue. Pairing every two ten-day civil weeks with either a single Monday pad day (a `21`-day pad-day block) or an eight-day seasonal holiday break (a `28`-day seasonal-break block) locks the entire calendar into exact multiples of the seven-day liturgical cycle. That mathematical lock keeps the civil year perennial, gives all three Abrahamic weekly worship days off together on alternating weekends, and supplies twelve dedicated non-Sabbath Monday pad days each civil year for minor holidays and elections.
 
 **Grounded in:**
 
@@ -144,8 +143,54 @@ Adopters set exact daily-hour ceilings in adopted implementation text so total w
 
 The rest cadence of this section applies to every sentient regardless of substrate under [Sentience Non-Exclusion](z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Employers and operators may not treat the midweek half-day, civil weekend, or seasonal holiday breaks as optional for synthetic or non-circadian sentients; equivalent non-productive, maintenance, and self-directed time must be preserved.
 
-<a id="4-the-perennial-year-quarterly-rhythm-and-leap-weeks"></a>
-### 4. The Perennial Year, Quarterly Rhythm, and Leap Weeks
+<a id="4-seven-day-alignment-and-annual-day-off-totals"></a>
+### 4. Seven-Day Alignment and Annual Day-Off Totals
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*); [Article XI-A](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) (*Freedom of Conscience, Religion, and Comparable Worldview*); [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*).
+- Read with: [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality) (2.050 §17.2).
+
+</details>
+
+<br>
+
+*In plain terms: pairing every two ten-day civil weeks with a Monday pad day or an eight-day seasonal holiday break locks the calendar permanently to the seven-day liturgical cycle, giving sentients 20 full Fridays, Saturdays, and Sundays off together each civil year—plus 16 Friday afternoons off.*
+
+<a id="41-how-the-calendar-locks-together"></a>
+#### 4.1 How the Calendar Locks Together
+
+A ten-day civil week with a three-day civil weekend and a midweek half-day pairs with the seven-day liturgical cycle through two fixed block lengths set in [§5.1 The Four Ninety-One-Day Quarters](#51-the-four-ninety-one-day-quarters):
+
+- **Exact seven-day multiples:** pairing every two ten-day civil weeks (`20` days) with either a single Monday pad day (a `21`-day pad-day block) or an eight-day seasonal holiday break (a `28`-day seasonal-break block) locks the entire calendar into exact multiples of the seven-day liturgical cycle;
+- **Perennial alignment:** that mathematical lock keeps the civil year perennial, gives all three Abrahamic weekly worship days off together on alternating civil weekends, and places the midweek half-day on Friday in every odd civil week; and
+- **Dedicated non-Sabbath days off:** the twelve Monday pad days each civil year supply dedicated non-Sabbath days off for minor civic holidays and elections.
+
+<a id="42-friday-saturday-and-sunday-totals"></a>
+#### 4.2 Friday, Saturday, and Sunday Totals
+
+Before individual floating observance days or personal leave, each standard `364`-day civil year (`52` seven-day liturgical cycles) provides the following structural days off:
+
+| Weekday in Seven-Day Liturgical Cycle | Full Days Off | Midweek Half-Days (Afternoon Off) | Full Workdays | Share With Full Day or Afternoon Off |
+|---|---:|---:|---:|---:|
+| **Friday** | **20 / 52** | **16 / 52** | 16 / 52 | **38.5% full** (**69.2%** incl. half-days) |
+| **Saturday** | **20 / 52** | 0 / 52 | 32 / 52 | **38.5%** |
+| **Sunday** | **20 / 52** | 0 / 52 | 32 / 52 | **38.5%** |
+
+These totals come from each `91`-day civil quarter (`13` seven-day liturgical cycles):
+
+- **Per civil quarter:** `4` regular even-week `Fri–Sat–Sun` civil weekends plus `1` `Fri–Sat–Sun` inside the eight-day seasonal holiday break yield **5 / 13** full Fridays, Saturdays, and Sundays off together, plus **4 / 13** odd-week Friday midweek half-days;
+- **Complete trios:** all `20` full Fridays, Saturdays, and Sundays off in a standard civil year fall together as complete `Fri–Sat–Sun` blocks—`12` as four-day `Fri–Sat–Sun–Mon` weekends with Monday pad days, and `8` across the four eleven-day seasonal holiday breaks; and
+- **Leap Year totals:** in a `371`-day Leap Year (`53` seven-day liturgical cycles), the seven-day Leap Week adds one full `Fri–Sat–Sun` trio—bringing totals to **21 / 53** full Saturdays and Sundays off (`39.6%`) and **21 / 53** full Fridays off plus **16** Friday midweek half-days (`37 / 53`, or `69.8%`).
+
+<a id="43-overall-annual-civil-days-off"></a>
+#### 4.3 Overall Annual Civil Days Off
+
+Across a standard `364`-day civil year, the calendar supplies **140 full civil days off** (`38.5%` of the civil year)—`96` civil weekend days (`32` civil weeks × `3`), `12` Monday pad days, and `32` seasonal holiday break days (`4` × `8`)—plus `32` midweek half-days, before floating observance days under [§6.2 Floating Observance Days and Worship Accommodations](#62-floating-observance-days-and-worship-accommodations) or individual leave.
+
+<a id="5-the-perennial-year-quarterly-rhythm-and-leap-weeks"></a>
+### 5. The Perennial Year, Quarterly Rhythm, and Leap Weeks
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -157,10 +202,10 @@ The rest cadence of this section applies to every sentient regardless of substra
 
 <br>
 
-*In plain terms: the standard civil year has four identical ninety-one-day civil quarters—364 days in all, or exactly 52 seven-day liturgical cycles. Every two ten-day civil weeks are paired with either a Monday pad day or an eight-day seasonal holiday break, locking the civil week permanently to the seven-day liturgical cycle.*
+*In plain terms: the standard civil year has four identical ninety-one-day civil quarters—364 days in all, or exactly 52 seven-day liturgical cycles. Every block starts on Tuesday and repeats the exact same grid year after year.*
 
-<a id="41-the-four-ninety-one-day-quarters"></a>
-#### 4.1 The Four Ninety-One-Day Quarters
+<a id="51-the-four-ninety-one-day-quarters"></a>
+#### 5.1 The Four Ninety-One-Day Quarters
 
 Each standard **civil year** consists of **four identical civil quarters of 91 days** (**364 days** total, or exactly **52 seven-day liturgical cycles**). Each civil quarter follows a `21 + 21 + 21 + 28` layout of four blocks:
 
@@ -176,25 +221,22 @@ Starting every block on **Tuesday** produces the following permanent repeating p
 | **Pad Day** *(Blocks 1–3)* | 1-day Monday pad day | **Monday** | — | Extends civil weekend to **Fri–Sat–Sun–Mon** (4 days) |
 | **Seasonal Break** *(Block 4)* | 8-day seasonal holiday break | **Mon – Mon** | — | Extends civil weekend to **11 consecutive days off** |
 
-<a id="42-permanent-alignment-with-seven-day-liturgical-cycles"></a>
-#### 4.2 Permanent Alignment with Seven-Day Liturgical Cycles
+<a id="52-permanent-alignment-with-seven-day-liturgical-cycles"></a>
+#### 5.2 Permanent Alignment with Seven-Day Liturgical Cycles
 
-Because every pad-day block lasts `21` days (`3 × 7`) and every seasonal-break block lasts `28` days (`4 × 7`), the civil calendar never moves out of phase with the unbroken **seven-day liturgical cycle**:
+Because every pad-day block lasts `21` days (`3 × 7`) and every seasonal-break block lasts `28` days (`4 × 7`), the civil calendar never moves out of phase with the unbroken **seven-day liturgical cycle**. Every even civil week places the three-day civil weekend on Friday, Saturday, and Sunday, and every odd civil week places the midweek half-day on Friday, producing the annual totals set out in [§4.2 Friday, Saturday, and Sunday Totals](#42-friday-saturday-and-sunday-totals).
 
-- **Every even civil week** places the three-day civil weekend on **Friday, Saturday, and Sunday**, giving Islamic, Jewish, and Christian weekly worship days off simultaneously—twelve times per civil year as four-day Fri–Sat–Sun–Mon weekends (with Monday pad days) and four times per civil year attached to eleven-day seasonal holiday breaks; and
-- **Every odd civil week** places the midweek half-day on **Friday**, providing protected afternoon time for Friday worship and Sabbath preparation.
-
-<a id="43-solar-alignment-and-the-seven-day-leap-week"></a>
-#### 4.3 Solar Alignment and the Seven-Day Leap Week
+<a id="53-solar-alignment-and-the-seven-day-leap-week"></a>
+#### 5.3 Solar Alignment and the Seven-Day Leap Week
 
 To keep the 364-day civil year aligned with the solar year and seasons without breaking the seven-day liturgical cycle:
 
 - **Seven-day Leap Week:** every five or six civil years (following a published solar-alignment rule comparable to ISO-8601 week-year rules), the adopter inserts **one seven-day Leap Week** (`371` days = `53` seven-day liturgical cycles);
 - **No phase shift:** because a seven-day Leap Week is an exact multiple of the seven-day liturgical cycle, the following civil year still begins on Tuesday and every date retains its permanent weekday; and
-- **Civil rest status:** the Leap Week is civil holiday time, either extending the Winter/New Year's seasonal holiday break or standing as a dedicated civic festival week, with full section 7 holiday-work protections.
+- **Civil rest status:** the Leap Week is civil holiday time, either extending the Winter/New Year's seasonal holiday break or standing as a dedicated civic festival week, with full section 8 holiday-work protections.
 
-<a id="5-seasonal-holiday-breaks-minor-holidays-and-worldview-accommodations"></a>
-### 5. Seasonal Holiday Breaks, Minor Holidays, and Worldview Accommodations
+<a id="6-seasonal-holiday-breaks-minor-holidays-and-worldview-accommodations"></a>
+### 6. Seasonal Holiday Breaks, Minor Holidays, and Worldview Accommodations
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -208,8 +250,8 @@ To keep the 364-day civil year aligned with the solar year and seasons without b
 
 *In plain terms: everyone gets four eleven-day seasonal holiday breaks—one at New Year's and three across the other seasons—framed neutrally for all traditions, plus protected floating days for lunar and personal holy days, and minor holidays placed on the twelve Monday pad days.*
 
-<a id="51-four-seasonal-holiday-breaks"></a>
-#### 5.1 Four Seasonal Holiday Breaks
+<a id="61-four-seasonal-holiday-breaks"></a>
+#### 6.1 Four Seasonal Holiday Breaks
 
 Each civil quarter closes with an **eight-day seasonal holiday break** (Monday through Monday), which joins the preceding Friday–Sunday civil weekend to provide **eleven consecutive civil days off**:
 
@@ -217,25 +259,25 @@ Each civil quarter closes with an **eight-day seasonal holiday break** (Monday t
 - **Three non-sectarian seasonal breaks:** anchored to the remaining three quarterly seasonal windows (Spring, Summer, and Autumn), framed in secular, worldview-neutral civic terms under [Chapter Two §17.2 Institutional Secularism and Worldview Neutrality](core_02.050_governance_incentive_application.md#172-institutional-secularism-and-worldview-neutrality) and positioned to overlap broadly with major non-Christian and cross-cultural festival seasons rather than establishing any single religion; and
 - **Local cultural naming:** adopters may publish local civic names for the four seasonal holiday breaks consistent with worldview neutrality.
 
-<a id="52-floating-observance-days-and-worship-accommodations"></a>
-#### 5.2 Floating Observance Days and Worship Accommodations
+<a id="62-floating-observance-days-and-worship-accommodations"></a>
+#### 6.2 Floating Observance Days and Worship Accommodations
 
 Because pure lunar holidays (such as Eid al-Fitr and Eid al-Adha) migrate across all four seasons and lunisolar holidays (such as Diwali, Holi, Passover, Yom Kippur, Vesak, and Lunar New Year) shift across the solar calendar, fixed seasonal breaks cannot cover every faith alone:
 
 - **Floating personal observance days:** every sentient receives a protected annual allowance of **floating observance days** (no fewer than the floor set in adopted implementation text) usable without penalty, retaliation, or forced disclosure of belief for religious, cultural, Indigenous, or conscience observances falling outside the four seasonal holiday breaks; and
 - **Odd-week worship accommodations:** on odd civil weeks where Friday afternoon, Saturday, or Sunday falls during working hours, employers and public bodies must provide reasonable scheduling accommodations—such as shift swaps, flexible hours, or protected worship windows—consistent with [Article XI-A](core_04.020_rights_part_c.md#article-xi-a-freedom-of-conscience-religion-and-comparable-worldview) (*Freedom of Conscience, Religion, and Comparable Worldview*).
 
-<a id="53-minor-civic-holidays"></a>
-#### 5.3 Minor Civic Holidays
+<a id="63-minor-civic-holidays"></a>
+#### 6.3 Minor Civic Holidays
 
 Minor civic holidays are scheduled to reinforce rest and weekend alignment rather than breaking up midweek work:
 
 - **Primary home — the twelve Monday pad days:** the twelve annual Monday pad days (three per civil quarter) serve as the primary civil days off for minor civic holidays, each extending the civil weekend to a **four-day Fri–Sat–Sun–Mon weekend**;
-- **Additional minor holidays:** any additional minor civic holiday an adopter establishes must be observed on **Day 7** (the day before a civil weekend) or **Day 1** (the day after a civil weekend)—preferentially maximizing Saturday and Sunday time off and shortening the adjacent working stretch of the civil week to six days; and
+- **Additional minor holidays:** any additional minor civic holiday an adopter establishes must be observed on **Day 7** (the day before a civil weekend) or **Day 1** (the day after a civil weekend)—preferentially maximizing Friday, Saturday, and Sunday time off and shortening the adjacent working stretch of the civil week to six days; and
 - **Commemoration vs. observance:** historical, cultural, or astronomical dates may still be commemorated on their exact calendar date while the civil day off attaches to the adjacent civil weekend.
 
-<a id="6-elections-and-public-votes-on-days-off"></a>
-### 6. Elections and Public Votes on Days Off
+<a id="7-elections-and-public-votes-on-days-off"></a>
+### 7. Elections and Public Votes on Days Off
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -249,13 +291,13 @@ Minor civic holidays are scheduled to reinforce rest and weekend alignment rathe
 
 *In plain terms: no one should have to choose between a shift and a ballot. Elections and referendums happen on civil days off—specifically on Monday pad days, with polls already open across the Friday–Sunday civil weekend before—so every voter has both Sabbath-free and workday-free time to vote.*
 
-<a id="61-mandatory-day-off-voting"></a>
-#### 6.1 Mandatory Day-Off Voting
+<a id="71-mandatory-day-off-voting"></a>
+#### 7.1 Mandatory Day-Off Voting
 
 Every regular election, community referendum, and scheduled recall vote administered under [Electoral Office §5 Running and Counting Votes](z_subcore_offices/subcore_07.services_electoral.md#5-running-and-counting-votes) must be held on **civil days off**, never on ordinary workdays.
 
-<a id="62-monday-pad-days-as-primary-election-days"></a>
-#### 6.2 Monday Pad Days as Primary Election Days
+<a id="72-monday-pad-days-as-primary-election-days"></a>
+#### 7.2 Monday Pad Days as Primary Election Days
 
 The primary Election Day (close of polls) for regular elections, referendums, and scheduled recalls is a designated **Monday pad day** in Block 1, 2, or 3 of the relevant civil quarter:
 
@@ -264,22 +306,22 @@ The primary Election Day (close of polls) for regular elections, referendums, an
 - **No seasonal-travel disruption:** placing Election Day on a Monday pad day rather than inside an eleven-day seasonal holiday break avoids peak travel periods and preserves the four seasonal holiday breaks for rest and family; and
 - **Ready cadence for special votes:** because twelve Monday pad days occur evenly once per `21`-day pad-day block across the civil year, special elections, recalls, and referendums always have a near-term civil day off without ad-hoc midweek closures.
 
-<a id="63-multi-day-weekend-voting-window-and-worker-access"></a>
-#### 6.3 Multi-Day Weekend Voting Window and Worker Access
+<a id="73-multi-day-weekend-voting-window-and-worker-access"></a>
+#### 7.3 Multi-Day Weekend Voting Window and Worker Access
 
 To maximize participation across all schedules and observances:
 
 - **Four-day weekend voting window:** in-person and accessible voting must open across the preceding **Friday–Sunday civil weekend** (at minimum) and close on the **Monday pad day**, forming a four-day **weekend voting window** so every voter can choose whichever day fits their observance and household schedule;
-- **Essential workers on Election Day:** any sentient working essential duties on Election Day receives full holiday-work pay and compensatory rest under section 7 **and** protected paid time to vote (or accessible early-voting opportunity) without loss of pay or penalty; and
+- **Essential workers on Election Day:** any sentient working essential duties on Election Day receives full holiday-work pay and compensatory rest under section 8 **and** protected paid time to vote (or accessible early-voting opportunity) without loss of pay or penalty; and
 - **Clean counting clocks:** preliminary-result and certification clocks under [Electoral Office §5.2 Counting and Results](z_subcore_offices/subcore_07.services_electoral.md#52-counting-and-results) begin at the close of polls on Monday, with preliminary results published on Tuesday (Day 1 of the next civil week).
 
-<a id="64-exclusion-of-seasonal-holiday-breaks"></a>
-#### 6.4 Exclusion of Seasonal Holiday Breaks
+<a id="74-exclusion-of-seasonal-holiday-breaks"></a>
+#### 7.4 Exclusion of Seasonal Holiday Breaks
 
 Regular elections and scheduled referendums may not be placed inside the four eight-day seasonal holiday breaks or a Leap Week. The only exception is an emergency rescheduling certified by [Electoral Office §6 Emergencies](z_subcore_offices/subcore_07.services_electoral.md#6-emergencies) where no Monday pad day falls within the lawful emergency window.
 
-<a id="7-holiday-work-pay-compensatory-rest-and-essential-services"></a>
-### 7. Holiday-Work Pay, Compensatory Rest, and Essential Services
+<a id="8-holiday-work-pay-compensatory-rest-and-essential-services"></a>
+### 8. Holiday-Work Pay, Compensatory Rest, and Essential Services
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -293,13 +335,13 @@ Regular elections and scheduled referendums may not be placed inside the four ei
 
 *In plain terms: anyone who works during a holiday gets at least double pay in real money plus makeup time off later—no matter what kind of body or substrate they have. That rewards essential workers fairly, discourages needless holiday shifts, and stops anyone from being pressured to sell their rest.*
 
-<a id="71-double-pay-floor"></a>
-#### 7.1 Double Pay Floor
+<a id="81-double-pay-floor"></a>
+#### 8.1 Double Pay Floor
 
 Any sentient who performs paid work during **civil holiday time**—covering the four eight-day seasonal holiday breaks, any Leap Week, the twelve Monday pad days (including Election Days), and any additional minor civic holiday—must receive **at least double their regular rate of pay** (`2x`) in exchangeable currency under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
 
-<a id="72-mandatory-compensatory-time-off"></a>
-#### 7.2 Mandatory Compensatory Time Off
+<a id="82-mandatory-compensatory-time-off"></a>
+#### 8.2 Mandatory Compensatory Time Off
 
 Double pay compensates disruption; it never buys out the constitutional right to rest under [Article III-E](core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*):
 
@@ -307,18 +349,18 @@ Double pay compensates disruption; it never buys out the constitutional right to
 - **Usable window:** compensatory time off must be schedulable within a published window set in adopted implementation text, and may not be forfeited through employer scheduling refusal; and
 - **Anti-coercion:** employers may not coerce workers into waiving compensatory rest, nor retaliate against any sentient who declines non-essential holiday shifts.
 
-<a id="73-substrate-parity-and-anti-substitution"></a>
-#### 7.3 Substrate Parity and Anti-Substitution
+<a id="83-substrate-parity-and-anti-substitution"></a>
+#### 8.3 Substrate Parity and Anti-Substitution
 
 Double pay and compensatory time off apply equally to every sentient regardless of substrate under [Sentience Non-Exclusion](z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Employers and public operators may not shift holiday workloads disproportionately onto synthetic sentients to evade holiday pay or compensatory-rest duties.
 
-<a id="74-essential-services-and-public-budgeting"></a>
-#### 7.4 Essential Services and Public Budgeting
+<a id="84-essential-services-and-public-budgeting"></a>
+#### 8.4 Essential Services and Public Budgeting
 
 Essential continuous services—including healthcare, emergency management, utilities, transit, care, hosting, and electoral administration—maintain staffing during holiday time through voluntary sign-ups and fair shift rotations. Public and institutional budgets must build holiday-pay and compensatory-rest staffing costs into baseline funding rather than treating them as unfunded overruns.
 
-<a id="8-administration-adoption-transition-and-challenge"></a>
-### 8. Administration, Adoption Transition, and Challenge
+<a id="9-administration-adoption-transition-and-challenge"></a>
+### 9. Administration, Adoption Transition, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -332,8 +374,8 @@ Essential continuous services—including healthcare, emergency management, util
 
 *In plain terms: existing independent offices enforce the calendar's labor, pay, and election rules, adopters publish the annual schedule under advance calendar notice, and anyone whose pay, rest, observance, or vote is denied can challenge it.*
 
-<a id="81-responsible-offices"></a>
-#### 8.1 Responsible Offices
+<a id="91-responsible-offices"></a>
+#### 9.1 Responsible Offices
 
 No new office is required to administer this calendar; existing offices carry its duties within their charters:
 
@@ -342,13 +384,13 @@ No new office is required to administer this calendar; existing offices carry it
 - **[Public Compensation Office](z_subcore_offices/subcore_07.finance_compensation.md#public-compensation-office):** builds holiday-pay and compensatory-rest formulas into public-role pay schedules; and
 - **Advance calendar notice:** the adopter publishes the official civil calendar—including Leap Weeks, seasonal holiday break dates, minor civic holidays, and designated Election Days—at least one full civil year in advance (**advance calendar notice**) as **Type O** (*Open Public Oversight Baseline Disclosure Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications).
 
-<a id="82-adoption-transition"></a>
-#### 8.2 Adoption Transition
+<a id="92-adoption-transition"></a>
+#### 9.2 Adoption Transition
 
 An adopter moving from a legacy seven-day liturgical cycle civil calendar phases in this Subcore through its [Adoption Transition Record](core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) under [Subcore 4-G Adoption Transition Architecture](subcore_04.070_adoption_transition_architecture.md#subcore-4-g-adoption-transition-architecture-and-operational-pushes). During and after transition, public records and external trade, treaty, and contract interfaces carry dual-calendar date mappings so cross-border coordination remains uninterrupted.
 
-<a id="83-challenge-and-remedy"></a>
-#### 8.3 Challenge and Remedy
+<a id="93-challenge-and-remedy"></a>
+#### 9.3 Challenge and Remedy
 
 Any sentient, worker association, or candidate affected by a violation of this Subcore—including unpaid holiday double pay, denied compensatory rest, refused observance accommodations, substrate-based shift dumping, or unlawful workday election scheduling—may challenge the act before the appropriate forum ([Sentient Forums](core_16.000_forum_families_escalation_timeliness_support.md#31-sentient-forums) or [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums)) without retaliation.
 

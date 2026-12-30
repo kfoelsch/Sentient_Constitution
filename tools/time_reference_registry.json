@@ -136,43 +136,43 @@
     },
     {
       "name": "civil quarter",
-      "owner": "Subcore 4-I §4.1"
-    },
-    {
-      "name": "civil year",
-      "owner": "Subcore 4-I §4.1"
-    },
-    {
-      "name": "pad-day block",
-      "owner": "Subcore 4-I §4.1"
-    },
-    {
-      "name": "seasonal-break block",
-      "owner": "Subcore 4-I §4.1"
-    },
-    {
-      "name": "Monday pad day",
-      "owner": "Subcore 4-I §4.1"
-    },
-    {
-      "name": "seven-day liturgical cycle",
-      "owner": "Subcore 4-I §4.2"
-    },
-    {
-      "name": "Leap Week",
-      "owner": "Subcore 4-I §4.3"
-    },
-    {
-      "name": "seasonal holiday break",
       "owner": "Subcore 4-I §5.1"
     },
     {
+      "name": "civil year",
+      "owner": "Subcore 4-I §5.1"
+    },
+    {
+      "name": "pad-day block",
+      "owner": "Subcore 4-I §5.1"
+    },
+    {
+      "name": "seasonal-break block",
+      "owner": "Subcore 4-I §5.1"
+    },
+    {
+      "name": "Monday pad day",
+      "owner": "Subcore 4-I §5.1"
+    },
+    {
+      "name": "seven-day liturgical cycle",
+      "owner": "Subcore 4-I §4.1 and §5.2"
+    },
+    {
+      "name": "Leap Week",
+      "owner": "Subcore 4-I §5.3"
+    },
+    {
+      "name": "seasonal holiday break",
+      "owner": "Subcore 4-I §6.1"
+    },
+    {
       "name": "weekend voting window",
-      "owner": "Subcore 4-I §6.3"
+      "owner": "Subcore 4-I §7.3"
     },
     {
       "name": "advance calendar notice",
-      "owner": "Subcore 4-I §8.1"
+      "owner": "Subcore 4-I §9.1"
     },
     {
       "name": "gift-register entry window",
