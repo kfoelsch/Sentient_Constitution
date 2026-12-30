@@ -1127,7 +1127,7 @@ A system's own disagreement with its operator, raised through available channels
 
 <br>
 
-*In plain terms: some systems have a big effect on whether sentients get their basic protections — honest accounting of environmental burdens, products that last and can be repaired, food and water, education, fair treatment, real access, systems they can trust, and a fair share of what shared infrastructure costs. When a system does, certification has to check that approving it would not quietly undermine those protections, and the evaluation has to be real — not a box the operator ticked. The table shows which protection each evaluation covers, when it applies, and where it is evaluated.*
+*In plain terms: some systems have a big effect on whether sentients get their basic protections. Those protections cover honest accounting of environmental burdens, products that last and can be repaired, food and water, education, fair treatment, real access, systems they can trust, and a fair share of what shared infrastructure costs. When a system does, certification has to check that approving it would not quietly undermine those protections, and the evaluation has to be real — not a box the operator ticked. The table shows which protection each evaluation covers, when it applies, and where it is evaluated.*
 
 This section is sub-phase **IIc** of Phase II (Evaluate), after [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation) (**IIa**) and [§5 Evaluations Where Implicated](#5-evaluations-where-implicated) (**IIb**).
 

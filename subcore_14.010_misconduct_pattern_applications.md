@@ -1577,7 +1577,7 @@ The pattern is especially heightened where the panelist sits on a **Constitution
 
 ##### 6.3.3 Forum Routing
 
-Allegations whose **primary stake** is any of the following on a **Constitutional Forum** panel default to **Integrity** forums under **Chapter Fifteen §4** (*Default Venue and Primary Stakes*) and the **cross-forum anti-self-judging rule** in **Chapter Fifteen §6** (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*):
+The default venue is an **Integrity** forum under **Chapter Fifteen §4** (*Default Venue and Primary Stakes*) and the **cross-forum anti-self-judging rule** in **Chapter Fifteen §6** (*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*). That default applies whenever the **primary stake** of an allegation on a **Constitutional Forum** panel is either of the following:
 - **recusal failure**; or
 - **biased panel participation**.
 

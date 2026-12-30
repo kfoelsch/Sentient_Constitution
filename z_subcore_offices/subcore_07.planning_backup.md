@@ -30,7 +30,7 @@ Public Backup Office is the constitutional owner of the **reserve corps**, the *
 
 *In plain terms: public institutions sometimes fall behind, lose their staff, or cannot act fairly. An independent office keeps trained sentients ready to step in, lends them where they are needed, and runs open training so that sentients can learn the work of many institutions. It decides nothing for the institutions it helps.*
 
-**Purpose:** The Public Backup Office keeps general reserve capacity for public institutions, so that a public function keeps running when the institution that holds it cannot, as [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover) requires, and runs cross-training open to any sentient who meets its entry bar.
+**Purpose:** The Public Backup Office keeps general reserve capacity for public institutions, so that a public function keeps running when the institution that holds it cannot, as [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover) requires. It also runs cross-training open to any sentient who meets its entry bar.
 
 **Role:** Where it sits:
 

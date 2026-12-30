@@ -397,7 +397,7 @@ The full tests for each item, and for the two further parts of [Subcore 8-B §4 
 
 **Ready for its risks.** Each certification pass, from the first, evaluates whether the Institution is ready for the risks of the authority it exercises. Reviewers apply the test in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) (blocker 6, *Not ready for the risks*) against the plan its Institutional Charter states. A shortfall is a certification defect.
 
-It does not stop the Institution from forming or operating ([§2.2 No Permission and No Gate on Forming or Running](#22-no-permission-and-no-gate-on-forming-or-running)), except that an Institution of Class A, B, or C that has not yet begun waits under [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). A shortfall that the Institution does not fix by the deadline that section sets is grounds for dissolution there.
+It does not stop the Institution from forming or operating ([§2.2 No Permission and No Gate on Forming or Running](#22-no-permission-and-no-gate-on-forming-or-running)). The one exception is an Institution of Class A, B, or C that has not yet begun, which waits under [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). A shortfall that the Institution does not fix by the deadline that section sets is grounds for dissolution there.
 
 <a id="5-evaluations-where-implicated"></a>
 

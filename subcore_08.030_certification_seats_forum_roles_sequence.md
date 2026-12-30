@@ -50,7 +50,9 @@ Subcore 8-C is the constitutional owner of the **detail of who does what in a sy
 
 *In plain terms: if adopters could arrange the seats and the steps their own way, the easiest shortcut would be to let the operator pick its own reviewer or skip the step that was going to say no.*
 
-A certification is trusted only if the sentients who rely on it know that the operator did not choose who checked it, that each kind of stake was looked at by the forum able to judge it, and that nothing was authorized while a required finding was still missing. One placement of seats, one division of roles, and one default order, the same for every adopter and scaled only by system class, make each certification comparable with every other and make a skipped step visible on the System Certification Record.
+A certification is trusted only if the sentients who rely on it know that the operator did not choose who checked it. They must also know that each kind of stake was looked at by the forum able to judge it, and that nothing was authorized while a required finding was still missing.
+
+One placement of seats, one division of roles, and one default order — the same for every adopter and scaled only by system class — make each certification comparable with every other. They also make any skipped step visible on the System Certification Record.
 
 **Grounded in:**
 

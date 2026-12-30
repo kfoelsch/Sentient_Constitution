@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-30T13:29:42+00:00",
+  "generated_at": "2026-12-30T13:46:35+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1840,24 +1840,24 @@
       ]
     },
     "subcore_08.030_certification_seats_forum_roles_sequence.md": {
-      "total_lines": 287,
+      "total_lines": 289,
       "sections": [
-        {"header":"SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE","level":1,"line_start":2,"line_end":287,"anchor":"#subcore-8-c-certification-seats-forum-roles-and-default-sequence"},
+        {"header":"SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE","level":1,"line_start":2,"line_end":289,"anchor":"#subcore-8-c-certification-seats-forum-roles-and-default-sequence"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":38,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":39,"line_end":71,"anchor":null},
-        {"header":"3. Four Seats in a Certification","level":3,"line_start":72,"line_end":133,"anchor":"#3-four-seats-in-a-certification"},
-        {"header":"3.1 The Four Seats","level":4,"line_start":89,"line_end":98,"anchor":"#31-the-four-seats"},
-        {"header":"3.2 Where the Seats Are Placed","level":4,"line_start":99,"line_end":111,"anchor":"#32-where-the-seats-are-placed"},
-        {"header":"3.3 Outside the Operator","level":4,"line_start":112,"line_end":123,"anchor":"#33-outside-the-operator"},
-        {"header":"3.4 Lead Forum and Record Holder","level":4,"line_start":124,"line_end":133,"anchor":"#34-lead-forum-and-record-holder"},
-        {"header":"4. Component Roles of the Forum Families","level":3,"line_start":134,"line_end":236,"anchor":"#4-component-roles-of-the-forum-families"},
-        {"header":"4.1 Technical Forums","level":4,"line_start":154,"line_end":180,"anchor":"#41-technical-forums"},
-        {"header":"4.1.1 Standards and Component Findings","level":5,"line_start":157,"line_end":165,"anchor":null},
-        {"header":"4.1.2 Products, Health, and Sentience Status","level":5,"line_start":166,"line_end":180,"anchor":"#412-products-health-and-sentience-status"},
-        {"header":"4.2 Sentient Forums","level":4,"line_start":181,"line_end":199,"anchor":"#42-sentient-forums"},
-        {"header":"4.3 Institutional Forums","level":4,"line_start":200,"line_end":226,"anchor":"#43-institutional-forums"},
-        {"header":"4.4 Constitutional and Other Regular Forum Families","level":4,"line_start":227,"line_end":236,"anchor":"#44-constitutional-and-other-regular-forum-families"},
-        {"header":"5. Default Sequence","level":3,"line_start":237,"line_end":287,"anchor":"#5-default-sequence"}
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":39,"line_end":73,"anchor":null},
+        {"header":"3. Four Seats in a Certification","level":3,"line_start":74,"line_end":135,"anchor":"#3-four-seats-in-a-certification"},
+        {"header":"3.1 The Four Seats","level":4,"line_start":91,"line_end":100,"anchor":"#31-the-four-seats"},
+        {"header":"3.2 Where the Seats Are Placed","level":4,"line_start":101,"line_end":113,"anchor":"#32-where-the-seats-are-placed"},
+        {"header":"3.3 Outside the Operator","level":4,"line_start":114,"line_end":125,"anchor":"#33-outside-the-operator"},
+        {"header":"3.4 Lead Forum and Record Holder","level":4,"line_start":126,"line_end":135,"anchor":"#34-lead-forum-and-record-holder"},
+        {"header":"4. Component Roles of the Forum Families","level":3,"line_start":136,"line_end":238,"anchor":"#4-component-roles-of-the-forum-families"},
+        {"header":"4.1 Technical Forums","level":4,"line_start":156,"line_end":182,"anchor":"#41-technical-forums"},
+        {"header":"4.1.1 Standards and Component Findings","level":5,"line_start":159,"line_end":167,"anchor":null},
+        {"header":"4.1.2 Products, Health, and Sentience Status","level":5,"line_start":168,"line_end":182,"anchor":"#412-products-health-and-sentience-status"},
+        {"header":"4.2 Sentient Forums","level":4,"line_start":183,"line_end":201,"anchor":"#42-sentient-forums"},
+        {"header":"4.3 Institutional Forums","level":4,"line_start":202,"line_end":228,"anchor":"#43-institutional-forums"},
+        {"header":"4.4 Constitutional and Other Regular Forum Families","level":4,"line_start":229,"line_end":238,"anchor":"#44-constitutional-and-other-regular-forum-families"},
+        {"header":"5. Default Sequence","level":3,"line_start":239,"line_end":289,"anchor":"#5-default-sequence"}
       ]
     },
     "subcore_08.040_system_alignment_certification_forum_process_outcomes.md": {
@@ -6138,9 +6138,9 @@
       ]
     },
     "z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md": {
-      "total_lines": 477,
+      "total_lines": 479,
       "sections": [
-        {"header":"CF-15.425: Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support","level":1,"line_start":1,"line_end":477,"anchor":null},
+        {"header":"CF-15.425: Integrity Safeguards, Anti-Capture Operations, and Anti-Self-Judging Support","level":1,"line_start":1,"line_end":479,"anchor":null},
         {"header":"CF-15.425 §1 Purpose, Role, and Scope","level":2,"line_start":81,"line_end":92,"anchor":null},
         {"header":"CF-15.425 §2 Why Integrity Safeguards Exist","level":2,"line_start":93,"line_end":106,"anchor":null},
         {"header":"CF-15.425 §3 Alignment Rulings, Component Referral, and Supervisory Coordination","level":2,"line_start":107,"line_end":180,"anchor":null},
@@ -6149,23 +6149,23 @@
         {"header":"CF-15.425 §3.3 Neutral Supervisory Coordination","level":3,"line_start":150,"line_end":160,"anchor":null},
         {"header":"CF-15.425 §3.4 Merits Boundaries and Referred-Forum Authority","level":3,"line_start":161,"line_end":164,"anchor":null},
         {"header":"CF-15.425 §3.5 Disposition-Effect Labeling","level":3,"line_start":165,"line_end":180,"anchor":null},
-        {"header":"CF-15.425 §4 Constitutional Alignment Certification and Review","level":2,"line_start":181,"line_end":280,"anchor":null},
+        {"header":"CF-15.425 §4 Constitutional Alignment Certification and Review","level":2,"line_start":181,"line_end":282,"anchor":null},
         {"header":"CF-15.425 §4.1 Technical-Specification and Environmental-Component Separation","level":3,"line_start":199,"line_end":211,"anchor":null},
         {"header":"CF-15.425 §4.2 Triggering Events","level":3,"line_start":212,"line_end":224,"anchor":null},
         {"header":"CF-15.425 §4.3 Minimum System Certification Record","level":3,"line_start":225,"line_end":256,"anchor":null},
         {"header":"CF-15.425 §4.4 Permitted Dispositions","level":3,"line_start":257,"line_end":268,"anchor":null},
         {"header":"CF-15.425 §4.5 Environmental Sign-Off Effect","level":3,"line_start":269,"line_end":272,"anchor":null},
-        {"header":"CF-15.425 §4.6 Component Referrals and Questions for Ruling","level":3,"line_start":273,"line_end":276,"anchor":null},
-        {"header":"CF-15.425 §4.7 No Permanent Certificate","level":3,"line_start":277,"line_end":280,"anchor":null},
-        {"header":"CF-15.425 §5 Anti-Self-Judging Activation, Capture-Sensitive Routing, Contest-Integrity Interfaces, and Family-Level Capture","level":2,"line_start":281,"line_end":477,"anchor":null},
-        {"header":"CF-15.425 §5.1 Activation Threshold","level":3,"line_start":313,"line_end":333,"anchor":null},
-        {"header":"CF-15.425 §5.2 Anti-Self-Judging Activation Record","level":3,"line_start":334,"line_end":349,"anchor":null},
-        {"header":"CF-15.425 §5.3 Backup Family Map and Limits","level":3,"line_start":350,"line_end":360,"anchor":null},
-        {"header":"CF-15.425 §5.4 Capture-Sensitive System-Alignment Review","level":3,"line_start":361,"line_end":378,"anchor":null},
-        {"header":"CF-15.425 §5.5 Internal Integrity Process and Forum Access","level":3,"line_start":379,"line_end":392,"anchor":null},
-        {"header":"CF-15.425 §5.6 Contest-Integrity Interface","level":3,"line_start":393,"line_end":413,"anchor":null},
-        {"header":"CF-15.425 §5.7 Recusal-Abuse and Routing-Abuse Detection","level":3,"line_start":414,"line_end":437,"anchor":null},
-        {"header":"CF-15.425 §5.8 Family-Level Capture Activation","level":3,"line_start":438,"line_end":477,"anchor":null}
+        {"header":"CF-15.425 §4.6 Component Referrals and Questions for Ruling","level":3,"line_start":273,"line_end":278,"anchor":null},
+        {"header":"CF-15.425 §4.7 No Permanent Certificate","level":3,"line_start":279,"line_end":282,"anchor":null},
+        {"header":"CF-15.425 §5 Anti-Self-Judging Activation, Capture-Sensitive Routing, Contest-Integrity Interfaces, and Family-Level Capture","level":2,"line_start":283,"line_end":479,"anchor":null},
+        {"header":"CF-15.425 §5.1 Activation Threshold","level":3,"line_start":315,"line_end":335,"anchor":null},
+        {"header":"CF-15.425 §5.2 Anti-Self-Judging Activation Record","level":3,"line_start":336,"line_end":351,"anchor":null},
+        {"header":"CF-15.425 §5.3 Backup Family Map and Limits","level":3,"line_start":352,"line_end":362,"anchor":null},
+        {"header":"CF-15.425 §5.4 Capture-Sensitive System-Alignment Review","level":3,"line_start":363,"line_end":380,"anchor":null},
+        {"header":"CF-15.425 §5.5 Internal Integrity Process and Forum Access","level":3,"line_start":381,"line_end":394,"anchor":null},
+        {"header":"CF-15.425 §5.6 Contest-Integrity Interface","level":3,"line_start":395,"line_end":415,"anchor":null},
+        {"header":"CF-15.425 §5.7 Recusal-Abuse and Routing-Abuse Detection","level":3,"line_start":416,"line_end":439,"anchor":null},
+        {"header":"CF-15.425 §5.8 Family-Level Capture Activation","level":3,"line_start":440,"line_end":479,"anchor":null}
       ]
     },
     "z_corpus_forum/cf_15.430_forum_forensic_analytical_support.md": {
