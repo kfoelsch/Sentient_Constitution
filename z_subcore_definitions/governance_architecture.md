@@ -556,7 +556,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - The custodian is the subject, a claimant, a challenger, or in their Material Control Line
     - it also verifies or hears the contest of the same official record
     - it enters a version no authority authorized
-  - **Secondary failure:** Custody lapses, a challenge is not logged on receipt, the audit trail is lost in a transfer, the custodian conditions entry on the subject's cooperation, or the Chartered Party chooses, appoints, or funds a backup custodian through a channel it controls.
+  - **Secondary failure:** Custody lapses, a challenge is not logged on receipt, or the audit trail is lost in a transfer. It also fails if the custodian conditions entry on the subject's cooperation, or the Chartered Party chooses, appoints, or funds a backup custodian through a channel it controls.
 
 ---
 

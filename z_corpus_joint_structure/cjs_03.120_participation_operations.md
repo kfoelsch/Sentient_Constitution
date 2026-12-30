@@ -855,7 +855,7 @@ Product and service health and safety information
 *In plain terms: this rule applies when a system sells, ships, lists, recommends, or answers questions about products and services that can affect health or safety. What it says about safety, health, nutrition, ingredients, and allergens must be true, backed up, kept current, and usable by the sentients who need it.*
 
 - **What it is**
-  - **In scope:** Where a system sells, ships, lists, recommends, or answers about products or services affecting health or safety, its safety warnings, health claims, nutrition facts, ingredients, and allergen information (on labels, listings, apps, voice answers, or recommendations) must be accurate and actionable:
+  - **In scope:** This applies where a system sells, ships, lists, recommends, or answers about products or services affecting health or safety. Its safety warnings, health claims, nutrition facts, ingredients, and allergen information (on labels, listings, apps, voice answers, or recommendations) must be accurate and actionable:
     - It must state plainly when anything is unknown, untested, or possibly present from shared production rather than leaving a gap reading as safe.
     - *Substantiation, verification, and accessibility:*
       - Health, nutrition, and "free-from" claims must be backed by evidence.

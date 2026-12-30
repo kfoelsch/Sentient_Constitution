@@ -110,7 +110,7 @@ This file is the constitutional owner of definitions on **development, family, a
     those are not the derived sentient under this home.
 <a id="derived-sentient-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether derivation is treated only as origin history — not as a reason to deny the derived sentient's own Rights Floor.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether derivation is treated only as origin history, not as a reason to deny the derived sentient's own Rights Floor.
 
     **Primary assessment:** Distinguish derivation as an origin property from continuing authority of the parent-system actor.
     - Detect framings used to defeat the derived sentient's Chapter Four Rights Floor — including licensing, terms-of-service, adoption-of-service, operator continuity-of-identity, and service-level framing.
@@ -280,7 +280,7 @@ This file is the constitutional owner of definitions on **development, family, a
     - a fully voluntary exit from a care relationship.
 <a id="non-separation-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether separation is justified under those tests with real evidence — not reframed as routine operations that erase the care bond.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether separation is justified under those tests with real evidence, not reframed as routine operations that erase the care bond.
 
     **Primary assessment:** Judge separation framings by the same tests.
     - **Same tests under any label:** giving a separation another name does not avoid these tests. The burden stays on the party seeking separation, and [Auditability](transparency_and_audit.md#defo11-auditability)-compatible evidence is required, when the separation is presented as:
@@ -532,7 +532,7 @@ See **Anti-Segmentation Principle**.
     - decisions driven by operator or institutional convenience.
 <a id="best-interest-standard-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the decision rests on the developing sentient's own interests — not convenience, efficiency, or proxies that diverge from those interests.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether the decision rests on the developing sentient's own interests, not convenience, efficiency, or proxies that diverge from those interests.
 
     **Primary assessment:** Distinguish substantive best-interest reasoning from operator, parent-system, institutional, or demographic-convenience rationales.
     - Test:

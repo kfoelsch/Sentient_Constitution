@@ -60,7 +60,7 @@ Public Creation and Invention Office is the constitutional owner of **unified pu
 
 - **Stand in the way of creation:**
   - **Gatekeep:** block, delay, or require prior approval for creating, publishing, sharing, repairing, researching, or experimenting with any expressive or functional work; or
-  - **Narrow always-open uses:** let a registration, an examination decision, or a fee schedule narrow or price out repair, safety work, interoperability, archiving, research, education, or migration under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*), or interfere with an independent prior user's continued use;
+  - **Narrow always-open uses:** let a registration, an examination decision, or a fee schedule narrow or price out repair, safety work, interoperability, archiving, research, education, or migration under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*). Also never interfere with an independent prior user's continued use;
 - **Judge or punish:** decide infringement disputes, order injunctions, seize goods, impose fines, or sanction claimants or users. It refers the documented record of these to the relevant [Technical Forum Domain](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) or [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums):
   - suspected intentional withholding of known prior art;
   - fraudulent filings; and

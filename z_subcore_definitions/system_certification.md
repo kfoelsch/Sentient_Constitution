@@ -615,7 +615,7 @@ This file is the constitutional owner of definitions on **system certification**
 - **What it is**
   - **In scope:**
     - **Covers:** The scheduled renewal of a [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) for a system that already holds a [System Certification Record](system_certification.md#defc-s82-system-certification-record):
-      - The evaluations the System Certification Record requires are carried out again, at the depth the system's class requires, on the cadence the System Certification Record states, with regression testing, so that continued reliance rests on current evidence and not on an earlier finding.
+      - The evaluations the System Certification Record requires are carried out again, at the depth the system's class requires, on the cadence it states, with regression testing. Continued reliance then rests on current evidence and not on an earlier finding.
       - A recertification ends in an outcome stated on the System Certification Record, including the certification status — [Provisional Certification](system_certification.md#defc-i35-provisional-certification) or [Full Certification](system_certification.md#defc-i16-full-certification) — that the findings support.
     - **Rule:** Renew an existing System Alignment Certification on the applicable schedule.
     - **Not a defense:** A first certification does not constitute recertification.

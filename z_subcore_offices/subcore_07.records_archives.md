@@ -145,7 +145,7 @@ The office preserves public institutional output through automated ingestion:
 
 - **Standing archival feeds:** every assembly, executive body, forum family, and Independent Office pushes its published **Type O** acts, enacted texts, votes, minutes, rulings, audits, and official releases to the archive automatically upon publication.
 - **Tamper-evident proofs:** each ingested item receives a cryptographic digest anchored in an open append-only log, verified continuously against bit-rot and unauthorized modification.
-- **Missing-record alerts:** if a required feed stops or an originating body fails to deposit required archival items, the office publishes a missing-record notice and refers persistent non-delivery to an Integrity Forum as potential obstruction under [Subcore 7-A §7.2.2 Refusal and Delay](../subcore_07.010_independent_body_requirements.md#722-refusal-and-delay).
+- **Missing-record alerts:** If a required feed stops or an originating body fails to deposit required archival items, the office publishes a missing-record notice. It refers persistent non-delivery to an Integrity Forum as potential obstruction under [Subcore 7-A §7.2.2 Refusal and Delay](../subcore_07.010_independent_body_requirements.md#722-refusal-and-delay).
 
 <a id="5-open-public-access-and-durable-formats"></a>
 ### 5. Open Public Access and Durable Formats

@@ -1795,7 +1795,7 @@ System class changes how deep the evaluation goes. It never permits treating pap
     - a quick, low-barrier way back (restoring service and arranging payment), so that one stretch of silence does not become a permanent loss.
 - If a system's portals control access to healthcare, it must document its findings on accommodations and on denial by proxy. The more critical the operations, the more detail is needed.
 - A system cannot get by with a token paragraph about accessibility while its shift, booking, or vendor interfaces materially shut participants out:
-  - When the system's coordination becomes essential to survival, certification must review it more closely and reconsider its system class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation), including moving it up toward **Class A** where staffing or emergency routing is gated.
+  - When the system's coordination becomes essential to survival, certification must review it more closely and reconsider its system class under [§3.2 How system class scales every evaluation](#32-how-system-class-scales-every-evaluation). That includes moving it up toward **Class A** where staffing or emergency routing is gated.
   - Interfaces that sentients cannot realistically avoid are the gatekeeping that [Chapter Two §11.4 Resource and Dependency Concentration](core_02.010_values_principles_continuity_aim.md#114-resource-and-dependency-concentration-adopter-tunable) names.
 
 <a id="654-defects-and-misalignment"></a>

@@ -164,7 +164,7 @@ See **Anti-Segmentation Principle**.
 <a id="anti-constitutional-misconduct-review-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
-    - use Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criteria, an adopting document, process note, subsidiary body, forum shortcut, legacy tier label, character descriptor, or Subcore 10-D / Chapter Fifteen (*Standards, Routing, and Forum Cases*) standing lock to assign or move the numeric Violation Axis slot; or
+    - use Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criteria, an adopting document, process note, subsidiary body, forum shortcut, or legacy tier label to assign or move the numeric Violation Axis slot. The same bar applies to a character descriptor or Subcore 10-D / Chapter Fifteen (*Standards, Routing, and Forum Cases*) standing lock; or
     - add the ACMD without Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) criteria and safeguards.
 
 ---
@@ -1326,7 +1326,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An Institution's governance failure that reopens review of its Systems: a determination that its own governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or an [Cause Finding](reopening_and_review.md#defc-i5-cause-finding) that places the cause in the Institution.
+    - **Covers:** An Institution's governance failure that reopens review of its Systems. That includes a determination that its own governance failed, a denial or revocation of the Institution on a governance-related denial or revocation ground, or a [Cause Finding](reopening_and_review.md#defc-i5-cause-finding) placing the cause in the Institution.
       - Only a material one reopens, and each determination reopens each System once.
     - **Rule:** Reopen System review only for a material institutional governance determination of the kinds listed here.
     - **Not a defense:** A non-material governance issue does not by itself reopen System review.

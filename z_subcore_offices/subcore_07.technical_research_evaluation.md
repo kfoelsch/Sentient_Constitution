@@ -138,7 +138,7 @@ These rules cover who may sit, and whom they must stay independent of:
 
 - **Competency gate:** its published competency gate covers:
   - **Methods:** scientific methodology, experimental and observational design, statistical inference, replication, and research integrity; and
-  - **Fields evaluated:** the fields whose claims the office evaluates, such as medicine and health, the life sciences, the physical sciences and engineering, ecology and the earth sciences, agriculture and food, labor and economics and the other social sciences, and computing and information technology.
+  - **Fields evaluated:** The fields whose claims the office evaluates include medicine and health, the life sciences, the physical sciences and engineering, and ecology and the earth sciences. They also include agriculture and food, labor and economics and the other social sciences, and computing and information technology.
 
     This ensures those who rate a claim know how evidence is made and where it misleads in that field.
 

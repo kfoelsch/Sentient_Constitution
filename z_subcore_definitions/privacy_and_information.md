@@ -144,7 +144,7 @@ See **Anti-Segmentation Principle**.
       - comparable — typed by functional effect under [Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification).
 
     Personal content inside **Type E**, **Type G**, **Type O**, or **Type S** material keeps these types. The surrounding type does not open it up.
-  - **Out of scope:** technical telemetry or public facts that never enter personal, relational, experiential, likeness, metadata, or comparable informational domains in a way that impairs dignity, agency, safety, consent, or Rights-Floor access — including ordinary operational aggregates not traced to specific sentients, such as:
+  - **Out of scope:** Technical telemetry or public facts that never enter personal, relational, experiential, likeness, metadata, or comparable informational domains in a way that impairs dignity, agency, safety, consent, or Rights-Floor access. That includes ordinary operational aggregates not traced to specific sentients, such as:
     - anonymous traffic totals; and
     - anonymous sales totals.
   - **Not out of scope:** a fact tied to an identified sentient, such as an address, a phone number, or a purchase, stays in scope when it is publicly listed or came from a public record, a directory, or an earlier publication. Public availability does not take it out of the personal, relational, or metadata domains.

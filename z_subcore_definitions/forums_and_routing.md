@@ -431,7 +431,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The forum family for disputes where an institution is a necessary party or the main stake is what the institution may do, what it must do, how it is supervised, how adopted documents classify it, or whether it met its institutional duties.
+    - **Covers:** The forum family for disputes where an institution is a necessary party or the main stake is what the institution may or must do. It also covers how the institution is supervised, how adopted documents classify it, and whether it met its institutional duties.
     - **Rule:** Route matters with institutional authority, duties, or supervision as the primary stake.
     - **Not a defense:** An institution’s incidental presence alone does not determine the forum family.
   - **Out of scope:** purely private sentient-versus-sentient disputes with no necessary institutional party or institutional-duty stake.

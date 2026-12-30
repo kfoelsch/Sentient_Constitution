@@ -617,7 +617,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     **Tertiary assessment:** Apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) when those proxies substitute for outcomes — including when the score is cooked, preserved, or designed to look good while underlying constitutional outcomes stay deficient.
 <a id="constitutional-efficiency-c"></a>
 - **What must hold**
-  - **Primary failure:** efficiency claims relying on proxies materially divergent from constitutional outcomes remain invalid until corrected under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) and Subcore 3-C — including cost-cutting or speed metrics that diverge from constitutional outcomes while any of the following narrow:
+  - **Primary failure:** Efficiency claims relying on proxies materially divergent from constitutional outcomes remain invalid until corrected under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) and Subcore 3-C. That includes cost-cutting or speed metrics diverging from constitutional outcomes while any of the following narrow:
     - Rights-Floor protections;
     - audit; or
     - contestability.

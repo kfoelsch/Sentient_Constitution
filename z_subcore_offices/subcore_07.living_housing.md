@@ -343,7 +343,7 @@ These protections hold however the cost is divided:
 
 The office must be able to pay on the day it is needed. Its reserve under [Subcore 7-A §5.2 The Reserve](../subcore_07.010_independent_body_requirements.md#52-the-reserve) covers its programs as well as its running costs, on these terms:
 
-- **What counts:** its full yearly spending includes homes, help, treatment that it advances money for or owes a part of under [§6.4 Who Pays](#64-who-pays), housing it provides for displaced residents, and moves and purchases under [§7 Homes That Cannot Stay in Use](#7-homes-that-cannot-stay-in-use).
+- **What counts:** Its full yearly spending includes homes, help, and treatment that it advances money for or owes a part of under [§6.4 Who Pays](#64-who-pays). It also includes housing provided for displaced residents, plus moves and purchases under [§7 Homes That Cannot Stay in Use](#7-homes-that-cannot-stay-in-use).
 - **Paid back:** what owners and others repay goes back into the reserve until it is at its target.
 - **If it runs low:** the office warns the assembly before the reserve falls below its minimum. Urgent work continues, and the governing authority covers the shortfall.
 

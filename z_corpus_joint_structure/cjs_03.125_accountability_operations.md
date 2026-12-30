@@ -491,7 +491,7 @@ Class-aligned revenue and access-burden minimum
 *In plain terms: Charges that materially affect access must reflect system class, dependency, and rights-pathway risk without making essential or protected access practically unavailable.*
 
 - **What it is**
-  - **In scope:** Taxes, fees, subscriptions, user charges, commercial-use surcharges, priority fees, or similar revenue measures that materially affect access to a governed system, institution, forum pathway, or implementation interface must align with [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) system class, dependency, and rights-pathway risk.
+  - **In scope:** This covers taxes, fees, subscriptions, user charges, commercial-use surcharges, priority fees, or similar revenue measures that materially affect access to a governed system, institution, forum pathway, or implementation interface. They must align with [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) system class, dependency, and rights-pathway risk.
     - General extraction must not make **Class A** survival access, **Class B** normal-operation-critical access, baseline rights pathways, or ordinary access to infrastructure-like **Class C** coordination practically unavailable.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in class-aligned revenue and access-burden minimum.
 <a id="class-aligned-revenue-and-access-burden-minimum-a"></a>
@@ -623,7 +623,7 @@ Rights-collision and alternative-selection record
 *In plain terms: A Constitutional Collision Record must identify the conflict, affected populations, alternatives, trade-offs, least-restrictive effective selection, review triggers, and any required forum-review path.*
 
 - **What it is**
-  - **In scope:** When restrictions are justified by conflict among rights or duties, the Constitutional Collision Record must apply [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) and identify the conflict, affected populations, alternatives, trade-offs, least-restrictive effective selection, review triggers, and any required forum-review path.
+  - **In scope:** When restrictions are justified by conflict among rights or duties, the Constitutional Collision Record must apply [Chapter Two §12.1.5 Rights-Collision Procedure](../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test). It must identify the conflict, affected populations, alternatives, trade-offs, least-restrictive effective selection, review triggers, and any required forum-review path.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in rights-collision and alternative-selection record.
 <a id="rights-collision-and-alternative-selection-record-a"></a>
 - **How to measure and assess**
@@ -663,7 +663,7 @@ Survival-critical access and voluntary-market interface
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in the survival-critical access and voluntary-market interface.
 <a id="survival-critical-access-and-voluntary-market-interface-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified.
+  - **Primary measure:** Reviewers must examine the whole access design in one review: who qualifies, what users pay, how the market or platform is built, and fraud controls. They must also check whether the floor works across regions and local costs of living, and how the system is classified.
     - Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-19.305 — Critical system stewardship**.
 
     **Primary assessment:** Reviewers must examine the whole access design in one review. That includes who qualifies, what users pay, how the market or platform is built, fraud controls, whether the floor works across regions and local costs of living, and how the system is classified. Where pricing, securities, licensing, or platform infrastructure materially controls baseline access, the review must also apply [**CS-8.305**](../z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and **CS-19.305 — Critical system stewardship**.
@@ -836,7 +836,7 @@ Deposition or preserved-testimony session
   - **Primary measure:**
     - authorization or voluntary consent, notice to affected parties where material, scope of questioning, accessibility and interpretation support, protective conditions, and conflict or sponsorship disclosures;
     - objection logging, recording or transcript integrity, exhibit handling, correction rights, retention, access class, and the later use permitted for the Forum Case Record; and
-    - if a deposition is used in a forum, emergency review, sanction, governance decision, or cross-implementation audit, reviewers must verify whether the opposing or affected side had a fair chance to test material testimony or whether any limit on testing was justified and reviewable.
+    - this applies if a deposition is used in a forum, emergency review, sanction, governance decision, or cross-implementation audit. Reviewers must verify whether the opposing or affected side had a fair chance to test material testimony, or whether any limit on testing was justified and reviewable.
 
     **Primary assessment:** Evaluation must verify authorization or voluntary consent, notice to affected parties where material, scope of questioning, accessibility and interpretation support, protective conditions, and conflict or sponsorship disclosures. It must also verify objection logging, recording or transcript integrity, exhibit handling, correction rights, retention, access class, and the later use permitted for the Forum Case Record. If a deposition is used in a forum, emergency review, sanction, governance decision, or cross-implementation audit, reviewers must verify whether the opposing or affected side had a fair chance to test material testimony. Any limit on testing must be verified as justified and reviewable.
 <a id="deposition-or-preserved-testimony-session-c"></a>

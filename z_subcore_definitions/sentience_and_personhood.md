@@ -137,7 +137,7 @@ This file is the constitutional owner of definitions on **sentience and personho
 <a id="natural-systems-standing-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*
-    - Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance — not dismissed as scenery or stockpile — and whether a published representative may bring those interests to an Environment Forum in the system's own interest.
+    - Use it here to ask whether life-supporting natural systems' continuity and integrity interests are counted in interpretation and governance, not dismissed as scenery or stockpile. Also ask whether a published representative may bring those interests to an Environment Forum in the system's own interest.
 
     **Primary assessment:** Align with [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity), [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions), [Harm](harm_and_proportionality.md#defa15-harm), and [Risk](safety_resilience_emergency.md#defc-s65-risk). **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and implementation protocols supply operational measures and must not narrow this recognition.
 
@@ -660,7 +660,7 @@ This nested sub-block is the joint home for **Animal Life**, **Elevated Communic
       that belongs under [Sentient](sentience_and_personhood.md#defp17-sentient) and the Chapter Four Rights-Floor, which include this floor rather than replace it.
 <a id="elevated-communicative-life-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether strong communicative or cognitive indicators trigger real habitat and environmental-health priority — not whether a species label alone decides treatment.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) (*Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*). Use it here to ask whether strong communicative or cognitive indicators trigger real habitat and environmental-health priority, not whether a species label alone decides treatment.
 
     **Primary assessment:** Judge by real communicative, cognitive, and habitat / environmental-health effects — not by species labels, category names, or other formal taxonomy alone.
     - [Substrate-agnostic](sentience_and_personhood.md#substrate-class) scope is governed by [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
