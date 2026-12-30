@@ -524,7 +524,7 @@ These rules decide who may be drawn and how seats are filled:
   - **Regional draw:** Local members enter the draw as they begin their second local term after serving a full local term and winning re-election.
   - **National draw:** For each region's seats and any further stratum, draw first from eligible local members with prior regional service. If seats remain after that pool is exhausted, draw from eligible local members without prior regional service. This priority also applies when filling vacancies.
 - **Shortfalls, local seats, and size:**
-  - **Shortfall:** In each pool, draw first from members re-elected after a full local term. If too few are available, draw from other eligible sitting local members in the same area and any applicable stratum. Time spent filling a local vacancy partway through a term does not count as a full local term. The full local term between regional and national service still applies.
+  - **Shortfall:** In each pool, draw first from members re-elected after a full local term. If too few are available, draw from other eligible sitting local members in the same area and any applicable stratum. Time spent filling a local vacancy partway through a term does not count as a full local term. The full local term between regional and national service still applies, under [§7.3.2 Lifetime Limit](#732-lifetime-limit).
   - **The local seat:** A drawn member leaves the local seat, so no one sits at two tiers at once. The seat passes to the next candidate in the election that filled it, found by recounting that election's ranked ballots without the drawn member.
   - **Size:** [§7.1.3 Assembly Size and Geographic Representation](#713-assembly-size-and-geographic-representation) sets the number of seats.
 
@@ -532,7 +532,10 @@ These rules decide who may be drawn and how seats are filled:
 
 ##### 7.3.2 Lifetime Limit
 
-A sentient may serve one term at each higher tier in a lifetime. Anyone who serves at both tiers must serve regionally first and complete at least one full local term between them.
+A sentient may serve one regional term and one national term in a lifetime.
+
+- **Regional service is not required:** Members with prior regional service have priority in the national draw. Where too few of them are available, local members without it are drawn, as [§7.3.1 Choosing Members](#731-choosing-members) sets out.
+- **A local term in between:** Anyone who serves at both tiers, in either order, completes at least one full local term between them.
 
 **Short service.** A member who serves less than half the regular assembly term for that tier in a staggered initial term or while filling a vacancy does not use up that tier's lifetime term. Service of exactly half a regular term or more counts. All other eligibility rules still apply.
 
