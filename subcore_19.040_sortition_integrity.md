@@ -771,7 +771,7 @@ If any token does not pass, the draw stops until the whole set is replaced.
 These rules hold from the first token drawn to the last one counted:
 
 - **Drawn unseen:** tokens are mixed in, and drawn from, a cloth bag or something similar that no one can see into. The empty bag is turned inside out and shown to the observers before the tokens go in and again after the draw;
-- **Sleeveless dress code:** drawers wear nothing that covers the arm, or arm-equivalent, that they draw with, so that no token can be hidden or caught in clothing. A medical or assistive device stays on under [§9.2 The Drawing Rooms](#92-the-drawing-rooms);
+- **Sleeveless dress code:** drawers wear nothing that covers the arm, or arm-equivalent, that they draw with, so that no token can be hidden or caught in clothing. A medical or assistive device stays on under [§9.2 The Drawing Rooms](#92-the-drawing-rooms), and anyone who stays covered for reasons of faith or conscience observes instead under [§10.4 Crews](#104-crews);
 - **Shown empty:** before each reach, a drawer shows the observers that this arm or arm-equivalent holds nothing; and
 - **Counted again:** after the draw, every token goes back into the tray, drawn or not, and the count must match the first one.
 
@@ -912,7 +912,8 @@ These rules cover everyone who takes part in a draw:
 Each draw has its own crew:
 
 - **Making up a crew:**
-  - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three; and
+  - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three;
+  - **Observing instead of drawing:** a sentient who cannot follow the sleeveless dress code of [§9.3.3 During and after the Draw](#933-during-and-after-the-draw) for reasons of faith or conscience says so when they join the pool. If they are drawn as a drawer, they trade places with the first observer drawn who can follow it. No one chooses who trades, and their pay and standing are the same; and
   - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
 - **Which draws a crew serves:**
   - **Once each calendar year:** no one serves in more than one crew in a calendar year, whichever of the four draws it is for. No one serves in two crews in a row, even when a new calendar year starts between them. The entry number of anyone who has served is taken out before a later crew is drawn. Standing by without serving does not count;
