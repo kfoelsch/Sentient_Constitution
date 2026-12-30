@@ -291,7 +291,7 @@ These rules apply on the trigger in [§3 Opening a Consequence Matter](#3-openin
          - fault is found separately for each owner or insider named, on the standard of **Article XXIX-B** (*Restriction Floors*), with notice and a hearing;
          - an *insider* is an officer, a controlling holder, or a related party of the Chartered Party; and
          - an ordinary worker's wage claim is never excluded;
-  5. keeps **destructive disposition** to the higher bar in [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*): quarantine, hold, or transfer is the default, and taking something for good or destroying it needs stronger reasons and independent review;
+  5. keeps **destructive disposition** to the higher bar in [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*). Quarantine, hold, or transfer is the default, and taking something for good or destroying it needs stronger reasons and independent review;
   6. bars **acquisitive enforcement:** no enforcement body, beneficiary of the order, or competitor may take assets, staff, or users from the wind-down on better terms than any other buyer, and proceeds do not reward whoever sought the order;
   7. preserves **the sentients inside the Chartered Party:** members, workers, and dependents keep their rights, wages owed, and essentials, and may re-associate:
      - Dissolving a Chartered Party bars no sentient from forming a different one that is not one operation with it.
