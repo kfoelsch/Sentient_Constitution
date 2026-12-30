@@ -1764,9 +1764,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2891–2999:** Archived 2026-12-29 in [archive/DOC_ARCHITECTURE_MOVES_2891-2999_ARCHIVED_2026-12-29.md](archive/DOC_ARCHITECTURE_MOVES_2891-2999_ARCHIVED_2026-12-29.md) (base commit `b4bcb93a0a`). Entries retain their original wording.
 
-**Historical moves 3017–3020:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3020_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3020_ARCHIVED_2026-12-30.md) (base commit `3de0b5a7`). Entries retain their original wording.
-
-**Three thousand and twenty-first move (Add unit tests for ch5-cross-file-link, ch5-dac-widget, ch5-definitions-gravity, and ch5-measurement-tier audits — audit test batch 6, antigravity, asked in session, 2026-12-29; tooling tests only).** Added self-contained `unittest` suites `tools/test_ch5_cross_file_link_audit.py`, `tools/test_ch5_dac_widget_audit.py`, `tools/test_ch5_definitions_gravity_audit.py`, and `tools/test_ch5_measurement_tier_audit.py` and registered `ch5-cross-file-link-audit-test`, `ch5-dac-widget-audit-test`, `ch5-definitions-gravity-audit-test`, and `ch5-measurement-tier-audit-test` in `Makefile` and `tools/architecture/audit_registry.json`, lifting `Unit tests of the audits` from 96 to 100 and `make audit-report` to 220/220 PASS; zero constitutional or signed-off files touched.
+**Historical moves 3017–3021:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3021_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3021_ARCHIVED_2026-12-30.md) (base commit `a701757b`). Entries retain their original wording.
 
 **Three thousand and twenty-second move (Open Subcore 19-D §7.1.2 with the rounding rule, custodian, asked in session, 2026-12-29; layout only).** The *Rounding to 100 chances* paragraph in *Population Weighting for Assembly Draws* moves from the end of the section to its opening, because it is the topic paragraph. Its wording is unchanged, and no duty, authority, threshold, or scope changes.
 
@@ -1869,5 +1867,13 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **Pay and jobs (§7.3.3):** the custodian found "The adopter pays members in full and protects their job and income for the term" vague. The Public Tax Office is now named as the payer, by the Chapter Seventeen §10 formula, which already gave it that duty. Job protection is now a duty on the employer to hold the job. The Public Labor Office investigates violations, and its §5 lists that duty.
 - **Vacancies (new §9.10):** one draw a month fills vacant seats filled by lot in regional and national assemblies and in Independent Offices and Forums. Days are published a year ahead, so no one can time a draw. §3.1, §7.3.3, and §8.4 point to it. The schedule replaces the resolution part of the class repair window for these seats, as Chapter Six §6.3 allows. Local seats are elected and are not covered.
 - **Briefings (§7.3.4):** the custodian found the "independent briefing service" too vague to be useful. Every Independent Office now publishes a daily (when needed), weekly, and monthly briefing sheet. The Public Information Office and the Public Stewardship Office prepare the official briefings, the Public Risk Office may add to them or brief separately, and anyone may prepare and submit one. "Answering for the term" moves unchanged to a new §7.3.5 Accountability.
+
+**Three thousand and seventy-first move (Give three offices their assembly briefing duties, custodian, asked in session, 2026-12-29; changes meaning).** Move 3070 put the briefing rules in Subcore 19-D §7.3.4 only. At the custodian's request, the duty now also appears in the files of the offices that carry it:
+
+- **Public Information Office (new §4.2):** prepares the official briefings on the facts, keeps other offices' findings as written, and uses a statistic only after its release to everyone.
+- **Public Stewardship Office (new §6.5):** writes the part on long-term effects.
+- **Public Risk Office (new §5.6):** may brief on risk when it chooses. Its rules on naming an institution still apply.
+
+The three files were signed off, so their sign-off is removed until the custodian renews it.
 
 **Next file:** [README.md](README.md)
