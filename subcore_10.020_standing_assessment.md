@@ -1082,7 +1082,7 @@ The **Standing Network** is the [shared record network](subcore_04.020_data_gove
 The network keeps everything the standing system runs on:
 
 - **What it holds:** Standing Records, integration records, standing locks and clearances, and contribution credit.
-- **Credit stays apart:** contribution credit under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit) is an account of its own. The network adds credit from verified contributions and takes it off when it is used, by published rule. Neither changes a Standing Record.
+- **Credit stays apart:** contribution credit under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit) is an account of its own. The network adds credit from verified contributions, takes it off when it is used, and fades the whole balance once each year, by published rule. None of these changes a Standing Record.
 - **System class:** it is a Class A system.
 - **Steward:** the [Public Archives Office](z_subcore_offices/subcore_07.records_archives.md#public-archives-office). It keeps the network secure and running, and publishes how it performs. It cannot read, enter, or change what the network keeps.
 
@@ -1092,7 +1092,7 @@ The network keeps everything the standing system runs on:
 Each office does its own part and sees no more than that part needs:
 
 - **Four seats, four permissions:** each seat in [§7.1 Separation of Duties](#71-separation-of-duties) is a separate permission. The network refuses an act that would put seats together that must stay apart, or that [§7.4 No Self-Custody](#74-no-self-custody) excludes.
-- **What a gatekeeper sees:** the answer to a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) for one gated pathway, and never the Standing Record. Those who run a waiting line learn only whether credit covers that use.
+- **What a gatekeeper sees:** the answer to a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) for one gated pathway, and never the Standing Record. Those who run a waiting line learn only whether credit covers that use, and those who fill a pool under [Subcore 19-D §10.1.3 Filling the Pools](subcore_19.040_sortition_integrity.md#1013-filling-the-pools) learn only the order of priority.
 
 <a id="7113-custody-means-permission"></a>
 ##### 7.11.3 Custody Means Permission

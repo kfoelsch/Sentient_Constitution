@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-30T13:07:28+00:00",
+  "generated_at": "2026-12-30T13:29:42+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -710,9 +710,9 @@
       ]
     },
     "core_11.000_contribution_consequences.md": {
-      "total_lines": 318,
+      "total_lines": 332,
       "sections": [
-        {"header":"CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES","level":1,"line_start":1,"line_end":318,"anchor":null},
+        {"header":"CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES","level":1,"line_start":1,"line_end":332,"anchor":null},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":57,"anchor":null},
         {"header":"2. Why Contribution Consequences Exist","level":3,"line_start":58,"line_end":83,"anchor":"#2-why-contribution-consequences-exist"},
         {"header":"3. Contribution Consequences","level":3,"line_start":84,"line_end":167,"anchor":null},
@@ -721,17 +721,18 @@
         {"header":"3.2.1 What a Bar May Ask","level":5,"line_start":135,"line_end":144,"anchor":"#321-what-a-bar-may-ask"},
         {"header":"3.2.2 Roles That Could Do Lasting Harm","level":5,"line_start":145,"line_end":151,"anchor":"#322-roles-that-could-do-lasting-harm"},
         {"header":"3.2.3 How Clearance Lasts and Reads","level":5,"line_start":152,"line_end":167,"anchor":"#323-how-clearance-lasts-and-reads"},
-        {"header":"4. What Contribution Brings","level":3,"line_start":168,"line_end":318,"anchor":"#4-what-contribution-brings"},
+        {"header":"4. What Contribution Brings","level":3,"line_start":168,"line_end":332,"anchor":"#4-what-contribution-brings"},
         {"header":"4.1 Which Work Brings Benefits","level":4,"line_start":185,"line_end":197,"anchor":"#41-which-work-brings-benefits"},
         {"header":"4.2 The Benefits","level":4,"line_start":198,"line_end":210,"anchor":"#42-the-benefits"},
         {"header":"4.3 A Share of a Lasting Gain","level":4,"line_start":211,"line_end":226,"anchor":"#43-a-share-of-a-lasting-gain"},
         {"header":"4.4 What Contribution Never Brings","level":4,"line_start":227,"line_end":239,"anchor":"#44-what-contribution-never-brings"},
         {"header":"4.5 Openness and Challenge","level":4,"line_start":240,"line_end":248,"anchor":"#45-openness-and-challenge"},
-        {"header":"4.6 Contribution Credit","level":4,"line_start":249,"line_end":318,"anchor":"#46-contribution-credit"},
+        {"header":"4.6 Contribution Credit","level":4,"line_start":249,"line_end":332,"anchor":"#46-contribution-credit"},
         {"header":"4.6.1 How Credit Is Earned","level":5,"line_start":256,"line_end":270,"anchor":"#461-how-credit-is-earned"},
         {"header":"4.6.2 What a Use Costs","level":5,"line_start":271,"line_end":285,"anchor":"#462-what-a-use-costs"},
         {"header":"4.6.3 How Credit Is Spent","level":5,"line_start":286,"line_end":298,"anchor":"#463-how-credit-is-spent"},
-        {"header":"4.6.4 Limits on Credit","level":5,"line_start":299,"line_end":318,"anchor":"#464-limits-on-credit"}
+        {"header":"4.6.4 How the Balance Is Kept","level":5,"line_start":299,"line_end":309,"anchor":"#464-how-the-balance-is-kept"},
+        {"header":"4.6.5 Limits on Credit","level":5,"line_start":310,"line_end":332,"anchor":"#465-limits-on-credit"}
       ]
     },
     "core_12.000_violation_consequences.md": {

@@ -785,18 +785,18 @@ Each facility has its own pool of drawers and observers:
 <a id="1013-filling-the-pools"></a>
 ##### 10.1.3 Filling the Pools
 
-*In plain terms: helping with a public draw is an honor. Sentients ask to serve for the coming calendar year, and those with the greatest verified contributions have priority for half of the places. Only if too few ask are others called by lot, as for jury duty.*
+*In plain terms: helping with a public draw is an honor. Sentients ask to serve for the coming calendar year, and those with the most contribution credit have priority for half of the places. Only if too few ask are others called by lot, as for jury duty.*
 
 The [Electoral Office](z_subcore_offices/subcore_07.services_electoral.md#electoral-office) fills every pool anew for each calendar year, before that year starts. It uses a published random method wherever it chooses by lot, and the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) checks the result:
 
 - **Asking to serve:**
   - **Who may ask:** any sentient on the electorate roll who lives in the region may ask to serve in the next year's pool. One request is allowed each year, and no one has to ask;
   - **Screened first:** the office gives a place only to a sentient who swears the oath of [§11.4 Who Takes Part, and When a Draw Fails](#114-who-takes-part-and-when-a-draw-fails), and who is under no [standing lock](z_subcore_definitions/standing.md#defa311-standing-lock) or [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway to taking part in a public draw. It also keeps to the published limit on sentients from any one institution;
-  - **Half by contribution:** where more ask than there are places, half of the places go to those with the greatest verified contributions, as set out below; and
+  - **Half by contribution:** where more ask than there are places, half of the places go to those with the most contribution credit, as set out below; and
   - **Half by lot:** the other half are drawn by lot from everyone else who asked, so that no one can work out in advance who will be in the pool;
 - **How contribution counts:**
-  - **One contribution, not a total:** the office ranks each sentient by the highest slot, on [Subcore 10-D §8.3 Table 2 — Nine-Slot Scale](subcore_10.040_standing_measurement.md#83-table-2--nine-slot-scale), of any one verified contribution that still has weight under [Chapter Eleven §3.1 Recency and Currentness](core_11.000_contribution_consequences.md#31-recency-and-currentness). Equal slots are settled by lot. Contributions are never added up into a score; and
-  - **Private:** the record custodian looks up a slot only when the sentient asks for priority. It tells the office that slot and nothing else, and the office uses it only to fill the pool;
+  - **By balance:** those who ask for priority are placed in order of their contribution credit balance under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit), highest first. Equal balances are settled by lot. Joining a pool spends no credit; and
+  - **Private:** the office receives only the order, from the network of [Subcore 10-B §7.11 The Standing Network](subcore_10.020_standing_assessment.md#711-the-standing-network) or, if it has failed, from the record custodians who keep the balances by hand. It never learns a balance, and may use the order only to fill the pool;
 - **When too few ask:**
   - **Called by lot:** the office first repeats the call for volunteers. If places are still open, it fills them by lot from the other eligible sentients on the region's electorate roll, screened in the same way;
   - **Who is excused:** a [developing sentient](z_subcore_definitions/development_family_care.md#defp32-developing-sentient) is not called, and neither is anyone who served in the year before. The office excuses anyone who objects on grounds of conscience, which includes declining the oath, or for whom serving would harm their health, their care for others, or their livelihood; and

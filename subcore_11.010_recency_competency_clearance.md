@@ -107,7 +107,7 @@ Illustrative weights at whole-year ages (exact day counts may differ slightly):
 | 45 | 0.044 |
 | 50+ | none (historical only) |
 
-The same default formula, with no stricter rule, sets how unused contribution credit fades under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit).
+This formula is used only where a competency clearance is being decided. Contribution credit has the same half-life, but it is kept as one balance that fades once each year, under [Chapter Eleven §4.6.4 How the Balance Is Kept](core_11.000_contribution_consequences.md#464-how-the-balance-is-kept).
 
 The system applies the weight to each contribution separately. After 50 years, a contribution remains in the historical record but supplies no current clearance weight. Continuing or maintained contribution may be evidenced by current Standing Records rather than treated as a single old event. No recency rule applies to unresolved violation: passage of time alone does not correct, remedy, supersede, or resolve it.
 

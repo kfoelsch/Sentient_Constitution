@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **532** of **977** headings carry a gloss (54%).
+Coverage: **536** of **983** headings carry a gloss (55%).
 
 ## Contents
 
@@ -28,17 +28,17 @@ Coverage: **532** of **977** headings carry a gloss (54%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/68 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/25 glossed)
-- [CHAPTER SEVEN: INDEPENDENT OFFICES AND FORUMS](#chapter-seven-independent-offices-and-forums) — `core_07.000_independent_bodies.md` (8/22 glossed)
+- [CHAPTER SEVEN: INDEPENDENT OFFICES AND FORUMS](#chapter-seven-independent-offices-and-forums) — `core_07.000_independent_bodies.md` (10/24 glossed)
 - [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](#chapter-eight-system-alignment-certification) — `core_08.000_system_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
-- [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (7/20 glossed)
+- [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](#chapter-eleven-contribution-consequences) — `core_11.000_contribution_consequences.md` (8/21 glossed)
 - [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](#chapter-twelve-violation-consequences--remedy-correction-and-locks) — `core_12.000_violation_consequences.md` (46/54 glossed)
 - [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — `core_13.000_final_effect_restoration_enforcement.md` (12/31 glossed)
 - [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](#chapter-fourteen-anti-constitutional-misconduct-designation) — `core_14.000_misconduct_designation.md` (10/18 glossed)
 - [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](#chapter-fifteen-standards-routing-and-forum-cases) — `core_15.000_forum.md` (6/35 glossed)
 - [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) — `core_16.000_forum_families_escalation_timeliness_support.md` (9/51 glossed)
-- [CHAPTER SEVENTEEN: ASSEMBLIES](#chapter-seventeen-assemblies) — `core_17.000_assemblies.md` (12/40 glossed)
+- [CHAPTER SEVENTEEN: ASSEMBLIES](#chapter-seventeen-assemblies) — `core_17.000_assemblies.md` (13/43 glossed)
 - [CHAPTER EIGHTEEN: ENFORCEMENT](#chapter-eighteen-enforcement) — `core_18.000_enforcement.md` (9/22 glossed)
 - [CHAPTER NINETEEN: CONSTITUTIONAL CONTRACT, LEGITIMACY, AUTHORIZATION, AND STEWARDSHIP](#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) — `core_19.000_governance.md` (16/40 glossed)
 - [CHAPTER TWENTY: NON-REGRESSION AND SUBSTANTIVE AMENDMENT VALIDITY](#chapter-twenty-non-regression-and-substantive-amendment-validity) — `core_20.000_non_regression.md` (7/8 glossed)
@@ -1654,7 +1654,7 @@ everyone has the right to the care that keeps their body — or, for a synthetic
 
 ##### Article III-C: Labor and Economic Floor
 
-anyone who works — in any form, on any substrate — has the right to fair pay in real, spendable money, the freedom to organize with others, and the freedom to change jobs. None of those can be defeated by classification tricks, market structure, or substrate-class arguments.
+anyone who works — in any form, on any substrate — has the right to fair pay in real, spendable money, the freedom to organize with others, and the freedom to change jobs. A union may expel a member for serious cause, but never at the cost of the member's work. None of those can be defeated by classification tricks, market structure, or substrate-class arguments.
 
 [Source](../../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
 
@@ -2004,7 +2004,7 @@ every sentient may gather, associate, and act together — in physical, digital,
 
 ##### Article XII-B: Non-Imposition and Consent in Association
 
-no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.
+no one may push their beliefs or unwanted contact on others, and cooperative ventures must rest on real consent. Any sentient may leave a group, formal or informal, and no group's terms or rules can make them give up their rights. A political party may organize and campaign without waiting for approval. It may expel a member, including for their votes, but it may not control how they use a public seat or take the seat away. Persistent harassment, manipulation, and designed attention-capture inside relationships are violations even without a classic coercive act.
 
 [Source](../../core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association)
 
@@ -2034,7 +2034,7 @@ anyone may start and run something new — a school, a cooperative, a mutual-aid
 
 ##### Article XIII-C: Recertification for New Material Authority
 
-an institution that takes on new material authority changes its Institutional Charter to say so, and waits for recertification before it uses that authority. Everything else it does goes on, and the wait cannot stop anyone from starting or running an institution or business.
+an institution that takes on new material authority changes its Institutional Charter to say so, and waits for recertification before it uses that authority. A worker union does not wait to do its union work, and a political party does not wait to do its political work. Everything else an institution does goes on, and the wait cannot stop anyone from starting or running an institution or business.
 
 [Source](../../core_04.020_rights_part_c.md#article-xiii-c-recertification-for-new-material-authority)
 
@@ -3330,7 +3330,7 @@ later chapters tell each process what to evaluate, record, decide, and remedy. T
 
 ## CHAPTER SEVEN: INDEPENDENT OFFICES AND FORUMS
 
-Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 8/22 headings glossed
+Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 10/24 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3355,6 +3355,18 @@ some independent offices and forums exist to check, fund, measure, or judge othe
 this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve one office or forum term of ten years that cannot be renewed.
 
 [Source](../../core_07.000_independent_bodies.md#4-appointment-by-sortition)
+
+##### 4.1 Seats and Leadership
+
+ten sentients decide for each office or forum. They elect one of themselves to lead it, and the leader's side wins a tie.
+
+[Source](../../core_07.000_independent_bodies.md#41-seats-and-leadership)
+
+##### 4.2 Moving to the Backup Office
+
+when their term ends, members may go straight to the Public Backup Office, so that what they know is passed on and their careers continue.
+
+[Source](../../core_07.000_independent_bodies.md#42-moving-to-the-backup-office)
 
 #### 5. Protected Funding
 
@@ -3562,7 +3574,7 @@ Source file: [`core_10.000_standing_assessment.md`](../../core_10.000_standing_a
 
 ## CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES
 
-Source file: [`core_11.000_contribution_consequences.md`](../../core_11.000_contribution_consequences.md) · 7/20 headings glossed
+Source file: [`core_11.000_contribution_consequences.md`](../../core_11.000_contribution_consequences.md) · 8/21 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3672,11 +3684,17 @@ good work earns credit. A sentient can spend it to move ahead in a line for some
 
 [Source](../../core_11.000_contribution_consequences.md#463-how-credit-is-spent)
 
-###### 4.6.4 Limits on Credit
+###### 4.6.4 How the Balance Is Kept
+
+each account is one number. Add what is earned, take off what is spent, and shrink the total a little once each year.
+
+[Source](../../core_11.000_contribution_consequences.md#464-how-the-balance-is-kept)
+
+###### 4.6.5 Limits on Credit
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_11.000_contribution_consequences.md#464-limits-on-credit)
+[Source](../../core_11.000_contribution_consequences.md#465-limits-on-credit)
 
 ## CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS
 
@@ -4804,7 +4822,7 @@ forums need help before a case exists, while deciding, and after — inspectors 
 
 ## CHAPTER SEVENTEEN: ASSEMBLIES
 
-Source file: [`core_17.000_assemblies.md`](../../core_17.000_assemblies.md) · 12/40 headings glossed
+Source file: [`core_17.000_assemblies.md`](../../core_17.000_assemblies.md) · 13/43 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -4832,9 +4850,21 @@ each matter is decided as close to the community as it can be. Higher tiers take
 
 #### 5. How Assemblies Decide
 
-assemblies meet in public, vote in the open, and need bigger majorities for bigger things.
+assemblies meet in public, vote in the open, and need bigger majorities for bigger things. The executive breaks a tie.
 
 [Source](../../core_17.000_assemblies.md#5-how-assemblies-decide)
+
+##### 5.1 Briefings
+
+every office reports on its own field on a regular schedule, in public. Anyone may write a briefing from those reports, and named offices write the official ones that members work from.
+
+[Source](../../core_17.000_assemblies.md#51-briefings)
+
+##### 5.2 Accountability of Drawn Members
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#52-accountability-of-drawn-members)
 
 #### 6. Executives
 
@@ -4853,6 +4883,12 @@ each assembly picks its own executive, and can remove it.
 *(no plain-terms gloss in source)*
 
 [Source](../../core_17.000_assemblies.md#62-term-limits-and-separation-of-powers)
+
+##### 6.3 Tie-Breaking Vote
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_17.000_assemblies.md#63-tie-breaking-vote)
 
 #### 7. Community Referendums
 
