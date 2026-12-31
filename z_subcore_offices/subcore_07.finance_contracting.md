@@ -141,15 +141,10 @@ The Public Contracting Office is an Independent Office and meets [Chapter Seven 
 
 *In plain terms: big public contracts go through open bidding, with the rules for picking a winner published before anyone bids. Small everyday purchases stay quick by using open price lists. For emergencies, the office lines up vetted backup contractors ahead of time during calm periods instead of handing out rushed no-bid deals.*
 
-The office runs one open public bidding platform serving all public institutions, scaled by materiality so oversight never paralyzes routine or emergency operations:
+The office runs one open public bidding platform serving all public institutions, scaled by the tiers of [§4.2 Materiality Tiers](#42-materiality-tiers) so oversight never paralyzes routine or emergency operations:
 
 - **Anti-tailoring and open notice:** bid specifications must state functional and performance needs rather than brand names or tailored clauses designed to favor one vendor. Every material solicitation is published openly with equal access to questions and answers.
 - **Pre-published mechanical scoring:** before bids open, the office publishes the exact scoring weights combining bid price, lifecycle cost, verified past cost-and-quality performance, and technical compliance. Technical proposals are evaluated blind where feasible so evaluators cannot see who submitted them.
-- **Three materiality tiers:**
-  - **Routine small purchases:** below a published materiality threshold, buying bodies purchase directly off open standard catalogs and price benchmarks, with automatic public logging and random audit;
-  - **Material contracts:** above the threshold, contracts run through full open bidding under this section; and
-  - **Declared emergencies** ([Public Audit Office](subcore_07.oversight_audit.md#public-audit-office)): for emergencies under [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts** (competed in calm times and activated rapidly in a crisis), with every emergency award entered in the Act Record and audited afterward by the Public Audit Office.
-    Standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Seventeen §8.5 Emergency Production Orders](../core_17.000_assemblies.md#85-emergency-production-orders) is rarely needed.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
 <a id="41-standing-contracts"></a>
@@ -169,7 +164,20 @@ A **standing contract** agrees in advance the prices, quality, and response time
   - **Bid again:** it ends within one [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) and is then bid again. No contract renews itself.
   - **Ended early:** poor, late, or unsafe work ends it early, and the result goes into the performance ledger.
 
-Emergency standby contracts under *Three materiality tiers* above are one kind of standing contract.
+Emergency standby contracts under [§4.2 Materiality Tiers](#42-materiality-tiers) are one kind of standing contract.
+
+<a id="42-materiality-tiers"></a>
+#### 4.2 Materiality Tiers
+
+*In plain terms: how a purchase is made depends on how much is at stake. Small ones are quick, large ones go through full open bidding, and emergencies use contracts that were already won in the open.*
+
+The platform handles purchases in three tiers:
+
+- **Routine small purchases:** below a published materiality threshold, buying bodies purchase directly off open standard catalogs and price benchmarks, with automatic public logging and random audit;
+- **Material contracts:** above the threshold, contracts run through full open bidding under §4 (*Open Fair Bidding and Materiality Tiers*); and
+- **Declared emergencies:** for emergencies under [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts**, competed in calm times and activated rapidly in a crisis:
+  - **Record and audit:** every emergency award is entered in the Act Record and audited afterward by the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office); and
+  - **Reserve production:** standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Seventeen §8.5 Emergency Production Orders](../core_17.000_assemblies.md#85-emergency-production-orders) is rarely needed.
 
 <a id="5-past-performance-ledger-and-new-entrant-fairness"></a>
 ### 5. Past-Performance Ledger and New-Entrant Fairness
