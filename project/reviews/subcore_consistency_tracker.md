@@ -253,7 +253,7 @@ The general wording and layout pass is complete. Custodian confirmation remains 
 
 [File](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md); [report](https://claude.ai/artifact/8yfKG7sDT1qcCGu475CLCe). The custodian approved all eight changes of meaning and the cleanup on 2026-12-31. The file is not yet signed.
 
-**Decision for the custodian.** Def.P1.7 says subclasses such as *Developing Sentient* do not narrow who counts as a sentient "unless they expressly say so". The Def.P1 introduction says they must not narrow it at all.
+**Decided by the custodian, 2026-12-31 (move 3206).** A subclass rule never narrows who counts as a sentient. Def.P1.7 no longer allows an express exception, which matches the Def.P1 introduction.
 
 ### Chapter Seven offices Public Standards Office to Public Archives Office (checked 2026-12-27)
 

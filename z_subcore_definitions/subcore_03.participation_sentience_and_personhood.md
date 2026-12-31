@@ -919,7 +919,7 @@ This nested sub-block holds the life-by-status definitions. It sits within [Def.
 
 <br>
 
-*In plain terms: under this Constitution, a **sentient** is someone who counts for full rights treatment — decided by this entry and the related who-counts rules in this cluster, not by everyday speech. That means fair evidence checks, no shutouts based on what someone is made of or how they were made ([Sentience Non-Exclusion](subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)), and a reviewable process when status is disputed ([Sentience Status Adjudication](subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication)). Categories such as **Developing Sentient** and **Derived Sentient** add extra rules; they do not shrink who counts as a **sentient** unless they say so outright. One sentient is one continuing point of view. Copies that keep their own memories and make their own choices are separate sentients. Helpers that report back and are folded into the one that made them are part of that one, unless they choose otherwise.*
+*In plain terms: under this Constitution, a **sentient** is someone who counts for full rights treatment — decided by this entry and the related who-counts rules in this cluster, not by everyday speech. That means fair evidence checks, no shutouts based on what someone is made of or how they were made ([Sentience Non-Exclusion](subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)), and a reviewable process when status is disputed ([Sentience Status Adjudication](subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication)). Categories such as **Developing Sentient** and **Derived Sentient** add extra rules; they never shrink who counts as a **sentient**. One sentient is one continuing point of view. Copies that keep their own memories and make their own choices are separate sentients. Helpers that report back and are folded into the one that made them are part of that one, unless they choose otherwise.*
 
 - **What it is**
   - **In scope:**
@@ -952,7 +952,7 @@ This nested sub-block holds the life-by-status definitions. It sits within [Def.
   - **Protection level:** Level 4 of the [*Treatment of Life by Status*](subcore_03.participation_sentience_and_personhood.md#treatment-of-life-by-status) protection ladder. It **includes** [Contested-Sentient Life](subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life) protections (and thus the [Animal Life](subcore_03.participation_sentience_and_personhood.md#defp11-animal-life) floor, and [Elevated Communicative Life](subcore_03.participation_sentience_and_personhood.md#defp13-elevated-communicative-life) where that protection level applied), plus affirmed who-counts and full Chapter Four Rights-Floor attachment.
   - **Boundary — subclasses:** Specialized subclasses such as **Developing Sentient** and **Derived Sentient**:
     - add further rules; and
-    - do not narrow who counts as a **sentient** unless they expressly say so.
+    - must not narrow who counts as a **sentient**.
   - **Out of scope:**
     - [Contested-Sentient Life](subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life) cases while status remains uncertain, disputed, or under adjudication —
       those sit under that protection level and [Sentience Status Adjudication](subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication) until status is closed;
