@@ -7,7 +7,7 @@
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Contracting Office*); [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 > **Read with:** [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure), [Subcore 4-F §3 Integrity Trigger Categories](../subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories), [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office), [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office), [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office), and [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office).
-> **Downstream:** adopted implementation text that sets materiality thresholds, bidding portal rules, scoring templates, beneficial-ownership disclosures, and emergency standby rosters.
+> **Downstream:** adopted implementation text that sets the yearly money figures for the size tiers, bidding portal rules, scoring templates, beneficial-ownership disclosures, and emergency standby rosters.
 
 </details>
 
@@ -139,7 +139,7 @@ The Public Contracting Office is an Independent Office and meets [Chapter Seven 
 
 <br>
 
-*In plain terms: big public contracts go through open bidding, with the rules for picking a winner published before anyone bids. Small everyday purchases stay quick by using open price lists. For emergencies, the office lines up vetted backup contractors ahead of time during calm periods instead of handing out rushed no-bid deals.*
+*In plain terms: big public contracts go through open bidding, with the rules for picking a winner published before anyone bids. Each is checked independently before it is awarded, and the biggest are checked twice. Small everyday purchases stay quick by using open price lists. For emergencies, the office lines up vetted backup contractors ahead of time during calm periods instead of handing out rushed no-bid deals.*
 
 The office runs one open public bidding platform serving all public institutions, scaled by the tiers of [§4.2 Materiality Tiers](#42-materiality-tiers) so oversight never paralyzes routine or emergency operations:
 
@@ -170,20 +170,60 @@ A **standing contract** agrees in advance the prices, quality, and response time
   - **Bid again:** it ends within one [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) and is then bid again. No contract renews itself.
   - **Ended early:** poor, late, or unsafe work ends it early, and the result goes into the performance ledger.
 
-Emergency standby contracts under [§4.2 Materiality Tiers](#42-materiality-tiers) are one kind of standing contract.
+Emergency standby contracts under [§4.2.3 Declared Emergencies](#423-declared-emergencies) are one kind of standing contract.
 
 <a id="42-materiality-tiers"></a>
 #### 4.2 Materiality Tiers
 
-*In plain terms: how a purchase is made depends on how much is at stake. Small ones are quick, large ones go through full open bidding, and emergencies use contracts that were already won in the open.*
+*In plain terms: the more a purchase costs, or the more harm it could do if it goes wrong, the more closely it is reviewed and the more a contractor's track record counts. Emergencies use contracts that were already won in the open.*
 
-The platform handles purchases in three tiers:
+The platform sorts purchases into four size tiers, with a separate route for declared emergencies.
 
-- **Routine small purchases:** below a published materiality threshold, buying bodies purchase directly off open standard catalogs and price benchmarks, with automatic public logging and random audit;
-- **Material contracts:** above the threshold, contracts run through full open bidding under §4 (*Open Fair Bidding and Materiality Tiers*); and
-- **Declared emergencies:** for emergencies under [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts**, competed in calm times and activated rapidly in a crisis:
-  - **Record and audit:** every emergency award is entered in the Act Record and audited afterward by the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office); and
-  - **Reserve production:** standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Seventeen §8.5 Emergency Production Orders](../core_17.000_assemblies.md#85-emergency-production-orders) is rarely needed.
+<a id="421-how-a-purchase-is-sized"></a>
+##### 4.2.1 How a Purchase Is Sized
+
+Size is measured in [Lifespan Equivalent Units (LEQU)](../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ), so that the tiers keep their meaning as prices change:
+
+- **Cost or risk, whichever is higher:** a purchase falls in the higher of the tiers that these two figures reach:
+  - **Cost:** the total price over the whole contract, turned into LEQU by valuing sentient time at a fair wage, as [Article XXIII-G](../core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*) does; and
+  - **Risk:** the yearly LEQU at risk if the work fails or is done badly, measured as [Subcore 2-A §3 Measuring a Process's Risk](../subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) measures a process.
+- **The tier lines:** the lines are bands of the [Subcore 10-D §8 unified scale](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes):
+  - **Routine:** below slot 4 (less than 1/125 LEQU, or about 8 months of an 80-year life);
+  - **Material:** slots 4 to 6 (at least 1/125 LEQU, and less than 1 LEQU, or one full life);
+  - **Large:** slots 7 and 8 (at least 1 LEQU, and less than 25 LEQU); and
+  - **Huge:** slot 9 (at least 25 LEQU, or 25 full lives).
+- **Published in money:** the office publishes the wage it uses and the price that matches each line, and updates them each year.
+- **No splitting:** related purchases are added together, so that no one can divide a job to reach a lower tier.
+
+The figures only decide how a purchase is made and reviewed. They put no price on any sentient's life.
+
+<a id="422-what-each-tier-requires"></a>
+##### 4.2.2 What Each Tier Requires
+
+Each tier from Material up keeps the requirements of the tier below it and adds its own. A *material contract* in this subcore is one in the Material tier or higher:
+
+- **Routine purchases:** buying bodies purchase directly off open standard catalogs and price benchmarks, with automatic public logging and random audit.
+- **Material contracts:** contracts run through full open bidding under §4 (*Open Fair Bidding and Materiality Tiers*), and past performance is one of the scored factors. Before the award, a qualified reviewer independent of the buying body and of every bidder checks and publishes:
+  - whether the price and schedule are realistic;
+  - what could go wrong, and who would be harmed; and
+  - whether the chosen contractor has the staff, funds, and skill to finish.
+- **Large contracts:** past performance carries more weight in the score than in the Material tier. These steps are added:
+  - **Second review:** another independent reviewer, from a different institution, checks the first review and publishes its own finding;
+  - **Public comment:** the planned contract and both reviews are open for public comment before the award, and the office answers the main points in public; and
+  - **Paid in stages:** money is released stage by stage, each only after independent checks confirm the work so far.
+- **Huge contracts:** every step for Large contracts applies, and past performance carries the most weight of any tier.
+
+How much past performance counts in each tier is published with the scoring weights. A bidder with no public contract score is treated as §5 (*Past-Performance Ledger and New-Entrant Fairness*) provides.
+
+<a id="423-declared-emergencies"></a>
+##### 4.2.3 Declared Emergencies
+
+For emergencies under [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts**, competed in calm times and activated rapidly in a crisis:
+
+- **Record and audit:** every emergency award is entered in the Act Record and audited afterward by the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office); and
+- **Reserve production:** standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Seventeen §8.5 Emergency Production Orders](../core_17.000_assemblies.md#85-emergency-production-orders) is rarely needed.
+
+A standby contract is reviewed at its own size tier when it is first bid, not when it is activated.
 
 <a id="5-past-performance-ledger-and-new-entrant-fairness"></a>
 ### 5. Past-Performance Ledger and New-Entrant Fairness
@@ -204,7 +244,10 @@ The office maintains one cross-agency **Contractor Performance and Ownership Led
 
 - **Measured cost and quality history:** for every completed or active material public contract, the ledger publishes original bid price versus final cost, schedule adherence, independent durability and defect inspection results, warranty claims, and safety compliance.
 - **Beneficial ownership and anti-phoenixing:** drawing on the beneficial-ownership and controlling-entity disclosure required in every Institutional Charter under [Chapter Five §5.3 What an Institutional Charter Adds](../core_05.000_charters.md#53-what-an-institutional-charter-adds), every material bidder must keep its beneficial owners, controlling entities, and key project principals current in the ledger. Past cost and quality scores follow those beneficial owners and principals across legal entities so a poor performer cannot erase its history by dissolving and re-incorporating under a new shell name.
-- **New-entrant fairness:** a new or small contractor with no prior public contract score is **never penalized** for lacking a score and competes on price, technical merit, and verified references. Where feasible, large programs are split into modular smaller lots so new firms can earn a verified public track record, mirroring [Public Stewardship Office §10 Basic Research](subcore_07.planning_stewardship.md#10-basic-research) (*New teams and institutions*).
+- **New-entrant fairness:**
+  - **No penalty:** a new or small contractor with no prior public contract score is **never penalized** for lacking a score and competes on price, technical merit, and verified references.
+  - **Large and Huge tiers:** where past performance counts for more, verified private work or a partnership with an experienced contractor counts in place of a public score.
+  - **Smaller lots:** where feasible, large programs are split into modular smaller lots so new firms can earn a verified public track record, mirroring [Public Stewardship Office §10 Basic Research](subcore_07.planning_stewardship.md#10-basic-research) (*New teams and institutions*). The lots still count together when the program is sized under [§4.2.1 How a Purchase Is Sized](#421-how-a-purchase-is-sized).
 - **Right to respond and challenge:** before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §8 (*Records, Audit, and Challenge*).
 
 <a id="6-performance-incentives-and-change-order-discipline"></a>
@@ -261,7 +304,7 @@ The office runs bidding and supplies records for public purchases.
 These offices check disclosures, costs, incentives, and performance.
 
 - **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by the [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office).
-- **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
+- **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) audits unit-cost benchmarks, how purchases are sized into tiers, material change orders, emergency standby awards, and random samples of routine small purchases.
 - **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
 - **The Public Standards Office:** receives post-build durability inspections and open performance benchmarks from [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
 
@@ -292,7 +335,7 @@ For this office:
   - **Open:** solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*);
   - **Protected:** narrow verified proprietary technical methods submitted in a bid are **Type F** (*Confidential Business and Functional Information*), without ever hiding price, ownership, hazards, or performance outcomes; and
   - **Personal:** any personal data of individual sentients stays **Type I** (*Personal Data*).
-- **Yearly report:** total public contracting volume by materiality tier, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, and integrity referrals.
+- **Yearly report:** total public contracting volume by materiality tier, the findings of the independent reviews, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, and integrity referrals.
 - **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, or past-performance rating.
 - **Scaling:** a small adopter may also share the contractor performance ledger with other adopters, keeping each adopter's budgets and local participation intact.
 

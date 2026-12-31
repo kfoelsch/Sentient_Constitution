@@ -168,6 +168,8 @@ The following limits apply whenever LEQU is used.
   - **Classification and monitoring, not coercion:** a process's yearly LEQU at risk may set a class floor under the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line) and monitoring duties under [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
 
     Those are duties of care, review, and disclosure on the Operating Party. They restrain no sentient and are not a coercive use.
+
+    LEQU may also be used to sort a public purchase into a tier, by its cost or its risk, under [Public Contracting Office §4.2 Materiality Tiers](z_subcore_offices/subcore_07.finance_contracting.md#42-materiality-tiers). The tier decides only how the purchase is made and reviewed. It sets no price and no slot, and it is not a coercive use.
 - **Not a trade, with three exceptions:**
   - **Not a license to trade rights:** Claims framed as efficiency, productive capacity, innovation, burden reduction, security, retaliation, emergency response, or institutional necessity must be discounted or rejected where they depend on:
     - **Coercion and burden:**
