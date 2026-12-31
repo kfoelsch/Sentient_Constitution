@@ -1777,11 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3181:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3181_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3181_ARCHIVED_2026-12-31.md) (base commit `91511efbe2`). Entries retain their original wording.
-
-**Three thousand one hundred and eighty-second move (Replace the seat formula with steps on paper, custodian, asked in session, 2026-12-30; clarification).** The custodian could not follow the formula that divides assembly seats among areas in Subcore 19-D §14.5. It is replaced by four steps: put the areas end to end in a line, find the step, mark the line from a random start, and count the marks. A worked example shows each one, and continues through filling the open seats. The new steps were tested against the old formula and give each result with the same chance.
-
-One detail changes: the random start is read one digit at a time instead of two, so that fewer numbers are skipped. The rest of the section is reworded with no change in the method.
+**Historical moves 3136–3182:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3182_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3182_ARCHIVED_2026-12-31.md) (base commit `1d032839bb`). Entries retain their original wording.
 
 **Three thousand one hundred and eighty-third move (Name the ten civil weekdays and rebuild the Subcore 4-I §5.1 alignment grid, antigravity, asked in session, 2026-12-30; readability and naming).** Named the ten days of the civil week in `subcore_04.090_civil_calendar.md` §§3.1–3.2: **Firstwork**, **Firstmid**, **Forehalf**, **Halfday**, **Afterhalf**, **Secondmid**, **Lastwork**, **Firstrest**, **Midrest**, and **Lastrest**. Rebuilt the §5.1 quarterly alignment table into a day-by-day grid mapping each named civil day across Odd and Even civil weeks (plus Monday pad days and eight-day seasonal holiday breaks), updated §6.3 and §7.3 to use **Firstwork** and **Lastwork**, and refreshed AI indexes (`validate_ai_manifests.py --refresh`).
 
@@ -1939,5 +1935,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirtieth move (Complete the charters chapter in all 19 languages, custodian, asked in session, 2026-12-31; process record only).** Claude Sonnet drafted the 9 sections of Chapter Five that Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese still needed, so all 68 sections now have [current drafts](project/translation_drafts/2026-12-31/ch05_charters_redraft/README.md) in all 19 languages. The Thai chapter had its first separate check. The December 25 drafts of this chapter are removed. In the English, Chapter Five section 7 now says "The formation check applies to a Chartered Party of Class L or higher", where "It" could be read as Article XIII-B. The drafts are unreviewed and unpublished. No published translation or constitutional meaning changed.
 
 **Three thousand two hundred and thirty-first move (List the bid comparison criteria, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §4 gives the comparison criteria separate subbullets and keeps the new-entrant rule beside past performance. No scoring rule or weight changes.
+
+**Three thousand two hundred and thirty-second move (Clarify how sales, leases and concessions are valued, custodian, asked in session, 2026-12-31; wording only).** Public Contracting Office §4 identifies the property or rights valued for each transaction and links the cost calculation to §4.2.1. The higher of the cost and risk tiers still governs.
 
 **Next file:** [README.md](README.md)

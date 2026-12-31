@@ -202,7 +202,10 @@ The office runs one open public bidding platform serving all public institutions
   - **Blind review:** technical proposals are evaluated blind where feasible so evaluators cannot see who submitted them.
 - **Selling, leasing, and concessions:** the same rules apply, with these changes:
   - the comparison weighs what the public receives and how well users will be served in place of purchase price; and
-  - the cost used to size the contract is the independent valuation of what the public gives up over the whole term.
+  - for the cost part of the tier calculation under [§4.2.1 How a Purchase Is Sized](#421-how-a-purchase-is-sized), use an independent valuation of what the public transfers:
+    - **Sale:** the value of the public property sold;
+    - **Lease:** the value of the right to use the property for the full lease term; and
+    - **Concession:** the value of the right to operate the public asset or service and earn income from it for the full concession term.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
 <a id="41-standing-contracts"></a>
