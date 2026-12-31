@@ -53,7 +53,7 @@ Public Contracting Office is the constitutional owner of:
 - **Its work:**
   - runs the open public bidding platform and enforces fair, non-tailored bid rules, and sets up standing contracts for any public institution (§4 *Open Fair Bidding and Materiality Tiers*);
   - keeps the public beneficial-ownership and cost-and-quality performance ledger with fair entry for new contractors (§5 *Past-Performance Ledger and New-Entrant Fairness*); and
-  - sets how contracts are managed and paid after signing, with standard outcome-based performance incentive templates and change-order discipline (§6 *Contract Management and Performance Incentives*);
+  - sets how contracts are managed, paid, and ended after signing, with standard outcome-based performance incentive templates and change-order discipline (§6 *Contract Management and Performance Incentives*);
 - **Its bounds:**
   - stays within the limits listed below;
   - works with other institutions (§7 *Working with Other Institutions*); and
@@ -172,7 +172,7 @@ A **standing contract** agrees in advance the prices, quality, and response time
   - **Fast orders:** an institution orders under it without a new bid. Each order is published with its price, contractor, and result.
   - **Only what was bid:** an order outside the agreed kind of work, price, or total amount goes to open bidding.
   - **Bid again:** it ends within one [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) and is then bid again. No contract renews itself.
-  - **Ended early:** poor, late, or unsafe work ends it early, and the result goes into the performance ledger.
+  - **Ended early:** poor, late, or unsafe work can end it early under [§6.2.2 When a Contractor May Be Fired](#622-when-a-contractor-may-be-fired), and the result goes into the performance ledger.
 
 Emergency standby contracts under [§4.2.3 Declared Emergencies](#423-declared-emergencies) are one kind of standing contract.
 
@@ -412,14 +412,58 @@ Any post-award price increase above a published threshold must be published with
 <a id="62-managing-the-contract"></a>
 #### 6.2 Managing the Contract
 
+*In plain terms: someone answers for each contract, the public can see how it is going, and a contractor that does not perform can be fired, fairly and for stated reasons.*
+
+Every material contract is managed under the three parts below.
+
+<a id="621-running-the-contract"></a>
+##### 6.2.1 Running the Contract
+
 *In plain terms: one named role-holder answers for each contract, and the public can see how it is going.*
 
-Every material contract is managed on these terms:
+Management follows these terms:
 
 - **A named manager:** the buying body names one role-holder who is responsible for the contract until it ends.
 - **Published measures:** the contract sets at least three measures of good performance. They are scored at least yearly and at the end, and the scores are published and entered in the ledger. A simple one-time delivery may use fewer.
 - **One public file:** the plan, bids, contract, changes, payments, completion certificate, and final cost are kept together in one public contract file, in an open format that software can also read.
-- **Poor work is acted on:** a contractor that falls short gets a written chance to improve. If it does not, the failure is published and entered in the ledger under [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge).
+- **Poor work is acted on:** a contractor that falls short gets a written chance to improve. If it does not, the failure is published and entered in the ledger under [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge), and the buying body decides whether to end the contract.
+
+<a id="622-when-a-contractor-may-be-fired"></a>
+##### 6.2.2 When a Contractor May Be Fired
+
+*In plain terms: a contractor can be fired for failing to do the job, and never for politics, for speaking up, or for problems the buyer caused.*
+
+The buying body may end a material contract early for poor performance, in whole or in part, within these bounds:
+
+- **Allowed reasons:** at least one of these is shown by evidence:
+  - the work falls materially short of the contract's published measures, quality, or schedule, and the contractor did not correct it when given the chance;
+  - the contractor caused serious harm by failing in its safety duties, or knowingly left a serious danger in place;
+  - the contractor has abandoned the work, or plainly cannot finish it; or
+  - an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) has verified fraud or bid-rigging in the contract, or has excluded the contractor.
+- **Reasons never allowed:** a contract is never ended under this section:
+  - to punish a report, a challenge, a safety stop, or a lawful opinion;
+  - to hand the work to a favored firm, or to avoid paying for work done; or
+  - for a shortfall that the buying body caused, or that the contractor could neither foresee nor prevent.
+- **No looking away:** where an allowed reason continues and the buying body keeps the contractor, it publishes why.
+
+<a id="623-how-a-contractor-is-fired"></a>
+##### 6.2.3 How a Contractor Is Fired
+
+*In plain terms: the contractor is told what is wrong and gets a fair chance to fix it. Someone else checks the decision, the contractor is paid for good work already done, and the service keeps going.*
+
+Ending a contract for poor performance follows these steps:
+
+- **Before the decision:**
+  - **Notice and a chance to correct:** the contractor receives the reasons and the evidence in writing, and may answer. It gets the time to correct that the contract set in advance, matched to the kind of work.
+  - **When there is no time:** the buying body may stop the work at once where there is a serious danger, abandonment, or verified fraud. The contractor still receives the reasons and may answer before the contract is ended.
+  - **A second look:** the contract manager proposes and someone else in the buying body decides. For a Large or Huge contract, a qualified reviewer independent of both sides first confirms that the reason is allowed and shown.
+- **After the decision:**
+  - **Published:** the decision, its reasons, and the contractor's answer go into the public contract file and the ledger.
+  - **Money:** the contractor is paid for work properly done. The buying body may recover the documented extra cost of finishing the work, first from money held back. Subcontractors are still paid under [§6.3 Paying Contractors and Subcontractors](#63-paying-contractors-and-subcontractors).
+  - **The work goes on:** the contractor hands over what a successor needs. The rest of the work goes to a standing contract that covers it or is bid again, unless [§4.4 When Open Bidding May Be Skipped](#44-when-open-bidding-may-be-skipped) applies.
+- **The contractor's protections:**
+  - **Challenge:** the contractor may challenge the decision before a forum. The challenge does not put it back on the job. If the decision was wrong, the forum has the ledger corrected and the contractor compensated.
+  - **Not a ban:** being fired counts in the contractor's past performance, but only [§7.3 Exclusion and Return](#73-exclusion-and-return) can bar it from bidding.
 
 <a id="63-paying-contractors-and-subcontractors"></a>
 #### 6.3 Paying Contractors and Subcontractors
@@ -531,8 +575,8 @@ For this office:
   - **Open:** solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*);
   - **Protected:** narrow verified proprietary technical methods submitted in a bid are **Type F** (*Confidential Business and Functional Information*), without ever hiding price, ownership, hazards, or performance outcomes; and
   - **Personal:** any personal data of individual sentients stays **Type I** (*Personal Data*).
-- **Yearly report:** total public contracting volume by materiality tier, the findings of the independent reviews, awards made without open bidding and the reasons, contracts with one bidder, late payments, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, and integrity referrals.
-- **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, award made without open bidding, or past-performance rating. The [Public Contracting Chamber](../core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) hears all of these except a challenge to a rating, which follows the default venue rules.
+- **Yearly report:** total public contracting volume by materiality tier, the findings of the independent reviews, awards made without open bidding and the reasons, contracts with one bidder, contracts ended for poor performance and the reasons, late payments, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, and integrity referrals.
+- **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, award made without open bidding, past-performance rating, or decision to end a contract for poor performance. The [Public Contracting Chamber](../core_16.000_forum_families_escalation_timeliness_support.md#public-contracting-chamber) hears all of these except a challenge to a rating or to the ending of a contract, which follow the default venue rules.
 - **Scaling:** a small adopter may also share the contractor performance ledger with other adopters, keeping each adopter's budgets and local participation intact.
 
 <a id="9-statistical-process-control"></a>
