@@ -404,10 +404,13 @@ Regular elections and scheduled referendums may not be placed inside the four ei
 
 *In plain terms: anyone who works during a holiday gets at least double pay in real money plus makeup time off later—no matter what kind of body or substrate they have. That rewards essential workers fairly, discourages needless holiday shifts, and stops anyone from being pressured to sell their rest.*
 
-<a id="81-double-pay-floor"></a>
-#### 8.1 Double Pay Floor
+<a id="81-double-pay-floor-and-substrate-parity"></a>
+#### 8.1 Double Pay Floor and Substrate Parity
 
-Any sentient who performs paid work during **civil holiday time**—covering the four eight-day seasonal holiday breaks, any Leap Week, the twelve Monday pad days (including Election Days), and any additional minor civic holiday—must receive **at least double their regular rate of pay** (`2x`) in exchangeable currency under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
+Any sentient who performs paid work during **civil holiday time**—covering the four eight-day seasonal holiday breaks, any Leap Week, the twelve Monday pad days (including Election Days), and any additional minor civic holiday—receives the following pay and anti-substitution protections:
+
+- **Double pay in exchangeable currency:** work during civil holiday time must be paid at **at least double the regular rate of pay** (`2x`) in exchangeable currency under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*); and
+- **Substrate parity and anti-substitution:** double pay and compensatory time off under [§8.2 Mandatory Compensatory Time Off](#82-mandatory-compensatory-time-off) apply equally to every sentient regardless of substrate under [Sentience Non-Exclusion](z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Employers and public operators may not shift holiday workloads disproportionately onto synthetic sentients to evade holiday pay or compensatory-rest duties.
 
 <a id="82-mandatory-compensatory-time-off"></a>
 #### 8.2 Mandatory Compensatory Time Off
@@ -418,13 +421,8 @@ Double pay compensates disruption; it never buys out the constitutional right to
 - **Usable window:** compensatory time off must be schedulable within a published window set in adopted implementation text, and may not be forfeited through employer scheduling refusal; and
 - **Anti-coercion:** employers may not coerce workers into waiving compensatory rest, nor retaliate against any sentient who declines non-essential holiday shifts.
 
-<a id="83-substrate-parity-and-anti-substitution"></a>
-#### 8.3 Substrate Parity and Anti-Substitution
-
-Double pay and compensatory time off apply equally to every sentient regardless of substrate under [Sentience Non-Exclusion](z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Employers and public operators may not shift holiday workloads disproportionately onto synthetic sentients to evade holiday pay or compensatory-rest duties.
-
-<a id="84-essential-services-and-public-budgeting"></a>
-#### 8.4 Essential Services and Public Budgeting
+<a id="83-essential-services-and-public-budgeting"></a>
+#### 8.3 Essential Services and Public Budgeting
 
 Essential continuous services—including healthcare, emergency management, utilities, transit, care, hosting, and electoral administration—maintain staffing during holiday time through voluntary sign-ups and fair shift rotations. Public and institutional budgets must build holiday-pay and compensatory-rest staffing costs into baseline funding rather than treating them as unfunded overruns.
 
