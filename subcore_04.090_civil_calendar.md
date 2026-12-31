@@ -186,12 +186,21 @@ The civil year has **twelve civil months**, three in each civil quarter. Every c
 | **Second** (civil months 2, 5, 8, 11) | 32–63 | `32` days | Friday (**Firstwork**) | A civil weekend and Monday pad day | `18` |
 | **Third** (civil months 3, 6, 9, 12) | 64–91 | `28` days | Tuesday (**Firstwork**) | A seasonal holiday break | `12` |
 
-No civil month splits a civil week. These rules apply:
+No civil month splits a civil week.
+
+**How civil months are counted:**
 
 - **Leap Week:** in a Leap Year, the seven-day Leap Week belongs to civil month 12, which then has `35` days;
-- **Numbers, not Gregorian names:** civil months are numbered from 1 to 12, so that a civil date is never mistaken for a Gregorian one. Adopters may add local names that are not Gregorian month names and that respect worldview neutrality;
-- **Monthly pay and charges:** a wage, rent, or charge fixed by the civil month is the same in every civil month, whatever its length or number of workdays; and
+- **Numbers, not Gregorian names:** civil months are numbered from 1 to 12, so that a civil date is never mistaken for a Gregorian one. Adopters may add local names that are not Gregorian month names and that respect worldview neutrality; and
 - **Legal deadlines:** a deadline or interval in months keeps running on Gregorian months unless the text says **civil month**, as [§5.4 Civil Dates and Legal Periods](#54-civil-dates-and-legal-periods) sets out.
+
+**Rent, pay, and charges:**
+
+- **Rent by the workday:** rent for a home is a daily rate charged only for the standard workdays in each civil month, so it rises and falls with an hourly worker's pay:
+  - **Daily rate:** the rate is the yearly rent divided by the `192` workdays of the civil year. Rest days, holidays, and any Leap Week add no rent;
+  - **Same for every resident:** the count follows this calendar, not the resident's own shifts; and
+  - **Short stays:** a stay agreed for less than one civil quarter may be charged by the calendar day instead; and
+- **Other monthly pay and charges:** a wage or other charge fixed by the civil month is the same in every civil month, whatever its length or number of workdays.
 
 <a id="43-friday-saturday-and-sunday-totals"></a>
 #### 4.3 Friday, Saturday, and Sunday Totals
