@@ -194,7 +194,11 @@ The office runs one open public bidding platform serving all public institutions
 - **Anti-tailoring and open notice:** bid specifications must state functional and performance needs rather than brand names or tailored clauses designed to favor one vendor. Every material solicitation is published openly with equal access to questions and answers.
 - **Two stages:** before inviting bids, the office publishes the requirements, scoring formula and exact weights. It applies them in order:
   - **Qualification:** a bid must meet the Rights Floor and all mandatory safety and legal requirements. It must also meet the minimum technical capability, reliability and other protections the work requires. Require only what is necessary and proportionate. Accept equivalent methods and proof. No score can excuse failure.
-  - **Comparison:** score qualifying bids on price and lifecycle cost under §4.3 (*Planning before Bidding*), verified past cost and quality, and technical merit above the minimum. Include durability, resilience and other relevant benefits on the published terms. Apply §5.3 (*New-Entrant Fairness*) to bidders without public scores.
+  - **Comparison:** score qualifying bids on the published terms for:
+    - price and lifecycle cost under §4.3 (*Planning before Bidding*);
+    - verified past cost and quality, applying §5.3 (*New-Entrant Fairness*) to bidders without public scores;
+    - technical merit above the minimum; and
+    - durability, resilience and other relevant benefits.
   - **Blind review:** technical proposals are evaluated blind where feasible so evaluators cannot see who submitted them.
 - **Selling, leasing, and concessions:** the same rules apply, with these changes:
   - the comparison weighs what the public receives and how well users will be served in place of purchase price; and
