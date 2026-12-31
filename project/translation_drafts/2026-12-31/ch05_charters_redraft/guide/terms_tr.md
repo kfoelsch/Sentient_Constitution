@@ -9,7 +9,7 @@ standing (A sentient's or institution's recorded status. Not the right to sue.) 
 lock (A formal bar on a pathway or role until conditions are met. Stronger than "restriction".) | kilit | kısıtlama
 Interim Hold (A short pause while a case is decided. Never "detention".) | Geçici Durdurma | geçici bekletme
 contest seat (The role that hears objections. "Contest" means object, not compete.) | itiraz makamı | yarışma
-holder (of a seat or role) (Whoever occupies a role. Not an owner.) | makam sahibi | tutucu, hak sahibi
+holder (of a seat or role) (Whoever occupies a role. Not an owner. Only for a seat, office, or role: for someone who holds a license or clearance, say "holder of the license or clearance" instead.) | makam sahibi | tutucu, hak sahibi
 stay (of an action) (A forum order to suspend an action. Not "remain".) | durdurmak | [Kalmak]
 reporter (of wrongdoing) (Someone who reports wrongdoing. Not a journalist.) | bildirimde bulunan | muhabir
 formation check (The check made when a party is set up. Not training, and not a team line-up.) | kuruluş denetimi | formasyon

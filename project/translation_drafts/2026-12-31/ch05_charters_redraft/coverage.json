@@ -629,7 +629,7 @@
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.5/te.md",
-          "draft_sha256": "dc2d50910b65f0e2f9b4b4112fcf2ea79e9fdacd3b3cdae0d1dde43999065a6f",
+          "draft_sha256": "75c372449b2e24f95f5c31aff42cb89bfbc98041f6effcf10dc4569dc333cb1e",
           "tool": "Claude Sonnet"
         },
         "th": {
@@ -653,7 +653,7 @@
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/4.5/vi.md",
-          "draft_sha256": "5a525a0c3ab87b5f28e3d3956188b6a86bfc0b91a149fe28fd6b61175be18475",
+          "draft_sha256": "6d1e4ff19f7a940b47b131ea35f7a5a3649a71801637a15b48db5d15b64e8eb3",
           "tool": "Claude Haiku"
         }
       }

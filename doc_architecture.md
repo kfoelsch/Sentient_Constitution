@@ -1929,4 +1929,6 @@ The ledger's safety entry in §5.1 shows verified negligence and gaming, and §6
 
 The reasons, steps, and money terms were set in drafting and are open to the custodian's change. A standing contract now ends early under the same rules (§4.1), and the yearly report counts these cases (§8).
 
+**Three thousand two hundred and twenty-first move (Test lower-cost translation models in 13 languages, custodian, asked in session, 2026-12-31; process record only).** Claude Haiku and Claude Sonnet each translated four hard sections of Chapter Five into the 13 languages not tested before, and a separate pass scored them against the current drafts with the names hidden. The [test record](project/translation_drafts/2026-12-31/model_test/README.md) and the [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) say which model to use for each language. The [key-term list](project/translation_drafts/KEY_TERMS.md) now separates the holder of a license from the holder of an office, and the Telugu and Vietnamese drafts of section 4.5 are corrected to match. No published translation or constitutional text changed.
+
 **Next file:** [README.md](README.md)

@@ -15,4 +15,4 @@ Giới hạn thứ tư tác động lên một hành vi cụ thể, không phả
   - **Giấy phép hành nghề:** bắt buộc đối với các hành vi có nguy cơ gây tác hại nghiêm trọng hoặc không thể đảo ngược nếu làm sai.
   - **Chấp thuận hành nghề:** bắt buộc đối với các hành vi có nguy cơ gây tác hại thực sự nhưng nhẹ hơn nếu làm sai.
 - **Nó gắn với:** việc thực hiện hành vi. Nó không bao giờ ngăn một Bên vận hành thành lập, công bố Hiến chương Hệ thống hay Hiến chương Tổ chức, hoặc hoạt động.
-- **Nó chặn:** việc tuyên bố hoặc thực hiện hành vi mà không có giấy phép hay chấp thuận đó. Một Hiến chương Hệ thống hay Hiến chương Tổ chức không được tuyên bố hành vi đó trừ khi có người giữ vị trí thực hiện nó ([§5 Hiến chương Hệ thống và Hiến chương Tổ chức Phải Nêu những gì](#5-what-system-and-institutional-charters-must-state)).
+- **Nó chặn:** việc tuyên bố hoặc thực hiện hành vi mà không có giấy phép hay chấp thuận đó. Một Hiến chương Hệ thống hay Hiến chương Tổ chức không được tuyên bố hành vi đó trừ khi có người giữ giấy phép hoặc chấp thuận thực hiện nó ([§5 Hiến chương Hệ thống và Hiến chương Tổ chức Phải Nêu những gì](#5-what-system-and-institutional-charters-must-state)).

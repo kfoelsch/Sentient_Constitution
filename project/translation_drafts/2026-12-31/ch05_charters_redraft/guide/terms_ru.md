@@ -9,7 +9,7 @@ standing (A sentient's or institution's recorded status. Not the right to sue.) 
 lock (A formal bar on a pathway or role until conditions are met. Stronger than "restriction".) | блокировка | замок, ограничение
 Interim Hold (A short pause while a case is decided. Never "detention".) | временная приостановка | временное удержание, временного удержания
 contest seat (The role that hears objections. "Contest" means object, not compete.) | место оспаривания | конкурс
-holder (of a seat or role) (Whoever occupies a role. Not an owner.) | держатель | владел
+holder (of a seat or role) (Whoever occupies a role. Not an owner. Only for a seat, office, or role: for someone who holds a license or clearance, say "holder of the license or clearance" instead.) | держатель | владел
 stay (of an action) (A forum order to suspend an action. Not "remain".) | приостановить | 
 reporter (of wrongdoing) (Someone who reports wrongdoing. Not a journalist.) | заявитель о нарушении | репортер, журналист
 formation check (The check made when a party is set up. Not training, and not a team line-up.) | проверка при создании | проверка формирования

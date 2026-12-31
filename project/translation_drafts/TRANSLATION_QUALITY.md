@@ -132,7 +132,27 @@ The rule is to use the lowest-cost model whose translations are good enough. Hai
 | Thai | Sonnet | 11 with Haiku | 33 with Haiku | Haiku passed the test but failed on the full chapter, so Sonnet redrafted it. No separate pass has checked the Sonnet draft |
 | Vietnamese | Haiku, with a full Sonnet check | 5 | 32 | Reads well once the errors are fixed |
 
-All errors found were fixed. The other 13 languages have not been tested. A full check costs about as much as a Sonnet draft, so Haiku saves little when every section must be checked.
+All errors found were fixed. A full check costs about as much as a Sonnet draft, so Haiku saves little when every section must be checked.
+
+The other 13 languages had a shorter, harder test: four charter sections, scored from 0 to 100 with the tool names hidden. A score of 90 or more means ready for a fluent reviewer, and under 60 means the text should be redone.
+
+| Language | Use | Haiku: score / serious errors / after the list fix | Sonnet: score / serious errors | Current draft: score / serious errors | Why |
+| --- | --- | ---: | ---: | ---: | --- |
+| Arabic | Sonnet | 76 / 3 / 1 | 93 / 0 | 70 / 1 | Haiku dropped the condition "verified" |
+| Bengali | Haiku, with a full Sonnet check | 82 / 2 / 0 | 93 / 0 | 58 / 3 | No serious errors once the word list was fixed |
+| Chinese | Sonnet | 70 / 3 / 1 | 93 / 0 | 83 / 0 | Haiku put a community's rules under its own rules, not the two Articles |
+| French | Haiku, with a full Sonnet check | 93 / 0 / 0 | 94 / 0 | 74 / 1 | Haiku made no serious errors |
+| Hindi | Haiku, with a full Sonnet check | 82 / 2 / 0 | 92 / 0 | 58 / 4 | No serious errors once the word list was fixed |
+| Indonesian | Sonnet | 65 / 4 / 1 | 93 / 0 | 67 / 3 | Haiku used the same word for "false" and "mistaken" |
+| Japanese | Haiku, with a full Sonnet check | 91 / 0 / 0 | 93 / 0 | 62 / 2 | Haiku made no serious errors |
+| Korean | Haiku, with a full Sonnet check | 92 / 0 / 0 | 94 / 0 | 55 / 4 | Haiku made no serious errors |
+| Marathi | Sonnet | 74 / 4 / 1 | 89 / 1 | 58 / 3 | Haiku garbled a rule about what the section changes |
+| Persian | Haiku, with a full Sonnet check | 89 / 0 / 0 | 92 / 0 | 52 / 4 | Haiku made no serious errors |
+| Portuguese | Sonnet | 84 / 1 / 1 | 93 / 0 | 80 / 1 | Haiku pointed one rule at the wrong thing |
+| Spanish | Haiku, with a full Sonnet check | 91 / 0 / 0 | 93 / 0 | 81 / 2 | Haiku made no serious errors |
+| Tamil | Sonnet | 74 / 2 / 1 | 89 / 1 | 81 / 1 | Haiku wrote "license to form" for "right to form" in the second try |
+
+Sonnet had the highest score in all 13 languages and averaged 92. Haiku averaged 82 and the current December drafts 68. Seven of Haiku's languages were marked down for an error that our own word list caused, which is now fixed. The [test record](2026-12-31/model_test/README.md) lists every serious error and the limits of the test.
 
 ## How this was checked
 
@@ -151,3 +171,5 @@ Add a row for each change. Keep old rows.
 | 2026-12-31 | All 19 | Baseline | See above | — | See scorecard | Claude Opus 5.6, samples only |
 | 2026-12-31 | All 19 | Chose one working word for each of 25 key terms and added a check. No draft text changed | [Key-term list](KEY_TERMS.md), Claude Opus 5.6 | — | No change | Not yet checked by a fluent reader |
 | 2026-12-31 | Russian, Telugu, Thai, Turkish, Urdu, Vietnamese | Replaced the Google Translate text in 59 charter sections | Claude Sonnet; Claude Haiku for Vietnamese | Poor | Good (first estimate) | Claude Sonnet, separate pass on every section except in Thai; Claude Opus 5.6, samples |
+| 2026-12-31 | The other 13 | Tested Haiku and Sonnet on four charter sections and chose a model for each language. No draft in these languages changed | [Model test](2026-12-31/model_test/README.md) | — | No change | Claude Sonnet, names hidden; Claude Opus 5.6, serious errors |
+| 2026-12-31 | Telugu, Vietnamese | Corrected "holder" in charters §4.5, which said office-holder where the English means license-holder | Claude Opus 5.6 | Good | Good | Claude Opus 5.6 |

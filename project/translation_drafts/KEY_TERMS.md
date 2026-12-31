@@ -49,7 +49,7 @@ Generated from [key_terms.json](key_terms.json) and the current drafts. Edit the
 | lock | 48% | 250 of 1309 |
 | Interim Hold | 70% | 43 of 290 |
 | contest seat | 55% | 7 of 195 |
-| holder (of a seat or role) | 54% | 9 of 965 |
+| holder (of a seat or role) | 53% | 9 of 965 |
 | stay (of an action) | — | 0 of 0 |
 | reporter (of wrongdoing) | 47% | 4 of 152 |
 | formation check | 82% | 42 of 333 |
@@ -256,7 +256,7 @@ The role that hears objections. "Contest" means object, not compete.
 
 ### holder (of a seat or role)
 
-Whoever occupies a role. Not an owner.
+Whoever occupies a role. Not an owner. Only for a seat, office, or role: for someone who holds a license or clearance, say "holder of the license or clearance" instead.
 
 | Language | Use | Avoid | Source of the word | Share using it | Wrong word |
 | --- | --- | --- | --- | ---: | ---: |
@@ -273,11 +273,11 @@ Whoever occupies a role. Not an owner.
 | Portuguese | titular | — | New | 94% | 0 |
 | Russian | держатель | владел | New | 85% | 1 |
 | Tamil | வகிப்பவர் | உரிமையாளர் | New | 40% | 3 |
-| Telugu | పదవిదారు | హోల్డర్ | New. **Ask first** | 51% | 2 |
+| Telugu | పదవిదారు | హోల్డర్ | New. **Ask first** | 49% | 2 |
 | Thai | ผู้ดำรงตำแหน่ง | เจ้าของ | New | 64% | 0 |
 | Turkish | makam sahibi | tutucu, hak sahibi | New | 42% | 2 |
 | Urdu | عہدہ دار | ہولڈر | New | 51% | 1 |
-| Vietnamese | người giữ vị trí | chủ sở hữu | New | 49% | 0 |
+| Vietnamese | người giữ vị trí | chủ sở hữu | New | 47% | 0 |
 | Chinese | 任职者 | 所有者 | New | 6% | 0 |
 
 ### stay (of an action)

@@ -9,7 +9,7 @@ standing (A sentient's or institution's recorded status. Not the right to sue.) 
 lock (A formal bar on a pathway or role until conditions are met. Stronger than "restriction".) | تالا | پابندی
 Interim Hold (A short pause while a case is decided. Never "detention".) | عبوری روک | عبوری ہولڈ
 contest seat (The role that hears objections. "Contest" means object, not compete.) | اعتراض کی نشست | مقابلہ
-holder (of a seat or role) (Whoever occupies a role. Not an owner.) | عہدہ دار | ہولڈر
+holder (of a seat or role) (Whoever occupies a role. Not an owner. Only for a seat, office, or role: for someone who holds a license or clearance, say "holder of the license or clearance" instead.) | عہدہ دار | ہولڈر
 stay (of an action) (A forum order to suspend an action. Not "remain".) | معطل کرنا | [ٹھہرو]
 reporter (of wrongdoing) (Someone who reports wrongdoing. Not a journalist.) | اطلاع دہندہ | رپورٹر, صحافی
 formation check (The check made when a party is set up. Not training, and not a team line-up.) | تشکیل کی جانچ | فارمیشن

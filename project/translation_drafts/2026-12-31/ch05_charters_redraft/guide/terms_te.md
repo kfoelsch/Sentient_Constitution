@@ -9,7 +9,7 @@ standing (A sentient's or institution's recorded status. Not the right to sue.) 
 lock (A formal bar on a pathway or role until conditions are met. Stronger than "restriction".) | తాళం | నిరోధం
 Interim Hold (A short pause while a case is decided. Never "detention".) | మధ్యంతర నిలుపుదల | మధ్యంతర హోల్డ్
 contest seat (The role that hears objections. "Contest" means object, not compete.) | సవాలు స్థానం | పోటీ సీటు
-holder (of a seat or role) (Whoever occupies a role. Not an owner.) | పదవిదారు | హోల్డర్
+holder (of a seat or role) (Whoever occupies a role. Not an owner. Only for a seat, office, or role: for someone who holds a license or clearance, say "holder of the license or clearance" instead.) | పదవిదారు | హోల్డర్
 stay (of an action) (A forum order to suspend an action. Not "remain".) | నిలిపివేత | [ఉండు]
 reporter (of wrongdoing) (Someone who reports wrongdoing. Not a journalist.) | ఫిర్యాదుదారు | విలేకరి, రిపోర్టర్
 formation check (The check made when a party is set up. Not training, and not a team line-up.) | ఏర్పాటు తనిఖీ | ఫార్మేషన్

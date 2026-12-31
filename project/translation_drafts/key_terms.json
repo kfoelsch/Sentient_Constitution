@@ -1668,7 +1668,7 @@
    "term": "holder (of a seat or role)",
    "english": "\\bholders?\\b",
    "case_sensitive": false,
-   "meaning": "Whoever occupies a role. Not an owner.",
+   "meaning": "Whoever occupies a role. Not an owner. Only for a seat, office, or role: for someone who holds a license or clearance, say \"holder of the license or clearance\" instead.",
    "languages": {
     "ar": {
      "use": "شاغل",

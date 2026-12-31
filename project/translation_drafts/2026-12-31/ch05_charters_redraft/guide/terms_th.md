@@ -9,7 +9,7 @@ standing (A sentient's or institution's recorded status. Not the right to sue.) 
 lock (A formal bar on a pathway or role until conditions are met. Stronger than "restriction".) | การล็อก | กุญแจ, ข้อจำกัด
 Interim Hold (A short pause while a case is decided. Never "detention".) | การระงับชั่วคราว | 
 contest seat (The role that hears objections. "Contest" means object, not compete.) | ที่นั่งโต้แย้ง | แข่งขัน
-holder (of a seat or role) (Whoever occupies a role. Not an owner.) | ผู้ดำรงตำแหน่ง | เจ้าของ
+holder (of a seat or role) (Whoever occupies a role. Not an owner. Only for a seat, office, or role: for someone who holds a license or clearance, say "holder of the license or clearance" instead.) | ผู้ดำรงตำแหน่ง | เจ้าของ
 stay (of an action) (A forum order to suspend an action. Not "remain".) | ระงับ | [อยู่]
 reporter (of wrongdoing) (Someone who reports wrongdoing. Not a journalist.) | ผู้แจ้งเบาะแส | นักข่าว
 formation check (The check made when a party is set up. Not training, and not a team line-up.) | การตรวจสอบการจัดตั้ง | การจัดขบวน
