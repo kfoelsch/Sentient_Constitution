@@ -59,6 +59,30 @@ Public Contracting Office is the constitutional owner of:
   - works with other institutions (§7 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
+**Contracts covered:** These are public contracts, and the rules of this subcore apply to them:
+
+- **Buying:**
+  - goods, services, and building work bought by any public institution, including this office, the forums, and the forces;
+  - standing contracts, emergency purchases, and advance purchase commitments; and
+  - changes to a public contract, and extensions of one.
+- **Selling, leasing, and concessions:**
+  - the sale or lease of public property; and
+  - a **concession**, which lets a private party run a public asset or service and earn from it, such as a toll road.
+- **Private parties using public money:**
+  - a purchase by a private body, where public money pays more than half of its cost; and
+  - subcontracts under a public contract, but only for the rules on ownership, payment, and safety.
+
+In this subcore, the *buying body* is whoever makes the purchase, sale, lease, or concession.
+
+**Contracts not covered:** The rules of this subcore do not apply to:
+
+- **Public employment:** hiring and paying public employees, which belong to the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office) and the rules on labor;
+- **Support given by rule:**
+  - benefits and grants that buy nothing in return, and what a sentient buys with them; and
+  - a home, a lease of growing land, or another essential that a public institution gives by a published rule to those who will use it;
+- **Work between public institutions:** work that one does for another, unless private firms compete for it; and
+- **Private contracts:** any other contract between private parties.
+
 **Out of scope:** The office runs fair bidding and tracks contractor performance. It does not:
 
 - **Decide budgets or projects:** choose what public bodies buy or how much they spend, or override a buying body's lawful functional requirements. It may reject specifications that violate anti-tailoring, safety, or Rights-Floor rules, and publishes its reasons;
@@ -155,6 +179,9 @@ The office runs one open public bidding platform serving all public institutions
     - verified past cost-and-quality performance; and
     - technical compliance.
   - **Blind review:** technical proposals are evaluated blind where feasible so evaluators cannot see who submitted them.
+- **Selling, leasing, and concessions:** the same rules apply, with these changes:
+  - the scoring weighs what the public receives and how well users will be served, in place of the lowest price; and
+  - the cost used to size the contract is the independent valuation of what the public gives up over the whole term.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
 <a id="41-standing-contracts"></a>
@@ -508,20 +535,12 @@ The office coordinates purchases and shares performance records with other insti
 <a id="71-purchasing-and-supply"></a>
 #### 7.1 Purchasing and Supply
 
-*In plain terms: the office does the same few jobs for every public buyer. Some offices rely on it most.*
+*In plain terms: every public buyer works with this office in the same way. Two offices have an extra arrangement.*
 
-The office does the same work for each public buyer, and these offices use it most:
+Every public institution buys through this office on the terms of sections 4 to 6. Two offices also rely on it in a way of their own:
 
-- **What the office does:**
-  - **Bidding:** runs open bidding, including for advance purchase commitments.
-  - **Standing contracts:** sets them up under [§4.1 Standing Contracts](#41-standing-contracts).
-  - **Contractor history:** tracks each contractor's cost, quality, and performance, and shares it.
-  - **Incentive templates:** supplies the standard templates of [§6.1 Incentives, Safety, and Change Orders](#61-incentives-safety-and-change-orders).
-- **The offices it serves:**
-  - **[Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office) and [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office):** for the projects they fund.
-  - **[Public Housing Office](subcore_07.living_housing.md#public-housing-office):** for homes and home-hazard treatment.
-  - **[Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office):** for food, utilities, treatment places, and school places.
-  - **[Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office):** only for the bidding and contractor records it needs to check major defense purchases.
+- **[Public Essentials Supply Office](subcore_07.living_essentials_supply.md#public-essentials-supply-office):** this office runs the bidding for its advance purchase commitments, which promise to buy food, utilities, treatment places, or school places before the supply exists.
+- **[Defense Readiness Office](subcore_07.security_defense_readiness.md#defense-readiness-office):** it receives the bidding and contractor records it needs to check major defense purchases.
 
 <a id="72-disclosure-audit-incentives-and-standards"></a>
 #### 7.2 Disclosure, Audit, Incentives, and Standards

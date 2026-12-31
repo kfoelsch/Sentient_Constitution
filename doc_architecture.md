@@ -1777,9 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3174:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3174_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3174_ARCHIVED_2026-12-31.md) (base commit `0f61ac09`). Entries retain their original wording.
-
-**Three thousand one hundred and seventy-fifth move (Say that codes are drawn blind, custodian, asked in session, 2026-12-30; clarification).** The summary of Subcore 19-D §13.3 said that no one picks a code by choice, although a drawer does pick a token by hand. It now says that every code is drawn blind, so no one can know or choose which one comes out, and the matching bullets say the same.
+**Historical moves 3136–3175:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3175_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3175_ARCHIVED_2026-12-31.md) (base commit `b3a918cef`). Entries retain their original wording.
 
 **Three thousand one hundred and seventy-sixth move (Add head-to-head calendar comparison table to Subcore 4-I §4.3, antigravity, asked in session, 2026-12-30; clarification).** Added a head-to-head comparison table at the start of `subcore_04.090_civil_calendar.md` §4.3 (*Overall Annual Civil Days Off*), ahead of the summary paragraph, comparing a typical legacy `365`-day seven-day calendar baseline against the `364`-day Subcore 4-I civil year across cadence, full days off (`~115` vs. `140`), midweek half-days (`0` vs. `32`), working-day and rest-day equivalents (`~250`/`~115` vs. `208`/`156`), multi-day breaks (`0` vs. `16`), weekly worship alignment, and elections; refreshed AI indexes (`validate_ai_manifests.py --refresh`).
 
@@ -1928,5 +1926,12 @@ The reasons, steps, and money terms were set in drafting and are open to the cus
 **Three thousand two hundred and twenty-third move (List the contracting office's services and the offices it serves separately, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** [Public Contracting Office §7.1](z_subcore_offices/subcore_07.finance_contracting.md#71-purchasing-and-supply) named the same services again for each office. It now has one list of what the office does and one of the offices it serves. Any institution could already ask for a standing contract under §4.1, and the templates of §6.1 already covered every material contract.
 
 **Three thousand two hundred and twenty-fourth move (Redraft the charters chapter in 13 languages, custodian, asked in session, 2026-12-31; process record only).** All 68 sections of Chapter Five are [redrafted](project/translation_drafts/2026-12-31/ch05_charters_redraft/README.md) by Claude Sonnet in the 13 languages that still had the December 25 drafts, using the key-term list. A separate pass compared every section with the English and fixed 14 serious and 197 minor errors. The six earlier languages are updated to match the English corrected in move 3222. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) has the results. The drafts are unreviewed and unpublished. In the English, one stray parenthesis in Chapter Five section 4.6 is removed. No published translation or constitutional meaning changed.
+
+**Three thousand two hundred and twenty-fifth move (Say which contracts the Public Contracting Office covers, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked for an early list of what is in and out of scope for the office's contracts, and chose to include leases, sales, and concessions. [Public Contracting Office §1](z_subcore_offices/subcore_07.finance_contracting.md#1-purpose-role-and-scope) now lists both:
+
+- **Covered:** all buying by public institutions, sales and leases of public property, concessions, and private purchases paid for mostly with public money. Subcontracts are covered for ownership, payment, and safety only.
+- **Not covered:** public employment, benefits and grants, homes and land given by published rule, work between public institutions, and private contracts. The line on homes and land was added in drafting, so that leases to growers and tenants are not put out to bid.
+
+Section 4 says how sales, leases, and concessions are scored and sized. Section 7.1 drops its lists of services and buyers, which repeated sections 1, 4.1, 5, and 6.1, and keeps the two arrangements that differ.
 
 **Next file:** [README.md](README.md)

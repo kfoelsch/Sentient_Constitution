@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3174
+# Archived doc_architecture move history: moves 3136–3175
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -89,3 +89,5 @@ Links here and in other files are repointed. Signed files change only in those l
 **Three thousand one hundred and seventy-third move (Keep every region in the location draw when too few would be left, custodian proposal, asked in session, 2026-12-30; changes meaning).** Subcore 19-D §14.1 leaves out the facility of a region that one of the seats serves. The custodian noted that a national draw fills seats in every region, which would leave no facility. At the custodian's proposal, if one facility or none would be left, all the regions are in the draw. The example in §12.1 is split into an ordinary month, with its seats listed, and a national sitting that uses this rule.
 
 **Three thousand one hundred and seventy-fourth move (Add §4 Seven-Day Alignment and Annual Day-Off Totals to Subcore 4-I, antigravity, asked in session, 2026-12-30; reorganization and exact totals).** Added a new §4 (*Seven-Day Alignment and Annual Day-Off Totals*) between §3 and the former §4 in `subcore_04.090_civil_calendar.md`, moving the calendar-lock mechanics out of §2 (so §2 stays focused on justification and grounding) and adding exact annual Friday, Saturday, and Sunday day-off totals (`20 / 52` full days off together plus `16 / 52` Friday midweek half-days; `21 / 53` in Leap Years) and the `140`-day annual civil day-off total. Renumbered former §§4–8 to §§5–9, updated internal section references and `tools/time_reference_registry.json` owner section numbers, and refreshed AI indexes (`validate_ai_manifests.py --refresh`).
+
+**Three thousand one hundred and seventy-fifth move (Say that codes are drawn blind, custodian, asked in session, 2026-12-30; clarification).** The summary of Subcore 19-D §13.3 said that no one picks a code by choice, although a drawer does pick a token by hand. It now says that every code is drawn blind, so no one can know or choose which one comes out, and the matching bullets say the same.
