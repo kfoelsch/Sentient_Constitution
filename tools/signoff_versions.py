@@ -78,6 +78,8 @@ def keys(line: str) -> list[str]:
     """The words of a line as compared: citation numbers become #, case and closing punctuation drop."""
     for whole, part in CITE_RES:
         line = whole.sub(lambda m: part.sub("#", m.group(0)), line)
+    # A displayed file name is link wiring, like the link target: a rename is not a change of wording.
+    line = re.sub(r"[\w./-]+\.md\b", "#", line)
     return [w.lower().strip(".,;:()") for w in line.split()]
 
 

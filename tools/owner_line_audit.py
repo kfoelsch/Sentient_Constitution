@@ -453,7 +453,7 @@ def check_definition(rel: str, text: str) -> list[str]:
     """OWNER-OPENING-03: every definitions/*.md file must open with a visible ownership statement."""
     vis = visible_lines(text)
     name = Path(rel).name
-    if name.startswith("apex_"):
+    if name.startswith(("apex_", "subcore_03.apex_")):
         claim = next((n for n, line in vis if APEX_OWNER_RE.search(line)), None)
         if claim is None:
             return [

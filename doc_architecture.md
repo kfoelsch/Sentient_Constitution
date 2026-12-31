@@ -1893,4 +1893,6 @@ One detail changes: the random start is read one digit at a time instead of two,
 
 **Three thousand two hundred and first move (List what the Public Contracting Office owns as bullets, custodian, asked in session, 2026-12-31; layout only).** The opening ownership statement in [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) now lists its three subjects as bullets. The words and their meaning are unchanged.
 
+**Three thousand two hundred and second move (Prepare the definition rename, Codex, asked in session, 2026-12-31; tooling only).** The definition index and chapter number audit accept the new definition filenames. The owner line audit recognizes apex files under either name. Sign-off comparison ignores displayed Markdown filenames, and the translation definition fixture locates Standing by its topic. No signed wording or sign-offs changed.
+
 **Next file:** [README.md](README.md)

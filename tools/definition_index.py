@@ -48,11 +48,11 @@ CLUSTER_HEADING_RE = re.compile(
     r"^##\s+(CJS-3\.(?:110|115|120|125|130|135)\s+§\d+)\s+(.+)$"
 )
 CH5_LINK_RE = re.compile(
-    rf"(?:(?:{re.escape(DEFINITIONS_DIR)}/[a-z_]+|core_05[a-z_\-]+)\.md|Chapter Three|chapter five)",
+    rf"(?:(?:{re.escape(DEFINITIONS_DIR)}/[a-z0-9_.]+|core_05[a-z_\-]+)\.md|Chapter Three|chapter five)",
     re.I,
 )
 CH5_TERM_LINK_RE = re.compile(
-    rf"\[([^\]]+)\]\((?:\.\./)?((?:{re.escape(DEFINITIONS_DIR)}/[a-z_]+|core_05[a-z_\-]+)\.md)(?:#[^)]*)?\)"
+    rf"\[([^\]]+)\]\((?:\.\./)?((?:{re.escape(DEFINITIONS_DIR)}/[a-z0-9_.]+|core_05[a-z_\-]+)\.md)(?:#[^)]*)?\)"
 )
 DEF_CLUSTER_RE = re.compile(r"\bDef\.([OPACI]\d+)\b")
 PRINCIPLE_HEADING_RE = re.compile(r"^(#{3,4})\s+(\d+(?:\.\d+)*)(?:\.)?\s+(.+)$")

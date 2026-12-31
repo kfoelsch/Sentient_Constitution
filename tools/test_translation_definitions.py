@@ -20,7 +20,7 @@ class EnglishSourcePathTests(unittest.TestCase):
     def test_locale_definitions_map_to_the_english_folder(self):
         import translation_audit
 
-        name = "standing.md"
+        name = next((translation_audit.ROOT / translation_audit.DEFINITIONS_DIR).glob("*standing.md")).name
         source = translation_audit.english_source_path(Path("definitions") / name)
         self.assertEqual(source.parent.name, translation_audit.DEFINITIONS_DIR)
         self.assertTrue(source.is_file())

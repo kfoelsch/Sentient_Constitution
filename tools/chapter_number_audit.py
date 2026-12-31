@@ -141,7 +141,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
                 continue
             if apex:
                 if (row["core_home"] != "03" or apex_homes.get(apex) != destination
-                        or not destination.startswith(f"{DEFINITIONS_DIR}/apex_")):
+                        or not destination.startswith((f"{DEFINITIONS_DIR}/apex_", f"{DEFINITIONS_DIR}/subcore_03.apex_"))):
                     problems.append(f"{machine_id}: invalid apex home for {apex}")
                 registered.add(destination)
             elif not named_office and not Path(destination).name.startswith(f"subcore_{number[:2]}.{number[2:]}_"):
