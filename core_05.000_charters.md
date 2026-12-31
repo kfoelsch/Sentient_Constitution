@@ -61,8 +61,8 @@ Chapter Five (*System and Institutional Charters*) is the constitutional owner o
 - It applies the terms System Charter, Institutional Charter, Charter Role Map, Chartered Party, and Operating Party, which [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) defines. It does not redefine them.
 - **Chapter Six section 6** (*Published Placement, Vacancy, and Substitution*) requires the Charter Role Map this chapter describes.
 - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) reads the System Charter for scope and boundary findings, and [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) tests the formation check statement for an Institution.
-- **Subcore 10-B section 7** applies the Charter Role Map to Standing Records, and **Chapter Twenty-One section 3.3** hears disputes about the Institutional Charter.
-- CI-6.205 (*Institutional Design, Separation of Powers, and Authority Custody*) **section 7** holds the full field template, review checklist, and formation procedure. It may be stricter and may not narrow this chapter.
+- **Subcore 10-B section 7** applies the Charter Role Map to Standing Records, and **Chapter Sixteen section 3.3** hears disputes about the Institutional Charter.
+- CI-6.205 (*Institutional Design, Separation of Powers, and Authority Custody*) **section 6** holds the full field template, review checklist, and formation procedure. It may be stricter and may not narrow this chapter.
 
 Three chapters work as one chain:
 
@@ -86,7 +86,7 @@ The chapter leaves:
 
 - the seats and separation of duties to Chapter Six (*Functional Independence and Separation of Duties*);
 - the definitions to Chapter Three (*Foundational Definitions*); and
-- disputes about an Institutional Charter to **Chapter Twenty-One section 3.3**.
+- disputes about an Institutional Charter to **Chapter Sixteen section 3.3**.
 
 
 <a id="2-why-charters-exist"></a>
@@ -832,7 +832,9 @@ A covered office is **authentic** when its holder holds it in their own right an
 The formation check never asks what a sentient believes, values, or feels about the Chartered Party, never decides whether a belief is true or sincere, and gathers no new speech to find out. Alignment of purpose is shown by who directs a holder, what the holder is paid for, what the holder does, and what the holder has said or planned about others. Three rules keep this straight:
 
 - **Holding is not enough:** Holding or professing a belief, or belonging to a faith, party, or group, does not by itself count for or against a holder. Neither does the holder's own identity, a protected characteristic, or disability. A profession of enthusiasm or a loyalty oath is never shown in a holder's favor.
-- **Labels are no shield:** A verified statement, call, plan, or act that others deserve harm, or discriminatory treatment forbidden under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), counts against the holder whatever it is called. Whether it is harm or forbidden discrimination, and the rule that a religious, political, or ideological label neither adds to it nor excuses it, are set by [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line). It is judged on what it states, calls for, or does, and not on the doctrine offered to justify it.
+- **Labels are no shield:** A verified statement, call, plan, or act that others deserve harm, or deserve discriminatory treatment forbidden under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), counts against the holder whatever it is called.
+  - Whether it is harm or forbidden discrimination, and the rule that a religious, political, or ideological label neither adds to it nor excuses it, are set by [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line).
+  - It is judged on what it states, calls for, or does, and not on the doctrine offered to justify it.
 - **Control is not membership:** Belonging to a group is not evidence. Who can instruct, fund, replace, or reward the holder is evidence under the *Control* part above, whatever kind of group it is.
 
 What this section does and does not decide:
@@ -845,7 +847,7 @@ What this section does and does not decide:
 <a id="75-what-a-holder-has-said"></a>
 #### 7.5 What a Holder Has Said
 
-One kind of statement is conduct and counts against the holder: a verified statement, call, or plan that others deserve harm, or discriminatory treatment forbidden under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), or that the holder will cause either.
+One kind of statement is conduct and counts against the holder: a verified statement, call, or plan that others deserve harm, or deserve discriminatory treatment forbidden under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), or that the holder will cause either.
 
 - **Weight:**
   - It is evidence of intent to harm and of misalignment with fair treatment of those the Chartered Party or office affects.
