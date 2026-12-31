@@ -53,7 +53,7 @@ Public Contracting Office is the constitutional owner of:
 - **Its work:**
   - runs the open public bidding platform and enforces fair, non-tailored bid rules, and sets up standing contracts for any public institution (§4 *Open Fair Bidding and Materiality Tiers*);
   - keeps the public beneficial-ownership and cost-and-quality performance ledger with fair entry for new contractors (§5 *Past-Performance Ledger and New-Entrant Fairness*); and
-  - sets standard outcome-based performance incentive templates and change-order discipline (§6 *Performance Incentives and Change-Order Discipline*);
+  - sets how contracts are managed and paid after signing, with standard outcome-based performance incentive templates and change-order discipline (§6 *Contract Management and Performance Incentives*);
 - **Its bounds:**
   - stays within the limits listed below;
   - works with other institutions (§7 *Working with Other Institutions*); and
@@ -67,11 +67,15 @@ Public Contracting Office is the constitutional owner of:
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- every material public contract is competed openly on scoring weights published before bids open, with blind technical evaluation where feasible and pre-competed standby rosters for emergencies;
-- every contractor's real cost-overrun, schedule, and durability track record is public and follows its beneficial owners so poor performers cannot hide behind shell companies;
-- new and small contractors are never penalized for lacking prior public history and can compete through modular smaller lots;
-- standard contract templates tie bonuses and deferred warranty holdbacks to verified long-term quality and penalize unjustified post-award change orders; and
-- it decides no budgets or projects, takes no bidder fees, imposes no unilateral debarment or sanctions, and refers suspected misconduct to Integrity Forums.
+- **Fair contests:**
+  - every material public contract is competed openly, except for the three reasons in [§4.4 When Open Bidding May Be Skipped](#44-when-open-bidding-may-be-skipped), on scoring weights published before bids open, with blind technical evaluation where feasible and pre-competed standby rosters for emergencies;
+  - new and small contractors are never penalized for lacking prior public history and can compete through modular smaller lots; and
+  - a losing bidder learns the reasons and can challenge the award before the contract is signed;
+- **Honest results:**
+  - every contractor's real cost-overrun, schedule, and durability track record is public and follows its beneficial owners so poor performers cannot hide behind shell companies;
+  - standard contract templates tie bonuses and deferred warranty holdbacks to verified long-term quality and penalize unjustified post-award change orders; and
+  - everyone who does the work is paid on time; and
+- **Limits on the office:** it decides no budgets or projects, takes no bidder fees, imposes no unilateral debarment or sanctions, and refers suspected misconduct to Integrity Forums.
 
 <a id="2-why-the-public-contracting-office-exists"></a>
 ### 2. Why the Public Contracting Office Exists
@@ -211,7 +215,10 @@ Each tier from Material up keeps the requirements of the tier below it and adds 
   - **Second review:** another independent reviewer, from a different institution, checks the first review and publishes its own finding;
   - **Public comment:** the planned contract and both reviews are open for public comment before the award, and the office answers the main points in public; and
   - **Paid in stages:** money is released stage by stage, each only after independent checks confirm the work so far.
-- **Huge contracts:** every step for Large contracts applies, and past performance carries the most weight of any tier.
+- **Huge contracts:** past performance carries the most weight of any tier, and civic monitors are added. An independent civic group follows the project from planning to completion:
+  - **Independent:** it is chosen by lot from qualified groups that apply, has no stake in the buying body or any bidder, and publishes who funds it;
+  - **Full view:** it sees the project's records and meetings, and keeps protected data protected; and
+  - **Reports in public:** it publishes what it finds, and the buying body answers in public.
 
 How much past performance counts in each tier is published with the scoring weights. A bidder with no public contract score is treated as [§5.3 New-Entrant Fairness](#53-new-entrant-fairness) provides.
 
@@ -224,6 +231,65 @@ For emergencies under [Chapter Seventeen §8 Emergencies](../core_17.000_assembl
 - **Reserve production:** standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Seventeen §8.5 Emergency Production Orders](../core_17.000_assemblies.md#85-emergency-production-orders) is rarely needed.
 
 A standby contract is reviewed at its own size tier when it is first bid, not when it is activated.
+
+<a id="43-planning-before-bidding"></a>
+#### 4.3 Planning before Bidding
+
+*In plain terms: buyers say early what they plan to buy, ask what is possible, and work out what it should cost before anyone bids.*
+
+Before a material contract goes to bidding, the buying body completes these steps, and the office publishes the result:
+
+- **Published plans:** each buying body publishes the material purchases it expects to make, far enough ahead for new and small firms to prepare.
+- **Asking the market:** it may ask suppliers what is possible. What it asked and what it heard are published, so that no firm gains a private advantage.
+- **Its own estimate:** it works out what the purchase should cost over its whole life, and publishes that estimate when the bids are opened.
+- **Compared with past projects:** for Large and Huge contracts, the cost and schedule are set against how similar finished projects turned out. Any more hopeful figure is explained in public.
+
+<a id="44-when-open-bidding-may-be-skipped"></a>
+#### 4.4 When Open Bidding May Be Skipped
+
+*In plain terms: there are only three reasons to hand someone a material contract without open bidding, and the reason is always checked.*
+
+A material contract may be awarded without open bidding only for one of these reasons:
+
+- **One possible supplier:** no other supplier could meet the need, and the need was not written to make that so;
+- **Declared emergency:** the purchase is made under [§4.2.3 Declared Emergencies](#423-declared-emergencies), or no standby contract covers what the emergency needs; or
+- **Protected defense detail:** [Subcore 18-G §6.2 Buying and Transferring Arms](../subcore_18.070_defense.md#62-buying-and-transferring-arms) allows it.
+
+Each such award meets these terms:
+
+- **Reason published:** the reason and the evidence for it are published before signing. In an emergency they are published with the award. A protected defense detail is withheld only as Subcore 18-G allows.
+- **No larger than needed:** the contract covers only what the reason covers, and lasts only until open bidding can be held.
+- **Still reviewed:** the reviews for its size tier still apply. In an emergency they may follow the award.
+
+An order under a standing contract, or a purchase in the Routine tier, needs no such reason.
+
+<a id="45-checking-the-bids"></a>
+#### 4.5 Checking the Bids
+
+*In plain terms: a price that looks too good, a contest with one bidder, or bids that look arranged are all checked before anyone wins.*
+
+Before a material contract is awarded, the office checks for three warning signs:
+
+- **Very low bids:** a bid far below the average bid or the buyer's own estimate (by default, more than 10% below either) must be explained by the bidder. It is rejected only if the explanation does not show that the work can be done properly at that price.
+- **Only one bidder:** the buying body publishes why it thinks no one else bid. The office then lets the award go on, or has the contract bid again on terms that more firms can meet.
+- **Signs of collusion:** the office screens bids for patterns that suggest bidders have arranged the result. It refers a pattern it cannot explain to the [Public Market Integrity Office](subcore_07.markets_market_integrity.md#public-market-integrity-office).
+
+A warning sign is a reason to look, never a finding of wrongdoing.
+
+<a id="46-award-and-the-pause-before-signing"></a>
+#### 4.6 Award and the Pause before Signing
+
+*In plain terms: everyone who bid learns why they won or lost, and has time to object before the contract is signed.*
+
+After a winner is chosen for a material contract, these steps come before signing:
+
+- **Reasons to every bidder:** each bidder receives its own scores, the winner's scores, and the reasons for them. Material protected as Type F under §8 (*Records, Audit, and Challenge*) stays protected.
+- **The pause:** the contract may not be signed until a **signing pause** of 12 workdays has passed, counted from the day after those reasons are sent and the award is published.
+  - **Workdays:** these are the workdays of the civil week in [Subcore 4-I §3.1 The Ten-Day Week](../subcore_04.090_civil_calendar.md#31-the-ten-day-week). Rest days, civil weekends, pad days, and holidays do not count.
+  - **Last day stated:** the award notice gives the last day of the pause as a civil date and a Gregorian date.
+- **A challenge holds the signing:** a challenge filed during the pause stops the signing until the forum decides it. The forum may lift the hold earlier where waiting would do more harm than the challenge could prevent.
+
+The forum may set aside a contract signed before the pause ends or while a challenge holds it. The pause does not apply to a declared emergency or to an order under a standing contract.
 
 <a id="5-past-performance-ledger-and-new-entrant-fairness"></a>
 ### 5. Past-Performance Ledger and New-Entrant Fairness
@@ -282,8 +348,8 @@ New and small contractors compete on these terms:
 
 Before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §8 (*Records, Audit, and Challenge*).
 
-<a id="6-performance-incentives-and-change-order-discipline"></a>
-### 6. Performance Incentives and Change-Order Discipline
+<a id="6-contract-management-and-performance-incentives"></a>
+### 6. Contract Management and Performance Incentives
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -295,13 +361,53 @@ Before a negative performance rating enters the ledger, the contractor receives 
 
 <br>
 
-*In plain terms: public contracts reward lasting quality and honest cost control, hold back part of the payout until real durability is verified, and stop contractors from bidding low and profiting off change orders.*
+*In plain terms: someone is responsible for every contract after it is signed, and everyone who does the work is paid on time. Public contracts reward lasting quality and honest cost control, hold back part of the payout until real durability is verified, and stop contractors from bidding low and profiting off change orders.*
+
+The office sets how material contracts are run after signing, in the four subsections below.
+
+<a id="61-incentives-and-change-orders"></a>
+#### 6.1 Incentives and Change Orders
 
 The office publishes standard outcome-based contract templates that public bodies apply across material contracts:
 
 - **Outcome-based performance incentives:** standard templates tie bonuses and deferred holdbacks to independently verified results — such as on-time delivery, defect-free durability after service begins, lifecycle energy or maintenance savings, and safe working conditions — never to volume of billing or speed that sacrifices safety.
 - **Deferred warranty holdbacks:** a published share of contract profit or bonus is held in escrow until independent post-delivery quality checks confirm the work performs as promised.
 - **Strict change-order accounting:** any post-award price increase above a published threshold must be published with its cause and audited. Cost overruns not caused by a documented scope change ordered by the buying body reduce or forfeit performance bonuses and count directly against the contractor's cost-performance score in the ledger.
+
+<a id="62-managing-the-contract"></a>
+#### 6.2 Managing the Contract
+
+*In plain terms: one named role-holder answers for each contract, and the public can see how it is going.*
+
+Every material contract is managed on these terms:
+
+- **A named manager:** the buying body names one role-holder who is responsible for the contract until it ends.
+- **Published measures:** the contract sets at least three measures of good performance. They are scored at least yearly and at the end, and the scores are published and entered in the ledger. A simple one-time delivery may use fewer.
+- **One public file:** the plan, bids, contract, changes, payments, completion certificate, and final cost are kept together in one public contract file, in an open format that software can also read.
+- **Poor work is acted on:** a contractor that falls short gets a written chance to improve. If it does not, the failure is published and entered in the ledger under [§5.4 Right to Respond and Challenge](#54-right-to-respond-and-challenge).
+
+<a id="63-paying-contractors-and-subcontractors"></a>
+#### 6.3 Paying Contractors and Subcontractors
+
+*In plain terms: everyone who does the work is paid on time, even if the main contractor goes under.*
+
+Payment on a material contract follows these rules:
+
+- **Paid on time:** the **contract payment period** is 30 days from a valid invoice. It binds the buying body toward the contractor, and the contractor toward each subcontractor.
+- **Protected account:** on Large and Huge contracts, money owed to subcontractors is held in a separate account that the main contractor and its creditors cannot use for anything else.
+- **Late payment counts:** a subcontractor may report late payment to the office. A verified pattern is entered in the contractor's ledger record, and a buying body that pays late is named in the yearly report.
+
+<a id="64-if-a-contractor-fails"></a>
+#### 6.4 If a Contractor Fails
+
+*In plain terms: if a company collapses, the service it provides keeps going.*
+
+Where a contract supplies something that must not stop, such as care, water, or power, it includes a plan for the contractor's failure:
+
+- **Two plans:** the contractor keeps a plan for handing over the work, with the documents, staff, and tools a successor would need. The buying body keeps its own plan for who takes over.
+- **Kept current:** both plans are reviewed each year, and the buying body tests its own.
+- **Early warning:** the contractor reports at once any serious threat to its ability to finish, and the contract manager checks its finances each year.
+- **The service comes first:** when a contractor fails, the buying body puts its plan into effect at once, using a standing contract where one fits.
 
 <a id="7-working-with-other-institutions"></a>
 ### 7. Working with Other Institutions
@@ -336,9 +442,32 @@ The office runs bidding and supplies records for public purchases.
 These offices check disclosures, costs, incentives, and performance.
 
 - **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by the [Public Disclosure Office](subcore_07.records_disclosure.md#public-disclosure-office).
-- **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) audits unit-cost benchmarks, how purchases are sized into tiers, material change orders, emergency standby awards, and random samples of routine small purchases.
+- **The Public Audit Office:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) audits unit-cost benchmarks, how purchases are sized into tiers, material change orders, emergency standby awards, awards made without open bidding, and random samples of routine small purchases.
 - **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office).
 - **The Public Standards Office:** receives post-build durability inspections and open performance benchmarks from [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
+
+<a id="73-exclusion-and-return"></a>
+#### 7.3 Exclusion and Return
+
+*In plain terms: only a forum can bar a firm from public work, and a firm that fixes what went wrong can come back.*
+
+Only an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) may exclude a contractor from public contracts. The office carries out the exclusion on these terms:
+
+- **Terms published:** the ledger shows the forum's reasons, how long the exclusion lasts, and what the contractor must repair or change.
+- **Follows the owners:** the exclusion reaches renamed firms as [§5.2 Real Owners and Renamed Firms](#52-real-owners-and-renamed-firms) provides for scores, within the limits the forum set.
+- **The way back:** the forum decides on return under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](../core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes). A contractor allowed back may bid again, and its past record stays in the ledger.
+- **Exclusions elsewhere:** an exclusion by another adopter is a reason to look into a bidder, not an automatic bar. The office refers what it finds to an Integrity Forum.
+
+<a id="74-trained-buyers"></a>
+#### 7.4 Trained Buyers
+
+*In plain terms: those who spend public money on big contracts are trained for the size of contract they handle.*
+
+Staff who plan, score, or manage material contracts for any buying body are trained for the work:
+
+- **Matched to size:** the office publishes the skills each size tier needs, and certifies staff who show them, however they learned them.
+- **Kept current:** certification is renewed on a published schedule.
+- **Help for small bodies:** a buying body without certified staff may ask the office to run the purchase for it, or share certified staff with another institution. It still decides what to buy.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge
@@ -367,8 +496,8 @@ For this office:
   - **Open:** solicitations, pre-published scoring weights, anonymized bid tallies, winning contract prices, change orders, beneficial-ownership disclosures, unit-cost benchmarks, and contractor cost-and-quality ratings are **Type O** (*Open Public Oversight Baseline Disclosure Data*);
   - **Protected:** narrow verified proprietary technical methods submitted in a bid are **Type F** (*Confidential Business and Functional Information*), without ever hiding price, ownership, hazards, or performance outcomes; and
   - **Personal:** any personal data of individual sentients stays **Type I** (*Personal Data*).
-- **Yearly report:** total public contracting volume by materiality tier, the findings of the independent reviews, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, and integrity referrals.
-- **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, or past-performance rating.
+- **Yearly report:** total public contracting volume by materiality tier, the findings of the independent reviews, awards made without open bidding and the reasons, contracts with one bidder, late payments, average bidder competition and new-entrant win rates, cost-overrun and change-order rates, post-delivery quality and durability outcomes, vendor-concentration metrics, emergency standby activations, and integrity referrals.
+- **Challenge:** a bidder, buying body, or affected sentient may challenge a tailored specification, bid score, award decision, award made without open bidding, or past-performance rating.
 - **Scaling:** a small adopter may also share the contractor performance ledger with other adopters, keeping each adopter's budgets and local participation intact.
 
 <a id="9-statistical-process-control"></a>
@@ -393,7 +522,7 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 The office watches at least these processes:
 
 - **Contract results:** cost and schedule overruns, and change orders, by contract and contractor.
-- **Bidding:** number of bidders, protests upheld, and time to award.
+- **Bidding:** number of bidders, contracts with only one, awards made without open bidding, protests upheld, and time to award.
 - **Ledger accuracy:** entries in the ownership and past-performance ledger later corrected.
 
 <a id="92-capacity"></a>
