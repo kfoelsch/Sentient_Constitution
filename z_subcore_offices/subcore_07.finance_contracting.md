@@ -13,7 +13,11 @@
 
 <br>
 
-Public Contracting Office is the constitutional owner of **open public bidding rules**, the **public contractor beneficial-ownership and past-performance ledger**, and **standard outcome-based performance incentive templates** for public contracts.
+Public Contracting Office is the constitutional owner of:
+
+- **open public bidding rules**;
+- the **public contractor beneficial-ownership and past-performance ledger**; and
+- **standard outcome-based performance incentive templates** for public contracts.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope

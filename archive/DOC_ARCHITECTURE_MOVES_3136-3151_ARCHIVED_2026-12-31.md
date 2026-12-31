@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3150
+# Archived doc_architecture move history: moves 3136–3151
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -29,3 +29,5 @@ The later parts of §10.2 are renumbered, and §12.1 has the pool draw fill the 
 **Three thousand one hundred and fiftieth move (Hold the pool draw every month, custodian, asked in session, 2026-12-30; changes meaning).** The custodian asked for a monthly pool draw, since draws are already held monthly and new residents could then take part sooner. In Subcore 19-D §§10.2 and 10.3, a member now keeps a place for a pool term, by default twelve months, and each monthly draw fills only the places that open. The whole pool is not replaced each month, because that would mean about a thousand new members in every region every month. A request stays on the list until it is met or withdrawn.
 
 A member who serves leaves the pool. At the custodian's request, the limit of one crew in a calendar year stays. Someone picked for two crews serves in the first. The first pool is sorted by lot into twelve groups, so that places open from the start (§12.5). The pool term is registered as a fixed period in `tools/time_reference_registry.json`. Sections 9.1.1, 9.2, 10.6, 11, 11.4, 12, and 13.2 follow. The Electoral Office file only names the draw as monthly, so it keeps its sign-off.
+
+**Three thousand one hundred and fifty-first move (List the four groups in a crew, custodian, asked in session, 2026-12-30; clarification).** At the custodian's request, Subcore 19-D §10.5 Crews now lists the four groups in a crew one by one, says what each does, and explains with an example how the lot fills them after the youth seats. The section is split into §10.5.1 Making Up a Crew and §10.5.2 Which Draws a Crew Serves. The rules are the same.
