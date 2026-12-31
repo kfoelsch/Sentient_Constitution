@@ -466,7 +466,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 - Downstream:
   - [Electoral Office §8 Public Draws](../z_subcore_offices/subcore_07.services_electoral.md#8-public-draws);
   - [Subcore 14-A §5.3 Tampering with a Public Draw](../subcore_14.010_misconduct_pattern_applications.md#53-tampering-with-a-public-draw) (S14-A §5.3);
-  - [Subcore 19-D §11 Public Draws](../subcore_19.040_sortition_integrity.md#11-public-draws) (S19-D §11).
+  - [Subcore 19-D §13 Public Draws](../subcore_19.040_sortition_integrity.md#13-public-draws) (S19-D §11).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
   - [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](../subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock) (S12-A §3.5), and
@@ -482,7 +482,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
   - **In scope:**
     - **Covers:** a draw by lot that fills a public seat, such as a seat in a regional or national assembly or a decision seat in an Independent Office or Forum. It includes every draw that leads to it: the membership draw, the three pool draws, the location draw, the randomizer crew draw, the selection crew draw, and the candidate draw.
     - **Rule:**
-      - **One method:** every public draw follows [Subcore 19-D §11 Public Draws](../subcore_19.040_sortition_integrity.md#11-public-draws), and no other text may set a different one.
+      - **One method:** every public draw follows [Subcore 19-D §13 Public Draws](../subcore_19.040_sortition_integrity.md#13-public-draws), and no other text may set a different one.
       - **Not run by its own beneficiary:** no institution runs the draw for its own seat.
     - **Not a defense:** a draw that filled the seat with a qualified sentient is still tampered with if anyone steered it, or tried to.
   - **Out of scope:** this entry does not govern a draw that leads to no public seat, such as one that picks a sample for audit or assigns one matter. The text that calls for it sets its rules.

@@ -119,6 +119,70 @@
       "owner": "Article XVI-B and Subcore 4-F §6"
     },
     {
+      "name": "civil week",
+      "owner": "Subcore 4-I §3.1"
+    },
+    {
+      "name": "civil weekend",
+      "owner": "Subcore 4-I §3.1"
+    },
+    {
+      "name": "workday sprint",
+      "owner": "Subcore 4-I §3.2"
+    },
+    {
+      "name": "midweek half-day",
+      "owner": "Subcore 4-I §3.2"
+    },
+    {
+      "name": "regular working hours ceiling",
+      "owner": "Subcore 4-I §4.4"
+    },
+    {
+      "name": "civil quarter",
+      "owner": "Subcore 4-I §5.1"
+    },
+    {
+      "name": "civil year",
+      "owner": "Subcore 4-I §5.1"
+    },
+    {
+      "name": "pad-day block",
+      "owner": "Subcore 4-I §5.1"
+    },
+    {
+      "name": "seasonal-break block",
+      "owner": "Subcore 4-I §5.1"
+    },
+    {
+      "name": "Monday pad day",
+      "owner": "Subcore 4-I §5.1"
+    },
+    {
+      "name": "seven-day liturgical cycle",
+      "owner": "Subcore 4-I §4.1 and §5.2"
+    },
+    {
+      "name": "Leap Week",
+      "owner": "Subcore 4-I §5.3"
+    },
+    {
+      "name": "seasonal holiday break",
+      "owner": "Subcore 4-I §6.1"
+    },
+    {
+      "name": "paid-time-off floor",
+      "owner": "Subcore 4-I §6.2"
+    },
+    {
+      "name": "weekend voting window",
+      "owner": "Subcore 4-I §7.3"
+    },
+    {
+      "name": "advance calendar notice",
+      "owner": "Subcore 4-I §9.1"
+    },
+    {
       "name": "gift-register entry window",
       "owner": "Subcore 4-F §6"
     },
@@ -264,7 +328,7 @@
     },
     {
       "name": "no-reward period",
-      "owner": "Subcore 19-D §10.7"
+      "owner": "Subcore 19-D §10.5"
     },
     {
       "name": "leadership term",
