@@ -353,7 +353,7 @@ The chamber may set aside a contract signed before the pause ends or while a cha
 
 *In plain terms: every contractor's real track record on cost overruns, deadlines, and build quality is public and follows its real owners so bad firms cannot rebrand under a shell company. At the same time, new firms are never locked out for lacking past public contracts.*
 
-The office maintains one cross-agency **Contractor Performance and Ownership Ledger**, on the terms of the four subsections below.
+The office maintains one cross-agency **Contractor Performance and Ownership Ledger**, on the terms of the five subsections below.
 
 <a id="51-cost-and-quality-history"></a>
 #### 5.1 Cost and Quality History
@@ -394,6 +394,43 @@ New and small contractors compete on these terms:
 *In plain terms: a contractor sees the evidence before a bad rating is published, and can answer or contest it.*
 
 Before a negative performance rating enters the ledger, the contractor receives the underlying evidence and may attach a published response or challenge the rating under §8 (*Records, Audit, and Challenge*).
+
+<a id="55-what-a-rating-can-and-cannot-do"></a>
+#### 5.5 What a Rating Can and Cannot Do
+
+*In plain terms: a bad rating makes it harder to win, as it should. It never locks a firm out for good, because old results fade and good new work counts.*
+
+A low rating is meant to cost a contractor work, but it must not become an exclusion that no forum decided. The three parts below keep it within bounds.
+
+<a id="551-what-a-rating-does"></a>
+##### 5.5.1 What a Rating Does
+
+*In plain terms: past work counts in the score, and can prompt a closer look.*
+
+A rating has two effects:
+
+- **Counts in the score:** a rating affects a bid only through the published weight for past performance.
+- **Prompts a closer look:** the independent check before an award may find that a contractor cannot do that contract. The finding applies to that contract alone.
+
+<a id="552-what-a-rating-never-does"></a>
+##### 5.5.2 What a Rating Never Does
+
+*In plain terms: no rating shuts the door by itself, and none lasts forever.*
+
+A rating is bounded in two ways:
+
+- **No cutoff:** no solicitation may set a minimum rating for bidding or winning.
+- **No permanent mark:** recent results count more than old ones, and old results stop counting, by a schedule the office publishes. The history itself stays public.
+
+<a id="553-how-a-contractor-rebuilds"></a>
+##### 5.5.3 How a Contractor Rebuilds
+
+*In plain terms: good work repairs a bad rating, and a firm that keeps losing can ask why.*
+
+A contractor can recover from a low rating:
+
+- **Good work counts:** new public work of any size, verified private work, and verified correction of the earlier problem all raise the rating.
+- **Shut out in practice:** a contractor whose rating alone has cost it every award it bid for in a [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) may ask for a review. The office looks again at the evidence behind the rating and tells the contractor what would raise the rating.
 
 <a id="6-contract-management-and-performance-incentives"></a>
 ### 6. Contract Management and Performance Incentives
@@ -510,7 +547,7 @@ Ending a contract for poor performance follows these steps:
   - **The work goes on:** the contractor hands over what a successor needs. The rest of the work goes to a standing contract that covers it or is bid again, unless [§4.4 When Open Bidding May Be Skipped](#44-when-open-bidding-may-be-skipped) applies.
 - **The contractor's protections:**
   - **Challenge:** the contractor may challenge the decision before a forum. The challenge does not put it back on the job. If the decision was wrong, the forum has the ledger corrected and the contractor compensated.
-  - **Not a ban:** being fired counts in the contractor's past performance, but only [§7.3 Exclusion and Return](#73-exclusion-and-return) can bar it from bidding.
+  - **Not a ban:** being fired counts in the contractor's past performance under [§5.5 What a Rating Can and Cannot Do](#55-what-a-rating-can-and-cannot-do), but only a forum can bar it from bidding, under [§7.3 Exclusion and Return](#73-exclusion-and-return).
 
 <a id="63-paying-contractors-and-subcontractors"></a>
 #### 6.3 Paying Contractors and Subcontractors
@@ -575,14 +612,50 @@ These offices check disclosures, costs, incentives, and performance.
 <a id="73-exclusion-and-return"></a>
 #### 7.3 Exclusion and Return
 
-*In plain terms: only a forum can bar a firm from public work, and a firm that fixes what went wrong can come back.*
+*In plain terms: being fired ends one contract, a low rating makes the next one harder to win, and only a forum can bar a firm from public work. A firm that fixes what went wrong can come back.*
 
-Only an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) may exclude a contractor from public contracts. The office carries out the exclusion on these terms:
+A contractor that does badly can face three different results, set out in the parts below.
 
-- **Terms published:** the ledger shows the forum's reasons, how long the exclusion lasts, and what the contractor must repair or change.
-- **Follows the owners:** the exclusion reaches renamed firms as [§5.2 Real Owners and Renamed Firms](#52-real-owners-and-renamed-firms) provides for scores, within the limits the forum set.
-- **The way back:** the forum decides on return under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](../core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes). A contractor allowed back may bid again, and its past record stays in the ledger.
-- **Exclusions elsewhere:** an exclusion by another adopter is a reason to look into a bidder, not an automatic bar. The office refers what it finds to an Integrity Forum.
+<a id="731-how-firing-low-ratings-and-exclusion-differ"></a>
+##### 7.3.1 How Firing, Low Ratings, and Exclusion Differ
+
+*In plain terms: each result has its own decider and its own reach, and none turns into another by itself.*
+
+| Result | Who decides | What it does | What it does not do |
+|---|---|---|---|
+| **Fired** | the buying body, under [§6.2.2 When a Contractor May Be Fired](#622-when-a-contractor-may-be-fired) | ends one contract and enters the ledger | stop the contractor from bidding on others |
+| **Low rating** | the office, from ledger evidence, under [§5.5 What a Rating Can and Cannot Do](#55-what-a-rating-can-and-cannot-do) | lowers the contractor's score in later bids | bar it from bidding, or set a score below which it cannot win |
+| **Exclusion** | an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) only | bars the contractor from public contracts, within the limits the forum sets | last longer or reach further than those limits |
+
+No public institution may keep its own list of unwelcome contractors, or refuse a bid because the bidder was once fired.
+
+<a id="732-when-a-forum-may-exclude"></a>
+##### 7.3.2 When a Forum May Exclude
+
+*In plain terms: exclusion is for firms the public cannot safely deal with, not for one bad job.*
+
+The forum may exclude a contractor only where a lesser step would not protect the public, and one of these is verified:
+
+- **Dishonesty:** fraud, bid-rigging, hidden ownership, or gaming under [§6.1.2 Safety and Risk Elimination](#612-safety-and-risk-elimination);
+- **Serious harm:** the contractor caused serious harm by failing in its safety duties, or knowingly left a serious danger in place; or
+- **Repeated failure:** a pattern of firings or serious failures shows that its public work is likely to fail again.
+
+The office refers a contractor to the forum when its ledger shows evidence of any of these. One firing for poor work is not a pattern.
+
+<a id="733-terms-of-exclusion-and-the-way-back"></a>
+##### 7.3.3 Terms of Exclusion and the Way Back
+
+*In plain terms: an exclusion has published reasons, a stated end, and a way back.*
+
+The office carries out an exclusion on these terms:
+
+- **While it lasts:**
+  - **Terms published:** the ledger shows the forum's reasons, how long the exclusion lasts, and what the contractor must repair or change. It covers no more kinds of work, and lasts no longer, than protecting the public requires.
+  - **Contracts already under way:** an exclusion does not end them by itself. Each buying body decides under [§6.2.2 When a Contractor May Be Fired](#622-when-a-contractor-may-be-fired), and publishes its reasons if it keeps the contractor.
+  - **Follows the owners:** the exclusion reaches renamed firms as [§5.2 Real Owners and Renamed Firms](#52-real-owners-and-renamed-firms) provides for scores, within the limits the forum set.
+- **Return, and exclusions elsewhere:**
+  - **The way back:** the forum decides on return under [Chapter Thirteen §4.1 Reassessment and Restoration Outcomes](../core_13.000_final_effect_restoration_enforcement.md#41-reassessment-and-restoration-outcomes). A contractor allowed back may bid again, and its past record stays in the ledger.
+  - **Exclusions elsewhere:** an exclusion by another adopter is a reason to look into a bidder, not an automatic bar. The office refers what it finds to an Integrity Forum.
 
 <a id="74-trained-buyers"></a>
 #### 7.4 Trained Buyers

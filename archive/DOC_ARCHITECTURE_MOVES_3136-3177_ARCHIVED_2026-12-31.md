@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3176
+# Archived doc_architecture move history: moves 3136–3177
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -93,3 +93,5 @@ Links here and in other files are repointed. Signed files change only in those l
 **Three thousand one hundred and seventy-fifth move (Say that codes are drawn blind, custodian, asked in session, 2026-12-30; clarification).** The summary of Subcore 19-D §13.3 said that no one picks a code by choice, although a drawer does pick a token by hand. It now says that every code is drawn blind, so no one can know or choose which one comes out, and the matching bullets say the same.
 
 **Three thousand one hundred and seventy-sixth move (Add head-to-head calendar comparison table to Subcore 4-I §4.3, antigravity, asked in session, 2026-12-30; clarification).** Added a head-to-head comparison table at the start of `subcore_04.090_civil_calendar.md` §4.3 (*Overall Annual Civil Days Off*), ahead of the summary paragraph, comparing a typical legacy `365`-day seven-day calendar baseline against the `364`-day Subcore 4-I civil year across cadence, full days off (`~115` vs. `140`), midweek half-days (`0` vs. `32`), working-day and rest-day equivalents (`~250`/`~115` vs. `208`/`156`), multi-day breaks (`0` vs. `16`), weekly worship alignment, and elections; refreshed AI indexes (`validate_ai_manifests.py --refresh`).
+
+**Three thousand one hundred and seventy-seventh move (Show where the assembly seat rules fit among the draws, custodian, asked in session, 2026-12-30; clarification).** The custodian could not tell how the sealed assignments of Subcore 19-D §14.5 line up with the four draws at a sitting. The section now opens by saying that all of it happens inside the last one, the candidate draw, in three stages. The two lists made before the draw and the two results the picking group seals are rewritten in plain words, with an example. The method is the same.

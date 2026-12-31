@@ -1777,9 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3176:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3176_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3176_ARCHIVED_2026-12-31.md) (base commit `ab019b1fe`). Entries retain their original wording.
-
-**Three thousand one hundred and seventy-seventh move (Show where the assembly seat rules fit among the draws, custodian, asked in session, 2026-12-30; clarification).** The custodian could not tell how the sealed assignments of Subcore 19-D §14.5 line up with the four draws at a sitting. The section now opens by saying that all of it happens inside the last one, the candidate draw, in three stages. The two lists made before the draw and the two results the picking group seals are rewritten in plain words, with an example. The method is the same.
+**Historical moves 3136–3177:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3177_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3177_ARCHIVED_2026-12-31.md) (base commit `fa975dd19`). Entries retain their original wording.
 
 **Three thousand one hundred and seventy-eighth move (Use P for population in the seat formula, custodian, asked in session, 2026-12-30; wording only).** The steps for setting seat targets in Subcore 19-D §14.5 called the total resident population *T*. At the custodian's request, they now call it *P*. The formula is the same.
 
@@ -1933,5 +1931,13 @@ The reasons, steps, and money terms were set in drafting and are open to the cus
 Section 4 says how sales, leases, and concessions are scored and sized. Section 7.1 drops its lists of services and buyers, which repeated sections 1, 4.1, 5, and 6.1, and keeps the two arrangements that differ.
 
 **Three thousand two hundred and twenty-sixth move (Number the parts of section 1 of the Public Contracting Office, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** From the list of covered contracts on, [Public Contracting Office §1](z_subcore_offices/subcore_07.finance_contracting.md#1-purpose-role-and-scope) now has numbered subsections: §1.1 Contracts Covered, §1.2 Contracts Not Covered, §1.3 What the Office Does Not Do, and §1.4 Guarantees to Every Sentient.
+
+**Three thousand two hundred and twenty-seventh move (Make firing, low ratings, and exclusion of contractors fit together, custodian, asked in session, 2026-12-31; changes meaning).** The custodian found that the exclusion rules did not fit the new power to fire contractors, and did not cover a firm shut out in practice by its ratings. In [Public Contracting Office](z_subcore_offices/subcore_07.finance_contracting.md#73-exclusion-and-return):
+
+- **Three results (§7.3.1):** a table says who decides each, what it does, and what it does not do. Private lists of unwelcome contractors are not allowed.
+- **Exclusion (§7.3.2, §7.3.3):** three grounds, each verified by a forum, and only where a lesser step would not do. A pattern of firings is one ground, and one firing for poor work is not a pattern.
+- **Ratings (new §5.5):** a rating counts only through the published weight, never as a cutoff, and old results fade. A firm that loses every bid because of its rating may ask for a review.
+
+The grounds, the ban on cutoffs, and the fading of old results were set in drafting and are open to the custodian's change.
 
 **Next file:** [README.md](README.md)
