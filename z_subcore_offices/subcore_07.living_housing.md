@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Housing Office**. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Housing Office*); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
-> **Read with:** [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*); [Public Standards Office](subcore_07.technical_standards.md#public-standards-office).
+> **Read with:** [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*); [Public Standards Office](subcore_07.technical_standards.md#public-standards-office); [Subcore 4-I §4.2 Civil Months](../subcore_04.090_civil_calendar.md#42-civil-months), for rent and home utilities by the workday.
 > **Downstream:** adopted implementation text that sets the affordability measure, the help and allocation rules, the action levels for home hazards, and the reporting formats.
 
 </details>

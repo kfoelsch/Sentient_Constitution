@@ -1711,7 +1711,7 @@ This Article sets out freedom of agency, freedom from coercion and manipulation,
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1), for how voting entitlement works in practice.
+- Read with: [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) (19.000 §6.1), for how voting entitlement works in practice; [Subcore 4-I §7 Elections and Public Votes on Days Off](subcore_04.090_civil_calendar.md#7-elections-and-public-votes-on-days-off), for voting on civil days off.
 </details>
 
 <details>

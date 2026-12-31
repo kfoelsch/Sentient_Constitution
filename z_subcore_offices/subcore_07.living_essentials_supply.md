@@ -211,7 +211,7 @@ The office helps farming last, so that there is food in later years:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
-- Read with: [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
+- Read with: [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office); [Subcore 4-I §4.2 Civil Months](../subcore_04.090_civil_calendar.md#42-civil-months), for home utilities charged by the workday.
 
 </details>
 

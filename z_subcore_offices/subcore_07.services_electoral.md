@@ -271,7 +271,7 @@ This is the published rule that [Subcore 4-B §5.2 Constraint on cross-domain li
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](../core_19.000_governance.md#62-records-gates-and-method-neutrality) (19.000 §6.2).
-- Read with: [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies) (17.000 §8).
+- Read with: [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies) (17.000 §8); [Subcore 4-I §7 Elections and Public Votes on Days Off](../subcore_04.090_civil_calendar.md#7-elections-and-public-votes-on-days-off), for the days on which votes are held.
 
 </details>
 

@@ -135,7 +135,7 @@ The Public Labor Office is an Independent Office and meets [Chapter Seven §3 Wh
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*); [Article III-E](../core_04.000_rights_part_a.md#article-iii-e-rest-and-recuperation) (*Rest and Recuperation*).
-- Read with: [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
+- Read with: [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*); [Subcore 4-I §9.1 Responsible Offices](../subcore_04.090_civil_calendar.md#91-responsible-offices), for the civil calendar duties this office checks.
 
 </details>
 
@@ -149,7 +149,7 @@ The Public Labor Office is an Independent Office and meets [Chapter Seven §3 Wh
 The office audits employer compliance through two channels:
 
 - **Risk-weighted and random-draw payroll audits:** using a published yearly program, the office audits high-violation industries and a random draw of employers for unpaid wages, off-the-clock work, unlawful deductions, denied rest breaks, and excessive hours.
-- **Worker-status verification:** the office investigates whether workers labeled as independent contractors, interns, or algorithmic platform partners are in substance subject to employer control and therefore owed full labor-floor protections.
+- **Worker-status verification:** the office investigates whether workers labeled as independent contractors, interns, or algorithmic platform partners are employees under the *Worker status* rule of [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) and therefore owed full labor-floor protections. The party receiving the work carries the burden of proving that they are not.
 
 <a id="42-forum-referral-for-back-pay"></a>
 #### 4.2 Forum Referral for Back Pay

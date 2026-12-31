@@ -1057,6 +1057,7 @@ This Article sets out the right to care, the rules that keep it from being denie
   - [§19.1.3 Stewardship and Operator Application](core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application).
 - Downstream: **Article III-A** (*Survival*) survival floor (read-on-top-of, not substitute-for), **Article IV-A** (*Equal Educational Access*) educational access, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article VI-C** (*Nondiscrimination*) non-discrimination, **Article X-C** (*Stakeholder Role and Participation Rights*) free association, **Article XXVIII** (*Standing and Participation Status*) standing and participation, **Chapter Two §11** non-concentration (explicit: §6 alone does not satisfy this floor).
 - Read with: [**Article III-D** (*Safe Working Conditions*)](#article-iii-d-safe-working-conditions) and [**Article III-E** (*Rest and Recuperation*)](#article-iii-e-rest-and-recuperation); [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) for starting new enterprises.
+- Read with: [Subcore 4-I §8 Holiday-Work Pay, Compensatory Rest, and Essential Services](subcore_04.090_civil_calendar.md#8-holiday-work-pay-compensatory-rest-and-essential-services) for holiday pay.
 - Read with:
   - Chapter Three *Fair Compensation*, *Collective Organization*, *Anti-Displacement Floor*, *Indigenous Continuity*, and *Language, Culture, and Heritage*;
   - [Chapter Three §3.7 *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](z_subcore_definitions/living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (where survival, bodily-maintenance access, occupancy continuity, rest, safe labor conditions, anti-displacement, environmental preconditions, or place-linked continuity are materially implicated together);
@@ -1122,6 +1123,12 @@ This Article sets out the labor and economic floor — fair compensation, collec
   - Reclassifying workers into categories designed to defeat collective-organization pathways is non-compliant, regardless of the formal classification label.
   - Founding a new enterprise or other institution, rather than organizing within an existing one, is covered by [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation).
 - **Labor mobility:** Non-compete and no-poach agreements are prohibited in any form, scope, or duration. They may not be imposed in employment, operator, steward, platform, or comparable productive-activity arrangements. Wage-fixing, excessive non-solicitation, and other mobility-restricting terms that suppress fair bargaining or productive mobility remain non-compliant where they materially degrade this floor.
+
+**Who is an employee:**
+
+- **Worker status:** A sentient who works for another is an employee, with every right this Constitution gives employees, from the first day of work. A contract label or waiver does not change this status. The only exception is where the party receiving the work proves both of these:
+  - **Real control:** the sentient controls how, when, and at what price they work, and is free to refuse work without penalty. Control through software counts as control by the party using it; and
+  - **A trade of their own:** the sentient carries on that work as their own trade and is free to serve others.
 
 **Worker unions:**
 
@@ -1210,6 +1217,7 @@ This Article sets out the safe-working-conditions floor, its equal application a
 
 - Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Read with: [**Article III-C** (*Labor and Economic Floor*)](#article-iii-c-labor-and-economic-floor) and [**Article III-D** (*Safe Working Conditions*)](#article-iii-d-safe-working-conditions); [Chapter Three §3.7 *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](z_subcore_definitions/living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (where rest, safe labor conditions, bodily-maintenance access, or occupancy continuity are materially implicated together).
+- Read with: [Subcore 4-I §3 The Ten-Day Civil Week and Workday Cadence](subcore_04.090_civil_calendar.md#3-the-ten-day-civil-week-and-workday-cadence) for the civil week and its rest days.
 </details>
 
 <details>
@@ -1491,7 +1499,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 - Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), and [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
 - Upstream: Chapter Two (*Values and Principles*) [§15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding) for the governance aim in *Purpose of education*; the fairness, accessibility, and limitation principles applied throughout **Article IV** (*Right to Sentient-Centered Education*).
-- Read with: **Articles IV-B** (*Capability-Building Education Right*) and **IV-C** (*Lifelong and Adaptive Learning and Contestability*) for what education should build, lifelong and adaptive learning, and transparency rules for educational systems with significant impact.
+- Read with: **Articles IV-B** (*Capability-Building Education Right*) and **IV-C** (*Lifelong and Adaptive Learning and Contestability*) for what education should build, lifelong and adaptive learning, and transparency rules for educational systems with significant impact; [Subcore 4-I §6.4 Schools, Study, and Care](subcore_04.090_civil_calendar.md#64-schools-study-and-care) for school days off.
 </details>
 
 <details>
