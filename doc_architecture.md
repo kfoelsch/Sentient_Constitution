@@ -1777,9 +1777,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3017–3142:** Archived 2026-12-30 in [archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md](archive/DOC_ARCHITECTURE_MOVES_3017-3142_ARCHIVED_2026-12-30.md) (base commit `7e6a38304`). Entries retain their original wording.
 
-**Historical moves 3136–3175:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3175_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3175_ARCHIVED_2026-12-31.md) (base commit `b3a918cef`). Entries retain their original wording.
-
-**Three thousand one hundred and seventy-sixth move (Add head-to-head calendar comparison table to Subcore 4-I §4.3, antigravity, asked in session, 2026-12-30; clarification).** Added a head-to-head comparison table at the start of `subcore_04.090_civil_calendar.md` §4.3 (*Overall Annual Civil Days Off*), ahead of the summary paragraph, comparing a typical legacy `365`-day seven-day calendar baseline against the `364`-day Subcore 4-I civil year across cadence, full days off (`~115` vs. `140`), midweek half-days (`0` vs. `32`), working-day and rest-day equivalents (`~250`/`~115` vs. `208`/`156`), multi-day breaks (`0` vs. `16`), weekly worship alignment, and elections; refreshed AI indexes (`validate_ai_manifests.py --refresh`).
+**Historical moves 3136–3176:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3176_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3176_ARCHIVED_2026-12-31.md) (base commit `ab019b1fe`). Entries retain their original wording.
 
 **Three thousand one hundred and seventy-seventh move (Show where the assembly seat rules fit among the draws, custodian, asked in session, 2026-12-30; clarification).** The custodian could not tell how the sealed assignments of Subcore 19-D §14.5 line up with the four draws at a sitting. The section now opens by saying that all of it happens inside the last one, the candidate draw, in three stages. The two lists made before the draw and the two results the picking group seals are rewritten in plain words, with an example. The method is the same.
 
@@ -1933,5 +1931,7 @@ The reasons, steps, and money terms were set in drafting and are open to the cus
 - **Not covered:** public employment, benefits and grants, homes and land given by published rule, work between public institutions, and private contracts. The line on homes and land was added in drafting, so that leases to growers and tenants are not put out to bid.
 
 Section 4 says how sales, leases, and concessions are scored and sized. Section 7.1 drops its lists of services and buyers, which repeated sections 1, 4.1, 5, and 6.1, and keeps the two arrangements that differ.
+
+**Three thousand two hundred and twenty-sixth move (Number the parts of section 1 of the Public Contracting Office, custodian, asked in session, 2026-12-31; reorganization, changes no rule).** From the list of covered contracts on, [Public Contracting Office §1](z_subcore_offices/subcore_07.finance_contracting.md#1-purpose-role-and-scope) now has numbered subsections: §1.1 Contracts Covered, §1.2 Contracts Not Covered, §1.3 What the Office Does Not Do, and §1.4 Guarantees to Every Sentient.
 
 **Next file:** [README.md](README.md)

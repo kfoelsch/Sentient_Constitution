@@ -55,11 +55,16 @@ Public Contracting Office is the constitutional owner of:
   - keeps the public beneficial-ownership and cost-and-quality performance ledger with fair entry for new contractors (§5 *Past-Performance Ledger and New-Entrant Fairness*); and
   - sets how contracts are managed, paid, and ended after signing, with standard outcome-based performance incentive templates and change-order discipline (§6 *Contract Management and Performance Incentives*);
 - **Its bounds:**
-  - stays within the limits listed below;
+  - applies its rules to the contracts of [§1.1 Contracts Covered](#11-contracts-covered), and stays within the limits of [§1.3 What the Office Does Not Do](#13-what-the-office-does-not-do);
   - works with other institutions (§7 *Working with Other Institutions*); and
   - keeps a public trail and can be audited and challenged (§8 *Records, Audit, and Challenge*).
 
-**Contracts covered:** These are public contracts, and the rules of this subcore apply to them:
+<a id="11-contracts-covered"></a>
+#### 1.1 Contracts Covered
+
+*In plain terms: the rules follow public money and public property, whoever is buying, selling, or running things.*
+
+These are public contracts, and the rules of this subcore apply to them:
 
 - **Buying:**
   - goods, services, and building work bought by any public institution, including this office, the forums, and the forces;
@@ -74,7 +79,12 @@ Public Contracting Office is the constitutional owner of:
 
 In this subcore, the *buying body* is whoever makes the purchase, sale, lease, or concession.
 
-**Contracts not covered:** The rules of this subcore do not apply to:
+<a id="12-contracts-not-covered"></a>
+#### 1.2 Contracts Not Covered
+
+*In plain terms: jobs, benefits, homes given by rule, and private deals have rules of their own.*
+
+The rules of this subcore do not apply to:
 
 - **Public employment:** hiring and paying public employees, which belong to the [Public Compensation Office](subcore_07.finance_compensation.md#public-compensation-office) and the rules on labor;
 - **Support given by rule:**
@@ -83,13 +93,23 @@ In this subcore, the *buying body* is whoever makes the purchase, sale, lease, o
 - **Work between public institutions:** work that one does for another, unless private firms compete for it; and
 - **Private contracts:** any other contract between private parties.
 
-**Out of scope:** The office runs fair bidding and tracks contractor performance. It does not:
+<a id="13-what-the-office-does-not-do"></a>
+#### 1.3 What the Office Does Not Do
+
+*In plain terms: the office runs a fair contest. It does not choose what to buy, punish anyone, or set private deals.*
+
+The office runs fair bidding and tracks contractor performance. It does not:
 
 - **Decide budgets or projects:** choose what public bodies buy or how much they spend, or override a buying body's lawful functional requirements. It may reject specifications that violate anti-tailoring, safety, or Rights-Floor rules, and publishes its reasons;
 - **Debar or sanction on its own:** bar a contractor from bidding on its own say-so, or impose fines. It publishes a report on suspected bid-rigging, fraud, shell-company concealment, or procurement capture, and refers it to an [Integrity Forum](../core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) for a verified violation finding and any standing lock; or
 - **Set private contracts:** dictate commercial terms between private parties.
 
-**Guarantees to every sentient:** The office guarantees every sentient that:
+<a id="14-guarantees-to-every-sentient"></a>
+#### 1.4 Guarantees to Every Sentient
+
+*In plain terms: what anyone can count on from this office.*
+
+The office guarantees every sentient that:
 
 - **Fair contests:**
   - every material public contract is competed openly, except for the three reasons in [§4.4 When Open Bidding May Be Skipped](#44-when-open-bidding-may-be-skipped), on scoring weights published before bids open, with blind technical evaluation where feasible and pre-competed standby rosters for emergencies;
