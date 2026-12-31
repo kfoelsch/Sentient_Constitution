@@ -852,6 +852,14 @@ pending-tests-audit-test:
 custodian-signoff-audit:
 	$(PYTHON) tools/custodian_signoff_audit.py --root .
 
+# SIGN-OFF-VERSION-01: what changed in signed files since the custodian signed them. One file: FILE=<path>.
+signoff-changes:
+	@$(PYTHON) tools/custodian_signoff_audit.py --root . --changes $(FILE)
+
+# SIGN-OFF-VERSION-01, before the announcement: fails while a binding file is unsigned or a signed file has unreviewed changes.
+signoff-ready:
+	$(PYTHON) tools/custodian_signoff_audit.py --root . --require-current
+
 custodian-signoff-audit-test:
 	$(PYTHON) tools/test_custodian_signoff_audit.py
 
@@ -1751,7 +1759,7 @@ ai-corpus-help:
 	@echo "  5. make regression includes ai-manifest-validate"
 
 .PHONY: section-split-audit section-split-audit-list section-split-audit-test heading-format-audit heading-format-audit-test
-.PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit support-docs-inventory gate-qualified-audit gate-qualified-audit-test pending-tests-audit pending-tests-audit-test
+.PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit signoff-changes signoff-ready support-docs-inventory gate-qualified-audit gate-qualified-audit-test pending-tests-audit pending-tests-audit-test
 
 .PHONY: office-naming-audit office-naming-audit-test
 office-naming-audit:

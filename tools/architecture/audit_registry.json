@@ -1749,7 +1749,7 @@
       "category": "hygiene",
       "run": "auto",
       "writes": false,
-      "note": "CUSTODIAN-SIGNOFF-01: advisory report of custodian-signed-off vs unsigned files and lines across core, subcore, and corpus"
+      "note": "CUSTODIAN-SIGNOFF-01: advisory report of custodian-signed-off vs unsigned files and lines across core, subcore, and corpus; SIGN-OFF-VERSION-01: lists signed files that changed since sign-off and fails when a signed file has no recorded version"
     },
     "data-type-description-audit": {
       "category": "links",

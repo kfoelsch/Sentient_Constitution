@@ -150,6 +150,11 @@ def archive_moves(root: Path, keep: int, date: str, write: bool) -> str | None:
         msg += f"\n  check for open work (wording matched): moves {', '.join(map(str, open_hits))}"
     if write:
         (arch_dir / new_name).write_text(text, encoding="utf-8")
+        # A merge can bring back an earlier copy of the day's archive. Drop it once the new file holds every line.
+        held = set(text.split("\n"))
+        for copy in same_day:
+            if copy.name not in (old_name, new_name) and held.issuperset(copy.read_text(encoding="utf-8").split("\n")[1:]):
+                copy.unlink()
         if old_name and old_name != new_name:
             (arch_dir / old_name).unlink()
             for rel in (DOC, TODO, "project/MEMLOG.md"):

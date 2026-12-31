@@ -176,7 +176,7 @@ them now than after anyone adopts this.
   ask any other adopter whether a lock applies to its own gate, and
   everything else travels only as far as each adopter's level of
   trust allows. We expect that line to be challenged. (Chapter
-  Nineteen §3.1, §3.3 and §3.4)
+  Thirteen §3.1, §3.3 and §3.4)
 
 Start: README.md
 The whole Constitution in brief: guides/CONCEPTUAL_OVERVIEW.md#the-whole-constitution-in-brief
@@ -308,3 +308,4 @@ If `docs/index.md` and `README.md` diverge, **`README.md` wins**.
 | 2026-12-23 | v0.16 | The second vote after fast growth is described as a default each adopter may adjust (2197th move). |
 | 2026-12-23 | v0.17 | Article citations follow the split of Article VIII-C into three parts (2202nd move). |
 | 2026-12-25 | v0.18 | The first question is reordered to match the Preamble (2403rd move). No change in meaning. |
+| 2026-12-31 | v0.19 | The "records that follow no one" question cites Chapter Thirteen, the current home of those sections (3200th move). No change in meaning. |
